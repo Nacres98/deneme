@@ -5,24 +5,26 @@ Lengths were checked by script: titles ≤ 140 characters, 13 tags, each ≤ 20 
 
 ---
 
-## 1. Fiyat (karar: 2026-11-25)
+## 1. Fiyat (güncellendi 2026-11-30)
 
-| Alan | Değer |
-|---|---|
-| **Liste fiyatı (Etsy'ye girilen Price)** | **$9.30** |
-| **Satış (Shop Manager → Marketing → Sales and discounts)** | **%50 indirim → alıcı $4.65 öder** |
-| Kime | Everyone (herkes) · Bu listing veya tüm dükkân |
+**Karar: $4.65 normal fiyat, üstü çizili indirim YOK.**
 
-Tahmini net (ABD alıcısı, $4.65 satış): listing $0.20 + işlem ücreti %6.5 (~$0.30) + ödeme işleme
-~%3 + $0.25 (~$0.39) → **elinde kalan ~ $3.75**. Ücretler ülkeye ve Etsy'nin güncel oranlarına göre değişir:
-Shop Manager → Finances → Payment account'tan kontrol et. Offsite Ads'den gelen satışta ek %12–15 kesilir.
+| Aşama | Fiyat | Not |
+|---|---|---|
+| Açılış (0–15 yorum) | **$4.65** | Price alanına doğrudan $4.65 yaz. Sale kampanyası açma. |
+| 15+ yorum | $6.95 | Bu fiyatta birkaç hafta sat |
+| 40+ yorum | $8.95–9.95 | Bundan sonra gerçek, kısa süreli indirimler (ör. Ocak, Black Friday) |
 
-Notlar:
-- Liste fiyatını indirimden hemen önce yükseltme: hem alıcı güveni hem de Etsy kuralları açısından riskli.
-  $9.30'u baştan gir, indirimi aynı gün başlat.
-- 15–20 yorumdan sonra indirimi %40'a çek ($5.58). Fiyatı birden ikiye katlama.
+Neden değişti: Etsy'nin Ocak 2026 Seller Handbook rehberi, üstü çizili fiyatın ürünün gerçekten bir süre satıldığı
+fiyat olmasını istiyor. Fiyatı sadece "indirim" görüntüsü için yükseltmek kural ihlali sayılabilir, sürekli indirimde
+de indirimli fiyat gerçek fiyat kabul edilebilir. Yeni bir listingi $9.30 gösterip ilk günden %50 indirim yapmak bu
+riske giriyor. https://www.etsy.com/seller-handbook/article/1450964704111
 
----
+Rakip fiyatları (arama sonuçlarından, 2026-11-30): 406 yorumlu bestseller $2.99–4.12 · indirimli $3.59 (eski $11.96)
+· $9.25 (eski $13.21) · tam kapsamlı planlayıcılar $18–25 · lider (~13.4k yorum) $4.85 indirimli.
+
+Tahmini net, $4.65 ABD satışı: $0.20 listing + %6.5 işlem ($0.30) + %3 + $0.25 ödeme ($0.39) → **~$3.76**.
+Offsite Ads'ten gelirse ek %15 (~$0.70) → ~$3.06.
 
 ## 2. Başlıklar (birini seç)
 
@@ -165,5 +167,5 @@ Excel ve Google Sheets'te renkler ve fontlar biraz farklı görünebilir.
 
 - [ ] BLANK ve SAMPLE dosyalarını gerçek Excel'de ve Google Sheets'te bir kez aç: dropdown'lar, Dashboard, Seating Chart isimleri
 - [ ] eRank'ta 13 etiketi kontrol et
-- [ ] Listing'i $9.30 ile yayınla, aynı gün %50 indirimi başlat ($4.65)
+- [ ] Listing'i $4.65 normal fiyatla yayınla (indirim kampanyası yok)
 - [ ] İlk siparişten sonra indirme linkini kendi hesabından test et (dosyalar açılıyor mu)

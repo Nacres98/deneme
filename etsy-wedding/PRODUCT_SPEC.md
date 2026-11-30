@@ -72,8 +72,8 @@ XLOOKUP, FILTER, LET, IFS, dinamik dizi yok. LibreOffice ile tam yeniden hesap +
 
 ## 3. Fiyat ve listing stratejisi
 
-- **Ana ürün (karar 2026-11-25):** liste fiyatı **$9.30**, %50 indirim → **$4.65** (lider rakip $4.85).
-  15–20 yorumdan sonra indirimi %40'a çek.
+- **Ana ürün (güncel karar 2026-11-30):** **$4.65 normal fiyat**, üstü çizili indirim yok (Etsy kuralı, bkz. listing kit).
+  15+ yorumda $6.95, 40+ yorumda $8.95–9.95.
 - **Alt-niş "giriş" listingleri** (aynı dosyadan tek sekmelik sürümler, $3–5): her biri ana ürüne yönlendirir.
   1. Wedding Tip Calculator & Envelope Checklist
   2. Wedding Payment Schedule / Vendor Payment Tracker
@@ -97,7 +97,7 @@ XLOOKUP, FILTER, LET, IFS, dinamik dizi yok. LibreOffice ile tam yeniden hesap +
 - [x] Denetim: LibreOffice recalc 7 senaryo 0 hata, 12 çapraz kontrol PASS (`audit_workbook.py`)
 - [ ] Gerçek Excel ve Google Sheets'te bir kez açıp kontrol
 - [x] Kısa PDF kullanım kılavuzu (3 sayfa)
-- [x] Fiyat kararı: liste $9.30, %50 indirim → $4.65
+- [x] Fiyat kararı: $4.65 normal fiyat (indirimsiz açılış)
 - [x] Listing kiti (başlık, 13 etiket, açıklama), 10 görsel + video (`listing/`)
 - [ ] Alt-niş listing dosyaları
 - [ ] 20 Aralık öncesi yayın
