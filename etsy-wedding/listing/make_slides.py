@@ -8,7 +8,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 S = "shots/"
 
-CSS = """
+CSS0 = """
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap');
 :root{--bg:#FBF8F4;--ink:#2F2A2C;--deep:#4B3F46;--rose:#C48E86;--rose-lt:#F4E6E2;--sage:#8FA48F;--sage-lt:#E7EEE6;
 --gold:#C7A465;--gold-lt:#F7EEDB;--muted:#8D8487;--card:#fff}
@@ -45,28 +45,92 @@ def shot(src, left, top, width, rot=0, extra=""):
             f'<img src="{S}{src}"></div>')
 
 
-def frame(i, inner, sample=True):
+def frame(i, inner, sample=True, brand="Wedding Planner", total=10):
     tag = '<div class="tag" style="right:70px;top:40px">SAMPLE DATA · PREVIEW</div>' if sample else ""
-    return (f'<section class="slide">{inner}{tag}<div class="brand">NexaGlobe · Wedding Planner</div>'
-            f'<div class="num">{i:02d} / 10</div></section>')
+    return (f'<section class="slide">{inner}{tag}<div class="brand">NexaGlobe · {brand}</div>'
+            f'<div class="num">{i:02d} / {total}</div></section>')
 
 
+DEVICE_CSS = """
+.laptop{position:absolute}
+.laptop .scr{background:#1E1B1D;border-radius:22px 22px 6px 6px;padding:18px 18px 22px}
+.laptop .scr div{background:#fff;overflow:hidden;border-radius:4px}
+.laptop .scr img{display:block;width:100%;height:100%;object-fit:cover;object-position:left top}
+.laptop .base{height:22px;background:linear-gradient(#DAD5D2,#B9B2AF);border-radius:0 0 26px 26px;margin:0 -60px;
+box-shadow:0 30px 50px rgba(75,63,70,.25)}
+.laptop .base:before{content:"";display:block;width:150px;height:8px;margin:0 auto;background:#A9A19E;border-radius:0 0 10px 10px}
+.tablet{position:absolute;background:#1E1B1D;border-radius:30px;padding:18px;box-shadow:0 30px 60px rgba(75,63,70,.28)}
+.tablet div,.phone div{background:#fff;overflow:hidden;border-radius:12px}
+.tablet img,.phone img{display:block;width:100%;height:100%;object-fit:cover;object-position:left top}
+.phone{position:absolute;background:#1E1B1D;border-radius:46px;padding:12px;box-shadow:0 30px 60px rgba(75,63,70,.3)}
+.phone div{border-radius:36px}
+.badge2{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid #EFE6DF;border-radius:14px;
+padding:12px 20px;font-weight:700;font-size:22px;color:#4B3F46;margin-right:12px}
+.badge2 i{display:inline-block;width:26px;height:26px;border-radius:7px}
+"""
+
+
+def laptop(src, left, top, width, ratio=0.62):
+    h = int((width - 36) * ratio)
+    return (f'<div class="laptop" style="left:{left}px;top:{top}px;width:{width}px"><div class="scr">'
+            f'<div style="height:{h}px"><img src="{S}{src}"></div></div><div class="base"></div></div>')
+
+
+def tablet(src, left, top, width, height):
+    return (f'<div class="tablet" style="left:{left}px;top:{top}px;width:{width}px;height:{height}px">'
+            f'<div style="height:{height - 36}px"><img src="{S}{src}"></div></div>')
+
+
+def phone(src, left, top, width, height):
+    return (f'<div class="phone" style="left:{left}px;top:{top}px;width:{width}px;height:{height}px">'
+            f'<div style="height:{height - 24}px"><img src="{S}{src}" style="width:165%;max-width:none;height:auto"></div></div>')
+
+
+def cover(title_html, sub, pills, lap, tab, ph, brand, kicker="Excel &amp; Google Sheets", size=112):
+    return frame(1, f"""
+<div style="position:absolute;left:80px;top:80px;width:560px;z-index:2">
+  <div class="kicker">{kicker}</div>
+  <h1 style="font-size:{size}px;margin:20px 0 24px">{title_html}</h1>
+  <div class="sub" style="font-size:30px">{sub}</div>
+  <div style="margin-top:36px">{pills}</div>
+  <div style="margin-top:14px"><span class="badge2"><i style="background:#1F7A4D"></i>Excel</span><span class="badge2"><i style="background:#22A565"></i>Google Sheets</span></div>
+</div>
+{laptop(lap, 640, 150, 780)}
+{tablet(tab, 600, 640, 520, 380)}
+{phone(ph, 1190, 560, 230, 470)}
+""", sample=False, brand=brand)
+
+
+def crosssell(i, this, other, brand):
+    """this/other: (title, subtitle, laptop_src)."""
+    def card(t, st, src, x, tag):
+        return (f'<div style="position:absolute;left:{x}px;top:300px;width:560px;height:560px;background:#fff;'
+                f'border-radius:28px;box-shadow:0 18px 44px rgba(75,63,70,.14);padding:34px">'
+                f'<div class="kicker" style="font-size:18px">{tag}</div>'
+                f'<div class="serif" style="font-size:50px;font-weight:600;color:#4B3F46;margin-top:8px">{t}</div>'
+                f'<div style="font-size:22px;color:#8D8487;margin-top:4px">{st}</div>'
+                f'{laptop(src, 70, 210, 420)}</div>')
+    return frame(i, f"""
+<div style="position:absolute;left:80px;top:80px;width:1340px">
+  <div class="kicker">Complete the set</div>
+  <h2 style="margin-top:12px">Plan the wedding <i>and</i> the honeymoon</h2>
+  <div class="sub" style="margin-top:12px">Same look, same easy setup. Look for the <b>"Buy together"</b> offer on this page to save on both.</div>
+</div>
+{card(this[0], this[1], this[2], 80, "This listing")}
+<div class="serif" style="position:absolute;left:690px;top:520px;font-size:120px;color:#C7A465">+</div>
+{card(other[0], other[1], other[2], 860, "Pairs with")}
+<div style="position:absolute;left:80px;top:900px;width:1340px;font-size:22px;color:#8D8487">Digital download · Excel 2016+ &amp; Google Sheets · Download from Purchases &amp; Reviews right after checkout.</div>
+""", sample=False, brand=brand)
+
+
+CSS = CSS0 + DEVICE_CSS
 slides = []
 
-# 01 cover
-slides.append(frame(1, f"""
-<div style="position:absolute;left:80px;top:90px;width:640px">
-  <div class="kicker">Excel &amp; Google Sheets</div>
-  <h1 style="font-size:118px;margin:22px 0 26px">Wedding<br>Planner<br>Spreadsheet</h1>
-  <div class="sub" style="font-size:31px">Budget, payments, guests, seating<br>&amp; checklist, all connected.</div>
-  <div style="margin-top:42px">
-    <span class="pill p-deep">14 tabs</span><span class="pill p-rose">Auto dashboard</span><br>
-    <span class="pill p-sage">Tip calculator</span><span class="pill p-gold">Instant download</span>
-  </div>
-</div>
-{shot("b__Dashboard.png", 730, 590, 740, 2.5)}
-{shot("a__Dashboard.png", 700, 150, 880, -3)}
-"""))
+# 01 cover (device mockups)
+slides.append(cover("Wedding<br>Planner", "Budget, payments, guests, seating &amp; checklist, all connected.",
+                    '<span class="pill p-deep">14 tabs</span><span class="pill p-rose">Auto dashboard</span>'
+                    '<span class="pill p-sage">Tip calculator</span>',
+                    "a__Dashboard.png", "b__Dashboard.png", "p__Dashboard.png", "Wedding Planner"))
 
 # 02 everything connected (difference #1)
 box = lambda x, y, t, s, c: (f'<div style="position:absolute;left:{x}px;top:{y}px;width:330px;height:170px;background:#fff;border-radius:20px;'
@@ -213,24 +277,16 @@ slides.append(frame(9, f"""
 </div>
 """, sample=False))
 
-# 10 how it works
-step = lambda n, t, d, x: (f'<div style="position:absolute;left:{x}px;top:420px;width:400px;background:#fff;border-radius:24px;padding:40px 36px;'
-                           f'box-shadow:0 14px 34px rgba(75,63,70,.10)"><div class="serif" style="font-size:90px;color:#C48E86;line-height:1">{n}</div>'
-                           f'<div class="serif" style="font-size:42px;font-weight:600;color:#4B3F46;margin-top:10px">{t}</div>'
-                           f'<div style="font-size:24px;color:#5E585A;margin-top:12px;line-height:1.4">{d}</div></div>')
-slides.append(frame(10, f"""
-<div style="position:absolute;left:80px;top:90px;width:1340px">
-  <div class="kicker">How it works</div>
-  <h2 style="margin-top:14px">Start planning in 5 minutes</h2>
-  <div class="sub" style="margin-top:14px">Digital download. Nothing is shipped. Files are available right after purchase.</div>
-</div>
-{step("1", "Download", "Find the files under Purchases &amp; Reviews in your Etsy account.", 80)}
-{step("2", "Open", "Open in Excel, or upload to Google Drive and open with Google Sheets.", 550)}
-{step("3", "Fill in", "Add your names, date and budget on Start Here. The rest updates itself.", 1020)}
-<div style="position:absolute;left:80px;top:850px;width:1340px;font-size:22px;color:#8D8487;line-height:1.5">
-Personal use only. Sample names, vendors and amounts are fictional. Tip ranges and budget splits are editable suggestions, not rules.</div>
-""", sample=False))
+# 10 cross-sell
+slides.append(crosssell(10, ("Wedding Planner", "14 connected tabs", "a__Dashboard.png"),
+                        ("Honeymoon Planner", "9 tabs · multi-currency", "../shots_hm/a__Dashboard.png"), "Wedding Planner"))
 
-html = f"<!doctype html><html><head><meta charset='utf-8'><style>{CSS}</style></head><body>{''.join(slides)}</body></html>"
-(HERE / "slides.html").write_text(html)
-print("wrote slides.html with", len(slides), "slides")
+
+def write(slides, fn):
+    html = f"<!doctype html><html><head><meta charset='utf-8'><style>{CSS}</style></head><body>{''.join(slides)}</body></html>"
+    (HERE / fn).write_text(html)
+    print("wrote", fn, "with", len(slides), "slides")
+
+
+if __name__ == "__main__":
+    write(slides, "slides.html")

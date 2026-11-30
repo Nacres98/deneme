@@ -1,0 +1,84 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Honeymoon Planner Quick-Start Guide</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+:root{--bg:#FBF8F4;--ink:#2F2A2C;--deep:#4B3F46;--rose:#C48E86;--rose-lt:#F4E6E2;--sage:#8FA48F;--sage-lt:#E7EEE6;--gold:#C7A465;--gold-lt:#F7EEDB;--muted:#8D8487}
+@page{size:Letter;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,sans-serif;color:var(--ink);font-size:10pt;line-height:1.45}
+.page{width:8.5in;height:11in;background:var(--bg);padding:.55in .7in;position:relative;page-break-after:always;overflow:hidden}
+h1{font-family:'Cormorant Garamond',serif;font-size:40pt;color:var(--deep);font-weight:600;line-height:1}
+h2{font-family:'Cormorant Garamond',serif;font-size:20pt;color:var(--deep);font-weight:600;margin:12px 0 6px}
+h3{font-size:10.5pt;color:var(--rose);letter-spacing:.14em;text-transform:uppercase;margin:14px 0 6px}
+p{margin:0 0 8px}
+.kicker{font-size:9pt;letter-spacing:.24em;text-transform:uppercase;color:var(--rose);font-weight:600}
+.lead{font-size:12.5pt;color:#5E585A;margin-top:12px}
+.card{background:#fff;border-radius:12px;padding:10px 14px;margin:7px 0;border:1px solid #EFE6DF}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+ol{padding-left:20px}ol li{margin:0 0 6px}
+ul{padding-left:18px}ul li{margin:0 0 5px}
+.swatch{display:inline-block;width:16px;height:12px;border:1px solid #E9D7B4;vertical-align:middle;margin-right:6px;border-radius:2px}
+table{width:100%;border-collapse:collapse;font-size:9.5pt}
+th{background:var(--deep);color:#fff;text-align:left;padding:6px 8px;font-weight:600}
+td{padding:6px 8px;border-bottom:1px solid #EFE6DF;vertical-align:top;background:#fff}
+.foot{position:absolute;left:.7in;right:.7in;bottom:.4in;font-size:8pt;color:var(--muted);display:flex;justify-content:space-between}
+.badge{display:inline-block;padding:1px 8px;border-radius:99px;font-size:8.5pt;font-weight:700}
+.flow{display:flex;align-items:center;gap:8px;margin:10px 0}
+.flow div{background:#fff;border:1px solid #EFE6DF;border-radius:10px;padding:8px 12px;font-weight:600;color:var(--deep);font-size:9.5pt;text-align:center}
+.flow span{color:var(--gold);font-weight:700}
+</style></head><body>
+<section class="page">
+  <div class="kicker">Quick-start guide</div>
+  <h1 style="margin-top:14px">Honeymoon<br>Planner</h1>
+  <p class="lead">Thank you for your purchase, and congratulations! Set up in about five minutes with this guide.</p>
+  <h2>Your files</h2>
+  <div class="grid3">
+    <div class="card"><b>…_BLANK.xlsx</b><br>Your planner. Fill in your own trip.</div>
+    <div class="card"><b>…_SAMPLE_DATA.xlsx</b><br>A filled-in example (fictional trip to Italy).</div>
+    <div class="card"><b>…_User_Guide.pdf</b><br>This guide.</div>
+  </div>
+  <h2>Open it</h2>
+  <div class="grid2">
+    <div class="card"><h3 style="margin-top:0">Microsoft Excel</h3><ol><li>Download from <b>Purchases &amp; Reviews</b> in your Etsy account.</li>
+      <li>Open the BLANK file; click <i>Enable Editing</i> if asked.</li><li>Save a copy, e.g. <i>Our Honeymoon.xlsx</i>.</li></ol>
+      <p style="color:var(--muted);font-size:9pt">Excel 2016 or newer, Microsoft 365, Excel for Mac.</p></div>
+    <div class="card"><h3 style="margin-top:0">Google Sheets (free)</h3><ol><li><b>drive.google.com</b> → <b>New</b> → <b>File upload</b>.</li>
+      <li>Open it, then <b>File → Save as Google Sheets</b>.</li><li>Share the copy with your partner; it works in the phone app too.</li></ol></div>
+  </div>
+  <h2>Two colours to know</h2>
+  <div class="card"><p><span class="swatch" style="background:#FFF9EE"></span><b>Cream cells:</b> type here (many have dropdowns).</p>
+    <p style="margin:0"><span class="swatch" style="background:#fff;border-color:#ddd"></span><b>White cells:</b> calculate automatically; don't type over them.</p></div>
+  <h2>Your first five minutes</h2>
+  <ol>
+    <li><b>Start Here:</b> names, destination, departure and return dates, trip budget and your <b>home currency</b>.</li>
+    <li><b>Exchange rates:</b> add each local currency and its rate as "1 home = ? local" (e.g. 1 USD = 0.92 EUR → EUR, 0.92). Check your bank's rate.</li>
+    <li><b>Trip Budget:</b> type a planned amount per category.</li>
+    <li><b>Bookings:</b> add flights and stays as you book them. The <b>Dashboard</b> fills in by itself.</li>
+  </ol>
+  <div class="foot"><span>NexaGlobe · Honeymoon Planner</span><span>1</span></div>
+</section>
+<section class="page">
+  <div class="kicker">How the tabs work</div>
+  <h2 style="margin-top:6px">Tab by tab</h2>
+  <ul>
+    <li><b>Bookings:</b> type, budget category, confirmation #, dates, cost and currency. Set <b>Paid?</b> to Yes, Partly (add the amount paid) or No. Add the <b>balance due</b> date for alerts, and the <b>free cancellation</b> date: it turns yellow 14 days before it ends.</li>
+    <li><b>Status:</b> <span class="badge" style="background:#F5D7D1;color:#A23B2A">OVERDUE</span> balance date passed · <span class="badge" style="background:#FBEBC8;color:#8A5A00">DUE SOON</span> within 30 days · <span class="badge" style="background:#E2ECE1;color:#3F6B45">PAID</span>.</li>
+    <li><b>Trip Budget:</b> Booked comes from Bookings, Spent from Expenses, both in your home currency. Rename categories here and the dropdowns follow.</li>
+    <li><b>Itinerary:</b> 30 day rows. Dates fill in from your departure date; days after your return date turn grey.</li>
+    <li><b>Expenses:</b> log spending before and during the trip in any of your currencies. "rate?" means that currency has no rate on Start Here yet.</li>
+    <li><b>Packing List:</b> 36 starter items for two. Delete, add, and mark <b>Packed = Yes</b>.</li>
+    <li><b>Travel Prep:</b> 18 tasks (passports, entry rules, insurance, bank…) dated back from departure. Always check official entry requirements for your destination.</li>
+    <li><b>Honeymoon Fund:</b> gifts from guests toward the trip, what they're earmarked for, and thank-you cards still to send.</li>
+  </ul>
+  <h2>Good to know</h2>
+  <div class="card"><b>Rows:</b> Bookings 100 · Expenses 400 · Itinerary 30 days · Packing 150 · Prep 50 · Fund 100. Currencies: 24 to choose from, up to 4 local at once.</div>
+  <div class="card"><b>Why is the Dashboard locked?</b> It's protected (no password) so formulas aren't overwritten. Excel: Review → Unprotect Sheet.</div>
+  <div class="card"><b>Report date</b> on Start Here should stay blank (uses today). The Sample file has a fixed date.</div>
+  <div class="card"><b>Pairs with the NexaGlobe Wedding Planner</b>: same look, same setup.</div>
+  <h3>License</h3>
+  <p style="font-size:9pt;color:#5E585A">Personal use by the buyer and their partner. Please don't resell or share the files. Sample names, bookings and amounts are fictional. Not travel, legal or financial advice. Need help? Message us on Etsy.</p>
+  <div style="margin-top:10px;text-align:center;font-family:'Cormorant Garamond',serif;font-size:24pt;color:var(--rose)">Bon voyage!</div>
+  <div class="foot"><span>NexaGlobe · Honeymoon Planner</span><span>2</span></div>
+</section>
+</body></html>

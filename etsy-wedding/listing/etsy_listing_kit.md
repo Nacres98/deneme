@@ -147,7 +147,7 @@ Congratulations on your engagement, and happy planning! ♡
 
 | # | Görsel | Mesaj |
 |---|---|---|
-| 01 | Kapak | Wedding Planner Spreadsheet · Excel & Google Sheets · 14 tabs |
+| 01 | Kapak (laptop + tablet + telefon mockup) | Wedding Planner · Excel & Google Sheets · 14 tabs |
 | 02 | **Fark #1** | "Type it once. Everything updates.": Payment → Budget / Who's Paying / Dashboard |
 | 03 | Dashboard | Whole wedding on one page |
 | 04 | **Fark #2** | Payment Schedule: OVERDUE / DUE SOON alerts, cash flow |
@@ -156,7 +156,7 @@ Congratulations on your engagement, and happy planning! ♡
 | 07 | **Fark #5** | Tip calculator + envelopes |
 | 08 | **Fark #6** | Venue Comparison (gerçek toplam, minimum harcama, TOO SMALL) + Wedding Party |
 | 09 | What's included | 14 tabs + 3 files, Excel/Sheets, 12 currencies |
-| 10 | How it works | Download → open → fill in |
+| 10 | Cross-sell | Wedding + Honeymoon Planner, "Buy together" teklifine yönlendirir |
 
 Görsellerdeki ekran görüntüleri SAMPLE dosyasından gerçek, kırpılmış LibreOffice çıktıları. Formül görünmüyor.
 Excel ve Google Sheets'te renkler ve fontlar biraz farklı görünebilir.
@@ -169,3 +169,8 @@ Excel ve Google Sheets'te renkler ve fontlar biraz farklı görünebilir.
 - [ ] eRank'ta 13 etiketi kontrol et
 - [ ] Listing'i $4.65 normal fiyatla yayınla (indirim kampanyası yok)
 - [ ] İlk siparişten sonra indirme linkini kendi hesabından test et (dosyalar açılıyor mu)
+
+
+## 8. Honeymoon Planner ile birlikte satış (2026-11-30)
+Ayrıntılar: `etsy_listing_kit_honeymoon.md`. Yayındaki Wedding listinginde **01.jpg, 10.jpg ve videoyu** yenileriyle değiştir.
+Alt text 10: `Wedding planner and honeymoon planner bundle, buy together`

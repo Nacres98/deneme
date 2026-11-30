@@ -36,3 +36,11 @@ Upload-ready JPGs + video: `listing/upload/`. Titles, tags, description, price: 
 1. `output/NexaGlobe_Wedding_Planner_BLANK.xlsx`
 2. `output/NexaGlobe_Wedding_Planner_SAMPLE_DATA.xlsx`
 3. `output/NexaGlobe_Wedding_Planner_User_Guide.pdf`
+
+## Honeymoon Planner (companion product, "Buy together")
+```bash
+python3 build_honeymoon.py sample && python3 build_honeymoon.py blank && python3 audit_honeymoon.py
+cd listing && python3 make_shots_honeymoon.py && python3 make_slides_hm.py && NODE_PATH=$(npm root -g) node render_slides.js slides_hm && python3 make_video.py hm
+NODE_PATH=$(npm root -g) node guide/make_pdf_hm.js
+```
+Shared design helpers: `wbkit.py`. Listing kit: `listing/etsy_listing_kit_honeymoon.md`. Uploads: `listing/upload_hm/`.

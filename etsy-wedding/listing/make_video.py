@@ -5,10 +5,12 @@ import subprocess
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-IMG = HERE / "images"
-OUT = HERE / "upload"
+import sys
+HM = len(sys.argv) > 1 and sys.argv[1] == "hm"
+IMG = HERE / ("images_hm" if HM else "images")
+OUT = HERE / ("upload_hm" if HM else "upload")
 OUT.mkdir(exist_ok=True)
-SCENES = ["01", "02", "03", "04", "05", "06", "07", "09"]
+SCENES = ["01", "02", "03", "04", "05", "06", "07", "10"]
 DUR, FADE, FPS = 2.2, 0.4, 30
 W, H = 1600, 1200
 inputs, filters = [], []

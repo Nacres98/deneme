@@ -19,9 +19,11 @@ OUT = ROOT / "listing" / "shots"
 OUT.mkdir(parents=True, exist_ok=True)
 
 
-def render(tag, regions, dpi=220, hide_rows=None):
+def render(tag, regions, dpi=220, hide_rows=None, src=None, out=None):
+    src, out = src or SRC, out or OUT
+    out.mkdir(parents=True, exist_ok=True)
     tmp = Path(tempfile.mkdtemp())
-    wb = load_workbook(SRC)
+    wb = load_workbook(src)
     for ws in wb.worksheets:
         if ws.title not in regions:
             ws.sheet_state = "hidden"
@@ -47,27 +49,29 @@ def render(tag, regions, dpi=220, hide_rows=None):
         im = Image.open(page).convert("RGB")
         bbox = ImageChops.difference(im, Image.new("RGB", im.size, (255, 255, 255))).getbbox()
         im = im.crop(bbox)
-        fn = OUT / f"{tag}__{sh.replace(' ', '_').replace('&', 'and').replace(chr(39), '')}.png"
+        fn = out / f"{tag}__{sh.replace(' ', '_').replace('&', 'and').replace(chr(39), '')}.png"
         im.save(fn)
         print("  ", fn.name, im.size)
 
 
-render("a", {
-    "Start Here": "B2:G27",
-    "Dashboard": "B2:P18",
-    "Budget Builder": "B2:I27",
-    "Budget": "B2:L22",
-    "Payment Schedule": "B4:M24",
-    "Who's Paying": "B2:G38",
-    "Vendors": "B2:N13",
-    "Guest List": "B2:N22",
-    "Seating Chart": "B2:M15",
-    "Checklist": "B2:I30",
-    "Tips & Envelopes": "B2:N17",
-    "Day-Of Timeline": "B2:H21",
-    "Venue Comparison": "B2:E38",
-    "Wedding Party": "B2:P14",
-})
-render("b", {"Dashboard": "B21:P40", "Guest List": "M4:S22"})
-render("c", {"Dashboard": "B43:P72"})
-render("d", {"Payment Schedule": "B2:M42"}, hide_rows={"Payment Schedule": range(6, 25)})
+if __name__ == "__main__":
+    render("a", {
+        "Start Here": "B2:G27",
+        "Dashboard": "B2:P18",
+        "Budget Builder": "B2:I27",
+        "Budget": "B2:L22",
+        "Payment Schedule": "B4:M24",
+        "Who's Paying": "B2:G38",
+        "Vendors": "B2:N13",
+        "Guest List": "B2:N22",
+        "Seating Chart": "B2:M15",
+        "Checklist": "B2:I30",
+        "Tips & Envelopes": "B2:N17",
+        "Day-Of Timeline": "B2:H21",
+        "Venue Comparison": "B2:E38",
+        "Wedding Party": "B2:P14",
+    })
+    render("b", {"Dashboard": "B21:P40", "Guest List": "M4:S22"})
+    render("c", {"Dashboard": "B43:P72"})
+    render("p", {"Dashboard": "B2:G17"})
+    render("d", {"Payment Schedule": "B2:M42"}, hide_rows={"Payment Schedule": range(6, 25)})
