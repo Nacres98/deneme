@@ -1,5 +1,8 @@
 # Yeni kanallar: araştırma ve yol planı (taslak v1, 2026-12-02)
 
+> **Kararlar (2026-12-02):** Kanal A = Ekonomi açıklayıcı (uzun format + Shorts). GTA ViceRushX bu plana dahil değil;
+> Kanal B sıfırdan, farklı bir niş (seçim bekliyor).
+>
 > Durum: **fikir alışverişi aşaması.** Niş ve format kararları kullanıcıyla birlikte verilecek; kararlar bu dosyaya işlenecek,
 > sonra üretim adımları bir skill'e (`.claude/skills/`) dönüştürülecek.
 
