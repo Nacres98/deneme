@@ -17,6 +17,28 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 from tools.shorts import audio, style, voice  # noqa: E402
 from tools.explainer import music  # noqa: E402
+from tools.explainer.mascot import TagDirector, voice_features  # noqa: E402
+
+
+def _swish():
+    x = audio.whoosh(0.32)
+    return (x * np.hanning(len(x)) * 0.8).astype(np.float32)
+
+
+def _coin():
+    n = int(0.45 * audio.SR); t = np.arange(n) / audio.SR
+    a = np.sin(2 * np.pi * 1975 * t) * np.exp(-t * 9); b = np.sin(2 * np.pi * 2637 * t) * np.exp(-t * 7)
+    b[: int(0.07 * audio.SR)] = 0
+    return (0.35 * (a + b)).astype(np.float32)
+
+
+def _hop():
+    n = int(0.22 * audio.SR); t = np.arange(n) / audio.SR
+    f = 320 + 900 * t / 0.22
+    return (0.4 * np.sin(2 * np.pi * np.cumsum(f) / audio.SR) * np.exp(-t * 12)).astype(np.float32)
+
+
+audio.SFX.update({"swish": _swish, "coin": _coin, "hop": _hop})
 
 THEMES = {
     "economy": dict(bg=[(0, (8, 14, 30)), (1, (14, 32, 52))], g=(46, 204, 113), r=(231, 76, 60),
@@ -124,7 +146,7 @@ class Chrome:
             d.rounded_rectangle((x0 + off, 28, x1 + off, 74), 23, fill=col(T, "panel", 0.95 * a), outline=col(T, "g", a), width=3)
             d.text(((x0 + x1) / 2 + off, 51), chapter, font=f, fill=col(T, "w", a), anchor="mm")
         if source:
-            d.text((56, H - 44), "SOURCE: " + source.upper(), font=F(20, "SemiBold"), fill=col(T, "dim", 0.9), anchor="lm")
+            d.text((W / 2, H - 36), "SOURCE: " + source.upper(), font=F(19, "SemiBold"), fill=col(T, "dim", 0.85), anchor="mm")
         return img, d
 
 
@@ -670,13 +692,37 @@ def make_audio(proj, spec, vdir, tl, total):
         w = w / (np.abs(w).max() + 1e-9) * 0.85
         i = int(seg["voice_at"] * audio.SR); j = min(n, i + len(w))
         vo[i:j] += w[:j - i]
-    sfx = [(seg["t0"] + 0.02, "whoosh", -10) for seg in tl if seg["chapter_new"] or seg.get("cut")]
+    sfx = []
+    for seg in tl:
+        if seg["chapter_new"] or seg.get("cut"):
+            sfx.append((seg["t0"] + 0.02, "whoosh", -10))
+        prev_type = None
+        for k, b in enumerate(seg["beats"]):
+            v = b["visual"]; at = seg["t0"] + b["start"]
+            if k > 0 and v["type"] != prev_type:
+                sfx.append((at, "swish", -9))
+            if v["type"] == "bignum" and "$" in v.get("fmt", "") and v.get("count", 1.6):
+                sfx.append((at + v.get("count", 1.6) * 0.85, "coin", -14))
+            prev_type = v["type"]
+        for c in seg.get("callouts", []):
+            if c["text"]:
+                sfx.append((seg["t0"] + c["t"], "pop", -16))
+        if seg["chapter_new"] and spec.get("mascot", {}).get("on"):
+            sfx.append((seg["t0"] + 0.05, "hop", -14))
     sfx += [(seg["t0"] + 0.3, "impact", -8) for seg in tl if seg["id"] == "h5"]
+    # thin out: never two effects closer than 0.9 s (keep the earlier / louder one)
+    sfx.sort(key=lambda e: e[0]); kept = []
+    for e in sfx:
+        if kept and e[0] - kept[-1][0] < 0.9:
+            if e[2] > kept[-1][2]:
+                kept[-1] = e
+            continue
+        kept.append(e)
     bed = music.calm_bed(total) if spec.get("music", {}).get("on", True) else None
-    mixed = audio.mix(total, vo, sfx, bed, music_db=spec.get("music", {}).get("db", -27), sfx_db=-12, duck_db=-6)
+    mixed = audio.mix(total, vo, kept, bed, music_db=spec.get("music", {}).get("db", -27), sfx_db=-12, duck_db=-6)
     path = proj / "build" / "mix.wav"
     audio.write_wav(path, mixed)
-    return path
+    return path, vo
 
 
 # ------------------------------------------------------------------ render
@@ -838,7 +884,12 @@ def main():
     if a.upto:
         k = [s_["id"] for s_ in tl].index(a.upto) + 1
         tl = tl[:k]; total = tl[-1]["t0"] + tl[-1]["dur"]; a.no_srt = True
-    mix = make_audio(proj, spec, vdir, tl, total)
+    mix, vo = make_audio(proj, spec, vdir, tl, total)
+    director = None
+    mcfg = spec.get("mascot", {})
+    if mcfg.get("on"):
+        loud, bright = voice_features(vo, audio.SR, fps, int(total * fps) + 2)
+        director = TagDirector(tl, scenes, loud, bright, fps, W, H, height=mcfg.get("height", 290))
     if not a.no_srt:
         captions_srt(proj, spec, vdir, tl)
     out = proj / "build" / (("preview" if a.upto else "video") + ("_draft" if a.draft else "") + ".mp4")
@@ -855,7 +906,15 @@ def main():
             static_ok = False
             if static_ok and last is not None:
                 ff.stdin.write(last); continue
-            buf = render_scene_frame(chrome, T, W, H, sc, seg, t, ambient, subs).convert("RGB").tobytes()
+            fr = render_scene_frame(chrome, T, W, H, sc, seg, t, ambient, subs)
+            if director:
+                tag, pos, _ = director.frame(seg["t0"] + t)
+                x0, y0 = pos
+                cx0, cy0 = max(0, -x0), max(0, -y0)
+                cx1, cy1 = min(tag.width, W - x0), min(tag.height, H - y0)
+                if cx1 > cx0 and cy1 > cy0:
+                    fr.alpha_composite(tag.crop((cx0, cy0, cx1, cy1)), (x0 + cx0, y0 + cy0))
+            buf = fr.convert("RGB").tobytes()
             if static_ok:
                 last = buf
             ff.stdin.write(buf)

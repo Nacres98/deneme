@@ -1378,5 +1378,9 @@
   "costco",
   "costco's"
  ],
- "max_still": 4.0
+ "max_still": 4.0,
+ "mascot": {
+  "on": true,
+  "height": 290
+ }
 }
