@@ -82,7 +82,7 @@ def draw_rig(p):
     rim = Image.new("RGBA", (CW, CH), (0, 0, 0, 0))
     rd = ImageDraw.Draw(rim)
     rd.ellipse((300, 1170, 700, 1240), fill=(0, 0, 0, 90))
-    rd.polygon(body, fill=(120, 255, 170, 100))
+    rd.polygon(body, fill=(120, 255, 170, 45))
     img.alpha_composite(rim.filter(ImageFilter.GaussianBlur(24)))
     d = ImageDraw.Draw(img)
     d.polygon(body, fill=GREEN)
@@ -262,19 +262,19 @@ class TagDirector:
                     spot = "left" if spot == "right" else "right"; hop = True
                 if seg["id"] == tl[0]["id"] and k == 0:
                     ex = "talk"
-                self.events.append((seg["t0"] + b["start"], ex, spot, hop or ex == "surprised"))
+                self.events.append((seg["t0"] + b["start"], ex, spot, hop))  # hops only when changing spot
             if sc.get("tag_seq"):
                 pass
         self.events.sort(key=lambda e: e[0])
         self.ann_peaks = set()
         # eyebrow accents on stressed syllables: local loudness peaks well above the running mean
         for k in range(2, len(loud) - 2):
-            if loud[k] > 0.85 and loud[k] >= loud[k - 1] and loud[k] >= loud[k + 1] and loud[k] - loud[k - 2] > 0.25:
+            if loud[k] > 0.93 and loud[k] >= loud[k - 1] and loud[k] >= loud[k + 1] and loud[k] - loud[k - 2] > 0.25:
                 self.ann_peaks.add(k)
         self.cur = dict(PRESETS["talk"]); self.cur["x"] = self.SPOTS["right"]
         self.state_expr = "talk"; self.spot = "right"
         self.hop_t = -10.0; self.hop_from = self.SPOTS["right"]; self.hop_big = False
-        self.ev_i = 0; self.last_accent = -10
+        self.ev_i = 0; self.last_accent = -10; self.ev_t = -10.0
 
     def frame(self, gt):
         f = int(gt * self.fps)
@@ -284,12 +284,12 @@ class TagDirector:
                 self.hop_from = self.cur["x"]; self.spot = spot; self.hop_t = t; self.hop_big = True
             elif hop and gt - self.hop_t > 1.2:
                 self.hop_t = t; self.hop_big = False; self.hop_from = self.cur["x"]
-            self.state_expr = ex
+            self.state_expr = ex; self.ev_t = t
         loud = float(self.loud[f]) if f < len(self.loud) else 0.0
         bright = float(self.bright[f]) if f < len(self.bright) else 0.5
         talking = loud > 0.08
         ex = self.state_expr
-        if ex in ("surprised", "happy", "wave") and gt - self.hop_t > 1.6 and talking:
+        if ex in ("surprised", "happy", "wave", "shrug", "point") and gt - self.ev_t > 1.4 and talking:
             ex = "talk"  # reactions are short; then back to talking
         tgt = PRESETS["talk" if ex == "normal" and talking else ex]
         # smooth toward target pose (about 0.2 s)
@@ -300,19 +300,19 @@ class TagDirector:
         # talking gestures: hands follow the voice a little
         lh, rh = self.cur["lh"], self.cur["rh"]
         if ex in ("talk", "normal", "point"):
-            g = loud * 26
-            lh = (lh[0] + math.sin(gt * 3.1) * 10, lh[1] - g + math.sin(gt * 2.3) * 8)
+            g = loud * 12
+            lh = (lh[0] + math.sin(gt * 2.1) * 5, lh[1] - g + math.sin(gt * 1.7) * 4)
             if ex != "point":
-                rh = (rh[0] + math.sin(gt * 2.6 + 1) * 10, rh[1] - g * 0.8 + math.sin(gt * 2.9 + 2) * 8)
+                rh = (rh[0] + math.sin(gt * 1.9 + 1) * 5, rh[1] - g * 0.8 + math.sin(gt * 2.2 + 2) * 4)
             else:
-                rh = (rh[0] + math.sin(gt * 5) * 6, rh[1] + math.sin(gt * 5) * 6)
+                rh = (rh[0] + math.sin(gt * 3) * 3, rh[1] + math.sin(gt * 3) * 3)
         if ex == "wave":
-            rh = (rh[0] + math.sin(gt * 9) * 40, rh[1])
+            rh = (rh[0] + math.sin(gt * 7) * 25, rh[1])
         brow = self.cur["brow"]
-        if f in self.ann_peaks and f - self.last_accent > 12:
+        if f in self.ann_peaks and f - self.last_accent > 30:
             self.last_accent = f
         acc = max(0.0, 1 - (f - self.last_accent) / 8) if f - self.last_accent < 8 else 0.0
-        brow = (brow[0] - 14 * acc, brow[1] - 14 * acc)
+        brow = (brow[0] - 9 * acc, brow[1] - 9 * acc)
         blink = 0.0
         for b in self.blinks:
             dt = gt - b
@@ -326,21 +326,21 @@ class TagDirector:
         if 0 <= ht < dur:
             u = ht / dur
             x = _lerp(self.hop_from, target_x, u * u * (3 - 2 * u)) if self.hop_big else target_x
-            y_off = -(140 if self.hop_big else 45) * 4 * u * (1 - u)
-            squash = 0.25 * math.sin(math.pi * u)
+            y_off = -(90 if self.hop_big else 30) * 4 * u * (1 - u)
+            squash = 0.18 * math.sin(math.pi * u)
         else:
             x = target_x
             if 0 <= ht - dur < 0.18:  # landing squash
-                squash = -0.18 * math.sin(math.pi * (ht - dur) / 0.18)
+                squash = -0.12 * math.sin(math.pi * (ht - dur) / 0.18)
         self.cur["x"] = x
-        squash += loud * 0.05  # tiny stretch with syllables
+        squash += loud * 0.025  # tiny stretch with syllables
         facing = -1 if x > 0.5 else 1
         p = dict(lh=lh, rh=rh, brow=brow, eye=self.cur["eye"], finger=self.cur["finger"], closed=self.cur["closed"],
                  mouth_idle=self.cur["mouth_idle"], mouth_open=loud if talking else 0.0, mouth_wide=bright,
                  blink=blink, facing=facing, squash=squash, breathe=math.sin(gt * 2.2) * 8,
                  gaze=(0.6 * facing, 0.1))
         img = draw_rig(p)
-        tilt = math.sin(gt * 0.9) * 2.2 + (loud - 0.4) * 1.5 * facing
+        tilt = math.sin(gt * 0.7) * 1.2 + (loud - 0.4) * 0.6 * facing
         img = img.resize((self.w, self.h), Image.LANCZOS).rotate(tilt, resample=Image.BICUBIC, center=(self.w / 2, self.h * 0.95))
         px = int(x * self.W - self.w / 2)
         py = int(self.H - self.h - 14 + y_off)

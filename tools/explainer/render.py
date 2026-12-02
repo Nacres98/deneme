@@ -708,7 +708,7 @@ def make_audio(proj, spec, vdir, tl, total):
             if c["text"]:
                 sfx.append((seg["t0"] + c["t"], "pop", -16))
         if seg["chapter_new"] and spec.get("mascot", {}).get("on"):
-            sfx.append((seg["t0"] + 0.05, "hop", -14))
+            sfx.append((seg["t0"] + 0.05, "hop", -19))
     sfx += [(seg["t0"] + 0.3, "impact", -8) for seg in tl if seg["id"] == "h5"]
     # thin out: never two effects closer than 0.9 s (keep the earlier / louder one)
     sfx.sort(key=lambda e: e[0]); kept = []
