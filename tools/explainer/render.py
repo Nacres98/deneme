@@ -510,6 +510,104 @@ def resolve_beats(scene, words, lead):
     return out
 
 
+STOP = set("the a an and or but of to in on at for with from by as is are was were be been it its it's that this these those "
+           "there here so if you your we our they their he she them than then just about into over very can will would".split())
+
+
+def element_times(v, bd):
+    """When something new appears inside a beat (mirrors the defaults used by the visual functions)."""
+    ty = v["type"]
+    n = len(v.get("items") or v.get("lines") or v.get("rows") or v.get("parts") or v.get("nodes") or v.get("words") or [])
+    ts = [0.0]
+    if ty == "statement":
+        ts += [ET(v, i, 0.2 + i * bd * 0.18) for i in range(n)]
+    elif ty == "title":
+        ts += [ET(v, i, 0.15 + i * 0.3) for i in range(n)]
+    elif ty == "bars":
+        ts += [ET(v, i, 0.3 + i * bd * 0.22) + 0.9 for i in range(n)]
+    elif ty == "stack":
+        ts += [ET(v, i, 0.4 + i * bd * 0.3) + 1.0 for i in range(n)]
+    elif ty == "list":
+        ts += [ET(v, i, 0.5 + i * bd * 0.7 / n) for i in range(n)]
+    elif ty == "cards":
+        ts += [ET(v, i, 0.3 + i * bd * 0.3) for i in range(n)]
+    elif ty == "calc":
+        ts += [ET(v, i, 0.4 + i * bd * 0.75 / n) for i in range(n)]
+    elif ty == "split":
+        ts += [ET(v, 0, 0.3), ET(v, 1, bd * 0.35)]
+    elif ty == "grid":
+        ts += [ET(v, i, 0.4 + i * bd * 0.35) + 1.6 for i in range(n)]
+    elif ty == "flywheel":
+        ts += [ET(v, i, i * bd * 0.85 / n) for i in range(n)]
+        lf = ET(v, n, bd * 0.85); ts += [lf + 0.45 * k for k in range(int(max(0, bd - lf) / 0.45))]
+    elif ty == "bignum":
+        ts += [v.get("count", 1.6)]
+    elif ty == "donut":
+        ts += [2.1]
+    elif ty == "kinetic":
+        ts += [i * (bd - 0.2) / max(n, 1) for i in range(n)]
+    elif ty == "dollar":
+        st = 0.6 if v.get("fast") else bd * 0.25; ts += [st, st + 1.4]
+    elif ty == "cardreveal":
+        ts += [1.2]
+    if "_tsub" in v:
+        ts.append(v["_tsub"])
+    return ts
+
+
+CALLOUT_SKIP = STOP | set("really because using what's that's company's there's here's it's doesn't don't actually "
+                          "probably something everything anything people things think about".split())
+
+
+def callout_word(words, t0, t1, brand_skip=()):
+    """Most telling word spoken between t0 and t1 (numbers with units first, then long content words)."""
+    merged = []  # glue whisper splits like "84" ".1" / "1" ",250" and attach units
+    for w in words:
+        tok = w["w"].strip()
+        if merged and re.match(r"^[.,]\d", tok) and merged[-1]["tok"][-1:].isdigit():
+            merged[-1]["tok"] += tok.rstrip(" ,.?!"); continue
+        merged.append({"tok": tok, "s": w["s"]})
+    best, score = None, -1
+    for i, m in enumerate(merged):
+        if not (t0 <= m["s"] <= t1):
+            continue
+        tok = m["tok"].strip(" ,.?!\"'")
+        nxt = merged[i + 1]["tok"].strip(" ,.?!").lower() if i + 1 < len(merged) else ""
+        if tok[:1].isdigit() or tok[:1] == "$":
+            unit = {"billion": "B", "million": "M", "percent": "%", "%": "%"}.get(nxt, "")
+            tok += unit
+            sc = 100 + len(tok) + (10 if unit else 0)
+        elif tok.lower() in CALLOUT_SKIP or tok.lower() in brand_skip or len(tok) < 5:
+            continue
+        else:
+            sc = len(tok) + (5 if tok[:1].isupper() else 0)
+        if sc > score:
+            best, score = (m["s"], tok.upper()), sc
+    return best
+
+
+def plan_callouts(seg, words_rel, lead, max_gap, skip=()):
+    """Fill every visual gap longer than max_gap with a keyword callout + punch."""
+    ev = sorted({round(b["start"] + x, 2) for b in seg["beats"] for x in element_times(b["visual"], b["end"] - b["start"])
+                 if 0 <= b["start"] + x <= seg["dur"]})
+    ev = [e for e in ev if e <= seg["dur"] - 0.6] + [seg["dur"]]
+    words = [{"w": w["w"], "s": lead + w["s"]} for w in words_rel]
+    out = []
+    changed = True
+    while changed:
+        changed = False
+        allev = sorted(ev + [c["t"] for c in out])
+        for a, b in zip(allev, allev[1:]):
+            if b - a > max_gap:
+                mid_lo, mid_hi = a + max(1.2, (b - a) / 2 - 1.5), min(b - 1.0, a + max_gap)
+                pick = callout_word(words, mid_lo, mid_hi, skip) or callout_word(words, a + 1.0, b - 0.8, skip)
+                t = pick[0] - 0.1 if pick else (a + b) / 2
+                out.append({"t": round(t, 2), "text": pick[1] if pick else ""})
+                changed = True
+                break
+    return sorted(out, key=lambda c: c["t"])
+
+
 def build_timeline(proj, spec, vdir):
     pad = spec.get("pad", 0.45)
     t = 0.0; tl = []; chapter = None
@@ -527,7 +625,10 @@ def build_timeline(proj, spec, vdir):
         for b_ in beats:
             if b_["end"] is None:
                 b_["end"] = dur
-        tl.append({"id": s["id"], "t0": round(t, 3), "dur": round(dur, 3), "voice_at": round(t + lead, 3),
+        seg_ = {"beats": beats, "dur": dur}
+        callouts = plan_callouts(seg_, words, lead, spec.get("max_still", 4.0),
+                                 {w.lower() for w in spec.get("callout_skip", [])}) if spec.get("callouts", True) else []
+        tl.append({"id": s["id"], "t0": round(t, 3), "dur": round(dur, 3), "voice_at": round(t + lead, 3), "callouts": callouts,
                    "voice_dur": round(vdur, 3), "chapter": chapter, "chapter_new": bool(new_ch),
                    "cut": s["id"] in spec.get("pad_overrides", {}), "beats": beats,
                    "words": [{"w": w["w"], "s": round(t + lead + w["s"], 3), "e": round(t + lead + w["e"], 3)} for w in words]})
@@ -663,12 +764,30 @@ def render_scene_frame(chrome, T, W, H, scene, seg, t, ambient=None, subs=True):
             layer.putalpha(layer.getchannel("A").point(lambda q: int(q * alpha)))
         return layer
 
+    cos = [c for c in seg.get("callouts", []) if c["t"] <= t]
+    punch = 1.0
+    if cos:
+        dtp = t - cos[-1]["t"]
+        if dtp < 0.35:
+            punch = 1 + 0.035 * math.sin(math.pi * dtp / 0.35)
     b_ = beats[bi]; k = clamp((t - b_["start"]) / TR) if bi > 0 else 1.0
     if k < 1 and bi > 0:
         base.alpha_composite(beat_layer(beats[bi - 1], 1 - k, 60 * k, 1.0))
         base.alpha_composite(beat_layer(b_, ease(k), 0, 0.94 + 0.06 * ease(k)))
     else:
-        base.alpha_composite(beat_layer(b_, 1.0, 0, 1.0))
+        base.alpha_composite(beat_layer(b_, 1.0, 0, punch))
+    if cos and cos[-1]["text"]:
+        c = cos[-1]; dtc = t - c["t"]
+        nxt_ev = min([x["t"] for x in seg.get("callouts", []) if x["t"] > c["t"]] + [b2["start"] for b2 in beats if b2["start"] > c["t"]] + [seg["dur"]])
+        life = min(3.2, nxt_ev - c["t"])
+        if dtc < life:
+            a = ease(dtc / 0.3) * clamp((life - dtc) / 0.3)
+            f = F(34, "Black"); tw = f.getlength(c["text"])
+            x1 = W - 56 + (1 - a) * 80; y = 128
+            d2 = ImageDraw.Draw(base)
+            d2.rounded_rectangle((x1 - tw - 70, y - 30, x1, y + 30), 30, fill=col(T, "panel", 0.95 * a), outline=col(T, "y", a), width=3)
+            d2.ellipse((x1 - tw - 52, y - 8, x1 - tw - 36, y + 8), fill=col(T, "y", a))
+            d2.text((x1 - 26, y), c["text"], font=f, fill=col(T, "w", a), anchor="rm")
     if subs:
         draw_subtitle(base, T, W, H, seg.get("words"), gt)
     if not seg.get("cut"):
@@ -699,6 +818,11 @@ def main():
     vdir = make_voice(proj, spec, a.draft)
     tl, total = build_timeline(proj, spec, vdir)
     (proj / "build" / "timeline.json").write_text(json.dumps({"total": total, "scenes": [{k: v for k, v in x.items() if k != "words"} for x in tl]}, indent=1))
+    gaps = []
+    for x in tl:
+        ev = sorted({b["start"] + e for b in x["beats"] for e in element_times(b["visual"], b["end"] - b["start"])} | {c["t"] for c in x["callouts"]} | {x["dur"]})
+        gaps += [(round(b2 - a2, 1), x["id"]) for a2, b2 in zip(ev, ev[1:])]
+    print(f"[motion] callouts: {sum(len(x['callouts']) for x in tl)} · longest still: {max(gaps)}")
     print(f"[timeline] {len(tl)} scenes, {total / 60:.2f} min")
 
     only = set(x for x in a.only.split(",") if x)

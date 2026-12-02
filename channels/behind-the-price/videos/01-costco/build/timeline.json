@@ -6,6 +6,7 @@
    "t0": 0.0,
    "dur": 4.19,
    "voice_at": 0.0,
+   "callouts": [],
    "voice_dur": 4.04,
    "chapter": null,
    "chapter_new": false,
@@ -30,6 +31,7 @@
    "t0": 4.19,
    "dur": 3.819,
    "voice_at": 4.19,
+   "callouts": [],
    "voice_dur": 3.669,
    "chapter": null,
    "chapter_new": false,
@@ -56,6 +58,7 @@
    "t0": 8.009,
    "dur": 4.337,
    "voice_at": 8.009,
+   "callouts": [],
    "voice_dur": 4.087,
    "chapter": null,
    "chapter_new": false,
@@ -79,6 +82,7 @@
    "t0": 12.346,
    "dur": 4.798,
    "voice_at": 12.346,
+   "callouts": [],
    "voice_dur": 4.598,
    "chapter": null,
    "chapter_new": false,
@@ -105,6 +109,7 @@
    "t0": 17.143,
    "dur": 3.704,
    "voice_at": 17.143,
+   "callouts": [],
    "voice_dur": 3.204,
    "chapter": null,
    "chapter_new": false,
@@ -127,6 +132,16 @@
    "t0": 20.848,
    "dur": 13.685,
    "voice_at": 20.948,
+   "callouts": [
+    {
+     "t": 4.56,
+     "text": "NUMBERS"
+    },
+    {
+     "t": 5.76,
+     "text": "MONEY"
+    }
+   ],
    "voice_dur": 13.235,
    "chapter": null,
    "chapter_new": false,
@@ -187,6 +202,12 @@
    "t0": 34.533,
    "dur": 11.528,
    "voice_at": 34.883,
+   "callouts": [
+    {
+     "t": 3.29,
+     "text": "2026"
+    }
+   ],
    "voice_dur": 10.728,
    "chapter": "PART 1 \u00b7 THE 3-CENT BUSINESS",
    "chapter_new": true,
@@ -223,6 +244,16 @@
    "t0": 46.061,
    "dur": 14.846,
    "voice_at": 46.161,
+   "callouts": [
+    {
+     "t": 4.74,
+     "text": "NUMBERS"
+    },
+    {
+     "t": 9.32,
+     "text": "3%"
+    }
+   ],
    "voice_dur": 14.396,
    "chapter": "PART 1 \u00b7 THE 3-CENT BUSINESS",
    "chapter_new": false,
@@ -287,6 +318,12 @@
    "t0": 60.907,
    "dur": 21.487,
    "voice_at": 61.007,
+   "callouts": [
+    {
+     "t": 18.72,
+     "text": "STRAIGHT"
+    }
+   ],
    "voice_dur": 21.037,
    "chapter": "PART 1 \u00b7 THE 3-CENT BUSINESS",
    "chapter_new": false,
@@ -365,6 +402,12 @@
    "t0": 82.394,
    "dur": 13.546,
    "voice_at": 82.494,
+   "callouts": [
+    {
+     "t": 3.42,
+     "text": "PRICES"
+    }
+   ],
    "voice_dur": 13.096,
    "chapter": "PART 1 \u00b7 THE 3-CENT BUSINESS",
    "chapter_new": false,
@@ -441,6 +484,16 @@
    "t0": 95.94,
    "dur": 20.862,
    "voice_at": 96.29,
+   "callouts": [
+    {
+     "t": 7.01,
+     "text": "$65"
+    },
+    {
+     "t": 10.73,
+     "text": "$130"
+    }
+   ],
    "voice_dur": 20.062,
    "chapter": "PART 2 \u00b7 THE MEMBERSHIP MACHINE",
    "chapter_new": true,
@@ -522,6 +575,16 @@
    "t0": 116.802,
    "dur": 15.032,
    "voice_at": 116.902,
+   "callouts": [
+    {
+     "t": 3.62,
+     "text": "2026"
+    },
+    {
+     "t": 8.84,
+     "text": "150.4M"
+    }
+   ],
    "voice_dur": 14.582,
    "chapter": "PART 2 \u00b7 THE MEMBERSHIP MACHINE",
    "chapter_new": false,
@@ -570,6 +633,7 @@
    "t0": 131.835,
    "dur": 5.28,
    "voice_at": 131.935,
+   "callouts": [],
    "voice_dur": 4.83,
    "chapter": "PART 2 \u00b7 THE MEMBERSHIP MACHINE",
    "chapter_new": false,
@@ -593,6 +657,16 @@
    "t0": 137.114,
    "dur": 17.354,
    "voice_at": 137.214,
+   "callouts": [
+    {
+     "t": 2.88,
+     "text": "SEVENTY"
+    },
+    {
+     "t": 7.12,
+     "text": "EXECUTIVE"
+    }
+   ],
    "voice_dur": 16.904,
    "chapter": "PART 2 \u00b7 THE MEMBERSHIP MACHINE",
    "chapter_new": false,
@@ -660,6 +734,12 @@
    "t0": 154.469,
    "dur": 13.546,
    "voice_at": 154.569,
+   "callouts": [
+    {
+     "t": 7.64,
+     "text": "$11.7B"
+    }
+   ],
    "voice_dur": 13.096,
    "chapter": "PART 2 \u00b7 THE MEMBERSHIP MACHINE",
    "chapter_new": false,
@@ -728,6 +808,12 @@
    "t0": 168.015,
    "dur": 20.373,
    "voice_at": 168.115,
+   "callouts": [
+    {
+     "t": 6.88,
+     "text": "OPERATING"
+    }
+   ],
    "voice_dur": 19.923,
    "chapter": "PART 2 \u00b7 THE MEMBERSHIP MACHINE",
    "chapter_new": false,
@@ -804,6 +890,12 @@
    "t0": 188.387,
    "dur": 16.868,
    "voice_at": 188.737,
+   "callouts": [
+    {
+     "t": 11.05,
+     "text": "2026"
+    }
+   ],
    "voice_dur": 16.068,
    "chapter": "PART 3 \u00b7 WHY PEOPLE KEEP PAYING",
    "chapter_new": true,
@@ -855,6 +947,16 @@
    "t0": 205.256,
    "dur": 19.908,
    "voice_at": 205.356,
+   "callouts": [
+    {
+     "t": 5.25,
+     "text": ""
+    },
+    {
+     "t": 15.56,
+     "text": "PRICES"
+    }
+   ],
    "voice_dur": 19.458,
    "chapter": "PART 3 \u00b7 WHY PEOPLE KEEP PAYING",
    "chapter_new": false,
@@ -897,6 +999,12 @@
    "t0": 225.164,
    "dur": 14.15,
    "voice_at": 225.264,
+   "callouts": [
+    {
+     "t": 3.68,
+     "text": "MEMBERSHIP"
+    }
+   ],
    "voice_dur": 13.7,
    "chapter": "PART 3 \u00b7 WHY PEOPLE KEEP PAYING",
    "chapter_new": false,
@@ -956,6 +1064,16 @@
    "t0": 239.314,
    "dur": 26.503,
    "voice_at": 239.414,
+   "callouts": [
+    {
+     "t": 11.28,
+     "text": "PROFIT"
+    },
+    {
+     "t": 24.62,
+     "text": "HOUSEHOLDS"
+    }
+   ],
    "voice_dur": 26.053,
    "chapter": "PART 3 \u00b7 WHY PEOPLE KEEP PAYING",
    "chapter_new": false,
@@ -1056,6 +1174,7 @@
    "t0": 265.816,
    "dur": 13.339,
    "voice_at": 266.166,
+   "callouts": [],
    "voice_dur": 12.539,
    "chapter": "PART 4 \u00b7 FEWER CHOICES, BIGGER PACKS",
    "chapter_new": true,
@@ -1110,6 +1229,12 @@
    "t0": 279.155,
    "dur": 17.075,
    "voice_at": 279.255,
+   "callouts": [
+    {
+     "t": 12.74,
+     "text": "DOWNSIDE"
+    }
+   ],
    "voice_dur": 16.625,
    "chapter": "PART 4 \u00b7 FEWER CHOICES, BIGGER PACKS",
    "chapter_new": false,
@@ -1160,6 +1285,20 @@
    "t0": 296.231,
    "dur": 22.091,
    "voice_at": 296.331,
+   "callouts": [
+    {
+     "t": 3.5,
+     "text": "GIANT"
+    },
+    {
+     "t": 10.62,
+     "text": "WAREHOUSES"
+    },
+    {
+     "t": 16.08,
+     "text": "RESTOCKING"
+    }
+   ],
    "voice_dur": 21.641,
    "chapter": "PART 4 \u00b7 FEWER CHOICES, BIGGER PACKS",
    "chapter_new": false,
@@ -1210,6 +1349,12 @@
    "t0": 318.322,
    "dur": 16.357,
    "voice_at": 318.672,
+   "callouts": [
+    {
+     "t": 9.71,
+     "text": "2024"
+    }
+   ],
    "voice_dur": 15.557,
    "chapter": "PART 5 \u00b7 THE $1.50 HOT DOG",
    "chapter_new": true,
@@ -1260,6 +1405,16 @@
    "t0": 334.679,
    "dur": 14.196,
    "voice_at": 334.779,
+   "callouts": [
+    {
+     "t": 2.38,
+     "text": "INFLATION"
+    },
+    {
+     "t": 7.04,
+     "text": "1985"
+    }
+   ],
    "voice_dur": 13.746,
    "chapter": "PART 5 \u00b7 THE $1.50 HOT DOG",
    "chapter_new": false,
@@ -1308,6 +1463,16 @@
    "t0": 348.875,
    "dur": 20.93,
    "voice_at": 348.975,
+   "callouts": [
+    {
+     "t": 12.74,
+     "text": "ADVERTISING"
+    },
+    {
+     "t": 14.06,
+     "text": "MEMBERSHIP"
+    }
+   ],
    "voice_dur": 20.48,
    "chapter": "PART 5 \u00b7 THE $1.50 HOT DOG",
    "chapter_new": false,
@@ -1390,6 +1555,16 @@
    "t0": 369.805,
    "dur": 19.887,
    "voice_at": 370.155,
+   "callouts": [
+    {
+     "t": 8.45,
+     "text": "$1,250"
+    },
+    {
+     "t": 14.75,
+     "text": "EXECUTIVE"
+    }
+   ],
    "voice_dur": 19.087,
    "chapter": "PART 6 \u00b7 THE UPSELL INSIDE THE UPSELL",
    "chapter_new": true,
@@ -1475,6 +1650,12 @@
    "t0": 389.692,
    "dur": 9.877,
    "voice_at": 389.792,
+   "callouts": [
+    {
+     "t": 7.96,
+     "text": "SPENDING"
+    }
+   ],
    "voice_dur": 9.427,
    "chapter": "PART 6 \u00b7 THE UPSELL INSIDE THE UPSELL",
    "chapter_new": false,
@@ -1507,6 +1688,16 @@
    "t0": 399.57,
    "dur": 22.255,
    "voice_at": 399.92,
+   "callouts": [
+    {
+     "t": 9.45,
+     "text": "2%"
+    },
+    {
+     "t": 16.9,
+     "text": ""
+    }
+   ],
    "voice_dur": 21.455,
    "chapter": "PART 7 \u00b7 IS IT WORTH IT FOR YOU?",
    "chapter_new": true,
@@ -1557,6 +1748,12 @@
    "t0": 421.825,
    "dur": 12.292,
    "voice_at": 421.925,
+   "callouts": [
+    {
+     "t": 9.1,
+     "text": "ARITHMETIC"
+    }
+   ],
    "voice_dur": 11.842,
    "chapter": "PART 7 \u00b7 IS IT WORTH IT FOR YOU?",
    "chapter_new": false,
@@ -1597,6 +1794,20 @@
    "t0": 434.117,
    "dur": 29.314,
    "voice_at": 434.467,
+   "callouts": [
+    {
+     "t": 2.61,
+     "text": "MACHINE"
+    },
+    {
+     "t": 10.43,
+     "text": "PRICES"
+    },
+    {
+     "t": 11.41,
+     "text": "SHRINK"
+    }
+   ],
    "voice_dur": 28.514,
    "chapter": "PART 8 \u00b7 WHAT COULD BREAK THE LOOP",
    "chapter_new": true,
@@ -1678,6 +1889,7 @@
    "t0": 463.431,
    "dur": 13.685,
    "voice_at": 463.531,
+   "callouts": [],
    "voice_dur": 13.235,
    "chapter": "PART 8 \u00b7 WHAT COULD BREAK THE LOOP",
    "chapter_new": false,
@@ -1736,6 +1948,12 @@
    "t0": 477.116,
    "dur": 20.048,
    "voice_at": 477.216,
+   "callouts": [
+    {
+     "t": 15.1,
+     "text": "BEHIND"
+    }
+   ],
    "voice_dur": 19.598,
    "chapter": "PART 8 \u00b7 WHAT COULD BREAK THE LOOP",
    "chapter_new": false,

@@ -1373,5 +1373,10 @@
   "h5": 0.5
  },
  "subtitles": true,
- "ambient": true
+ "ambient": true,
+ "callout_skip": [
+  "costco",
+  "costco's"
+ ],
+ "max_still": 4.0
 }
