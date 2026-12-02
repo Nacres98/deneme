@@ -6,7 +6,7 @@
 - C: The $65 Card Behind Costco's $9 Billion Profit
 
 ## Thumbnails
-`build/thumbnail_A.jpg` (with title A), `build/thumbnail_B.jpg` (with title B)
+**Main: `build/thumbnail_B.jpg`** (yellow accent, chosen 2026-12-02). Test & Compare: B vs C vs A.
 
 ## Description
 ```
