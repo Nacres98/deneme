@@ -92,6 +92,23 @@ def fit(s, max_w, start, weight="ExtraBold"):
     return size
 
 
+def _glues(prev, tok):
+    """Whisper splits "84 .1", "1 ,250", "40 %", "U .S." into two tokens; True if tok belongs to prev."""
+    return bool((re.match(r"^[.,]\d", tok) and prev[-1:].isdigit()) or (tok.startswith("%") and prev[-1:].isdigit())
+                or (re.match(r"^\.[A-Za-z]", tok) and re.fullmatch(r"[A-Z]\.?", prev)))
+
+
+def glue_text(tokens):
+    """-> [(display_token, [source indices])] with whisper splits merged."""
+    out = []
+    for i, tok in enumerate(tokens):
+        if out and _glues(out[-1][0], tok):
+            out[-1] = (out[-1][0] + tok, out[-1][1] + [i])
+        else:
+            out.append((tok, [i]))
+    return out
+
+
 def ET(v, i, default):
     """Start time of element i: word-anchored time if resolved (v['_t']), else the default."""
     ts = v.get("_t")
@@ -447,8 +464,9 @@ def make_voice(proj, spec, draft):
         vc = spec["voice_draft"]; vdir = proj / "audio" / "kokoro"
         sig = lambda s: s["text"] + f"|{vc['voice']}|{vc['speed']}"
     else:
-        chan = proj.parents[1] / "channel.json"  # channels/<slug>/channel.json wins over the GTA default
-        vc = json.loads((chan if chan.exists() else ROOT / "config" / "channel.json").read_text())["voice_final"]
+        # nearest channels/<slug>/channel.json above the project wins over the GTA default
+        chan = next((p / "channel.json" for p in proj.parents if (p / "channel.json").exists()), ROOT / "config" / "channel.json")
+        vc = json.loads(chan.read_text())["voice_final"]
         vdir = proj / "audio" / "elevenlabs"
         sig = lambda s: s["text"] + f"|el|{vc['voice_id']}|{vc['model']}|{vc['settings'].get('speed', 1.0)}"
     vdir.mkdir(parents=True, exist_ok=True)
@@ -681,6 +699,7 @@ def captions_srt(proj, spec, vdir, tl):
     txt = "\n".join(out)
     txt = re.sub(r"(\d) ([.,]\d)", r"\1\2", txt)  # whisper splits "84 .1", "4 ,000"
     txt = re.sub(r"(\d) %", r"\1%", txt)
+    txt = re.sub(r"\b([A-Z]\.?) (\.[A-Za-z])", r"\1\2", txt)  # "U .S."
     (proj / "build" / "captions.srt").write_text(txt)
 
 
@@ -767,18 +786,14 @@ def draw_subtitle(img, T, W, H, words, gt):
     c0 = max(st for st in starts if st <= cur)
     nxt = [st for st in starts if st > c0]
     chunk = words[c0:(nxt[0] if nxt else len(words))]
-    toks = [w["w"] for w in chunk]
-    txt = re.sub(r"(\d) ([.,]\d)", r"\1\2", " ".join(toks)); txt = re.sub(r"(\d) %", r"\1%", txt)
+    toks = glue_text([w["w"] for w in chunk])
+    txt = " ".join(t for t, _ in toks)
     f = F(40, "ExtraBold")
     d = ImageDraw.Draw(img)
     tw = f.getlength(txt); x = W / 2 - tw / 2; y = H - 118
     d.rounded_rectangle((x - 26, y - 34, x + tw + 26, y + 34), 18, fill=(6, 10, 22, 190))
-    for j, w in enumerate(chunk):
-        tok = re.sub(r"^([.,%])", r"\1", w["w"])
-        glue = j > 0 and re.match(r"^[.,%]\d*", w["w"]) and toks[j - 1][-1:].isdigit()
-        if glue:
-            x -= f.getlength(" ")
-        on = c0 + j == cur
+    for tok, js in toks:
+        on = c0 + js[0] <= cur <= c0 + js[-1]
         d.text((x, y), tok, font=f, fill=(T["g"] if on else T["w"]) + (255,), anchor="lm")
         x += f.getlength(tok + " ")
 

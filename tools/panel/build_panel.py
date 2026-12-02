@@ -89,7 +89,7 @@ def duration(p):
         return None
 
 
-def video_entry(vdir, V):
+def video_entry(vdir, V, kind="long", uid=""):
     up = vdir / "youtube_upload.md"
     if not up.exists():
         return None
@@ -102,19 +102,19 @@ def video_entry(vdir, V):
     settings = [re.sub(r"[*`]", "", s) for s in settings]
     thumb_sec = find(secs, "Thumbnail")
     mm = re.search(r"thumbnail_([A-Z])\.jpg", thumb_sec)
-    main_t = mm.group(1) if mm else "A"
+    main_t = mm.group(1) if mm else ("A" if kind == "long" else "kapak")
     b = vdir / "build"
     thumbs = []
-    for p in sorted(b.glob("thumbnail_*.jpg")):
-        letter = p.stem.split("_")[-1]
+    for p in sorted(b.glob("thumbnail_*.jpg")) + ([b / "cover.jpg"] if (b / "cover.jpg").exists() else []):
+        letter = "kapak" if p.stem == "cover" else p.stem.split("_")[-1]
         thumbs.append({"label": letter, "main": letter == main_t, "file": V.add(p.read_bytes(), p.name)})
     thumbs.sort(key=lambda t: not t["main"])
     srt = (b / "captions.srt").read_text() if (b / "captions.srt").exists() else ""
     files = []
-    vid = b / "video.mp4"
+    vid = b / ("video.mp4" if kind == "long" else "short.mp4")
     dur = duration(vid) if vid.exists() else None
     if vid.exists():
-        files.append({"kind": "video", "label": "Final video (1080p, MP4)", "file": V.add(vid.read_bytes(), f"{vdir.name}.mp4")})
+        files.append({"kind": "video", "label": "Final video (1080p, MP4)" if kind == "long" else "Final Short (1080×1920, MP4)", "file": V.add(vid.read_bytes(), f"{vdir.name}.mp4")})
     # upload pack: everything YouTube Studio asks for, in one zip
     buf = io.BytesIO()
     with zipfile.ZipFile(buf, "w", zipfile.ZIP_DEFLATED) as z:
@@ -133,7 +133,7 @@ def video_entry(vdir, V):
                       "file": V.add(zipped("captions.srt", srt), f"{vdir.name}_captions.zip")})
     meta = json.loads((vdir / "panel.json").read_text()) if (vdir / "panel.json").exists() else {}
     status = meta.get("status") or ("ready" if vid.exists() else "in_progress")
-    return {"id": vdir.name, "titles": titles, "description": desc, "chapters": chapters, "tags": tags,
+    return {"id": vdir.name, "uid": uid, "kind": kind, "titles": titles, "description": desc, "chapters": chapters, "tags": tags,
             "settings": settings, "thumbs": thumbs, "files": files, "srt": srt, "duration": dur,
             "status": status, "uploaded_url": meta.get("url", ""),
             "built": datetime.fromtimestamp(vid.stat().st_mtime).strftime("%Y-%m-%d %H:%M") if vid.exists() else ""}
@@ -163,7 +163,10 @@ def channel_entry(cdir, V):
             brand.append({"label": label, "file": V.add((br / fn).read_bytes(), f"{cdir.name}_{fn}")})
     gone = set(json.loads(DELETED.read_text())) if DELETED.exists() else set()
     vdirs = [d for d in sorted((cdir / "videos").glob("*")) if d.is_dir()] if (cdir / "videos").exists() else []
-    videos = [v for v in (video_entry(d, V) for d in vdirs if f"{cdir.name}/{d.name}" not in gone) if v]
+    videos = [v for v in (video_entry(d, V, "long", f"{cdir.name}/{d.name}") for d in vdirs if f"{cdir.name}/{d.name}" not in gone) if v]
+    sdirs = [d for d in sorted((cdir / "shorts").glob("*")) if d.is_dir()] if (cdir / "shorts").exists() else []
+    videos += [v for v in (video_entry(d, V, "short", f"{cdir.name}/shorts/{d.name}") for d in sdirs
+                           if f"{cdir.name}/shorts/{d.name}" not in gone) if v]
     done = {d.name.split("-")[0].zfill(2) for d in vdirs}
     upcoming = []
     for p in sorted((cdir / "ideas").glob("*.md")) if (cdir / "ideas").exists() else []:
@@ -174,6 +177,8 @@ def channel_entry(cdir, V):
         upcoming.append({"title": re.sub(r"^#\s*(Video\s*\d+:\s*)?", "", head).strip(), "note": "fikir aşamasında"})
     if (cdir / "upcoming.json").exists():  # planned items without an idea file yet (Shorts, next topics)
         upcoming += json.loads((cdir / "upcoming.json").read_text())
+    for u in upcoming:
+        u.setdefault("kind", "short" if u["title"].lower().startswith("short") else "long")
     return {"slug": cdir.name, "name": name, "theme": theme, "colors": COLORS[theme],
             "handle": hm.group(1) if hm else "", "handle_note": re.sub(r"[`*]|\(bkz\. sohbet\):?", "", status.group(1)).strip(" :") if status else "",
             "about": code_block(find(secs, "Açıklama")), "brand": brand, "videos": videos,

@@ -23,3 +23,6 @@ channels/*/videos/*/audio/*/job.json
 channels/*/voice_previews/*.mp3
 panel_dist/
 .panel_password
+channels/*/shorts/*/build/stills/
+channels/*/shorts/*/audio/*/_kokoro.py
+channels/*/shorts/*/audio/*/job.json

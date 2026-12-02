@@ -1,0 +1,184 @@
+{
+ "theme": "economy",
+ "brand": "BEHIND THE PRICE",
+ "format": "short",
+ "fps": 30,
+ "voice_draft": {
+  "engine": "kokoro",
+  "voice": "am_fenrir",
+  "speed": 0.95
+ },
+ "music": {
+  "on": true,
+  "db": -26
+ },
+ "pad": 0.3,
+ "subtitles": true,
+ "ambient": true,
+ "callout_skip": [
+  "costco",
+  "costco's"
+ ],
+ "max_still": 3.5,
+ "mascot": {
+  "on": true,
+  "height": 300
+ },
+ "title": "Costco Keeps 3 Cents of Every Dollar",
+ "headline": [
+  [
+   "COSTCO KEEPS",
+   "w"
+  ],
+  [
+   "3¢ OF EVERY $1",
+   "g"
+  ]
+ ],
+ "pad_overrides": {
+  "a1": 0.15,
+  "a2": 0.2
+ },
+ "scenes": [
+  {
+   "id": "a1",
+   "text": "Last year, Costco sold two hundred ninety-seven billion dollars of stuff.",
+   "visual": {
+    "type": "bignum",
+    "value": 297.2,
+    "fmt": "${:.1f}B",
+    "label": "SOLD IN ONE YEAR",
+    "count": 0.9,
+    "zoom": 1.06
+   },
+   "source": "Costco FY2026 results"
+  },
+  {
+   "id": "a2",
+   "text": "But out of every dollar you spent there, it kept about three cents.",
+   "visual": {
+    "type": "dollar",
+    "keep": 0.031,
+    "label": "WHAT COSTCO KEEPS FROM EVERY $1",
+    "keep_label": "≈ 3¢",
+    "fast": true
+   },
+   "source": "Costco FY2026: net income $9.2B / net sales $297.2B (our math)"
+  },
+  {
+   "id": "a3",
+   "text": "Net income was about nine point two billion. Big money, but tiny next to sales.",
+   "visual": {
+    "type": "bars",
+    "items": [
+     [
+      "NET SALES",
+      297.2,
+      "w"
+     ],
+     [
+      "NET INCOME",
+      9.226,
+      "g"
+     ]
+    ],
+    "fmt": "${:.1f}B",
+    "title": "FISCAL 2026",
+    "at": [
+     null,
+     "Net"
+    ]
+   },
+   "source": "Costco Q4 & FY2026 results"
+  },
+  {
+   "id": "a4",
+   "text": "So where does Costco's profit really come from?",
+   "visual": {
+    "type": "statement",
+    "lines": [
+     "SO WHERE DOES",
+     "THE PROFIT COME FROM?"
+    ],
+    "accent": 1,
+    "at": [
+     null,
+     "profit"
+    ]
+   }
+  },
+  {
+   "id": "a5",
+   "text": "From this. The membership card. Members paid five point nine billion dollars in fees last year.",
+   "visual": {
+    "type": "cardreveal",
+    "big": "$65",
+    "label": "MEMBERSHIP",
+    "caption": "THE REAL PRODUCT"
+   },
+   "source": "Costco FY2026 results",
+   "beats": [
+    {
+     "at": "Members",
+     "visual": {
+      "type": "bignum",
+      "value": 5.907,
+      "fmt": "${:.1f}B",
+      "label": "MEMBERSHIP FEES · ONE YEAR",
+      "color": "g",
+      "count": 1.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "a6",
+   "text": "By our math, that's about half of Costco's operating income. The groceries just get you through the door.",
+   "visual": {
+    "type": "bignum",
+    "value": 51,
+    "fmt": "{:.0f}%",
+    "label": "OF OPERATING INCOME",
+    "sub": "FEES $5.9B ÷ OPERATING INCOME $11.7B (OUR MATH)",
+    "color": "g",
+    "count": 1.0
+   },
+   "source": "Costco FY2026 results; our math",
+   "beats": [
+    {
+     "at": "groceries",
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "THE GROCERIES",
+       "GET YOU IN"
+      ],
+      "accent": 1,
+      "at": [
+       null,
+       "door"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "a7",
+   "text": "The card is the product. The full breakdown is on our channel.",
+   "visual": {
+    "type": "title",
+    "lines": [
+     "THE CARD IS",
+     "THE PRODUCT."
+    ],
+    "accent": 1,
+    "sub": "FULL BREAKDOWN ON THE CHANNEL",
+    "at": [
+     null,
+     "product"
+    ],
+    "sub_at": "full"
+   }
+  }
+ ]
+}

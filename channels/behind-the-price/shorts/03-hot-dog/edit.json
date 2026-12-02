@@ -1,0 +1,197 @@
+{
+ "theme": "economy",
+ "brand": "BEHIND THE PRICE",
+ "format": "short",
+ "fps": 30,
+ "voice_draft": {
+  "engine": "kokoro",
+  "voice": "am_fenrir",
+  "speed": 0.95
+ },
+ "music": {
+  "on": true,
+  "db": -26
+ },
+ "pad": 0.3,
+ "subtitles": true,
+ "ambient": true,
+ "callout_skip": [
+  "costco",
+  "costco's"
+ ],
+ "max_still": 3.5,
+ "mascot": {
+  "on": true,
+  "height": 300
+ },
+ "title": "The $1.50 Hot Dog That Never Changed",
+ "headline": [
+  [
+   "THE $1.50 HOT DOG",
+   "g"
+  ],
+  [
+   "THAT NEVER CHANGED",
+   "w"
+  ]
+ ],
+ "pad_overrides": {
+  "c1": 0.2
+ },
+ "scenes": [
+  {
+   "id": "c1",
+   "text": "Costco's hot dog and soda combo has been reported at a dollar fifty since the nineteen eighties.",
+   "visual": {
+    "type": "bignum",
+    "value": 1.5,
+    "fmt": "${:.2f}",
+    "label": "HOT DOG + SODA",
+    "sub": "REPORTED PRICE SINCE THE 1980s",
+    "sub_at": "since",
+    "count": 0.9,
+    "zoom": 1.06
+   },
+   "source": "Widely reported"
+  },
+  {
+   "id": "c2",
+   "text": "Run that through inflation. A dollar fifty in nineteen eighty-five had the buying power of about four dollars thirty-seven in twenty twenty-four.",
+   "visual": {
+    "type": "bars",
+    "items": [
+     [
+      "1985 PRICE",
+      1.5,
+      "w"
+     ],
+     [
+      "2024 PRICE",
+      1.5,
+      "g"
+     ],
+     [
+      "1985 + INFLATION",
+      4.37,
+      "r"
+     ]
+    ],
+    "fmt": "${:.2f}",
+    "title": "THE COMBO VS. INFLATION",
+    "at": [
+     null,
+     "1985",
+     "buying"
+    ]
+   },
+   "source": "BLS CPI-U 1985 (107.6) and 2024 (313.7); our math"
+  },
+  {
+   "id": "c3",
+   "text": "In twenty twenty-four, Costco's chief financial officer said on an earnings call that the price would stay.",
+   "visual": {
+    "type": "statement",
+    "lines": [
+     "CFO, 2024 EARNINGS CALL:",
+     "THE PRICE STAYS"
+    ],
+    "accent": 1,
+    "at": [
+     null,
+     "price"
+    ]
+   },
+   "source": "CFO comment, May 30 2024 earnings call (reported)"
+  },
+  {
+   "id": "c4",
+   "text": "Does Costco make money on it? We don't know. The company doesn't break it out.",
+   "visual": {
+    "type": "statement",
+    "lines": [
+     "DOES COSTCO",
+     "MAKE MONEY ON IT?"
+    ],
+    "accent": 1
+   },
+   "beats": [
+    {
+     "at": "know",
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "WE DON'T KNOW."
+      ],
+      "accent": 0
+     }
+    },
+    {
+     "at": "break",
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "NOT REPORTED",
+       "SEPARATELY"
+      ],
+      "accent": -1
+     }
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "text": "But a price that never moves is a story people repeat. That's advertising money can't buy.",
+   "visual": {
+    "type": "statement",
+    "lines": [
+     "A PRICE THAT NEVER MOVES",
+     "IS A STORY",
+     "PEOPLE REPEAT"
+    ],
+    "accent": 2,
+    "at": [
+     null,
+     "story",
+     "repeat"
+    ]
+   },
+   "beats": [
+    {
+     "at": "advertising",
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "FREE",
+       "ADVERTISING"
+      ],
+      "accent": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "text": "And it sells the real product: the membership. Full breakdown on our channel.",
+   "visual": {
+    "type": "cardreveal",
+    "big": "$65",
+    "label": "MEMBERSHIP",
+    "caption": "THE REAL PRODUCT"
+   },
+   "beats": [
+    {
+     "at": "Full",
+     "visual": {
+      "type": "title",
+      "lines": [
+       "THE HOT DOG",
+       "SELLS THE CARD."
+      ],
+      "accent": 1,
+      "sub": "FULL BREAKDOWN ON THE CHANNEL"
+     }
+    }
+   ]
+  }
+ ]
+}
