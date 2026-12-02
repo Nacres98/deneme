@@ -8,6 +8,9 @@
 | 3 | The Price Desk | `@ThePriceDesk` | Haber masası havası |
 | 4 | Cost Explained | `@CostExplained` | Aranabilir ama jenerik |
 
+> **Durum (2026-12-02):** `@BehindThePrice`, `...HQ`, `...TV`, `..._Price` dolu; `@BehindThePric` boş. Karar bekliyor (bkz. sohbet):
+> önce mevcut `@BehindThePrice` kanalının ne olduğuna bakılacak; benzer nişteyse isim değişecek.
+
 Handle doluysa sırayla `@BehindThePriceHQ`, `@BehindThePriceTV`, `@BehindThe_Price` dene. İsim değişirse görseller tek komutla yeniden üretilir.
 
 ## 2. Görseller (`branding/`)
