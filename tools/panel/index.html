@@ -85,6 +85,8 @@ pre{white-space:pre-wrap;word-break:break-word;background:light-dark(#f1f4f8,#0a
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
 .checks{margin:0;padding-left:20px}
 .checks li{margin:4px 0}
+.del{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:12px}.btn.danger{background:transparent;color:#e5484d;border:1.5px solid #e5484d}.btn.danger.solid{background:#e5484d;color:#fff}.done{display:inline-block;padding:3px 10px;border-radius:999px;font-size:13px;font-weight:600;border:1.5px solid var(--sup);color:inherit}
+.up{margin-top:28px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 24px}.up ol{margin:8px 0 0;padding-left:22px}.up li{padding:6px 0;border-bottom:1px solid var(--line)}.up li:last-child{border:0}
 .empty{margin-top:28px;padding:40px 24px;border:2px dashed var(--line);border-radius:18px;text-align:center;color:var(--dim)}
 #toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;max-width:90vw}
 #toast.on{opacity:1}
@@ -119,7 +121,7 @@ const hex=h=>new Uint8Array(h.match(/../g).map(x=>parseInt(x,16)));
 const mb=n=>n>=1e6?(n/1e6).toFixed(1)+' MB':Math.max(1,Math.round(n/1e3))+' KB';
 const mmss=s=>s?Math.floor(s/60)+':'+String(Math.round(s%60)).padStart(2,'0'):'–';
 const MIME={jpg:'image/jpeg',mp4:'video/mp4',zip:'application/zip'};
-let KEY=null, M=null, CH=0; const urls={}; let dlp=null;
+let KEY=null, M=null, CH=0, DB=null, ST={deleted:[],downloaded:{}}, ASK=null; const urls={}; let dlp=null;
 const toast=t=>{const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),2600)};
 
 async function derive(pw){
@@ -158,10 +160,34 @@ $('#lockform').addEventListener('submit',async e=>{
 });
 $('#lockbtn').addEventListener('click',()=>{try{localStorage.removeItem('panelkey:'+SALT)}catch(_){}location.hash='';location.reload()});
 
-function start(){
+const uid=(c,v)=>c.slug+'/'+v.id;
+const isDel=(c,v)=>ST.deleted.includes(uid(c,v));
+const LS='panelstate:'+SALT;
+async function loadState(){
+  try{const l=JSON.parse(localStorage.getItem(LS)||'null');if(l)ST=l}catch(_){}
+  try{
+    const use=(window.claude&&window.claude.use)?window.claude.use('db'):Promise.resolve(null);
+    DB=await Promise.race([use,new Promise(r=>setTimeout(()=>r(null),10000))]);
+    if(!DB)return;
+    const snap=await Promise.race([DB.doc('panel/state').get(),new Promise((_,j)=>setTimeout(()=>j(new Error('t')),10000))]);
+    if(snap.exists){const d=snap.data()||{};
+      ST={deleted:Array.isArray(d.deleted)?d.deleted.filter(x=>typeof x==='string'):[],downloaded:(d.downloaded&&typeof d.downloaded==='object')?{...d.downloaded}:{}};}
+  }catch(_){}
+}
+let saving=Promise.resolve();
+function saveState(){
+  try{localStorage.setItem(LS,JSON.stringify(ST))}catch(_){}
+  if(!DB)return Promise.resolve(false);
+  const body=JSON.parse(JSON.stringify(ST));
+  saving=saving.then(()=>DB.doc('panel/state').set(body)).then(()=>true,()=>false);return saving;
+}
+const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const vis=c=>c.videos.filter(v=>!isDel(c,v));
+async function start(){
+  await loadState();
   $('#lock').classList.add('hide');$('#app').classList.remove('hide');$('#pw').value='';$('#err').textContent='';
   $('#gen').textContent='· güncellendi '+M.generated;
-  $('#tabs').innerHTML=M.channels.map((c,i)=>`<button class="tab" role="tab" data-i="${i}" id="tab-${esc(c.slug)}"><img alt="" data-av="${i}"><div><b>${esc(c.name)}</b><span>${c.videos.length} video · ${esc(c.handle||'handle bekliyor')}</span></div></button>`).join('');
+  $('#tabs').innerHTML=M.channels.map((c,i)=>`<button class="tab" role="tab" data-i="${i}" id="tab-${esc(c.slug)}"><img alt="" data-av="${i}"><div><b>${esc(c.name)}</b><span>${vis(c).length} video · ${esc(c.handle||'handle bekliyor')}</span></div></button>`).join('');
   M.channels.forEach((c,i)=>{if(c.brand[0])urlOf(c.brand[0].file).then(u=>{const im=document.querySelector(`[data-av="${i}"]`);if(im)im.src=u})});
   route();
 }
@@ -184,12 +210,14 @@ function render(c){
     </div></div>
     ${c.about?`<details><summary>Kanal açıklaması (Özelleştirme → Temel bilgiler)</summary><pre>${esc(c.about)}</pre><button class="btn sm" data-copy="about">Kopyala</button></details>`:''}
   </article>
-  ${c.videos.length?c.videos.map((v,k)=>slate(v,k)).join(''):`<div class="empty"><h3>Henüz video yok</h3><p>Bu kanalın ilk videosu hazırlandığında burada görünecek.</p></div>`}`;
+  ${vis(c).length?c.videos.map((v,k)=>isDel(c,v)?'':slate(c,v,k)).join(''):`<div class="empty"><h3>Bekleyen video yok</h3><p>${c.videos.length?'Hazır videoların hepsini indirip sildin. Yeni video hazırlandığında burada görünecek.':'Bu kanalın ilk videosu hazırlandığında burada görünecek.'}</p></div>`}
+  <section class="up"><h3>Sırada</h3>${(c.upcoming||[]).length?`<ol>${c.upcoming.map(u=>`<li><b>${esc(u.title)}</b> <span class="muted">${esc(u.note||'')}</span></li>`).join('')}</ol>`:`<p class="muted">Şu an planlanmış başka video yok.</p>`}
+  ${(()=>{const n=c.videos.filter(v=>isDel(c,v)).length;return n?`<p class="muted">${n} video panelden silindi.</p>`:''})()}</section>`;
   if(banner)urlOf(banner.file).then(u=>{const e=$('#bn');if(e)e.style.backgroundImage=`url("${u}")`});
   if(c.brand[0])urlOf(c.brand[0].file).then(u=>{const e=$('#av');if(e)e.src=u});
   document.querySelectorAll('[data-thumb]').forEach(im=>{const [k,t]=im.dataset.thumb.split('-');urlOf(c.videos[k].thumbs[t].file).then(u=>im.src=u)});
 }
-function slate(v,k){
+function slate(c,v,k){const dd=ST.downloaded[uid(c,v)];
   const main=v.thumbs[0];const ready=v.status==='ready'||v.status==='uploaded';
   const st={ready:'Yüklemeye hazır',uploaded:'Yüklendi',in_progress:'Hazırlanıyor'}[v.status]||v.status;
   return `<article class="slate" id="v-${esc(v.id)}"><div class="clap"></div>
@@ -201,6 +229,7 @@ function slate(v,k){
       <h3>${esc(v.titles[0]||v.id)}</h3>
       <div class="facts"><div><span class="muted">Süre</span><b>${mmss(v.duration)}</b></div><div><span class="muted">Bölüm</span><b>${v.chapters.length}</b></div><div><span class="muted">Render</span><b style="font-size:15px">${esc(v.built||'–')}</b></div></div>
       <div class="dl">${v.files.map((f,j)=>`<button class="dlb ${j===0?'primary':''}" data-file="${k}-${j}"><span>${esc(f.label)}</span><small>${mb(f.file.size)}</small></button><div class="bar hide" id="bar-${k}-${j}"><i></i></div>`).join('')}</div>
+      <div class="del">${dd?`<span class="done">İndirildi · ${esc(dd)}</span>`:''}<button class="btn danger sm" data-del="${k}">Panelden sil</button><span id="ask-${k}"></span></div>
       ${v.uploaded_url?`<p><a href="${esc(v.uploaded_url)}">YouTube'da aç</a></p>`:''}
     </div>
   </div>
@@ -220,13 +249,14 @@ function slate(v,k){
   </div></article>`;
 }
 
-async function save(f,barId){
+async function save(f,barId,mark){
   if(dlp===null)dlp=await Promise.race([(window.claude&&window.claude.use)?window.claude.use('downloads'):Promise.resolve(null),new Promise(r=>setTimeout(()=>r(null),11000))]).catch(()=>null);
   const bar=barId&&$('#'+barId);if(bar)bar.classList.remove('hide');
   try{
     const blob=await getBlob(f,p=>{if(bar)bar.firstChild.style.width=(p*100).toFixed(1)+'%'});
     if(!dlp){toast('İndirme bu görünümde kapalı. Sayfayı claude.ai üzerinden tarayıcıda aç.');return}
     await dlp.save({filename:f.name,data:blob});toast(f.name+' kaydedildi');
+    if(mark&&!ST.downloaded[mark]){ST.downloaded[mark]=today();saveState();route()}
   }catch(e){toast(e&&e.code==='declined'?'İndirme iptal edildi':'İndirilemedi: '+(e&&(e.message||e.code)||'hata'))}
   finally{if(bar)setTimeout(()=>bar.classList.add('hide'),800)}
 }
@@ -234,13 +264,19 @@ document.addEventListener('click',async e=>{
   const b=e.target.closest('button');if(!b||!M)return;const c=M.channels[CH];
   if(b.classList.contains('tab')){location.hash=M.channels[+b.dataset.i].slug;return}
   if(b.dataset.brand){save(c.brand[+b.dataset.brand].file);return}
-  if(b.dataset.file){const [k,j]=b.dataset.file.split('-');save(c.videos[k].files[j].file,'bar-'+k+'-'+j);return}
+  if(b.dataset.file){const [k,j]=b.dataset.file.split('-');const v=c.videos[k];save(v.files[j].file,'bar-'+k+'-'+j,v.files[j].kind==='video'?uid(c,v):null);return}
   if(b.dataset.tdl){const [k,j]=b.dataset.tdl.split('-');save(c.videos[k].thumbs[j].file);return}
   if(b.dataset.play){const k=+b.dataset.play,v=c.videos[k],f=(v.files.find(x=>x.kind==='video')||{}).file;if(!f){toast('Video henüz yok');return}
     const pp=$('#pp-'+k);b.disabled=true;
     try{await getBlob(f,p=>pp.textContent='Yükleniyor %'+Math.round(p*100));pp.textContent='';
       $('#hero-'+k).innerHTML=`<video controls autoplay playsinline src="${urls[f.parts.join()].url}"></video>`}catch(e){pp.textContent='Video açılamadı: '+(e&&e.message||e)}
     b.disabled=false;return}
+  if(b.dataset.del){const k=b.dataset.del,v=c.videos[k];
+    $('#ask-'+k).innerHTML=`<span class="muted">${ST.downloaded[uid(c,v)]?'':'Bu videoyu henüz indirmedin. '}Silinen video bir daha gösterilmez.</span> <button class="btn danger solid sm" data-delok="${k}">Evet, sil</button> <button class="btn ghost sm" data-delno="${k}">Vazgeç</button>`;return}
+  if(b.dataset.delno){$('#ask-'+b.dataset.delno).innerHTML='';return}
+  if(b.dataset.delok){const v=c.videos[b.dataset.delok];const id=uid(c,v);if(!ST.deleted.includes(id))ST.deleted.push(id);
+    const ok=await saveState();route();toast(ok?'Video panelden silindi':'Silindi (bu cihazda). Diğer cihazlara yayılması için sayfayı claude.ai\'de aç.');
+    document.querySelectorAll('.tab').forEach(t=>{const cc=M.channels[+t.dataset.i];t.querySelector('span').textContent=vis(cc).length+' video · '+(cc.handle||'handle bekliyor')});return}
   if(b.dataset.copy){const key=b.dataset.copy;let t='';
     if(key==='about')t=c.about;else{const p=key.split('-'),v=c.videos[p[1]];
       t={t:()=>v.titles[p[2]],ch:()=>v.chapters.map(x=>x.t+' '+x.label).join('\n'),tag:()=>v.tags,srt:()=>v.srt,d:()=>v.description}[p[0]]()}

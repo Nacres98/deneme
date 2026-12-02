@@ -10,3 +10,4 @@
 - Facts: every claim gets a source; label confirmed / reported / rumour. Never present speculation as confirmed,
   never pass GTA V footage off as GTA VI, never generate fake gameplay. Other creators' videos are style references only.
 - The user writes in Turkish; reply in Turkish. Video narration and on-screen text are English (US audience).
+- Upload panel for both channels (encrypted, claude.ai artifact): after every finished video/Short, refresh it as described in `channels/README.md` ("Yükleme paneli").

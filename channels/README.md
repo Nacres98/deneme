@@ -10,7 +10,14 @@ Strateji ve politika kuralları: `knowledge/channel_strategy.md`.
 Görseller: `python3 tools/brand_kit.py {economy|aviation} --name ... --accent-word ... --tagline ... --out channels/<slug>/branding`
 
 ## Yükleme paneli (şifreli)
-Panel: https://claude.ai/artifact/UFKnRZb61qi5mvGadsrJTg (yalnızca sahibine açık + parola).
-Yeni video sonrası güncelleme: `python3 -m tools.panel.build_panel` (parola `.panel_password` dosyasında ya da `PANEL_PASSWORD`;
-ikisi de git'e girmez), sonra `panel_dist/` aynı artifact'a yayınlanır. Video durumu için isteğe bağlı
-`videos/<id>/panel.json`: `{"status": "uploaded", "url": "https://youtu.be/..."}`.
+Panel: https://claude.ai/artifact/UFKnRZb61qi5mvGadsrJTg (slug `dca6bb6d-3aef-40de-9de5-0d6155048f77`; yalnızca sahibine açık + parola).
+claude.ai'de barınıyor: bu container silinse ya da oturum kapansa da yerinde kalır.
+
+Her yeni video ya da Short bittiğinde:
+1. Panel veritabanından silinenleri çek: `db_get` doc `panel/state` → `deleted` listesini `tools/panel/deleted.json` dosyasına ekle (bir daha eklenmez).
+2. `python3 -m tools.panel.build_panel` (parola `.panel_password` ya da `PANEL_PASSWORD`; git'e girmez; kayıpsa kullanıcıdan iste).
+   `tools/panel/salt.txt` sabit kaldığı sürece dosya adları aynı kalır.
+3. `panel_dist/` içeriğini `mode: replace` ile yayınla (çağrı başına 64 MiB sınırı: büyük video parçalarını sonraki patch çağrılarına böl).
+   Replace, silinen videoların dosyalarını sunucudan da kaldırır.
+4. "Sırada" listesi: `channels/<slug>/ideas/NN_*.md` (videosu yoksa) + `channels/<slug>/upcoming.json`. Biten maddeyi upcoming.json'dan çıkar.
+İsteğe bağlı `videos/<id>/panel.json`: `{"status": "uploaded", "url": "https://youtu.be/..."}`.

@@ -22,8 +22,10 @@ from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "panel_dist"
 PWFILE = ROOT / ".panel_password"
+SALTFILE = Path(__file__).parent / "salt.txt"
 ITER = 600_000
 CHUNK = 20 * 1024 * 1024
+DELETED = Path(__file__).parent / "deleted.json"  # videos removed from the panel; never re-added
 CHANNEL_ORDER = ["behind-the-price", "runway-logic"]
 COLORS = {"economy": {"bg": "#0b1a2e", "accent": "#ffd400", "support": "#2ecc71"},
           "aviation": {"bg": "#0a1630", "accent": "#ff8a3d", "support": "#4fc3f7"}}
@@ -31,7 +33,11 @@ COLORS = {"economy": {"bg": "#0b1a2e", "accent": "#ffd400", "support": "#2ecc71"
 
 class Vault:
     def __init__(self, password):
-        self.salt = secrets.token_bytes(16)
+        # salt is public (it is in index.html too); keeping it fixed keeps file ids stable between builds,
+        # so a republish only uploads new files and removes the ones that are gone
+        if not SALTFILE.exists():
+            SALTFILE.write_text(secrets.token_hex(16) + "\n")
+        self.salt = bytes.fromhex(SALTFILE.read_text().strip())
         self.key = PBKDF2HMAC(hashes.SHA256(), 32, self.salt, ITER).derive(password.encode())
         self.aes = AESGCM(self.key)
         self.blobs = {}
@@ -155,11 +161,23 @@ def channel_entry(cdir, V):
     for fn, label in [("avatar_800.jpg", "Profil resmi 800×800"), ("banner_2560x1440.jpg", "Banner 2560×1440")]:
         if (br / fn).exists():
             brand.append({"label": label, "file": V.add((br / fn).read_bytes(), f"{cdir.name}_{fn}")})
-    videos = [v for v in (video_entry(d, V) for d in sorted((cdir / "videos").glob("*")) if d.is_dir()) if v] \
-        if (cdir / "videos").exists() else []
+    gone = set(json.loads(DELETED.read_text())) if DELETED.exists() else set()
+    vdirs = [d for d in sorted((cdir / "videos").glob("*")) if d.is_dir()] if (cdir / "videos").exists() else []
+    videos = [v for v in (video_entry(d, V) for d in vdirs if f"{cdir.name}/{d.name}" not in gone) if v]
+    done = {d.name.split("-")[0].zfill(2) for d in vdirs}
+    upcoming = []
+    for p in sorted((cdir / "ideas").glob("*.md")) if (cdir / "ideas").exists() else []:
+        n = p.stem.split("_")[0].zfill(2)
+        if n in done:
+            continue
+        head = p.read_text().splitlines()[0]
+        upcoming.append({"title": re.sub(r"^#\s*(Video\s*\d+:\s*)?", "", head).strip(), "note": "fikir aşamasında"})
+    if (cdir / "upcoming.json").exists():  # planned items without an idea file yet (Shorts, next topics)
+        upcoming += json.loads((cdir / "upcoming.json").read_text())
     return {"slug": cdir.name, "name": name, "theme": theme, "colors": COLORS[theme],
             "handle": hm.group(1) if hm else "", "handle_note": re.sub(r"[`*]|\(bkz\. sohbet\):?", "", status.group(1)).strip(" :") if status else "",
-            "about": code_block(find(secs, "Açıklama")), "brand": brand, "videos": videos}
+            "about": code_block(find(secs, "Açıklama")), "brand": brand, "videos": videos,
+            "upcoming": upcoming}
 
 
 def main():
