@@ -90,20 +90,62 @@
      "REALLY MAKES MONEY"
     ],
     "accent": 1,
-    "sub": "USING COSTCO'S OWN FY2026 NUMBERS"
-   }
+    "sub": "USING COSTCO'S OWN FY2026 NUMBERS",
+    "at": [
+     null,
+     "behind"
+    ]
+   },
+   "beats": [
+    {
+     "at": "end",
+     "visual": {
+      "type": "cards",
+      "items": [
+       [
+        "GOLD STAR",
+        "$65",
+        "PER YEAR"
+       ],
+       [
+        "EXECUTIVE",
+        "$130",
+        "IS IT WORTH IT?"
+       ]
+      ],
+      "at": [
+       "most",
+       "card"
+      ]
+     }
+    }
+   ]
   },
   {
    "id": "s03",
    "text": "Let's start with the part everyone sees. In fiscal year twenty twenty-six, which ended in late August, Costco reported two hundred ninety-seven point two billion dollars in net sales.",
    "visual": {
-    "type": "bignum",
+    "type": "statement",
     "chapter": "PART 1 · THE 3-CENT BUSINESS",
-    "value": 297.2,
-    "fmt": "${:.1f}B",
-    "label": "NET SALES · FISCAL 2026"
+    "lines": [
+     "THE PART",
+     "EVERYONE SEES"
+    ],
+    "accent": 1
    },
-   "source": "Costco Q4 & FY2026 results, Sep 24 2026"
+   "source": "Costco Q4 & FY2026 results, Sep 24 2026",
+   "beats": [
+    {
+     "at": "reported",
+     "visual": {
+      "type": "bignum",
+      "value": 297.2,
+      "fmt": "${:.1f}B",
+      "label": "NET SALES · FISCAL 2026",
+      "count": 1.2
+     }
+    }
+   ]
   },
   {
    "id": "s04",
@@ -123,23 +165,88 @@
      ]
     ],
     "fmt": "${:.1f}B",
-    "title": "FISCAL 2026"
+    "title": "FISCAL 2026",
+    "at": [
+     "Net",
+     "same"
+    ]
    },
-   "source": "Costco Q4 & FY2026 results, Sep 24 2026"
+   "source": "Costco Q4 & FY2026 results, Sep 24 2026",
+   "beats": [
+    {
+     "at": "gap",
+     "visual": {
+      "type": "bignum",
+      "value": 3.1,
+      "fmt": "{:.1f}%",
+      "label": "NET INCOME ÷ NET SALES",
+      "color": "g",
+      "count": 1.0
+     }
+    },
+    {
+     "at": "roughly",
+     "visual": {
+      "type": "dollar",
+      "keep": 0.031,
+      "label": "PROFIT ON EVERY $1 OF STUFF",
+      "keep_label": "≈ 3¢",
+      "fast": true
+     }
+    }
+   ]
   },
   {
    "id": "s04b",
    "text": "Here's a quick way to think about it. Net sales is everything shoppers paid at the register. Net income is what's left after Costco pays for the products, the workers, the warehouses, the trucks, and the taxes. For most of what's on the shelves, Costco passes almost all of your money straight through to the companies that made it.",
    "visual": {
-    "type": "list",
-    "title": "WHERE YOUR $1 GOES",
-    "items": [
-     "THE PRODUCT ITSELF",
-     "WORKERS & WAREHOUSES",
-     "TRUCKS, FUEL & TAXES",
-     "≈ 3¢ LEFT AS PROFIT"
+    "type": "statement",
+    "lines": [
+     "NET SALES",
+     "= WHAT SHOPPERS PAID"
+    ],
+    "accent": 0,
+    "at": [
+     null,
+     "everything"
     ]
-   }
+   },
+   "beats": [
+    {
+     "at": "Net income",
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "NET INCOME",
+       "= WHAT'S LEFT"
+      ],
+      "accent": 0,
+      "at": [
+       null,
+       "left"
+      ]
+     }
+    },
+    {
+     "at": "products",
+     "visual": {
+      "type": "list",
+      "title": "WHERE YOUR $1 GOES",
+      "items": [
+       "THE PRODUCT ITSELF",
+       "WORKERS & WAREHOUSES",
+       "TRUCKS, FUEL & TAXES",
+       "≈ 3¢ LEFT AS PROFIT"
+      ],
+      "at": [
+       "products",
+       "workers",
+       "trucks",
+       "most"
+      ]
+     }
+    }
+   ]
   },
   {
    "id": "s05",
@@ -148,45 +255,148 @@
     "type": "statement",
     "lines": [
      "LOW PRICES",
-     "ARE THE STRATEGY,",
-     "NOT THE PROFIT"
+     "ARE ON PURPOSE"
     ],
-    "accent": 0
-   }
+    "accent": 0,
+    "at": [
+     null,
+     "purpose"
+    ]
+   },
+   "beats": [
+    {
+     "at": "silly",
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "SHOPPING ANYWHERE ELSE",
+       "FEELS A LITTLE SILLY"
+      ],
+      "accent": 1
+     }
+    },
+    {
+     "at": "business",
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "BUT A BUSINESS",
+       "CAN'T RUN ON GOOD VIBES"
+      ],
+      "accent": -1,
+      "at": [
+       null,
+       "run"
+      ]
+     }
+    },
+    {
+     "at": "where",
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "SO WHERE DOES",
+       "THE MONEY COME FROM?"
+      ],
+      "accent": 1
+     }
+    }
+   ]
   },
   {
    "id": "s06",
    "text": "To shop at Costco, you pay first. In the US and Canada, a basic Gold Star membership costs sixty-five dollars a year, and the Executive tier costs one hundred thirty. Those prices went up on September first, twenty twenty-four, the first increase since twenty seventeen.",
    "visual": {
-    "type": "cards",
-    "chapter": "PART 2 · THE MEMBERSHIP MACHINE",
-    "items": [
-     [
-      "GOLD STAR",
-      "$65",
-      "PER YEAR"
-     ],
-     [
-      "EXECUTIVE",
-      "$130",
-      "PER YEAR · 2% BACK"
-     ]
+    "type": "statement",
+    "lines": [
+     "TO SHOP HERE,",
+     "YOU PAY FIRST."
     ],
-    "note": "US & CANADA · SINCE SEP 1, 2024 (WAS $60 / $120)"
+    "accent": 1,
+    "at": [
+     null,
+     "pay"
+    ],
+    "chapter": "PART 2 · THE MEMBERSHIP MACHINE"
    },
-   "source": "Costco membership fee change, effective Sep 1 2024"
+   "source": "Costco membership fee change, effective Sep 1 2024",
+   "beats": [
+    {
+     "at": "In the",
+     "visual": {
+      "type": "cards",
+      "items": [
+       [
+        "GOLD STAR",
+        "$65",
+        "PER YEAR"
+       ],
+       [
+        "EXECUTIVE",
+        "$130",
+        "PER YEAR · 2% BACK"
+       ]
+      ],
+      "note": "US & CANADA · SINCE SEP 1, 2024 (WAS $60 / $120)",
+      "at": [
+       "Gold",
+       "Executive"
+      ]
+     }
+    },
+    {
+     "at": "went",
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "FIRST PRICE RISE",
+       "SINCE 2017"
+      ],
+      "accent": 1,
+      "at": [
+       null,
+       "first"
+      ]
+     }
+    }
+   ]
   },
   {
    "id": "s07",
    "text": "Now multiply that by the members. At the end of fiscal twenty twenty-six, Costco had eighty-four point one million paid members, and one hundred fifty point four million cardholders, once you count the extra household cards.",
    "visual": {
-    "type": "bignum",
-    "value": 84.1,
-    "fmt": "{:.1f}M",
-    "label": "PAID MEMBERS",
-    "sub": "150.4M CARDHOLDERS INCLUDING HOUSEHOLD CARDS"
+    "type": "statement",
+    "lines": [
+     "NOW MULTIPLY",
+     "BY THE MEMBERS"
+    ],
+    "accent": 1
    },
-   "source": "Costco Q4 FY2026 results"
+   "source": "Costco Q4 FY2026 results",
+   "beats": [
+    {
+     "at": "had",
+     "visual": {
+      "type": "bignum",
+      "value": 84.1,
+      "fmt": "{:.1f}M",
+      "label": "PAID MEMBERS",
+      "count": 1.2
+     }
+    },
+    {
+     "at": "card",
+     "visual": {
+      "type": "bignum",
+      "value": 150.4,
+      "fmt": "{:.1f}M",
+      "label": "CARDHOLDERS",
+      "sub": "INCLUDING EXTRA HOUSEHOLD CARDS",
+      "color": "g",
+      "count": 1.2
+     }
+    }
+   ]
   },
   {
    "id": "s08",
@@ -208,57 +418,187 @@
     "value": 70.2,
     "fmt": "${:.0f}",
     "label": "FEE INCOME PER PAID MEMBER · PER YEAR",
-    "sub": "$5.9B ÷ 84.1M PAID MEMBERS (OUR MATH)"
+    "sub": "$5.9B ÷ 84.1M PAID MEMBERS (OUR MATH)",
+    "sub_at": "blend"
    },
-   "source": "Costco FY2026 results; our math"
+   "source": "Costco FY2026 results; our math",
+   "beats": [
+    {
+     "at": "math",
+     "visual": {
+      "type": "calc",
+      "rows": [
+       "$5.9B FEES",
+       "÷ 84.1M MEMBERS",
+       "= ≈ $70 EACH"
+      ],
+      "at": [
+       null,
+       null,
+       null
+      ]
+     }
+    },
+    {
+     "at": "depend",
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "IT DOESN'T DEPEND ON",
+       "WHAT'S IN YOUR CART"
+      ],
+      "accent": 1,
+      "at": [
+       null,
+       "cart"
+      ]
+     }
+    }
+   ]
   },
   {
    "id": "s09",
    "text": "Here's where it gets interesting. Costco's operating income, roughly the profit from running the business before interest and taxes, was about eleven point seven billion dollars. Membership fees alone are equal to about half of that.",
    "visual": {
-    "type": "stack",
-    "total": 11.685,
-    "parts": [
-     [
-      "MEMBERSHIP FEES",
-      5.907,
-      "g"
-     ],
-     [
-      "EVERYTHING ELSE",
-      5.778,
-      "w"
-     ]
+    "type": "statement",
+    "lines": [
+     "HERE'S WHERE",
+     "IT GETS INTERESTING"
     ],
-    "title": "OPERATING INCOME · FISCAL 2026 · $11.7B",
-    "fmt": "${:.1f}B"
+    "accent": 1
    },
-   "source": "Costco FY2026 results; split is our math (fees vs. remainder)"
+   "source": "Costco FY2026 results; split is our math (fees vs. remainder)",
+   "beats": [
+    {
+     "at": "operating",
+     "visual": {
+      "type": "bignum",
+      "value": 11.685,
+      "fmt": "${:.1f}B",
+      "label": "OPERATING INCOME · FISCAL 2026",
+      "count": 1.2,
+      "sub": "PROFIT FROM RUNNING THE BUSINESS",
+      "sub_at": "profit"
+     }
+    },
+    {
+     "at": "Membership",
+     "visual": {
+      "type": "stack",
+      "total": 11.685,
+      "parts": [
+       [
+        "MEMBERSHIP FEES",
+        5.907,
+        "g"
+       ],
+       [
+        "EVERYTHING ELSE",
+        5.778,
+        "w"
+       ]
+      ],
+      "title": "OPERATING INCOME · FISCAL 2026 · $11.7B",
+      "fmt": "${:.1f}B",
+      "at": [
+       "Membership",
+       "half"
+      ]
+     }
+    }
+   ]
   },
   {
    "id": "s10",
    "text": "Think about what that means. By our math, selling hundreds of billions of dollars of goods leaves roughly the same operating profit as selling the cards. And the card money is a very different kind of money. There's no product to buy, ship or stock. Members pay it upfront, once a year.",
    "visual": {
-    "type": "list",
-    "title": "WHY FEE MONEY IS SPECIAL",
-    "items": [
-     "NO PRODUCT TO BUY",
-     "NO SHIPPING OR SHELVES",
-     "PAID UPFRONT, EVERY YEAR"
-    ]
-   }
+    "type": "statement",
+    "lines": [
+     "THINK ABOUT",
+     "WHAT THAT MEANS"
+    ],
+    "accent": 1
+   },
+   "source": "Costco FY2026 results; our math",
+   "beats": [
+    {
+     "at": "selling",
+     "visual": {
+      "type": "bars",
+      "title": "OPERATING PROFIT, ROUGHLY (OUR MATH)",
+      "items": [
+       [
+        "SELLING GOODS",
+        5.778,
+        "w"
+       ],
+       [
+        "SELLING CARDS",
+        5.907,
+        "g"
+       ]
+      ],
+      "fmt": "${:.1f}B",
+      "at": [
+       "selling",
+       "cards"
+      ]
+     }
+    },
+    {
+     "at": "different",
+     "visual": {
+      "type": "list",
+      "title": "WHY FEE MONEY IS SPECIAL",
+      "items": [
+       "NO PRODUCT TO BUY",
+       "NO SHIPPING OR SHELVES",
+       "PAID UPFRONT, EVERY YEAR"
+      ],
+      "at": [
+       "product",
+       "ship",
+       "upfront"
+      ]
+     }
+    }
+   ]
   },
   {
    "id": "s11",
    "text": "A fee model only works if people come back. And they do. In the US and Canada, Costco's renewal rate was ninety-two point three percent in the last quarter of fiscal twenty twenty-six. Worldwide, it was eighty-nine point eight percent.",
    "visual": {
-    "type": "donut",
-    "chapter": "PART 3 · WHY PEOPLE KEEP PAYING",
-    "value": 92.3,
-    "label": "RENEWAL RATE · US & CANADA",
-    "sub": "WORLDWIDE: 89.8%"
+    "type": "statement",
+    "lines": [
+     "DO PEOPLE",
+     "COME BACK?"
+    ],
+    "accent": 1,
+    "at": [
+     null,
+     "come"
+    ],
+    "chapter": "PART 3 · WHY PEOPLE KEEP PAYING"
    },
-   "source": "Costco Q4 FY2026 results"
+   "source": "Costco Q4 FY2026 results",
+   "beats": [
+    {
+     "at": "In the",
+     "visual": {
+      "type": "donut",
+      "value": 92.3,
+      "label": "RENEWAL RATE · US & CANADA"
+     }
+    },
+    {
+     "at": "Worldwide",
+     "visual": {
+      "type": "donut",
+      "value": 89.8,
+      "label": "RENEWAL RATE · WORLDWIDE"
+     }
+    }
+   ]
   },
   {
    "id": "s12",
@@ -271,6 +611,14 @@
      "FEES + VOLUME",
      "BUYING POWER",
      "LOWER COSTS"
+    ],
+    "at": [
+     "Low",
+     "members",
+     "volume",
+     "buying",
+     "lowers",
+     "lower prices attract"
     ]
    }
   },
@@ -280,53 +628,151 @@
    "visual": {
     "type": "statement",
     "lines": [
-     "IT DOESN'T NEED TO",
-     "SQUEEZE YOU AT THE REGISTER.",
-     "IT GOT PAID AT THE DOOR."
+     "THE FEE KEEPS",
+     "THE LOOP SPINNING"
     ],
-    "accent": 2
-   }
+    "accent": 1
+   },
+   "beats": [
+    {
+     "at": "markups",
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "SMALL MARKUPS",
+       "ARE AFFORDABLE"
+      ],
+      "accent": 0
+     }
+    },
+    {
+     "at": "need",
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "IT DOESN'T NEED TO",
+       "SQUEEZE YOU AT THE REGISTER.",
+       "IT GOT PAID AT THE DOOR."
+      ],
+      "accent": 2,
+      "at": [
+       null,
+       "squeeze",
+       "already"
+      ]
+     }
+    }
+   ]
   },
   {
    "id": "s13b",
    "text": "Here's a simple way to picture it. Imagine two stores selling the exact same TV. The first store makes its profit on the TV. The second store makes its profit on the entry ticket, and sells the TV for close to what it paid. If you shop there often, the second store wins almost every time. That's the bet Costco is making. And so far, tens of millions of households have taken it.",
    "visual": {
-    "type": "split",
-    "left": [
-     "STORE A",
-     "PROFIT ON",
-     "EVERY ITEM"
+    "type": "statement",
+    "lines": [
+     "IMAGINE",
+     "TWO STORES"
     ],
-    "right": [
-     "STORE B · COSTCO",
-     "PROFIT ON",
-     "THE TICKET"
-    ],
-    "note": "SIMPLIFIED ILLUSTRATION"
-   }
+    "accent": 1,
+    "at": [
+     null,
+     "two"
+    ]
+   },
+   "beats": [
+    {
+     "at": "first",
+     "visual": {
+      "type": "split",
+      "left": [
+       "STORE A",
+       "PROFIT ON",
+       "THE TV"
+      ],
+      "right": [
+       "STORE B",
+       "PROFIT ON",
+       "THE TICKET"
+      ],
+      "at": [
+       "first",
+       "second"
+      ],
+      "note": "SAME TV · SIMPLIFIED ILLUSTRATION",
+      "sub_at": "close"
+     }
+    },
+    {
+     "at": "often",
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "SHOP OFTEN?",
+       "STORE B WINS"
+      ],
+      "accent": 1,
+      "at": [
+       null,
+       "second"
+      ]
+     }
+    },
+    {
+     "at": "bet",
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "THAT'S",
+       "COSTCO'S BET"
+      ],
+      "accent": 1,
+      "at": [
+       null,
+       "Costco"
+      ]
+     }
+    }
+   ]
   },
   {
    "id": "s14",
    "text": "Next, the shelves. Costco has said in its annual reports that it carries roughly four thousand active items per warehouse, while supermarkets and discount stores normally stock forty thousand or more.",
    "visual": {
-    "type": "grid",
-    "chapter": "PART 4 · FEWER CHOICES, BIGGER PACKS",
-    "items": [
-     [
-      "COSTCO",
-      4000,
-      "g"
-     ],
-     [
-      "TYPICAL SUPERMARKET",
-      40000,
-      "w"
-     ]
+    "type": "statement",
+    "lines": [
+     "NEXT:",
+     "THE SHELVES"
     ],
-    "unit": 100,
-    "note": "1 SQUARE = 100 PRODUCTS"
+    "accent": 1,
+    "chapter": "PART 4 · FEWER CHOICES, BIGGER PACKS"
    },
-   "source": "Costco Form 10-K (FY2007: ~4,000 SKUs vs 40,000+; FY2017: ~3,800)"
+   "source": "Costco Form 10-K (FY2007: ~4,000 SKUs vs 40,000+; FY2017: ~3,800)",
+   "beats": [
+    {
+     "at": "annual",
+     "visual": {
+      "type": "grid",
+      "items": [
+       [
+        "COSTCO",
+        4000,
+        "g"
+       ],
+       [
+        "TYPICAL SUPERMARKET",
+        40000,
+        "w"
+       ]
+      ],
+      "unit": 100,
+      "note": "1 SQUARE = 100 PRODUCTS",
+      "at": [
+       "carries",
+       "supermarkets"
+      ]
+     }
+    }
+   ]
   },
   {
    "id": "s15",
@@ -339,8 +785,27 @@
      "STRONGER PRICE NEGOTIATION",
      "SIMPLER WAREHOUSES",
      "FASTER-MOVING INVENTORY"
+    ],
+    "at": [
+     "huge",
+     "negotiate",
+     "simpler",
+     "faster"
     ]
-   }
+   },
+   "beats": [
+    {
+     "at": "superpower",
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "LESS CHOICE",
+       "= LOWER COSTS"
+      ],
+      "accent": 1
+     }
+    }
+   ]
   },
   {
    "id": "s15b",
@@ -353,21 +818,65 @@
      "FEWER BOXES TO HANDLE",
      "LESS RESTOCKING",
      "LOWER COST PER ITEM"
+    ],
+    "at": [
+     "units",
+     "boxes",
+     "pallets",
+     "step"
     ]
-   }
+   },
+   "beats": [
+    {
+     "at": "step",
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "EVERY SKIPPED STEP",
+       "= A LOWER PRICE"
+      ],
+      "accent": 1
+     }
+    }
+   ]
   },
   {
    "id": "s16",
    "text": "And then, there's the hot dog. The hot dog and soda combo has been widely reported at a dollar fifty since the nineteen eighties. In twenty twenty-four, Costco's chief financial officer said on an earnings call that the price would stay where it is.",
    "visual": {
-    "type": "bignum",
-    "chapter": "PART 5 · THE $1.50 HOT DOG",
-    "value": 1.5,
-    "fmt": "${:.2f}",
-    "label": "HOT DOG + SODA",
-    "sub": "REPORTED PRICE SINCE THE 1980s"
+    "type": "statement",
+    "lines": [
+     "AND THEN,",
+     "THERE'S THE HOT DOG"
+    ],
+    "accent": 1,
+    "chapter": "PART 5 · THE $1.50 HOT DOG"
    },
-   "source": "Widely reported; CFO comment on the May 30, 2024 earnings call (reported)"
+   "source": "Widely reported; CFO comment on the May 30, 2024 earnings call (reported)",
+   "beats": [
+    {
+     "at": "combo",
+     "visual": {
+      "type": "bignum",
+      "value": 1.5,
+      "fmt": "${:.2f}",
+      "label": "HOT DOG + SODA",
+      "sub": "REPORTED PRICE SINCE THE 1980s",
+      "sub_at": "since"
+     }
+    },
+    {
+     "at": "financial",
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "CFO, 2024 EARNINGS CALL:",
+       "THE PRICE STAYS"
+      ],
+      "accent": 1
+     }
+    }
+   ]
   },
   {
    "id": "s17",
@@ -392,7 +901,12 @@
      ]
     ],
     "fmt": "${:.2f}",
-    "title": "THE $1.50 COMBO VS. INFLATION"
+    "title": "THE $1.50 COMBO VS. INFLATION",
+    "at": [
+     "Consumer",
+     "Consumer",
+     "buying"
+    ]
    },
    "source": "BLS CPI-U annual averages 1985 (107.6) and 2024 (313.7); our math"
   },
@@ -402,25 +916,131 @@
    "visual": {
     "type": "statement",
     "lines": [
-     "A PRICE THAT NEVER CHANGES",
-     "IS A STORY",
-     "PEOPLE REPEAT"
+     "DOES COSTCO PROFIT",
+     "ON THE HOT DOG?"
     ],
-    "accent": 2
-   }
+    "accent": 1
+   },
+   "beats": [
+    {
+     "at": "know",
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "WE DON'T KNOW."
+      ],
+      "accent": 0
+     }
+    },
+    {
+     "at": "break",
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "NOT REPORTED",
+       "SEPARATELY"
+      ],
+      "accent": -1
+     }
+    },
+    {
+     "at": "price",
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "A PRICE THAT NEVER CHANGES",
+       "IS A STORY",
+       "PEOPLE REPEAT"
+      ],
+      "accent": 2,
+      "at": [
+       null,
+       "story",
+       "repeat"
+      ]
+     }
+    },
+    {
+     "at": "trust",
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "IT MAKES YOU TRUST",
+       "EVERY OTHER PRICE"
+      ],
+      "accent": 1
+     }
+    }
+   ]
   },
   {
    "id": "s19",
    "text": "Costco doesn't stop at one fee. The Executive membership costs sixty-five dollars more, and gives back two percent on qualifying purchases, up to twelve hundred fifty dollars a year. At the end of fiscal twenty twenty-six, there were forty-two point three million paid Executive members. That's about half of all paid members.",
    "visual": {
-    "type": "bignum",
-    "chapter": "PART 6 · THE UPSELL INSIDE THE UPSELL",
-    "value": 42.3,
-    "fmt": "{:.1f}M",
-    "label": "PAID EXECUTIVE MEMBERS",
-    "sub": "≈ HALF OF ALL PAID MEMBERS · 2% BACK, MAX $1,250/YR"
+    "type": "statement",
+    "lines": [
+     "ONE FEE",
+     "ISN'T ENOUGH"
+    ],
+    "accent": 1,
+    "chapter": "PART 6 · THE UPSELL INSIDE THE UPSELL"
    },
-   "source": "Costco Q4 FY2026 results; reward terms from Sep 2024 fee change"
+   "source": "Costco Q4 FY2026 results; reward terms from Sep 2024 fee change",
+   "beats": [
+    {
+     "at": "Executive",
+     "visual": {
+      "type": "cards",
+      "items": [
+       [
+        "EXECUTIVE",
+        "+$65",
+        "UPGRADE ON TOP OF $65"
+       ],
+       [
+        "REWARD",
+        "2%",
+        "BACK · MAX $1,250 / YEAR"
+       ]
+      ],
+      "at": [
+       "Executive",
+       "back"
+      ]
+     }
+    },
+    {
+     "at": "end",
+     "visual": {
+      "type": "bignum",
+      "value": 42.3,
+      "fmt": "{:.1f}M",
+      "label": "PAID EXECUTIVE MEMBERS",
+      "count": 1.2
+     }
+    },
+    {
+     "at": "half",
+     "visual": {
+      "type": "stack",
+      "total": 84.1,
+      "parts": [
+       [
+        "EXECUTIVE",
+        42.3,
+        "g"
+       ],
+       [
+        "GOLD STAR & BUSINESS",
+        41.8,
+        "w"
+       ]
+      ],
+      "title": "84.1M PAID MEMBERS",
+      "fmt": "{:.1f}M"
+     }
+    }
+   ]
   },
   {
    "id": "s20",
@@ -431,6 +1051,10 @@
     "items": [
      "+$65 FEE INCOME",
      "A REASON TO SPEND MORE THERE"
+    ],
+    "at": [
+     "adds",
+     "chasing"
     ]
    }
   },
@@ -438,15 +1062,34 @@
    "id": "s21",
    "text": "So, is the Executive upgrade worth it for you? It's simple math. The upgrade costs an extra sixty-five dollars. At two percent back, you'd need to spend sixty-five divided by two percent. That's three thousand two hundred fifty dollars a year at Costco, just to break even. About two hundred seventy dollars a month.",
    "visual": {
-    "type": "calc",
-    "chapter": "PART 7 · IS IT WORTH IT FOR YOU?",
-    "rows": [
-     "$65 EXTRA FEE",
-     "÷ 2% BACK",
-     "= $3,250 / YEAR",
-     "≈ $271 / MONTH"
-    ]
-   }
+    "type": "statement",
+    "lines": [
+     "IS THE UPGRADE",
+     "WORTH IT FOR YOU?"
+    ],
+    "accent": 1,
+    "chapter": "PART 7 · IS IT WORTH IT FOR YOU?"
+   },
+   "beats": [
+    {
+     "at": "simple",
+     "visual": {
+      "type": "calc",
+      "rows": [
+       "$65 EXTRA FEE",
+       "÷ 2% BACK",
+       "= $3,250 / YEAR",
+       "≈ $271 / MONTH"
+      ],
+      "at": [
+       "extra",
+       "divided",
+       "That's",
+       "About"
+      ]
+     }
+    }
+   ]
   },
   {
    "id": "s22",
@@ -463,59 +1106,164 @@
      "$3,250 / YEAR",
      "GOLD STAR IS CHEAPER"
     ],
-    "note": "ARITHMETIC, NOT FINANCIAL ADVICE"
+    "note": "ARITHMETIC, NOT FINANCIAL ADVICE",
+    "at": [
+     "more",
+     "less"
+    ],
+    "sub_at": "advice"
    }
   },
   {
    "id": "s22b",
    "text": "Of course, no model is bulletproof. The whole machine depends on one number we saw earlier: the renewal rate. If members stop renewing, the fee income that props up those low prices starts to shrink. That's why Costco raises its fees rarely. The twenty twenty-four increase was the first since twenty seventeen. Competition matters too. If a rival can match Costco's prices without charging a fee, the card gets harder to justify.",
    "visual": {
-    "type": "list",
-    "chapter": "PART 8 · WHAT COULD BREAK THE LOOP",
-    "title": "THE RISKS",
-    "items": [
-     "FEWER MEMBERS RENEWING",
-     "FEE HIKES TOO OFTEN",
-     "RIVALS MATCHING PRICES, NO FEE"
+    "type": "statement",
+    "lines": [
+     "NO MODEL",
+     "IS BULLETPROOF"
     ],
-    "marker": "warn"
-   }
+    "accent": 1,
+    "chapter": "PART 8 · WHAT COULD BREAK THE LOOP"
+   },
+   "beats": [
+    {
+     "at": "renewal",
+     "visual": {
+      "type": "donut",
+      "value": 92.3,
+      "label": "THE NUMBER EVERYTHING DEPENDS ON",
+      "sub": "RENEWAL RATE · US & CANADA",
+      "sub_at": "stop"
+     }
+    },
+    {
+     "at": "rarely",
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "FEE INCREASES ARE RARE:",
+       "2017 → 2024"
+      ],
+      "accent": 1,
+      "at": [
+       null,
+       "first"
+      ]
+     }
+    },
+    {
+     "at": "Competition",
+     "visual": {
+      "type": "list",
+      "title": "THE RISKS",
+      "items": [
+       "RENEWALS COULD FALL",
+       "RIVALS COULD MATCH PRICES",
+       "THE CARD GETS HARDER TO JUSTIFY"
+      ],
+      "marker": "warn",
+      "at": [
+       "Competition",
+       "match",
+       "harder"
+      ]
+     }
+    }
+   ]
   },
   {
    "id": "s22c",
    "text": "But for now, the numbers point the other way. Paid members grew three point eight percent last year, renewals are above ninety percent in Costco's biggest markets, and membership fee income grew about eleven percent.",
    "visual": {
-    "type": "bars",
-    "items": [
-     [
-      "PAID MEMBERS",
-      3.8,
-      "w"
-     ],
-     [
-      "FEE INCOME",
-      11.0,
-      "g"
-     ]
+    "type": "statement",
+    "lines": [
+     "BUT FOR NOW..."
     ],
-    "fmt": "+{:.1f}%",
-    "title": "GROWTH IN FISCAL 2026"
+    "accent": 1
    },
-   "source": "Costco Q4 & FY2026 results; fee growth = $5.907B vs $5.323B (our math)"
+   "source": "Costco Q4 & FY2026 results; fee growth = $5.907B vs $5.323B (our math)",
+   "beats": [
+    {
+     "at": "Paid",
+     "visual": {
+      "type": "bignum",
+      "value": 3.8,
+      "fmt": "+{:.1f}%",
+      "label": "PAID MEMBERS · FISCAL 2026",
+      "count": 0.9
+     }
+    },
+    {
+     "at": "renewals",
+     "visual": {
+      "type": "bignum",
+      "value": 90,
+      "fmt": "{:.0f}%+",
+      "label": "RENEWALS IN COSTCO'S BIGGEST MARKETS",
+      "color": "g",
+      "count": 0.9
+     }
+    },
+    {
+     "at": "fee",
+     "visual": {
+      "type": "bignum",
+      "value": 11,
+      "fmt": "+{:.0f}%",
+      "label": "MEMBERSHIP FEE INCOME",
+      "color": "g",
+      "count": 0.9
+     }
+    }
+   ]
   },
   {
    "id": "s23",
    "text": "So here's the real business model. Costco sells you groceries at prices that barely make money, so you'll keep paying for the right to shop there. The products bring you in. The card is the product. If you want to see what's behind the next price you pay, subscribe. We've got a lot more coming.",
    "visual": {
-    "type": "title",
+    "type": "statement",
     "lines": [
-     "THE PRODUCTS BRING YOU IN.",
-     "THE CARD IS THE PRODUCT."
+     "THE REAL",
+     "BUSINESS MODEL"
     ],
-    "accent": 1,
-    "sub": "SUBSCRIBE FOR WHAT'S BEHIND THE NEXT PRICE",
-    "subscribe": true
-   }
+    "accent": 1
+   },
+   "beats": [
+    {
+     "at": "sells",
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "GROCERIES THAT BARELY MAKE MONEY",
+       "→ YOU KEEP PAYING TO SHOP"
+      ],
+      "accent": 1,
+      "at": [
+       null,
+       "keep"
+      ]
+     }
+    },
+    {
+     "at": "products",
+     "visual": {
+      "type": "title",
+      "lines": [
+       "THE PRODUCTS BRING YOU IN.",
+       "THE CARD IS THE PRODUCT."
+      ],
+      "accent": 1,
+      "sub": "SUBSCRIBE FOR WHAT'S BEHIND THE NEXT PRICE",
+      "subscribe": true,
+      "at": [
+       "products",
+       "card"
+      ],
+      "sub_at": "subscribe"
+     }
+    }
+   ]
   }
  ],
  "thumbnail": {
@@ -623,5 +1371,7 @@
   "h3": 0.25,
   "h4": 0.2,
   "h5": 0.5
- }
+ },
+ "subtitles": true,
+ "ambient": true
 }

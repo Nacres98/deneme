@@ -9,7 +9,21 @@
    "voice_dur": 4.04,
    "chapter": null,
    "chapter_new": false,
-   "cut": true
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "bignum",
+      "value": 297.2,
+      "fmt": "${:.1f}B",
+      "label": "SOLD IN ONE YEAR",
+      "count": 0.9,
+      "zoom": 1.06
+     },
+     "end": 4.190291666666667
+    }
+   ]
   },
   {
    "id": "h2",
@@ -19,7 +33,23 @@
    "voice_dur": 3.669,
    "chapter": null,
    "chapter_new": false,
-   "cut": true
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "kinetic",
+      "words": [
+       "GROCERIES",
+       "TVs",
+       "TIRES",
+       "GAS",
+       "GIANT TUBS OF PEANUT BUTTER"
+      ]
+     },
+     "end": 3.8187708333333332
+    }
+   ]
   },
   {
    "id": "h3",
@@ -29,7 +59,20 @@
    "voice_dur": 4.087,
    "chapter": null,
    "chapter_new": false,
-   "cut": true
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "dollar",
+      "keep": 0.031,
+      "label": "WHAT COSTCO KEEPS FROM EVERY $1",
+      "keep_label": "\u2248 3\u00a2",
+      "fast": true
+     },
+     "end": 4.336729166666666
+    }
+   ]
   },
   {
    "id": "h4",
@@ -39,7 +82,23 @@
    "voice_dur": 4.598,
    "chapter": null,
    "chapter_new": false,
-   "cut": true
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "bignum",
+      "value": 9.226,
+      "fmt": "${:.1f}B",
+      "label": "NET INCOME \u00b7 ONE YEAR",
+      "color": "g",
+      "sub": "ON ~3\u00a2 PER DOLLAR?",
+      "count": 0.9,
+      "zoom": 1.06
+     },
+     "end": 4.797562500000001
+    }
+   ]
   },
   {
    "id": "h5",
@@ -49,7 +108,19 @@
    "voice_dur": 3.204,
    "chapter": null,
    "chapter_new": false,
-   "cut": true
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "cardreveal",
+      "big": "$65",
+      "label": "MEMBERSHIP",
+      "caption": "THE REAL PRODUCT"
+     },
+     "end": 3.7043541666666666
+    }
+   ]
   },
   {
    "id": "s02",
@@ -59,7 +130,57 @@
    "voice_dur": 13.235,
    "chapter": null,
    "chapter_new": false,
-   "cut": false
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "title",
+      "lines": [
+       "HOW COSTCO",
+       "REALLY MAKES MONEY"
+      ],
+      "accent": 1,
+      "sub": "USING COSTCO'S OWN FY2026 NUMBERS",
+      "at": [
+       null,
+       "behind"
+      ],
+      "_t": [
+       null,
+       0.9800000000000001
+      ]
+     },
+     "end": 8.83
+    },
+    {
+     "start": 8.83,
+     "visual": {
+      "type": "cards",
+      "items": [
+       [
+        "GOLD STAR",
+        "$65",
+        "PER YEAR"
+       ],
+       [
+        "EXECUTIVE",
+        "$130",
+        "IS IT WORTH IT?"
+       ]
+      ],
+      "at": [
+       "most",
+       "card"
+      ],
+      "_t": [
+       1.1899999999999995,
+       2.370000000000001
+      ]
+     },
+     "end": 13.685374999999999
+    }
+   ]
   },
   {
    "id": "s03",
@@ -69,7 +190,33 @@
    "voice_dur": 10.728,
    "chapter": "PART 1 \u00b7 THE 3-CENT BUSINESS",
    "chapter_new": true,
-   "cut": false
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "statement",
+      "chapter": "PART 1 \u00b7 THE 3-CENT BUSINESS",
+      "lines": [
+       "THE PART",
+       "EVERYONE SEES"
+      ],
+      "accent": 1
+     },
+     "end": 6.44
+    },
+    {
+     "start": 6.44,
+     "visual": {
+      "type": "bignum",
+      "value": 297.2,
+      "fmt": "${:.1f}B",
+      "label": "NET SALES \u00b7 FISCAL 2026",
+      "count": 1.2
+     },
+     "end": 11.527624999999999
+    }
+   ]
   },
   {
    "id": "s04",
@@ -79,7 +226,61 @@
    "voice_dur": 14.396,
    "chapter": "PART 1 \u00b7 THE 3-CENT BUSINESS",
    "chapter_new": false,
-   "cut": false
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "bars",
+      "items": [
+       [
+        "NET SALES",
+        297.2,
+        "w"
+       ],
+       [
+        "NET INCOME",
+        9.226,
+        "g"
+       ]
+      ],
+      "fmt": "${:.1f}B",
+      "title": "FISCAL 2026",
+      "at": [
+       "Net",
+       "same"
+      ],
+      "_t": [
+       0.0,
+       0.9800000000000001
+      ]
+     },
+     "end": 6.25
+    },
+    {
+     "start": 6.25,
+     "visual": {
+      "type": "bignum",
+      "value": 3.1,
+      "fmt": "{:.1f}%",
+      "label": "NET INCOME \u00f7 NET SALES",
+      "color": "g",
+      "count": 1.0
+     },
+     "end": 11.35
+    },
+    {
+     "start": 11.35,
+     "visual": {
+      "type": "dollar",
+      "keep": 0.031,
+      "label": "PROFIT ON EVERY $1 OF STUFF",
+      "keep_label": "\u2248 3\u00a2",
+      "fast": true
+     },
+     "end": 14.846375
+    }
+   ]
   },
   {
    "id": "s04b",
@@ -89,7 +290,75 @@
    "voice_dur": 21.037,
    "chapter": "PART 1 \u00b7 THE 3-CENT BUSINESS",
    "chapter_new": false,
-   "cut": false
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "NET SALES",
+       "= WHAT SHOPPERS PAID"
+      ],
+      "accent": 0,
+      "at": [
+       null,
+       "everything"
+      ],
+      "_t": [
+       null,
+       3.6
+      ]
+     },
+     "end": 6.65
+    },
+    {
+     "start": 6.65,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "NET INCOME",
+       "= WHAT'S LEFT"
+      ],
+      "accent": 0,
+      "at": [
+       null,
+       "left"
+      ],
+      "_t": [
+       null,
+       1.290000000000001
+      ]
+     },
+     "end": 9.53
+    },
+    {
+     "start": 9.53,
+     "visual": {
+      "type": "list",
+      "title": "WHERE YOUR $1 GOES",
+      "items": [
+       "THE PRODUCT ITSELF",
+       "WORKERS & WAREHOUSES",
+       "TRUCKS, FUEL & TAXES",
+       "\u2248 3\u00a2 LEFT AS PROFIT"
+      ],
+      "at": [
+       "products",
+       "workers",
+       "trucks",
+       "most"
+      ],
+      "_t": [
+       0.030000000000001137,
+       0.8900000000000006,
+       2.5500000000000007,
+       5.73
+      ]
+     },
+     "end": 21.487291666666668
+    }
+   ]
   },
   {
    "id": "s05",
@@ -99,7 +368,73 @@
    "voice_dur": 13.096,
    "chapter": "PART 1 \u00b7 THE 3-CENT BUSINESS",
    "chapter_new": false,
-   "cut": false
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "LOW PRICES",
+       "ARE ON PURPOSE"
+      ],
+      "accent": 0,
+      "at": [
+       null,
+       "purpose"
+      ],
+      "_t": [
+       null,
+       0.62
+      ]
+     },
+     "end": 6.77
+    },
+    {
+     "start": 6.77,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "SHOPPING ANYWHERE ELSE",
+       "FEELS A LITTLE SILLY"
+      ],
+      "accent": 1
+     },
+     "end": 8.85
+    },
+    {
+     "start": 8.85,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "BUT A BUSINESS",
+       "CAN'T RUN ON GOOD VIBES"
+      ],
+      "accent": -1,
+      "at": [
+       null,
+       "run"
+      ],
+      "_t": [
+       null,
+       0.7700000000000014
+      ]
+     },
+     "end": 11.23
+    },
+    {
+     "start": 11.23,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "SO WHERE DOES",
+       "THE MONEY COME FROM?"
+      ],
+      "accent": 1
+     },
+     "end": 13.5460625
+    }
+   ]
   },
   {
    "id": "s06",
@@ -109,7 +444,78 @@
    "voice_dur": 20.062,
    "chapter": "PART 2 \u00b7 THE MEMBERSHIP MACHINE",
    "chapter_new": true,
-   "cut": false
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "TO SHOP HERE,",
+       "YOU PAY FIRST."
+      ],
+      "accent": 1,
+      "at": [
+       null,
+       "pay"
+      ],
+      "chapter": "PART 2 \u00b7 THE MEMBERSHIP MACHINE",
+      "_t": [
+       null,
+       1.69
+      ]
+     },
+     "end": 3.86
+    },
+    {
+     "start": 3.86,
+     "visual": {
+      "type": "cards",
+      "items": [
+       [
+        "GOLD STAR",
+        "$65",
+        "PER YEAR"
+       ],
+       [
+        "EXECUTIVE",
+        "$130",
+        "PER YEAR \u00b7 2% BACK"
+       ]
+      ],
+      "note": "US & CANADA \u00b7 SINCE SEP 1, 2024 (WAS $60 / $120)",
+      "at": [
+       "Gold",
+       "Executive"
+      ],
+      "_t": [
+       1.69,
+       5.750000000000002
+      ]
+     },
+     "end": 13.88
+    },
+    {
+     "start": 13.88,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "FIRST PRICE RISE",
+       "SINCE 2017"
+      ],
+      "accent": 1,
+      "at": [
+       null,
+       "first"
+      ],
+      "_t": [
+       null,
+       4.150000000000002
+      ]
+     },
+     "end": 20.862041666666666
+    }
+   ]
   },
   {
    "id": "s07",
@@ -119,7 +525,45 @@
    "voice_dur": 14.582,
    "chapter": "PART 2 \u00b7 THE MEMBERSHIP MACHINE",
    "chapter_new": false,
-   "cut": false
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "NOW MULTIPLY",
+       "BY THE MEMBERS"
+      ],
+      "accent": 1
+     },
+     "end": 5.19
+    },
+    {
+     "start": 5.19,
+     "visual": {
+      "type": "bignum",
+      "value": 84.1,
+      "fmt": "{:.1f}M",
+      "label": "PAID MEMBERS",
+      "count": 1.2
+     },
+     "end": 10.53
+    },
+    {
+     "start": 10.53,
+     "visual": {
+      "type": "bignum",
+      "value": 150.4,
+      "fmt": "{:.1f}M",
+      "label": "CARDHOLDERS",
+      "sub": "INCLUDING EXTRA HOUSEHOLD CARDS",
+      "color": "g",
+      "count": 1.2
+     },
+     "end": 15.032145833333333
+    }
+   ]
   },
   {
    "id": "s08",
@@ -129,7 +573,20 @@
    "voice_dur": 4.83,
    "chapter": "PART 2 \u00b7 THE MEMBERSHIP MACHINE",
    "chapter_new": false,
-   "cut": false
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "bignum",
+      "value": 5.907,
+      "fmt": "${:.1f}B",
+      "label": "MEMBERSHIP FEES \u00b7 FISCAL 2026",
+      "color": "g"
+     },
+     "end": 5.279770833333333
+    }
+   ]
   },
   {
    "id": "s08b",
@@ -139,7 +596,64 @@
    "voice_dur": 16.904,
    "chapter": "PART 2 \u00b7 THE MEMBERSHIP MACHINE",
    "chapter_new": false,
-   "cut": false
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "bignum",
+      "value": 70.2,
+      "fmt": "${:.0f}",
+      "label": "FEE INCOME PER PAID MEMBER \u00b7 PER YEAR",
+      "sub": "$5.9B \u00f7 84.1M PAID MEMBERS (OUR MATH)",
+      "sub_at": "blend",
+      "_tsub": 5.699999999999999
+     },
+     "end": 9.89
+    },
+    {
+     "start": 9.89,
+     "visual": {
+      "type": "calc",
+      "rows": [
+       "$5.9B FEES",
+       "\u00f7 84.1M MEMBERS",
+       "= \u2248 $70 EACH"
+      ],
+      "at": [
+       null,
+       null,
+       null
+      ],
+      "_t": [
+       null,
+       null,
+       null
+      ]
+     },
+     "end": 15.09
+    },
+    {
+     "start": 15.09,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "IT DOESN'T DEPEND ON",
+       "WHAT'S IN YOUR CART"
+      ],
+      "accent": 1,
+      "at": [
+       null,
+       "cart"
+      ],
+      "_t": [
+       null,
+       1.1900000000000013
+      ]
+     },
+     "end": 17.354145833333334
+    }
+   ]
   },
   {
    "id": "s09",
@@ -149,7 +663,65 @@
    "voice_dur": 13.096,
    "chapter": "PART 2 \u00b7 THE MEMBERSHIP MACHINE",
    "chapter_new": false,
-   "cut": false
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "HERE'S WHERE",
+       "IT GETS INTERESTING"
+      ],
+      "accent": 1
+     },
+     "end": 2.25
+    },
+    {
+     "start": 2.25,
+     "visual": {
+      "type": "bignum",
+      "value": 11.685,
+      "fmt": "${:.1f}B",
+      "label": "OPERATING INCOME \u00b7 FISCAL 2026",
+      "count": 1.2,
+      "sub": "PROFIT FROM RUNNING THE BUSINESS",
+      "sub_at": "profit",
+      "_tsub": 1.8299999999999992
+     },
+     "end": 9.77
+    },
+    {
+     "start": 9.77,
+     "visual": {
+      "type": "stack",
+      "total": 11.685,
+      "parts": [
+       [
+        "MEMBERSHIP FEES",
+        5.907,
+        "g"
+       ],
+       [
+        "EVERYTHING ELSE",
+        5.778,
+        "w"
+       ]
+      ],
+      "title": "OPERATING INCOME \u00b7 FISCAL 2026 \u00b7 $11.7B",
+      "fmt": "${:.1f}B",
+      "at": [
+       "Membership",
+       "half"
+      ],
+      "_t": [
+       0.030000000000001137,
+       2.290000000000001
+      ]
+     },
+     "end": 13.5460625
+    }
+   ]
   },
   {
    "id": "s10",
@@ -159,7 +731,73 @@
    "voice_dur": 19.923,
    "chapter": "PART 2 \u00b7 THE MEMBERSHIP MACHINE",
    "chapter_new": false,
-   "cut": false
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "THINK ABOUT",
+       "WHAT THAT MEANS"
+      ],
+      "accent": 1
+     },
+     "end": 3.55
+    },
+    {
+     "start": 3.55,
+     "visual": {
+      "type": "bars",
+      "title": "OPERATING PROFIT, ROUGHLY (OUR MATH)",
+      "items": [
+       [
+        "SELLING GOODS",
+        5.778,
+        "w"
+       ],
+       [
+        "SELLING CARDS",
+        5.907,
+        "g"
+       ]
+      ],
+      "fmt": "${:.1f}B",
+      "at": [
+       "selling",
+       "cards"
+      ],
+      "_t": [
+       0.029999999999999805,
+       5.09
+      ]
+     },
+     "end": 11.81
+    },
+    {
+     "start": 11.81,
+     "visual": {
+      "type": "list",
+      "title": "WHY FEE MONEY IS SPECIAL",
+      "items": [
+       "NO PRODUCT TO BUY",
+       "NO SHIPPING OR SHELVES",
+       "PAID UPFRONT, EVERY YEAR"
+      ],
+      "at": [
+       "product",
+       "ship",
+       "upfront"
+      ],
+      "_t": [
+       2.530000000000001,
+       3.5900000000000016,
+       6.450000000000003
+      ]
+     },
+     "end": 20.372729166666666
+    }
+   ]
   },
   {
    "id": "s11",
@@ -169,7 +807,48 @@
    "voice_dur": 16.068,
    "chapter": "PART 3 \u00b7 WHY PEOPLE KEEP PAYING",
    "chapter_new": true,
-   "cut": false
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "DO PEOPLE",
+       "COME BACK?"
+      ],
+      "accent": 1,
+      "at": [
+       null,
+       "come"
+      ],
+      "chapter": "PART 3 \u00b7 WHY PEOPLE KEEP PAYING",
+      "_t": [
+       null,
+       1.9099999999999997
+      ]
+     },
+     "end": 5.34
+    },
+    {
+     "start": 5.34,
+     "visual": {
+      "type": "donut",
+      "value": 92.3,
+      "label": "RENEWAL RATE \u00b7 US & CANADA"
+     },
+     "end": 13.3
+    },
+    {
+     "start": 13.3,
+     "visual": {
+      "type": "donut",
+      "value": 89.8,
+      "label": "RENEWAL RATE \u00b7 WORLDWIDE"
+     },
+     "end": 16.868229166666666
+    }
+   ]
   },
   {
    "id": "s12",
@@ -179,7 +858,39 @@
    "voice_dur": 19.458,
    "chapter": "PART 3 \u00b7 WHY PEOPLE KEEP PAYING",
    "chapter_new": false,
-   "cut": false
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "flywheel",
+      "nodes": [
+       "LOW PRICES",
+       "MORE MEMBERS",
+       "FEES + VOLUME",
+       "BUYING POWER",
+       "LOWER COSTS"
+      ],
+      "at": [
+       "Low",
+       "members",
+       "volume",
+       "buying",
+       "lowers",
+       "lower prices attract"
+      ],
+      "_t": [
+       2.28,
+       3.12,
+       7.38,
+       8.98,
+       12.5,
+       17.28
+      ]
+     },
+     "end": 19.90833333333333
+    }
+   ]
   },
   {
    "id": "s13",
@@ -189,7 +900,56 @@
    "voice_dur": 13.7,
    "chapter": "PART 3 \u00b7 WHY PEOPLE KEEP PAYING",
    "chapter_new": false,
-   "cut": false
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "THE FEE KEEPS",
+       "THE LOOP SPINNING"
+      ],
+      "accent": 1
+     },
+     "end": 7.39
+    },
+    {
+     "start": 7.39,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "SMALL MARKUPS",
+       "ARE AFFORDABLE"
+      ],
+      "accent": 0
+     },
+     "end": 10.19
+    },
+    {
+     "start": 10.19,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "IT DOESN'T NEED TO",
+       "SQUEEZE YOU AT THE REGISTER.",
+       "IT GOT PAID AT THE DOOR."
+      ],
+      "accent": 2,
+      "at": [
+       null,
+       "squeeze",
+       "already"
+      ],
+      "_t": [
+       null,
+       0.33000000000000007,
+       1.83
+      ]
+     },
+     "end": 14.149791666666665
+    }
+   ]
   },
   {
    "id": "s13b",
@@ -199,7 +959,97 @@
    "voice_dur": 26.053,
    "chapter": "PART 3 \u00b7 WHY PEOPLE KEEP PAYING",
    "chapter_new": false,
-   "cut": false
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "IMAGINE",
+       "TWO STORES"
+      ],
+      "accent": 1,
+      "at": [
+       null,
+       "two"
+      ],
+      "_t": [
+       null,
+       2.92
+      ]
+     },
+     "end": 6.21
+    },
+    {
+     "start": 6.21,
+     "visual": {
+      "type": "split",
+      "left": [
+       "STORE A",
+       "PROFIT ON",
+       "THE TV"
+      ],
+      "right": [
+       "STORE B",
+       "PROFIT ON",
+       "THE TICKET"
+      ],
+      "at": [
+       "first",
+       "second"
+      ],
+      "note": "SAME TV \u00b7 SIMPLIFIED ILLUSTRATION",
+      "sub_at": "close",
+      "_t": [
+       0.03000000000000025,
+       3.830000000000002
+      ],
+      "_tsub": 8.110000000000001
+     },
+     "end": 17.35
+    },
+    {
+     "start": 17.35,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "SHOP OFTEN?",
+       "STORE B WINS"
+      ],
+      "accent": 1,
+      "at": [
+       null,
+       "second"
+      ],
+      "_t": [
+       null,
+       0.8299999999999983
+      ]
+     },
+     "end": 21.13
+    },
+    {
+     "start": 21.13,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "THAT'S",
+       "COSTCO'S BET"
+      ],
+      "accent": 1,
+      "at": [
+       null,
+       "Costco"
+      ],
+      "_t": [
+       null,
+       0.22999999999999687
+      ]
+     },
+     "end": 26.502791666666667
+    }
+   ]
   },
   {
    "id": "s14",
@@ -209,7 +1059,51 @@
    "voice_dur": 12.539,
    "chapter": "PART 4 \u00b7 FEWER CHOICES, BIGGER PACKS",
    "chapter_new": true,
-   "cut": false
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "NEXT:",
+       "THE SHELVES"
+      ],
+      "accent": 1,
+      "chapter": "PART 4 \u00b7 FEWER CHOICES, BIGGER PACKS"
+     },
+     "end": 3.1
+    },
+    {
+     "start": 3.1,
+     "visual": {
+      "type": "grid",
+      "items": [
+       [
+        "COSTCO",
+        4000,
+        "g"
+       ],
+       [
+        "TYPICAL SUPERMARKET",
+        40000,
+        "w"
+       ]
+      ],
+      "unit": 100,
+      "note": "1 SQUARE = 100 PRODUCTS",
+      "at": [
+       "carries",
+       "supermarkets"
+      ],
+      "_t": [
+       1.3899999999999992,
+       5.190000000000001
+      ]
+     },
+     "end": 13.338791666666665
+    }
+   ]
   },
   {
    "id": "s15",
@@ -219,7 +1113,47 @@
    "voice_dur": 16.625,
    "chapter": "PART 4 \u00b7 FEWER CHOICES, BIGGER PACKS",
    "chapter_new": false,
-   "cut": false
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "list",
+      "title": "FEWER ITEMS =",
+      "items": [
+       "MORE VOLUME PER ITEM",
+       "STRONGER PRICE NEGOTIATION",
+       "SIMPLER WAREHOUSES",
+       "FASTER-MOVING INVENTORY"
+      ],
+      "at": [
+       "huge",
+       "negotiate",
+       "simpler",
+       "faster"
+      ],
+      "_t": [
+       1.8400000000000003,
+       5.159999999999999,
+       7.18,
+       8.92
+      ]
+     },
+     "end": 15.65
+    },
+    {
+     "start": 15.65,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "LESS CHOICE",
+       "= LOWER COSTS"
+      ],
+      "accent": 1
+     },
+     "end": 17.075499999999998
+    }
+   ]
   },
   {
    "id": "s15b",
@@ -229,7 +1163,47 @@
    "voice_dur": 21.641,
    "chapter": "PART 4 \u00b7 FEWER CHOICES, BIGGER PACKS",
    "chapter_new": false,
-   "cut": false
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "list",
+      "title": "BIGGER PACKS =",
+      "items": [
+       "MORE UNITS PER TRIP",
+       "FEWER BOXES TO HANDLE",
+       "LESS RESTOCKING",
+       "LOWER COST PER ITEM"
+      ],
+      "at": [
+       "units",
+       "boxes",
+       "pallets",
+       "step"
+      ],
+      "_t": [
+       4.88,
+       8.280000000000001,
+       12.66,
+       18.32
+      ]
+     },
+     "end": 18.29
+    },
+    {
+     "start": 18.29,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "EVERY SKIPPED STEP",
+       "= A LOWER PRICE"
+      ],
+      "accent": 1
+     },
+     "end": 22.090999999999998
+    }
+   ]
   },
   {
    "id": "s16",
@@ -239,7 +1213,47 @@
    "voice_dur": 15.557,
    "chapter": "PART 5 \u00b7 THE $1.50 HOT DOG",
    "chapter_new": true,
-   "cut": false
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "AND THEN,",
+       "THERE'S THE HOT DOG"
+      ],
+      "accent": 1,
+      "chapter": "PART 5 \u00b7 THE $1.50 HOT DOG"
+     },
+     "end": 4.14
+    },
+    {
+     "start": 4.14,
+     "visual": {
+      "type": "bignum",
+      "value": 1.5,
+      "fmt": "${:.2f}",
+      "label": "HOT DOG + SODA",
+      "sub": "REPORTED PRICE SINCE THE 1980s",
+      "sub_at": "since",
+      "_tsub": 2.67
+     },
+     "end": 11.5
+    },
+    {
+     "start": 11.5,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "CFO, 2024 EARNINGS CALL:",
+       "THE PRICE STAYS"
+      ],
+      "accent": 1
+     },
+     "end": 16.357375
+    }
+   ]
   },
   {
    "id": "s17",
@@ -249,7 +1263,45 @@
    "voice_dur": 13.746,
    "chapter": "PART 5 \u00b7 THE $1.50 HOT DOG",
    "chapter_new": false,
-   "cut": false
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "bars",
+      "items": [
+       [
+        "1985 PRICE",
+        1.5,
+        "w"
+       ],
+       [
+        "2024 PRICE",
+        1.5,
+        "g"
+       ],
+       [
+        "1985 PRICE + INFLATION",
+        4.37,
+        "r"
+       ]
+      ],
+      "fmt": "${:.2f}",
+      "title": "THE $1.50 COMBO VS. INFLATION",
+      "at": [
+       "Consumer",
+       "Consumer",
+       "buying"
+      ],
+      "_t": [
+       4.4399999999999995,
+       4.4399999999999995,
+       9.540000000000001
+      ]
+     },
+     "end": 14.196229166666665
+    }
+   ]
   },
   {
    "id": "s18",
@@ -259,7 +1311,79 @@
    "voice_dur": 20.48,
    "chapter": "PART 5 \u00b7 THE $1.50 HOT DOG",
    "chapter_new": false,
-   "cut": false
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "DOES COSTCO PROFIT",
+       "ON THE HOT DOG?"
+      ],
+      "accent": 1
+     },
+     "end": 3.85
+    },
+    {
+     "start": 3.85,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "WE DON'T KNOW."
+      ],
+      "accent": 0
+     },
+     "end": 5.27
+    },
+    {
+     "start": 5.27,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "NOT REPORTED",
+       "SEPARATELY"
+      ],
+      "accent": -1
+     },
+     "end": 6.89
+    },
+    {
+     "start": 6.89,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "A PRICE THAT NEVER CHANGES",
+       "IS A STORY",
+       "PEOPLE REPEAT"
+      ],
+      "accent": 2,
+      "at": [
+       null,
+       "story",
+       "repeat"
+      ],
+      "_t": [
+       null,
+       1.7500000000000009,
+       2.8100000000000014
+      ]
+     },
+     "end": 17.69
+    },
+    {
+     "start": 17.69,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "IT MAKES YOU TRUST",
+       "EVERY OTHER PRICE"
+      ],
+      "accent": 1
+     },
+     "end": 20.93
+    }
+   ]
   },
   {
    "id": "s19",
@@ -269,7 +1393,82 @@
    "voice_dur": 19.087,
    "chapter": "PART 6 \u00b7 THE UPSELL INSIDE THE UPSELL",
    "chapter_new": true,
-   "cut": false
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "ONE FEE",
+       "ISN'T ENOUGH"
+      ],
+      "accent": 1,
+      "chapter": "PART 6 \u00b7 THE UPSELL INSIDE THE UPSELL"
+     },
+     "end": 2.7
+    },
+    {
+     "start": 2.7,
+     "visual": {
+      "type": "cards",
+      "items": [
+       [
+        "EXECUTIVE",
+        "+$65",
+        "UPGRADE ON TOP OF $65"
+       ],
+       [
+        "REWARD",
+        "2%",
+        "BACK \u00b7 MAX $1,250 / YEAR"
+       ]
+      ],
+      "at": [
+       "Executive",
+       "back"
+      ],
+      "_t": [
+       0.029999999999999805,
+       3.1099999999999994
+      ]
+     },
+     "end": 10.78
+    },
+    {
+     "start": 10.78,
+     "visual": {
+      "type": "bignum",
+      "value": 42.3,
+      "fmt": "{:.1f}M",
+      "label": "PAID EXECUTIVE MEMBERS",
+      "count": 1.2
+     },
+     "end": 17.56
+    },
+    {
+     "start": 17.56,
+     "visual": {
+      "type": "stack",
+      "total": 84.1,
+      "parts": [
+       [
+        "EXECUTIVE",
+        42.3,
+        "g"
+       ],
+       [
+        "GOLD STAR & BUSINESS",
+        41.8,
+        "w"
+       ]
+      ],
+      "title": "84.1M PAID MEMBERS",
+      "fmt": "{:.1f}M"
+     },
+     "end": 19.8868125
+    }
+   ]
   },
   {
    "id": "s20",
@@ -279,7 +1478,29 @@
    "voice_dur": 9.427,
    "chapter": "PART 6 \u00b7 THE UPSELL INSIDE THE UPSELL",
    "chapter_new": false,
-   "cut": false
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "list",
+      "title": "EVERY UPGRADE =",
+      "items": [
+       "+$65 FEE INCOME",
+       "A REASON TO SPEND MORE THERE"
+      ],
+      "at": [
+       "adds",
+       "chasing"
+      ],
+      "_t": [
+       0.82,
+       4.079999999999999
+      ]
+     },
+     "end": 9.877312499999999
+    }
+   ]
   },
   {
    "id": "s21",
@@ -289,7 +1510,47 @@
    "voice_dur": 21.455,
    "chapter": "PART 7 \u00b7 IS IT WORTH IT FOR YOU?",
    "chapter_new": true,
-   "cut": false
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "IS THE UPGRADE",
+       "WORTH IT FOR YOU?"
+      ],
+      "accent": 1,
+      "chapter": "PART 7 \u00b7 IS IT WORTH IT FOR YOU?"
+     },
+     "end": 4.62
+    },
+    {
+     "start": 4.62,
+     "visual": {
+      "type": "calc",
+      "rows": [
+       "$65 EXTRA FEE",
+       "\u00f7 2% BACK",
+       "= $3,250 / YEAR",
+       "\u2248 $271 / MONTH"
+      ],
+      "at": [
+       "extra",
+       "divided",
+       "That's",
+       "About"
+      ],
+      "_t": [
+       2.0700000000000003,
+       7.23,
+       9.950000000000001,
+       14.610000000000001
+      ]
+     },
+     "end": 22.25525
+    }
+   ]
   },
   {
    "id": "s22",
@@ -299,7 +1560,37 @@
    "voice_dur": 11.842,
    "chapter": "PART 7 \u00b7 IS IT WORTH IT FOR YOU?",
    "chapter_new": false,
-   "cut": false
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "split",
+      "left": [
+       "SPEND MORE THAN",
+       "$3,250 / YEAR",
+       "EXECUTIVE PAYS OFF"
+      ],
+      "right": [
+       "SPEND LESS THAN",
+       "$3,250 / YEAR",
+       "GOLD STAR IS CHEAPER"
+      ],
+      "note": "ARITHMETIC, NOT FINANCIAL ADVICE",
+      "at": [
+       "more",
+       "less"
+      ],
+      "sub_at": "advice",
+      "_t": [
+       0.24,
+       4.1
+      ],
+      "_tsub": 7.96
+     },
+     "end": 12.292187499999999
+    }
+   ]
   },
   {
    "id": "s22b",
@@ -309,7 +1600,78 @@
    "voice_dur": 28.514,
    "chapter": "PART 8 \u00b7 WHAT COULD BREAK THE LOOP",
    "chapter_new": true,
-   "cut": false
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "NO MODEL",
+       "IS BULLETPROOF"
+      ],
+      "accent": 1,
+      "chapter": "PART 8 \u00b7 WHAT COULD BREAK THE LOOP"
+     },
+     "end": 5.16
+    },
+    {
+     "start": 5.16,
+     "visual": {
+      "type": "donut",
+      "value": 92.3,
+      "label": "THE NUMBER EVERYTHING DEPENDS ON",
+      "sub": "RENEWAL RATE \u00b7 US & CANADA",
+      "sub_at": "stop",
+      "_tsub": 2.3900000000000006
+     },
+     "end": 14.56
+    },
+    {
+     "start": 14.56,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "FEE INCREASES ARE RARE:",
+       "2017 \u2192 2024"
+      ],
+      "accent": 1,
+      "at": [
+       null,
+       "first"
+      ],
+      "_t": [
+       null,
+       3.7300000000000004
+      ]
+     },
+     "end": 21.44
+    },
+    {
+     "start": 21.44,
+     "visual": {
+      "type": "list",
+      "title": "THE RISKS",
+      "items": [
+       "RENEWALS COULD FALL",
+       "RIVALS COULD MATCH PRICES",
+       "THE CARD GETS HARDER TO JUSTIFY"
+      ],
+      "marker": "warn",
+      "at": [
+       "Competition",
+       "match",
+       "harder"
+      ],
+      "_t": [
+       0.029999999999997584,
+       2.8099999999999987,
+       5.969999999999999
+      ]
+     },
+     "end": 29.314125
+    }
+   ]
   },
   {
    "id": "s22c",
@@ -319,7 +1681,55 @@
    "voice_dur": 13.235,
    "chapter": "PART 8 \u00b7 WHAT COULD BREAK THE LOOP",
    "chapter_new": false,
-   "cut": false
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "BUT FOR NOW..."
+      ],
+      "accent": 1
+     },
+     "end": 3.19
+    },
+    {
+     "start": 3.19,
+     "visual": {
+      "type": "bignum",
+      "value": 3.8,
+      "fmt": "+{:.1f}%",
+      "label": "PAID MEMBERS \u00b7 FISCAL 2026",
+      "count": 0.9
+     },
+     "end": 6.45
+    },
+    {
+     "start": 6.45,
+     "visual": {
+      "type": "bignum",
+      "value": 90,
+      "fmt": "{:.0f}%+",
+      "label": "RENEWALS IN COSTCO'S BIGGEST MARKETS",
+      "color": "g",
+      "count": 0.9
+     },
+     "end": 10.67
+    },
+    {
+     "start": 10.67,
+     "visual": {
+      "type": "bignum",
+      "value": 11,
+      "fmt": "+{:.0f}%",
+      "label": "MEMBERSHIP FEE INCOME",
+      "color": "g",
+      "count": 0.9
+     },
+     "end": 13.685374999999999
+    }
+   ]
   },
   {
    "id": "s23",
@@ -329,7 +1739,65 @@
    "voice_dur": 19.598,
    "chapter": "PART 8 \u00b7 WHAT COULD BREAK THE LOOP",
    "chapter_new": false,
-   "cut": false
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "THE REAL",
+       "BUSINESS MODEL"
+      ],
+      "accent": 1
+     },
+     "end": 3.31
+    },
+    {
+     "start": 3.31,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "GROCERIES THAT BARELY MAKE MONEY",
+       "\u2192 YOU KEEP PAYING TO SHOP"
+      ],
+      "accent": 1,
+      "at": [
+       null,
+       "keep"
+      ],
+      "_t": [
+       null,
+       3.3299999999999996
+      ]
+     },
+     "end": 9.71
+    },
+    {
+     "start": 9.71,
+     "visual": {
+      "type": "title",
+      "lines": [
+       "THE PRODUCTS BRING YOU IN.",
+       "THE CARD IS THE PRODUCT."
+      ],
+      "accent": 1,
+      "sub": "SUBSCRIBE FOR WHAT'S BEHIND THE NEXT PRICE",
+      "subscribe": true,
+      "at": [
+       "products",
+       "card"
+      ],
+      "sub_at": "subscribe",
+      "_t": [
+       0.030000000000001137,
+       1.8900000000000006
+      ],
+      "_tsub": 7.130000000000001
+     },
+     "end": 20.047645833333334
+    }
+   ]
   }
  ]
 }

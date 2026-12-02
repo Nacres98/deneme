@@ -70,6 +70,14 @@ def fit(s, max_w, start, weight="ExtraBold"):
     return size
 
 
+def ET(v, i, default):
+    """Start time of element i: word-anchored time if resolved (v['_t']), else the default."""
+    ts = v.get("_t")
+    if ts and i < len(ts) and ts[i] is not None:
+        return ts[i]
+    return default
+
+
 def fmt(spec, v):
     s = spec.format(v)
     return s
@@ -126,15 +134,16 @@ def v_title(img, d, T, W, H, t, dur, v):
     size = min(fit(max(lines, key=len), W - 300, 110, "Black"), 110)
     y0 = H / 2 - (len(lines) - 1) * size * 0.62 - 30
     for i, ln in enumerate(lines):
-        a = appear(t, 0.15 + i * 0.3, 0.5)
-        text_c(d, (W / 2, y0 + i * size * 1.2 + (1 - a) * 30), ln, size, col(T, "g" if i == acc else "w", a), "Black")
+        a = appear(t, ET(v, i, 0.15 + i * 0.3), 0.45)
+        text_c(d, (W / 2, y0 + i * size * 1.2 + (1 - a) * 30), ln, size * (1 + 0.1 * (1 - a)), col(T, "g" if i == acc else "w", a), "Black")
     if v.get("sub"):
         a = appear(t, 0.3 + len(lines) * 0.3, 0.5)
         yb = y0 + len(lines) * size * 1.2 + 10
         d.line((W / 2 - 140, yb - 18, W / 2 + 140, yb - 18), fill=col(T, "g", a), width=6)
         text_c(d, (W / 2, yb + 30), v["sub"], 38, col(T, "dim", a), "Bold")
     if v.get("subscribe"):
-        a = appear(t, dur * 0.7, 0.4)
+        a = appear(t, v.get("_tsub", dur * 0.7), 0.3)
+        a *= 1 + 0.06 * math.sin(t * 6) * a
         f = F(40, "Black"); tw = f.getlength("SUBSCRIBE")
         cx, cy = W / 2, H - 170
         d.rounded_rectangle((cx - tw / 2 - 40, cy - 40, cx + tw / 2 + 40, cy + 40), 40, fill=col(T, "r", a))
@@ -146,8 +155,11 @@ def v_statement(img, d, T, W, H, t, dur, v):
     size = min(fit(max(lines, key=len), W - 320, 96, "Black"), 96)
     y0 = H / 2 - (len(lines) - 1) * size * 0.6
     for i, ln in enumerate(lines):
-        a = appear(t, 0.2 + i * dur * 0.18, 0.5)
-        text_c(d, (W / 2, y0 + i * size * 1.2 + (1 - a) * 24), ln, size, col(T, "g" if i == acc else "w", a), "Black")
+        st = ET(v, i, 0.2 + i * dur * 0.18)
+        a = appear(t, st, 0.4)
+        bob = math.sin((t + i) * 1.3) * 4
+        sc = 1 + 0.12 * (1 - a)
+        text_c(d, (W / 2, y0 + i * size * 1.2 + (1 - a) * 24 + bob), ln, size * sc, col(T, "g" if i == acc else "w", a), "Black")
 
 
 def v_bignum(img, d, T, W, H, t, dur, v):
@@ -156,11 +168,13 @@ def v_bignum(img, d, T, W, H, t, dur, v):
     c = v.get("color", "w")
     size = fit(fmt(v["fmt"], v["value"]), W - 300, 260, "Black")
     a = appear(t, 0.1, 0.4)
-    text_c(d, (W / 2, H / 2 - 40), s, size, col(T, c, a), "Black")
+    bob = math.sin(t * 1.4) * 6
+    pulse = 1 + 0.035 * max(0, math.sin((t - v.get("count", 1.6)) * 2.2)) * (k >= 1)
+    text_c(d, (W / 2, H / 2 - 40 + bob), s, size * pulse * (0.85 + 0.15 * a), col(T, c, a), "Black")
     a2 = appear(t, 0.5, 0.5)
     text_c(d, (W / 2, H / 2 + 120), v["label"], 46, col(T, "g" if c == "w" else "w", a2), "ExtraBold")
     if v.get("sub"):
-        a3 = appear(t, min(dur * 0.5, 4.0), 0.5)
+        a3 = appear(t, v.get("_tsub", min(dur * 0.5, 2.5)), 0.4)
         text_c(d, (W / 2, H / 2 + 190), v["sub"], 32, col(T, "dim", a3), "Bold")
 
 
@@ -173,8 +187,8 @@ def v_bars(img, d, T, W, H, t, dur, v):
     rowh = min(180, 560 / n)
     ytop = H / 2 - rowh * n / 2 + 60
     for i, (lab, val, c) in enumerate(items):
-        st = 0.3 + i * dur * 0.22
-        k = ease((t - st) / 1.1)
+        st = ET(v, i, 0.3 + i * dur * 0.22)
+        k = ease((t - st) / 0.9)
         y = ytop + i * rowh
         d.text((x0 - 30, y), lab, font=F(38, "ExtraBold"), fill=col(T, "w", appear(t, st - 0.2, 0.4)), anchor="rm")
         wbar = max(6, (x1 - x0) * val / mx * k)
@@ -189,8 +203,8 @@ def v_stack(img, d, T, W, H, t, dur, v):
     d.rounded_rectangle((x0, y0, x1, y1), 18, outline=col(T, "dim", 0.6), width=3)
     x = x0
     for i, (lab, val, c) in enumerate(v["parts"]):
-        st = 0.4 + i * dur * 0.3
-        k = ease((t - st) / 1.2)
+        st = ET(v, i, 0.4 + i * dur * 0.3)
+        k = ease((t - st) / 1.0)
         w = (x1 - x0) * val / v["total"]
         if k > 0:
             d.rounded_rectangle((x, y0, x + w * k, y1), 18, fill=col(T, c, 0.9 if c == "g" else 0.25))
@@ -230,8 +244,8 @@ def v_cards(img, d, T, W, H, t, dur, v):
     n = len(v["items"]); cw, ch = 560, 340; gap = 90
     x = W / 2 - (n * cw + (n - 1) * gap) / 2
     for i, (name, price, sub) in enumerate(v["items"]):
-        a = appear(t, 0.3 + i * dur * 0.3, 0.5)
-        y0 = H / 2 - ch / 2 + (1 - a) * 40 - 20
+        a = appear(t, ET(v, i, 0.3 + i * dur * 0.3), 0.4)
+        y0 = H / 2 - ch / 2 + (1 - a) * 60 - 20 + math.sin(t * 1.2 + i) * 6
         c = "g" if i == 0 else "w"
         d.rounded_rectangle((x, y0, x + cw, y0 + ch), 30, fill=col(T, "panel", a), outline=col(T, c, a), width=5)
         d.text((x + 40, y0 + 55), name, font=F(40, "Black"), fill=col(T, c, a), anchor="lm")
@@ -240,7 +254,7 @@ def v_cards(img, d, T, W, H, t, dur, v):
         d.rounded_rectangle((x + cw - 120, y0 + 30, x + cw - 40, y0 + 85), 10, fill=col(T, c, 0.5 * a))
         x += cw + gap
     if v.get("note"):
-        text_c(d, (W / 2, H / 2 + ch / 2 + 60), v["note"], 30, col(T, "dim", appear(t, dur * 0.6, 0.5)), "Bold")
+        text_c(d, (W / 2, H / 2 + ch / 2 + 60), v["note"], 30, col(T, "dim", appear(t, v.get("_tsub", dur * 0.6), 0.5)), "Bold")
 
 
 def v_donut(img, d, T, W, H, t, dur, v):
@@ -252,7 +266,7 @@ def v_donut(img, d, T, W, H, t, dur, v):
     text_c(d, (cx, cy - 10), f"{v['value'] * k:.1f}%", 120, col(T, "w", appear(t, 0.2, 0.4)), "Black")
     text_c(d, (cx, cy + R + 80), v["label"], 42, col(T, "g", appear(t, 0.6, 0.4)), "ExtraBold")
     if v.get("sub"):
-        text_c(d, (cx, cy + R + 135), v["sub"], 32, col(T, "dim", appear(t, dur * 0.65, 0.4)), "Bold")
+        text_c(d, (cx, cy + R + 135), v["sub"], 32, col(T, "dim", appear(t, v.get("_tsub", dur * 0.65), 0.4)), "Bold")
 
 
 def v_flywheel(img, d, T, W, H, t, dur, v):
@@ -270,13 +284,15 @@ def v_flywheel(img, d, T, W, H, t, dur, v):
                (px + 14 * math.cos(tang - 2.4), py + 14 * math.sin(tang - 2.4))]
         d.polygon(pts, fill=col(T, "dim", 0.8))
     seg = dur * 0.85 / n
-    active = int(clamp(t / seg, 0, n - 1 + 0.999)) if t > 0.2 else -1
-    if t > dur * 0.85:
-        active = (int((t - dur * 0.85) / 0.6)) % n
+    starts = [ET(v, i, i * seg) for i in range(n)]
+    active = max([i for i in range(n) if starts[i] <= t], default=-1)
+    loop_from = ET(v, n, dur * 0.85)
+    if t > loop_from:
+        active = (n - 1 + int((t - loop_from) / 0.45)) % n
     for i, name in enumerate(nodes):
         ang = math.radians(-90 + i * 360 / n)
         px, py = cx + R * math.cos(ang), cy + R * math.sin(ang)
-        a = appear(t, i * seg, 0.4)
+        a = appear(t, starts[i] - 0.2, 0.4)
         on = i == active
         f = F(32, "Black"); tw = f.getlength(name)
         d.rounded_rectangle((px - tw / 2 - 28, py - 38, px + tw / 2 + 28, py + 38), 38,
@@ -291,7 +307,7 @@ def v_list(img, d, T, W, H, t, dur, v):
     gap = 110; y0 = H / 2 - (n - 1) * gap / 2 + 50
     xl = W / 2 - 520
     for i, it in enumerate(items):
-        a = appear(t, 0.5 + i * dur * 0.7 / n, 0.45)
+        a = appear(t, ET(v, i, 0.5 + i * dur * 0.7 / n), 0.35)
         y = y0 + i * gap
         warn = v.get("marker") == "warn"
         d.ellipse((xl - 24, y - 24, xl + 24, y + 24), fill=col(T, "r" if warn else "g", a))
@@ -300,6 +316,10 @@ def v_list(img, d, T, W, H, t, dur, v):
         else:
             d.line((xl - 10, y, xl - 2, y + 9), fill=col(T, "panel", a), width=6)
             d.line((xl - 2, y + 9, xl + 12, y - 9), fill=col(T, "panel", a), width=6)
+        newest = all(ET(v, j, 0.5 + j * dur * 0.7 / n) > t for j in range(i + 1, n))
+        if a > 0 and newest:  # highlight bar behind the item being talked about
+            tw = F(54, "ExtraBold").getlength(it)
+            d.rounded_rectangle((xl + 40, y - 40, xl + 40 + (tw + 50) * a, y + 40), 16, fill=col(T, "g", 0.16 * a))
         d.text((xl + 60 + (1 - a) * 40, y), it, font=F(54, "ExtraBold"), fill=col(T, "w", a), anchor="lm")
 
 
@@ -310,8 +330,8 @@ def v_grid(img, d, T, W, H, t, dur, v):
     y = (H - tot_h) / 2 + 20
     for i, (lab, val, c) in enumerate(items):
         n = int(val / unit)
-        st = 0.4 + i * dur * 0.35
-        k = ease((t - st) / 2.0)
+        st = ET(v, i, 0.4 + i * dur * 0.35)
+        k = ease((t - st) / 1.6)
         rows = math.ceil(n / cols)
         gw = cols * (cell + gap)
         x0 = W / 2 - gw / 2 + 230
@@ -333,7 +353,7 @@ def v_calc(img, d, T, W, H, t, dur, v):
     x0, y0 = W / 2 - pw / 2, H / 2 - ph / 2 + 30
     d.rounded_rectangle((x0, y0, x0 + pw, y0 + ph), 30, fill=col(T, "panel", 0.95), outline=col(T, "dim", 0.5), width=3)
     for i, r in enumerate(rows):
-        a = appear(t, 0.4 + i * dur * 0.75 / n, 0.4)
+        a = appear(t, ET(v, i, 0.4 + i * dur * 0.75 / n), 0.35)
         c = "g" if r.startswith("=") else ("dim" if r.startswith("≈") else "w")
         if r.startswith("="):
             d.line((x0 + 60, y0 + 40 + i * 120 + 5, x0 + pw - 60, y0 + 40 + i * 120 + 5), fill=col(T, "dim", a), width=3)
@@ -341,8 +361,8 @@ def v_calc(img, d, T, W, H, t, dur, v):
 
 
 def v_split(img, d, T, W, H, t, dur, v):
-    for side, key, c, st in ((0, "left", "g", 0.3), (1, "right", "w", dur * 0.35)):
-        a = appear(t, st, 0.5)
+    for side, key, c, st in ((0, "left", "g", ET(v, 0, 0.3)), (1, "right", "w", ET(v, 1, dur * 0.35))):
+        a = appear(t, st, 0.4)
         x0 = 160 if side == 0 else W / 2 + 40
         x1 = W / 2 - 40 if side == 0 else W - 160
         d.rounded_rectangle((x0, 260, x1, 780), 30, fill=col(T, "panel", a), outline=col(T, c, a), width=5)
@@ -351,7 +371,7 @@ def v_split(img, d, T, W, H, t, dur, v):
         text_c(d, ((x0 + x1) / 2, 480), l2, 90, col(T, "w", a), "Black")
         text_c(d, ((x0 + x1) / 2, 640), l3, 46, col(T, c, a), "Black")
     if v.get("note"):
-        text_c(d, (W / 2, 870), v["note"], 30, col(T, "dim", appear(t, dur * 0.6, 0.5)), "Bold")
+        text_c(d, (W / 2, 870), v["note"], 30, col(T, "dim", appear(t, v.get("_tsub", dur * 0.6), 0.5)), "Bold")
 
 
 def v_kinetic(img, d, T, W, H, t, dur, v):
@@ -392,7 +412,7 @@ def v_cardreveal(img, d, T, W, H, t, dur, v):
         img.alpha_composite(gl.filter(ImageFilter.GaussianBlur(120)))
         img.alpha_composite(card, (int(W / 2 - card.width / 2), int(H / 2 - card.height / 2 - 40 + (1 - k) * 200)))
     a = appear(t, 1.2, 0.4)
-    ImageDraw.Draw(img).text((W / 2, H - 150), v["caption"], font=F(64, "Black"), fill=col(T, "w", a), anchor="mm")
+    ImageDraw.Draw(img).text((W / 2, H - 215), v["caption"], font=F(64, "Black"), fill=col(T, "w", a), anchor="mm")
 
 
 VISUALS = {k[2:]: f for k, f in globals().items() if k.startswith("v_")}
@@ -426,6 +446,70 @@ def make_voice(proj, spec, draft):
     return vdir
 
 
+def scene_words(vdir, sid):
+    """Whisper word timings of a scene's narration (cached next to the wav)."""
+    cache = vdir / f"{sid}.words.json"
+    wav = vdir / f"{sid}.wav"
+    if cache.exists() and cache.stat().st_mtime >= wav.stat().st_mtime:
+        return json.loads(cache.read_text())
+    words = voice.whisper_words(wav)
+    cache.write_text(json.dumps(words))
+    return words
+
+
+def find_anchor(words, key, after=0):
+    """Index of the first word at/after `after` that matches `key` (one or more words, prefix match)."""
+    toks = [voice.norm(k) for k in key.split()]
+    for i in range(after, len(words)):
+        ok = True
+        for j, k in enumerate(toks):
+            if i + j >= len(words):
+                ok = False; break
+            n = voice.norm(words[i + j]["w"])
+            if not (n == k or (len(k) >= 3 and n.startswith(k))):
+                ok = False; break
+        if ok:
+            return i
+    return None
+
+
+ELEMENT_KEYS = ("at",)
+
+
+def resolve_beats(scene, words, lead):
+    """-> list of beats [{start, visual}] with element anchor times resolved relative to each beat start."""
+    beats = [{"at": None, "visual": scene["visual"]}] + scene.get("beats", [])
+    out, idx = [], 0
+    for k, bt in enumerate(beats):
+        start = 0.0
+        if bt.get("at"):
+            i = find_anchor(words, bt["at"], idx)
+            if i is None:
+                print(f"[anchor] {scene['id']}: beat '{bt['at']}' not found; skipped"); continue
+            start = max(0.0, lead + words[i]["s"] - 0.15); idx = i
+        v = dict(bt["visual"])
+        el_idx = idx
+        if v.get("at"):
+            ts = []
+            for key in v["at"]:
+                if not key:
+                    ts.append(None); continue
+                i = find_anchor(words, key, el_idx)
+                if i is None:
+                    print(f"[anchor] {scene['id']}: element '{key}' not found"); ts.append(None); continue
+                el_idx = i
+                ts.append(max(0.0, lead + words[i]["s"] - 0.12 - start))
+            v["_t"] = ts
+        if v.get("sub_at"):
+            i = find_anchor(words, v["sub_at"], idx)
+            if i is not None:
+                v["_tsub"] = max(0.0, lead + words[i]["s"] - 0.12 - start)
+        out.append({"start": round(start, 3), "visual": v})
+    for k in range(len(out)):
+        out[k]["end"] = out[k + 1]["start"] if k + 1 < len(out) else None
+    return out
+
+
 def build_timeline(proj, spec, vdir):
     pad = spec.get("pad", 0.45)
     t = 0.0; tl = []; chapter = None
@@ -438,9 +522,15 @@ def build_timeline(proj, spec, vdir):
         pd = spec.get("pad_overrides", {}).get(s["id"], pad)
         dur = vdur + pd + (0.35 if new_ch else 0)
         lead = 0.35 if new_ch else (0.0 if s["id"] in spec.get("pad_overrides", {}) else 0.1)
+        words = scene_words(vdir, s["id"])
+        beats = resolve_beats(s, words, lead)
+        for b_ in beats:
+            if b_["end"] is None:
+                b_["end"] = dur
         tl.append({"id": s["id"], "t0": round(t, 3), "dur": round(dur, 3), "voice_at": round(t + lead, 3),
                    "voice_dur": round(vdur, 3), "chapter": chapter, "chapter_new": bool(new_ch),
-                   "cut": s["id"] in spec.get("pad_overrides", {})})
+                   "cut": s["id"] in spec.get("pad_overrides", {}), "beats": beats,
+                   "words": [{"w": w["w"], "s": round(t + lead + w["s"], 3), "e": round(t + lead + w["e"], 3)} for w in words]})
         t += dur
     return tl, t
 
@@ -452,7 +542,7 @@ def captions_srt(proj, spec, vdir, tl):
     out = []; n = 1
     for s, seg in zip(spec["scenes"], tl):
         try:
-            words = voice.whisper_words(vdir / f"{s['id']}.wav")
+            words = scene_words(vdir, s["id"])
         except Exception as e:  # fall back to even spacing
             print("[srt] whisper failed, even spacing:", e)
             ws = s["text"].split(); step = seg["voice_dur"] / len(ws)
@@ -489,17 +579,92 @@ def make_audio(proj, spec, vdir, tl, total):
 
 
 # ------------------------------------------------------------------ render
-def render_scene_frame(chrome, T, W, H, scene, seg, t):
-    v = scene["visual"]
+class Ambient:
+    """Slow drifting particles + a wandering soft light: the frame is never fully still."""
+    def __init__(self, T, W, H, seed=11):
+        r = np.random.default_rng(seed)
+        self.p = [(r.uniform(0, W), r.uniform(0, H), r.uniform(6, 22), r.uniform(2, 5), r.uniform(18, 55)) for _ in range(26)]
+        light = Image.new("RGBA", (900, 900), (0, 0, 0, 0))
+        ImageDraw.Draw(light).ellipse((150, 150, 750, 750), fill=T["g"] + (38,))
+        self.light = light.filter(ImageFilter.GaussianBlur(140))
+        self.T, self.W, self.H = T, W, H
+
+    def draw(self, img, gt):
+        W, H = self.W, self.H
+        lx = W * 0.5 + math.sin(gt * 0.11) * W * 0.32 - 450
+        ly = H * 0.5 + math.cos(gt * 0.08) * H * 0.25 - 450
+        img.alpha_composite(self.light, (int(lx), int(ly)))
+        d = ImageDraw.Draw(img)
+        for x, y, sp, r, al in self.p:
+            yy = (y - sp * gt) % (H + 40) - 20
+            xx = x + math.sin(gt * 0.4 + y) * 12
+            d.ellipse((xx - r, yy - r, xx + r, yy + r), fill=(200, 235, 215, int(al * 0.35)))
+
+
+def draw_subtitle(img, T, W, H, words, gt):
+    """One line of the narration at the bottom; the word being spoken is highlighted."""
+    if not words:
+        return
+    cur = None
+    for i, w in enumerate(words):
+        if w["s"] - 0.05 <= gt <= w["e"] + 0.25:
+            cur = i
+    if cur is None:
+        return
+    # chunk = sentence-aware group of <= 6 words containing cur
+    starts = [0]
+    for i in range(1, len(words)):
+        prev = words[i - 1]["w"]
+        if i - starts[-1] >= 6 or prev.endswith((".", "?", "!", ",")) and i - starts[-1] >= 3 or prev.endswith((".", "?", "!")):
+            starts.append(i)
+    c0 = max(st for st in starts if st <= cur)
+    nxt = [st for st in starts if st > c0]
+    chunk = words[c0:(nxt[0] if nxt else len(words))]
+    toks = [w["w"] for w in chunk]
+    txt = re.sub(r"(\d) ([.,]\d)", r"\1\2", " ".join(toks)); txt = re.sub(r"(\d) %", r"\1%", txt)
+    f = F(40, "ExtraBold")
+    d = ImageDraw.Draw(img)
+    tw = f.getlength(txt); x = W / 2 - tw / 2; y = H - 118
+    d.rounded_rectangle((x - 26, y - 34, x + tw + 26, y + 34), 18, fill=(6, 10, 22, 190))
+    for j, w in enumerate(chunk):
+        tok = re.sub(r"^([.,%])", r"\1", w["w"])
+        glue = j > 0 and re.match(r"^[.,%]\d*", w["w"]) and toks[j - 1][-1:].isdigit()
+        if glue:
+            x -= f.getlength(" ")
+        on = c0 + j == cur
+        d.text((x, y), tok, font=f, fill=(T["g"] if on else T["w"]) + (255,), anchor="lm")
+        x += f.getlength(tok + " ")
+
+
+def render_scene_frame(chrome, T, W, H, scene, seg, t, ambient=None, subs=True):
+    gt = seg["t0"] + t
     base, _ = chrome.frame(seg["chapter"], 0 if seg["chapter_new"] else None, scene.get("source"), t)
-    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    VISUALS[v["type"]](layer, ImageDraw.Draw(layer), T, W, H, t, seg["dur"], v)
-    # slow push-in on the content only (brand, chapter and source stay put); hook scenes push harder
-    z = 1 + (v.get("zoom", 1.025) - 1) * clamp(t / seg["dur"])
-    if z > 1.001:
-        cw, ch = W / z, H / z
-        layer = layer.resize((W, H), Image.BILINEAR, box=((W - cw) / 2, (H - ch) / 2, (W + cw) / 2, (H + ch) / 2))
-    base.alpha_composite(layer)
+    if ambient:
+        ambient.draw(base, gt)
+    beats = seg.get("beats") or [{"start": 0.0, "end": seg["dur"], "visual": scene["visual"]}]
+    bi = max(i for i, b_ in enumerate(beats) if b_["start"] <= t or i == 0)
+    TR = 0.35
+
+    def beat_layer(b_, alpha, dy, scale):
+        v = b_["visual"]; lt = max(0.0, t - b_["start"]); bd = b_["end"] - b_["start"]
+        layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        VISUALS[v["type"]](layer, ImageDraw.Draw(layer), T, W, H, lt, bd, v)
+        z = (1 + (v.get("zoom", 1.03) - 1) * clamp(lt / max(bd, 0.1))) * scale
+        if abs(z - 1) > 0.001 or dy:
+            cw, ch = W / z, H / z
+            layer = layer.resize((W, H), Image.BILINEAR, box=((W - cw) / 2, (H - ch) / 2 - dy, (W + cw) / 2, (H + ch) / 2 - dy))
+        if alpha < 1:
+            layer.putalpha(layer.getchannel("A").point(lambda q: int(q * alpha)))
+        return layer
+
+    b_ = beats[bi]; k = clamp((t - b_["start"]) / TR) if bi > 0 else 1.0
+    if k < 1 and bi > 0:
+        base.alpha_composite(beat_layer(beats[bi - 1], 1 - k, 60 * k, 1.0))
+        base.alpha_composite(beat_layer(b_, ease(k), 0, 0.94 + 0.06 * ease(k)))
+    else:
+        base.alpha_composite(beat_layer(b_, 1.0, 0, 1.0))
+    if subs:
+        draw_subtitle(base, T, W, H, seg.get("words"), gt)
     if not seg.get("cut"):
         fade = min(1, t / 0.25, (seg["dur"] - t) / 0.25)
         if fade < 1:
@@ -522,10 +687,12 @@ def main():
     T = THEMES[spec["theme"]]; W, H, fps = spec["width"], spec["height"], spec["fps"]
     chrome = Chrome(T, W, H, spec["brand"])
     scenes = {s["id"]: s for s in spec["scenes"]}
+    ambient = Ambient(T, W, H) if spec.get("ambient", True) else None
+    subs = spec.get("subtitles", True)
 
     vdir = make_voice(proj, spec, a.draft)
     tl, total = build_timeline(proj, spec, vdir)
-    (proj / "build" / "timeline.json").write_text(json.dumps({"total": total, "scenes": tl}, indent=1))
+    (proj / "build" / "timeline.json").write_text(json.dumps({"total": total, "scenes": [{k: v for k, v in x.items() if k != "words"} for x in tl]}, indent=1))
     print(f"[timeline] {len(tl)} scenes, {total / 60:.2f} min")
 
     only = set(x for x in a.only.split(",") if x)
@@ -534,7 +701,7 @@ def main():
         for seg in tl:
             if only and seg["id"] not in only:
                 continue
-            render_scene_frame(chrome, T, W, H, scenes[seg["id"]], seg, seg["dur"] * 0.75).convert("RGB").save(sd / f"{seg['id']}.jpg", quality=88)
+            render_scene_frame(chrome, T, W, H, scenes[seg["id"]], seg, seg["dur"] * 0.75, ambient, subs).convert("RGB").save(sd / f"{seg['id']}.jpg", quality=88)
         print("[still] written to", sd)
         return
 
@@ -558,7 +725,7 @@ def main():
             static_ok = False
             if static_ok and last is not None:
                 ff.stdin.write(last); continue
-            buf = render_scene_frame(chrome, T, W, H, sc, seg, t).convert("RGB").tobytes()
+            buf = render_scene_frame(chrome, T, W, H, sc, seg, t, ambient, subs).convert("RGB").tobytes()
             if static_ok:
                 last = buf
             ff.stdin.write(buf)
