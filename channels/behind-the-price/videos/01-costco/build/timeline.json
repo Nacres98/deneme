@@ -1,0 +1,266 @@
+{
+ "total": 491.05,
+ "scenes": [
+  {
+   "id": "s01",
+   "t0": 0.0,
+   "dur": 21.65,
+   "voice_at": 0.1,
+   "voice_dur": 21.2,
+   "chapter": null,
+   "chapter_new": false
+  },
+  {
+   "id": "s02",
+   "t0": 21.65,
+   "dur": 14.15,
+   "voice_at": 21.75,
+   "voice_dur": 13.7,
+   "chapter": null,
+   "chapter_new": false
+  },
+  {
+   "id": "s03",
+   "t0": 35.8,
+   "dur": 13.225,
+   "voice_at": 36.25,
+   "voice_dur": 12.425,
+   "chapter": "PART 1 \u00b7 THE 3-CENT BUSINESS",
+   "chapter_new": true
+  },
+  {
+   "id": "s04",
+   "t0": 49.025,
+   "dur": 16.35,
+   "voice_at": 49.125,
+   "voice_dur": 15.9,
+   "chapter": "PART 1 \u00b7 THE 3-CENT BUSINESS",
+   "chapter_new": false
+  },
+  {
+   "id": "s04b",
+   "t0": 65.375,
+   "dur": 19.7,
+   "voice_at": 65.475,
+   "voice_dur": 19.25,
+   "chapter": "PART 1 \u00b7 THE 3-CENT BUSINESS",
+   "chapter_new": false
+  },
+  {
+   "id": "s05",
+   "t0": 85.075,
+   "dur": 13.225,
+   "voice_at": 85.175,
+   "voice_dur": 12.775,
+   "chapter": "PART 1 \u00b7 THE 3-CENT BUSINESS",
+   "chapter_new": false
+  },
+  {
+   "id": "s06",
+   "t0": 98.3,
+   "dur": 18.825,
+   "voice_at": 98.75,
+   "voice_dur": 18.025,
+   "chapter": "PART 2 \u00b7 THE MEMBERSHIP MACHINE",
+   "chapter_new": true
+  },
+  {
+   "id": "s07",
+   "t0": 117.125,
+   "dur": 15.3,
+   "voice_at": 117.225,
+   "voice_dur": 14.85,
+   "chapter": "PART 2 \u00b7 THE MEMBERSHIP MACHINE",
+   "chapter_new": false
+  },
+  {
+   "id": "s08",
+   "t0": 132.425,
+   "dur": 6.75,
+   "voice_at": 132.525,
+   "voice_dur": 6.3,
+   "chapter": "PART 2 \u00b7 THE MEMBERSHIP MACHINE",
+   "chapter_new": false
+  },
+  {
+   "id": "s08b",
+   "t0": 139.175,
+   "dur": 17.75,
+   "voice_at": 139.275,
+   "voice_dur": 17.3,
+   "chapter": "PART 2 \u00b7 THE MEMBERSHIP MACHINE",
+   "chapter_new": false
+  },
+  {
+   "id": "s09",
+   "t0": 156.925,
+   "dur": 15.975,
+   "voice_at": 157.025,
+   "voice_dur": 15.525,
+   "chapter": "PART 2 \u00b7 THE MEMBERSHIP MACHINE",
+   "chapter_new": false
+  },
+  {
+   "id": "s10",
+   "t0": 172.9,
+   "dur": 18.725,
+   "voice_at": 173.0,
+   "voice_dur": 18.275,
+   "chapter": "PART 2 \u00b7 THE MEMBERSHIP MACHINE",
+   "chapter_new": false
+  },
+  {
+   "id": "s11",
+   "t0": 191.625,
+   "dur": 17.1,
+   "voice_at": 192.075,
+   "voice_dur": 16.3,
+   "chapter": "PART 3 \u00b7 WHY PEOPLE KEEP PAYING",
+   "chapter_new": true
+  },
+  {
+   "id": "s12",
+   "t0": 208.725,
+   "dur": 18.625,
+   "voice_at": 208.825,
+   "voice_dur": 18.175,
+   "chapter": "PART 3 \u00b7 WHY PEOPLE KEEP PAYING",
+   "chapter_new": false
+  },
+  {
+   "id": "s13",
+   "t0": 227.35,
+   "dur": 14.425,
+   "voice_at": 227.45,
+   "voice_dur": 13.975,
+   "chapter": "PART 3 \u00b7 WHY PEOPLE KEEP PAYING",
+   "chapter_new": false
+  },
+  {
+   "id": "s13b",
+   "t0": 241.775,
+   "dur": 21.825,
+   "voice_at": 241.875,
+   "voice_dur": 21.375,
+   "chapter": "PART 3 \u00b7 WHY PEOPLE KEEP PAYING",
+   "chapter_new": false
+  },
+  {
+   "id": "s14",
+   "t0": 263.6,
+   "dur": 14.5,
+   "voice_at": 264.05,
+   "voice_dur": 13.7,
+   "chapter": "PART 4 \u00b7 FEWER CHOICES, BIGGER PACKS",
+   "chapter_new": true
+  },
+  {
+   "id": "s15",
+   "t0": 278.1,
+   "dur": 17.175,
+   "voice_at": 278.2,
+   "voice_dur": 16.725,
+   "chapter": "PART 4 \u00b7 FEWER CHOICES, BIGGER PACKS",
+   "chapter_new": false
+  },
+  {
+   "id": "s15b",
+   "t0": 295.275,
+   "dur": 20.05,
+   "voice_at": 295.375,
+   "voice_dur": 19.6,
+   "chapter": "PART 4 \u00b7 FEWER CHOICES, BIGGER PACKS",
+   "chapter_new": false
+  },
+  {
+   "id": "s16",
+   "t0": 315.325,
+   "dur": 16.875,
+   "voice_at": 315.775,
+   "voice_dur": 16.075,
+   "chapter": "PART 5 \u00b7 THE $1.50 HOT DOG",
+   "chapter_new": true
+  },
+  {
+   "id": "s17",
+   "t0": 332.2,
+   "dur": 16.325,
+   "voice_at": 332.3,
+   "voice_dur": 15.875,
+   "chapter": "PART 5 \u00b7 THE $1.50 HOT DOG",
+   "chapter_new": false
+  },
+  {
+   "id": "s18",
+   "t0": 348.525,
+   "dur": 19.25,
+   "voice_at": 348.625,
+   "voice_dur": 18.8,
+   "chapter": "PART 5 \u00b7 THE $1.50 HOT DOG",
+   "chapter_new": false
+  },
+  {
+   "id": "s19",
+   "t0": 367.775,
+   "dur": 20.7,
+   "voice_at": 368.225,
+   "voice_dur": 19.9,
+   "chapter": "PART 6 \u00b7 THE UPSELL INSIDE THE UPSELL",
+   "chapter_new": true
+  },
+  {
+   "id": "s20",
+   "t0": 388.475,
+   "dur": 12.625,
+   "voice_at": 388.575,
+   "voice_dur": 12.175,
+   "chapter": "PART 6 \u00b7 THE UPSELL INSIDE THE UPSELL",
+   "chapter_new": false
+  },
+  {
+   "id": "s21",
+   "t0": 401.1,
+   "dur": 20.25,
+   "voice_at": 401.55,
+   "voice_dur": 19.45,
+   "chapter": "PART 7 \u00b7 IS IT WORTH IT FOR YOU?",
+   "chapter_new": true
+  },
+  {
+   "id": "s22",
+   "t0": 421.35,
+   "dur": 12.8,
+   "voice_at": 421.45,
+   "voice_dur": 12.35,
+   "chapter": "PART 7 \u00b7 IS IT WORTH IT FOR YOU?",
+   "chapter_new": false
+  },
+  {
+   "id": "s22b",
+   "t0": 434.15,
+   "dur": 23.675,
+   "voice_at": 434.6,
+   "voice_dur": 22.875,
+   "chapter": "PART 8 \u00b7 WHAT COULD BREAK THE LOOP",
+   "chapter_new": true
+  },
+  {
+   "id": "s22c",
+   "t0": 457.825,
+   "dur": 14.95,
+   "voice_at": 457.925,
+   "voice_dur": 14.5,
+   "chapter": "PART 8 \u00b7 WHAT COULD BREAK THE LOOP",
+   "chapter_new": false
+  },
+  {
+   "id": "s23",
+   "t0": 472.775,
+   "dur": 18.275,
+   "voice_at": 472.875,
+   "voice_dur": 17.825,
+   "chapter": "PART 8 \u00b7 WHAT COULD BREAK THE LOOP",
+   "chapter_new": false
+  }
+ ]
+}

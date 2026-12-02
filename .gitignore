@@ -17,3 +17,6 @@ projects/*/build/*.f32
 projects/*/audio/voice/*.wav
 projects/*/previews/stills/
 voice/raw/
+channels/*/videos/*/build/stills/
+channels/*/videos/*/audio/*/_kokoro.py
+channels/*/videos/*/audio/*/job.json
