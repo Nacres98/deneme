@@ -26,3 +26,4 @@ panel_dist/
 channels/*/shorts/*/build/stills/
 channels/*/shorts/*/audio/*/_kokoro.py
 channels/*/shorts/*/audio/*/job.json
+channels/*/voice_previews/*.mp3
