@@ -1,0 +1,815 @@
+1
+00:00:00,100 --> 00:00:03,760
+Last year, Costco sold almost $300 billion worth
+
+2
+00:00:03,760 --> 00:00:07,359
+of stuff — groceries, TVs, tires, gas, giant
+
+3
+00:00:07,359 --> 00:00:08,459
+tubs of peanut butter.
+
+4
+00:00:08,839 --> 00:00:10,419
+And out of every dollar you spent there,
+
+5
+00:00:10,580 --> 00:00:12,019
+Costco kept about three cents.
+
+6
+00:00:12,539 --> 00:00:14,419
+So how does a company with margins that
+
+7
+00:00:14,419 --> 00:00:16,560
+thin end up making more than $9 billion
+
+8
+00:00:16,560 --> 00:00:17,320
+a year?
+
+9
+00:00:17,720 --> 00:00:19,760
+The answer is probably sitting in your wallet.
+
+10
+00:00:19,940 --> 00:00:20,500
+It's the card.
+
+11
+00:00:21,750 --> 00:00:24,509
+Today, we're going behind the price at Costco,
+
+12
+00:00:24,949 --> 00:00:27,329
+using the company's own numbers to see where
+
+13
+00:00:27,329 --> 00:00:28,890
+the money really comes from.
+
+14
+00:00:29,370 --> 00:00:31,189
+And by the end, you'll know whether the
+
+15
+00:00:31,189 --> 00:00:34,269
+most expensive Costco card is actually worth it
+
+16
+00:00:34,269 --> 00:00:34,710
+for you.
+
+17
+00:00:36,250 --> 00:00:38,549
+Let's start with the part everyone sees.
+
+18
+00:00:39,270 --> 00:00:42,030
+In fiscal year 2026, which ended in late
+
+19
+00:00:42,030 --> 00:00:45,269
+August, cost co -reported two hundred ninety seven
+
+20
+00:00:45,269 --> 00:00:47,810
+point two billion dollars in net sales
+
+21
+00:00:49,125 --> 00:00:51,645
+Net income for the same year was about
+
+22
+00:00:51,645 --> 00:00:53,085
+$9 .2 billion.
+
+23
+00:00:53,585 --> 00:00:55,924
+Put those two numbers side by side and
+
+24
+00:00:55,924 --> 00:00:56,924
+the gap is enormous.
+
+25
+00:00:57,765 --> 00:01:00,125
+Net income is only about 3 % of
+
+26
+00:01:00,125 --> 00:01:00,465
+sales.
+
+27
+00:01:01,064 --> 00:01:03,304
+That's roughly 3 cents of profit on every
+
+28
+00:01:03,304 --> 00:01:04,164
+dollar of stuff.
+
+29
+00:01:05,474 --> 00:01:07,375
+Here's a quick way to think about it.
+
+30
+00:01:07,794 --> 00:01:10,054
+Net sales is everything shoppers paid at the
+
+31
+00:01:10,054 --> 00:01:10,474
+register.
+
+32
+00:01:11,094 --> 00:01:13,694
+Net income is what's left after Costco pays
+
+33
+00:01:13,694 --> 00:01:16,375
+for the products, the workers, the warehouses, the
+
+34
+00:01:16,375 --> 00:01:17,594
+trucks and the taxes.
+
+35
+00:01:18,274 --> 00:01:20,194
+For most of what's on the shelves, Costco
+
+36
+00:01:20,194 --> 00:01:22,714
+passes almost all of your money straight through
+
+37
+00:01:22,714 --> 00:01:24,054
+to the companies that made it.
+
+38
+00:01:25,174 --> 00:01:26,474
+And that's on purpose.
+
+39
+00:01:27,474 --> 00:01:29,914
+Costco keeps its prices low enough that shopping
+
+40
+00:01:29,914 --> 00:01:32,114
+anywhere else can feel a little silly.
+
+41
+00:01:32,575 --> 00:01:35,094
+But a business can't run on good vibes.
+
+42
+00:01:35,254 --> 00:01:36,594
+So where does the rest of the money
+
+43
+00:01:36,594 --> 00:01:37,174
+come from?
+
+44
+00:01:38,750 --> 00:01:41,170
+To shop at Costco, you pay first.
+
+45
+00:01:41,730 --> 00:01:42,430
+In the U .S.
+
+46
+00:01:42,430 --> 00:01:45,290
+and Canada, a basic gold star membership costs
+
+47
+00:01:45,290 --> 00:01:48,769
+$65 a year and the executive tier costs
+
+48
+00:01:48,769 --> 00:01:49,769
+$130.
+
+49
+00:01:50,370 --> 00:01:53,349
+Those prices went up on September 1, 2024,
+
+50
+00:01:53,870 --> 00:01:55,769
+the first increase since 2017.
+
+51
+00:01:57,224 --> 00:01:59,524
+Now, multiply that by the members.
+
+52
+00:02:00,104 --> 00:02:03,184
+At the end of fiscal 2026, Costco had
+
+53
+00:02:03,184 --> 00:02:07,625
+84 .1 million paid members and 150 .4
+
+54
+00:02:07,625 --> 00:02:10,625
+million cardholders once you count the extra household
+
+55
+00:02:10,625 --> 00:02:11,164
+cards.
+
+56
+00:02:12,525 --> 00:02:14,765
+All of that added up to about $5
+
+57
+00:02:14,765 --> 00:02:18,125
+.9 billion in membership fees for the year.
+
+58
+00:02:19,275 --> 00:02:21,694
+Split that across the members and it works
+
+59
+00:02:21,694 --> 00:02:24,335
+out to roughly seventy dollars per paid member
+
+60
+00:02:24,335 --> 00:02:26,995
+per year, a blend of basic cards and
+
+61
+00:02:26,995 --> 00:02:28,075
+executive cards.
+
+62
+00:02:28,575 --> 00:02:31,215
+That's our own math from Costco's numbers, but
+
+63
+00:02:31,215 --> 00:02:33,194
+it shows how steady this money is.
+
+64
+00:02:33,675 --> 00:02:35,295
+It doesn't depend on what you put in
+
+65
+00:02:35,295 --> 00:02:35,735
+your cart.
+
+66
+00:02:37,025 --> 00:02:38,724
+Here's where it gets interesting.
+
+67
+00:02:39,405 --> 00:02:42,925
+Costco's operating income, roughly the profit from running
+
+68
+00:02:42,925 --> 00:02:45,865
+the business before interest and taxes, was about
+
+69
+00:02:45,865 --> 00:02:47,425
+$11 .7 billion.
+
+70
+00:02:48,605 --> 00:02:51,305
+Membership fees alone are equal to about half
+
+71
+00:02:51,305 --> 00:02:51,765
+of that.
+
+72
+00:02:53,000 --> 00:02:54,620
+Think about what that means.
+
+73
+00:02:55,080 --> 00:02:57,659
+By our math, selling hundreds of billions of
+
+74
+00:02:57,659 --> 00:03:00,580
+dollars of goods leaves roughly the same operating
+
+75
+00:03:00,580 --> 00:03:02,240
+profit as selling the cards.
+
+76
+00:03:02,800 --> 00:03:04,479
+And the card money is a very different
+
+77
+00:03:04,479 --> 00:03:05,159
+kind of money.
+
+78
+00:03:05,620 --> 00:03:08,099
+There's no product to buy, ship, or stock.
+
+79
+00:03:08,819 --> 00:03:10,439
+Members pay it upfront once a year.
+
+80
+00:03:12,074 --> 00:03:14,714
+A fee model only works if people come
+
+81
+00:03:14,714 --> 00:03:15,074
+back.
+
+82
+00:03:15,514 --> 00:03:16,074
+And they do.
+
+83
+00:03:16,534 --> 00:03:19,514
+In the US and Canada, Costco's renewal rate
+
+84
+00:03:19,514 --> 00:03:22,554
+was 92 .3 % in the last quarter
+
+85
+00:03:22,554 --> 00:03:24,155
+of fiscal 2026.
+
+86
+00:03:24,774 --> 00:03:27,774
+Worldwide, it was 89 .8%.
+
+87
+00:03:28,824 --> 00:03:30,284
+The reason is a loop.
+
+88
+00:03:30,905 --> 00:03:34,064
+Low prices attract members, members pay fees and
+
+89
+00:03:34,064 --> 00:03:34,685
+buy a lot.
+
+90
+00:03:35,125 --> 00:03:38,125
+All that volume gives Costco huge buying power
+
+91
+00:03:38,125 --> 00:03:40,924
+with suppliers, buying power lowers costs.
+
+92
+00:03:41,564 --> 00:03:44,524
+Lower costs allow even lower prices, and lower
+
+93
+00:03:44,524 --> 00:03:46,064
+prices attract more members.
+
+94
+00:03:47,449 --> 00:03:49,909
+The fee is what keeps the loop spinning,
+
+95
+00:03:50,209 --> 00:03:52,750
+because membership money covers so much of the
+
+96
+00:03:52,750 --> 00:03:55,369
+profit Costco can afford to keep its markup
+
+97
+00:03:55,369 --> 00:03:55,969
+small.
+
+98
+00:03:56,469 --> 00:03:58,089
+It doesn't need to squeeze you at the
+
+99
+00:03:58,089 --> 00:03:58,429
+register.
+
+100
+00:03:58,929 --> 00:04:00,530
+It already got paid at the door.
+
+101
+00:04:01,875 --> 00:04:03,675
+Here's a simple way to picture it.
+
+102
+00:04:04,094 --> 00:04:06,594
+Imagine two stores selling the exact same TV.
+
+103
+00:04:07,055 --> 00:04:08,634
+The first store makes its profit on the
+
+104
+00:04:08,634 --> 00:04:08,974
+TV.
+
+105
+00:04:09,314 --> 00:04:11,055
+The second store makes its profit on the
+
+106
+00:04:11,055 --> 00:04:13,074
+entry ticket and sells the TV for close
+
+107
+00:04:13,074 --> 00:04:13,775
+to what it paid.
+
+108
+00:04:14,254 --> 00:04:16,074
+If you shop there often, the second store
+
+109
+00:04:16,074 --> 00:04:17,435
+wins almost every time.
+
+110
+00:04:17,694 --> 00:04:19,254
+That's the bet Costco is making.
+
+111
+00:04:19,714 --> 00:04:21,875
+And so far, tens of millions of households
+
+112
+00:04:21,875 --> 00:04:22,615
+have taken it.
+
+113
+00:04:24,050 --> 00:04:25,430
+Next, the shelves!
+
+114
+00:04:26,389 --> 00:04:28,650
+Costco has said in its annual reports that
+
+115
+00:04:28,650 --> 00:04:31,590
+it carries roughly 4 ,000 active items per
+
+116
+00:04:31,590 --> 00:04:35,509
+warehouse while supermarkets and discount stores normally stock
+
+117
+00:04:35,509 --> 00:04:36,930
+40 ,000 or more.
+
+118
+00:04:38,199 --> 00:04:41,240
+Fewer items means each one sells in huge
+
+119
+00:04:41,240 --> 00:04:41,839
+quantities.
+
+120
+00:04:42,420 --> 00:04:44,979
+That makes it easier to negotiate on price,
+
+121
+00:04:45,339 --> 00:04:47,779
+simpler to run the warehouse, and faster to
+
+122
+00:04:47,779 --> 00:04:48,620
+move inventory.
+
+123
+00:04:49,339 --> 00:04:51,199
+Less choice sounds like a downside.
+
+124
+00:04:51,699 --> 00:04:53,920
+For Costco's costs, it's a superpower.
+
+125
+00:04:55,375 --> 00:04:56,954
+Bigger packs matter too.
+
+126
+00:04:57,475 --> 00:04:59,095
+When you buy a giant pack, you take
+
+127
+00:04:59,095 --> 00:05:01,074
+home more units per trip and the warehouse
+
+128
+00:05:01,074 --> 00:05:02,935
+handles fewer, bigger boxes.
+
+129
+00:05:03,975 --> 00:05:07,074
+Costco warehouses famously stack products on pallets right
+
+130
+00:05:07,074 --> 00:05:09,714
+on the sales floor so there's less unpacking
+
+131
+00:05:09,714 --> 00:05:10,535
+and restocking.
+
+132
+00:05:11,074 --> 00:05:12,975
+Every step they skip is a cost that
+
+133
+00:05:12,975 --> 00:05:14,115
+doesn't end up in the price.
+
+134
+00:05:15,774 --> 00:05:17,834
+And then, there's the hot dog.
+
+135
+00:05:18,314 --> 00:05:20,454
+The hot dog and soda combo has been
+
+136
+00:05:20,454 --> 00:05:24,174
+widely reported at $1 .50 since the 1980s.
+
+137
+00:05:24,514 --> 00:05:28,394
+In 2024, Costco's chief financial officer said on
+
+138
+00:05:28,394 --> 00:05:30,334
+an earnings call that the price would stay
+
+139
+00:05:30,334 --> 00:05:31,014
+where it is.
+
+140
+00:05:32,300 --> 00:05:35,240
+To see how unusual that is, run it
+
+141
+00:05:35,240 --> 00:05:36,079
+through inflation.
+
+142
+00:05:36,900 --> 00:05:40,340
+Using the US Consumer Price Index, $1 .50
+
+143
+00:05:40,340 --> 00:05:43,780
+in 1985 had about the same buying power
+
+144
+00:05:43,780 --> 00:05:47,160
+as $4 .37 in 2024.
+
+145
+00:05:48,625 --> 00:05:51,084
+Does Costco make money on that hot dog?
+
+146
+00:05:51,504 --> 00:05:52,064
+We don't know.
+
+147
+00:05:52,404 --> 00:05:53,805
+The company doesn't break it out.
+
+148
+00:05:54,225 --> 00:05:56,264
+But a price that never changes is a
+
+149
+00:05:56,264 --> 00:05:58,845
+story people love to repeat and that story
+
+150
+00:05:58,845 --> 00:06:01,564
+works like free advertising for the whole membership.
+
+151
+00:06:02,144 --> 00:06:04,064
+It's the kind of detail that makes people
+
+152
+00:06:04,064 --> 00:06:06,264
+trust the prices on everything else in the
+
+153
+00:06:06,264 --> 00:06:06,584
+store.
+
+154
+00:06:08,225 --> 00:06:10,425
+Cost code doesn't stop at one fee.
+
+155
+00:06:10,905 --> 00:06:14,485
+The executive membership costs $65 more and gives
+
+156
+00:06:14,485 --> 00:06:17,385
+back 2 % on qualifying purchases up to
+
+157
+00:06:17,385 --> 00:06:19,245
+$1 ,250 a year.
+
+158
+00:06:19,765 --> 00:06:21,965
+At the end of fiscal 2026, there were
+
+159
+00:06:21,965 --> 00:06:24,965
+42 .3 million paid executive members.
+
+160
+00:06:25,405 --> 00:06:27,305
+That's about half of all paid members.
+
+161
+00:06:28,574 --> 00:06:33,214
+Every upgrade adds another $65 of fee income,
+
+162
+00:06:33,574 --> 00:06:36,474
+and members chasing that 2 % reward have
+
+163
+00:06:36,474 --> 00:06:38,375
+a good reason to put even more of
+
+164
+00:06:38,375 --> 00:06:39,754
+their spending through Costco.
+
+165
+00:06:41,550 --> 00:06:44,110
+So, is the executive upgrade worth it for
+
+166
+00:06:44,110 --> 00:06:44,350
+you?
+
+167
+00:06:44,610 --> 00:06:45,410
+It's simple math.
+
+168
+00:06:45,829 --> 00:06:48,150
+The upgrade costs an extra $65.
+
+169
+00:06:48,810 --> 00:06:50,790
+At 2 % back, you'd need to spend
+
+170
+00:06:50,790 --> 00:06:53,150
+65 divided by 2%.
+
+171
+00:06:53,150 --> 00:06:56,930
+That's $3 ,250 a year at Costco just
+
+172
+00:06:56,930 --> 00:06:57,750
+to break even.
+
+173
+00:06:58,210 --> 00:07:00,210
+About $270 a month.
+
+174
+00:07:01,449 --> 00:07:03,889
+Spend more than that and the upgrade pays
+
+175
+00:07:03,889 --> 00:07:04,649
+for itself.
+
+176
+00:07:05,370 --> 00:07:07,349
+Spend less and the basic card is the
+
+177
+00:07:07,349 --> 00:07:07,949
+better deal.
+
+178
+00:07:08,389 --> 00:07:09,849
+This isn't financial advice.
+
+179
+00:07:10,329 --> 00:07:12,849
+It's just arithmetic, so run your own numbers.
+
+180
+00:07:14,600 --> 00:07:16,439
+Of course, no model is bulletproof.
+
+181
+00:07:16,820 --> 00:07:18,439
+The whole machine depends on one number we
+
+182
+00:07:18,439 --> 00:07:19,879
+saw earlier, the renewal rate.
+
+183
+00:07:20,200 --> 00:07:22,200
+If members stop renewing the fee income that
+
+184
+00:07:22,200 --> 00:07:24,100
+props up those low prices starts to shrink.
+
+185
+00:07:24,360 --> 00:07:26,420
+That's why Costco raises its fees rarely.
+
+186
+00:07:26,879 --> 00:07:29,520
+The 2024 increase was the first since 2017.
+
+187
+00:07:30,420 --> 00:07:31,300
+Competition matters too.
+
+188
+00:07:31,700 --> 00:07:34,040
+If a rival can match Costco's prices without
+
+189
+00:07:34,040 --> 00:07:36,240
+charging a fee, the card gets harder to
+
+190
+00:07:36,240 --> 00:07:36,720
+justify.
+
+191
+00:07:37,925 --> 00:07:40,245
+But for now, the numbers point the other
+
+192
+00:07:40,245 --> 00:07:40,665
+way.
+
+193
+00:07:41,384 --> 00:07:44,305
+Paid members grew 3 .8 % last year,
+
+194
+00:07:44,605 --> 00:07:47,645
+renewals are above 90 % in Costco's biggest
+
+195
+00:07:47,645 --> 00:07:51,764
+markets, and membership fee income grew about 11%.
+
+196
+00:07:52,875 --> 00:07:54,875
+So, here's the real business model.
+
+197
+00:07:55,675 --> 00:07:58,394
+Costco sells you groceries at prices that barely
+
+198
+00:07:58,394 --> 00:08:00,435
+make money so you'll keep paying for the
+
+199
+00:08:00,435 --> 00:08:01,435
+right to shop there.
+
+200
+00:08:01,774 --> 00:08:03,055
+The products bring you in.
+
+201
+00:08:03,415 --> 00:08:04,535
+The card is the product.
+
+202
+00:08:05,035 --> 00:08:06,535
+If you want to see what's behind the
+
+203
+00:08:06,535 --> 00:08:08,214
+next price you pay, subscribe.
+
+204
+00:08:08,634 --> 00:08:09,855
+We've got a lot more coming.

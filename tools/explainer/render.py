@@ -151,7 +151,7 @@ def v_statement(img, d, T, W, H, t, dur, v):
 
 
 def v_bignum(img, d, T, W, H, t, dur, v):
-    k = ease((t - 0.2) / 1.6)
+    k = ease((t - 0.1) / v.get("count", 1.6))
     s = fmt(v["fmt"], v["value"] * k)
     c = v.get("color", "w")
     size = fit(fmt(v["fmt"], v["value"]), W - 300, 260, "Black")
@@ -206,22 +206,23 @@ def v_dollar(img, d, T, W, H, t, dur, v):
     bw, bh = 1100, 470
     x0, y0 = (W - bw) / 2, H / 2 - bh / 2 + 40
     keep = v["keep"]
-    k = ease((t - dur * 0.25) / 2.2)
+    st = 0.6 if v.get("fast") else dur * 0.25
+    k = ease((t - st) / (1.4 if v.get("fast") else 2.2))
     cut_w = bw * (1 - keep) * k
     # the bill
     d.rounded_rectangle((x0, y0, x0 + bw, y0 + bh), 26, fill=col(T, "g", 0.18), outline=col(T, "g", 0.9), width=5)
     d.rounded_rectangle((x0 + 26, y0 + 26, x0 + bw - 26, y0 + bh - 26), 18, outline=col(T, "g", 0.4), width=2)
     d.ellipse((x0 + bw / 2 - 150, y0 + bh / 2 - 150, x0 + bw / 2 + 150, y0 + bh / 2 + 150), outline=col(T, "g", 0.6), width=4)
-    text_c(d, (x0 + bw / 2, y0 + bh / 2), "$1", 200, col(T, "g", 0.95), "Black")
-    # grey overlay sliding over the part Costco doesn't keep
+    # dark overlay sliding over the part Costco doesn't keep; "$1" stays readable on top
     if cut_w > 1:
         ov = Image.new("RGBA", img.size, (0, 0, 0, 0))
-        ImageDraw.Draw(ov).rounded_rectangle((x0 + bw - cut_w, y0, x0 + bw, y0 + bh), 26, fill=(10, 16, 30, 235))
+        ImageDraw.Draw(ov).rounded_rectangle((x0 + bw - cut_w, y0, x0 + bw, y0 + bh), 26, fill=(10, 16, 30, 225))
         img.alpha_composite(ov)
         d = ImageDraw.Draw(img)
-        if k > 0.3:
-            text_c(d, (x0 + bw - cut_w / 2, y0 + bh / 2), "COSTS", 64, col(T, "dim", (k - 0.3) / 0.7), "Black")
-    a = appear(t, dur * 0.25 + 2.0, 0.5)
+    text_c(d, (x0 + bw / 2, y0 + bh / 2 - 30), "$1", 200, col(T, "g", 0.95), "Black")
+    if k > 0.3:
+        text_c(d, (x0 + bw / 2, y0 + bh - 70), "~97¢ COVERS COSTS & TAXES", 48, col(T, "dim", (k - 0.3) / 0.7), "Black")
+    a = appear(t, st + (1.2 if v.get("fast") else 2.0), 0.4)
     text_c(d, (x0 + bw * keep / 2 + 10, y0 + bh + 70), v["keep_label"], 74, col(T, "g", a), "Black")
 
 
@@ -353,6 +354,47 @@ def v_split(img, d, T, W, H, t, dur, v):
         text_c(d, (W / 2, 870), v["note"], 30, col(T, "dim", appear(t, dur * 0.6, 0.5)), "Bold")
 
 
+def v_kinetic(img, d, T, W, H, t, dur, v):
+    words = v["words"]; n = len(words)
+    seg = (dur - 0.2) / n
+    for i, w in enumerate(words):
+        st = i * seg
+        if t < st:
+            break
+        a = appear(t, st, 0.18)
+        cur = i == min(n - 1, int(t / seg))
+        size = fit(w, W - 300, 150 if len(w) < 12 else 110, "Black")
+        if cur:
+            sc = 1 + 0.25 * (1 - a)
+            text_c(d, (W / 2, H / 2), w, size * sc, col(T, "g" if i % 2 == 0 else "w", a), "Black")
+        else:  # previous words drift up small and faded, like a receipt
+            k = min(n - 1, int(t / seg)) - i
+            text_c(d, (W / 2, H / 2 - 150 - (k - 1) * 70), w, 44, col(T, "dim", max(0, 0.7 - 0.15 * k)), "Black")
+
+
+def v_cardreveal(img, d, T, W, H, t, dur, v):
+    k = ease((t - 0.15) / 0.7)
+    cw, ch = 760, 470
+    card = Image.new("RGBA", (cw, ch), (0, 0, 0, 0)); cd = ImageDraw.Draw(card)
+    cd.rounded_rectangle((0, 0, cw - 1, ch - 1), 44, fill=T["g"] + (255,))
+    cd.rounded_rectangle((cw - 160, 50, cw - 50, 130), 14, fill=(255, 215, 120, 255))
+    cd.text((60, ch / 2 - 10), v["big"], font=F(230, "Black"), fill=(10, 20, 30, 255), anchor="lm")
+    cd.text((60, ch - 70), v["label"], font=F(54, "Black"), fill=(10, 20, 30, 230), anchor="lm")
+    ang = -8 + 8 * (1 - k)
+    card = card.rotate(ang * -1 + 8 * (1 - k), expand=True, resample=Image.BICUBIC)
+    sc = 0.6 + 0.4 * k
+    card = card.resize((max(1, int(card.width * sc)), max(1, int(card.height * sc))), Image.BICUBIC)
+    if k > 0:
+        alpha = card.getchannel("A").point(lambda a_: int(a_ * min(1, k * 1.5)))
+        card.putalpha(alpha)
+        gl = Image.new("RGBA", img.size, (0, 0, 0, 0))
+        ImageDraw.Draw(gl).ellipse((W / 2 - 500, H / 2 - 380, W / 2 + 500, H / 2 + 300), fill=T["g"] + (int(70 * k),))
+        img.alpha_composite(gl.filter(ImageFilter.GaussianBlur(120)))
+        img.alpha_composite(card, (int(W / 2 - card.width / 2), int(H / 2 - card.height / 2 - 40 + (1 - k) * 200)))
+    a = appear(t, 1.2, 0.4)
+    ImageDraw.Draw(img).text((W / 2, H - 150), v["caption"], font=F(64, "Black"), fill=col(T, "w", a), anchor="mm")
+
+
 VISUALS = {k[2:]: f for k, f in globals().items() if k.startswith("v_")}
 
 
@@ -391,9 +433,12 @@ def build_timeline(proj, spec, vdir):
         new_ch = s["visual"].get("chapter")
         if new_ch:
             chapter = new_ch
-        dur = vdur + pad + (0.35 if new_ch else 0)
-        tl.append({"id": s["id"], "t0": round(t, 3), "dur": round(dur, 3), "voice_at": round(t + (0.35 if new_ch else 0) + 0.1, 3),
-                   "voice_dur": round(vdur, 3), "chapter": chapter, "chapter_new": bool(new_ch)})
+        pd = spec.get("pad_overrides", {}).get(s["id"], pad)
+        dur = vdur + pd + (0.35 if new_ch else 0)
+        lead = 0.35 if new_ch else (0.0 if s["id"] in spec.get("pad_overrides", {}) else 0.1)
+        tl.append({"id": s["id"], "t0": round(t, 3), "dur": round(dur, 3), "voice_at": round(t + lead, 3),
+                   "voice_dur": round(vdur, 3), "chapter": chapter, "chapter_new": bool(new_ch),
+                   "cut": s["id"] in spec.get("pad_overrides", {})})
         t += dur
     return tl, t
 
@@ -429,7 +474,8 @@ def make_audio(proj, spec, vdir, tl, total):
         w = w / (np.abs(w).max() + 1e-9) * 0.85
         i = int(seg["voice_at"] * audio.SR); j = min(n, i + len(w))
         vo[i:j] += w[:j - i]
-    sfx = [(seg["t0"] + 0.02, "whoosh", -10) for seg in tl if seg["chapter_new"]]
+    sfx = [(seg["t0"] + 0.02, "whoosh", -10) for seg in tl if seg["chapter_new"] or seg.get("cut")]
+    sfx += [(seg["t0"] + 0.3, "impact", -8) for seg in tl if seg["id"] == "h5"]
     bed = music.calm_bed(total) if spec.get("music", {}).get("on", True) else None
     mixed = audio.mix(total, vo, sfx, bed, music_db=spec.get("music", {}).get("db", -27), sfx_db=-12, duck_db=-6)
     path = proj / "build" / "mix.wav"
@@ -440,13 +486,20 @@ def make_audio(proj, spec, vdir, tl, total):
 # ------------------------------------------------------------------ render
 def render_scene_frame(chrome, T, W, H, scene, seg, t):
     v = scene["visual"]
-    img, d = chrome.frame(seg["chapter"], 0 if seg["chapter_new"] else None, scene.get("source"), t)
-    VISUALS[v["type"]](img, d, T, W, H, t, seg["dur"], v)
-    # scene fade in/out
-    fade = min(1, t / 0.25, (seg["dur"] - t) / 0.25)
-    if fade < 1:
-        img = Image.blend(chrome.bg, img, max(0, fade))
-    return img
+    base, _ = chrome.frame(seg["chapter"], 0 if seg["chapter_new"] else None, scene.get("source"), t)
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    VISUALS[v["type"]](layer, ImageDraw.Draw(layer), T, W, H, t, seg["dur"], v)
+    # slow push-in on the content only (brand, chapter and source stay put); hook scenes push harder
+    z = 1 + (v.get("zoom", 1.025) - 1) * clamp(t / seg["dur"])
+    if z > 1.001:
+        cw, ch = W / z, H / z
+        layer = layer.resize((W, H), Image.BILINEAR, box=((W - cw) / 2, (H - ch) / 2, (W + cw) / 2, (H + ch) / 2))
+    base.alpha_composite(layer)
+    if not seg.get("cut"):
+        fade = min(1, t / 0.25, (seg["dur"] - t) / 0.25)
+        if fade < 1:
+            base = Image.blend(chrome.bg, base, max(0, fade))
+    return base
 
 
 def main():
@@ -456,6 +509,7 @@ def main():
     ap.add_argument("--only", default="")
     ap.add_argument("--still", action="store_true")
     ap.add_argument("--no-srt", action="store_true")
+    ap.add_argument("--upto", default="", help="render a preview ending with this scene id")
     a = ap.parse_args()
     proj = Path(a.project).resolve()
     spec = json.loads((proj / "edit.json").read_text())
@@ -479,10 +533,13 @@ def main():
         print("[still] written to", sd)
         return
 
+    if a.upto:
+        k = [s_["id"] for s_ in tl].index(a.upto) + 1
+        tl = tl[:k]; total = tl[-1]["t0"] + tl[-1]["dur"]; a.no_srt = True
     mix = make_audio(proj, spec, vdir, tl, total)
     if not a.no_srt:
         captions_srt(proj, spec, vdir, tl)
-    out = proj / "build" / ("video_draft.mp4" if a.draft else "video.mp4")
+    out = proj / "build" / (("preview" if a.upto else "video") + ("_draft" if a.draft else "") + ".mp4")
     ff = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
                            "-r", str(fps), "-i", "-", "-i", str(mix), "-c:v", "libx264", "-preset", "medium", "-crf", "20",
                            "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(out)],
@@ -493,7 +550,7 @@ def main():
         for f in range(nfr):
             t = f / fps
             # most visuals finish animating early; reuse frames once nothing changes (except flywheel/fades)
-            static_ok = sc["visual"]["type"] not in ("flywheel",) and t > seg["dur"] * 0.8 + 0.6 and t < seg["dur"] - 0.3
+            static_ok = False
             if static_ok and last is not None:
                 ff.stdin.write(last); continue
             buf = render_scene_frame(chrome, T, W, H, sc, seg, t).convert("RGB").tobytes()

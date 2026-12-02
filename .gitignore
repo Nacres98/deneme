@@ -20,3 +20,4 @@ voice/raw/
 channels/*/videos/*/build/stills/
 channels/*/videos/*/audio/*/_kokoro.py
 channels/*/videos/*/audio/*/job.json
+channels/*/voice_previews/*.mp3

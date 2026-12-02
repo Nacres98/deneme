@@ -17,15 +17,68 @@
  "pad": 0.45,
  "scenes": [
   {
-   "id": "s01",
-   "text": "Last year, Costco sold almost three hundred billion dollars' worth of stuff. Groceries, TVs, tires, gas, giant tubs of peanut butter. And out of every dollar you spent there, Costco kept about three cents. So how does a company with margins that thin end up making more than nine billion dollars a year? The answer is probably sitting in your wallet. It's the card.",
+   "id": "h1",
+   "text": "Last year, Costco sold almost three hundred billion dollars' worth of stuff.",
+   "visual": {
+    "type": "bignum",
+    "value": 297.2,
+    "fmt": "${:.1f}B",
+    "label": "SOLD IN ONE YEAR",
+    "count": 0.9,
+    "zoom": 1.06
+   },
+   "source": "Costco FY2026 results"
+  },
+  {
+   "id": "h2",
+   "text": "Groceries. TVs. Tires. Gas. Giant tubs of peanut butter.",
+   "visual": {
+    "type": "kinetic",
+    "words": [
+     "GROCERIES",
+     "TVs",
+     "TIRES",
+     "GAS",
+     "GIANT TUBS OF PEANUT BUTTER"
+    ]
+   }
+  },
+  {
+   "id": "h3",
+   "text": "And out of every dollar you spent there, Costco kept about three cents.",
    "visual": {
     "type": "dollar",
     "keep": 0.031,
-    "label": "WHAT COSTCO KEEPS FROM EVERY $1 OF SALES",
-    "keep_label": "≈ 3¢"
+    "label": "WHAT COSTCO KEEPS FROM EVERY $1",
+    "keep_label": "≈ 3¢",
+    "fast": true
    },
-   "source": "Costco FY2026 results: net income $9.2B / net sales $297.2B (our math)"
+   "source": "Costco FY2026: net income $9.2B / net sales $297.2B (our math)"
+  },
+  {
+   "id": "h4",
+   "text": "So how does a business with margins that thin make more than nine billion dollars a year?",
+   "visual": {
+    "type": "bignum",
+    "value": 9.226,
+    "fmt": "${:.1f}B",
+    "label": "NET INCOME · ONE YEAR",
+    "color": "g",
+    "sub": "ON ~3¢ PER DOLLAR?",
+    "count": 0.9,
+    "zoom": 1.06
+   },
+   "source": "Costco FY2026 results"
+  },
+  {
+   "id": "h5",
+   "text": "The answer is probably sitting in your wallet. It's the card.",
+   "visual": {
+    "type": "cardreveal",
+    "big": "$65",
+    "label": "MEMBERSHIP",
+    "caption": "THE REAL PRODUCT"
+   }
   },
   {
    "id": "s02",
@@ -506,5 +559,12 @@
     "small": "SO HOW?"
    }
   ]
+ },
+ "pad_overrides": {
+  "h1": 0.15,
+  "h2": 0.15,
+  "h3": 0.25,
+  "h4": 0.2,
+  "h5": 0.5
  }
 }
