@@ -650,9 +650,15 @@ def render_scene_frame(chrome, T, W, H, scene, seg, t, ambient=None, subs=True):
         layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         VISUALS[v["type"]](layer, ImageDraw.Draw(layer), T, W, H, lt, bd, v)
         z = (1 + (v.get("zoom", 1.03) - 1) * clamp(lt / max(bd, 0.1))) * scale
-        if abs(z - 1) > 0.001 or dy:
+        if z > 1.001:
             cw, ch = W / z, H / z
-            layer = layer.resize((W, H), Image.BILINEAR, box=((W - cw) / 2, (H - ch) / 2 - dy, (W + cw) / 2, (H + ch) / 2 - dy))
+            layer = layer.resize((W, H), Image.BILINEAR, box=((W - cw) / 2, (H - ch) / 2, (W + cw) / 2, (H + ch) / 2))
+        elif z < 0.999:
+            small = layer.resize((int(W * z), int(H * z)), Image.BILINEAR)
+            layer = Image.new("RGBA", (W, H), (0, 0, 0, 0)); layer.paste(small, ((W - small.width) // 2, (H - small.height) // 2))
+        if dy:
+            shifted = Image.new("RGBA", (W, H), (0, 0, 0, 0)); shifted.paste(layer, (0, -int(dy)))
+            layer = shifted
         if alpha < 1:
             layer.putalpha(layer.getchannel("A").point(lambda q: int(q * alpha)))
         return layer
