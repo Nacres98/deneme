@@ -21,3 +21,5 @@ channels/*/videos/*/build/stills/
 channels/*/videos/*/audio/*/_kokoro.py
 channels/*/videos/*/audio/*/job.json
 channels/*/voice_previews/*.mp3
+panel_dist/
+.panel_password

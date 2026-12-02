@@ -1,0 +1,196 @@
+#!/usr/bin/env python3
+"""Password-protected upload panel for both channels.
+
+Scans channels/<slug>/ (channel_setup.md, branding/, videos/*/youtube_upload.md, videos/*/build/)
+and writes a static site to panel_dist/: index.html + encrypted blobs. Everything (manifest, images,
+video, upload packs) is AES-256-GCM encrypted with a key derived from the password (PBKDF2-SHA256),
+so the files are unreadable without it. The page decrypts in the browser.
+
+    PANEL_PASSWORD=... python3 -m tools.panel.build_panel      # or put the password in .panel_password
+    python3 -m tools.panel.build_panel --new-password          # generate one, saved to .panel_password
+
+Then publish panel_dist/ as the artifact (index.html + d/*.txt (base64 of IV+ciphertext)). Video files above CHUNK bytes are split.
+"""
+import argparse, base64, hashlib, hmac, io, json, os, re, secrets, shutil, subprocess, zipfile
+from datetime import datetime
+from pathlib import Path
+
+from cryptography.hazmat.primitives import hashes
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+
+ROOT = Path(__file__).resolve().parents[2]
+OUT = ROOT / "panel_dist"
+PWFILE = ROOT / ".panel_password"
+ITER = 600_000
+CHUNK = 20 * 1024 * 1024
+CHANNEL_ORDER = ["behind-the-price", "runway-logic"]
+COLORS = {"economy": {"bg": "#0b1a2e", "accent": "#ffd400", "support": "#2ecc71"},
+          "aviation": {"bg": "#0a1630", "accent": "#ff8a3d", "support": "#4fc3f7"}}
+
+
+class Vault:
+    def __init__(self, password):
+        self.salt = secrets.token_bytes(16)
+        self.key = PBKDF2HMAC(hashes.SHA256(), 32, self.salt, ITER).derive(password.encode())
+        self.aes = AESGCM(self.key)
+        self.blobs = {}
+
+    def enc(self, data):
+        iv = secrets.token_bytes(12)
+        return iv + self.aes.encrypt(iv, data, None)
+
+    def add(self, data, name):
+        """Store bytes; returns {'parts': [...], 'size', 'name'}."""
+        fid = hmac.new(self.key, data, hashlib.sha256).hexdigest()[:20]
+        parts = []
+        for i in range(0, max(len(data), 1), CHUNK):
+            pid = f"{fid}{i // CHUNK}"
+            self.blobs[pid] = self.enc(data[i:i + CHUNK])
+            parts.append(pid)
+        return {"parts": parts, "size": len(data), "name": name}
+
+
+def md_sections(text):
+    out, cur = {}, None
+    for line in text.splitlines():
+        m = re.match(r"^##\s+(.*)", line)
+        if m:
+            cur = m.group(1).strip(); out[cur] = []
+        elif cur:
+            out[cur].append(line)
+    return {k: "\n".join(v).strip() for k, v in out.items()}
+
+
+def find(sections, word):
+    for k, v in sections.items():
+        if word.lower() in k.lower():
+            return v
+    return ""
+
+
+def code_block(s):
+    m = re.search(r"```[a-z]*\n(.*?)```", s, re.S)
+    return m.group(1).strip() if m else ""
+
+
+def duration(p):
+    try:
+        r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(p)],
+                           capture_output=True, text=True)
+        return float(r.stdout.strip())
+    except Exception:
+        return None
+
+
+def video_entry(vdir, V):
+    up = vdir / "youtube_upload.md"
+    if not up.exists():
+        return None
+    secs = md_sections(up.read_text())
+    titles = [re.sub(r"^-\s*[A-Z]:\s*", "", l).strip() for l in find(secs, "Title").splitlines() if l.startswith("-")]
+    desc = code_block(find(secs, "Description"))
+    chapters = [{"t": m.group(1), "label": m.group(2)} for m in re.finditer(r"^(\d{1,2}:\d{2}(?::\d{2})?)\s+(.+)$", desc, re.M)]
+    tags = find(secs, "Tags").strip()
+    settings = [re.sub(r"^\s*-\s*", "", l) for l in find(secs, "Settings").splitlines() if l.strip().startswith("-")]
+    settings = [re.sub(r"[*`]", "", s) for s in settings]
+    thumb_sec = find(secs, "Thumbnail")
+    mm = re.search(r"thumbnail_([A-Z])\.jpg", thumb_sec)
+    main_t = mm.group(1) if mm else "A"
+    b = vdir / "build"
+    thumbs = []
+    for p in sorted(b.glob("thumbnail_*.jpg")):
+        letter = p.stem.split("_")[-1]
+        thumbs.append({"label": letter, "main": letter == main_t, "file": V.add(p.read_bytes(), p.name)})
+    thumbs.sort(key=lambda t: not t["main"])
+    srt = (b / "captions.srt").read_text() if (b / "captions.srt").exists() else ""
+    files = []
+    vid = b / "video.mp4"
+    dur = duration(vid) if vid.exists() else None
+    if vid.exists():
+        files.append({"kind": "video", "label": "Final video (1080p, MP4)", "file": V.add(vid.read_bytes(), f"{vdir.name}.mp4")})
+    # upload pack: everything YouTube Studio asks for, in one zip
+    buf = io.BytesIO()
+    with zipfile.ZipFile(buf, "w", zipfile.ZIP_DEFLATED) as z:
+        for p in sorted(b.glob("thumbnail_*.jpg")):
+            z.write(p, p.name)
+        if srt:
+            z.writestr("captions.srt", srt)
+        z.writestr("titles.txt", "\n".join(titles) + "\n")
+        z.writestr("description.txt", desc + "\n")
+        z.writestr("tags.txt", tags + "\n")
+        z.write(up, "youtube_upload.md")
+    files.append({"kind": "zip", "label": "Upload pack (thumbnails, captions.srt, description, tags)",
+                  "file": V.add(buf.getvalue(), f"{vdir.name}_upload_pack.zip")})
+    if srt:
+        files.append({"kind": "zip", "label": "Captions only (captions.srt in a zip)",
+                      "file": V.add(zipped("captions.srt", srt), f"{vdir.name}_captions.zip")})
+    meta = json.loads((vdir / "panel.json").read_text()) if (vdir / "panel.json").exists() else {}
+    status = meta.get("status") or ("ready" if vid.exists() else "in_progress")
+    return {"id": vdir.name, "titles": titles, "description": desc, "chapters": chapters, "tags": tags,
+            "settings": settings, "thumbs": thumbs, "files": files, "srt": srt, "duration": dur,
+            "status": status, "uploaded_url": meta.get("url", ""),
+            "built": datetime.fromtimestamp(vid.stat().st_mtime).strftime("%Y-%m-%d %H:%M") if vid.exists() else ""}
+
+
+def zipped(name, text):
+    buf = io.BytesIO()
+    with zipfile.ZipFile(buf, "w", zipfile.ZIP_DEFLATED) as z:
+        z.writestr(name, text)
+    return buf.getvalue()
+
+
+def channel_entry(cdir, V):
+    setup = (cdir / "channel_setup.md").read_text() if (cdir / "channel_setup.md").exists() else ""
+    first = setup.splitlines()[0] if setup else cdir.name
+    name = re.sub(r"^#\s*", "", first).split(":")[0].strip()
+    cj = json.loads((cdir / "channel.json").read_text()) if (cdir / "channel.json").exists() else {}
+    name = cj.get("channel_name", name)
+    theme = cj.get("theme") or ("aviation" if "runway" in cdir.name else "economy")
+    secs = md_sections(setup)
+    hm = re.search(r"`(@[A-Za-z0-9_]+)`", find(secs, "handle"))
+    status = re.search(r"\*\*Durum[^*]*\*\*\s*(.*)", find(secs, "handle"))
+    br = cdir / "branding"
+    brand = []
+    for fn, label in [("avatar_800.jpg", "Profil resmi 800×800"), ("banner_2560x1440.jpg", "Banner 2560×1440")]:
+        if (br / fn).exists():
+            brand.append({"label": label, "file": V.add((br / fn).read_bytes(), f"{cdir.name}_{fn}")})
+    videos = [v for v in (video_entry(d, V) for d in sorted((cdir / "videos").glob("*")) if d.is_dir()) if v] \
+        if (cdir / "videos").exists() else []
+    return {"slug": cdir.name, "name": name, "theme": theme, "colors": COLORS[theme],
+            "handle": hm.group(1) if hm else "", "handle_note": re.sub(r"[`*]|\(bkz\. sohbet\):?", "", status.group(1)).strip(" :") if status else "",
+            "about": code_block(find(secs, "Açıklama")), "brand": brand, "videos": videos}
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--new-password", action="store_true")
+    a = ap.parse_args()
+    if a.new_password:
+        abc = "abcdefghjkmnpqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ23456789"
+        pw = "-".join("".join(secrets.choice(abc) for _ in range(4)) for _ in range(4))
+        PWFILE.write_text(pw + "\n")
+        print("new password saved to .panel_password")
+    pw = os.environ.get("PANEL_PASSWORD") or (PWFILE.read_text().strip() if PWFILE.exists() else "")
+    if not pw:
+        raise SystemExit("set PANEL_PASSWORD or run with --new-password")
+    V = Vault(pw)
+    chans = [channel_entry(ROOT / "channels" / s, V) for s in CHANNEL_ORDER if (ROOT / "channels" / s).exists()]
+    manifest = {"generated": datetime.now().strftime("%Y-%m-%d %H:%M"), "channels": chans}
+    if OUT.exists():
+        shutil.rmtree(OUT)
+    (OUT / "d").mkdir(parents=True)
+    for pid, data in V.blobs.items():
+        (OUT / "d" / f"{pid}.txt").write_bytes(base64.b64encode(data))
+    (OUT / "d" / "m.txt").write_bytes(base64.b64encode(V.enc(json.dumps(manifest).encode())))
+    html = (Path(__file__).parent / "index.html").read_text()
+    html = html.replace("__SALT__", V.salt.hex()).replace("__ITER__", str(ITER))
+    (OUT / "index.html").write_text(html)
+    total = sum(p.stat().st_size for p in OUT.rglob("*") if p.is_file())
+    print(f"{OUT}: {len(V.blobs) + 1} blobs, {total / 1e6:.1f} MB")
+    for p in sorted((OUT / "d").iterdir(), key=lambda p: -p.stat().st_size)[:6]:
+        print(f"  {p.name} {p.stat().st_size / 1e6:.1f} MB")
+
+
+if __name__ == "__main__":
+    main()
