@@ -14,13 +14,13 @@ Costco sold $297 billion of goods last year and kept about 3 cents of every doll
 
 Chapters
 0:00 Costco keeps 3 cents per dollar
-0:35 The 3-Cent Business
-1:38 The Membership Machine
-3:11 Why People Keep Paying
-4:23 Fewer Choices, Bigger Packs
-5:15 The $1.50 Hot Dog
-6:07 The Upsell Inside The Upsell
-6:41 Is It Worth It For You?
+0:34 The 3-Cent Business
+1:35 The Membership Machine
+3:08 Why People Keep Paying
+4:25 Fewer Choices, Bigger Packs
+5:18 The $1.50 Hot Dog
+6:09 The Upsell Inside The Upsell
+6:39 Is It Worth It For You?
 7:14 What Could Break The Loop
 
 Sources

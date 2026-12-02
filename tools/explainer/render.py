@@ -7,7 +7,7 @@
 --still : write one PNG per scene (at 75% of its length) to build/stills/ instead of rendering video.
 Outputs in <project>/build/: video.mp4, captions.srt, timeline.json, voice cache in <project>/audio/<engine>/.
 """
-import argparse, json, math, subprocess, sys
+import argparse, json, math, re, subprocess, sys
 from pathlib import Path
 
 import numpy as np
@@ -465,7 +465,10 @@ def captions_srt(proj, spec, vdir, tl):
                 a = seg["voice_at"] + chunk[0]["s"]; b = seg["voice_at"] + chunk[-1]["e"]
                 out.append(f"{n}\n{ts(a)} --> {ts(b)}\n{' '.join(c['w'] for c in chunk)}\n"); n += 1
                 chunk = []
-    (proj / "build" / "captions.srt").write_text("\n".join(out))
+    txt = "\n".join(out)
+    txt = re.sub(r"(\d) ([.,]\d)", r"\1\2", txt)  # whisper splits "84 .1", "4 ,000"
+    txt = re.sub(r"(\d) %", r"\1%", txt)
+    (proj / "build" / "captions.srt").write_text(txt)
 
 
 def make_audio(proj, spec, vdir, tl, total):
