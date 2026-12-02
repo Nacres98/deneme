@@ -29,7 +29,7 @@ def cart(d, x, y, s, color):
 
 
 def make(v, T, out):
-    img = gradient(W, H, T["bg"])
+    img = gradient(W, H, v.get("bg", T["bg"]))
     glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     ImageDraw.Draw(glow).ellipse((60, 120, 700, 700), fill=T["g"] + (90,))
     img.alpha_composite(glow.filter(ImageFilter.GaussianBlur(90)))
@@ -57,8 +57,9 @@ def make(v, T, out):
         y += size + 10
     if v.get("small"):
         f = F(40, "Black"); tw = f.getlength(v["small"])
-        d.rounded_rectangle((1230 - tw - 40, y + 20, 1230, y + 90), 14, fill=T["r"] + (255,))
-        d.text((1230 - tw / 2 - 20, y + 55), v["small"], font=f, fill=(255, 255, 255, 255), anchor="mm")
+        pill = T[v.get("pill", "r")]; ink = (10, 10, 10, 255) if v.get("pill") == "y" else (255, 255, 255, 255)
+        d.rounded_rectangle((1230 - tw - 40, y + 20, 1230, y + 90), 14, fill=pill + (255,))
+        d.text((1230 - tw / 2 - 20, y + 55), v["small"], font=f, fill=ink, anchor="mm")
     img.convert("RGB").save(out, quality=92)
 
 

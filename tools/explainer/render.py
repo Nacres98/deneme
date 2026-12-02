@@ -3,7 +3,7 @@
 
     python3 -m tools.explainer.render channels/<slug>/videos/<id> [--draft] [--only s01,s02] [--still]
 
---draft : Kokoro voice (free). Without it: ElevenLabs voice from config/channel.json (costs characters).
+--draft : Kokoro voice (free). Without it: ElevenLabs voice from channels/<slug>/channel.json (else config/channel.json) (costs characters).
 --still : write one PNG per scene (at 75% of its length) to build/stills/ instead of rendering video.
 Outputs in <project>/build/: video.mp4, captions.srt, timeline.json, voice cache in <project>/audio/<engine>/.
 """
@@ -20,9 +20,9 @@ from tools.explainer import music  # noqa: E402
 
 THEMES = {
     "economy": dict(bg=[(0, (8, 14, 30)), (1, (14, 32, 52))], g=(46, 204, 113), r=(231, 76, 60),
-                    w=(240, 244, 248), dim=(120, 140, 165), panel=(18, 30, 50), grid=True),
+                    w=(240, 244, 248), dim=(120, 140, 165), panel=(18, 30, 50), grid=False, y=(255, 212, 0)),
     "aviation": dict(bg=[(0, (6, 18, 48)), (0.6, (14, 52, 110)), (1, (40, 110, 170))], g=(255, 140, 40),
-                     r=(255, 90, 90), w=(245, 248, 252), dim=(150, 175, 210), panel=(14, 34, 70), grid=False),
+                     r=(255, 90, 90), w=(245, 248, 252), dim=(150, 175, 210), panel=(14, 34, 70), grid=False, y=(255, 212, 0)),
 }
 
 
@@ -405,7 +405,9 @@ def make_voice(proj, spec, draft):
         vc = spec["voice_draft"]; vdir = proj / "audio" / "kokoro"
         sig = lambda s: s["text"] + f"|{vc['voice']}|{vc['speed']}"
     else:
-        vc = json.loads((ROOT / "config" / "channel.json").read_text())["voice_final"]; vdir = proj / "audio" / "elevenlabs"
+        chan = proj.parents[1] / "channel.json"  # channels/<slug>/channel.json wins over the GTA default
+        vc = json.loads((chan if chan.exists() else ROOT / "config" / "channel.json").read_text())["voice_final"]
+        vdir = proj / "audio" / "elevenlabs"
         sig = lambda s: s["text"] + f"|el|{vc['voice_id']}|{vc['model']}|{vc['settings'].get('speed', 1.0)}"
     vdir.mkdir(parents=True, exist_ok=True)
     cache = vdir / "spoken.json"
@@ -416,7 +418,7 @@ def make_voice(proj, spec, draft):
         if draft:
             voice.tts_kokoro(todo, vc["voice"], vc["speed"], vdir)
         else:
-            st = dict(vc["settings"]); st.pop("speed", None); spd = spec.get("voice_final_tempo", 1.0)
+            st = dict(vc["settings"]); spd = spec.get("voice_final_tempo", 1.0)
             voice.tts_elevenlabs(todo, vc["voice_id"], vdir, vc["model"], st, spd)
         for i, _ in todo:
             have[i] = sig(next(s for s in scenes if s["id"] == i))

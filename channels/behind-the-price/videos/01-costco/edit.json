@@ -544,8 +544,46 @@
     "card_label": "MEMBERSHIP",
     "words": [
      [
+      "COSTCO'S",
+      "w"
+     ],
+     [
+      "REAL",
+      "y"
+     ],
+     [
+      "PRODUCT",
+      "w"
+     ]
+    ],
+    "small": "NOT THE GROCERIES",
+    "pill": "y",
+    "bg": [
+     [
+      0,
+      [
+       16,
+       40,
+       80
+      ]
+     ],
+     [
+      1,
+      [
+       28,
+       70,
+       120
+      ]
+     ]
+    ]
+   },
+   {
+    "big": "$65",
+    "card_label": "MEMBERSHIP",
+    "words": [
+     [
       "3¢",
-      "g"
+      "y"
      ],
      [
       "PER",
@@ -556,7 +594,26 @@
       "w"
      ]
     ],
-    "small": "SO HOW?"
+    "small": "SO HOW?",
+    "pill": "y",
+    "bg": [
+     [
+      0,
+      [
+       16,
+       40,
+       80
+      ]
+     ],
+     [
+      1,
+      [
+       28,
+       70,
+       120
+      ]
+     ]
+    ]
    }
   ]
  },

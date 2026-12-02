@@ -1,0 +1,12 @@
+{
+ "channel_name": "Behind The Price",
+ "theme": "economy",
+ "voice_final": {
+  "engine": "elevenlabs",
+  "voice_id": "ZnK8QixO3gwLqbwIh5NX",
+  "name": "Behind The Price Narrator (Voice Design, 2026-12-02)",
+  "model": "eleven_multilingual_v2",
+  "settings": {"stability": 0.5, "similarity_boost": 0.8, "style": 0.2, "use_speaker_boost": true, "speed": 1.0}
+ },
+ "voice_draft": {"engine": "kokoro", "voice": "am_fenrir", "speed": 0.92}
+}
