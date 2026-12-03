@@ -1,6 +1,6 @@
 1
 00:00:00,000 --> 00:00:00,520
-two people.
+Two people.
 
 2
 00:00:01,280 --> 00:00:03,220
@@ -12,7 +12,7 @@ One paid $89, the other paid $412.
 
 4
 00:00:08,230 --> 00:00:09,291
-And nobody made a mistake.
+Nobody made a mistake.
 
 5
 00:00:10,031 --> 00:00:11,611
@@ -20,7 +20,7 @@ That gap was designed.
 
 6
 00:00:12,189 --> 00:00:14,388
-by a system that re -prices airline seats
+By a system that re -prices airline seats
 
 7
 00:00:14,388 --> 00:00:15,609
@@ -28,7 +28,7 @@ millions of times a day.
 
 8
 00:00:16,196 --> 00:00:19,916
-the strangest part sometimes the airline sells more
+The strangest part sometimes the airline sells more
 
 9
 00:00:19,916 --> 00:00:23,216
@@ -92,7 +92,7 @@ Forever.
 
 24
 00:00:55,542 --> 00:00:58,082
-and airlines are very good at not wasting
+And airlines are very good at not wasting
 
 25
 00:00:58,082 --> 00:00:58,521
@@ -232,7 +232,7 @@ They bought from different boxes.
 
 59
 00:02:22,155 --> 00:02:23,775
-but that raises a bigger question.
+But that raises a bigger question.
 
 60
 00:02:24,634 --> 00:02:26,974
@@ -332,7 +332,7 @@ later.
 
 84
 00:03:22,014 --> 00:03:23,594
-and this guessing game never stops.
+And this guessing game never stops.
 
 85
 00:03:24,758 --> 00:03:27,038
@@ -380,7 +380,7 @@ Closing one cheap box is enough.
 
 96
 00:03:55,419 --> 00:03:57,699
-which raises the question you actually care about.
+Which raises the question you actually care about.
 
 97
 00:03:58,379 --> 00:04:00,919
@@ -412,7 +412,7 @@ Why would anyone do that?
 
 104
 00:04:13,341 --> 00:04:15,320
-because some passengers never show up.
+Because some passengers never show up.
 
 105
 00:04:16,100 --> 00:04:17,860
@@ -484,7 +484,7 @@ your one -way fare, up to $2,150.
 
 122
 00:05:02,509 --> 00:05:04,209
-so every oversold flight is a bet.
+So every oversold flight is a bet.
 
 123
 00:05:04,969 --> 00:05:06,670
@@ -584,7 +584,7 @@ It might reopen or it might not.
 
 147
 00:06:05,745 --> 00:06:07,485
-so the person next to you didn't get
+So the person next to you didn't get
 
 148
 00:06:07,485 --> 00:06:07,865
