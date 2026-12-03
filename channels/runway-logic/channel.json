@@ -7,12 +7,13 @@
   "name": "Runway Logic Narrator (Voice Design, 2026-12-03)",
   "model": "eleven_multilingual_v2",
   "settings": {
-   "stability": 0.5,
+   "stability": 0.45,
    "similarity_boost": 0.8,
-   "style": 0.2,
+   "style": 0.3,
    "use_speaker_boost": true,
-   "speed": 1.0
-  }
+   "speed": 1.12
+  },
+  "note": "Option 1 (2026-12-03): same designed voice, paced like the Voice Design preview (speed 1.12)"
  },
  "voice_draft": {
   "engine": "kokoro",

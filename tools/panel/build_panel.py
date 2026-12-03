@@ -28,7 +28,7 @@ CHUNK = 20 * 1024 * 1024
 DELETED = Path(__file__).parent / "deleted.json"  # videos removed from the panel; never re-added
 CHANNEL_ORDER = ["behind-the-price", "runway-logic"]
 COLORS = {"economy": {"bg": "#0b1a2e", "accent": "#ffd400", "support": "#2ecc71"},
-          "aviation": {"bg": "#0a1630", "accent": "#ff8a3d", "support": "#4fc3f7"}}
+          "aviation": {"bg": "#181d24", "accent": "#ff8a3d", "support": "#4fc3f7"}}
 
 
 class Vault:

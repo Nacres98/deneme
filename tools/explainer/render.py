@@ -40,12 +40,108 @@ def _hop():
 
 audio.SFX.update({"swish": _swish, "coin": _coin, "hop": _hop})
 
+
+# ---- aviation pack (Runway Logic): original synthesised effects, kept soft so they never fight the narration
+def _bell(f, dur, decay):
+    n = int(dur * audio.SR); t = np.arange(n) / audio.SR
+    x = (np.sin(2 * np.pi * f * t) + 0.18 * np.sin(2 * np.pi * f * 2.76 * t) * np.exp(-t * 6)) * np.exp(-t * decay)
+    return x * np.minimum(1, t / 0.004)
+
+
+def _chime():  # cabin PA "ding-dong"
+    out = np.zeros(int(2.2 * audio.SR), np.float32)
+    a = _bell(932, 1.5, 2.6); b = _bell(740, 1.7, 2.2); o = int(0.42 * audio.SR)
+    out[:len(a)] += a; out[o:o + len(b)] += b
+    return (0.32 * out).astype(np.float32)
+
+
+def _stamp():
+    n = int(0.4 * audio.SR); t = np.arange(n) / audio.SR
+    thud = np.sin(2 * np.pi * (70 + 120 * np.exp(-t * 30)) * t) * np.exp(-t * 14)
+    slap = audio.lowpass(audio.rng.standard_normal(n).astype(np.float32), 1800) * np.exp(-t * 45)
+    x = thud * 0.8 + slap * 1.4
+    return (0.8 * x / np.abs(x).max()).astype(np.float32)
+
+
+def _lock():
+    n = int(0.25 * audio.SR); t = np.arange(n) / audio.SR; out = np.zeros(n, np.float32)
+    for at, f, g in ((0.0, 2400, 0.7), (0.07, 1500, 1.0)):
+        i = int(at * audio.SR); m = n - i; tt = t[:m]
+        clk = audio.highpass(audio.rng.standard_normal(m).astype(np.float32), 1500) * np.exp(-tt * 260)
+        ring = np.sin(2 * np.pi * f * tt) * np.exp(-tt * 55) * 0.4
+        out[i:] += g * (clk / (np.abs(clk).max() + 1e-9) * 0.6 + ring)
+    return (0.5 * out / np.abs(out).max()).astype(np.float32)
+
+
+def _flap():  # split-flap departure board settling
+    dur = 1.0; n = int(dur * audio.SR); out = np.zeros(n, np.float32)
+    r = np.random.default_rng(4); t_ = 0.0; gap = 0.028
+    while t_ < dur - 0.02:
+        m = int(0.012 * audio.SR); tt = np.arange(m) / audio.SR
+        c = audio.highpass(r.standard_normal(m).astype(np.float32), 900) * np.exp(-tt * 500) * r.uniform(0.5, 1)
+        i = int(t_ * audio.SR); out[i:i + m] += c[:n - i]
+        t_ += gap; gap *= 1.07
+    return (0.35 * out / np.abs(out).max()).astype(np.float32)
+
+
+def _radar():
+    n = int(1.4 * audio.SR); t = np.arange(n) / audio.SR
+    x = np.sin(2 * np.pi * 1180 * t) * np.exp(-t * 3.2) * np.minimum(1, t / 0.006)
+    e = int(0.28 * audio.SR); x[e:] += 0.3 * x[:n - e]
+    return (0.3 * x).astype(np.float32)
+
+
+def _flyby():  # distant jet passing, low and smooth
+    n = int(2.6 * audio.SR); u = np.linspace(0, 1, n)
+    nz = audio.rng.standard_normal(n).astype(np.float32)
+    lo = audio.lowpass(nz, 350); mid = audio.lowpass(nz, 1600) - audio.lowpass(nz, 500)
+    bell = np.exp(-((u - 0.45) / 0.22) ** 2)
+    x = (lo * 1.0 + mid * 0.9 * bell) * bell
+    return (0.55 * x / np.abs(x).max()).astype(np.float32)
+
+
+def _tag():
+    return audio.pop(620, 0.11) * 0.8
+
+
+def cabin_bed(total):
+    """Very quiet low cabin hum, sits under the music bed."""
+    n = int(total * audio.SR)
+    nz = np.cumsum(audio.rng.standard_normal(n).astype(np.float32)) * 0.02
+    nz = audio.highpass(audio.lowpass(nz, 220), 40)
+    nz /= np.abs(nz).max() + 1e-9
+    t = np.arange(n) / audio.SR
+    return (0.8 * nz + 0.06 * np.sin(2 * np.pi * 112 * t)).astype(np.float32)
+
+
+audio.SFX.update({"chime": _chime, "stamp": _stamp, "lock": _lock, "flap": _flap, "radar": _radar, "flyby": _flyby, "tag": _tag})
+
+
+def aviation_sfx(seg, b, at):
+    """Topic sounds for one beat of a Runway Logic scene -> [(time, name, gain_db)]."""
+    v = b["visual"]; ty = v["type"]; dur = (b["end"] or seg["dur"]) - b["start"]; ev = []
+    if ty == "seats":
+        for i in range(2):
+            ev.append((at + ET(v, i, 0.3 + i * 0.9), "tag", -15))
+        if v.get("stamp"):
+            ev.append((at + ET(v, 3, dur * 0.4), "stamp", -7))
+    elif ty == "buckets":
+        for i in range(v.get("close", 0)):
+            ev.append((at + ET(v, i, 0.8 + i * 1.2), "lock", -9))
+    elif ty == "bignum" and "$" not in v.get("fmt", ""):
+        ev.append((at + 0.1, "flap", -15))
+    elif ty == "planefill":
+        ev.append((at + 0.4, "flap", -17))
+    elif ty == "dots":
+        ev.append((at + 1.4, "radar", -10))
+    return ev
+
 THEMES = {
     "economy": dict(bg=[(0, (8, 14, 30)), (1, (14, 32, 52))], g=(46, 204, 113), r=(231, 76, 60),
                     w=(240, 244, 248), dim=(120, 140, 165), panel=(18, 30, 50), grid=False, y=(255, 212, 0)),
-    "aviation": dict(bg=[(0, (6, 18, 48)), (0.6, (14, 52, 110)), (1, (40, 110, 170))], g=(255, 140, 40),
-                     r=(255, 90, 90), w=(245, 248, 252), dim=(150, 175, 210), panel=(14, 34, 70), grid=False, y=(79, 195, 247),
-                     glow=(79, 195, 247), dust=(200, 225, 250)),
+    "aviation": dict(bg=[(0, (13, 15, 19)), (0.6, (24, 29, 36)), (1, (40, 48, 58))], g=(255, 140, 40),   # cockpit graphite
+                     r=(255, 90, 90), w=(245, 248, 252), dim=(160, 172, 188), panel=(30, 36, 46), grid=False, y=(79, 195, 247),
+                     glow=(255, 140, 40), dust=(220, 220, 225)),
 }
 
 
@@ -889,9 +985,15 @@ def make_audio(proj, spec, vdir, tl, total):
         i = int(seg["voice_at"] * audio.SR); j = min(n, i + len(w))
         vo[i:j] += w[:j - i]
     sfx = []
+    avi = spec.get("sfx_pack") == "aviation"
     for seg in tl:
-        if seg["chapter_new"] or seg.get("cut"):
-            sfx.append((seg["t0"] + 0.02, "whoosh", -10))
+        if avi and seg["chapter_new"]:
+            sfx.append((seg["t0"] + 0.02, "chime", -8))
+        elif seg["chapter_new"] or seg.get("cut"):
+            sfx.append((seg["t0"] + 0.02, "whoosh", -13 if avi else -10))
+        if avi:
+            for b in seg["beats"]:
+                sfx += aviation_sfx(seg, b, seg["t0"] + b["start"])
         prev_type = None
         for k, b in enumerate(seg["beats"]):
             v = b["visual"]; at = seg["t0"] + b["start"]
@@ -905,7 +1007,10 @@ def make_audio(proj, spec, vdir, tl, total):
                 sfx.append((seg["t0"] + c["t"], "pop", -16))
         if seg["chapter_new"] and spec.get("mascot", {}).get("on"):
             sfx.append((seg["t0"] + 0.05, "hop", -19))
-    sfx += [(seg["t0"] + 0.3, "impact", -8) for seg in tl if seg["id"] == "h5"]
+    sfx += [(seg["t0"] + 0.3, "impact", -11 if avi else -8) for seg in tl if seg["id"] == "h5"]
+    if avi:  # jet flyby under the channel title card, closing chime on the outro
+        sfx += [(seg["t0"] + 0.1, "flyby", -9) for seg in tl if seg["id"] == "s02"]
+        sfx += [(tl[-1]["t0"] + 0.1, "chime", -10)]
     # thin out: never two effects closer than 0.9 s (keep the earlier / louder one)
     sfx.sort(key=lambda e: e[0]); kept = []
     for e in sfx:
@@ -915,6 +1020,9 @@ def make_audio(proj, spec, vdir, tl, total):
             continue
         kept.append(e)
     bed = music.calm_bed(total) if spec.get("music", {}).get("on", True) else None
+    if avi and bed is not None:
+        bed = bed[:int(total * audio.SR)]
+        bed = bed + cabin_bed(total)[:len(bed)] * np.abs(bed).max() * 0.35
     mixed = audio.mix(total, vo, kept, bed, music_db=spec.get("music", {}).get("db", -27), sfx_db=-12, duck_db=-6)
     path = proj / "build" / "mix.wav"
     audio.write_wav(path, mixed)
