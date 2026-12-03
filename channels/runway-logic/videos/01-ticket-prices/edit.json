@@ -41,7 +41,7 @@
  "max_still": 4.0,
  "mascot": {
   "on": true,
-  "height": 235,
+  "height": 290,
   "character": "pip"
  },
  "scenes": [
@@ -131,7 +131,7 @@
     ],
     "accent": 1,
     "at": [
-     "system",
+     null,
      "side"
     ]
    }
