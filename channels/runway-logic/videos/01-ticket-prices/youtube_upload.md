@@ -13,7 +13,13 @@
 Two people, same flight, same seat. One paid $89, the other $412 (an illustrative example). That gap isn't a mistake, it's designed. We open up the system behind your plane ticket: fare "boxes", forecasting, the company that handles millions of fare changes a day, why airlines sell more seats than the plane has, and what actually saves you money.
 
 Chapters
-CHAPTERS
+0:00 Same seat, $89 vs $412
+0:30 The Worst Product
+1:18 One Seat, Many Prices
+2:29 The Guessing Game
+3:24 Millions of Changes a Day
+4:07 Seats That Don't Exist
+5:07 Buy Like the System
 
 Sources
 - Smith, Leimkuhler & Darrow, "Yield Management at American Airlines", Interfaces 22(1), 1992: https://pubsonline.informs.org/doi/10.1287/inte.22.1.8

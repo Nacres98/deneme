@@ -637,8 +637,8 @@ def v_buckets(img, d, T, W, H, t, dur, v):
         on = i == cur
         oc = "dim" if is_closed else ("g" if on else "w")
         d.rounded_rectangle((x, y0, x + bw, base), 22, fill=col(T, "panel", 0.95 * a), outline=col(T, oc, a), width=6 if on else 4)
-        if fill > 0:
-            fy = base - (h - 12) * fill
+        fy = base - (h - 12) * fill
+        if fill > 0 and max(y0 + 8, fy) < base - 24:
             d.rounded_rectangle((x + 8, max(y0 + 8, fy), x + bw - 8, base - 8), 16, fill=col(T, "dim" if is_closed else "y", 0.35 * a))
         if is_closed:
             text_c(d, (x + bw / 2, y0 + 36), letter, 48, col(T, "dim", a), "Black")
@@ -962,6 +962,11 @@ def captions_srt(proj, spec, vdir, tl):
             print("[srt] whisper failed, even spacing:", e)
             ws = s["text"].split(); step = seg["voice_dur"] / len(ws)
             words = [{"w": w, "s": i * step, "e": (i + 1) * step} for i, w in enumerate(ws)]
+        first = s["text"].split()[0].strip(",.?!").lower()
+        if len(words) > 1 and words[0]["w"].strip(",.?!").lower() != first and words[0]["s"] == words[1]["s"]:
+            words = words[1:]  # whisper sometimes invents a zero-length lead-in word ("And nobody")
+        if words and words[0]["w"][:1].islower() and s["text"][:1].isupper():
+            words = [dict(words[0], w=words[0]["w"][:1].upper() + words[0]["w"][1:])] + words[1:]
         chunk = []
         for i, w in enumerate(words):
             chunk.append(w)

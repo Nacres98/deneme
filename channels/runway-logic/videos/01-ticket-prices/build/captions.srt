@@ -1,0 +1,619 @@
+1
+00:00:00,000 --> 00:00:00,520
+two people.
+
+2
+00:00:01,280 --> 00:00:03,220
+Same flight, same row, same seat.
+
+3
+00:00:03,980 --> 00:00:07,440
+One paid $89, the other paid $412.
+
+4
+00:00:08,230 --> 00:00:09,291
+And nobody made a mistake.
+
+5
+00:00:10,031 --> 00:00:11,611
+That gap was designed.
+
+6
+00:00:12,189 --> 00:00:14,388
+by a system that re -prices airline seats
+
+7
+00:00:14,388 --> 00:00:15,609
+millions of times a day.
+
+8
+00:00:16,196 --> 00:00:19,916
+the strangest part sometimes the airline sells more
+
+9
+00:00:19,916 --> 00:00:23,216
+seats than the plane actually has on purpose
+
+10
+00:00:23,923 --> 00:00:25,884
+By the end of this video, you'll know
+
+11
+00:00:25,884 --> 00:00:28,564
+exactly how that system thinks, and when it's
+
+12
+00:00:28,564 --> 00:00:29,243
+on your side.
+
+13
+00:00:30,486 --> 00:00:31,826
+Welcome to Runway Logic.
+
+14
+00:00:32,666 --> 00:00:35,185
+Today, we're taking apart the machine behind your
+
+15
+00:00:35,185 --> 00:00:35,886
+plane ticket.
+
+16
+00:00:36,765 --> 00:00:38,305
+Let's start with a strange question.
+
+17
+00:00:39,165 --> 00:00:41,246
+What's the worst thing a business can sell?
+
+18
+00:00:42,180 --> 00:00:43,940
+An airline seat might be the answer.
+
+19
+00:00:44,860 --> 00:00:46,780
+A sweater that doesn't sell today can still
+
+20
+00:00:46,780 --> 00:00:49,240
+sell next week, but the moment the cabin
+
+21
+00:00:49,240 --> 00:00:52,840
+door closes, an empty seat is worth exactly
+
+22
+00:00:52,840 --> 00:00:53,381
+zero.
+
+23
+00:00:54,360 --> 00:00:54,640
+Forever.
+
+24
+00:00:55,542 --> 00:00:58,082
+and airlines are very good at not wasting
+
+25
+00:00:58,082 --> 00:00:58,521
+them.
+
+26
+00:00:59,262 --> 00:01:03,382
+In 2024, US domestic flights were roughly 83
+
+27
+00:01:03,382 --> 00:01:07,502
+to 85% full month after month, according
+
+28
+00:01:07,502 --> 00:01:08,382
+to federal data.
+
+29
+00:01:09,227 --> 00:01:11,387
+So the real puzzle isn't filling the plane.
+
+30
+00:01:12,027 --> 00:01:12,487
+It's this.
+
+31
+00:01:13,407 --> 00:01:14,507
+How do you fill it?
+
+32
+00:01:15,027 --> 00:01:16,987
+Without giving every seat away at the lowest
+
+33
+00:01:16,987 --> 00:01:17,427
+price.
+
+34
+00:01:18,564 --> 00:01:21,284
+The answer goes back to the 1980s, when
+
+35
+00:01:21,284 --> 00:01:25,004
+American Airlines built software to decide, flight by
+
+36
+00:01:25,004 --> 00:01:27,625
+flight, how many seats to sell at each
+
+37
+00:01:27,625 --> 00:01:28,004
+price.
+
+38
+00:01:29,006 --> 00:01:32,686
+In a paper published in 1992, American's own
+
+39
+00:01:32,686 --> 00:01:35,566
+team estimated the system had been worth $1
+
+40
+00:01:35,566 --> 00:01:38,545
+.4 billion over three years.
+
+41
+00:01:39,385 --> 00:01:43,805
+Today, the idea is called revenue management and
+
+42
+00:01:43,805 --> 00:01:45,825
+its standard across the airline industry.
+
+43
+00:01:46,731 --> 00:01:47,712
+Here's how it works.
+
+44
+00:01:49,031 --> 00:01:51,352
+Picture the seats on one flight split into
+
+45
+00:01:51,352 --> 00:01:51,852
+boxes.
+
+46
+00:01:52,792 --> 00:01:55,331
+Each box has its own price and its
+
+47
+00:01:55,331 --> 00:01:56,111
+own letter code.
+
+48
+00:01:56,935 --> 00:01:58,254
+The cheapest box is small.
+
+49
+00:01:59,015 --> 00:02:00,115
+When it sells out, it closes.
+
+50
+00:02:01,055 --> 00:02:02,915
+The next ticket comes from the next box
+
+51
+00:02:02,915 --> 00:02:03,215
+up.
+
+52
+00:02:03,978 --> 00:02:06,278
+So when a price jumps overnight, the price
+
+53
+00:02:06,278 --> 00:02:08,558
+of that box often didn't change at all.
+
+54
+00:02:09,338 --> 00:02:10,978
+The cheap box just ran out.
+
+55
+00:02:11,812 --> 00:02:13,732
+And that's how two people in the same
+
+56
+00:02:13,732 --> 00:02:16,312
+row pay wildly different prices.
+
+57
+00:02:17,352 --> 00:02:18,852
+They didn't buy different seats.
+
+58
+00:02:19,712 --> 00:02:21,252
+They bought from different boxes.
+
+59
+00:02:22,155 --> 00:02:23,775
+but that raises a bigger question.
+
+60
+00:02:24,634 --> 00:02:26,974
+Who decides how big each box is?
+
+61
+00:02:27,715 --> 00:02:28,895
+That's where it gets clever.
+
+62
+00:02:29,960 --> 00:02:31,740
+The system is constantly forecasting.
+
+63
+00:02:32,740 --> 00:02:34,500
+How many people will want this flight?
+
+64
+00:02:35,340 --> 00:02:36,080
+When will they book?
+
+65
+00:02:36,780 --> 00:02:38,020
+And how much will they pay?
+
+66
+00:02:38,961 --> 00:02:42,281
+Some travelers plan months ahead and shop hard
+
+67
+00:02:42,281 --> 00:02:42,901
+for a deal.
+
+68
+00:02:43,921 --> 00:02:45,881
+Others book a few days out because a
+
+69
+00:02:45,881 --> 00:02:48,741
+meeting moved or a family emergency came up.
+
+70
+00:02:49,262 --> 00:02:52,241
+They need that exact flight and they'll pay
+
+71
+00:02:52,241 --> 00:02:52,941
+more for it.
+
+72
+00:02:53,669 --> 00:02:55,949
+So the airline limits how many cheap seats
+
+73
+00:02:55,949 --> 00:02:59,088
+exist for early planners and protects seats for
+
+74
+00:02:59,088 --> 00:02:59,868
+late bookers.
+
+75
+00:03:00,868 --> 00:03:04,649
+Rules like no changes, no refunds, or fewer
+
+76
+00:03:04,649 --> 00:03:07,588
+perks on basic fares help separate the two
+
+77
+00:03:07,588 --> 00:03:07,868
+groups.
+
+78
+00:03:08,794 --> 00:03:12,194
+Airlines don't publish their models, so nobody outside
+
+79
+00:03:12,194 --> 00:03:13,794
+can show you the exact math.
+
+80
+00:03:14,594 --> 00:03:15,954
+But the logic is simple.
+
+81
+00:03:16,654 --> 00:03:19,094
+Sell cheap early only when it's needed, and
+
+82
+00:03:19,094 --> 00:03:20,874
+keep room for the people who'll pay more
+
+83
+00:03:20,874 --> 00:03:21,213
+later.
+
+84
+00:03:22,014 --> 00:03:23,594
+and this guessing game never stops.
+
+85
+00:03:24,758 --> 00:03:27,038
+A huge share of the world's airline fares
+
+86
+00:03:27,038 --> 00:03:29,758
+flows through one company you've probably never heard
+
+87
+00:03:29,758 --> 00:03:30,158
+of.
+
+88
+00:03:30,838 --> 00:03:32,778
+It's called ATPCO.
+
+89
+00:03:33,668 --> 00:03:37,188
+ATPCO says it handles about 17.6 million
+
+90
+00:03:37,188 --> 00:03:40,048
+fare and rule changes every single day.
+
+91
+00:03:41,168 --> 00:03:43,948
+In the US, airlines send new domestic fares
+
+92
+00:03:43,948 --> 00:03:46,147
+in batches several times each weekday.
+
+93
+00:03:47,027 --> 00:03:49,847
+And remember the boxes, an airline doesn't even
+
+94
+00:03:49,847 --> 00:03:51,667
+need a new fare to change your price.
+
+95
+00:03:52,467 --> 00:03:54,567
+Closing one cheap box is enough.
+
+96
+00:03:55,419 --> 00:03:57,699
+which raises the question you actually care about.
+
+97
+00:03:58,379 --> 00:04:00,919
+If prices move this much, is there a
+
+98
+00:04:00,919 --> 00:04:02,099
+best time to buy?
+
+99
+00:04:03,099 --> 00:04:04,159
+Hold that thought.
+
+100
+00:04:04,919 --> 00:04:06,459
+First, the strangest part.
+
+101
+00:04:07,497 --> 00:04:10,057
+Airlines sometimes sell more tickets than there are
+
+102
+00:04:10,057 --> 00:04:10,417
+seats.
+
+103
+00:04:11,217 --> 00:04:12,457
+Why would anyone do that?
+
+104
+00:04:13,341 --> 00:04:15,320
+because some passengers never show up.
+
+105
+00:04:16,100 --> 00:04:17,860
+If a flight usually has a few no
+
+106
+00:04:17,860 --> 00:04:20,721
+-shows, selling a few extra tickets keeps those
+
+107
+00:04:20,721 --> 00:04:22,021
+seats from flying empty.
+
+108
+00:04:22,881 --> 00:04:25,680
+And remember, an empty seat is worth zero.
+
+109
+00:04:26,654 --> 00:04:29,554
+It sounds risky, but it rarely goes wrong.
+
+110
+00:04:30,654 --> 00:04:33,534
+In the last three months of 2024, U
+
+111
+00:04:33,534 --> 00:04:33,714
+.S.
+
+112
+00:04:34,174 --> 00:04:37,274
+airlines bumped about 0.25 passengers per 10
+
+113
+00:04:37,274 --> 00:04:39,014
+,000 against their will.
+
+114
+00:04:39,894 --> 00:04:41,974
+That's roughly one in 40,000.
+
+115
+00:04:42,802 --> 00:04:45,182
+When a flight is oversold, U.S.
+
+116
+00:04:45,402 --> 00:04:47,182
+rules say the airline has to ask for
+
+117
+00:04:47,182 --> 00:04:50,902
+volunteers first, usually with a voucher or cash.
+
+118
+00:04:51,843 --> 00:04:53,523
+And if you're bumped against your will on
+
+119
+00:04:53,523 --> 00:04:55,323
+a domestic flight and arrive more than two
+
+120
+00:04:55,323 --> 00:04:57,883
+hours late, you can be owed four times
+
+121
+00:04:57,883 --> 00:05:01,283
+your one -way fare, up to $2,150.
+
+122
+00:05:02,509 --> 00:05:04,209
+so every oversold flight is a bet.
+
+123
+00:05:04,969 --> 00:05:06,670
+Most of the time, the airline wins it
+
+124
+00:05:06,670 --> 00:05:07,029
+quietly.
+
+125
+00:05:08,271 --> 00:05:10,951
+Now, the question you've been waiting for.
+
+126
+00:05:11,791 --> 00:05:13,211
+Is there a magic day to buy?
+
+127
+00:05:13,872 --> 00:05:15,291
+You've probably heard it's Tuesday.
+
+128
+00:05:16,437 --> 00:05:20,577
+Expedia's 2025 travel report, built on airline sales
+
+129
+00:05:20,577 --> 00:05:23,298
+data, found Sunday was the cheapest day to
+
+130
+00:05:23,298 --> 00:05:26,418
+book, about 6% less on domestic trips
+
+131
+00:05:26,418 --> 00:05:28,177
+than booking on a Monday or Friday.
+
+132
+00:05:29,101 --> 00:05:31,101
+But the bigger saving came from timing.
+
+133
+00:05:32,041 --> 00:05:34,441
+Booking domestic flights one to three months ahead
+
+134
+00:05:34,441 --> 00:05:38,081
+saved about 25% compared with booking at
+
+135
+00:05:38,081 --> 00:05:38,822
+the last minute.
+
+136
+00:05:39,721 --> 00:05:41,061
+And now you know why that works.
+
+137
+00:05:41,801 --> 00:05:44,041
+Early on, the cheap boxes are still open.
+
+138
+00:05:44,621 --> 00:05:46,721
+Wait too long, and your shopping in the
+
+139
+00:05:46,721 --> 00:05:48,481
+box is saved for people who will pay
+
+140
+00:05:48,481 --> 00:05:49,262
+almost anything.
+
+141
+00:05:50,156 --> 00:05:51,516
+So, three moves.
+
+142
+00:05:52,056 --> 00:05:53,856
+Set a price alert instead of guessing.
+
+143
+00:05:54,877 --> 00:05:56,936
+Book in that one, two, three month window
+
+144
+00:05:56,936 --> 00:05:59,156
+when you can, and if the price jumps,
+
+145
+00:05:59,716 --> 00:06:02,116
+remember, a box just closed.
+
+146
+00:06:02,736 --> 00:06:04,896
+It might reopen or it might not.
+
+147
+00:06:05,745 --> 00:06:07,485
+so the person next to you didn't get
+
+148
+00:06:07,485 --> 00:06:07,865
+lucky.
+
+149
+00:06:08,645 --> 00:06:10,786
+They just bought before their box closed.
+
+150
+00:06:11,723 --> 00:06:14,323
+There's a system like this behind almost everything
+
+151
+00:06:14,323 --> 00:06:15,223
+that moves people.
+
+152
+00:06:16,223 --> 00:06:17,502
+Airlines, airports, trains.
+
+153
+00:06:18,523 --> 00:06:21,002
+On Runway Logic, we open those systems up,
+
+154
+00:06:21,583 --> 00:06:24,002
+subscribe, and next time you'll know what you're
+
+155
+00:06:24,002 --> 00:06:24,562
+looking at.
