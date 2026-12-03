@@ -1,0 +1,1799 @@
+{
+ "total": 412.3499999999999,
+ "scenes": [
+  {
+   "id": "h1",
+   "t0": 0.0,
+   "dur": 8.8,
+   "voice_at": 0.0,
+   "callouts": [],
+   "voice_dur": 8.65,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "seats",
+      "prices": [
+       "$89",
+       "$412"
+      ],
+      "colors": [
+       "y",
+       "g"
+      ],
+      "chip": "ILLUSTRATIVE EXAMPLE",
+      "at": [
+       "One",
+       "other"
+      ],
+      "zoom": 1.05,
+      "_t": [
+       3.32,
+       5.92
+      ]
+     },
+     "end": 8.8
+    }
+   ]
+  },
+  {
+   "id": "h2",
+   "t0": 8.8,
+   "dur": 4.175,
+   "voice_at": 8.8,
+   "callouts": [],
+   "voice_dur": 4.025,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "seats",
+      "prices": [
+       "$89",
+       "$412"
+      ],
+      "colors": [
+       "y",
+       "g"
+      ],
+      "chip": "ILLUSTRATIVE EXAMPLE",
+      "stamp": "BY DESIGN",
+      "at": [
+       null,
+       null,
+       null,
+       "designed"
+      ],
+      "_t": [
+       null,
+       null,
+       null,
+       2.62
+      ]
+     },
+     "end": 4.175000000000001
+    }
+   ]
+  },
+  {
+   "id": "h3",
+   "t0": 12.975,
+   "dur": 5.25,
+   "voice_at": 12.975,
+   "callouts": [],
+   "voice_dur": 5.05,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "bignum",
+      "value": 17.6,
+      "fmt": "{:.1f}M",
+      "label": "FARE & RULE CHANGES \u00b7 EVERY DAY",
+      "sub": "ATPCO, COMPANY FIGURE",
+      "count": 2.0,
+      "zoom": 1.06
+     },
+     "end": 5.25
+    }
+   ]
+  },
+  {
+   "id": "h4",
+   "t0": 18.225,
+   "dur": 8.125,
+   "voice_at": 18.225,
+   "callouts": [
+    {
+     "t": 6.52,
+     "text": ""
+    }
+   ],
+   "voice_dur": 7.875,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "181 TICKETS.",
+       "180 SEATS."
+      ],
+      "accent": 1,
+      "chip": "EXAMPLE",
+      "at": [
+       null,
+       "more"
+      ],
+      "_t": [
+       null,
+       3.44
+      ]
+     },
+     "end": 8.125
+    }
+   ]
+  },
+  {
+   "id": "h5",
+   "t0": 26.35,
+   "dur": 7.325,
+   "voice_at": 26.35,
+   "callouts": [],
+   "voice_dur": 6.825,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "title",
+      "lines": [
+       "HOW THE SYSTEM THINKS",
+       "AND WHEN IT'S ON YOUR SIDE"
+      ],
+      "accent": 1,
+      "at": [
+       "system",
+       "side"
+      ],
+      "_t": [
+       3.48,
+       5.56
+      ]
+     },
+     "end": 7.325
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "t0": 33.675,
+   "dur": 12.625,
+   "voice_at": 34.025,
+   "callouts": [
+    {
+     "t": 2.93,
+     "text": ""
+    },
+    {
+     "t": 4.39,
+     "text": ""
+    }
+   ],
+   "voice_dur": 11.825,
+   "chapter": "PART 1 \u00b7 THE WORST PRODUCT",
+   "chapter_new": true,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "title",
+      "lines": [
+       "RUNWAY LOGIC"
+      ],
+      "accent": 0,
+      "sub": "THE MACHINE BEHIND YOUR PLANE TICKET",
+      "chapter": "PART 1 \u00b7 THE WORST PRODUCT"
+     },
+     "end": 7.68
+    },
+    {
+     "start": 7.68,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "WHAT'S THE WORST THING",
+       "A BUSINESS CAN SELL?"
+      ],
+      "accent": 1,
+      "at": [
+       null,
+       "worst"
+      ],
+      "_t": [
+       null,
+       1.9700000000000006
+      ]
+     },
+     "end": 12.624999999999998
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "t0": 46.3,
+   "dur": 14.15,
+   "voice_at": 46.4,
+   "callouts": [
+    {
+     "t": 10.7,
+     "text": ""
+    }
+   ],
+   "voice_dur": 13.7,
+   "chapter": "PART 1 \u00b7 THE WORST PRODUCT",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "AN AIRLINE SEAT?"
+      ],
+      "accent": 0
+     },
+     "end": 3.09
+    },
+    {
+     "start": 3.09,
+     "visual": {
+      "type": "split",
+      "left": [
+       "SWEATER",
+       "$40",
+       "STILL SELLS NEXT WEEK"
+      ],
+      "right": [
+       "EMPTY SEAT",
+       "$0",
+       "ONCE THE DOORS CLOSE"
+      ],
+      "chip": "EXAMPLE",
+      "at": [
+       "sweater",
+       "moment"
+      ],
+      "_t": [
+       0.029999999999999805,
+       4.01
+      ]
+     },
+     "end": 14.149999999999999
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "t0": 60.45,
+   "dur": 14.425,
+   "voice_at": 60.55,
+   "callouts": [
+    {
+     "t": 6.08,
+     "text": ""
+    },
+    {
+     "t": 8.24,
+     "text": "85%"
+    },
+    {
+     "t": 11.72,
+     "text": ""
+    }
+   ],
+   "voice_dur": 13.975,
+   "chapter": "PART 1 \u00b7 THE WORST PRODUCT",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "planefill",
+      "value": 84,
+      "label": "US DOMESTIC FLIGHTS \u00b7 2024",
+      "sub": "MONTHLY LOAD FACTOR: 83\u201385% FULL",
+      "count": 2.6
+     },
+     "end": 14.424999999999999
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "t0": 74.875,
+   "dur": 9.25,
+   "voice_at": 74.975,
+   "callouts": [
+    {
+     "t": 1.82,
+     "text": ""
+    },
+    {
+     "t": 7.3,
+     "text": ""
+    }
+   ],
+   "voice_dur": 8.8,
+   "chapter": "PART 1 \u00b7 THE WORST PRODUCT",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "FILL THE PLANE",
+       "WITHOUT SELLING EVERY SEAT CHEAP?"
+      ],
+      "accent": 1,
+      "at": [
+       null,
+       "without"
+      ],
+      "_t": [
+       null,
+       5.199999999999999
+      ]
+     },
+     "end": 9.25
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "t0": 84.125,
+   "dur": 11.85,
+   "voice_at": 84.475,
+   "callouts": [
+    {
+     "t": 7.17,
+     "text": ""
+    },
+    {
+     "t": 8.83,
+     "text": ""
+    }
+   ],
+   "voice_dur": 11.05,
+   "chapter": "PART 2 \u00b7 ONE SEAT, MANY PRICES",
+   "chapter_new": true,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "THE 1980s:",
+       "AMERICAN AIRLINES",
+       "BUILDS A PRICING MACHINE"
+      ],
+      "accent": 2,
+      "at": [
+       null,
+       "American",
+       "software"
+      ],
+      "chapter": "PART 2 \u00b7 ONE SEAT, MANY PRICES",
+      "_t": [
+       null,
+       3.61,
+       5.05
+      ]
+     },
+     "end": 11.85
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "t0": 95.975,
+   "dur": 17.8,
+   "voice_at": 96.075,
+   "callouts": [
+    {
+     "t": 4.54,
+     "text": ""
+    },
+    {
+     "t": 6.5,
+     "text": "$1.4B"
+    },
+    {
+     "t": 7.92,
+     "text": ""
+    }
+   ],
+   "voice_dur": 17.35,
+   "chapter": "PART 2 \u00b7 ONE SEAT, MANY PRICES",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "bignum",
+      "value": 1.4,
+      "fmt": "${:.1f}B",
+      "label": "OVER 3 YEARS \u00b7 AMERICAN'S OWN ESTIMATE",
+      "sub": "PUBLISHED IN INTERFACES, 1992",
+      "sub_at": "paper",
+      "color": "g",
+      "count": 1.2,
+      "_tsub": 0.62
+     },
+     "end": 10.95
+    },
+    {
+     "start": 10.95,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "\"REVENUE MANAGEMENT\"",
+       "NOW STANDARD ACROSS AIRLINES"
+      ],
+      "accent": 1,
+      "at": [
+       null,
+       "standard"
+      ],
+      "_t": [
+       null,
+       3.410000000000002
+      ]
+     },
+     "end": 17.8
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "t0": 113.775,
+   "dur": 9.875,
+   "voice_at": 113.875,
+   "callouts": [
+    {
+     "t": 3.5,
+     "text": ""
+    },
+    {
+     "t": 5.72,
+     "text": ""
+    },
+    {
+     "t": 7.94,
+     "text": ""
+    }
+   ],
+   "voice_dur": 9.425,
+   "chapter": "PART 2 \u00b7 ONE SEAT, MANY PRICES",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "buckets",
+      "boxes": [
+       [
+        "Q",
+        "$89"
+       ],
+       [
+        "M",
+        "$149"
+       ],
+       [
+        "H",
+        "$219"
+       ],
+       [
+        "B",
+        "$309"
+       ],
+       [
+        "Y",
+        "$412"
+       ]
+      ],
+      "stagger": true,
+      "chip": "EXAMPLE PRICES",
+      "at": [
+       "seats",
+       "split",
+       "boxes",
+       "price",
+       "letter"
+      ],
+      "_t": [
+       2.4,
+       3.48,
+       4.1,
+       6.659999999999999,
+       7.920000000000001
+      ]
+     },
+     "end": 9.875
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "t0": 123.65,
+   "dur": 7.975,
+   "voice_at": 123.75,
+   "callouts": [
+    {
+     "t": 5.3,
+     "text": ""
+    }
+   ],
+   "voice_dur": 7.525,
+   "chapter": "PART 2 \u00b7 ONE SEAT, MANY PRICES",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "buckets",
+      "boxes": [
+       [
+        "Q",
+        "$89"
+       ],
+       [
+        "M",
+        "$149"
+       ],
+       [
+        "H",
+        "$219"
+       ],
+       [
+        "B",
+        "$309"
+       ],
+       [
+        "Y",
+        "$412"
+       ]
+      ],
+      "close": 1,
+      "chip": "EXAMPLE PRICES",
+      "at": [
+       "closes"
+      ],
+      "_t": [
+       3.5
+      ]
+     },
+     "end": 7.9750000000000005
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "t0": 131.625,
+   "dur": 8.45,
+   "voice_at": 131.725,
+   "callouts": [
+    {
+     "t": 3.54,
+     "text": ""
+    }
+   ],
+   "voice_dur": 8.0,
+   "chapter": "PART 2 \u00b7 ONE SEAT, MANY PRICES",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "buckets",
+      "boxes": [
+       [
+        "Q",
+        "$89"
+       ],
+       [
+        "M",
+        "$149"
+       ],
+       [
+        "H",
+        "$219"
+       ],
+       [
+        "B",
+        "$309"
+       ],
+       [
+        "Y",
+        "$412"
+       ]
+      ],
+      "closed": 1,
+      "caption": "NOT A PRICE HIKE. A BOX CLOSED.",
+      "sub_at": "ran",
+      "chip": "EXAMPLE PRICES",
+      "_tsub": 6.68
+     },
+     "end": 8.45
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "t0": 140.075,
+   "dur": 9.75,
+   "voice_at": 140.175,
+   "callouts": [
+    {
+     "t": 2.86,
+     "text": ""
+    },
+    {
+     "t": 5.98,
+     "text": ""
+    }
+   ],
+   "voice_dur": 9.3,
+   "chapter": "PART 2 \u00b7 ONE SEAT, MANY PRICES",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "seats",
+      "prices": [
+       "$89",
+       "$412"
+      ],
+      "colors": [
+       "y",
+       "g"
+      ],
+      "letters": [
+       "Q",
+       "Y"
+      ],
+      "chip": "ILLUSTRATIVE EXAMPLE",
+      "at": [
+       null,
+       null,
+       "boxes"
+      ],
+      "_t": [
+       null,
+       null,
+       7.94
+      ]
+     },
+     "end": 9.75
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "t0": 149.825,
+   "dur": 7.675,
+   "voice_at": 149.925,
+   "callouts": [
+    {
+     "t": 6.08,
+     "text": ""
+    }
+   ],
+   "voice_dur": 7.225,
+   "chapter": "PART 2 \u00b7 ONE SEAT, MANY PRICES",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "WHO DECIDES",
+       "HOW BIG EACH BOX IS?"
+      ],
+      "accent": 1,
+      "at": [
+       null,
+       "decides"
+      ],
+      "_t": [
+       null,
+       2.82
+      ]
+     },
+     "end": 7.675
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "t0": 157.5,
+   "dur": 9.5,
+   "voice_at": 157.85,
+   "callouts": [],
+   "voice_dur": 8.7,
+   "chapter": "PART 3 \u00b7 THE GUESSING GAME",
+   "chapter_new": true,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "list",
+      "title": "THE SYSTEM KEEPS FORECASTING",
+      "items": [
+       "HOW MANY WANT THIS FLIGHT?",
+       "WHEN WILL THEY BOOK?",
+       "HOW MUCH WILL THEY PAY?"
+      ],
+      "at": [
+       "many",
+       "When",
+       "much"
+      ],
+      "chapter": "PART 3 \u00b7 THE GUESSING GAME",
+      "_t": [
+       3.43,
+       4.97,
+       7.1499999999999995
+      ]
+     },
+     "end": 9.499999999999998
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "t0": 167.0,
+   "dur": 14.475,
+   "voice_at": 167.1,
+   "callouts": [
+    {
+     "t": 8.24,
+     "text": ""
+    },
+    {
+     "t": 11.52,
+     "text": ""
+    }
+   ],
+   "voice_dur": 14.025,
+   "chapter": "PART 3 \u00b7 THE GUESSING GAME",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "split",
+      "left": [
+       "BOOKS EARLY",
+       "MONTHS OUT",
+       "SHOPS FOR A DEAL"
+      ],
+      "right": [
+       "BOOKS LATE",
+       "DAYS OUT",
+       "NEEDS THAT FLIGHT"
+      ],
+      "at": [
+       "plan",
+       "Others"
+      ],
+      "_t": [
+       1.1,
+       4.76
+      ]
+     },
+     "end": 14.475
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "t0": 181.475,
+   "dur": 15.775,
+   "voice_at": 181.575,
+   "callouts": [
+    {
+     "t": 3.62,
+     "text": ""
+    },
+    {
+     "t": 4.84,
+     "text": ""
+    },
+    {
+     "t": 13.3,
+     "text": ""
+    }
+   ],
+   "voice_dur": 15.325,
+   "chapter": "PART 3 \u00b7 THE GUESSING GAME",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "list",
+      "title": "FARE RULES THAT SEPARATE THEM",
+      "items": [
+       "NO CHANGES",
+       "NO REFUNDS",
+       "FEWER PERKS ON BASIC FARES"
+      ],
+      "at": [
+       "changes",
+       "refunds",
+       "perks"
+      ],
+      "_t": [
+       8.26,
+       9.64,
+       11.24
+      ]
+     },
+     "end": 15.774999999999999
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "t0": 197.25,
+   "dur": 15.075,
+   "voice_at": 197.35,
+   "callouts": [
+    {
+     "t": 3.56,
+     "text": ""
+    }
+   ],
+   "voice_dur": 14.625,
+   "chapter": "PART 3 \u00b7 THE GUESSING GAME",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "AIRLINES DON'T PUBLISH",
+       "THEIR MODELS"
+      ],
+      "accent": 1,
+      "at": [
+       null,
+       "models"
+      ],
+      "_t": [
+       null,
+       1.8599999999999999
+      ]
+     },
+     "end": 6.93
+    },
+    {
+     "start": 6.93,
+     "visual": {
+      "type": "list",
+      "title": "THE LOGIC",
+      "items": [
+       "SELL CHEAP EARLY, ONLY AS NEEDED",
+       "KEEP ROOM FOR LATE BOOKERS"
+      ],
+      "at": [
+       "cheap",
+       "room"
+      ],
+      "_t": [
+       1.950000000000001,
+       4.59
+      ]
+     },
+     "end": 15.075
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "t0": 212.325,
+   "dur": 3.4,
+   "voice_at": 212.425,
+   "callouts": [],
+   "voice_dur": 2.95,
+   "chapter": "PART 3 \u00b7 THE GUESSING GAME",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "THE GUESSING GAME",
+       "NEVER STOPS"
+      ],
+      "accent": 1
+     },
+     "end": 3.4000000000000004
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "t0": 215.725,
+   "dur": 9.95,
+   "voice_at": 216.075,
+   "callouts": [
+    {
+     "t": 1.65,
+     "text": ""
+    }
+   ],
+   "voice_dur": 9.15,
+   "chapter": "PART 4 \u00b7 MILLIONS OF CHANGES A DAY",
+   "chapter_new": true,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "ONE COMPANY",
+       "YOU'VE NEVER HEARD OF:",
+       "ATPCO"
+      ],
+      "accent": 2,
+      "at": [
+       null,
+       "heard",
+       "ATPCO"
+      ],
+      "chapter": "PART 4 \u00b7 MILLIONS OF CHANGES A DAY",
+      "_t": [
+       null,
+       5.449999999999999,
+       7.1899999999999995
+      ]
+     },
+     "end": 9.95
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "t0": 225.675,
+   "dur": 15.975,
+   "voice_at": 225.775,
+   "callouts": [
+    {
+     "t": 5.74,
+     "text": ""
+    },
+    {
+     "t": 6.7,
+     "text": ""
+    },
+    {
+     "t": 8.74,
+     "text": ""
+    },
+    {
+     "t": 10.78,
+     "text": ""
+    }
+   ],
+   "voice_dur": 15.525,
+   "chapter": "PART 4 \u00b7 MILLIONS OF CHANGES A DAY",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "bignum",
+      "value": 17.6,
+      "fmt": "{:.1f}M",
+      "label": "FARE & RULE CHANGES \u00b7 EVERY DAY",
+      "sub": "ATPCO, COMPANY FIGURE",
+      "count": 2.0
+     },
+     "end": 11.97
+    },
+    {
+     "start": 11.97,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "NEW US FARES ARRIVE IN BATCHES",
+       "SEVERAL TIMES EACH WEEKDAY"
+      ],
+      "accent": 1,
+      "at": [
+       null,
+       "several"
+      ],
+      "_t": [
+       null,
+       0.5300000000000011
+      ]
+     },
+     "end": 15.975
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "t0": 241.65,
+   "dur": 9.075,
+   "voice_at": 241.75,
+   "callouts": [
+    {
+     "t": 1.12,
+     "text": ""
+    },
+    {
+     "t": 4.56,
+     "text": ""
+    }
+   ],
+   "voice_dur": 8.625,
+   "chapter": "PART 4 \u00b7 MILLIONS OF CHANGES A DAY",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "buckets",
+      "boxes": [
+       [
+        "Q",
+        "$89"
+       ],
+       [
+        "M",
+        "$149"
+       ],
+       [
+        "H",
+        "$219"
+       ],
+       [
+        "B",
+        "$309"
+       ],
+       [
+        "Y",
+        "$412"
+       ]
+      ],
+      "close": 1,
+      "caption": "NO NEW FARE NEEDED",
+      "sub_at": "enough",
+      "chip": "EXAMPLE PRICES",
+      "at": [
+       "Closing"
+      ],
+      "_t": [
+       6.199999999999999
+      ],
+      "_tsub": 7.56
+     },
+     "end": 9.075
+    }
+   ]
+  },
+  {
+   "id": "s21",
+   "t0": 250.725,
+   "dur": 11.4,
+   "voice_at": 250.825,
+   "callouts": [
+    {
+     "t": 1.26,
+     "text": ""
+    },
+    {
+     "t": 3.47,
+     "text": ""
+    }
+   ],
+   "voice_dur": 10.95,
+   "chapter": "PART 4 \u00b7 MILLIONS OF CHANGES A DAY",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "IS THERE A BEST",
+       "TIME TO BUY?"
+      ],
+      "accent": 1,
+      "at": [
+       null,
+       "best"
+      ],
+      "_t": [
+       null,
+       5.68
+      ]
+     },
+     "end": 7.27
+    },
+    {
+     "start": 7.27,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "HOLD THAT THOUGHT.",
+       "FIRST: THE STRANGEST PART"
+      ],
+      "accent": 1,
+      "at": [
+       null,
+       "strangest"
+      ],
+      "_t": [
+       null,
+       2.0700000000000003
+      ]
+     },
+     "end": 11.399999999999999
+    }
+   ]
+  },
+  {
+   "id": "s22",
+   "t0": 262.125,
+   "dur": 6.7,
+   "voice_at": 262.475,
+   "callouts": [],
+   "voice_dur": 5.9,
+   "chapter": "PART 5 \u00b7 SEATS THAT DON'T EXIST",
+   "chapter_new": true,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "181 TICKETS.",
+       "180 SEATS."
+      ],
+      "accent": 1,
+      "chip": "EXAMPLE",
+      "at": [
+       null,
+       "seats"
+      ],
+      "chapter": "PART 5 \u00b7 SEATS THAT DON'T EXIST",
+      "_t": [
+       null,
+       3.13
+      ]
+     },
+     "end": 6.7
+    }
+   ]
+  },
+  {
+   "id": "s23",
+   "t0": 268.825,
+   "dur": 14.4,
+   "voice_at": 268.925,
+   "callouts": [
+    {
+     "t": 3.64,
+     "text": ""
+    },
+    {
+     "t": 10.44,
+     "text": ""
+    }
+   ],
+   "voice_dur": 13.95,
+   "chapter": "PART 5 \u00b7 SEATS THAT DON'T EXIST",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "list",
+      "title": "WHY SELL EXTRA TICKETS?",
+      "items": [
+       "SOME PASSENGERS NEVER SHOW UP",
+       "EXTRA TICKETS FILL THOSE SEATS",
+       "AN EMPTY SEAT EARNS $0"
+      ],
+      "at": [
+       "never",
+       "extra",
+       "empty"
+      ],
+      "_t": [
+       1.52,
+       6.64,
+       9.14
+      ]
+     },
+     "end": 14.399999999999999
+    }
+   ]
+  },
+  {
+   "id": "s24",
+   "t0": 283.225,
+   "dur": 16.375,
+   "voice_at": 283.325,
+   "callouts": [
+    {
+     "t": 5.08,
+     "text": "2024"
+    },
+    {
+     "t": 8.1,
+     "text": "0.25"
+    },
+    {
+     "t": 10.52,
+     "text": "10,000"
+    }
+   ],
+   "voice_dur": 15.925,
+   "chapter": "PART 5 \u00b7 SEATS THAT DON'T EXIST",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "bignum",
+      "value": 0.25,
+      "fmt": "{:.2f}",
+      "label": "BUMPED PER 10,000 PASSENGERS",
+      "sub": "Q4 2024 \u00b7 US AIRLINES \u00b7 INVOLUNTARY",
+      "color": "g",
+      "count": 1.2
+     },
+     "end": 13.19
+    },
+    {
+     "start": 13.19,
+     "visual": {
+      "type": "dots",
+      "label": "\u2248 1 IN 40,000",
+      "sub": "EACH DOT = 10 PASSENGERS \u00b7 OUR MATH"
+     },
+     "end": 16.375
+    }
+   ]
+  },
+  {
+   "id": "s25",
+   "t0": 299.6,
+   "dur": 9.7,
+   "voice_at": 299.7,
+   "callouts": [
+    {
+     "t": 2.96,
+     "text": ""
+    },
+    {
+     "t": 6.78,
+     "text": ""
+    }
+   ],
+   "voice_dur": 9.25,
+   "chapter": "PART 5 \u00b7 SEATS THAT DON'T EXIST",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "OVERSOLD?",
+       "VOLUNTEERS FIRST."
+      ],
+      "accent": 1,
+      "at": [
+       null,
+       "volunteers"
+      ],
+      "_t": [
+       null,
+       4.9799999999999995
+      ]
+     },
+     "end": 9.7
+    }
+   ]
+  },
+  {
+   "id": "s26",
+   "t0": 309.3,
+   "dur": 13.1,
+   "voice_at": 309.4,
+   "callouts": [
+    {
+     "t": 2.36,
+     "text": ""
+    },
+    {
+     "t": 3.56,
+     "text": ""
+    },
+    {
+     "t": 9.84,
+     "text": "$2,150"
+    }
+   ],
+   "voice_dur": 12.65,
+   "chapter": "PART 5 \u00b7 SEATS THAT DON'T EXIST",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "cards",
+      "items": [
+       [
+        "1\u20132 HOURS LATE",
+        "200%",
+        "OF ONE-WAY FARE \u00b7 MAX $1,075"
+       ],
+       [
+        "2+ HOURS LATE",
+        "400%",
+        "OF ONE-WAY FARE \u00b7 MAX $2,150"
+       ]
+      ],
+      "note": "DOMESTIC, BUMPED INVOLUNTARILY \u00b7 INTERNATIONAL: 1\u20134 H / 4+ H",
+      "at": [
+       "bumped",
+       "four"
+      ],
+      "_t": [
+       0.88,
+       6.859999999999999
+      ]
+     },
+     "end": 13.1
+    }
+   ]
+  },
+  {
+   "id": "s27",
+   "t0": 322.4,
+   "dur": 6.975,
+   "voice_at": 322.5,
+   "callouts": [
+    {
+     "t": 5.3,
+     "text": ""
+    }
+   ],
+   "voice_dur": 6.525,
+   "chapter": "PART 5 \u00b7 SEATS THAT DON'T EXIST",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "EVERY OVERSOLD FLIGHT",
+       "IS A BET"
+      ],
+      "accent": 1,
+      "at": [
+       null,
+       "bet"
+      ],
+      "_t": [
+       null,
+       2.34
+      ]
+     },
+     "end": 6.9750000000000005
+    }
+   ]
+  },
+  {
+   "id": "s28",
+   "t0": 329.375,
+   "dur": 8.05,
+   "voice_at": 329.725,
+   "callouts": [
+    {
+     "t": 1.87,
+     "text": ""
+    },
+    {
+     "t": 4.63,
+     "text": ""
+    }
+   ],
+   "voice_dur": 7.25,
+   "chapter": "PART 6 \u00b7 BUY LIKE THE SYSTEM",
+   "chapter_new": true,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "IS TUESDAY",
+       "THE MAGIC DAY?"
+      ],
+      "accent": 1,
+      "at": [
+       null,
+       "Tuesday"
+      ],
+      "chapter": "PART 6 \u00b7 BUY LIKE THE SYSTEM",
+      "_t": [
+       null,
+       6.31
+      ]
+     },
+     "end": 8.05
+    }
+   ]
+  },
+  {
+   "id": "s29",
+   "t0": 337.425,
+   "dur": 15.4,
+   "voice_at": 337.525,
+   "callouts": [
+    {
+     "t": 4.38,
+     "text": ""
+    },
+    {
+     "t": 6.2,
+     "text": ""
+    },
+    {
+     "t": 9.32,
+     "text": "6%"
+    },
+    {
+     "t": 12.54,
+     "text": ""
+    }
+   ],
+   "voice_dur": 14.95,
+   "chapter": "PART 6 \u00b7 BUY LIKE THE SYSTEM",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "bignum",
+      "value": -6,
+      "fmt": "{:.0f}%",
+      "label": "BOOKING ON A SUNDAY \u00b7 DOMESTIC",
+      "sub": "VS. MONDAY OR FRIDAY \u00b7 EXPEDIA 2025 (ARC DATA)",
+      "color": "y",
+      "count": 1.2
+     },
+     "end": 15.399999999999999
+    }
+   ]
+  },
+  {
+   "id": "s30",
+   "t0": 352.825,
+   "dur": 11.8,
+   "voice_at": 352.925,
+   "callouts": [
+    {
+     "t": 5.04,
+     "text": ""
+    },
+    {
+     "t": 7.0,
+     "text": "25%"
+    },
+    {
+     "t": 8.2,
+     "text": ""
+    }
+   ],
+   "voice_dur": 11.35,
+   "chapter": "PART 6 \u00b7 BUY LIKE THE SYSTEM",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "bignum",
+      "value": -25,
+      "fmt": "{:.0f}%",
+      "label": "BOOK DOMESTIC 1\u20133 MONTHS AHEAD",
+      "sub": "VS. LAST MINUTE \u00b7 EXPEDIA 2025 (ARC DATA)",
+      "color": "g",
+      "count": 1.2
+     },
+     "end": 11.799999999999999
+    }
+   ]
+  },
+  {
+   "id": "s31",
+   "t0": 364.625,
+   "dur": 12.3,
+   "voice_at": 364.725,
+   "callouts": [
+    {
+     "t": 2.76,
+     "text": ""
+    },
+    {
+     "t": 7.18,
+     "text": ""
+    }
+   ],
+   "voice_dur": 11.85,
+   "chapter": "PART 6 \u00b7 BUY LIKE THE SYSTEM",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "buckets",
+      "boxes": [
+       [
+        "Q",
+        "$89"
+       ],
+       [
+        "M",
+        "$149"
+       ],
+       [
+        "H",
+        "$219"
+       ],
+       [
+        "B",
+        "$309"
+       ],
+       [
+        "Y",
+        "$412"
+       ]
+      ],
+      "chip": "EXAMPLE PRICES",
+      "caption": "EARLY: THE CHEAP BOXES ARE OPEN",
+      "sub_at": "open",
+      "_tsub": 4.88
+     },
+     "end": 5.85
+    },
+    {
+     "start": 5.85,
+     "visual": {
+      "type": "buckets",
+      "boxes": [
+       [
+        "Q",
+        "$89"
+       ],
+       [
+        "M",
+        "$149"
+       ],
+       [
+        "H",
+        "$219"
+       ],
+       [
+        "B",
+        "$309"
+       ],
+       [
+        "Y",
+        "$412"
+       ]
+      ],
+      "closed": 4,
+      "chip": "EXAMPLE PRICES",
+      "caption": "LATE: ONLY THE EXPENSIVE BOX IS LEFT",
+      "sub_at": "anything",
+      "_tsub": 4.610000000000001
+     },
+     "end": 12.299999999999999
+    }
+   ]
+  },
+  {
+   "id": "s32",
+   "t0": 376.925,
+   "dur": 14.5,
+   "voice_at": 377.025,
+   "callouts": [
+    {
+     "t": 10.52,
+     "text": ""
+    }
+   ],
+   "voice_dur": 14.05,
+   "chapter": "PART 6 \u00b7 BUY LIKE THE SYSTEM",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "list",
+      "title": "THREE MOVES",
+      "items": [
+       "SET A PRICE ALERT",
+       "BOOK 1\u20133 MONTHS AHEAD",
+       "PRICE JUMPED? A BOX CLOSED"
+      ],
+      "at": [
+       "alert",
+       "window",
+       "jumps"
+      ],
+      "_t": [
+       2.46,
+       6.02,
+       8.48
+      ]
+     },
+     "end": 14.5
+    }
+   ]
+  },
+  {
+   "id": "s33",
+   "t0": 391.425,
+   "dur": 6.4,
+   "voice_at": 391.525,
+   "callouts": [],
+   "voice_dur": 5.95,
+   "chapter": "PART 6 \u00b7 BUY LIKE THE SYSTEM",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "seats",
+      "prices": [
+       "$89",
+       "$412"
+      ],
+      "colors": [
+       "y",
+       "g"
+      ],
+      "letters": [
+       "Q",
+       "Y"
+      ],
+      "glow": 0,
+      "chip": "ILLUSTRATIVE EXAMPLE",
+      "caption": "THEY BOUGHT BEFORE THEIR BOX CLOSED",
+      "at": [
+       null,
+       null,
+       "box"
+      ],
+      "_t": [
+       null,
+       null,
+       4.279999999999999
+      ]
+     },
+     "end": 6.4
+    }
+   ]
+  },
+  {
+   "id": "s34",
+   "t0": 397.825,
+   "dur": 14.525,
+   "voice_at": 397.925,
+   "callouts": [
+    {
+     "t": 3.32,
+     "text": ""
+    },
+    {
+     "t": 5.6,
+     "text": ""
+    }
+   ],
+   "voice_dur": 14.075,
+   "chapter": "PART 6 \u00b7 BUY LIKE THE SYSTEM",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "title",
+      "lines": [
+       "THE SYSTEMS THAT MOVE PEOPLE,",
+       "OPENED UP."
+      ],
+      "accent": 1,
+      "sub": "SUBSCRIBE TO RUNWAY LOGIC",
+      "subscribe": true,
+      "at": [
+       "system",
+       "open"
+      ],
+      "sub_at": "Subscribe",
+      "_t": [
+       0.78,
+       8.68
+      ],
+      "_tsub": 10.74
+     },
+     "end": 14.524999999999999
+    }
+   ]
+  }
+ ]
+}

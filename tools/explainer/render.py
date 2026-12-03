@@ -44,7 +44,8 @@ THEMES = {
     "economy": dict(bg=[(0, (8, 14, 30)), (1, (14, 32, 52))], g=(46, 204, 113), r=(231, 76, 60),
                     w=(240, 244, 248), dim=(120, 140, 165), panel=(18, 30, 50), grid=False, y=(255, 212, 0)),
     "aviation": dict(bg=[(0, (6, 18, 48)), (0.6, (14, 52, 110)), (1, (40, 110, 170))], g=(255, 140, 40),
-                     r=(255, 90, 90), w=(245, 248, 252), dim=(150, 175, 210), panel=(14, 34, 70), grid=False, y=(255, 212, 0)),
+                     r=(255, 90, 90), w=(245, 248, 252), dim=(150, 175, 210), panel=(14, 34, 70), grid=False, y=(79, 195, 247),
+                     glow=(79, 195, 247), dust=(200, 225, 250)),
 }
 
 
@@ -454,6 +455,170 @@ def v_cardreveal(img, d, T, W, H, t, dur, v):
     ImageDraw.Draw(img).text((W / 2, H - 215), v["caption"], font=F(64, "Black"), fill=col(T, "w", a), anchor="mm")
 
 
+def _chip(d, T, x, y, text, a=1.0, c="y"):
+    f = F(24, "Black"); tw = f.getlength(text)
+    d.rounded_rectangle((x, y - 22, x + tw + 44, y + 22), 22, fill=col(T, "panel", 0.9 * a), outline=col(T, c, a), width=3)
+    d.text((x + 22, y), text, font=f, fill=col(T, "w", a), anchor="lm")
+
+
+def _seat(d, T, cx, by, s, a, c):
+    """Economy seat seen from the front-side: backrest, headrest, cushion, armrests. by = floor line."""
+    bw, bh = 230 * s, 330 * s
+    x0, x1 = cx - bw / 2, cx + bw / 2
+    d.rounded_rectangle((x0, by - bh - 120 * s, x1, by - 120 * s), 46 * s, fill=col(T, "panel", a), outline=col(T, c, a), width=5)
+    d.rounded_rectangle((x0 + 40 * s, by - bh - 105 * s, x1 - 40 * s, by - bh - 40 * s), 18 * s, fill=col(T, c, 0.35 * a))
+    d.rounded_rectangle((x0 - 20 * s, by - 150 * s, x1 + 20 * s, by - 70 * s), 26 * s, fill=col(T, "panel", a), outline=col(T, c, a), width=5)
+    for sx in (x0 - 34 * s, x1 + 4 * s):
+        d.rounded_rectangle((sx, by - 230 * s, sx + 30 * s, by - 120 * s), 12 * s, fill=col(T, "dim", 0.8 * a))
+    d.line((cx, by - 70 * s, cx, by), fill=col(T, "dim", 0.8 * a), width=int(10 * s))
+    d.line((cx - 70 * s, by, cx + 70 * s, by), fill=col(T, "dim", 0.8 * a), width=int(10 * s))
+
+
+def v_seats(img, d, T, W, H, t, dur, v):
+    """Two identical seats with different price tags (hook). prices, colors, letters (optional), stamp (optional)."""
+    prices = v["prices"]; cols = v.get("colors", ["y", "g"])
+    a0 = appear(t, 0.0, 0.4)
+    for i, cx in enumerate((W / 2 - 300, W / 2 + 300)):
+        _seat(d, T, cx, H / 2 + 330 + (1 - a0) * 60, 1.0, a0, "dim")
+        st = ET(v, i, 0.3 + i * 0.9)
+        k = appear(t, st, 0.45)
+        if k <= 0:
+            continue
+        sw = math.sin(max(0, t - st) * 3.2) * 6 * math.exp(-max(0, t - st) * 1.2)   # tag swings, settles
+        ty = H / 2 - 230 + (1 - k) * -60
+        d.line((cx, H / 2 - 60, cx + sw, ty + 40), fill=col(T, "dim", k), width=4)
+        f = F(110, "Black"); tw = f.getlength(prices[i])
+        tx0, tx1 = cx + sw - tw / 2 - 50, cx + sw + tw / 2 + 50
+        hot = v.get("glow") == i
+        if hot:
+            gl = Image.new("RGBA", img.size, (0, 0, 0, 0))
+            ImageDraw.Draw(gl).rounded_rectangle((tx0 - 30, ty - 110, tx1 + 30, ty + 110), 60, fill=col(T, cols[i], 0.45 * k))
+            img.alpha_composite(gl.filter(ImageFilter.GaussianBlur(40))); d = ImageDraw.Draw(img)
+        d.rounded_rectangle((tx0, ty - 80, tx1, ty + 80), 30, fill=col(T, cols[i], k))
+        d.ellipse((tx0 + 22, ty - 12, tx0 + 46, ty + 12), fill=col(T, "panel", k))
+        d.text((cx + sw + 12, ty), prices[i], font=f, fill=(10, 18, 34, int(255 * k)), anchor="mm")
+        if v.get("letters"):
+            ka = appear(t, ET(v, 2, dur * 0.5), 0.4)
+            if ka > 0:
+                d.ellipse((tx1 - 50, ty - 120, tx1 + 30, ty - 40), fill=col(T, "w", ka), outline=col(T, cols[i], ka), width=6)
+                d.text((tx1 - 10, ty - 80), v["letters"][i], font=F(52, "Black"), fill=(10, 18, 34, int(255 * ka)), anchor="mm")
+    if v.get("stamp"):
+        ks = appear(t, ET(v, 3, dur * 0.4), 0.25)
+        if ks > 0:
+            st_img = Image.new("RGBA", (700, 200), (0, 0, 0, 0)); sd = ImageDraw.Draw(st_img)
+            sd.rounded_rectangle((10, 10, 690, 190), 30, outline=col(T, "r", ks), width=12)
+            sd.text((350, 100), v["stamp"], font=F(96, "Black"), fill=col(T, "r", ks), anchor="mm")
+            sc = 1 + 0.6 * (1 - ks)
+            st_img = st_img.resize((int(700 * sc), int(200 * sc))).rotate(-8, expand=True, resample=Image.BICUBIC)
+            img.alpha_composite(st_img, (int(W / 2 - st_img.width / 2), int(H / 2 + 120 - st_img.height / 2)))
+    if v.get("caption"):
+        text_c(ImageDraw.Draw(img), (W / 2, 122), v["caption"], 44, col(T, "dim", appear(t, 0.2, 0.4)), "ExtraBold")
+
+
+def v_buckets(img, d, T, W, H, t, dur, v):
+    """Fare boxes ("buckets"): one seat, many prices. boxes [[letter, price]]; closed: closed from start;
+    close: how many more boxes close during the beat (times from 'at' or spread); caption (optional)."""
+    boxes = v["boxes"]; n = len(boxes)
+    closed0 = v.get("closed", 0); ncl = v.get("close", 0)
+    tclose = [ET(v, i, 0.8 + i * 1.2) for i in range(ncl)]
+    gap = 34; bw = min(250, (W - 360 - gap * (n - 1)) / n)
+    x = W / 2 - (n * bw + (n - 1) * gap) / 2
+    base = H / 2 + 250
+    cur = closed0 + sum(1 for tc in tclose if t >= tc)
+    cur = min(cur, n - 1)
+    for i, (letter, price) in enumerate(boxes):
+        a = appear(t, ET(v, ncl + i, 0.1 + i * 0.12) if v.get("stagger") else 0.0, 0.35)
+        h = 180 + i * 55
+        y0 = base - h
+        is_closed = i < closed0 or (i - closed0 < ncl and i >= closed0 and t >= tclose[i - closed0])
+        fill = 1.0 if i < closed0 else 0.0
+        if closed0 <= i < closed0 + ncl:
+            tc = tclose[i - closed0]
+            fill = ease((t - (tc - 1.0)) / 1.0)
+        elif i == cur and not is_closed:
+            fill = 0.35 + 0.05 * math.sin(t * 2)
+        on = i == cur
+        oc = "dim" if is_closed else ("g" if on else "w")
+        d.rounded_rectangle((x, y0, x + bw, base), 22, fill=col(T, "panel", 0.95 * a), outline=col(T, oc, a), width=6 if on else 4)
+        if fill > 0:
+            fy = base - (h - 12) * fill
+            d.rounded_rectangle((x + 8, max(y0 + 8, fy), x + bw - 8, base - 8), 16, fill=col(T, "dim" if is_closed else "y", 0.35 * a))
+        if is_closed:
+            text_c(d, (x + bw / 2, y0 + 36), letter, 48, col(T, "dim", a), "Black")
+        else:
+            text_c(d, (x + bw / 2, y0 + 62), letter, 80, col(T, "w", a), "Black")
+        text_c(d, (x + bw / 2, base + 50), price, 46, col(T, "dim" if is_closed else ("g" if on else "w"), a), "Black")
+        if is_closed:
+            ly = base - 88
+            d.rounded_rectangle((x + bw / 2 - 40, ly - 10, x + bw / 2 + 40, ly + 50), 10, fill=col(T, "r", a))
+            d.arc((x + bw / 2 - 26, ly - 50, x + bw / 2 + 26, ly + 10), 180, 360, fill=col(T, "r", a), width=12)
+            text_c(d, (x + bw / 2, base - 22), "SOLD OUT", 24, col(T, "r", a), "Black")
+        if on:
+            ay = y0 - 50 + math.sin(t * 4) * 8
+            d.polygon([(x + bw / 2 - 26, ay - 30), (x + bw / 2 + 26, ay - 30), (x + bw / 2, ay)], fill=col(T, "g", a))
+        x += bw + gap
+    lowest = boxes[cur][1]
+    f = F(40, "Black"); lbl = "LOWEST FARE NOW:  "; lw = f.getlength(lbl); pw = F(64, "Black").getlength(lowest)
+    jump = clamp(1 - (t - max([tc for tc in tclose if tc <= t], default=-9)) / 0.4)
+    cx0 = W / 2 - (lw + pw) / 2
+    d.text((cx0, 200), lbl, font=f, fill=col(T, "dim"), anchor="lm")
+    d.text((cx0 + lw, 200 - jump * 12), lowest, font=F(64 * (1 + 0.2 * jump), "Black"), fill=col(T, "g"), anchor="lm")
+    if v.get("caption"):
+        kc = appear(t, v.get("_tsub", dur * 0.6), 0.4)
+        text_c(d, (W / 2, 275), v["caption"], 40, col(T, "w", kc), "Black")
+
+
+def v_planefill(img, d, T, W, H, t, dur, v):
+    """Top-down cabin whose seats fill up to `value` percent."""
+    rows, cols_ = 30, 6
+    L, R = 260, W - 260; cy = H / 2 - 90
+    fw = 250
+    a = appear(t, 0.0, 0.4)
+    d.polygon([(W / 2 - 60, cy - fw / 2), (W / 2 + 120, cy - fw / 2), (W / 2 - 20, cy - 270), (W / 2 - 150, cy - 270)], fill=col(T, "panel", a), outline=col(T, "dim", a), width=4)
+    d.polygon([(W / 2 - 60, cy + fw / 2), (W / 2 + 120, cy + fw / 2), (W / 2 - 20, cy + 270), (W / 2 - 150, cy + 270)], fill=col(T, "panel", a), outline=col(T, "dim", a), width=4)
+    d.rounded_rectangle((L, cy - fw / 2, R, cy + fw / 2), fw / 2, fill=col(T, "panel", a), outline=col(T, "dim", a), width=5)
+    d.polygon([(L + 40, cy), (L - 40, cy - 150), (L + 10, cy - 150), (L + 120, cy)], fill=col(T, "panel", a), outline=col(T, "dim", a), width=4)
+    k = ease((t - 0.4) / v.get("count", 2.6))
+    target = v["value"] / 100 * rows * cols_
+    filled = int(target * k)
+    sx0 = L + 170; sw = (R - 120 - sx0) / rows
+    order = [(r, c) for r in range(rows) for c in range(cols_)]
+    rng = np.random.default_rng(3); rng.shuffle(order)
+    full = set(order[:filled])
+    for r in range(rows):
+        for c in range(cols_):
+            x = sx0 + r * sw; y = cy - 95 + c * 34 + (16 if c >= 3 else 0)
+            on = (r, c) in full
+            d.rounded_rectangle((x, y, x + sw - 8, y + 26), 6, fill=col(T, "g" if on else "dim", (0.95 if on else 0.25) * a))
+    text_c(d, (W / 2, cy + 345), f"{v['value'] * k:.0f}% FULL", 96, col(T, "w", a), "Black")
+    text_c(d, (W / 2, cy + 425), v["label"], 38, col(T, "g", appear(t, 0.6, 0.4)), "ExtraBold")
+    if v.get("sub"):
+        text_c(d, (W / 2, 132), v["sub"], 32, col(T, "dim", appear(t, 0.8, 0.4)), "Bold")
+
+
+def v_dots(img, d, T, W, H, t, dur, v):
+    """A field of dots with one highlighted: 'one in N'. Each dot = v['per'] people."""
+    cols_, rows = 100, 40
+    sp = min((W - 300) / cols_, 13.5)
+    x0 = W / 2 - cols_ * sp / 2; y0 = H / 2 - rows * sp / 2 - 40
+    k = ease((t - 0.1) / 1.2)
+    shown = int(cols_ * k)
+    hi = (71, 23)
+    for c in range(shown):
+        for r in range(rows):
+            x = x0 + c * sp; y = y0 + r * sp
+            d.ellipse((x, y, x + sp * 0.62, y + sp * 0.62), fill=col(T, "dim", 0.45))
+    ka = appear(t, 1.4, 0.3)
+    if ka > 0:
+        x = x0 + hi[0] * sp; y = y0 + hi[1] * sp
+        pr = 14 + 6 * math.sin(t * 5)
+        d.ellipse((x - pr, y - pr, x + sp * 0.62 + pr, y + sp * 0.62 + pr), outline=col(T, "g", ka), width=4)
+        d.ellipse((x - 2, y - 2, x + sp * 0.62 + 2, y + sp * 0.62 + 2), fill=col(T, "g", ka))
+    text_c(d, (W / 2, y0 + rows * sp + 80), v["label"], 72, col(T, "w", appear(t, 0.8, 0.4)), "Black")
+    if v.get("sub"):
+        text_c(d, (W / 2, y0 + rows * sp + 150), v["sub"], 32, col(T, "dim", appear(t, 1.2, 0.4)), "Bold")
+
+
 VISUALS = {k[2:]: f for k, f in globals().items() if k.startswith("v_")}
 
 
@@ -590,6 +755,14 @@ def element_times(v, bd):
         st = 0.6 if v.get("fast") else bd * 0.25; ts += [st, st + 1.4]
     elif ty == "cardreveal":
         ts += [1.2]
+    elif ty == "seats":
+        ts += [ET(v, 0, 0.3), ET(v, 1, 1.2)] + ([ET(v, 2, bd * 0.5)] if v.get("letters") else []) + ([ET(v, 3, bd * 0.4)] if v.get("stamp") else [])
+    elif ty == "buckets":
+        ts += [ET(v, i, 0.8 + i * 1.2) for i in range(v.get("close", 0))]
+    elif ty == "planefill":
+        ts += [0.4 + v.get("count", 2.6)]
+    elif ty == "dots":
+        ts += [1.4]
     if "_tsub" in v:
         ts.append(v["_tsub"])
     return ts
@@ -668,6 +841,10 @@ def build_timeline(proj, spec, vdir):
         seg_ = {"beats": beats, "dur": dur}
         callouts = plan_callouts(seg_, words, lead, spec.get("max_still", 4.0),
                                  {w.lower() for w in spec.get("callout_skip", [])}) if spec.get("callouts", True) else []
+        if spec.get("callouts_numeric"):  # keyword pills only for numbers; the punch zoom stays
+            for c in callouts:
+                if not re.match(r"^[$\d-]", c["text"]):
+                    c["text"] = ""
         tl.append({"id": s["id"], "t0": round(t, 3), "dur": round(dur, 3), "voice_at": round(t + lead, 3), "callouts": callouts,
                    "voice_dur": round(vdur, 3), "chapter": chapter, "chapter_new": bool(new_ch),
                    "cut": s["id"] in spec.get("pad_overrides", {}), "beats": beats,
@@ -751,12 +928,12 @@ class Ambient:
         r = np.random.default_rng(seed)
         self.p = [(r.uniform(0, W), r.uniform(0, H), r.uniform(6, 22), r.uniform(2, 5), r.uniform(18, 55)) for _ in range(26)]
         light = Image.new("RGBA", (900, 900), (0, 0, 0, 0))
-        ImageDraw.Draw(light).ellipse((150, 150, 750, 750), fill=T["g"] + (38,))
+        ImageDraw.Draw(light).ellipse((150, 150, 750, 750), fill=T.get("glow", T["g"]) + (38,))
         self.light = light.filter(ImageFilter.GaussianBlur(140))
         self.T, self.W, self.H = T, W, H
 
     def draw(self, img, gt):
-        W, H = self.W, self.H
+        W, H, T = self.W, self.H, self.T
         lx = W * 0.5 + math.sin(gt * 0.11) * W * 0.32 - 450
         ly = H * 0.5 + math.cos(gt * 0.08) * H * 0.25 - 450
         img.alpha_composite(self.light, (int(lx), int(ly)))
@@ -764,7 +941,7 @@ class Ambient:
         for x, y, sp, r, al in self.p:
             yy = (y - sp * gt) % (H + 40) - 20
             xx = x + math.sin(gt * 0.4 + y) * 12
-            d.ellipse((xx - r, yy - r, xx + r, yy + r), fill=(200, 235, 215, int(al * 0.35)))
+            d.ellipse((xx - r, yy - r, xx + r, yy + r), fill=T.get("dust", (200, 235, 215)) + (int(al * 0.35),))
 
 
 def draw_subtitle(img, T, W, H, words, gt):
@@ -811,6 +988,8 @@ def render_scene_frame(chrome, T, W, H, scene, seg, t, ambient=None, subs=True):
         v = b_["visual"]; lt = max(0.0, t - b_["start"]); bd = b_["end"] - b_["start"]
         layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         VISUALS[v["type"]](layer, ImageDraw.Draw(layer), T, W, H, lt, bd, v)
+        if v.get("chip"):  # e.g. "ILLUSTRATIVE EXAMPLE"
+            _chip(ImageDraw.Draw(layer), T, 56, 118, v["chip"], appear(lt, 0.2, 0.4))
         z = (1 + (v.get("zoom", 1.03) - 1) * clamp(lt / max(bd, 0.1))) * scale
         if z > 1.001:
             cw, ch = W / z, H / z
@@ -904,7 +1083,11 @@ def main():
     mcfg = spec.get("mascot", {})
     if mcfg.get("on"):
         loud, bright = voice_features(vo, audio.SR, fps, int(total * fps) + 2)
-        director = TagDirector(tl, scenes, loud, bright, fps, W, H, height=mcfg.get("height", 290))
+        rig = presets = None
+        if mcfg.get("character") == "pip":
+            from tools.explainer import pip
+            rig, presets = pip.draw_pip, pip.PRESETS
+        director = TagDirector(tl, scenes, loud, bright, fps, W, H, height=mcfg.get("height", 290), rig=rig, presets=presets)
     if not a.no_srt:
         captions_srt(proj, spec, vdir, tl)
     out = proj / "build" / (("preview" if a.upto else "video") + ("_draft" if a.draft else "") + ".mp4")

@@ -1,0 +1,26 @@
+{
+ "channel_name": "Runway Logic",
+ "theme": "aviation",
+ "voice_final": {
+  "engine": "elevenlabs",
+  "voice_id": "imYGistiISjmRQiK1FeE",
+  "name": "Runway Logic Narrator (Voice Design, 2026-12-03)",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.2,
+   "use_speaker_boost": true,
+   "speed": 1.0
+  }
+ },
+ "voice_draft": {
+  "engine": "kokoro",
+  "voice": "am_michael",
+  "speed": 0.95
+ },
+ "mascot": {
+  "character": "pip",
+  "name": "Pip"
+ }
+}

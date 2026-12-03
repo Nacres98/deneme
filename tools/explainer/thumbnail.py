@@ -28,7 +28,40 @@ def cart(d, x, y, s, color):
         d.ellipse((cx - r, y + s * 0.75 - r, cx + r, y + s * 0.75 + r), fill=color)
 
 
+def seats(v, T, out):
+    """Two identical seats with very different price tags, big question on top, Pip reacting on the right."""
+    from tools.explainer.render import _seat
+    from tools.explainer import pip
+    img = gradient(W, H, T["bg"])
+    glow = Image.new("RGBA", (W, H), (0, 0, 0, 0)); gd = ImageDraw.Draw(glow)
+    gd.ellipse((560, 260, 1000, 700), fill=T["g"] + (110,)); gd.ellipse((60, 260, 500, 700), fill=T["y"] + (70,))
+    img.alpha_composite(glow.filter(ImageFilter.GaussianBlur(90)))
+    d = ImageDraw.Draw(img)
+    for i, cx in enumerate((270, 720)):
+        _seat(d, T, cx, 712, 0.68, 1.0, "dim")
+        c = T[v.get("colors", ["y", "g"])[i]]
+        f = F(104, "Black"); tw = f.getlength(v["prices"][i])
+        ty = 335; x0, x1 = cx - tw / 2 - 40, cx + tw / 2 + 40
+        d.line((cx, ty + 50, cx, 420), fill=T["dim"] + (255,), width=5)
+        d.rounded_rectangle((x0 + 8, ty - 58 + 10, x1 + 8, ty + 58 + 10), 30, fill=(0, 0, 0, 120))
+        d.rounded_rectangle((x0, ty - 58, x1, ty + 58), 28, fill=c + (255,))
+        d.text((cx + 8, ty), v["prices"][i], font=f, fill=(10, 18, 34, 255), anchor="mm")
+    y = 36
+    for word, c in v["words"]:
+        size = 128 if len(v["words"]) == 1 else 100; f = F(size, "Black")
+        while f.getlength(word) > 880 and size > 40:
+            size -= 4; f = F(size, "Black")
+        d.text((40, y), word, font=f, fill=T[c] + (255,), anchor="lt", stroke_width=7, stroke_fill=(5, 10, 20, 255))
+        y += size + 6
+    p = pip.draw_pose(v.get("pip", "surprised"), 0.6, 0.3, -1)
+    p = p.resize((int(p.width * 600 / p.height), 600), Image.LANCZOS)
+    img.alpha_composite(p, (W - p.width + 30, H - p.height + 60))
+    img.convert("RGB").save(out, quality=92)
+
+
 def make(v, T, out):
+    if v.get("layout") == "seats":
+        return seats(v, T, out)
     img = gradient(W, H, v.get("bg", T["bg"]))
     glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     ImageDraw.Draw(glow).ellipse((60, 120, 700, 700), fill=T["g"] + (90,))

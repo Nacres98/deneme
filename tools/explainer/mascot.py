@@ -213,7 +213,9 @@ def expr_for_visual(v):
         return v["tag"]
     if ty in ("bignum", "kinetic"):
         return "surprised"
-    if ty in ("bars", "stack", "grid", "donut", "calc", "split", "cards", "flywheel", "dollar"):
+    if ty == "dots":
+        return "surprised"
+    if ty in ("bars", "stack", "grid", "donut", "calc", "split", "cards", "flywheel", "dollar", "seats", "buckets", "planefill"):
         return "point"
     if ty == "list":
         return "warn" if v.get("marker") == "warn" else "point"
@@ -236,7 +238,8 @@ class TagDirector:
 
     SPOTS = {"right": 0.865, "left": 0.135}
 
-    def __init__(self, tl, scenes, loud, bright, fps, W, H, height=300, seed=7):
+    def __init__(self, tl, scenes, loud, bright, fps, W, H, height=300, seed=7, rig=None, presets=None):
+        self.rig, self.P = rig or draw_rig, presets or PRESETS
         self.tl, self.scenes, self.loud, self.bright, self.fps = tl, scenes, loud, bright, fps
         self.W, self.H, self.h = W, H, height
         self.w = int(height * CW / CH)
@@ -271,7 +274,7 @@ class TagDirector:
         for k in range(2, len(loud) - 2):
             if loud[k] > 0.93 and loud[k] >= loud[k - 1] and loud[k] >= loud[k + 1] and loud[k] - loud[k - 2] > 0.25:
                 self.ann_peaks.add(k)
-        self.cur = dict(PRESETS["talk"]); self.cur["x"] = self.SPOTS["right"]
+        self.cur = dict(self.P["talk"]); self.cur["x"] = self.SPOTS["right"]
         self.state_expr = "talk"; self.spot = "right"
         self.hop_t = -10.0; self.hop_from = self.SPOTS["right"]; self.hop_big = False
         self.ev_i = 0; self.last_accent = -10; self.ev_t = -10.0
@@ -291,7 +294,7 @@ class TagDirector:
         ex = self.state_expr
         if ex in ("surprised", "happy", "wave", "shrug", "point") and gt - self.ev_t > 1.4 and talking:
             ex = "talk"  # reactions are short; then back to talking
-        tgt = PRESETS["talk" if ex == "normal" and talking else ex]
+        tgt = self.P["talk" if ex == "normal" and talking else ex]
         # smooth toward target pose (about 0.2 s)
         k = 0.22
         for key in ("lh", "rh", "brow", "eye", "finger", "closed"):
@@ -339,7 +342,7 @@ class TagDirector:
                  mouth_idle=self.cur["mouth_idle"], mouth_open=loud if talking else 0.0, mouth_wide=bright,
                  blink=blink, facing=facing, squash=squash, breathe=math.sin(gt * 2.2) * 8,
                  gaze=(0.6 * facing, 0.1))
-        img = draw_rig(p)
+        img = self.rig(p)
         tilt = math.sin(gt * 0.7) * 1.2 + (loud - 0.4) * 0.6 * facing
         img = img.resize((self.w, self.h), Image.LANCZOS).rotate(tilt, resample=Image.BICUBIC, center=(self.w / 2, self.h * 0.95))
         px = int(x * self.W - self.w / 2)
