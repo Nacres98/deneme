@@ -1,0 +1,152 @@
+{
+ "theme": "aviation",
+ "brand": "RUNWAY LOGIC",
+ "format": "short",
+ "fps": 30,
+ "voice_draft": {
+  "engine": "kokoro",
+  "voice": "am_michael",
+  "speed": 0.95
+ },
+ "music": {
+  "on": true,
+  "db": -26
+ },
+ "pad": 0.3,
+ "subtitles": true,
+ "ambient": true,
+ "callout_skip": [
+  "airline",
+  "airlines"
+ ],
+ "max_still": 3.5,
+ "mascot": {
+  "on": true,
+  "height": 300,
+  "character": "pip"
+ },
+ "sfx_pack": "aviation",
+ "title": "Airlines Sell Seats That Don't Exist",
+ "headline": [
+  [
+   "AIRLINES SELL SEATS",
+   "w"
+  ],
+  [
+   "THAT DON'T EXIST",
+   "g"
+  ]
+ ],
+ "pad_overrides": {
+  "b1": 0.2
+ },
+ "scenes": [
+  {
+   "id": "b1",
+   "text": "This plane has one hundred eighty seats. The airline sold one hundred eighty-one tickets. On purpose.",
+   "visual": {
+    "type": "statement",
+    "lines": [
+     "180 SEATS.",
+     "181 TICKETS."
+    ],
+    "accent": 1,
+    "chip": "EXAMPLE",
+    "at": [
+     null,
+     "sold"
+    ]
+   },
+   "beats": [
+    {
+     "at": "purpose",
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "ON PURPOSE."
+      ],
+      "accent": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "text": "Because some passengers never show up, and an empty seat earns nothing once the door closes.",
+   "visual": {
+    "type": "list",
+    "title": "WHY SELL EXTRA TICKETS?",
+    "items": [
+     "SOME PASSENGERS NEVER SHOW UP",
+     "AN EMPTY SEAT EARNS $0"
+    ],
+    "at": [
+     "never",
+     "empty"
+    ]
+   }
+  },
+  {
+   "id": "b3",
+   "text": "And it rarely goes wrong. In late twenty twenty-four, US airlines bumped about zero point two five passengers per ten thousand against their will.",
+   "visual": {
+    "type": "bignum",
+    "value": 0.25,
+    "fmt": "{:.2f}",
+    "label": "BUMPED PER 10,000",
+    "sub": "Q4 2024 · US AIRLINES · INVOLUNTARY",
+    "color": "g",
+    "count": 1.2
+   },
+   "source": "DOT Air Travel Consumer Report, Q4 2024"
+  },
+  {
+   "id": "b4",
+   "text": "That's roughly one in forty thousand.",
+   "visual": {
+    "type": "dots",
+    "label": "≈ 1 IN 40,000",
+    "sub": "OUR MATH FROM THE DOT RATE"
+   }
+  },
+  {
+   "id": "b5",
+   "text": "Bumped against your will on a domestic flight and more than two hours late? You can be owed four times your one-way fare, up to two thousand one hundred fifty dollars.",
+   "visual": {
+    "type": "cards",
+    "items": [
+     [
+      "1–2 HOURS LATE",
+      "200%",
+      "ONE-WAY FARE · MAX $1,075"
+     ],
+     [
+      "2+ HOURS LATE",
+      "400%",
+      "ONE-WAY FARE · MAX $2,150"
+     ]
+    ],
+    "note": "DOMESTIC · INVOLUNTARY BUMPING",
+    "at": [
+     "against",
+     "four"
+    ]
+   },
+   "source": "DOT bumping & oversales rules (14 CFR 250.5)"
+  },
+  {
+   "id": "b6",
+   "text": "But first, the airline has to ask for volunteers. Full breakdown on our channel.",
+   "visual": {
+    "type": "title",
+    "lines": [
+     "OVERSOLD?",
+     "VOLUNTEERS FIRST."
+    ],
+    "accent": 1,
+    "sub": "FULL BREAKDOWN ON THE CHANNEL"
+   },
+   "source": "14 CFR Part 250 (DOT oversales rule)"
+  }
+ ]
+}

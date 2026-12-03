@@ -165,7 +165,11 @@ def main():
     m = spec.get("mascot", {})
     if m.get("on"):
         loud, bright = voice_features(vo, audio.SR, fps, int(total * fps) + 2)
-        director = TagDirector(tl, scenes, loud, bright, fps, W, TAG_BASE + 14, height=m.get("height", 300))
+        rig = presets = None
+        if m.get("character") == "pip":
+            from tools.explainer import pip
+            rig, presets = pip.draw_pip, pip.PRESETS
+        director = TagDirector(tl, scenes, loud, bright, fps, W, TAG_BASE + 14, height=m.get("height", 300), rig=rig, presets=presets)
     captions_srt(proj, spec, vdir, tl)
     out = proj / "build" / ("short" + ("_draft" if a.draft else "") + ".mp4")
     ff = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",

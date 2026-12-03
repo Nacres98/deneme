@@ -1,0 +1,199 @@
+{
+ "theme": "aviation",
+ "brand": "RUNWAY LOGIC",
+ "format": "short",
+ "fps": 30,
+ "voice_draft": {
+  "engine": "kokoro",
+  "voice": "am_michael",
+  "speed": 0.95
+ },
+ "music": {
+  "on": true,
+  "db": -26
+ },
+ "pad": 0.3,
+ "subtitles": true,
+ "ambient": true,
+ "callout_skip": [
+  "airline",
+  "airlines"
+ ],
+ "max_still": 3.5,
+ "mascot": {
+  "on": true,
+  "height": 300,
+  "character": "pip"
+ },
+ "sfx_pack": "aviation",
+ "title": "Why Your Flight Price Jumped Overnight",
+ "headline": [
+  [
+   "THE PRICE JUMPED",
+   "w"
+  ],
+  [
+   "OVERNIGHT. WHY?",
+   "g"
+  ]
+ ],
+ "pad_overrides": {
+  "a1": 0.2
+ },
+ "scenes": [
+  {
+   "id": "a1",
+   "text": "Monday, you check a flight: eighty-nine dollars. Tuesday, same flight: one hundred forty-nine.",
+   "visual": {
+    "type": "buckets",
+    "boxes": [
+     [
+      "Q",
+      "$89"
+     ],
+     [
+      "M",
+      "$149"
+     ],
+     [
+      "H",
+      "$219"
+     ],
+     [
+      "B",
+      "$309"
+     ],
+     [
+      "Y",
+      "$412"
+     ]
+    ],
+    "close": 1,
+    "chip": "EXAMPLE PRICES",
+    "at": [
+     "Tuesday"
+    ]
+   }
+  },
+  {
+   "id": "a2",
+   "text": "Did the airline raise the price? Usually, no.",
+   "visual": {
+    "type": "statement",
+    "lines": [
+     "DID THE AIRLINE",
+     "RAISE THE PRICE?"
+    ],
+    "accent": 1
+   },
+   "beats": [
+    {
+     "at": "Usually",
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "USUALLY, NO."
+      ],
+      "accent": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "text": "The seats on every flight are split into fare boxes. Each box has its own price and its own letter code.",
+   "visual": {
+    "type": "buckets",
+    "boxes": [
+     [
+      "Q",
+      "$89"
+     ],
+     [
+      "M",
+      "$149"
+     ],
+     [
+      "H",
+      "$219"
+     ],
+     [
+      "B",
+      "$309"
+     ],
+     [
+      "Y",
+      "$412"
+     ]
+    ],
+    "stagger": true,
+    "chip": "EXAMPLE PRICES"
+   },
+   "source": "Fare classes / booking codes: industry practice"
+  },
+  {
+   "id": "a4",
+   "text": "The cheapest box is small. When it sells out, it closes, and the next ticket comes from the next box up.",
+   "visual": {
+    "type": "buckets",
+    "boxes": [
+     [
+      "Q",
+      "$89"
+     ],
+     [
+      "M",
+      "$149"
+     ],
+     [
+      "H",
+      "$219"
+     ],
+     [
+      "B",
+      "$309"
+     ],
+     [
+      "Y",
+      "$412"
+     ]
+    ],
+    "close": 1,
+    "chip": "EXAMPLE PRICES",
+    "at": [
+     "closes"
+    ]
+   }
+  },
+  {
+   "id": "a5",
+   "text": "So the jump you saw wasn't a price hike. A cheap box closed.",
+   "visual": {
+    "type": "statement",
+    "lines": [
+     "NOT A PRICE HIKE.",
+     "A BOX CLOSED."
+    ],
+    "accent": 1,
+    "at": [
+     null,
+     "cheap"
+    ]
+   }
+  },
+  {
+   "id": "a6",
+   "text": "That's why booking early, while the cheap boxes are still open, usually saves money. Full breakdown on our channel.",
+   "visual": {
+    "type": "title",
+    "lines": [
+     "BOOK BEFORE",
+     "THE BOX CLOSES"
+    ],
+    "accent": 1,
+    "sub": "FULL BREAKDOWN ON THE CHANNEL"
+   },
+   "source": "Expedia 2025 Air Hacks report, ARC data (reported)"
+  }
+ ]
+}
