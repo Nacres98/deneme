@@ -753,10 +753,25 @@ def scene_words(vdir, sid):
     cache = vdir / f"{sid}.words.json"
     wav = vdir / f"{sid}.wav"
     if cache.exists() and cache.stat().st_mtime >= wav.stat().st_mtime:
-        return json.loads(cache.read_text())
+        return merge_split_numbers(json.loads(cache.read_text()))
     words = voice.whisper_words(wav)
     cache.write_text(json.dumps(words))
-    return words
+    return merge_split_numbers(words)
+
+
+def merge_split_numbers(words):
+    """Whisper splits "0.25" into "0" ".25" and "10,000" into "10" ",000": join them so subtitles never break a number."""
+    out = []
+    for w in words:
+        if out and re.match(r"^[.,]\d", w["w"]) and re.search(r"\d$", out[-1]["w"]):
+            out[-1] = dict(out[-1], w=out[-1]["w"] + w["w"], e=w["e"])
+        elif out and re.match(r"^\.[A-Za-z]", w["w"]) and re.match(r"^[A-Z]\.?$", out[-1]["w"]):  # "U" ".S."
+            out[-1] = dict(out[-1], w=out[-1]["w"].rstrip(".") + w["w"], e=w["e"])
+        elif out and re.match(r"^%", w["w"]) and re.search(r"\d$", out[-1]["w"]):
+            out[-1] = dict(out[-1], w=out[-1]["w"] + w["w"], e=w["e"])
+        else:
+            out.append(w)
+    return out
 
 
 def find_anchor(words, key, after=0):
@@ -970,7 +985,7 @@ def captions_srt(proj, spec, vdir, tl):
         chunk = []
         for i, w in enumerate(words):
             chunk.append(w)
-            end_sent = w["w"].endswith((".", "?", "!"))
+            end_sent = w["w"].endswith((".", "?", "!")) and not re.match(r"^([A-Z]\.){2,}$", w["w"])  # "U.S." is not a sentence end
             if len(chunk) >= 8 or end_sent or i == len(words) - 1:
                 a = seg["voice_at"] + chunk[0]["s"]; b = seg["voice_at"] + chunk[-1]["e"]
                 out.append(f"{n}\n{ts(a)} --> {ts(b)}\n{' '.join(c['w'] for c in chunk)}\n"); n += 1

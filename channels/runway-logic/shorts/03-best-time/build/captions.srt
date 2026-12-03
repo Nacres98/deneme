@@ -1,0 +1,71 @@
+1
+00:00:00,000 --> 00:00:01,879
+Is Tuesday the cheapest day to book a
+
+2
+00:00:01,879 --> 00:00:02,160
+flight.
+
+3
+00:00:03,120 --> 00:00:06,059
+One big 2025 report says, no.
+
+4
+00:00:06,754 --> 00:00:10,554
+Expedia's report, built on airline sales data, found
+
+5
+00:00:10,554 --> 00:00:13,814
+Sunday was the cheapest day to book, about
+
+6
+00:00:13,814 --> 00:00:16,394
+6% less on domestic trips than Monday
+
+7
+00:00:16,394 --> 00:00:17,015
+or Friday.
+
+8
+00:00:17,783 --> 00:00:19,303
+But timing beat the day.
+
+9
+00:00:20,123 --> 00:00:22,403
+Booking domestic flights one to three months ahead
+
+10
+00:00:22,403 --> 00:00:25,643
+saved about 25% versus the last minute.
+
+11
+00:00:26,349 --> 00:00:26,728
+Why?
+
+12
+00:00:27,809 --> 00:00:29,349
+Airlines sell seats in fare boxes.
+
+13
+00:00:30,169 --> 00:00:32,109
+Early on the cheap boxes are still open.
+
+14
+00:00:32,779 --> 00:00:35,519
+Wait too long, and only the expensive ones
+
+15
+00:00:35,519 --> 00:00:36,039
+are left.
+
+16
+00:00:36,747 --> 00:00:38,747
+So set a price alert and aim for
+
+17
+00:00:38,747 --> 00:00:40,087
+one to three months out.
+
+18
+00:00:40,747 --> 00:00:42,047
+Full breakdown on our channel.

@@ -1,0 +1,67 @@
+1
+00:00:00,000 --> 00:00:02,580
+Monday you check a flight, $89.
+
+2
+00:00:03,580 --> 00:00:06,080
+Tuesday same flight, $149.
+
+3
+00:00:07,126 --> 00:00:08,686
+Did the airline raise the price?
+
+4
+00:00:09,766 --> 00:00:10,786
+Usually, no.
+
+5
+00:00:11,420 --> 00:00:13,500
+The seats on every flight are split into
+
+6
+00:00:13,500 --> 00:00:14,280
+fare boxes.
+
+7
+00:00:15,221 --> 00:00:17,180
+Each box has its own price and its
+
+8
+00:00:17,180 --> 00:00:17,960
+own letter code.
+
+9
+00:00:18,640 --> 00:00:20,019
+The cheapest box is small.
+
+10
+00:00:20,940 --> 00:00:22,480
+When it sells out, it closes.
+
+11
+00:00:23,420 --> 00:00:25,179
+And the next ticket comes from the next
+
+12
+00:00:25,179 --> 00:00:25,839
+box up.
+
+13
+00:00:26,556 --> 00:00:29,016
+So the jump you saw wasn't a price
+
+14
+00:00:29,016 --> 00:00:31,115
+hike, a cheap box closed.
+
+15
+00:00:31,917 --> 00:00:34,537
+That's why booking early, while the cheap boxes
+
+16
+00:00:34,537 --> 00:00:36,938
+are still open, usually saves money.
+
+17
+00:00:37,798 --> 00:00:39,158
+Full breakdown on our channel.
