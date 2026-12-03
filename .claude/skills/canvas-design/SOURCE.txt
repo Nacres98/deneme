@@ -1,0 +1,1 @@
+https://github.com/anthropics/skills @ 6e83444 path: skills/canvas-design

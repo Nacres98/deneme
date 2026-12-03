@@ -1,0 +1,1 @@
+https://github.com/kar2phi/video-lens @ d89286f path: skills/video-lens
