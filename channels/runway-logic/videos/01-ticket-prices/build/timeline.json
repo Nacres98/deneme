@@ -1,18 +1,13 @@
 {
- "total": 433.93054166666667,
+ "total": 385.21502083333337,
  "scenes": [
   {
    "id": "h1",
    "t0": 0.0,
-   "dur": 11.11,
+   "dur": 8.231,
    "voice_at": 0.0,
-   "callouts": [
-    {
-     "t": 1.64,
-     "text": ""
-    }
-   ],
-   "voice_dur": 10.96,
+   "callouts": [],
+   "voice_dur": 8.081,
    "chapter": null,
    "chapter_new": false,
    "cut": true,
@@ -36,21 +31,21 @@
       ],
       "zoom": 1.05,
       "_t": [
-       5.64,
-       8.22
+       3.86,
+       6.02
       ]
      },
-     "end": 11.109833333333334
+     "end": 8.2305625
     }
    ]
   },
   {
    "id": "h2",
-   "t0": 11.11,
-   "dur": 4.283,
-   "voice_at": 11.11,
+   "t0": 8.231,
+   "dur": 3.958,
+   "voice_at": 8.231,
    "callouts": [],
-   "voice_dur": 4.133,
+   "voice_dur": 3.808,
    "chapter": null,
    "chapter_new": false,
    "cut": true,
@@ -75,24 +70,25 @@
        null,
        "designed"
       ],
+      "instant": true,
       "_t": [
        null,
        null,
        null,
-       2.96
+       2.7199999999999998
       ]
      },
-     "end": 4.283166666666667
+     "end": 3.958083333333333
     }
    ]
   },
   {
    "id": "h3",
-   "t0": 15.393,
-   "dur": 5.448,
-   "voice_at": 15.393,
+   "t0": 12.189,
+   "dur": 4.008,
+   "voice_at": 12.189,
    "callouts": [],
-   "voice_dur": 5.248,
+   "voice_dur": 3.808,
    "chapter": null,
    "chapter_new": false,
    "cut": true,
@@ -108,22 +104,22 @@
       "count": 2.0,
       "zoom": 1.06
      },
-     "end": 5.447729166666667
+     "end": 4.008083333333333
     }
    ]
   },
   {
    "id": "h4",
-   "t0": 20.841,
-   "dur": 8.005,
-   "voice_at": 20.841,
+   "t0": 16.197,
+   "dur": 7.727,
+   "voice_at": 16.197,
    "callouts": [
     {
-     "t": 6.72,
+     "t": 6.6,
      "text": ""
     }
    ],
-   "voice_dur": 7.755,
+   "voice_dur": 7.477,
    "chapter": null,
    "chapter_new": false,
    "cut": true,
@@ -144,25 +140,25 @@
       ],
       "_t": [
        null,
-       3.26
+       3.3
       ]
      },
-     "end": 8.005479166666667
+     "end": 7.726833333333333
     }
    ]
   },
   {
    "id": "h5",
-   "t0": 28.846,
-   "dur": 7.605,
-   "voice_at": 28.846,
+   "t0": 23.924,
+   "dur": 6.212,
+   "voice_at": 23.924,
    "callouts": [
     {
-     "t": 2.28,
+     "t": 1.86,
      "text": ""
     }
    ],
-   "voice_dur": 7.105,
+   "voice_dur": 5.712,
    "chapter": null,
    "chapter_new": false,
    "cut": true,
@@ -182,29 +178,29 @@
       ],
       "_t": [
        null,
-       6.16
+       4.86
       ]
      },
-     "end": 7.6053125
+     "end": 6.212125
     }
    ]
   },
   {
    "id": "s02",
-   "t0": 36.452,
-   "dur": 13.385,
-   "voice_at": 36.802,
+   "t0": 30.136,
+   "dur": 11.946,
+   "voice_at": 30.486,
    "callouts": [
     {
-     "t": 2.57,
+     "t": 2.43,
      "text": ""
     },
     {
-     "t": 4.49,
+     "t": 3.91,
      "text": ""
     }
    ],
-   "voice_dur": 12.585,
+   "voice_dur": 11.146,
    "chapter": "PART 1 \u00b7 THE WORST PRODUCT",
    "chapter_new": true,
    "cut": false,
@@ -220,10 +216,10 @@
       "sub": "THE MACHINE BEHIND YOUR PLANE TICKET",
       "chapter": "PART 1 \u00b7 THE WORST PRODUCT"
      },
-     "end": 8.12
+     "end": 7.24
     },
     {
-     "start": 8.12,
+     "start": 7.24,
      "visual": {
       "type": "statement",
       "lines": [
@@ -237,29 +233,25 @@
       ],
       "_t": [
        null,
-       2.210000000000001
+       2.0300000000000002
       ]
      },
-     "end": 13.385229166666665
+     "end": 11.945583333333332
     }
    ]
   },
   {
    "id": "s03",
-   "t0": 49.837,
-   "dur": 14.289,
-   "voice_at": 49.937,
+   "t0": 42.081,
+   "dur": 13.36,
+   "voice_at": 42.181,
    "callouts": [
     {
-     "t": 3.98,
-     "text": ""
-    },
-    {
-     "t": 10.8,
+     "t": 10.02,
      "text": ""
     }
    ],
-   "voice_dur": 13.839,
+   "voice_dur": 12.91,
    "chapter": "PART 1 \u00b7 THE WORST PRODUCT",
    "chapter_new": false,
    "cut": false,
@@ -273,10 +265,10 @@
       ],
       "accent": 0
      },
-     "end": 2.83
+     "end": 2.65
     },
     {
-     "start": 2.83,
+     "start": 2.65,
      "visual": {
       "type": "split",
       "left": [
@@ -296,37 +288,29 @@
       ],
       "_t": [
        0.029999999999999805,
-       4.47
+       3.709999999999999
       ]
      },
-     "end": 14.289104166666666
+     "end": 13.3603125
     }
    ]
   },
   {
    "id": "s04",
-   "t0": 64.126,
-   "dur": 15.357,
-   "voice_at": 64.226,
+   "t0": 55.442,
+   "dur": 13.685,
+   "voice_at": 55.542,
    "callouts": [
     {
-     "t": 6.56,
+     "t": 6.76,
      "text": ""
     },
     {
-     "t": 9.12,
-     "text": "85%"
-    },
-    {
-     "t": 10.94,
-     "text": ""
-    },
-    {
-     "t": 13.12,
+     "t": 10.25,
      "text": ""
     }
    ],
-   "voice_dur": 14.907,
+   "voice_dur": 13.235,
    "chapter": "PART 1 \u00b7 THE WORST PRODUCT",
    "chapter_new": false,
    "cut": false,
@@ -340,30 +324,26 @@
       "sub": "MONTHLY LOAD FACTOR: 83\u201385% FULL",
       "count": 2.6
      },
-     "end": 15.357229166666666
+     "end": 13.685374999999999
     }
    ]
   },
   {
    "id": "s05",
-   "t0": 79.483,
-   "dur": 10.11,
-   "voice_at": 79.583,
+   "t0": 69.127,
+   "dur": 9.088,
+   "voice_at": 69.227,
    "callouts": [
     {
-     "t": 1.56,
+     "t": 1.4,
      "text": ""
     },
     {
-     "t": 3.68,
-     "text": ""
-    },
-    {
-     "t": 8.36,
+     "t": 3.59,
      "text": ""
     }
    ],
-   "voice_dur": 9.66,
+   "voice_dur": 8.638,
    "chapter": "PART 1 \u00b7 THE WORST PRODUCT",
    "chapter_new": false,
    "cut": false,
@@ -383,29 +363,29 @@
       ],
       "_t": [
        null,
-       5.8
+       5.779999999999999
       ]
      },
-     "end": 10.109520833333333
+     "end": 9.087833333333332
     }
    ]
   },
   {
    "id": "s06",
-   "t0": 89.593,
-   "dur": 11.388,
-   "voice_at": 89.943,
+   "t0": 78.215,
+   "dur": 10.692,
+   "voice_at": 78.565,
    "callouts": [
     {
-     "t": 6.79,
+     "t": 6.27,
      "text": ""
     },
     {
-     "t": 8.71,
+     "t": 8.17,
      "text": ""
     }
    ],
-   "voice_dur": 10.588,
+   "voice_dur": 9.892,
    "chapter": "PART 2 \u00b7 ONE SEAT, MANY PRICES",
    "chapter_new": true,
    "cut": false,
@@ -428,34 +408,34 @@
       "chapter": "PART 2 \u00b7 ONE SEAT, MANY PRICES",
       "_t": [
        null,
-       3.19,
-       4.47
+       2.95,
+       4.1899999999999995
       ]
      },
-     "end": 11.3883125
+     "end": 10.691708333333333
     }
    ]
   },
   {
    "id": "s07",
-   "t0": 100.981,
-   "dur": 19.165,
-   "voice_at": 101.081,
+   "t0": 88.906,
+   "dur": 17.726,
+   "voice_at": 89.006,
    "callouts": [
     {
-     "t": 3.68,
+     "t": 4.9,
      "text": ""
     },
     {
-     "t": 6.92,
-     "text": "$1.4B"
+     "t": 7.32,
+     "text": ""
     },
     {
-     "t": 8.22,
+     "t": 13.38,
      "text": ""
     }
    ],
-   "voice_dur": 18.715,
+   "voice_dur": 17.276,
    "chapter": "PART 2 \u00b7 ONE SEAT, MANY PRICES",
    "chapter_new": false,
    "cut": false,
@@ -471,12 +451,12 @@
       "sub_at": "paper",
       "color": "g",
       "count": 1.2,
-      "_tsub": 0.28
+      "_tsub": 0.21999999999999997
      },
-     "end": 12.15
+     "end": 10.33
     },
     {
-     "start": 12.15,
+     "start": 10.33,
      "visual": {
       "type": "statement",
       "lines": [
@@ -490,33 +470,37 @@
       ],
       "_t": [
        null,
-       4.090000000000003
+       4.610000000000001
       ]
      },
-     "end": 19.165291666666665
+     "end": 17.725666666666665
     }
    ]
   },
   {
    "id": "s08",
-   "t0": 120.146,
-   "dur": 10.76,
-   "voice_at": 120.246,
+   "t0": 106.632,
+   "dur": 10.202,
+   "voice_at": 106.732,
    "callouts": [
     {
-     "t": 3.9,
+     "t": 3.66,
      "text": ""
     },
     {
-     "t": 6.58,
+     "t": 4.62,
      "text": ""
     },
     {
-     "t": 9.26,
+     "t": 6.71,
+     "text": ""
+    },
+    {
+     "t": 8.8,
      "text": ""
     }
    ],
-   "voice_dur": 10.31,
+   "voice_dur": 9.752,
    "chapter": "PART 2 \u00b7 ONE SEAT, MANY PRICES",
    "chapter_new": false,
    "cut": false,
@@ -557,29 +541,29 @@
        "letter"
       ],
       "_t": [
-       2.16,
-       3.88,
-       4.52,
-       7.52,
-       9.24
+       2.5,
+       3.64,
+       4.6,
+       7.22,
+       8.780000000000001
       ]
      },
-     "end": 10.759666666666666
+     "end": 10.202395833333332
     }
    ]
   },
   {
    "id": "s09",
-   "t0": 130.906,
-   "dur": 7.788,
-   "voice_at": 131.006,
+   "t0": 116.835,
+   "dur": 7.044,
+   "voice_at": 116.935,
    "callouts": [
     {
-     "t": 5.28,
+     "t": 4.68,
      "text": ""
     }
    ],
-   "voice_dur": 7.338,
+   "voice_dur": 6.594,
    "chapter": "PART 2 \u00b7 ONE SEAT, MANY PRICES",
    "chapter_new": false,
    "cut": false,
@@ -616,25 +600,25 @@
        "closes"
       ],
       "_t": [
-       3.16
+       2.9
       ]
      },
-     "end": 7.787520833333334
+     "end": 7.044479166666667
     }
    ]
   },
   {
    "id": "s10",
-   "t0": 138.693,
-   "dur": 8.484,
-   "voice_at": 138.793,
+   "t0": 123.879,
+   "dur": 7.834,
+   "voice_at": 123.979,
    "callouts": [
     {
-     "t": 3.38,
+     "t": 3.9,
      "text": ""
     }
    ],
-   "voice_dur": 8.034,
+   "voice_dur": 7.384,
    "chapter": "PART 2 \u00b7 ONE SEAT, MANY PRICES",
    "chapter_new": false,
    "cut": false,
@@ -669,28 +653,28 @@
       "caption": "NOT A PRICE HIKE. A BOX CLOSED.",
       "sub_at": "ran",
       "chip": "EXAMPLE PRICES",
-      "_tsub": 6.9399999999999995
+      "_tsub": 6.34
      },
-     "end": 8.484124999999999
+     "end": 7.833958333333333
     }
    ]
   },
   {
    "id": "s11",
-   "t0": 147.178,
-   "dur": 9.831,
-   "voice_at": 147.278,
+   "t0": 131.713,
+   "dur": 10.342,
+   "voice_at": 131.813,
    "callouts": [
     {
-     "t": 2.46,
+     "t": 2.96,
      "text": ""
     },
     {
-     "t": 5.96,
+     "t": 6.64,
      "text": ""
     }
    ],
-   "voice_dur": 9.381,
+   "voice_dur": 9.892,
    "chapter": "PART 2 \u00b7 ONE SEAT, MANY PRICES",
    "chapter_new": false,
    "cut": false,
@@ -720,25 +704,25 @@
       "_t": [
        null,
        null,
-       8.3
+       8.96
       ]
      },
-     "end": 9.830874999999999
+     "end": 10.341708333333333
     }
    ]
   },
   {
    "id": "s12",
-   "t0": 157.008,
-   "dur": 8.809,
-   "voice_at": 157.108,
+   "t0": 142.055,
+   "dur": 7.555,
+   "voice_at": 142.155,
    "callouts": [
     {
-     "t": 6.82,
+     "t": 6.42,
      "text": ""
     }
    ],
-   "voice_dur": 8.359,
+   "voice_dur": 7.105,
    "chapter": "PART 2 \u00b7 ONE SEAT, MANY PRICES",
    "chapter_new": false,
    "cut": false,
@@ -758,20 +742,20 @@
       ],
       "_t": [
        null,
-       2.94
+       2.58
       ]
      },
-     "end": 8.8091875
+     "end": 7.5553125
     }
    ]
   },
   {
    "id": "s13",
-   "t0": 165.818,
-   "dur": 10.46,
-   "voice_at": 166.168,
+   "t0": 149.61,
+   "dur": 9.252,
+   "voice_at": 149.96,
    "callouts": [],
-   "voice_dur": 9.66,
+   "voice_dur": 8.452,
    "chapter": "PART 3 \u00b7 THE GUESSING GAME",
    "chapter_new": true,
    "cut": false,
@@ -793,43 +777,35 @@
       ],
       "chapter": "PART 3 \u00b7 THE GUESSING GAME",
       "_t": [
-       3.4899999999999998,
-       6.289999999999999,
-       8.39
+       3.11,
+       5.609999999999999,
+       7.35
       ]
      },
-     "end": 10.459520833333332
+     "end": 9.252083333333331
     }
    ]
   },
   {
    "id": "s14",
-   "t0": 176.277,
-   "dur": 15.682,
-   "voice_at": 176.377,
+   "t0": 158.862,
+   "dur": 14.707,
+   "voice_at": 158.962,
    "callouts": [
     {
-     "t": 3.1,
+     "t": 1.58,
      "text": ""
     },
     {
-     "t": 7.78,
+     "t": 8.32,
      "text": ""
     },
     {
-     "t": 8.88,
-     "text": ""
-    },
-    {
-     "t": 12.48,
-     "text": ""
-    },
-    {
-     "t": 13.7,
+     "t": 11.44,
      "text": ""
     }
    ],
-   "voice_dur": 15.232,
+   "voice_dur": 14.257,
    "chapter": "PART 3 \u00b7 THE GUESSING GAME",
    "chapter_new": false,
    "cut": false,
@@ -853,38 +829,34 @@
        "Others"
       ],
       "_t": [
-       0.7999999999999999,
-       5.3999999999999995
+       0.66,
+       4.9399999999999995
       ]
      },
-     "end": 15.682291666666666
+     "end": 14.7070625
     }
    ]
   },
   {
    "id": "s15",
-   "t0": 191.959,
-   "dur": 16.611,
-   "voice_at": 192.059,
+   "t0": 173.569,
+   "dur": 15.125,
+   "voice_at": 173.669,
    "callouts": [
     {
-     "t": 3.66,
+     "t": 3.3,
      "text": ""
     },
     {
-     "t": 5.24,
+     "t": 4.54,
      "text": ""
     },
     {
-     "t": 8.28,
-     "text": ""
-    },
-    {
-     "t": 14.48,
+     "t": 13.02,
      "text": ""
     }
    ],
-   "voice_dur": 16.161,
+   "voice_dur": 14.675,
    "chapter": "PART 3 \u00b7 THE GUESSING GAME",
    "chapter_new": false,
    "cut": false,
@@ -905,27 +877,27 @@
        "perks"
       ],
       "_t": [
-       9.56,
-       10.780000000000001,
-       12.4
+       8.24,
+       9.42,
+       10.96
       ]
      },
-     "end": 16.611104166666667
+     "end": 15.125020833333332
     }
    ]
   },
   {
    "id": "s16",
-   "t0": 208.57,
-   "dur": 15.822,
-   "voice_at": 208.67,
+   "t0": 188.694,
+   "dur": 13.221,
+   "voice_at": 188.794,
    "callouts": [
     {
-     "t": 3.32,
+     "t": 2.92,
      "text": ""
     }
    ],
-   "voice_dur": 15.372,
+   "voice_dur": 12.771,
    "chapter": "PART 3 \u00b7 THE GUESSING GAME",
    "chapter_new": false,
    "cut": false,
@@ -945,13 +917,13 @@
       ],
       "_t": [
        null,
-       1.52
+       1.44
       ]
      },
-     "end": 6.93
+     "end": 6.23
     },
     {
-     "start": 6.93,
+     "start": 6.23,
      "visual": {
       "type": "list",
       "title": "THE LOGIC",
@@ -964,21 +936,21 @@
        "room"
       ],
       "_t": [
-       1.9300000000000015,
-       5.630000000000001
+       1.75,
+       4.250000000000001
       ]
      },
-     "end": 15.821625
+     "end": 13.220979166666666
     }
    ]
   },
   {
    "id": "s17",
-   "t0": 224.392,
-   "dur": 2.633,
-   "voice_at": 224.492,
+   "t0": 201.915,
+   "dur": 2.493,
+   "voice_at": 202.015,
    "callouts": [],
-   "voice_dur": 2.183,
+   "voice_dur": 2.043,
    "chapter": "PART 3 \u00b7 THE GUESSING GAME",
    "chapter_new": false,
    "cut": false,
@@ -993,26 +965,22 @@
       ],
       "accent": 1
      },
-     "end": 2.6326875000000003
+     "end": 2.4933750000000003
     }
    ]
   },
   {
    "id": "s18",
-   "t0": 227.025,
-   "dur": 10.46,
-   "voice_at": 227.375,
+   "t0": 204.409,
+   "dur": 9.159,
+   "voice_at": 204.759,
    "callouts": [
     {
-     "t": 1.59,
-     "text": ""
-    },
-    {
-     "t": 3.69,
+     "t": 3.13,
      "text": ""
     }
    ],
-   "voice_dur": 9.66,
+   "voice_dur": 8.359,
    "chapter": "PART 4 \u00b7 MILLIONS OF CHANGES A DAY",
    "chapter_new": true,
    "cut": false,
@@ -1035,38 +1003,34 @@
       "chapter": "PART 4 \u00b7 MILLIONS OF CHANGES A DAY",
       "_t": [
        null,
-       5.67,
-       7.6899999999999995
+       4.93,
+       6.789999999999999
       ]
      },
-     "end": 10.459520833333332
+     "end": 9.1591875
     }
    ]
   },
   {
    "id": "s19",
-   "t0": 237.484,
-   "dur": 15.497,
-   "voice_at": 237.584,
+   "t0": 213.568,
+   "dur": 13.36,
+   "voice_at": 213.668,
    "callouts": [
     {
-     "t": 5.86,
+     "t": 4.8,
      "text": ""
     },
     {
-     "t": 6.8,
+     "t": 5.7,
      "text": ""
     },
     {
-     "t": 9.0,
-     "text": ""
-    },
-    {
-     "t": 11.2,
+     "t": 8.06,
      "text": ""
     }
    ],
-   "voice_dur": 15.047,
+   "voice_dur": 12.91,
    "chapter": "PART 4 \u00b7 MILLIONS OF CHANGES A DAY",
    "chapter_new": false,
    "cut": false,
@@ -1081,10 +1045,10 @@
       "sub": "ATPCO, COMPANY FIGURE",
       "count": 2.0
      },
-     "end": 12.21
+     "end": 10.43
     },
     {
-     "start": 12.21,
+     "start": 10.43,
      "visual": {
       "type": "statement",
       "lines": [
@@ -1098,29 +1062,25 @@
       ],
       "_t": [
        null,
-       0.490000000000002
+       0.45000000000000107
       ]
      },
-     "end": 15.496541666666666
+     "end": 13.3603125
     }
    ]
   },
   {
    "id": "s20",
-   "t0": 252.981,
-   "dur": 9.366,
-   "voice_at": 253.081,
+   "t0": 226.928,
+   "dur": 8.391,
+   "voice_at": 227.028,
    "callouts": [
     {
-     "t": 2.35,
-     "text": ""
-    },
-    {
-     "t": 4.7,
+     "t": 3.76,
      "text": ""
     }
    ],
-   "voice_dur": 8.916,
+   "voice_dur": 7.941,
    "chapter": "PART 4 \u00b7 MILLIONS OF CHANGES A DAY",
    "chapter_new": false,
    "cut": false,
@@ -1159,26 +1119,26 @@
        "Closing"
       ],
       "_t": [
-       6.42
+       5.42
       ],
-      "_tsub": 8.1
+      "_tsub": 7.199999999999999
      },
-     "end": 9.366479166666666
+     "end": 8.391229166666667
     }
    ]
   },
   {
    "id": "s21",
-   "t0": 262.347,
-   "dur": 12.617,
-   "voice_at": 262.447,
+   "t0": 235.319,
+   "dur": 11.828,
+   "voice_at": 235.419,
    "callouts": [
     {
-     "t": 3.23,
+     "t": 2.84,
      "text": ""
     }
    ],
-   "voice_dur": 12.167,
+   "voice_dur": 11.378,
    "chapter": "PART 4 \u00b7 MILLIONS OF CHANGES A DAY",
    "chapter_new": false,
    "cut": false,
@@ -1198,13 +1158,13 @@
       ],
       "_t": [
        null,
-       6.26
+       5.4799999999999995
       ]
      },
-     "end": 8.23
+     "end": 7.63
     },
     {
-     "start": 8.23,
+     "start": 7.63,
      "visual": {
       "type": "statement",
       "lines": [
@@ -1218,20 +1178,20 @@
       ],
       "_t": [
        null,
-       2.530000000000001
+       2.650000000000002
       ]
      },
-     "end": 12.617270833333333
+     "end": 11.827791666666666
     }
    ]
   },
   {
    "id": "s22",
-   "t0": 274.965,
-   "dur": 6.698,
-   "voice_at": 275.315,
+   "t0": 247.147,
+   "dur": 6.094,
+   "voice_at": 247.497,
    "callouts": [],
-   "voice_dur": 5.898,
+   "voice_dur": 5.294,
    "chapter": "PART 5 \u00b7 SEATS THAT DON'T EXIST",
    "chapter_new": true,
    "cut": false,
@@ -1253,33 +1213,29 @@
       "chapter": "PART 5 \u00b7 SEATS THAT DON'T EXIST",
       "_t": [
        null,
-       3.37
+       2.79
       ]
      },
-     "end": 6.697875
+     "end": 6.094166666666666
     }
    ]
   },
   {
    "id": "s23",
-   "t0": 281.663,
-   "dur": 15.125,
-   "voice_at": 281.763,
+   "t0": 253.241,
+   "dur": 13.314,
+   "voice_at": 253.341,
    "callouts": [
     {
-     "t": 3.48,
+     "t": 3.16,
      "text": ""
     },
     {
-     "t": 10.76,
-     "text": ""
-    },
-    {
-     "t": 11.96,
+     "t": 9.66,
      "text": ""
     }
    ],
-   "voice_dur": 14.675,
+   "voice_dur": 12.864,
    "chapter": "PART 5 \u00b7 SEATS THAT DON'T EXIST",
    "chapter_new": false,
    "cut": false,
@@ -1300,35 +1256,35 @@
        "empty"
       ],
       "_t": [
-       1.1800000000000002,
-       6.4399999999999995,
-       9.14
+       1.04,
+       5.999999999999999,
+       8.24
       ]
      },
-     "end": 15.125020833333332
+     "end": 13.313875
     }
    ]
   },
   {
    "id": "s24",
-   "t0": 296.788,
-   "dur": 18.236,
-   "voice_at": 296.888,
+   "t0": 266.555,
+   "dur": 16.147,
+   "voice_at": 266.655,
    "callouts": [
     {
-     "t": 4.96,
+     "t": 4.78,
      "text": ""
     },
     {
-     "t": 8.32,
-     "text": ""
+     "t": 8.18,
+     "text": "0.25"
     },
     {
-     "t": 11.74,
+     "t": 10.32,
      "text": "10,000"
     }
    ],
-   "voice_dur": 17.787,
+   "voice_dur": 15.697,
    "chapter": "PART 5 \u00b7 SEATS THAT DON'T EXIST",
    "chapter_new": false,
    "cut": false,
@@ -1344,35 +1300,35 @@
       "color": "g",
       "count": 1.2
      },
-     "end": 15.41
+     "end": 13.53
     },
     {
-     "start": 15.41,
+     "start": 13.53,
      "visual": {
       "type": "dots",
       "label": "\u2248 1 IN 40,000",
       "sub": "EACH DOT = 10 PASSENGERS \u00b7 OUR MATH"
      },
-     "end": 18.2365
+     "end": 16.146708333333333
     }
    ]
   },
   {
    "id": "s25",
-   "t0": 315.024,
-   "dur": 9.32,
-   "voice_at": 315.124,
+   "t0": 282.702,
+   "dur": 9.041,
+   "voice_at": 282.802,
    "callouts": [
     {
-     "t": 2.5,
+     "t": 2.6,
      "text": ""
     },
     {
-     "t": 6.74,
+     "t": 6.38,
      "text": ""
     }
    ],
-   "voice_dur": 8.87,
+   "voice_dur": 8.591,
    "chapter": "PART 5 \u00b7 SEATS THAT DON'T EXIST",
    "chapter_new": false,
    "cut": false,
@@ -1392,33 +1348,29 @@
       ],
       "_t": [
        null,
-       4.499999999999999
+       4.359999999999999
       ]
      },
-     "end": 9.320041666666667
+     "end": 9.041395833333333
     }
    ]
   },
   {
    "id": "s26",
-   "t0": 324.344,
-   "dur": 13.035,
-   "voice_at": 324.444,
+   "t0": 291.743,
+   "dur": 10.667,
+   "voice_at": 291.843,
    "callouts": [
     {
-     "t": 2.36,
+     "t": 1.84,
      "text": ""
     },
     {
-     "t": 3.54,
-     "text": ""
-    },
-    {
-     "t": 9.7,
+     "t": 8.08,
      "text": "$2,150"
     }
    ],
-   "voice_dur": 12.585,
+   "voice_dur": 10.217,
    "chapter": "PART 5 \u00b7 SEATS THAT DON'T EXIST",
    "chapter_new": false,
    "cut": false,
@@ -1445,26 +1397,26 @@
        "four"
       ],
       "_t": [
-       0.52,
-       6.84
+       0.48,
+       5.26
       ]
      },
-     "end": 13.035229166666666
+     "end": 10.666791666666667
     }
    ]
   },
   {
    "id": "s27",
-   "t0": 337.379,
-   "dur": 6.162,
-   "voice_at": 337.479,
+   "t0": 302.41,
+   "dur": 5.512,
+   "voice_at": 302.51,
    "callouts": [
     {
-     "t": 4.78,
+     "t": 4.16,
      "text": ""
     }
    ],
-   "voice_dur": 5.712,
+   "voice_dur": 5.062,
    "chapter": "PART 5 \u00b7 SEATS THAT DON'T EXIST",
    "chapter_new": false,
    "cut": false,
@@ -1484,33 +1436,29 @@
       ],
       "_t": [
        null,
-       1.9
+       1.42
       ]
      },
-     "end": 6.1621250000000005
+     "end": 5.511958333333333
     }
    ]
   },
   {
    "id": "s28",
-   "t0": 343.541,
-   "dur": 9.902,
-   "voice_at": 343.891,
+   "t0": 307.922,
+   "dur": 8.416,
+   "voice_at": 308.272,
    "callouts": [
     {
-     "t": 2.47,
+     "t": 2.27,
      "text": ""
     },
     {
-     "t": 4.73,
-     "text": ""
-    },
-    {
-     "t": 6.81,
+     "t": 5.85,
      "text": ""
     }
    ],
-   "voice_dur": 9.102,
+   "voice_dur": 7.616,
    "chapter": "PART 6 \u00b7 BUY LIKE THE SYSTEM",
    "chapter_new": true,
    "cut": false,
@@ -1531,37 +1479,37 @@
       "chapter": "PART 6 \u00b7 BUY LIKE THE SYSTEM",
       "_t": [
        null,
-       8.33
+       6.989999999999999
       ]
      },
-     "end": 9.902229166666666
+     "end": 8.416145833333333
     }
    ]
   },
   {
    "id": "s29",
-   "t0": 353.444,
-   "dur": 15.125,
-   "voice_at": 353.544,
+   "t0": 316.338,
+   "dur": 12.664,
+   "voice_at": 316.438,
    "callouts": [
     {
-     "t": 4.26,
+     "t": 3.66,
      "text": ""
     },
     {
-     "t": 5.98,
+     "t": 5.3,
      "text": ""
     },
     {
-     "t": 9.52,
+     "t": 8.06,
      "text": "6%"
     },
     {
-     "t": 13.16,
+     "t": 10.82,
      "text": ""
     }
    ],
-   "voice_dur": 14.675,
+   "voice_dur": 12.214,
    "chapter": "PART 6 \u00b7 BUY LIKE THE SYSTEM",
    "chapter_new": false,
    "cut": false,
@@ -1577,34 +1525,30 @@
       "color": "y",
       "count": 1.2
      },
-     "end": 15.125020833333332
+     "end": 12.663708333333332
     }
    ]
   },
   {
    "id": "s30",
-   "t0": 368.569,
-   "dur": 12.757,
-   "voice_at": 368.669,
+   "t0": 329.002,
+   "dur": 10.62,
+   "voice_at": 329.102,
    "callouts": [
     {
-     "t": 3.42,
+     "t": 4.66,
      "text": ""
     },
     {
-     "t": 6.1,
-     "text": ""
-    },
-    {
-     "t": 8.04,
+     "t": 6.36,
      "text": "25%"
     },
     {
-     "t": 9.18,
+     "t": 7.52,
      "text": ""
     }
    ],
-   "voice_dur": 12.307,
+   "voice_dur": 10.17,
    "chapter": "PART 6 \u00b7 BUY LIKE THE SYSTEM",
    "chapter_new": false,
    "cut": false,
@@ -1620,26 +1564,22 @@
       "color": "g",
       "count": 1.2
      },
-     "end": 12.756583333333333
+     "end": 10.620354166666665
     }
    ]
   },
   {
    "id": "s31",
-   "t0": 381.325,
-   "dur": 13.221,
-   "voice_at": 381.425,
+   "t0": 339.622,
+   "dur": 10.435,
+   "voice_at": 339.722,
    "callouts": [
     {
-     "t": 3.04,
-     "text": ""
-    },
-    {
-     "t": 8.42,
+     "t": 7.48,
      "text": ""
     }
    ],
-   "voice_dur": 12.771,
+   "voice_dur": 9.985,
    "chapter": "PART 6 \u00b7 BUY LIKE THE SYSTEM",
    "chapter_new": false,
    "cut": false,
@@ -1673,12 +1613,12 @@
       "chip": "EXAMPLE PRICES",
       "caption": "EARLY: THE CHEAP BOXES ARE OPEN",
       "sub_at": "open",
-      "_tsub": 5.4799999999999995
+      "_tsub": 3.92
      },
-     "end": 6.63
+     "end": 4.85
     },
     {
-     "start": 6.63,
+     "start": 4.85,
      "visual": {
       "type": "buckets",
       "boxes": [
@@ -1707,28 +1647,28 @@
       "chip": "EXAMPLE PRICES",
       "caption": "LATE: ONLY THE EXPENSIVE BOX IS LEFT",
       "sub_at": "anything",
-      "_tsub": 5.130000000000001
+      "_tsub": 4.17
      },
-     "end": 13.220979166666666
+     "end": 10.434583333333332
     }
    ]
   },
   {
    "id": "s32",
-   "t0": 394.546,
-   "dur": 16.843,
-   "voice_at": 394.646,
+   "t0": 350.057,
+   "dur": 15.589,
+   "voice_at": 350.157,
    "callouts": [
     {
-     "t": 12.2,
+     "t": 11.46,
      "text": ""
     },
     {
-     "t": 13.88,
+     "t": 12.88,
      "text": ""
     }
    ],
-   "voice_dur": 16.393,
+   "voice_dur": 15.139,
    "chapter": "PART 6 \u00b7 BUY LIKE THE SYSTEM",
    "chapter_new": false,
    "cut": false,
@@ -1749,22 +1689,22 @@
        "jumps"
       ],
       "_t": [
-       2.28,
-       6.119999999999999,
-       8.96
+       2.46,
+       6.359999999999999,
+       8.58
       ]
      },
-     "end": 16.843291666666666
+     "end": 15.589416666666667
     }
    ]
   },
   {
    "id": "s33",
-   "t0": 411.39,
-   "dur": 6.116,
-   "voice_at": 411.49,
+   "t0": 365.646,
+   "dur": 5.976,
+   "voice_at": 365.746,
    "callouts": [],
-   "voice_dur": 5.666,
+   "voice_dur": 5.526,
    "chapter": "PART 6 \u00b7 BUY LIKE THE SYSTEM",
    "chapter_new": false,
    "cut": false,
@@ -1796,41 +1736,29 @@
       "_t": [
        null,
        null,
-       4.239999999999999
+       4.199999999999999
       ]
      },
-     "end": 6.1156875
+     "end": 5.976354166666667
     }
    ]
   },
   {
    "id": "s34",
-   "t0": 417.505,
-   "dur": 16.425,
-   "voice_at": 417.605,
+   "t0": 371.623,
+   "dur": 13.592,
+   "voice_at": 371.723,
    "callouts": [
     {
-     "t": 1.62,
+     "t": 2.84,
      "text": ""
     },
     {
-     "t": 2.9,
-     "text": ""
-    },
-    {
-     "t": 5.7,
-     "text": ""
-    },
-    {
-     "t": 8.68,
-     "text": ""
-    },
-    {
-     "t": 15.02,
+     "t": 5.12,
      "text": ""
     }
    ],
-   "voice_dur": 15.975,
+   "voice_dur": 13.143,
    "chapter": "PART 6 \u00b7 BUY LIKE THE SYSTEM",
    "chapter_new": false,
    "cut": false,
@@ -1852,12 +1780,12 @@
       ],
       "sub_at": "Subscribe",
       "_t": [
-       0.45999999999999996,
-       10.1
+       0.5,
+       8.18
       ],
-      "_tsub": 12.120000000000001
+      "_tsub": 9.84
      },
-     "end": 16.425333333333334
+     "end": 13.5925
     }
    ]
   }

@@ -120,9 +120,10 @@ audio.SFX.update({"chime": _chime, "stamp": _stamp, "lock": _lock, "flap": _flap
 def aviation_sfx(seg, b, at):
     """Topic sounds for one beat of a Runway Logic scene -> [(time, name, gain_db)]."""
     v = b["visual"]; ty = v["type"]; dur = (b["end"] or seg["dur"]) - b["start"]; ev = []
-    if ty == "seats":
+    if ty == "seats" and not v.get("instant"):
         for i in range(2):
             ev.append((at + ET(v, i, 0.3 + i * 0.9), "tag", -15))
+    if ty == "seats":
         if v.get("stamp"):
             ev.append((at + ET(v, 3, dur * 0.4), "stamp", -7))
     elif ty == "buckets":
@@ -576,7 +577,7 @@ def v_seats(img, d, T, W, H, t, dur, v):
     a0 = appear(t, 0.0, 0.4)
     for i, cx in enumerate((W / 2 - 300, W / 2 + 300)):
         _seat(d, T, cx, H / 2 + 330 + (1 - a0) * 60, 1.0, a0, "dim")
-        st = ET(v, i, 0.3 + i * 0.9)
+        st = -1.0 if v.get("instant") else ET(v, i, 0.3 + i * 0.9)   # instant: tags already on (continuing shot)
         k = appear(t, st, 0.45)
         if k <= 0:
             continue
