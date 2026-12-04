@@ -1,4 +1,5 @@
 {
+ "parent": "01-ticket-prices",
  "theme": "aviation",
  "brand": "RUNWAY LOGIC",
  "format": "short",

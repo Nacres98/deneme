@@ -1,4 +1,5 @@
 {
+ "parent": "01-costco",
  "theme": "economy",
  "brand": "BEHIND THE PRICE",
  "format": "short",

@@ -132,10 +132,11 @@ def video_entry(vdir, V, kind="long", uid=""):
         files.append({"kind": "zip", "label": "Captions only (captions.srt in a zip)",
                       "file": V.add(zipped("captions.srt", srt), f"{vdir.name}_captions.zip")})
     meta = json.loads((vdir / "panel.json").read_text()) if (vdir / "panel.json").exists() else {}
+    ej = json.loads((vdir / "edit.json").read_text()) if (vdir / "edit.json").exists() else {}
     status = meta.get("status") or ("ready" if vid.exists() else "in_progress")
     return {"id": vdir.name, "uid": uid, "kind": kind, "titles": titles, "description": desc, "chapters": chapters, "tags": tags,
             "settings": settings, "thumbs": thumbs, "files": files, "srt": srt, "duration": dur,
-            "status": status, "uploaded_url": meta.get("url", ""),
+            "status": status, "uploaded_url": meta.get("url", ""), "parent": ej.get("parent", ""),
             "built": datetime.fromtimestamp(vid.stat().st_mtime).strftime("%Y-%m-%d %H:%M") if vid.exists() else ""}
 
 
@@ -167,6 +168,9 @@ def channel_entry(cdir, V):
     sdirs = [d for d in sorted((cdir / "shorts").glob("*")) if d.is_dir()] if (cdir / "shorts").exists() else []
     videos += [v for v in (video_entry(d, V, "short", f"{cdir.name}/shorts/{d.name}") for d in sdirs
                            if f"{cdir.name}/shorts/{d.name}" not in gone) if v]
+    for v in videos:  # Shorts made from each long video (edit.json "parent" of the Short)
+        if v["kind"] == "long":
+            v["shorts"] = [s["titles"][0] if s["titles"] else s["id"] for s in videos if s["kind"] == "short" and s.get("parent") == v["id"]]
     done = {d.name.split("-")[0].zfill(2) for d in vdirs}
     upcoming = []
     for p in sorted((cdir / "ideas").glob("*.md")) if (cdir / "ideas").exists() else []:

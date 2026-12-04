@@ -15,6 +15,9 @@ claude.ai'de barınıyor: bu container silinse ya da oturum kapansa da yerinde k
 
 Her yeni video ya da Short bittiğinde:
 1. Panel veritabanından silinenleri çek: `db_get` doc `panel/state` → `deleted` listesini `tools/panel/deleted.json` dosyasına ekle (bir daha eklenmez).
+   Aynı belgede `requests` varsa (`{"<kanal>/<video>": {"kind": "shorts", "at": ...}}`): panelde "Shorts'unu oluştur" butonuna basılmış demektir;
+   o videonun Shorts'larını hazırla (her Short'un edit.json'una `"parent": "<video klasörü>"` yaz, panel bağlantıyı buradan kurar).
+   Oturum başında da bu belgeyi kontrol et.
 2. `python3 -m tools.panel.build_panel` (parola `.panel_password` ya da `PANEL_PASSWORD`; git'e girmez; kayıpsa kullanıcıdan iste).
    `tools/panel/salt.txt` sabit kaldığı sürece dosya adları aynı kalır.
 3. `panel_dist/` içeriğini `mode: replace` ile yayınla (çağrı başına 64 MiB sınırı: büyük video parçalarını sonraki patch çağrılarına böl).

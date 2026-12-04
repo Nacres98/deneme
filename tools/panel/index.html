@@ -91,6 +91,7 @@ pre{white-space:pre-wrap;word-break:break-word;background:light-dark(#f1f4f8,#0a
 .kind{min-height:48px;border:0;border-radius:10px;background:transparent;color:var(--ink);font-weight:600;font-size:16px}
 .kind span{display:inline-block;min-width:26px;padding:1px 8px;margin-left:6px;border-radius:999px;background:var(--line);font-size:13px}
 .kind[aria-selected=true]{background:var(--acc);color:var(--accInk)}.kind[aria-selected=true] span{background:rgba(0,0,0,.15)}
+.shorts-of{margin-top:12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}.chip{display:inline-block;padding:3px 10px;border-radius:999px;background:rgba(127,127,127,.16);font-size:13px}
 .slate.short .slatehead{grid-template-columns:minmax(0,260px) minmax(0,1fr)}.slate.short .hero{aspect-ratio:9/16}
 .slate.short .thumbs figure{flex:0 0 160px}.slate.short .thumbs img{aspect-ratio:9/16}
 @media(max-width:600px){.slate.short .slatehead{grid-template-columns:minmax(0,1fr)}.slate.short .hero{max-width:260px}}
@@ -128,7 +129,7 @@ const hex=h=>new Uint8Array(h.match(/../g).map(x=>parseInt(x,16)));
 const mb=n=>n>=1e6?(n/1e6).toFixed(1)+' MB':Math.max(1,Math.round(n/1e3))+' KB';
 const mmss=s=>s?Math.floor(s/60)+':'+String(Math.round(s%60)).padStart(2,'0'):'–';
 const MIME={jpg:'image/jpeg',mp4:'video/mp4',zip:'application/zip'};
-let KEY=null, M=null, CH=0, DB=null, ST={deleted:[],downloaded:{}}, ASK=null; const urls={}; let dlp=null;
+let KEY=null, M=null, CH=0, DB=null, ST={deleted:[],downloaded:{},requests:{}}, ASK=null; const urls={}; let dlp=null;
 const toast=t=>{const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),2600)};
 
 async function derive(pw){
@@ -174,13 +175,14 @@ const isDel=(c,v)=>ST.deleted.includes(uid(c,v));
 const LS='panelstate:'+SALT;
 async function loadState(){
   try{const l=JSON.parse(localStorage.getItem(LS)||'null');if(l)ST=l}catch(_){}
+  if(!ST.requests||typeof ST.requests!=='object')ST.requests={};
   try{
     const use=(window.claude&&window.claude.use)?window.claude.use('db'):Promise.resolve(null);
     DB=await Promise.race([use,new Promise(r=>setTimeout(()=>r(null),10000))]);
     if(!DB)return;
     const snap=await Promise.race([DB.doc('panel/state').get(),new Promise((_,j)=>setTimeout(()=>j(new Error('t')),10000))]);
     if(snap.exists){const d=snap.data()||{};
-      ST={deleted:Array.isArray(d.deleted)?d.deleted.filter(x=>typeof x==='string'):[],downloaded:(d.downloaded&&typeof d.downloaded==='object')?{...d.downloaded}:{}};}
+      ST={deleted:Array.isArray(d.deleted)?d.deleted.filter(x=>typeof x==='string'):[],downloaded:(d.downloaded&&typeof d.downloaded==='object')?{...d.downloaded}:{},requests:(d.requests&&typeof d.requests==='object')?{...d.requests}:{}};}
   }catch(_){}
 }
 let saving=Promise.resolve();
@@ -244,6 +246,7 @@ function slate(c,v,k){const dd=ST.downloaded[uid(c,v)];
       <div class="dl">${v.files.map((f,j)=>`<button class="dlb ${j===0?'primary':''}" data-file="${k}-${j}"><span>${esc(f.label)}</span><small>${mb(f.file.size)}</small></button><div class="bar hide" id="bar-${k}-${j}"><i></i></div>`).join('')}</div>
       <div class="del">${dd?`<span class="done">İndirildi · ${esc(dd)}</span>`:''}<button class="btn danger sm" data-del="${k}">Panelden sil</button><span id="ask-${k}"></span></div>
       ${v.uploaded_url?`<p><a href="${esc(v.uploaded_url)}">YouTube'da aç</a></p>`:''}
+      ${kindOf(v)==='long'?shortsBox(c,v,k):''}
     </div>
   </div>
   <div class="sec">
@@ -262,6 +265,11 @@ function slate(c,v,k){const dd=ST.downloaded[uid(c,v)];
   </div></article>`;
 }
 
+function shortsBox(c,v,k){const sh=v.shorts||[];const rq=ST.requests[uid(c,v)];
+  if(sh.length)return `<div class="shorts-of"><span class="muted">Bu videonun Shorts'ları (${sh.length}):</span> ${sh.map(t=>`<span class="chip">${esc(t)}</span>`).join(' ')}</div>`;
+  if(rq)return `<div class="shorts-of"><span class="badge wip">Shorts istendi · ${esc(rq.at||'')}</span> <span class="muted">Claude bir sonraki oturumda hazırlar.</span> <button class="btn ghost sm" data-shmsg="${k}">Mesajı kopyala</button> <button class="btn ghost sm" data-shno="${k}">İsteği geri al</button></div>`;
+  return `<div class="shorts-of"><span class="muted">Bu videonun henüz Shorts'u yok.</span> <button class="btn sm" data-shreq="${k}">Shorts'unu oluştur</button></div>`}
+const shMsg=(c,v)=>`Panel isteği: "${c.name}" kanalındaki "${v.titles[0]||v.id}" (${v.id}) videosu için Shorts oluştur.`;
 async function save(f,barId,mark){
   if(dlp===null)dlp=await Promise.race([(window.claude&&window.claude.use)?window.claude.use('downloads'):Promise.resolve(null),new Promise(r=>setTimeout(()=>r(null),11000))]).catch(()=>null);
   const bar=barId&&$('#'+barId);if(bar)bar.classList.remove('hide');
@@ -291,6 +299,11 @@ document.addEventListener('click',async e=>{
   if(b.dataset.delok){const v=c.videos[b.dataset.delok];const id=uid(c,v);if(!ST.deleted.includes(id))ST.deleted.push(id);
     const ok=await saveState();route();toast(ok?'Video panelden silindi':'Silindi (bu cihazda). Diğer cihazlara yayılması için sayfayı claude.ai\'de aç.');
     document.querySelectorAll('.tab').forEach(t=>{const cc=M.channels[+t.dataset.i];t.querySelector('span').textContent=vis(cc).filter(v=>kindOf(v)==='long').length+' video · '+vis(cc).filter(v=>kindOf(v)==='short').length+' Short · '+(cc.handle||'handle bekliyor')});return}
+  if(b.dataset.shreq){const v=c.videos[b.dataset.shreq];ST.requests[uid(c,v)]={kind:'shorts',at:today()};const ok=await saveState();route();
+    try{await navigator.clipboard.writeText(shMsg(c,v))}catch(_){}
+    toast(ok?'İstek kaydedildi. Sohbete yapıştırman için mesaj panoya kopyalandı.':'İstek bu cihazda kaydedildi; mesaj panoya kopyalandı, sohbete yapıştır.');return}
+  if(b.dataset.shno){const v=c.videos[b.dataset.shno];delete ST.requests[uid(c,v)];await saveState();route();toast('İstek geri alındı');return}
+  if(b.dataset.shmsg){const v=c.videos[b.dataset.shmsg];try{await navigator.clipboard.writeText(shMsg(c,v));toast('Kopyalandı; sohbete yapıştır')}catch(_){toast(shMsg(c,v))}return}
   if(b.dataset.copy){const key=b.dataset.copy;let t='';
     if(key==='about')t=c.about;else{const p=key.split('-'),v=c.videos[p[1]];
       t={t:()=>v.titles[p[2]],ch:()=>v.chapters.map(x=>x.t+' '+x.label).join('\n'),tag:()=>v.tags,srt:()=>v.srt,d:()=>v.description}[p[0]]()}
