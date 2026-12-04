@@ -48,3 +48,8 @@ of the filings. Re-check each on the filing before upload (TODO).
 | Great Depression: popcorn 5–10 cents a bag; theaters that sold snacks tended to survive (food historian Andrew F. Smith, "Popped Culture") | reported | same Smithsonian article |
 | Decoy pricing: a middle option priced close to the top option makes the top option look like a better deal | confirmed (behavioral-economics concept; no figures) | e.g. Ariely, "Predictably Irrational" (2008); Huber, Payne & Puto (1982), Journal of Consumer Research |
 | Size prices shown on screen ($7.50 / $8.75 / $9.25 etc.) | **illustrative example, not real prices**; always labelled EXAMPLE | — |
+| Average US movie ticket: 1979 ≈ $2.47 | reported | 24/7 Wall St. annual list (NATO-based), https://247wallst.com/special-report/2018/10/18/cost-of-going-to-the-movies-over-the-years/ |
+| 2001 ≈ $5.66 (NATO) | reported | AARP, https://www.aarp.org/entertainment/movies-for-grownups/info-2019/why-do-movie-tickets-cost-so-much.html |
+| 2010 ≈ $7.89 (NATO, +39¢ vs 2009) | reported | CBS News, https://www.cbsnews.com/news/nato-movie-ticket-prices-hit-all-time-high |
+| 2023 ≈ $10.78 (estimate; NATO stopped publishing after 2019) | reported (third-party estimate) | The Numbers, https://www.the-numbers.com/news/256580830-Ticket-prices-rose-4-to-10-78-in-2023 |
+| CPI-U annual average 1979 = 72.6, 2023 = 304.702 → $2.47 (1979) ≈ $10.37 (2023) | confirmed (CPI) / estimate (math) | BLS CPI-U series CUUR0000SA0 (re-check on bls.gov before final) |

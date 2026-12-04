@@ -1,13 +1,13 @@
 # Video 02: Why Movie Theater Popcorn Costs So Much (Where Your Movie Money Really Goes)
 
-Status: **script for approval** · Format: long-form 16:9, ~6.5–7 min · Shorts: 3 fresh scripts later · Facts: `../facts.md` (Video 02)
+Status: **approved 2026-12-04 (title A, + ticket-price history)** · Format: long-form 16:9, ~6.5–7 min · Shorts: 3 fresh scripts later · Facts: `../facts.md` (Video 02)
 
 ## Why this topic
 - Everyone has paid for "too expensive" popcorn: a strong personal hook for a US audience; evergreen search.
 - 100% sourceable from AMC / Cinemark filings, plus a fun history chapter (Great Depression).
 - Very visual: cinema hall, popcorn machine, ticket booth, 1930s theater. A good fit for the new animated style.
 
-## Title options
+## Title options (A chosen)
 - A: Why Movie Theater Popcorn Costs So Much
 - B: Movie Theaters Don't Make Money on Movies. They Make It on Popcorn.
 - C: Where Your $11 Movie Ticket Really Goes
@@ -61,7 +61,20 @@ A huge popcorn bucket overflowing, a price tag "81¢ OF EVERY $1", a small torn 
 **s07** So that opening-weekend blockbuster with every seat full? A big part of that ticket money goes straight back to Hollywood.
 [ANIM: full cinema hall; coins stream out of the screen toward the studio]
 
-### PART 2 · THE POPCORN
+### PART 2 · 45 YEARS OF TICKET PRICES
+**t1** And ticket prices themselves? They've climbed for decades. In nineteen seventy-nine, the average American movie ticket cost about two dollars and forty-seven cents.
+[ANIM: line chart starts; a little ticket rides the tip of the line] {24/7 Wall St., reported}
+
+**t2** By two thousand one, it was about five sixty-six. By twenty ten, about seven eighty-nine. And by twenty twenty-three, an estimated ten seventy-eight.
+[the line climbs; each point pops with its price] {NATO via AARP / CBS, reported; The Numbers estimate}
+
+**t3** That looks like a huge jump. But put nineteen seventy-nine's price through inflation, and it comes to about ten thirty-seven in twenty twenty-three money.
+[a grey "1979 price + inflation" line draws in and lands just under the real line] {BLS CPI, our math}
+
+**t4** So after inflation, tickets cost only a little more than they did forty-five years ago. The bigger money was always somewhere else: the snack bar.
+[statement: "AFTER INFLATION: ALMOST THE SAME PRICE"]
+
+### PART 3 · THE POPCORN
 **s08** Now walk ten steps to the concession stand. Here, the math flips.
 [ANIM: camera slides along the lobby to a glowing concession stand; popcorn machine popping]
 
@@ -86,7 +99,7 @@ A huge popcorn bucket overflowing, a price tag "81¢ OF EVERY $1", a small torn 
 **s15** So a customer who buys popcorn and a soda can be worth about twice as much to the theater as one who only buys a ticket.
 [ANIM: two walking customers; one carries a bucket and its coin stack doubles] {our math}
 
-### PART 3 · HOW POPCORN SAVED THE MOVIES
+### PART 4 · HOW POPCORN SAVED THE MOVIES
 **s16** It wasn't always like this. In the early days, many theaters didn't want popcorn at all.
 [ANIM: sepia 1920s theater facade, marquee bulbs chasing]
 
@@ -102,7 +115,7 @@ A huge popcorn bucket overflowing, a price tag "81¢ OF EVERY $1", a small torn 
 **s20** Almost a century later, the business model hasn't changed. The movie brings you in. The popcorn pays the bills.
 [statement]
 
-### PART 4 · WHY IT COSTS SO MUCH
+### PART 5 · WHY IT COSTS SO MUCH
 **s21** So why is it so expensive? Three reasons.
 [list title "WHY SO EXPENSIVE?"]
 
@@ -115,7 +128,7 @@ A huge popcorn bucket overflowing, a price tag "81¢ OF EVERY $1", a small torn 
 **s24** Three: it lets theaters charge two prices to two kinds of people. Price-sensitive fans skip the snack bar. Everyone who doesn't mind paying for convenience pays more.
 [ANIM: two customers split at the lobby: one to the seats, one to the counter]
 
-### PART 5 · THE TWIST
+### PART 6 · THE TWIST
 **s25** So with snacks this profitable, theaters must be making a fortune, right?
 [Tag thinks]
 

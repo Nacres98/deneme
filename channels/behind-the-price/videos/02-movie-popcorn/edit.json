@@ -1,0 +1,683 @@
+{
+ "title": "Why Movie Theater Popcorn Costs So Much",
+ "theme": "economy",
+ "brand": "BEHIND THE PRICE",
+ "width": 1920,
+ "height": 1080,
+ "fps": 30,
+ "voice_draft": {
+  "engine": "kokoro",
+  "voice": "am_fenrir",
+  "speed": 0.92
+ },
+ "music": {
+  "on": true,
+  "db": -27
+ },
+ "pad": 0.45,
+ "pad_overrides": {
+  "h1": 0.15,
+  "h2": 0.15,
+  "h3": 0.25,
+  "h4": 0.2,
+  "h5": 0.5
+ },
+ "subtitles": true,
+ "ambient": true,
+ "callout_skip": [
+  "amc",
+  "cinemark",
+  "popcorn",
+  "theater",
+  "theaters",
+  "ticket"
+ ],
+ "callouts_numeric": true,
+ "max_still": 4.0,
+ "mascot": {
+  "on": true,
+  "height": 235
+ },
+ "scenes": [
+  {
+   "id": "h1",
+   "text": "Here's a strange truth about movie theaters. The movie isn't really what they're selling.",
+   "visual": {
+    "type": "cinema",
+    "glow_at": 2.0,
+    "at": [
+     null,
+     "selling"
+    ],
+    "tag": "talk"
+   }
+  },
+  {
+   "id": "h2",
+   "text": "For every dollar you spend on popcorn and soda at AMC, America's biggest theater chain, the food and drinks themselves cost about nineteen cents.",
+   "visual": {
+    "type": "coinsplit",
+    "at": [
+     null,
+     "food"
+    ],
+    "caption": "PER $1 OF POPCORN & SODA AT AMC"
+   },
+   "source": "AMC 10-Q, 9 months 2024 (our math)"
+  },
+  {
+   "id": "h3",
+   "text": "And your ticket? Roughly half of that money leaves the building.",
+   "visual": {
+    "type": "tickettear",
+    "price": "$11.56",
+    "at": [
+     "half"
+    ],
+    "labels": [
+     "~51¢ STAYS",
+     "~49¢ TO THE STUDIO"
+    ]
+   },
+   "source": "AMC 10-Q, 9 months 2024 (our math)"
+  },
+  {
+   "id": "h4",
+   "text": "So who really gets your money at the movies? And why does a theater with a packed snack bar still lose money?",
+   "visual": {
+    "type": "lobby",
+    "qmarks": 2,
+    "at": [
+     null,
+     null,
+     "who",
+     "why"
+    ],
+    "tag": "shrug"
+   }
+  },
+  {
+   "id": "h5",
+   "text": "Let's follow your money, from the ticket booth to the bottom of the popcorn bucket.",
+   "visual": {
+    "type": "title",
+    "lines": [
+     "WHERE YOUR",
+     "MOVIE MONEY GOES"
+    ],
+    "accent": 1
+   }
+  },
+  {
+   "id": "s02",
+   "text": "Welcome to Behind The Price. Let's start at the box office.",
+   "visual": {
+    "type": "booth",
+    "marquee": "NOW SHOWING",
+    "chapter": "PART 1 · THE TICKET"
+   }
+  },
+  {
+   "id": "s03",
+   "text": "In late twenty twenty-four, the average AMC customer paid about eleven dollars and fifty-six cents in admission.",
+   "visual": {
+    "type": "bignum",
+    "value": 11.56,
+    "fmt": "${:.2f}",
+    "label": "ADMISSION PER PERSON",
+    "sub": "AMC · Q4 2024",
+    "color": "y",
+    "count": 1.2
+   },
+   "source": "AMC Q4 2024 results"
+  },
+  {
+   "id": "s04",
+   "text": "But the theater doesn't keep all of it. The studio that made the film takes a cut, called film rent.",
+   "visual": {
+    "type": "tickettear",
+    "price": "$11.56",
+    "at": [
+     "cut"
+    ],
+    "labels": [
+     "THE THEATER",
+     "FILM RENT"
+    ]
+   }
+  },
+  {
+   "id": "s05",
+   "text": "In the first nine months of twenty twenty-four, AMC paid studios about forty-nine cents of every admission dollar. Cinemark, another big chain, reported a US film rent rate of fifty-eight percent for twenty twenty-five.",
+   "visual": {
+    "type": "bars",
+    "items": [
+     [
+      "AMC · 2024 (9 MONTHS)",
+      48.6,
+      "g"
+     ],
+     [
+      "CINEMARK · US 2025",
+      58.0,
+      "r"
+     ]
+    ],
+    "fmt": "{:.0f}%",
+    "title": "SHARE OF TICKET MONEY PAID TO STUDIOS",
+    "at": [
+     null,
+     "Cinemark"
+    ]
+   },
+   "source": "AMC 10-Q 2024 (our math); Cinemark 2025 (reported)"
+  },
+  {
+   "id": "s06",
+   "text": "And the deal usually tilts toward the studio early. The studio's share is often highest in a film's opening weeks, exactly when the crowds are biggest.",
+   "visual": {
+    "type": "bars",
+    "items": [
+     [
+      "WEEK 1",
+      60,
+      "r"
+     ],
+     [
+      "WEEK 2",
+      55,
+      "r"
+     ],
+     [
+      "WEEK 3",
+      50,
+      "w"
+     ],
+     [
+      "WEEK 4",
+      45,
+      "w"
+     ]
+    ],
+    "fmt": "{:.0f}%",
+    "title": "STUDIO SHARE BY WEEK",
+    "chip": "ILLUSTRATIVE · TERMS VARY BY FILM"
+   },
+   "source": "Industry practice (reported); bars are an illustration"
+  },
+  {
+   "id": "s07",
+   "text": "So that opening-weekend blockbuster with every seat full? A big part of that ticket money goes straight back to Hollywood.",
+   "visual": {
+    "type": "cinema",
+    "full": true,
+    "coins": true,
+    "buckets": false,
+    "at": [
+     null,
+     null,
+     "ticket"
+    ],
+    "coins_label": "TO HOLLYWOOD →"
+   }
+  },
+  {
+   "id": "t1",
+   "text": "And ticket prices themselves? They've climbed for decades. In nineteen seventy-nine, the average American movie ticket cost about two dollars and forty-seven cents.",
+   "visual": {
+    "type": "linechart",
+    "points": [
+     [
+      1979,
+      2.47
+     ],
+     [
+      2001,
+      5.66
+     ],
+     [
+      2010,
+      7.89
+     ],
+     [
+      2023,
+      10.78
+     ]
+    ],
+    "show": 1,
+    "title": "AVERAGE US MOVIE TICKET",
+    "chapter": "PART 2 · 45 YEARS OF TICKET PRICES"
+   },
+   "source": "24/7 Wall St. (NATO data, reported)"
+  },
+  {
+   "id": "t2",
+   "text": "By two thousand one, it was about five sixty-six. By twenty ten, about seven eighty-nine. And by twenty twenty-three, an estimated ten seventy-eight.",
+   "visual": {
+    "type": "linechart",
+    "points": [
+     [
+      1979,
+      2.47
+     ],
+     [
+      2001,
+      5.66
+     ],
+     [
+      2010,
+      7.89
+     ],
+     [
+      2023,
+      10.78
+     ]
+    ],
+    "from": 1,
+    "title": "AVERAGE US MOVIE TICKET"
+   },
+   "source": "NATO via AARP / CBS; The Numbers 2023 estimate"
+  },
+  {
+   "id": "t3",
+   "text": "That looks like a huge jump. But put nineteen seventy-nine's price through inflation, and it comes to about ten thirty-seven in twenty twenty-three money.",
+   "visual": {
+    "type": "linechart",
+    "points": [
+     [
+      1979,
+      2.47
+     ],
+     [
+      2001,
+      5.66
+     ],
+     [
+      2010,
+      7.89
+     ],
+     [
+      2023,
+      10.78
+     ]
+    ],
+    "from": 4,
+    "ghost": [
+     [
+      1979,
+      2.47
+     ],
+     [
+      2023,
+      10.37
+     ]
+    ],
+    "ghost_label": "1979 PRICE + INFLATION ($10.37)",
+    "title": "AVERAGE US MOVIE TICKET",
+    "at": [
+     null,
+     null,
+     null,
+     null,
+     "inflation"
+    ]
+   },
+   "source": "BLS CPI-U (our math)"
+  },
+  {
+   "id": "t4",
+   "text": "So after inflation, tickets cost only a little more than they did forty-five years ago. The bigger money was always somewhere else: the snack bar.",
+   "visual": {
+    "type": "statement",
+    "lines": [
+     "AFTER INFLATION:",
+     "ALMOST THE SAME PRICE"
+    ],
+    "accent": 1,
+    "at": [
+     null,
+     "little"
+    ]
+   }
+  },
+  {
+   "id": "s08",
+   "text": "Now walk ten steps to the concession stand. Here, the math flips.",
+   "visual": {
+    "type": "lobby",
+    "focus": "counter",
+    "at": [
+     null,
+     "concession"
+    ],
+    "chapter": "PART 3 · THE POPCORN"
+   }
+  },
+  {
+   "id": "s09",
+   "text": "Food and drinks belong to the theater. No studio takes a cut.",
+   "visual": {
+    "type": "nocut",
+    "caption": "FOOD & DRINKS BELONG TO THE THEATER",
+    "at": [
+     "studio"
+    ]
+   }
+  },
+  {
+   "id": "s10",
+   "text": "And the ingredients are cheap. In the first nine months of twenty twenty-four, AMC spent about two hundred twenty-three million dollars on food and drink costs, against nearly one point two billion dollars in food and beverage sales.",
+   "visual": {
+    "type": "bars",
+    "items": [
+     [
+      "FOOD & DRINK SALES",
+      1178.7,
+      "g"
+     ],
+     [
+      "FOOD & DRINK COSTS",
+      222.6,
+      "r"
+     ]
+    ],
+    "fmt": "${:,.0f}M",
+    "title": "AMC · FIRST 9 MONTHS OF 2024",
+    "at": [
+     null,
+     "against"
+    ]
+   },
+   "source": "AMC 10-Q, 9 months 2024"
+  },
+  {
+   "id": "s11",
+   "text": "That's about nineteen cents of cost for every dollar of popcorn, soda and candy.",
+   "visual": {
+    "type": "coinsplit",
+    "caption": "PER $1 OF POPCORN, SODA & CANDY",
+    "at": [
+     null,
+     "nineteen"
+    ]
+   },
+   "source": "AMC 10-Q, 9 months 2024 (our math)"
+  },
+  {
+   "id": "s12",
+   "text": "Of course, the other eighty-one cents isn't all profit. It still pays for staff, rent and electricity. But next to the ticket, it's a much richer slice.",
+   "visual": {
+    "type": "list",
+    "title": "THE 81¢ STILL PAYS FOR",
+    "items": [
+     "STAFF",
+     "RENT",
+     "ELECTRICITY"
+    ],
+    "at": [
+     "staff",
+     "rent",
+     "electricity"
+    ]
+   }
+  },
+  {
+   "id": "s13",
+   "text": "Now look at it per person. In late twenty twenty-four, the average AMC customer spent about seven dollars and fifteen cents on food and drinks.",
+   "visual": {
+    "type": "bignum",
+    "value": 7.15,
+    "fmt": "${:.2f}",
+    "label": "FOOD & DRINK PER PERSON",
+    "sub": "AMC · Q4 2024",
+    "color": "g",
+    "count": 1.2
+   },
+   "source": "AMC Q4 2024 results"
+  },
+  {
+   "id": "s14",
+   "text": "After film rent, the theater keeps roughly half of that eleven fifty-six ticket. After ingredients, it keeps most of the seven fifteen in snacks.",
+   "visual": {
+    "type": "coinstacks",
+    "items": [
+     [
+      "TICKET, AFTER FILM RENT",
+      5.94,
+      "w"
+     ],
+     [
+      "SNACKS, AFTER INGREDIENTS",
+      5.8,
+      "g"
+     ]
+    ],
+    "title": "WHAT THE THEATER KEEPS PER PERSON",
+    "chip": "ROUGH MATH",
+    "at": [
+     "film",
+     "ingredients"
+    ]
+   },
+   "source": "AMC filings (our rough math)"
+  },
+  {
+   "id": "s15",
+   "text": "So a customer who buys popcorn and a soda can be worth about twice as much to the theater as one who only buys a ticket.",
+   "visual": {
+    "type": "twopaths",
+    "values": [
+     "≈ $5.94",
+     "≈ $11.74"
+    ],
+    "chip": "ROUGH MATH",
+    "at": [
+     null,
+     "popcorn"
+    ]
+   },
+   "source": "AMC filings (our rough math)"
+  },
+  {
+   "id": "s16",
+   "text": "It wasn't always like this. In the early days, many theaters didn't want popcorn at all.",
+   "visual": {
+    "type": "oldtheater",
+    "mode": "vendor",
+    "chapter": "PART 4 · HOW POPCORN SAVED THE MOVIES"
+   }
+  },
+  {
+   "id": "s17",
+   "text": "Owners wanted their cinemas to feel like grand theaters, and popcorn meant crumbs on the carpet. So street vendors sold it outside.",
+   "visual": {
+    "type": "oldtheater",
+    "mode": "vendor",
+    "caption": "POPCORN WAS SOLD OUTSIDE"
+   },
+   "source": "Smithsonian (reported)"
+  },
+  {
+   "id": "s18",
+   "text": "Then the Great Depression hit, and thousands of theaters closed. A bag of popcorn cost a nickel or a dime, one of the few treats people could still afford.",
+   "visual": {
+    "type": "oldtheater",
+    "mode": "row",
+    "survivor": 1,
+    "at": [
+     "Depression",
+     "thousands",
+     "closed"
+    ],
+    "caption": "THE GREAT DEPRESSION"
+   },
+   "source": "Smithsonian (reported)"
+  },
+  {
+   "id": "s19",
+   "text": "Theaters that brought popcorn inside found a new source of money, and according to food historian Andrew Smith, those were often the ones that survived.",
+   "visual": {
+    "type": "oldtheater",
+    "mode": "row",
+    "survivor": 1,
+    "at": [
+     null,
+     null,
+     null,
+     "popcorn"
+    ],
+    "caption": "POPCORN MOVED INSIDE",
+    "instant": true
+   },
+   "source": "Smithsonian / Andrew F. Smith (reported)"
+  },
+  {
+   "id": "s20",
+   "text": "Almost a century later, the business model hasn't changed. The movie brings you in. The popcorn pays the bills.",
+   "visual": {
+    "type": "statement",
+    "lines": [
+     "THE MOVIE BRINGS YOU IN.",
+     "THE POPCORN PAYS THE BILLS."
+    ],
+    "accent": 1,
+    "at": [
+     null,
+     "popcorn"
+    ]
+   }
+  },
+  {
+   "id": "s21",
+   "text": "So why is it so expensive? Three reasons.",
+   "visual": {
+    "type": "title",
+    "lines": [
+     "WHY SO",
+     "EXPENSIVE?"
+    ],
+    "accent": 1,
+    "chapter": "PART 5 · WHY IT COSTS SO MUCH"
+   }
+  },
+  {
+   "id": "s22",
+   "text": "One: once you're inside, the snack bar is the only option. Many theaters ask you not to bring outside food, so you're a captive customer.",
+   "visual": {
+    "type": "lobby",
+    "doors_close": true,
+    "focus": "counter",
+    "at": [
+     null,
+     "captive"
+    ]
+   }
+  },
+  {
+   "id": "s23",
+   "text": "Two: the sizes are designed to push you up. When the medium costs almost as much as the large, the large suddenly looks like a bargain. Behavioral economists call that middle option a decoy.",
+   "visual": {
+    "type": "decoy",
+    "chip": "EXAMPLE PRICES",
+    "at": [
+     null,
+     "medium",
+     "large",
+     "decoy"
+    ]
+   }
+  },
+  {
+   "id": "s24",
+   "text": "Three: it lets theaters charge two prices to two kinds of people. Price-sensitive fans skip the snack bar. Everyone who doesn't mind paying for convenience pays more.",
+   "visual": {
+    "type": "statement",
+    "lines": [
+     "TWO KINDS OF CUSTOMERS,",
+     "TWO PRICES"
+    ],
+    "accent": 1
+   }
+  },
+  {
+   "id": "s25",
+   "text": "So with snacks this profitable, theaters must be making a fortune, right?",
+   "visual": {
+    "type": "statement",
+    "lines": [
+     "MAKING A FORTUNE?"
+    ],
+    "accent": 0,
+    "chapter": "PART 6 · THE TWIST"
+   }
+  },
+  {
+   "id": "s26",
+   "text": "Not quite. In twenty twenty-four, AMC brought in about four point six billion dollars from some two hundred twenty-four million moviegoers, and still reported a net loss of about three hundred fifty-three million dollars.",
+   "visual": {
+    "type": "bignum",
+    "value": -352.6,
+    "fmt": "${:.0f}M",
+    "label": "AMC NET LOSS · 2024",
+    "sub": "ON $4.6B REVENUE · ~224M MOVIEGOERS",
+    "color": "r",
+    "count": 1.4
+   },
+   "source": "AMC FY2024 results"
+  },
+  {
+   "id": "s27",
+   "text": "Rent for giant buildings, thousands of staff and the cost of running all those screens eat most of it.",
+   "visual": {
+    "type": "list",
+    "title": "WHERE IT GOES",
+    "items": [
+     "RENT FOR GIANT BUILDINGS",
+     "THOUSANDS OF STAFF",
+     "RUNNING THE SCREENS"
+    ],
+    "at": [
+     "rent",
+     "staff",
+     "running"
+    ]
+   }
+  },
+  {
+   "id": "s28",
+   "text": "Which means without the popcorn, the picture would look a lot worse. That bucket in your hands is quietly keeping the lights on.",
+   "visual": {
+    "type": "cinema",
+    "glow_at": 0.5,
+    "lights": 0.3
+   }
+  },
+  {
+   "id": "s29",
+   "text": "So next time you pay for popcorn, you'll know where the money goes. Not to the corn. To the screen, the seats and the lights above your head.",
+   "visual": {
+    "type": "list",
+    "title": "WHERE YOUR MOVIE MONEY GOES",
+    "items": [
+     "TICKET → ~HALF TO THE STUDIO",
+     "POPCORN → ~81¢ STAYS",
+     "IT KEEPS THE LIGHTS ON"
+    ]
+   }
+  },
+  {
+   "id": "s30",
+   "text": "Every price has a story behind it. Subscribe to Behind The Price, and we'll open up the next one.",
+   "visual": {
+    "type": "title",
+    "lines": [
+     "BEHIND",
+     "THE PRICE"
+    ],
+    "accent": 1,
+    "sub": "SUBSCRIBE FOR THE NEXT ONE",
+    "subscribe": true
+   }
+  }
+ ]
+}
