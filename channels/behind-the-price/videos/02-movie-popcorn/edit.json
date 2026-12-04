@@ -679,5 +679,71 @@
     "subscribe": true
    }
   }
- ]
+ ],
+ "thumbnail": {
+  "variants": [
+   {
+    "layout": "popcorn",
+    "tag_label": "COSTS",
+    "tag_text": "19¢",
+    "words": [
+     [
+      "SOLD",
+      "w"
+     ],
+     [
+      "FOR",
+      "w"
+     ],
+     [
+      "$1",
+      "g"
+     ]
+    ],
+    "small": "WHY?",
+    "pill": "y"
+   },
+   {
+    "layout": "popcorn",
+    "tag_label": "COSTS",
+    "tag_text": "19¢",
+    "words": [
+     [
+      "THE",
+      "w"
+     ],
+     [
+      "REAL",
+      "y"
+     ],
+     [
+      "PRODUCT",
+      "w"
+     ]
+    ],
+    "small": "NOT THE MOVIE"
+   },
+   {
+    "layout": "popcorn",
+    "tag_label": "COSTS",
+    "tag_text": "19¢",
+    "words": [
+     [
+      "$2.47",
+      "w"
+     ],
+     [
+      "→",
+      "dim"
+     ],
+     [
+      "$10.78",
+      "y"
+     ]
+    ],
+    "small": "AND POPCORN?",
+    "pill": "y"
+   }
+  ]
+ }
 }

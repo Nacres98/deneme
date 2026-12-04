@@ -59,9 +59,58 @@ def seats(v, T, out):
     img.convert("RGB").save(out, quality=92)
 
 
+def popcorn(v, T, out):
+    """Big glowing popcorn bucket with a price tag, a small grey torn ticket, words on the right, Tag at bottom right."""
+    from tools.explainer import anim
+    from tools.explainer.mascot import draw_tag
+    img = gradient(W, H, v.get("bg", T["bg"]))
+    glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    ImageDraw.Draw(glow).ellipse((20, 120, 640, 740), fill=(255, 200, 80, 110))
+    img.alpha_composite(glow.filter(ImageFilter.GaussianBlur(90)))
+    base = Image.new("RGB", (W, H)); base.paste(img.convert("RGB"))
+    d = ImageDraw.Draw(base, "RGBA")
+    anim.bucket(d, 320, 700, 440)
+    # small grey ticket (de-emphasised), tilted
+    tk = Image.new("RGBA", (230, 110), (0, 0, 0, 0)); td = ImageDraw.Draw(tk)
+    td.rounded_rectangle((0, 0, 229, 109), 14, fill=(120, 135, 150, 255))
+    td.line((160, 8, 160, 102), fill=(70, 80, 95, 255), width=4)
+    td.text((80, 55), "TICKET", font=F(34, "Black"), fill=(60, 70, 85, 255), anchor="mm")
+    tk = tk.rotate(-14, expand=True, resample=Image.BICUBIC)
+    base.paste(tk, (455, 585), tk)
+    # price tag on the bucket
+    tag = v.get("tag_text", "19¢")
+    f = F(110, "Black"); tw = f.getlength(tag)
+    x0, y0 = 120, 330
+    d.rounded_rectangle((x0 + 8, y0 + 10, x0 + tw + 68, y0 + 150), 26, fill=(0, 0, 0, 120))
+    d.rounded_rectangle((x0, y0, x0 + tw + 60, y0 + 140), 26, fill=T[v.get("tag_color", "y")] + (255,))
+    d.text((x0 + 30 + tw / 2, y0 + 72), tag, font=f, fill=(10, 18, 34, 255), anchor="mm")
+    if v.get("tag_label"):
+        d.text((x0 + 30 + tw / 2, y0 - 26), v["tag_label"], font=F(38, "Black"), fill=(255, 255, 255, 255), anchor="mm",
+               stroke_width=5, stroke_fill=(5, 10, 20, 255))
+    y = 70
+    for word, c in v["words"]:
+        size = 118; f = F(size, "Black")
+        while f.getlength(word) > 600 and size > 40:
+            size -= 4; f = F(size, "Black")
+        d.text((1240, y), word, font=f, fill=T[c] + (255,), anchor="rt", stroke_width=7, stroke_fill=(5, 10, 20, 255))
+        y += size + 8
+    if v.get("small"):
+        f = F(42, "Black"); tw = f.getlength(v["small"])
+        pill = T[v.get("pill", "r")]; ink = (10, 10, 10, 255) if v.get("pill") == "y" else (255, 255, 255, 255)
+        d.rounded_rectangle((1240 - tw - 40, y + 16, 1240, y + 88), 14, fill=pill + (255,))
+        d.text((1240 - tw / 2 - 20, y + 52), v["small"], font=f, fill=ink, anchor="mm")
+    t = draw_tag(v.get("tag_expr", "surprised"), 0.6, 0.0, 0.3, (-0.5, 0), -1)
+    t = t.crop(t.getbbox())
+    t = t.resize((int(t.width * 300 / t.height), 300), Image.LANCZOS)
+    base.paste(t, (725 - t.width // 2, H - t.height + 30), t)
+    base.save(out, quality=92)
+
+
 def make(v, T, out):
     if v.get("layout") == "seats":
         return seats(v, T, out)
+    if v.get("layout") == "popcorn":
+        return popcorn(v, T, out)
     img = gradient(W, H, v.get("bg", T["bg"]))
     glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     ImageDraw.Draw(glow).ellipse((60, 120, 700, 700), fill=T["g"] + (90,))

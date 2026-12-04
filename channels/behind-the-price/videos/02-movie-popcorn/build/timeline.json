@@ -691,18 +691,12 @@
     {
      "start": 0.0,
      "visual": {
-      "type": "statement",
-      "lines": [
-       "FOOD & DRINKS:",
-       "NO STUDIO CUT"
-      ],
-      "accent": 1,
+      "type": "nocut",
+      "caption": "FOOD & DRINKS BELONG TO THE THEATER",
       "at": [
-       null,
        "studio"
       ],
       "_t": [
-       null,
        2.06
       ]
      },
@@ -788,11 +782,11 @@
       "caption": "PER $1 OF POPCORN, SODA & CANDY",
       "at": [
        null,
-       "nineteen"
+       "19"
       ],
       "_t": [
        null,
-       null
+       0.5
       ]
      },
      "end": 4.722479166666667
@@ -888,6 +882,10 @@
     {
      "t": 2.8,
      "text": "$11.56"
+    },
+    {
+     "t": 6.54,
+     "text": "$7.15"
     }
    ],
    "voice_dur": 8.22,
@@ -898,7 +896,7 @@
     {
      "start": 0.0,
      "visual": {
-      "type": "bars",
+      "type": "coinstacks",
       "items": [
        [
         "TICKET, AFTER FILM RENT",
@@ -911,15 +909,14 @@
         "g"
        ]
       ],
-      "fmt": "${:.2f}",
       "title": "WHAT THE THEATER KEEPS PER PERSON",
       "chip": "ROUGH MATH",
       "at": [
-       null,
+       "film",
        "ingredients"
       ],
       "_t": [
-       null,
+       0.38,
        4.8
       ]
      },
@@ -950,12 +947,20 @@
     {
      "start": 0.0,
      "visual": {
-      "type": "statement",
-      "lines": [
-       "POPCORN + SODA CUSTOMER:",
-       "ABOUT 2\u00d7 THE VALUE"
+      "type": "twopaths",
+      "values": [
+       "\u2248 $5.94",
+       "\u2248 $11.74"
       ],
-      "accent": 1
+      "chip": "ROUGH MATH",
+      "at": [
+       null,
+       "popcorn"
+      ],
+      "_t": [
+       null,
+       1.06
+      ]
      },
      "end": 7.973270833333333
     }
@@ -980,8 +985,8 @@
     {
      "start": 0.0,
      "visual": {
-      "type": "booth",
-      "marquee": "1920s",
+      "type": "oldtheater",
+      "mode": "vendor",
       "chapter": "PART 4 \u00b7 HOW POPCORN SAVED THE MOVIES"
      },
      "end": 6.697875
@@ -994,6 +999,10 @@
    "dur": 9.366,
    "voice_at": 194.506,
    "callouts": [
+    {
+     "t": 0.9,
+     "text": ""
+    },
     {
      "t": 4.38,
      "text": ""
@@ -1011,12 +1020,9 @@
     {
      "start": 0.0,
      "visual": {
-      "type": "statement",
-      "lines": [
-       "POPCORN = CRUMBS",
-       "SOLD OUTSIDE"
-      ],
-      "accent": 1
+      "type": "oldtheater",
+      "mode": "vendor",
+      "caption": "POPCORN WAS SOLD OUTSIDE"
      },
      "end": 9.366479166666666
     }
@@ -1028,6 +1034,10 @@
    "dur": 9.32,
    "voice_at": 203.872,
    "callouts": [
+    {
+     "t": 1.64,
+     "text": ""
+    },
     {
      "t": 4.92,
      "text": ""
@@ -1045,12 +1055,20 @@
     {
      "start": 0.0,
      "visual": {
-      "type": "statement",
-      "lines": [
-       "GREAT DEPRESSION:",
-       "5\u201310\u00a2 A BAG"
+      "type": "oldtheater",
+      "mode": "row",
+      "survivor": 1,
+      "at": [
+       "Depression",
+       "thousands",
+       "closed"
       ],
-      "accent": 1
+      "caption": "THE GREAT DEPRESSION",
+      "_t": [
+       0.52,
+       1.62,
+       2.42
+      ]
      },
      "end": 9.320041666666667
     }
@@ -1083,8 +1101,23 @@
     {
      "start": 0.0,
      "visual": {
-      "type": "lobby",
-      "focus": "counter"
+      "type": "oldtheater",
+      "mode": "row",
+      "survivor": 1,
+      "at": [
+       null,
+       null,
+       null,
+       "popcorn"
+      ],
+      "caption": "POPCORN MOVED INSIDE",
+      "instant": true,
+      "_t": [
+       null,
+       null,
+       null,
+       0.72
+      ]
      },
      "end": 10.481020833333332
     }
@@ -1204,7 +1237,11 @@
    "voice_at": 243.578,
    "callouts": [
     {
-     "t": 5.36,
+     "t": 1.98,
+     "text": ""
+    },
+    {
+     "t": 4.72,
      "text": ""
     },
     {
@@ -1224,12 +1261,20 @@
     {
      "start": 0.0,
      "visual": {
-      "type": "statement",
-      "lines": [
-       "SMALL \u00b7 MEDIUM \u00b7 LARGE",
-       "THE MEDIUM IS A DECOY"
+      "type": "decoy",
+      "chip": "EXAMPLE PRICES",
+      "at": [
+       null,
+       "medium",
+       "large",
+       "decoy"
       ],
-      "accent": 1
+      "_t": [
+       null,
+       4.699999999999999,
+       6.4399999999999995,
+       12.700000000000001
+      ]
      },
      "end": 13.917583333333333
     }
