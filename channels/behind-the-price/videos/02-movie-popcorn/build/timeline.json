@@ -1372,8 +1372,8 @@
      "start": 0.0,
      "visual": {
       "type": "bignum",
-      "value": -352.6,
-      "fmt": "${:.0f}M",
+      "value": 352.6,
+      "fmt": "\u2212${:.0f}M",
       "label": "AMC NET LOSS \u00b7 2024",
       "sub": "ON $4.6B REVENUE \u00b7 ~224M MOVIEGOERS",
       "color": "r",

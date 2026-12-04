@@ -616,8 +616,8 @@
    "text": "Not quite. In twenty twenty-four, AMC brought in about four point six billion dollars from some two hundred twenty-four million moviegoers, and still reported a net loss of about three hundred fifty-three million dollars.",
    "visual": {
     "type": "bignum",
-    "value": -352.6,
-    "fmt": "${:.0f}M",
+    "value": 352.6,
+    "fmt": "−${:.0f}M",
     "label": "AMC NET LOSS · 2024",
     "sub": "ON $4.6B REVENUE · ~224M MOVIEGOERS",
     "color": "r",

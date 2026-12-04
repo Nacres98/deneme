@@ -320,7 +320,8 @@ def v_bars(img, d, T, W, H, t, dur, v):
     mx = max(x[1] for x in items)
     if v.get("title"):
         text_c(d, (W / 2, 190), v["title"], 44, col(T, "dim", appear(t, 0, 0.4)), "ExtraBold")
-    x0, x1 = 520, W - 260
+    lw = max(F(38, "ExtraBold").getlength(x[0]) for x in items)
+    x0, x1 = max(520, int(lw) + 150), W - 260
     rowh = min(180, 560 / n)
     ytop = H / 2 - rowh * n / 2 + 60
     for i, (lab, val, c) in enumerate(items):
