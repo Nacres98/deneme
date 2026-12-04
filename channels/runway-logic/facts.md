@@ -39,3 +39,12 @@ Official pages (faa.gov) are not reachable from the build container; figures com
 | Since 27 Mar 2019 satellite ADS-B (Aireon on Iridium NEXT) gives position updates about every 8 seconds; before, reports came roughly every 14 minutes | reported | same; airguide/aviation today coverage |
 | TCAS II gives "resolution advisories": one plane told to climb, the other to descend; US law required TCAS on airliners (30+ seats) by end of 1993 | reported (FAA AC 120-55C for RA; dates from Flight Safety Foundation) | https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC%20120-55C.pdf ; https://flightsafety.org/asw-article/80-years-of-aviation-safety-3/ |
 | Controllers talk to many aircraft on one frequency; pilots read back clearances | confirmed (FAA AIM ch. 4) | FAA AIM 4-4-7 |
+| 2025: more than 17 million FAA flights (17.2M reported), busiest year in 15+ years | confirmed (FAA bulletin 8 Jan 2026) / 17.2M reported | https://content.govdelivery.com/accounts/USAFAA/bulletins/4033f50 |
+| Busiest day of 2025: Thursday 17 July, 56,676 flights (24 July: 55,944) | confirmed (FAA bulletin) | same |
+| → 56,676 is ~28% above the 44,360 daily average | estimate | our math (56,676 / 44,360) |
+| TSA record: 3.13M passengers screened on Sun 30 Nov 2025 (previous record 3.09M, 22 Jun 2025) | reported (TSA via AP/KSL) | https://www.ksl.com/article/51412679/us-screened-record-313-million-airline-passengers-on-sunday |
+| ~11,000 Certified Professional Controllers (April 2026) at 300+ facilities, ~4,000 more in training; full staffing target 12,563 | confirmed (FAA release, May 2026) | FAA workforce plan 2026–2028, https://www.faa.gov/sites/faa.gov/files/Air-Traffic-Controller-Workforce-Plan-2026-2028.pdf |
+| FAA hired 2,028 controller trainees in FY2025, most since 2008 | confirmed (FAA) / CBS reported 2,026 | https://www.faa.gov/newsroom/faa-releases-bold-new-air-traffic-controller-hiring-plan ; CBS News |
+| Becoming fully certified takes years (CBS: "roughly four years"; varies by facility) | reported | https://www.cbsnews.com/news/air-traffic-controller-shortage-government-shutdown |
+| Controllers must retire at 56 (Public Law 92-297, 1972) | confirmed (FAA CAMI report) | https://www.faa.gov/data_research/research/med_humanfacs/oamtechreports/2000s/2005/0506 |
+| Hiring alone is projected not to close the gap because of expected departures | reported (Flying, on the FAA plan) | https://www.flyingmag.com/faa-unveils-atc-staffing-blueprint |

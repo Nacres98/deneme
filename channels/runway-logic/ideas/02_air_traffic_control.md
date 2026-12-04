@@ -1,6 +1,6 @@
 # Video 02: How 44,000 Flights a Day Don't Crash Into Each Other (How Air Traffic Control Works)
 
-Status: **script draft, waiting for approval** · Format: long-form 16:9, ~5.5–6 min · Shorts: 3 fresh scripts later · Facts: `../facts.md` (Video 02)
+Status: **script draft, waiting for approval** · Format: long-form 16:9, ~5.5–6 min (with Parts 5–6 added) · Shorts: 3 fresh scripts later · Facts: `../facts.md` (Video 02)
 
 ## Why this topic
 - Everyone has looked up at a sky full of contrails and wondered how nobody collides. Huge evergreen curiosity in the US.
@@ -21,8 +21,8 @@ Dark radar scope, two plane blips on a collision line with a red "?", big text "
 1. 0:00: "No lanes, no traffic lights. So why don't they hit each other?" Paid off across Parts 1–2.
 2. 0:20: "The rules were written after a disaster." Paid off in Part 3.
 3. End of Part 2: "What happens when the airport is full?" Part 4.
-4. Start of Part 5: "And over the ocean, there's no radar at all." Part 5.
-5. Hook promise: "the last line of defense." Paid off in Part 6.
+4. Start of Part 7: "And over the ocean, there's no radar at all." Part 5.
+5. Hook promise: "the last line of defense." Paid off in Part 8.
 
 ## Script (narration, English) · [visual] · {source label}
 
@@ -64,13 +64,28 @@ Dark radar scope, two plane blips on a collision line with a red "?", big text "
 - s23: And when several planes wait, they're stacked, each one a thousand feet above the next, peeled off from the bottom one at a time. [holding stack, bottom plane leaves, others step down]
 - s24: Often the smarter move happens before takeoff: keep the plane at the gate, where waiting doesn't burn fuel in the air. [plane at gate, clock, "GROUND DELAY"]
 
-### PART 5 · NO RADAR OVER THE OCEAN
+### PART 5 · THE BUSIEST DAY
+- b1: So how busy can it get? In 2025, the FAA handled more than seventeen million flights, its busiest year in over fifteen years. [year counter rolls to 17M, calendar] {FAA, confirmed}
+- b2: The single busiest day was Thursday, July seventeenth: fifty-six thousand, six hundred seventy-six flights. [calendar page flips to JUL 17, counter 56,676] {FAA, confirmed}
+- b3: That's almost thirty percent more than an average day, squeezed through the same sky, the same runways, and the same controllers. [two bars: average 44,360 vs 56,676, +28%] {estimate, our math}
+- b4: Summer is the hardest: more flights, and afternoon thunderstorms that close whole chunks of sky, so traffic has to squeeze around them. [radar map, storm cell blocks a lane, planes reroute around it]
+- b5: And people? The record for travelers screened at US airports in one day is three point one three million, on the Sunday after Thanksgiving, 2025. [crowd icons fill an airport, 3.13M] {TSA via AP, reported}
+
+### PART 6 · WHY THERE AREN'T ENOUGH CONTROLLERS
+- c1: Which raises a question: who's watching all of this? [controller silhouette at a radar scope]
+- c2: As of spring 2026, the FAA had about eleven thousand fully certified controllers. Its own target is more than twelve and a half thousand. [two stacks of people icons: 11,000 vs 12,563, gap highlighted] {FAA, confirmed}
+- c3: Why not just hire more? Because it takes years to fully train one. Several years of classes, simulators, and supervised work on live traffic. [timeline bar with stages, years ticking] {CBS, reported}
+- c4: Many trainees never make it to the end, and at the other end, the law says controllers must retire at fifty-six. [pipeline funnel: people enter, some drop out; clock at 56 on the right] {FAA CAMI: retirement 56 confirmed; dropout described qualitatively}
+- c5: The FAA hired more than two thousand trainees in 2025, the most since 2008. But with people leaving, even that isn't expected to close the gap quickly. [hiring counter 2,028, gap bar shrinks only a little] {FAA, confirmed; Flying, reported}
+- c6: So a lot of controllers work overtime. And when a facility is short-staffed, the fix is simple and frustrating: fewer planes are let through, which is one reason your flight can be delayed on a clear, sunny day. [sunny sky, but the gate shows DELAYED; a funnel narrows]
+
+### PART 7 · NO RADAR OVER THE OCEAN
 - s25: Now fly out over the Atlantic, and the radar runs out. [radar coverage circles stop at the coast]
 - s26: For decades, controllers there worked partly blind, using position reports that came roughly every fourteen minutes. [ocean map, blip appears, clock 14 MIN, blip jumps] {reported}
 - s27: So the ocean got its own invisible highways: a fresh set of parallel tracks, drawn every day around the winds. [parallel curved tracks A–F appear across ocean] {NAV CANADA/NATS, confirmed}
 - s28: Since 2019, satellites have changed the game, picking up a plane's position about every eight seconds. [satellites over the ocean, blips update smoothly, 8 SEC] {reported}
 
-### PART 6 · THE LAST LINE OF DEFENSE
+### PART 8 · THE LAST LINE OF DEFENSE
 - s29: And if everything else fails, the planes can talk to each other. [two planes, signal arcs between them]
 - s30: A system called TCAS watches the planes nearby. If two get too close, it gives one pilot "climb" and the other "descend". [cockpit-style display, CLIMB / DESCEND arrows, planes split apart] {FAA AC 120-55C, confirmed}
 - s31: In the US it's been required on airliners since the early nineteen-nineties. [stamp "REQUIRED · 1993"] {reported}
@@ -83,7 +98,8 @@ Dark radar scope, two plane blips on a collision line with a red "?", big text "
 ## Animated scenes to build (aviation anim pack)
 radar scope (sweep + blips), altitude layer stack (side view), separation bubble (top view), baton relay, tower,
 US 21-center map, radio readback, 1950s propliners + canyon (sepia, respectful), holding racetrack + stack,
-ocean tracks + satellites, TCAS climb/descend.
+ocean tracks + satellites, TCAS climb/descend,
+busiest-day calendar + counter, storm cell on radar, airport crowd, controller headcount stacks, training pipeline funnel, sunny-day delay board.
 
 ## Policy checklist
 - Every number in `../facts.md` with source and label; "more than a dozen handoffs" is phrased as "might" (route-dependent).
