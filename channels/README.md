@@ -18,6 +18,7 @@ Her yeni video ya da Short bittiğinde:
 2. `python3 -m tools.panel.build_panel` (parola `.panel_password` ya da `PANEL_PASSWORD`; git'e girmez; kayıpsa kullanıcıdan iste).
    `tools/panel/salt.txt` sabit kaldığı sürece dosya adları aynı kalır.
 3. `panel_dist/` içeriğini `mode: replace` ile yayınla (çağrı başına 64 MiB sınırı: büyük video parçalarını sonraki patch çağrılarına böl).
-   Replace, silinen videoların dosyalarını sunucudan da kaldırır.
+   Replace, silinen videoların dosyalarını sunucudan da kaldırır. Kısa yol: dosya kimlikleri içerikten türetilir (IV rastgele, bu yüzden sha farklı görünür):
+   `list_files` ile karşılaştırıp yalnızca sunucuda olmayan kimlikleri + `d/m.txt` yükle (`mode: patch`), olmayanları `remove` ile sil.
 4. "Sırada" listesi: `channels/<slug>/ideas/NN_*.md` (videosu yoksa) + `channels/<slug>/upcoming.json`. Biten maddeyi upcoming.json'dan çıkar.
 İsteğe bağlı `videos/<id>/panel.json`: `{"status": "uploaded", "url": "https://youtu.be/..."}`.
