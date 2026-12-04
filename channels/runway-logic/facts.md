@@ -20,3 +20,22 @@ come from those pages as quoted in search results. Re-check each on the official
 | Same report: book domestic 1–3 months ahead, ~25% cheaper than last-minute | reported | same |
 | "$89 vs $412 in the same row" | **illustrative example, not a real fare**; always labelled EXAMPLE on screen | — |
 | Fare classes ("buckets") use single-letter booking codes (e.g. Y, B, M); airlines close cheaper buckets as they sell | confirmed (industry practice) | ATPCO / IATA booking class conventions; general description, no figures |
+
+## Video 02: air traffic control
+Official pages (faa.gov) are not reachable from the build container; figures come from search-result copies. Re-check before upload (TODO).
+| Fact | Label | Source |
+|---|---|---|
+| FAA handles ~44,360 flights a day on average (~16.19M a year); 14,000+ air traffic controllers | confirmed (FAA) | FAA "Air Traffic By the Numbers", https://www.faa.gov/airtraffic/air-traffic-numbers |
+| ~5,500 aircraft in the sky at peak operational times (US) | confirmed (FAA) | same page |
+| 527 FAA airport traffic control towers | confirmed (FAA) | same page |
+| 21 Air Route Traffic Control Centers ("Centers") handle the en-route phase; each is split into sectors | confirmed (FAA) | FAA ATC facilities, https://www.faa.gov/about/office_org/headquarters_offices/ato/service_units/air_traffic_services/artcc ; FAA JO 7110.65 |
+| A flight passes tower → TRACON (approach/departure) → Center(s) → TRACON → tower; each change is a "handoff" | confirmed (FAA procedure) | FAA JO 7110.65 §5-4 (handoffs) |
+| Radar separation: 3 miles near a terminal radar (<40 mi from antenna), 5 miles en route (below FL600) | confirmed (FAA) | FAA JO 7110.65 §5-5, https://www.faa.gov/air_traffic/publications/atpubs/atc_html/chap5_section_5.html |
+| Vertical separation: 1,000 ft at most cruise levels (2,000 ft at the highest levels) | confirmed (FAA/ICAO, simplified) | FAA JO 7110.65 §4-5; we say "usually 1,000 feet" |
+| 30 Jun 1956: TWA Super Constellation and United DC-7 collided over the Grand Canyon, 128 killed; flying "off airways" in uncontrolled airspace | confirmed | FAA Lessons Learned, https://www.faa.gov/lessons_learned/transport_airplane/accidents/N6902C |
+| The crash was a major factor in creating the Federal Aviation Agency (Federal Aviation Act, 1958); renamed Administration in 1967 | confirmed (FAA) | same FAA page; FAA Historical Chronology |
+| Standard holding pattern: racetrack, 1-minute inbound leg at or below 14,000 ft (1.5 min above); planes stacked at different altitudes | confirmed (FAA AIM 5-3-8 / AIP ENR 1.9) | https://www.faa.gov/air_traffic/flight_info/aeronav/acf/media/RDs/21-01-350_Holding_Pattern_Leg_Lengths.pdf |
+| Over the North Atlantic there is little radar; routes are organised in daily "tracks" (published by Shanwick/Gander) | confirmed (NATS/NAV CANADA, via search) | https://navcanada.ca/en/news/blog/why-your-next-flight-over-the-north-atlantic-might-be-safer-faster-and-use-less-fuel.aspx |
+| Since 27 Mar 2019 satellite ADS-B (Aireon on Iridium NEXT) gives position updates about every 8 seconds; before, reports came roughly every 14 minutes | reported | same; airguide/aviation today coverage |
+| TCAS II gives "resolution advisories": one plane told to climb, the other to descend; US law required TCAS on airliners (30+ seats) by end of 1993 | reported (FAA AC 120-55C for RA; dates from Flight Safety Foundation) | https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC%20120-55C.pdf ; https://flightsafety.org/asw-article/80-years-of-aviation-safety-3/ |
+| Controllers talk to many aircraft on one frequency; pilots read back clearances | confirmed (FAA AIM ch. 4) | FAA AIM 4-4-7 |
