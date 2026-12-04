@@ -456,7 +456,7 @@ def v_linechart(img, d, T, W, H, t, dur, v):
                     Y(g[i - 1][1]) + (Y(g[i][1]) - Y(g[i - 1][1])) * kg), fill=c(T["dim"], 0.9 * kg), width=6)
         if kg > 0:
             s.line((x1 - 330, y1 - 50, x1 - 290, y1 - 50), fill=c(T["dim"], kg), width=6)
-            text(s, (x1 - 280, y1 - 50), v.get("ghost_label", "1979 PRICE + INFLATION"), 28, c(T["dim"], kg), "ExtraBold", "lm")
+            text(s, (x1, y1 - 50), v.get("ghost_label", "1979 PRICE + INFLATION"), 28, c(T["dim"], kg), "ExtraBold", "rm")
     shown = v.get("show", len(pts)) - 1; first = v.get("from", 0)   # draw points [0..show-1]; the first `from` are on already
     if first:
         times = [-1.0] * first + [ET(v, i, 0.3 + (i - first) * (dur * 0.7) / max(1, shown - first + 1)) for i in range(first, len(pts))]
