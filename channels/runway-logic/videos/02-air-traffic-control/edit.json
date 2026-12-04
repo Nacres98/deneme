@@ -1,0 +1,173 @@
+{
+ "theme": "aviation",
+ "brand": "RUNWAY LOGIC",
+ "width": 1920,
+ "height": 1080,
+ "fps": 30,
+ "voice_draft": {
+  "engine": "kokoro",
+  "voice": "am_michael",
+  "speed": 0.95
+ },
+ "music": {
+  "on": true,
+  "db": -27
+ },
+ "pad": 0.45,
+ "subtitles": true,
+ "ambient": true,
+ "max_still": 4.0,
+ "mascot": {
+  "on": true,
+  "height": 290,
+  "character": "pip"
+ },
+ "callouts_numeric": true,
+ "sfx_pack": "aviation",
+ "title": "How 44,000 Flights a Day Don't Crash Into Each Other",
+ "pad_overrides": {
+  "h1": 0.2,
+  "h2": 0.2,
+  "h3": 0.25,
+  "h4": 0.25,
+  "h5": 0.5
+ },
+ "callout_skip": [
+  "planes",
+  "plane",
+  "flights",
+  "flight",
+  "controller",
+  "controllers",
+  "airports",
+  "sky"
+ ],
+ "scenes": [
+  {
+   "id": "h1",
+   "text": "Right now, about five thousand five hundred planes are flying over the United States.",
+   "visual": {
+    "type": "radar",
+    "counter": 5500,
+    "label": "PLANES IN THE SKY",
+    "sub": "US · PEAK TIMES",
+    "count": 2.2
+   },
+   "source": "FAA Air Traffic By the Numbers"
+  },
+  {
+   "id": "h2",
+   "text": "There are no painted lanes up there. No traffic lights. No brakes.",
+   "visual": {
+    "type": "skyroad",
+    "at": [
+     "lanes",
+     "lights",
+     "brakes"
+    ]
+   }
+  },
+  {
+   "id": "h3",
+   "text": "And yet, on an average day, the FAA handles more than forty-four thousand flights, and they almost never touch.",
+   "visual": {
+    "type": "bignum",
+    "value": 44360,
+    "fmt": "{:,.0f}",
+    "label": "FLIGHTS ON AN AVERAGE DAY",
+    "sub": "FAA · AIR TRAFFIC BY THE NUMBERS",
+    "color": "g",
+    "count": 1.8
+   },
+   "source": "FAA Air Traffic By the Numbers"
+  },
+  {
+   "id": "h4",
+   "text": "The secret is an invisible system: lanes you can't see, bubbles around every plane, and a relay race between control rooms.",
+   "visual": {
+    "type": "threeideas",
+    "at": [
+     "lanes",
+     "bubbles",
+     "relay"
+    ]
+   }
+  },
+  {
+   "id": "h5",
+   "text": "Here's how it actually works.",
+   "visual": {
+    "type": "title",
+    "lines": [
+     "HOW THE SKY",
+     "STAYS SAFE"
+    ],
+    "accent": 1
+   }
+  },
+  {
+   "id": "s02",
+   "text": "Welcome to Runway Logic. Think of the sky as a giant stack of floors.",
+   "visual": {
+    "type": "layers",
+    "chapter": "PART 1 · THE INVISIBLE HIGHWAYS"
+   }
+  },
+  {
+   "id": "s03",
+   "text": "Planes are given a floor, an altitude, and usually at least a thousand feet separates one floor from the next.",
+   "visual": {
+    "type": "layers",
+    "at": [
+     "thousand"
+    ],
+    "chip": "SIMPLIFIED"
+   },
+   "source": "FAA JO 7110.65"
+  },
+  {
+   "id": "s04",
+   "text": "Even planes going in opposite directions get different floors, like a highway with the two sides stacked on top of each other.",
+   "visual": {
+    "type": "layers",
+    "at": [
+     null,
+     "opposite"
+    ]
+   }
+  },
+  {
+   "id": "s05",
+   "text": "Then, on the same floor, every plane carries an invisible bubble.",
+   "visual": {
+    "type": "bubble",
+    "at": [
+     "bubble"
+    ]
+   }
+  },
+  {
+   "id": "s06",
+   "text": "Near airports, it's about three miles wide. Up at cruising altitude, about five.",
+   "visual": {
+    "type": "bubble",
+    "at": [
+     null,
+     "cruising"
+    ]
+   },
+   "source": "FAA JO 7110.65 §5-5"
+  },
+  {
+   "id": "s07",
+   "text": "A controller's whole job, in one sentence: never let two bubbles touch.",
+   "visual": {
+    "type": "bubble",
+    "mode": "nudge",
+    "at": [
+     "never"
+    ]
+   }
+  }
+ ]
+}

@@ -720,6 +720,8 @@ def v_dots(img, d, T, W, H, t, dur, v):
 VISUALS = {k[2:]: f for k, f in globals().items() if k.startswith("v_")}
 from tools.explainer import anim  # noqa: E402  illustrated, animated scenes (cinema, lobby, ticket, coins, ...)
 VISUALS.update(anim.VISUALS)
+from tools.explainer import anim_avi  # noqa: E402
+VISUALS.update(anim_avi.VISUALS)
 
 
 # ------------------------------------------------------------------ voice + timeline

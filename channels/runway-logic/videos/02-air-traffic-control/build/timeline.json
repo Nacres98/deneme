@@ -1,0 +1,359 @@
+{
+ "total": 64.822,
+ "scenes": [
+  {
+   "id": "h1",
+   "t0": 0.0,
+   "dur": 4.89,
+   "voice_at": 0.0,
+   "callouts": [
+    {
+     "t": 3.5,
+     "text": ""
+    }
+   ],
+   "voice_dur": 4.69,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "radar",
+      "counter": 5500,
+      "label": "PLANES IN THE SKY",
+      "sub": "US \u00b7 PEAK TIMES",
+      "count": 2.2
+     },
+     "end": 4.8904375
+    }
+   ]
+  },
+  {
+   "id": "h2",
+   "t0": 4.89,
+   "dur": 5.123,
+   "voice_at": 4.89,
+   "callouts": [
+    {
+     "t": 2.4,
+     "text": ""
+    }
+   ],
+   "voice_dur": 4.923,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "skyroad",
+      "at": [
+       "lanes",
+       "lights",
+       "brakes"
+      ],
+      "_t": [
+       0.84,
+       2.7199999999999998,
+       4.02
+      ]
+     },
+     "end": 5.122645833333333
+    }
+   ]
+  },
+  {
+   "id": "h3",
+   "t0": 10.013,
+   "dur": 7.588,
+   "voice_at": 10.013,
+   "callouts": [
+    {
+     "t": 3.34,
+     "text": "44,000"
+    },
+    {
+     "t": 5.72,
+     "text": ""
+    }
+   ],
+   "voice_dur": 7.338,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "bignum",
+      "value": 44360,
+      "fmt": "{:,.0f}",
+      "label": "FLIGHTS ON AN AVERAGE DAY",
+      "sub": "FAA \u00b7 AIR TRAFFIC BY THE NUMBERS",
+      "color": "g",
+      "count": 1.8
+     },
+     "end": 7.5875208333333335
+    }
+   ]
+  },
+  {
+   "id": "h4",
+   "t0": 17.601,
+   "dur": 8.47,
+   "voice_at": 17.601,
+   "callouts": [
+    {
+     "t": 3.84,
+     "text": ""
+    },
+    {
+     "t": 6.54,
+     "text": ""
+    }
+   ],
+   "voice_dur": 8.22,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "threeideas",
+      "at": [
+       "lanes",
+       "bubbles",
+       "relay"
+      ],
+      "_t": [
+       2.44,
+       3.82,
+       5.96
+      ]
+     },
+     "end": 8.469875
+    }
+   ]
+  },
+  {
+   "id": "h5",
+   "t0": 26.07,
+   "dur": 1.893,
+   "voice_at": 26.07,
+   "callouts": [],
+   "voice_dur": 1.393,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "title",
+      "lines": [
+       "HOW THE SKY",
+       "STAYS SAFE"
+      ],
+      "accent": 1
+     },
+     "end": 1.8932083333333334
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "t0": 27.964,
+   "dur": 5.676,
+   "voice_at": 28.314,
+   "callouts": [
+    {
+     "t": 3.33,
+     "text": ""
+    }
+   ],
+   "voice_dur": 4.876,
+   "chapter": "PART 1 \u00b7 THE INVISIBLE HIGHWAYS",
+   "chapter_new": true,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "layers",
+      "chapter": "PART 1 \u00b7 THE INVISIBLE HIGHWAYS"
+     },
+     "end": 5.676208333333333
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "t0": 33.64,
+   "dur": 7.509,
+   "voice_at": 33.74,
+   "callouts": [
+    {
+     "t": 3.84,
+     "text": ""
+    }
+   ],
+   "voice_dur": 7.059,
+   "chapter": "PART 1 \u00b7 THE INVISIBLE HIGHWAYS",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "layers",
+      "at": [
+       "thousand"
+      ],
+      "chip": "SIMPLIFIED",
+      "_t": [
+       3.82
+      ]
+     },
+     "end": 7.508875
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "t0": 41.149,
+   "dur": 7.323,
+   "voice_at": 41.249,
+   "callouts": [
+    {
+     "t": 2.18,
+     "text": ""
+    },
+    {
+     "t": 3.94,
+     "text": ""
+    }
+   ],
+   "voice_dur": 6.873,
+   "chapter": "PART 1 \u00b7 THE INVISIBLE HIGHWAYS",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "layers",
+      "at": [
+       null,
+       "opposite"
+      ],
+      "_t": [
+       null,
+       1.04
+      ]
+     },
+     "end": 7.323125
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "t0": 48.472,
+   "dur": 4.862,
+   "voice_at": 48.572,
+   "callouts": [
+    {
+     "t": 3.22,
+     "text": ""
+    }
+   ],
+   "voice_dur": 4.412,
+   "chapter": "PART 1 \u00b7 THE INVISIBLE HIGHWAYS",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "bubble",
+      "at": [
+       "bubble"
+      ],
+      "_t": [
+       3.58
+      ]
+     },
+     "end": 4.861791666666667
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "t0": 53.334,
+   "dur": 6.255,
+   "voice_at": 53.434,
+   "callouts": [
+    {
+     "t": 3.58,
+     "text": ""
+    }
+   ],
+   "voice_dur": 5.805,
+   "chapter": "PART 1 \u00b7 THE INVISIBLE HIGHWAYS",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "bubble",
+      "at": [
+       null,
+       "cruising"
+      ],
+      "_t": [
+       null,
+       3.56
+      ]
+     },
+     "end": 6.255
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "t0": 59.589,
+   "dur": 5.233,
+   "voice_at": 59.689,
+   "callouts": [
+    {
+     "t": 1.72,
+     "text": ""
+    }
+   ],
+   "voice_dur": 4.783,
+   "chapter": "PART 1 \u00b7 THE INVISIBLE HIGHWAYS",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "bubble",
+      "mode": "nudge",
+      "at": [
+       "never"
+      ],
+      "_t": [
+       2.64
+      ]
+     },
+     "end": 5.2333125
+    }
+   ]
+  }
+ ]
+}
