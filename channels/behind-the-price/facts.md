@@ -28,3 +28,23 @@ Every claim used in a script must be here first, with a source and a label: **co
 | ≈ $70 fee income per paid member per year (5.907B / 84.1M) | estimate | our math (rough: year-end member count) |
 
 TODO before final render: open the official FY2026 release PDF on investor.costco.com and confirm each "confirmed" line.
+
+## Video 02: movie theater popcorn (AMC Entertainment, Cinemark)
+Official pages (sec.gov, investor.amctheatres.com) are not reachable from the build container; figures come from search-result copies
+of the filings. Re-check each on the filing before upload (TODO).
+| Fact | Label | Source |
+|---|---|---|
+| AMC, nine months ended 30 Sep 2024: food & beverage revenue $1,178.7M, food & beverage costs $222.6M | confirmed (filing) | AMC Form 10-Q Q3 2024, https://investor.amctheatres.com/sec-filings |
+| → F&B costs ≈ 18.9% of F&B revenue ("about 19 cents per $1") | estimate | our math (222.6 / 1,178.7) |
+| AMC, nine months ended 30 Sep 2024: admissions revenue $1,839.1M, film exhibition costs $893.0M | confirmed (filing) | same 10-Q |
+| → film exhibition costs ≈ 48.6% of admissions ("about 49 cents per $1") | estimate | our math (893.0 / 1,839.1) |
+| Cinemark: US film rental ratio 58.0% in 2025 | reported (company filing, via search) | Cinemark 2025 annual results / 10-K (re-check) |
+| Film rent is negotiated per film; distributor share usually highest in opening weeks, then steps down | reported (industry practice; terms vary) | https://stephenfollows.com/how-a-cinemas-box-office-income-is-distributed/ ; https://www.fool.com/investing/2020/07/30/why-amc-got-better-end-deal-comcast-universal.aspx |
+| Concessions are not shared with the distributor | reported (industry practice) | same |
+| AMC Q4 2024: admissions revenue per patron $11.56, food & beverage revenue per patron $7.15 (Q4 record) | confirmed (company) | AMC Q4 2024 results release, 25 Feb 2025, https://investor.amctheatres.com/sec-filings/all-sec-filings/content/0001411579-25-000037/amc-20250225xex99d1.htm |
+| Per patron after direct costs, rough: ticket 11.56 × (1 − 0.486) ≈ $5.94; snacks 7.15 × (1 − 0.189) ≈ $5.80 → a ticket+snack customer ≈ 2× a ticket-only customer | estimate | our math (mixes Q4 per-patron with 9-month cost ratios; say "roughly") |
+| AMC FY2024: revenue $4,637.2M (−3.6%), net loss $352.6M; ~224M moviegoers | confirmed (company) | same release / Q4 2024 call |
+| Early theaters resisted popcorn (crumbs, upscale image); street vendors sold it outside | reported | Smithsonian, https://www.smithsonianmag.com/arts-culture/why-do-we-eat-popcorn-at-the-movies-475063/ |
+| Great Depression: popcorn 5–10 cents a bag; theaters that sold snacks tended to survive (food historian Andrew F. Smith, "Popped Culture") | reported | same Smithsonian article |
+| Decoy pricing: a middle option priced close to the top option makes the top option look like a better deal | confirmed (behavioral-economics concept; no figures) | e.g. Ariely, "Predictably Irrational" (2008); Huber, Payne & Puto (1982), Journal of Consumer Research |
+| Size prices shown on screen ($7.50 / $8.75 / $9.25 etc.) | **illustrative example, not real prices**; always labelled EXAMPLE | — |
