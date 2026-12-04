@@ -1,0 +1,1463 @@
+{
+ "total": 316.25170833333334,
+ "scenes": [
+  {
+   "id": "h1",
+   "t0": 0.0,
+   "dur": 5.583,
+   "voice_at": 0.0,
+   "callouts": [
+    {
+     "t": 1.26,
+     "text": ""
+    },
+    {
+     "t": 3.54,
+     "text": ""
+    }
+   ],
+   "voice_dur": 5.433,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "cinema",
+      "glow_at": 2.0,
+      "at": [
+       null,
+       "selling"
+      ],
+      "tag": "talk",
+      "_t": [
+       null,
+       4.7
+      ]
+     },
+     "end": 5.583479166666667
+    }
+   ]
+  },
+  {
+   "id": "h2",
+   "t0": 5.583,
+   "dur": 9.577,
+   "voice_at": 5.583,
+   "callouts": [
+    {
+     "t": 3.56,
+     "text": ""
+    },
+    {
+     "t": 7.02,
+     "text": ""
+    }
+   ],
+   "voice_dur": 9.427,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "coinsplit",
+      "at": [
+       null,
+       "food"
+      ],
+      "caption": "PER $1 OF POPCORN & SODA AT AMC",
+      "_t": [
+       null,
+       6.3999999999999995
+      ]
+     },
+     "end": 9.5773125
+    }
+   ]
+  },
+  {
+   "id": "h3",
+   "t0": 15.161,
+   "dur": 3.501,
+   "voice_at": 15.161,
+   "callouts": [],
+   "voice_dur": 3.251,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "tickettear",
+      "price": "$11.56",
+      "at": [
+       "half"
+      ],
+      "labels": [
+       "~51\u00a2 STAYS",
+       "~49\u00a2 TO THE STUDIO"
+      ],
+      "_t": [
+       1.2200000000000002
+      ]
+     },
+     "end": 3.5008125
+    }
+   ]
+  },
+  {
+   "id": "h4",
+   "t0": 18.662,
+   "dur": 6.191,
+   "voice_at": 18.662,
+   "callouts": [
+    {
+     "t": 1.78,
+     "text": ""
+    },
+    {
+     "t": 3.9,
+     "text": ""
+    }
+   ],
+   "voice_dur": 5.991,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "lobby",
+      "qmarks": 2,
+      "at": [
+       null,
+       null,
+       "who",
+       "why"
+      ],
+      "tag": "shrug",
+      "_t": [
+       null,
+       null,
+       0.16000000000000003,
+       2.6999999999999997
+      ]
+     },
+     "end": 6.19075
+    }
+   ]
+  },
+  {
+   "id": "h5",
+   "t0": 24.852,
+   "dur": 4.68,
+   "voice_at": 24.852,
+   "callouts": [
+    {
+     "t": 2.48,
+     "text": ""
+    }
+   ],
+   "voice_dur": 4.18,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "title",
+      "lines": [
+       "WHERE YOUR",
+       "MOVIE MONEY GOES"
+      ],
+      "accent": 1
+     },
+     "end": 4.679604166666667
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "t0": 29.532,
+   "dur": 4.237,
+   "voice_at": 29.882,
+   "callouts": [
+    {
+     "t": 1.33,
+     "text": ""
+    }
+   ],
+   "voice_dur": 3.437,
+   "chapter": "PART 1 \u00b7 THE TICKET",
+   "chapter_new": true,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "booth",
+      "marquee": "NOW SHOWING",
+      "chapter": "PART 1 \u00b7 THE TICKET"
+     },
+     "end": 4.2365625
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "t0": 33.769,
+   "dur": 7.277,
+   "voice_at": 33.869,
+   "callouts": [
+    {
+     "t": 3.9,
+     "text": "$11.56"
+    }
+   ],
+   "voice_dur": 6.827,
+   "chapter": "PART 1 \u00b7 THE TICKET",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "bignum",
+      "value": 11.56,
+      "fmt": "${:.2f}",
+      "label": "ADMISSION PER PERSON",
+      "sub": "AMC \u00b7 Q4 2024",
+      "color": "y",
+      "count": 1.2
+     },
+     "end": 7.276666666666667
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "t0": 41.045,
+   "dur": 7.137,
+   "voice_at": 41.145,
+   "callouts": [
+    {
+     "t": 3.36,
+     "text": ""
+    }
+   ],
+   "voice_dur": 6.687,
+   "chapter": "PART 1 \u00b7 THE TICKET",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "tickettear",
+      "price": "$11.56",
+      "at": [
+       "cut"
+      ],
+      "labels": [
+       "THE THEATER",
+       "FILM RENT"
+      ],
+      "_t": [
+       5.039999999999999
+      ]
+     },
+     "end": 7.137354166666666
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "t0": 48.183,
+   "dur": 14.893,
+   "voice_at": 48.283,
+   "callouts": [
+    {
+     "t": 4.66,
+     "text": "$0.49"
+    },
+    {
+     "t": 6.28,
+     "text": ""
+    },
+    {
+     "t": 12.16,
+     "text": "58%"
+    }
+   ],
+   "voice_dur": 14.443,
+   "chapter": "PART 1 \u00b7 THE TICKET",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "bars",
+      "items": [
+       [
+        "AMC \u00b7 2024 (9 MONTHS)",
+        48.6,
+        "g"
+       ],
+       [
+        "CINEMARK \u00b7 US 2025",
+        58.0,
+        "r"
+       ]
+      ],
+      "fmt": "{:.0f}%",
+      "title": "SHARE OF TICKET MONEY PAID TO STUDIOS",
+      "at": [
+       null,
+       "Cinemark"
+      ],
+      "_t": [
+       null,
+       8.42
+      ]
+     },
+     "end": 14.8928125
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "t0": 63.075,
+   "dur": 10.202,
+   "voice_at": 63.175,
+   "callouts": [],
+   "voice_dur": 9.752,
+   "chapter": "PART 1 \u00b7 THE TICKET",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "bars",
+      "items": [
+       [
+        "WEEK 1",
+        60,
+        "r"
+       ],
+       [
+        "WEEK 2",
+        55,
+        "r"
+       ],
+       [
+        "WEEK 3",
+        50,
+        "w"
+       ],
+       [
+        "WEEK 4",
+        45,
+        "w"
+       ]
+      ],
+      "fmt": "{:.0f}%",
+      "title": "STUDIO SHARE BY WEEK",
+      "chip": "ILLUSTRATIVE \u00b7 TERMS VARY BY FILM"
+     },
+     "end": 10.202395833333332
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "t0": 73.278,
+   "dur": 6.719,
+   "voice_at": 73.378,
+   "callouts": [
+    {
+     "t": 2.08,
+     "text": ""
+    },
+    {
+     "t": 5.58,
+     "text": ""
+    }
+   ],
+   "voice_dur": 6.269,
+   "chapter": "PART 1 \u00b7 THE TICKET",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "cinema",
+      "full": true,
+      "coins": true,
+      "buckets": false,
+      "at": [
+       null,
+       null,
+       "ticket"
+      ],
+      "coins_label": "TO HOLLYWOOD \u2192",
+      "_t": [
+       null,
+       null,
+       3.999999999999999
+      ]
+     },
+     "end": 6.7193958333333335
+    }
+   ]
+  },
+  {
+   "id": "t1",
+   "t0": 79.997,
+   "dur": 11.853,
+   "voice_at": 80.347,
+   "callouts": [
+    {
+     "t": 3.41,
+     "text": ""
+    },
+    {
+     "t": 5.07,
+     "text": "1979"
+    },
+    {
+     "t": 8.87,
+     "text": "$2.47"
+    }
+   ],
+   "voice_dur": 11.053,
+   "chapter": "PART 2 \u00b7 45 YEARS OF TICKET PRICES",
+   "chapter_new": true,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "linechart",
+      "points": [
+       [
+        1979,
+        2.47
+       ],
+       [
+        2001,
+        5.66
+       ],
+       [
+        2010,
+        7.89
+       ],
+       [
+        2023,
+        10.78
+       ]
+      ],
+      "show": 1,
+      "title": "AVERAGE US MOVIE TICKET",
+      "chapter": "PART 2 \u00b7 45 YEARS OF TICKET PRICES"
+     },
+     "end": 11.852708333333332
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "t0": 91.85,
+   "dur": 11.781,
+   "voice_at": 91.95,
+   "callouts": [
+    {
+     "t": 1.74,
+     "text": "566"
+    },
+    {
+     "t": 4.54,
+     "text": "2010"
+    },
+    {
+     "t": 7.98,
+     "text": "2023"
+    }
+   ],
+   "voice_dur": 11.331,
+   "chapter": "PART 2 \u00b7 45 YEARS OF TICKET PRICES",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "linechart",
+      "points": [
+       [
+        1979,
+        2.47
+       ],
+       [
+        2001,
+        5.66
+       ],
+       [
+        2010,
+        7.89
+       ],
+       [
+        2023,
+        10.78
+       ]
+      ],
+      "from": 1,
+      "title": "AVERAGE US MOVIE TICKET"
+     },
+     "end": 11.781354166666667
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "t0": 103.631,
+   "dur": 9.366,
+   "voice_at": 103.731,
+   "callouts": [
+    {
+     "t": 2.9,
+     "text": "1979'S"
+    },
+    {
+     "t": 6.2,
+     "text": "$10.37"
+    }
+   ],
+   "voice_dur": 8.916,
+   "chapter": "PART 2 \u00b7 45 YEARS OF TICKET PRICES",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "linechart",
+      "points": [
+       [
+        1979,
+        2.47
+       ],
+       [
+        2001,
+        5.66
+       ],
+       [
+        2010,
+        7.89
+       ],
+       [
+        2023,
+        10.78
+       ]
+      ],
+      "from": 4,
+      "ghost": [
+       [
+        1979,
+        2.47
+       ],
+       [
+        2023,
+        10.37
+       ]
+      ],
+      "ghost_label": "1979 PRICE + INFLATION ($10.37)",
+      "title": "AVERAGE US MOVIE TICKET",
+      "at": [
+       null,
+       null,
+       null,
+       null,
+       "inflation"
+      ],
+      "_t": [
+       null,
+       null,
+       null,
+       null,
+       4.52
+      ]
+     },
+     "end": 9.366479166666666
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "t0": 112.998,
+   "dur": 9.552,
+   "voice_at": 113.098,
+   "callouts": [
+    {
+     "t": 5.22,
+     "text": ""
+    },
+    {
+     "t": 6.42,
+     "text": ""
+    }
+   ],
+   "voice_dur": 9.102,
+   "chapter": "PART 2 \u00b7 45 YEARS OF TICKET PRICES",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "AFTER INFLATION:",
+       "ALMOST THE SAME PRICE"
+      ],
+      "accent": 1,
+      "at": [
+       null,
+       "little"
+      ],
+      "_t": [
+       null,
+       2.2
+      ]
+     },
+     "end": 9.552229166666667
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "t0": 122.55,
+   "dur": 5.583,
+   "voice_at": 122.9,
+   "callouts": [
+    {
+     "t": 1.59,
+     "text": ""
+    }
+   ],
+   "voice_dur": 4.783,
+   "chapter": "PART 3 \u00b7 THE POPCORN",
+   "chapter_new": true,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "lobby",
+      "focus": "counter",
+      "at": [
+       null,
+       "concession"
+      ],
+      "chapter": "PART 3 \u00b7 THE POPCORN",
+      "_t": [
+       null,
+       1.5699999999999998
+      ]
+     },
+     "end": 5.5833125
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "t0": 128.133,
+   "dur": 3.747,
+   "voice_at": 128.233,
+   "callouts": [],
+   "voice_dur": 3.297,
+   "chapter": "PART 3 \u00b7 THE POPCORN",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "FOOD & DRINKS:",
+       "NO STUDIO CUT"
+      ],
+      "accent": 1,
+      "at": [
+       null,
+       "studio"
+      ],
+      "_t": [
+       null,
+       2.06
+      ]
+     },
+     "end": 3.74725
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "t0": 131.88,
+   "dur": 14.428,
+   "voice_at": 131.98,
+   "callouts": [
+    {
+     "t": 5.06,
+     "text": ""
+    },
+    {
+     "t": 6.74,
+     "text": ""
+    },
+    {
+     "t": 13.18,
+     "text": ""
+    }
+   ],
+   "voice_dur": 13.978,
+   "chapter": "PART 3 \u00b7 THE POPCORN",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "bars",
+      "items": [
+       [
+        "FOOD & DRINK SALES",
+        1178.7,
+        "g"
+       ],
+       [
+        "FOOD & DRINK COSTS",
+        222.6,
+        "r"
+       ]
+      ],
+      "fmt": "${:,.0f}M",
+      "title": "AMC \u00b7 FIRST 9 MONTHS OF 2024",
+      "at": [
+       null,
+       "against"
+      ],
+      "_t": [
+       null,
+       9.5
+      ]
+     },
+     "end": 14.428416666666665
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "t0": 146.309,
+   "dur": 4.722,
+   "voice_at": 146.409,
+   "callouts": [
+    {
+     "t": 2.14,
+     "text": ""
+    }
+   ],
+   "voice_dur": 4.272,
+   "chapter": "PART 3 \u00b7 THE POPCORN",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "coinsplit",
+      "caption": "PER $1 OF POPCORN, SODA & CANDY",
+      "at": [
+       null,
+       "nineteen"
+      ],
+      "_t": [
+       null,
+       null
+      ]
+     },
+     "end": 4.722479166666667
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "t0": 151.031,
+   "dur": 11.085,
+   "voice_at": 151.131,
+   "callouts": [
+    {
+     "t": 2.3,
+     "text": "-PROFIT"
+    },
+    {
+     "t": 9.56,
+     "text": ""
+    }
+   ],
+   "voice_dur": 10.635,
+   "chapter": "PART 3 \u00b7 THE POPCORN",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "list",
+      "title": "THE 81\u00a2 STILL PAYS FOR",
+      "items": [
+       "STAFF",
+       "RENT",
+       "ELECTRICITY"
+      ],
+      "at": [
+       "staff",
+       "rent",
+       "electricity"
+      ],
+      "_t": [
+       4.619999999999999,
+       5.3,
+       5.699999999999999
+      ]
+     },
+     "end": 11.08475
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "t0": 162.116,
+   "dur": 8.949,
+   "voice_at": 162.216,
+   "callouts": [
+    {
+     "t": 4.24,
+     "text": ""
+    },
+    {
+     "t": 5.48,
+     "text": "$7.15"
+    }
+   ],
+   "voice_dur": 8.499,
+   "chapter": "PART 3 \u00b7 THE POPCORN",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "bignum",
+      "value": 7.15,
+      "fmt": "${:.2f}",
+      "label": "FOOD & DRINK PER PERSON",
+      "sub": "AMC \u00b7 Q4 2024",
+      "color": "g",
+      "count": 1.2
+     },
+     "end": 8.948520833333333
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "t0": 171.065,
+   "dur": 8.67,
+   "voice_at": 171.165,
+   "callouts": [
+    {
+     "t": 2.8,
+     "text": "$11.56"
+    }
+   ],
+   "voice_dur": 8.22,
+   "chapter": "PART 3 \u00b7 THE POPCORN",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "bars",
+      "items": [
+       [
+        "TICKET, AFTER FILM RENT",
+        5.94,
+        "w"
+       ],
+       [
+        "SNACKS, AFTER INGREDIENTS",
+        5.8,
+        "g"
+       ]
+      ],
+      "fmt": "${:.2f}",
+      "title": "WHAT THE THEATER KEEPS PER PERSON",
+      "chip": "ROUGH MATH",
+      "at": [
+       null,
+       "ingredients"
+      ],
+      "_t": [
+       null,
+       4.8
+      ]
+     },
+     "end": 8.669875
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "t0": 179.735,
+   "dur": 7.973,
+   "voice_at": 179.835,
+   "callouts": [
+    {
+     "t": 3.74,
+     "text": ""
+    },
+    {
+     "t": 5.86,
+     "text": ""
+    }
+   ],
+   "voice_dur": 7.523,
+   "chapter": "PART 3 \u00b7 THE POPCORN",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "POPCORN + SODA CUSTOMER:",
+       "ABOUT 2\u00d7 THE VALUE"
+      ],
+      "accent": 1
+     },
+     "end": 7.973270833333333
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "t0": 187.708,
+   "dur": 6.698,
+   "voice_at": 188.058,
+   "callouts": [
+    {
+     "t": 3.31,
+     "text": ""
+    }
+   ],
+   "voice_dur": 5.898,
+   "chapter": "PART 4 \u00b7 HOW POPCORN SAVED THE MOVIES",
+   "chapter_new": true,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "booth",
+      "marquee": "1920s",
+      "chapter": "PART 4 \u00b7 HOW POPCORN SAVED THE MOVIES"
+     },
+     "end": 6.697875
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "t0": 194.406,
+   "dur": 9.366,
+   "voice_at": 194.506,
+   "callouts": [
+    {
+     "t": 4.38,
+     "text": ""
+    },
+    {
+     "t": 7.14,
+     "text": ""
+    }
+   ],
+   "voice_dur": 8.916,
+   "chapter": "PART 4 \u00b7 HOW POPCORN SAVED THE MOVIES",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "POPCORN = CRUMBS",
+       "SOLD OUTSIDE"
+      ],
+      "accent": 1
+     },
+     "end": 9.366479166666666
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "t0": 203.772,
+   "dur": 9.32,
+   "voice_at": 203.872,
+   "callouts": [
+    {
+     "t": 4.92,
+     "text": ""
+    },
+    {
+     "t": 7.04,
+     "text": ""
+    }
+   ],
+   "voice_dur": 8.87,
+   "chapter": "PART 4 \u00b7 HOW POPCORN SAVED THE MOVIES",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "GREAT DEPRESSION:",
+       "5\u201310\u00a2 A BAG"
+      ],
+      "accent": 1
+     },
+     "end": 9.320041666666667
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "t0": 213.092,
+   "dur": 10.481,
+   "voice_at": 213.192,
+   "callouts": [
+    {
+     "t": 2.36,
+     "text": ""
+    },
+    {
+     "t": 5.84,
+     "text": ""
+    },
+    {
+     "t": 9.12,
+     "text": ""
+    }
+   ],
+   "voice_dur": 10.031,
+   "chapter": "PART 4 \u00b7 HOW POPCORN SAVED THE MOVIES",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "lobby",
+      "focus": "counter"
+     },
+     "end": 10.481020833333332
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "t0": 223.573,
+   "dur": 7.37,
+   "voice_at": 223.673,
+   "callouts": [
+    {
+     "t": 1.4,
+     "text": ""
+    },
+    {
+     "t": 4.14,
+     "text": ""
+    }
+   ],
+   "voice_dur": 6.92,
+   "chapter": "PART 4 \u00b7 HOW POPCORN SAVED THE MOVIES",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "THE MOVIE BRINGS YOU IN.",
+       "THE POPCORN PAYS THE BILLS."
+      ],
+      "accent": 1,
+      "at": [
+       null,
+       "popcorn"
+      ],
+      "_t": [
+       null,
+       5.42
+      ]
+     },
+     "end": 7.3695625
+    }
+   ]
+  },
+  {
+   "id": "s21",
+   "t0": 230.943,
+   "dur": 3.168,
+   "voice_at": 231.293,
+   "callouts": [],
+   "voice_dur": 2.368,
+   "chapter": "PART 5 \u00b7 WHY IT COSTS SO MUCH",
+   "chapter_new": true,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "title",
+      "lines": [
+       "WHY SO",
+       "EXPENSIVE?"
+      ],
+      "accent": 1,
+      "chapter": "PART 5 \u00b7 WHY IT COSTS SO MUCH"
+     },
+     "end": 3.1684375000000005
+    }
+   ]
+  },
+  {
+   "id": "s22",
+   "t0": 234.111,
+   "dur": 9.366,
+   "voice_at": 234.211,
+   "callouts": [
+    {
+     "t": 3.46,
+     "text": ""
+    },
+    {
+     "t": 6.28,
+     "text": ""
+    }
+   ],
+   "voice_dur": 8.916,
+   "chapter": "PART 5 \u00b7 WHY IT COSTS SO MUCH",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "lobby",
+      "doors_close": true,
+      "focus": "counter",
+      "at": [
+       null,
+       "captive"
+      ],
+      "_t": [
+       null,
+       7.8
+      ]
+     },
+     "end": 9.366479166666666
+    }
+   ]
+  },
+  {
+   "id": "s23",
+   "t0": 243.478,
+   "dur": 13.918,
+   "voice_at": 243.578,
+   "callouts": [
+    {
+     "t": 5.36,
+     "text": ""
+    },
+    {
+     "t": 7.46,
+     "text": ""
+    },
+    {
+     "t": 10.64,
+     "text": ""
+    }
+   ],
+   "voice_dur": 13.468,
+   "chapter": "PART 5 \u00b7 WHY IT COSTS SO MUCH",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "SMALL \u00b7 MEDIUM \u00b7 LARGE",
+       "THE MEDIUM IS A DECOY"
+      ],
+      "accent": 1
+     },
+     "end": 13.917583333333333
+    }
+   ]
+  },
+  {
+   "id": "s24",
+   "t0": 257.395,
+   "dur": 12.014,
+   "voice_at": 257.495,
+   "callouts": [
+    {
+     "t": 5.48,
+     "text": ""
+    },
+    {
+     "t": 8.48,
+     "text": ""
+    }
+   ],
+   "voice_dur": 11.564,
+   "chapter": "PART 5 \u00b7 WHY IT COSTS SO MUCH",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "TWO KINDS OF CUSTOMERS,",
+       "TWO PRICES"
+      ],
+      "accent": 1
+     },
+     "end": 12.013541666666667
+    }
+   ]
+  },
+  {
+   "id": "s25",
+   "t0": 269.409,
+   "dur": 5.026,
+   "voice_at": 269.759,
+   "callouts": [
+    {
+     "t": 3.31,
+     "text": ""
+    }
+   ],
+   "voice_dur": 4.226,
+   "chapter": "PART 6 \u00b7 THE TWIST",
+   "chapter_new": true,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "MAKING A FORTUNE?"
+      ],
+      "accent": 0,
+      "chapter": "PART 6 \u00b7 THE TWIST"
+     },
+     "end": 5.026041666666666
+    }
+   ]
+  },
+  {
+   "id": "s26",
+   "t0": 274.435,
+   "dur": 14.196,
+   "voice_at": 274.535,
+   "callouts": [
+    {
+     "t": 4.3,
+     "text": "$4.6B"
+    },
+    {
+     "t": 7.88,
+     "text": ""
+    },
+    {
+     "t": 11.58,
+     "text": "$353M"
+    }
+   ],
+   "voice_dur": 13.746,
+   "chapter": "PART 6 \u00b7 THE TWIST",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "bignum",
+      "value": -352.6,
+      "fmt": "${:.0f}M",
+      "label": "AMC NET LOSS \u00b7 2024",
+      "sub": "ON $4.6B REVENUE \u00b7 ~224M MOVIEGOERS",
+      "color": "r",
+      "count": 1.4
+     },
+     "end": 14.196229166666665
+    }
+   ]
+  },
+  {
+   "id": "s27",
+   "t0": 288.631,
+   "dur": 6.209,
+   "voice_at": 288.731,
+   "callouts": [],
+   "voice_dur": 5.759,
+   "chapter": "PART 6 \u00b7 THE TWIST",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "list",
+      "title": "WHERE IT GOES",
+      "items": [
+       "RENT FOR GIANT BUILDINGS",
+       "THOUSANDS OF STAFF",
+       "RUNNING THE SCREENS"
+      ],
+      "at": [
+       "rent",
+       "staff",
+       "running"
+      ],
+      "_t": [
+       0.0,
+       2.22,
+       3.6
+      ]
+     },
+     "end": 6.2085625
+    }
+   ]
+  },
+  {
+   "id": "s28",
+   "t0": 294.84,
+   "dur": 7.044,
+   "voice_at": 294.94,
+   "callouts": [
+    {
+     "t": 3.8,
+     "text": ""
+    }
+   ],
+   "voice_dur": 6.594,
+   "chapter": "PART 6 \u00b7 THE TWIST",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "cinema",
+      "glow_at": 0.5,
+      "lights": 0.3
+     },
+     "end": 7.044479166666667
+    }
+   ]
+  },
+  {
+   "id": "s29",
+   "t0": 301.884,
+   "dur": 8.345,
+   "voice_at": 301.984,
+   "callouts": [],
+   "voice_dur": 7.895,
+   "chapter": "PART 6 \u00b7 THE TWIST",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "list",
+      "title": "WHERE YOUR MOVIE MONEY GOES",
+      "items": [
+       "TICKET \u2192 ~HALF TO THE STUDIO",
+       "POPCORN \u2192 ~81\u00a2 STAYS",
+       "IT KEEPS THE LIGHTS ON"
+      ]
+     },
+     "end": 8.344791666666666
+    }
+   ]
+  },
+  {
+   "id": "s30",
+   "t0": 310.229,
+   "dur": 6.023,
+   "voice_at": 310.329,
+   "callouts": [
+    {
+     "t": 2.54,
+     "text": ""
+    }
+   ],
+   "voice_dur": 5.573,
+   "chapter": "PART 6 \u00b7 THE TWIST",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "title",
+      "lines": [
+       "BEHIND",
+       "THE PRICE"
+      ],
+      "accent": 1,
+      "sub": "SUBSCRIBE FOR THE NEXT ONE",
+      "subscribe": true
+     },
+     "end": 6.0227916666666665
+    }
+   ]
+  }
+ ]
+}
