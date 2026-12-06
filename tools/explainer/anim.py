@@ -450,8 +450,9 @@ def v_linechart(img, d, T, W, H, t, dur, v):
     X = lambda yr: x0 + (x1 - x0) * (yr - pts[0][0]) / (pts[-1][0] - pts[0][0])
     Y = lambda val: y1 - (y1 - y0) * (val - ymin) / (ymax - ymin)
     s.line((x0, y1, x1, y1), fill=c(WHITE, 0.4), width=3)
-    for p in pts:
-        text(s, (X(p[0]), y1 + 34), str(p[0]), 30, c(WHITE, 0.7), "Bold")
+    xl = v.get("xlabels")
+    for i, p in enumerate(pts):
+        text(s, (X(p[0]), y1 + 34), xl[i] if xl else str(p[0]), 30, c(WHITE, 0.7), "Bold")
     times = [ET(v, i, 0.3 + i * (dur * 0.7) / max(1, len(pts) - 1)) for i in range(len(pts))]
     for i in range(len(pts)):
         if t < times[i]:
@@ -501,9 +502,10 @@ def v_linechart(img, d, T, W, H, t, dur, v):
         px, py = X(pts[i][0]), Y(pts[i][1])
         s.ellipse((px - 12, py - 12, px + 12, py + 12), fill=c(T["y"], ka))
         text(s, (px, py - 46), pts[i][2] if len(pts[i]) > 2 else fmt.format(pts[i][1]), 40, c(WHITE, ka), "Black", stroke=5)
-    tk = ticket_img(110, 50, "")
-    tr = tk.rotate(math.sin(t * 3) * 6, expand=True, resample=Image.BICUBIC)
-    sc.paste(tr, (int(tipx - 40), int(tipy + 18)), tr)
+    tk = ticket_img(110, 50, "") if v.get("tip", True) else None
+    tr = tk and tk.rotate(math.sin(t * 3) * 6, expand=True, resample=Image.BICUBIC)
+    if tr:
+        sc.paste(tr, (int(tipx - 40), int(tipy + 18)), tr)
     if v.get("title"):
         text(s, (cw / 2, 52), v["title"], 40, c(WHITE, appear(t, 0.2, 0.4)), "Black", stroke=4)
     paste_card(img, sc, box, a0)

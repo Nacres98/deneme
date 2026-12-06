@@ -1,0 +1,777 @@
+{
+ "title": "Why Gas Got 50% More Expensive (In a Few Weeks)",
+ "theme": "economy",
+ "brand": "BEHIND THE PRICE",
+ "width": 1920,
+ "height": 1080,
+ "fps": 30,
+ "voice_draft": {
+  "engine": "kokoro",
+  "voice": "am_fenrir",
+  "speed": 0.92
+ },
+ "music": {
+  "on": true,
+  "db": -27
+ },
+ "pad": 0.45,
+ "pad_overrides": {
+  "h1": 0.15,
+  "h2": 0.15,
+  "h3": 0.25,
+  "h4": 0.2,
+  "h5": 0.5
+ },
+ "subtitles": true,
+ "ambient": true,
+ "callout_skip": [
+  "gas",
+  "gallon",
+  "oil",
+  "pump",
+  "barrel",
+  "barrels",
+  "strait",
+  "texas",
+  "iran"
+ ],
+ "callouts_numeric": true,
+ "max_still": 4.0,
+ "mascot": {
+  "on": true,
+  "height": 235
+ },
+ "scenes": [
+  {
+   "id": "h1",
+   "text": "In February, a gallon of regular gas in America cost about two dollars and ninety-eight cents.",
+   "visual": {
+    "type": "pump",
+    "values": [
+     2.98
+    ],
+    "labels": [
+     "FEB 26, 2026"
+    ],
+    "at": [
+     "cost"
+    ],
+    "tag": "talk"
+   },
+   "source": "AAA"
+  },
+  {
+   "id": "h2",
+   "text": "By May, it hit four fifty-six. That's more than fifty percent higher in about three months.",
+   "visual": {
+    "type": "pump",
+    "start": 2.98,
+    "values": [
+     2.98,
+     4.56
+    ],
+    "labels": [
+     "FEB 26, 2026",
+     "MAY 21, 2026 · 2026 HIGH"
+    ],
+    "chips": [
+     null,
+     "+53%"
+    ],
+    "at": [
+     null,
+     "hit"
+    ],
+    "tag": "surprised"
+   },
+   "source": "AAA; +53% our math"
+  },
+  {
+   "id": "h3",
+   "text": "And here's the strange part. America now pumps more crude oil than any country in history.",
+   "visual": {
+    "type": "barrels",
+    "mode": "derricks",
+    "value": 13.6,
+    "label": "MILLION BARRELS OF CRUDE A DAY",
+    "sub": "US · 2025 · ALL-TIME RECORD",
+    "at": [
+     "pumps"
+    ]
+   },
+   "source": "EIA"
+  },
+  {
+   "id": "h4",
+   "text": "So how did a war on the other side of the world empty your wallet? And when oil fell, why did gas take so long to follow?",
+   "visual": {
+    "type": "rocket",
+    "at": [
+     "wallet",
+     "follow"
+    ],
+    "tag": "shrug"
+   }
+  },
+  {
+   "id": "h5",
+   "text": "Let's follow the gallon.",
+   "visual": {
+    "type": "title",
+    "lines": [
+     "FOLLOW",
+     "THE GALLON"
+    ],
+    "accent": 1
+   }
+  },
+  {
+   "id": "s02",
+   "text": "Welcome to Behind The Price. Every gallon you buy is really four bills stacked together.",
+   "visual": {
+    "type": "gallon",
+    "slices": [
+     [
+      "CRUDE OIL",
+      51,
+      "o"
+     ],
+     [
+      "REFINING",
+      14,
+      "b"
+     ],
+     [
+      "STATION & SHIPPING",
+      18,
+      "g"
+     ],
+     [
+      "TAXES",
+      17,
+      "y"
+     ]
+    ],
+    "at": [
+     "four",
+     null,
+     null,
+     null
+    ],
+    "chapter": "PART 1 · WHAT'S INSIDE A GALLON"
+   },
+   "source": "EIA, 2025 shares"
+  },
+  {
+   "id": "s03",
+   "text": "The biggest one is the oil itself. In twenty twenty-five, crude oil was about fifty-one cents of every dollar at the pump.",
+   "visual": {
+    "type": "donut",
+    "value": 51,
+    "label": "CRUDE OIL · SHARE OF EVERY PUMP DOLLAR (2025)"
+   },
+   "source": "EIA"
+  },
+  {
+   "id": "s04",
+   "text": "Refining it into gasoline was about fourteen cents. Shipping it and selling it at the station, about eighteen.",
+   "visual": {
+    "type": "gallon",
+    "slices": [
+     [
+      "CRUDE OIL",
+      51,
+      "o"
+     ],
+     [
+      "REFINING",
+      14,
+      "b"
+     ],
+     [
+      "STATION & SHIPPING",
+      18,
+      "g"
+     ]
+    ],
+    "at": [
+     null,
+     "Refining",
+     "Shipping"
+    ]
+   },
+   "source": "EIA"
+  },
+  {
+   "id": "s05",
+   "text": "And taxes, about seventeen cents. The federal gas tax is eighteen point four cents a gallon, and it hasn't changed since nineteen ninety-three.",
+   "visual": {
+    "type": "gallon",
+    "slices": [
+     [
+      "CRUDE OIL",
+      51,
+      "o"
+     ],
+     [
+      "REFINING",
+      14,
+      "b"
+     ],
+     [
+      "STATION & SHIPPING",
+      18,
+      "g"
+     ],
+     [
+      "TAXES",
+      17,
+      "y"
+     ]
+    ],
+    "at": [
+     null,
+     null,
+     null,
+     "taxes",
+     "changed"
+    ],
+    "stamp": [
+     "18.4¢",
+     "FEDERAL TAX · SINCE 1993"
+    ]
+   },
+   "source": "EIA"
+  },
+  {
+   "id": "s06",
+   "text": "So when gas suddenly jumps, look at the biggest slice first: the oil.",
+   "visual": {
+    "type": "gallon",
+    "slices": [
+     [
+      "CRUDE OIL",
+      51,
+      "o"
+     ],
+     [
+      "REFINING",
+      14,
+      "b"
+     ],
+     [
+      "STATION & SHIPPING",
+      18,
+      "g"
+     ],
+     [
+      "TAXES",
+      17,
+      "y"
+     ]
+    ],
+    "highlight": 0,
+    "at": [
+     null,
+     null,
+     null,
+     null,
+     "biggest"
+    ],
+    "tag": "point"
+   }
+  },
+  {
+   "id": "s07",
+   "text": "Which brings us to a strip of water most Americans had never heard of.",
+   "visual": {
+    "type": "strait",
+    "mode": "zoom",
+    "at": [
+     "water",
+     "heard"
+    ],
+    "chapter": "PART 2 · THE WORLD'S MOST DANGEROUS SHORTCUT"
+   }
+  },
+  {
+   "id": "s08",
+   "text": "The Strait of Hormuz. At its narrowest point, it's only about twenty-one miles wide.",
+   "visual": {
+    "type": "strait",
+    "mode": "ruler",
+    "at": [
+     "narrowest"
+    ]
+   },
+   "source": "EIA"
+  },
+  {
+   "id": "s09",
+   "text": "In twenty twenty-four, about twenty million barrels of oil passed through it every day. That's about one in every five barrels the world uses.",
+   "visual": {
+    "type": "strait",
+    "mode": "flow",
+    "at": [
+     "passed",
+     "uses"
+    ]
+   },
+   "source": "EIA"
+  },
+  {
+   "id": "s10",
+   "text": "In twenty twenty-six, the conflict between the United States and Iran turned that shortcut into a danger zone, and tanker traffic collapsed.",
+   "visual": {
+    "type": "strait",
+    "mode": "danger",
+    "at": [
+     "danger"
+    ]
+   }
+  },
+  {
+   "id": "s11",
+   "text": "The International Energy Agency called it the largest supply disruption in the history of oil markets.",
+   "visual": {
+    "type": "statement",
+    "lines": [
+     "“THE LARGEST SUPPLY DISRUPTION",
+     "IN THE HISTORY OF",
+     "OIL MARKETS”"
+    ],
+    "accent": 0,
+    "at": [
+     "largest",
+     "history",
+     "markets"
+    ]
+   },
+   "source": "IEA via AP (reported)"
+  },
+  {
+   "id": "s12",
+   "text": "Crude oil went from about sixty dollars a barrel in January to more than a hundred by spring.",
+   "visual": {
+    "type": "linechart",
+    "points": [
+     [
+      1,
+      60,
+      "≈ $60"
+     ],
+     [
+      4,
+      112,
+      "≈ $112"
+     ],
+     [
+      5,
+      102,
+      "≈ $102"
+     ]
+    ],
+    "xlabels": [
+     "JAN",
+     "APR",
+     "MAY"
+    ],
+    "tip": false,
+    "ymax": 135,
+    "title": "CRUDE OIL · $ PER BARREL · 2026",
+    "at": [
+     "went",
+     "more",
+     "spring"
+    ]
+   },
+   "source": "AP / Fortune (reported)"
+  },
+  {
+   "id": "s13",
+   "text": "But wait. If America is the world's top producer, why does a strait near Iran matter?",
+   "visual": {
+    "type": "split",
+    "left": [
+     "UNITED STATES",
+     "13.6M",
+     "BARRELS A DAY"
+    ],
+    "right": [
+     "HORMUZ",
+     "FAR AWAY",
+     "SO WHY CARE?"
+    ],
+    "at": [
+     "producer",
+     "strait"
+    ],
+    "chapter": "PART 3 · WHY AMERICA'S OIL DOESN'T PROTECT YOU",
+    "tag": "shrug"
+   },
+   "source": "EIA"
+  },
+  {
+   "id": "s14",
+   "text": "Because oil is sold on one giant world market. A barrel pumped in Texas can be sold to a buyer anywhere on Earth.",
+   "visual": {
+    "type": "barrels",
+    "mode": "market",
+    "at": [
+     "giant"
+    ]
+   },
+   "source": "EIA"
+  },
+  {
+   "id": "s15",
+   "text": "So when one in five of the world's barrels is suddenly at risk, buyers everywhere bid up every barrel, including the ones from Texas.",
+   "visual": {
+    "type": "barrels",
+    "mode": "tags",
+    "prices": [
+     60,
+     100
+    ],
+    "at": [
+     "bid"
+    ]
+   }
+  },
+  {
+   "id": "s16",
+   "text": "A producer won't sell at home for less than a buyer overseas will pay. So Americans pay the world price.",
+   "visual": {
+    "type": "barrels",
+    "mode": "equal",
+    "at": [
+     "less",
+     "world"
+    ]
+   }
+  },
+  {
+   "id": "s17",
+   "text": "By the fall, more ships were moving again, and oil prices came down.",
+   "visual": {
+    "type": "strait",
+    "mode": "calm",
+    "warn": "MORE SHIPS MOVING · STILL TENSE",
+    "at": [
+     "moving"
+    ],
+    "chapter": "PART 4 · ROCKETS AND FEATHERS"
+   }
+  },
+  {
+   "id": "s18",
+   "text": "Gas came down too, but slowly. On October first, the national average was still four forty-one.",
+   "visual": {
+    "type": "pump",
+    "start": 4.56,
+    "values": [
+     4.41
+    ],
+    "labels": [
+     "OCT 1, 2026"
+    ],
+    "ghost": "MAY HIGH: $4.56",
+    "at": [
+     "slowly",
+     "still"
+    ]
+   },
+   "source": "AAA (reported)"
+  },
+  {
+   "id": "s19",
+   "text": "Economists have a name for this: rockets and feathers. Prices shoot up like a rocket, and drift down like a feather.",
+   "visual": {
+    "type": "rocket",
+    "at": [
+     "shoot",
+     "drift"
+    ],
+    "tag": "point"
+   },
+   "source": "St. Louis Fed"
+  },
+  {
+   "id": "s20",
+   "text": "A Federal Trade Commission study found that, on average, pump prices rise more than four times as fast as they fall.",
+   "visual": {
+    "type": "rocket",
+    "mode": "bars",
+    "at": [
+     "rise",
+     "fall"
+    ]
+   },
+   "source": "FTC working paper 302"
+  },
+  {
+   "id": "s21",
+   "text": "One reason: when prices spike, drivers hunt for the cheapest station. When prices drop, they stop shopping around, and stations can keep a bigger margin for longer.",
+   "visual": {
+    "type": "stations",
+    "at": [
+     "stop"
+    ]
+   },
+   "source": "St. Louis Fed"
+  },
+  {
+   "id": "s22",
+   "text": "A St. Louis Fed model suggests it can take about six months for gas to settle back after an oil price drop.",
+   "visual": {
+    "type": "calendar",
+    "cal": [
+     "OIL DROPS",
+     "6",
+     "MONTHS"
+    ],
+    "value": 6,
+    "fmt": "≈ {:.0f} MONTHS",
+    "label": "FOR GAS TO SETTLE BACK",
+    "sub": "ST. LOUIS FED MODEL · 2026",
+    "at": [
+     "model",
+     "settle"
+    ]
+   },
+   "source": "St. Louis Fed (2026)"
+  },
+  {
+   "id": "s23",
+   "text": "And gas is only the beginning.",
+   "visual": {
+    "type": "domino",
+    "labels": [
+     "OIL",
+     "GAS",
+     "DIESEL",
+     "FOOD",
+     "FLIGHTS"
+    ],
+    "at": [
+     "beginning"
+    ],
+    "chapter": "PART 5 · THE PRICE THAT SPREADS"
+   }
+  },
+  {
+   "id": "s24",
+   "text": "Almost everything in your grocery store rode on a diesel truck. When fuel jumps, so does the cost of getting food to the shelf.",
+   "visual": {
+    "type": "truck",
+    "items": [
+     [
+      "FOOD",
+      0
+     ],
+     [
+      "DRINKS",
+      0
+     ],
+     [
+      "GOODS",
+      0
+     ]
+    ],
+    "at": [
+     "jumps"
+    ]
+   }
+  },
+  {
+   "id": "s25",
+   "text": "In September, gasoline was up about thirty-four percent from a year earlier. Airline fares, about twenty-two. Heating oil, about seventy-four.",
+   "visual": {
+    "type": "bars",
+    "items": [
+     [
+      "GASOLINE",
+      34.2,
+      "r"
+     ],
+     [
+      "AIRLINE FARES",
+      22.4,
+      "y"
+     ],
+     [
+      "HEATING OIL",
+      74.2,
+      "r"
+     ]
+    ],
+    "fmt": "+{:.0f}%",
+    "title": "PRICE CHANGE VS. A YEAR EARLIER · SEPT 2026",
+    "at": [
+     "gasoline",
+     "Airline",
+     "Heating"
+    ]
+   },
+   "source": "BLS CPI"
+  },
+  {
+   "id": "s26",
+   "text": "That's a big part of why inflation picked up again this fall.",
+   "visual": {
+    "type": "thermo",
+    "at": [
+     "inflation"
+    ]
+   }
+  },
+  {
+   "id": "s27",
+   "text": "In early December, the national average is about three fifty. Better than May, but still higher than last December, when it was under three dollars.",
+   "visual": {
+    "type": "pump",
+    "start": 4.41,
+    "values": [
+     3.5
+    ],
+    "labels": [
+     "EARLY DEC 2026"
+    ],
+    "ghost": "DEC 2025: UNDER $3.00",
+    "at": [
+     "average",
+     "last"
+    ],
+    "chapter": "PART 6 · WHERE IT STANDS NOW"
+   },
+   "source": "AAA"
+  },
+  {
+   "id": "s28",
+   "text": "And the strait still isn't calm. Attacks on ships keep making headlines, so prices can jump again.",
+   "visual": {
+    "type": "strait",
+    "mode": "calm",
+    "warn": "ATTACKS ON SHIPS STILL REPORTED",
+    "at": [
+     "calm"
+    ]
+   },
+   "source": "IMO via BNN Bloomberg (reported)"
+  },
+  {
+   "id": "s29",
+   "text": "So the next time the pump surprises you, remember: you're not just paying for gasoline. You're paying for a shortcut twenty-one miles wide.",
+   "visual": {
+    "type": "gallon",
+    "slices": [
+     [
+      "CRUDE OIL",
+      51,
+      "o"
+     ],
+     [
+      "REFINING",
+      14,
+      "b"
+     ],
+     [
+      "STATION & SHIPPING",
+      18,
+      "g"
+     ],
+     [
+      "TAXES",
+      17,
+      "y"
+     ]
+    ],
+    "highlight": 0,
+    "stamp": [
+     "≈ 21 MILES",
+     "THE SHORTCUT INSIDE YOUR GALLON"
+    ],
+    "at": [
+     null,
+     null,
+     null,
+     null,
+     "gasoline",
+     "shortcut"
+    ]
+   }
+  },
+  {
+   "id": "s30",
+   "text": "Every price has a story behind it. Subscribe to Behind The Price, and we'll open up the next one.",
+   "visual": {
+    "type": "title",
+    "lines": [
+     "BEHIND",
+     "THE PRICE"
+    ],
+    "accent": 1,
+    "sub": "SUBSCRIBE FOR THE NEXT ONE",
+    "subscribe": true
+   }
+  }
+ ],
+ "thumbnail": {
+  "variants": [
+   {
+    "layout": "pump",
+    "words": [
+     [
+      "WHY",
+      "w"
+     ],
+     [
+      "GAS",
+      "y"
+     ],
+     [
+      "JUMPED",
+      "r"
+     ]
+    ],
+    "small": "+53% IN 3 MONTHS",
+    "pill": "y"
+   },
+   {
+    "layout": "pump",
+    "words": [
+     [
+      "21 MILES",
+      "y"
+     ],
+     [
+      "OF WATER",
+      "w"
+     ]
+    ],
+    "small": "SETS YOUR GAS PRICE",
+    "pill": "r"
+   },
+   {
+    "layout": "pump",
+    "words": [
+     [
+      "+53%",
+      "r"
+     ],
+     [
+      "IN 3",
+      "w"
+     ],
+     [
+      "MONTHS",
+      "w"
+     ]
+    ],
+    "small": "HERE'S WHY",
+    "pill": "y",
+    "tag_expr": "shrug"
+   }
+  ]
+ }
+}

@@ -1,0 +1,674 @@
+{
+ "theme": "aviation",
+ "brand": "RUNWAY LOGIC",
+ "width": 1920,
+ "height": 1080,
+ "fps": 30,
+ "voice_draft": {
+  "engine": "kokoro",
+  "voice": "am_michael",
+  "speed": 0.95
+ },
+ "music": {
+  "on": true,
+  "db": -27
+ },
+ "pad": 0.45,
+ "subtitles": true,
+ "ambient": true,
+ "max_still": 4.0,
+ "mascot": {
+  "on": true,
+  "height": 290,
+  "character": "pip"
+ },
+ "callouts_numeric": true,
+ "sfx_pack": "aviation",
+ "title": "Why Your Flight Got 22% More Expensive",
+ "pad_overrides": {
+  "h1": 0.2,
+  "h2": 0.2,
+  "h3": 0.25,
+  "h4": 0.25,
+  "h5": 0.5
+ },
+ "callout_skip": [
+  "fuel",
+  "jet",
+  "plane",
+  "planes",
+  "flight",
+  "flights",
+  "fares",
+  "fare",
+  "airlines",
+  "seats"
+ ],
+ "scenes": [
+  {
+   "id": "h1",
+   "text": "If your last plane ticket felt shockingly expensive, you're not imagining it.",
+   "visual": {
+    "type": "seesaw",
+    "fare0": 180,
+    "fare1": 220,
+    "chip_note": "ILLUSTRATIVE FARE",
+    "at": [
+     "shockingly"
+    ],
+    "tag": "surprised"
+   }
+  },
+  {
+   "id": "h2",
+   "text": "In September, US airfares were about twenty-two percent higher than a year earlier.",
+   "visual": {
+    "type": "bignum",
+    "value": 22.4,
+    "fmt": "+{:.1f}%",
+    "label": "US AIRLINE FARES VS. A YEAR EARLIER",
+    "sub": "BLS CONSUMER PRICE INDEX · SEPT 2026",
+    "color": "y",
+    "count": 1.4
+   },
+   "source": "BLS CPI"
+  },
+  {
+   "id": "h3",
+   "text": "The cause is the fuel in the wings. But the strange part came later: when fuel got cheaper, fares didn't.",
+   "visual": {
+    "type": "rocket",
+    "at": [
+     "fuel",
+     "cheaper"
+    ],
+    "tag": "shrug"
+   }
+  },
+  {
+   "id": "h4",
+   "text": "Here's how a barrel of jet fuel ends up on your boarding pass.",
+   "visual": {
+    "type": "fueltank",
+    "mode": "coins",
+    "label": "FROM THE BARREL TO YOUR BOARDING PASS",
+    "at": [
+     "barrel"
+    ]
+   }
+  },
+  {
+   "id": "h5",
+   "text": "Let's follow the fuel.",
+   "visual": {
+    "type": "title",
+    "lines": [
+     "FOLLOW",
+     "THE FUEL"
+    ],
+    "accent": 1
+   }
+  },
+  {
+   "id": "s02",
+   "text": "Welcome to Runway Logic. A passenger jet is basically a giant fuel tank with wings. Most of the fuel rides inside the wings themselves.",
+   "visual": {
+    "type": "fueltank",
+    "mode": "fill",
+    "at": [
+     "wings"
+    ],
+    "chapter": "PART 1 · A FUEL TANK WITH WINGS"
+   }
+  },
+  {
+   "id": "s03",
+   "text": "A typical single-aisle jet, the kind on most domestic flights, burns roughly eight hundred gallons an hour at cruise.",
+   "visual": {
+    "type": "fueltank",
+    "mode": "counter",
+    "rate": 800,
+    "hours": 1,
+    "sub": "APPROXIMATE · SINGLE-AISLE JET AT CRUISE",
+    "at": [
+     "burns"
+    ]
+   },
+   "source": "aviation references (approximate)"
+  },
+  {
+   "id": "s04",
+   "text": "Fly coast to coast, about five hours, and that's around four thousand gallons for one trip.",
+   "visual": {
+    "type": "fueltank",
+    "mode": "route",
+    "rate": 800,
+    "hours": 5,
+    "sub": "OUR MATH · APPROXIMATE",
+    "at": [
+     "coast"
+    ]
+   },
+   "source": "our math"
+  },
+  {
+   "id": "s05",
+   "text": "Fuel was already one of an airline's biggest bills: about a quarter of its costs. This year, the airline group IATA expects nearly a third.",
+   "visual": {
+    "type": "costpie",
+    "from": 25,
+    "to": 33,
+    "at": [
+     "quarter",
+     "third"
+    ]
+   },
+   "source": "IATA (reported)"
+  },
+  {
+   "id": "s06",
+   "text": "Then, in early twenty twenty-six, the conflict involving Iran disrupted the world's oil supply.",
+   "visual": {
+    "type": "strait",
+    "mode": "danger",
+    "warn": "OIL SHIPPING DISRUPTED",
+    "at": [
+     "disrupted"
+    ],
+    "chapter": "PART 2 · THE PRICE SHOCK"
+   }
+  },
+  {
+   "id": "s07",
+   "text": "Jet fuel was about ninety-nine dollars a barrel in February. By April, it was more than two hundred.",
+   "visual": {
+    "type": "linechart",
+    "points": [
+     [
+      2,
+      99,
+      "≈ $99"
+     ],
+     [
+      4,
+      209,
+      "$209"
+     ]
+    ],
+    "xlabels": [
+     "FEB",
+     "APR"
+    ],
+    "tip": false,
+    "ymax": 250,
+    "title": "JET FUEL · $ PER BARREL · 2026",
+    "at": [
+     "Jet",
+     "April"
+    ]
+   },
+   "source": "IATA via NPR (reported)"
+  },
+  {
+   "id": "s08",
+   "text": "What US airlines actually paid tells the same story: about two thirty a gallon in September twenty twenty-five, and three eighty-six in September twenty twenty-six. Up sixty-eight percent.",
+   "visual": {
+    "type": "pump",
+    "values": [
+     2.3,
+     3.86
+    ],
+    "labels": [
+     "SEPT 2025",
+     "SEPT 2026"
+    ],
+    "chips": [
+     null,
+     "+68%"
+    ],
+    "unit": "JET FUEL · PER GALLON",
+    "title": "WHAT US AIRLINES PAID",
+    "at": [
+     "paid",
+     "three"
+    ]
+   },
+   "source": "BTS"
+  },
+  {
+   "id": "s09",
+   "text": "Do the math on that cross-country flight: about six thousand dollars more in fuel, every trip. Split across a hundred and sixty seats, that's roughly forty dollars a passenger.",
+   "visual": {
+    "type": "calc",
+    "rows": [
+     "4,000 GAL × $1.56",
+     "= $6,240 MORE",
+     "÷ 160 SEATS",
+     "= ≈ $39 EACH"
+    ],
+    "at": [
+     "math",
+     "more",
+     "Split",
+     "roughly"
+    ]
+   },
+   "source": "our math, illustrative"
+  },
+  {
+   "id": "s10",
+   "text": "Forty dollars hurts. But on plenty of routes, fares climbed even more. Why?",
+   "visual": {
+    "type": "fueltank",
+    "mode": "split",
+    "label": "≈ $39 PER SEAT · BUT FARES ROSE MORE",
+    "at": [
+     "hurts"
+    ],
+    "chapter": "PART 3 · WHY FARES JUMPED MORE THAN FUEL",
+    "tag": "shrug"
+   }
+  },
+  {
+   "id": "s11",
+   "text": "Because airlines didn't just raise prices. They flew less.",
+   "visual": {
+    "type": "board",
+    "cut": [
+     1,
+     3
+    ],
+    "label": "FEWER FLIGHTS · EXAMPLE BOARD",
+    "at": [
+     "flew",
+     "less"
+    ]
+   }
+  },
+  {
+   "id": "s12",
+   "text": "United trimmed about five percent of its flying. Delta, about three and a half points. Southwest cut its planned growth in half.",
+   "visual": {
+    "type": "list",
+    "title": "AIRLINES FLEW LESS",
+    "items": [
+     "UNITED: ≈ 5% OF ITS FLYING",
+     "DELTA: ≈ 3.5 POINTS",
+     "SOUTHWEST: PLANNED GROWTH HALVED"
+    ],
+    "at": [
+     "United",
+     "Delta",
+     "Southwest"
+    ]
+   },
+   "source": "CNN / Reuters (reported)"
+  },
+  {
+   "id": "s13",
+   "text": "And the first flights to go are often the cheapest ones: off-peak times and thin routes that barely made money even when fuel was cheap.",
+   "visual": {
+    "type": "board",
+    "label": "EXAMPLE: THE CHEAP, OFF-PEAK FLIGHTS GO FIRST",
+    "at": [
+     "first",
+     "off-peak",
+     "thin",
+     "barely"
+    ]
+   },
+   "source": "CNN (reported)"
+  },
+  {
+   "id": "s14",
+   "text": "Fewer seats, same crowd of people who want to fly. Remember our fare-box video? When seats get scarce, the cheap boxes sell out first, and everyone gets pushed into a pricier one.",
+   "visual": {
+    "type": "buckets",
+    "boxes": [
+     [
+      "Q",
+      "$89"
+     ],
+     [
+      "M",
+      "$149"
+     ],
+     [
+      "H",
+      "$219"
+     ],
+     [
+      "B",
+      "$309"
+     ],
+     [
+      "Y",
+      "$412"
+     ]
+    ],
+    "close": 2,
+    "chip": "EXAMPLE PRICES",
+    "caption": "SCARCE SEATS · CHEAP BOXES GO FIRST",
+    "sub_at": "pushed",
+    "at": [
+     "scarce",
+     "sell"
+    ]
+   }
+  },
+  {
+   "id": "s15",
+   "text": "By June, jet fuel had dropped from about four eighty-eight a gallon in April to about two seventy.",
+   "visual": {
+    "type": "pump",
+    "start": 4.88,
+    "values": [
+     4.88,
+     2.7
+    ],
+    "labels": [
+     "APRIL PEAK",
+     "JUNE"
+    ],
+    "unit": "JET FUEL · PER GALLON",
+    "title": "US JET FUEL INDEX",
+    "at": [
+     "dropped",
+     "seventy"
+    ],
+    "chapter": "PART 4 · ROCKETS AND FEATHERS, AIRLINE EDITION"
+   },
+   "source": "Argus via NPR (reported)"
+  },
+  {
+   "id": "s16",
+   "text": "But fares barely moved.",
+   "visual": {
+    "type": "rocket",
+    "at": [
+     null,
+     "barely"
+    ],
+    "tag": "surprised"
+   }
+  },
+  {
+   "id": "s17",
+   "text": "Delta's CEO put it simply: airfares are a function of supply and demand. Fuel sets the floor, but the number of seats sets the price.",
+   "visual": {
+    "type": "seesaw",
+    "fare0": 180,
+    "fare1": 260,
+    "chip_note": "ILLUSTRATIVE FARE",
+    "title": "“SUPPLY AND DEMAND”",
+    "at": [
+     "seats"
+    ]
+   },
+   "source": "Delta CEO (reported)"
+  },
+  {
+   "id": "s18",
+   "text": "And once flights are cut, they don't come back overnight. Schedules are planned months ahead, and airlines are short of spare planes.",
+   "visual": {
+    "type": "board",
+    "cut": [
+     0,
+     2,
+     4
+    ],
+    "label": "SCHEDULES ARE SET MONTHS AHEAD",
+    "at": [
+     "cut",
+     "overnight",
+     "months"
+    ]
+   },
+   "source": "Boston Globe (reported)"
+  },
+  {
+   "id": "s19",
+   "text": "Then fuel spiked again in the fall, to a record monthly average in September.",
+   "visual": {
+    "type": "pump",
+    "start": 2.7,
+    "values": [
+     4.37
+    ],
+    "labels": [
+     "SEPT 2026 · RECORD MONTH"
+    ],
+    "chips": [
+     "RECORD"
+    ],
+    "unit": "JET FUEL · PER GALLON",
+    "title": "A SECOND SPIKE",
+    "at": [
+     "spiked"
+    ]
+   },
+   "source": "A4A via Skift (reported)"
+  },
+  {
+   "id": "s20",
+   "text": "So airlines must be swimming in money, right? Not really.",
+   "visual": {
+    "type": "moneybag",
+    "at": [
+     "Not"
+    ],
+    "chapter": "PART 5 · SO AIRLINES MUST BE RICH?",
+    "tag": "shrug"
+   }
+  },
+  {
+   "id": "s21",
+   "text": "Delta expects about six billion dollars more in fuel costs this year. Several big airlines brought in record revenue and still cut their profit forecasts.",
+   "visual": {
+    "type": "moneybag",
+    "label": "RECORD REVENUE · LOWER PROFIT FORECASTS",
+    "at": [
+     "record"
+    ]
+   },
+   "source": "Reuters (reported)"
+  },
+  {
+   "id": "s22",
+   "text": "A big share of the extra you pay goes straight into the fuel tank.",
+   "visual": {
+    "type": "fueltank",
+    "mode": "coins",
+    "at": [
+     "straight"
+    ]
+   }
+  },
+  {
+   "id": "s23",
+   "text": "So how do you fly for less right now?",
+   "visual": {
+    "type": "threeideas",
+    "chapter": "PART 6 · HOW TO PAY LESS RIGHT NOW",
+    "tag": "think",
+    "labels": [
+     "BOOK EARLY",
+     "SHIFT A DAY",
+     "KNOW THE PATTERN"
+    ]
+   }
+  },
+  {
+   "id": "s24",
+   "text": "Book earlier, while the cheapest fare boxes are still open.",
+   "visual": {
+    "type": "buckets",
+    "boxes": [
+     [
+      "Q",
+      "$89"
+     ],
+     [
+      "M",
+      "$149"
+     ],
+     [
+      "H",
+      "$219"
+     ],
+     [
+      "B",
+      "$309"
+     ],
+     [
+      "Y",
+      "$412"
+     ]
+    ],
+    "chip": "EXAMPLE PRICES",
+    "caption": "EARLY: THE CHEAP BOXES ARE OPEN",
+    "sub_at": "open"
+   }
+  },
+  {
+   "id": "s25",
+   "text": "Check nearby airports and dates. A one-day shift can drop you into a cheaper box.",
+   "visual": {
+    "type": "daystrip",
+    "title": "SHIFT BY ONE DAY",
+    "days": [
+     [
+      "THU",
+      ""
+     ],
+     [
+      "FRI",
+      ""
+     ],
+     [
+      "SAT",
+      ""
+     ],
+     [
+      "SUN",
+      ""
+     ],
+     [
+      "MON",
+      ""
+     ]
+    ],
+    "marks": [
+     [
+      1,
+      "PEAK DAY",
+      "busy"
+     ],
+     [
+      2,
+      "CAN BE CHEAPER",
+      "quiet"
+     ]
+    ],
+    "at": [
+     "dates",
+     "cheaper"
+    ]
+   }
+  },
+  {
+   "id": "s26",
+   "text": "And remember the pattern: fares follow fuel up fast, and down slowly.",
+   "visual": {
+    "type": "rocket",
+    "at": [
+     "up",
+     "slowly"
+    ]
+   }
+  },
+  {
+   "id": "s27",
+   "text": "Next time a fare looks crazy, remember: you're splitting a four-thousand-gallon fuel bill with everyone on board.",
+   "visual": {
+    "type": "fueltank",
+    "mode": "split",
+    "at": [
+     "splitting"
+    ]
+   }
+  },
+  {
+   "id": "s28",
+   "text": "Follow Runway Logic for more of the hidden systems behind flying.",
+   "visual": {
+    "type": "title",
+    "lines": [
+     "RUNWAY",
+     "LOGIC"
+    ],
+    "accent": 1,
+    "sub": "FOLLOW FOR MORE",
+    "subscribe": true
+   }
+  }
+ ],
+ "thumbnail": {
+  "variants": [
+   {
+    "layout": "fare",
+    "words": [
+     [
+      "+22%",
+      "r"
+     ],
+     [
+      "AIRFARES",
+      "w"
+     ]
+    ],
+    "small": "FUEL DOUBLED",
+    "pill": "y"
+   },
+   {
+    "layout": "fare",
+    "words": [
+     [
+      "FUEL",
+      "w"
+     ],
+     [
+      "DOWN.",
+      "g"
+     ],
+     [
+      "FARES?",
+      "r"
+     ]
+    ],
+    "small": "STILL HIGH",
+    "pill": "y"
+   },
+   {
+    "layout": "fare",
+    "words": [
+     [
+      "WHY",
+      "w"
+     ],
+     [
+      "SO",
+      "w"
+     ],
+     [
+      "PRICEY?",
+      "r"
+     ]
+    ],
+    "small": "FOLLOW THE FUEL",
+    "pill": "y",
+    "pip": "surprised"
+   }
+  ]
+ }
+}

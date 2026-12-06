@@ -151,7 +151,100 @@ def radar(v, T, out):
     img.save(out, quality=92)
 
 
+def _words(d, v, T, y=70, maxw=600):
+    for word, c in v["words"]:
+        size = 118; f = F(size, "Black")
+        while f.getlength(word) > maxw and size > 40:
+            size -= 4; f = F(size, "Black")
+        d.text((1240, y), word, font=f, fill=T[c] + (255,), anchor="rt", stroke_width=7, stroke_fill=(5, 10, 20, 255))
+        y += size + 8
+    if v.get("small"):
+        f = F(42, "Black"); tw = f.getlength(v["small"])
+        pill = T[v.get("pill", "r")]; ink = (10, 10, 10, 255) if v.get("pill") == "y" else (255, 255, 255, 255)
+        d.rounded_rectangle((1240 - tw - 40, y + 16, 1240, y + 88), 14, fill=pill + (255,))
+        d.text((1240 - tw / 2 - 20, y + 52), v["small"], font=f, fill=ink, anchor="mm")
+
+
+def _glow(img, box, rgb, a=110, blur=90):
+    g = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    ImageDraw.Draw(g).ellipse(box, fill=rgb + (a,))
+    img.alpha_composite(g.filter(ImageFilter.GaussianBlur(blur)))
+
+
+def pump(v, T, out):
+    """Big gas pump whose display jumps from an old (struck) price to a new red one; Tag reacting."""
+    from tools.explainer.mascot import draw_tag
+    img = gradient(W, H, T["bg"]); _glow(img, (0, 80, 700, 760), (230, 70, 60), 90)
+    d = ImageDraw.Draw(img, "RGBA")
+    x, y, w, h = 70, 120, 420, 640
+    d.rounded_rectangle((x, y, x + w, y + h), 36, fill=(48, 58, 78, 255), outline=(110, 124, 150, 255), width=6)
+    d.rounded_rectangle((x + 40, y - 40, x + w - 40, y + 14), 18, fill=T["y"] + (255,))
+    disp = (x + 30, y + 50, x + w - 30, y + 300)
+    d.rounded_rectangle(disp, 22, fill=(8, 12, 10, 255), outline=(80, 94, 110, 255), width=4)
+    old = v.get("old", "$2.98"); new = v.get("new", "$4.56")
+    f = F(70, "Black"); cx = (disp[0] + disp[2]) / 2
+    d.text((cx, disp[1] + 50), old, font=f, fill=(150, 160, 170, 255), anchor="mm")
+    ow = f.getlength(old)
+    d.line((cx - ow / 2 - 10, disp[1] + 58, cx + ow / 2 + 10, disp[1] + 42), fill=(230, 70, 60, 255), width=9)
+    size = 130
+    while F(size, "Black").getlength(new) > disp[2] - disp[0] - 40:
+        size -= 4
+    d.text((cx, disp[1] + 165), new, font=F(size, "Black"), fill=(255, 80, 64, 255), anchor="mm")
+    # hose + nozzle
+    hx = x + w
+    d.line((hx, y + 200, hx + 70, y + 240, hx + 80, y + 520, hx + 40, y + 600), fill=(20, 24, 32, 255), width=18, joint="curve")
+    # up arrow
+    ax, ay = 560, 250
+    d.polygon([(ax, ay - 110), (ax + 70, ay - 10), (ax + 28, ay - 10), (ax + 28, ay + 120), (ax - 28, ay + 120), (ax - 28, ay - 10), (ax - 70, ay - 10)],
+              fill=(255, 80, 64, 255), outline=(5, 10, 20, 255), width=5)
+    _words(d, v, T, maxw=560)
+    t = draw_tag(v.get("tag_expr", "surprised"), 0.6, 0.0, 0.3, (-0.5, 0), -1)
+    t = t.crop(t.getbbox()); t = t.resize((int(t.width * 300 / t.height), 300), Image.LANCZOS)
+    img.alpha_composite(t, (v.get("tag_x", 590) - t.width // 2, H - t.height + 30))
+    img.convert("RGB").save(out, quality=92)
+
+
+def fare(v, T, out):
+    """Boarding pass with the old fare struck and the new one in red, fuel gauge in the red, Pip worried."""
+    import math
+    from tools.explainer import pip
+    img = gradient(W, H, T["bg"]); _glow(img, (0, 80, 720, 760), (240, 150, 40), 90)
+    bp = Image.new("RGBA", (600, 300), (0, 0, 0, 0)); b = ImageDraw.Draw(bp)
+    b.rounded_rectangle((0, 0, 599, 299), 30, fill=(245, 245, 240, 255))
+    b.rectangle((0, 0, 599, 70), fill=T["g"] + (255,)); b.rounded_rectangle((0, 0, 599, 70), 30, fill=T["g"] + (255,))
+    b.text((30, 36), "BOARDING PASS", font=F(36, "Black"), fill=(10, 20, 30, 255), anchor="lm")
+    b.line((430, 90, 430, 290), fill=(150, 150, 150, 255), width=4)
+    old = v.get("old", "$180"); new = v.get("new", "$220")
+    f = F(70, "Black"); b.text((40, 135), old, font=f, fill=(140, 145, 150, 255), anchor="lm")
+    ow = f.getlength(old); b.line((30, 145, 50 + ow, 122), fill=(220, 50, 40, 255), width=9)
+    b.text((40, 235), new, font=F(110, "Black"), fill=(220, 50, 40, 255), anchor="lm")
+    from tools.explainer.anim_avi import plane_top
+    plane_top(b, 515, 185, -math.pi / 2, 90, (10, 20, 30))
+    bp = bp.rotate(7, expand=True, resample=Image.BICUBIC)
+    sh = Image.new("RGBA", bp.size, (0, 0, 0, 0)); sh.putalpha(bp.getchannel("A").point(lambda a: a * 0.6))
+    img.alpha_composite(sh.filter(ImageFilter.GaussianBlur(18)), (50, 120)); img.alpha_composite(bp, (30, 95))
+    d = ImageDraw.Draw(img, "RGBA")
+    # fuel gauge
+    gx, gy, r = 230, 610, 150
+    d.pieslice((gx - r, gy - r, gx + r, gy + r), 180, 360, fill=(20, 26, 38, 255), outline=(200, 206, 216, 255), width=6)
+    d.pieslice((gx - r + 12, gy - r + 12, gx + r - 12, gy + r - 12), 315, 360, fill=(230, 60, 50, 255))
+    d.pieslice((gx - r + 40, gy - r + 40, gx + r - 40, gy + r - 40), 180, 360, fill=(20, 26, 38, 255))
+    a = math.radians(20)
+    d.line((gx, gy, gx + math.cos(a) * (r - 24), gy - math.sin(a) * (r - 24)), fill=(255, 220, 60, 255), width=10)
+    d.ellipse((gx - 16, gy - 16, gx + 16, gy + 16), fill=(255, 220, 60, 255))
+    d.text((gx, gy + 40), "JET FUEL", font=F(34, "Black"), fill=(255, 255, 255, 255), anchor="mm", stroke_width=4, stroke_fill=(5, 10, 20, 255))
+    _words(d, v, T, maxw=560)
+    p = pip.draw_pose(v.get("pip", "worried"), 0.6, 0.3, -1)
+    p = p.crop(p.getbbox()); p = p.resize((int(p.width * 300 / p.height), 300), Image.LANCZOS)
+    img.alpha_composite(p, (v.get("pip_x", 640) - p.width // 2, H - p.height + 20))
+    img.convert("RGB").save(out, quality=92)
+
+
 def make(v, T, out):
+    if v.get("layout") == "pump":
+        return pump(v, T, out)
+    if v.get("layout") == "fare":
+        return fare(v, T, out)
     if v.get("layout") == "seats":
         return seats(v, T, out)
     if v.get("layout") == "radar":
