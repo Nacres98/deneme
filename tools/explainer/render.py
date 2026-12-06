@@ -726,6 +726,8 @@ from tools.explainer import anim  # noqa: E402  illustrated, animated scenes (ci
 VISUALS.update(anim.VISUALS)
 from tools.explainer import anim_avi  # noqa: E402
 VISUALS.update(anim_avi.VISUALS)
+from tools.explainer import anim_fuel  # noqa: E402
+VISUALS.update(anim_fuel.VISUALS)
 
 
 # ------------------------------------------------------------------ voice + timeline
