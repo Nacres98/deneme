@@ -448,6 +448,10 @@ def v_list(img, d, T, W, H, t, dur, v):
         a = appear(t, ET(v, i, 0.5 + i * dur * 0.7 / n), 0.35)
         y = y0 + i * gap
         warn = v.get("marker") == "warn"
+        g = appear(t, 0.2 + i * 0.12, 0.4) * (1 - a)  # empty bullet slots until each item is spoken: no blank card
+        if g > 0:
+            d.ellipse((xl - 24, y - 24, xl + 24, y + 24), outline=col(T, "w", 0.25 * g), width=3)
+            d.rounded_rectangle((xl + 60, y - 8, xl + 60 + 300 - i * 40, y + 8), 8, fill=col(T, "w", 0.08 * g))
         d.ellipse((xl - 24, y - 24, xl + 24, y + 24), fill=col(T, "r" if warn else "g", a))
         if warn:
             d.text((xl, y), "!", font=F(36, "Black"), fill=col(T, "w", a), anchor="mm")

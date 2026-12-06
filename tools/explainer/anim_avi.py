@@ -227,6 +227,12 @@ def v_threeideas(img, d, T, W, H, t, dur, v):
     for i in range(n):
         st = ET(v, i, 0.3 + i * dur * 0.25)
         a = appear(t, st, 0.45)
+        g = appear(t, 0.15 + i * 0.15, 0.4) * (1 - a)  # numbered placeholder until its word is spoken: no empty card
+        if g > 0:
+            gx = 40 + i * (pw + 40)
+            s.rounded_rectangle((gx, 90, gx + pw, 90 + ch * 0.62), 26, fill=c((22, 27, 37), g), outline=c(DIM, 0.35 * g), width=3)
+            text(s, (gx + pw / 2, 90 + ch * 0.31), "?", 120, c(DIM, 0.55 * g), "Black")
+            text(s, (gx + pw / 2, 90 - 38), str(i + 1), 44, c(OR, 0.6 * g), "Black")
         if a <= 0:
             continue
         x0 = 40 + i * (pw + 40); y0 = 90 + (1 - a) * 40
@@ -853,7 +859,7 @@ def v_headcount(img, d, T, W, H, t, dur, v):
         i, j = idx % cols, idx // cols
         x = cw * 0.2 + i * 64; y = ch * 0.84 - j * 70
         if idx < nh:
-            person_icon(s, x, y, 56, CY, k1 * appear(t, ET(v, 0, 0.3) + idx * 0.02, 0.2))
+            person_icon(s, x, y, 56, CY, appear(t, min(ET(v, 0, 0.3), 0.3) + idx * 0.02, 0.2))  # icons fill in from the start
         else:
             ka = k2 * (0.55 + 0.45 * math.sin(t * 5))
             s.ellipse((x - 12, y - 56, x + 12, y - 31), outline=c(OR, ka), width=3)
