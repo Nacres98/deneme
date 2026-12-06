@@ -214,25 +214,32 @@ def schedule(chans):
             continue
         pend = lambda v: v["status"] != "uploaded"
         longs = [v for v in c["videos"] if v["kind"] == "long" and pend(v)]
-        d0 = start + timedelta(days=(r["long_weekday"] - start.weekday()) % 7)
-        placed = set()
-        for i, v in enumerate(longs):
-            d = d0 + timedelta(weeks=i * cfg.get("every_weeks", 1))
+        wds = r.get("long_weekdays") or [r["long_weekday"]]
+        slots, d = [], start
+        while len(slots) < len(longs):  # next free long-video days, in order
+            if d.weekday() in wds:
+                slots.append(d)
+            d += timedelta(days=1)
+        placed, used = set(), set()
+
+        def free_day(d):  # one Short per day, never on a long-video day
+            while d.weekday() in wds or d in used:
+                d += timedelta(days=1)
+            used.add(d); return d
+        for v, d in zip(longs, slots):
             v["plan"] = at(d, r["long_et"]); placed.add(v["id"])
             events.append({"ch": c["slug"], "name": c["name"], "uid": v["uid"], "kind": "long", "title": v["titles"][0] if v["titles"] else v["id"], **v["plan"]})
             shorts = [s_ for s_ in c["videos"] if s_["kind"] == "short" and pend(s_) and s_.get("parent") == v["id"]]
-            for j, s_ in enumerate(shorts):
-                off = r["short_offsets"][j] if j < len(r["short_offsets"]) else r["short_offsets"][-1] + (j - len(r["short_offsets"]) + 1)
-                s_["plan"] = at(d + timedelta(days=off), r["short_et"])
+            for s_ in shorts:
+                s_["plan"] = at(free_day(d + timedelta(days=1)), r["short_et"])
                 events.append({"ch": c["slug"], "name": c["name"], "uid": s_["uid"], "kind": "short", "title": s_["titles"][0] if s_["titles"] else s_["id"], **s_["plan"]})
         # Shorts whose long video is already uploaded: next short slots from the start date
         orphan = [s_ for s_ in c["videos"] if s_["kind"] == "short" and pend(s_) and s_.get("parent") not in placed]
         for j, s_ in enumerate(orphan):
-            s_["plan"] = at(start + timedelta(days=1 + 2 * j), r["short_et"])
+            s_["plan"] = at(free_day(start), r["short_et"])
             events.append({"ch": c["slug"], "name": c["name"], "uid": s_["uid"], "kind": "short", "title": s_["titles"][0] if s_["titles"] else s_["id"], **s_["plan"]})
         days = ["Pazartesi", "Salı", "Çarşamba", "Perşembe", "Cuma", "Cumartesi", "Pazar"]
-        rules.append({"name": c["name"], "long_day": days[r["long_weekday"]], "long_et": r["long_et"], "short_et": r["short_et"],
-                      "offsets": r["short_offsets"],
+        rules.append({"name": c["name"], "long_day": " ve ".join(days[w] for w in wds), "long_et": r["long_et"], "short_et": r["short_et"],
                       "long_tr_winter": at(date(2027, 1, 5), r["long_et"])["tr"][11:16], "long_tr_summer": at(date(2027, 6, 1), r["long_et"])["tr"][11:16],
                       "short_tr_winter": at(date(2027, 1, 5), r["short_et"])["tr"][11:16], "short_tr_summer": at(date(2027, 6, 1), r["short_et"])["tr"][11:16]})
     events.sort(key=lambda e: e["tr"])

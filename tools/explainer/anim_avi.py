@@ -141,7 +141,11 @@ def v_radar(img, d, T, W, H, t, dur, v):
     if v.get("counter"):
         kc = appear(t, ET(v, 0, 0.2), 0.4)
         val = v["counter"] * ease((t - ET(v, 0, 0.2)) / v.get("count", 2.2))
-        text(s, (cw * 0.77, ch * 0.44), v.get("prefix", "≈ ") + f"{val:,.0f}", 130, c(OR, kc), "Black")
+        num = v.get("prefix", "≈ ") + f"{val:,.0f}"
+        fs = 130
+        while fs > 60 and F(fs, "Black").getlength(v.get("prefix", "≈ ") + f"{v['counter']:,.0f}") > cw * 0.42:
+            fs -= 6
+        text(s, (cw * 0.77, ch * 0.44), num, fs, c(OR, kc), "Black")
         text(s, (cw * 0.77, ch * 0.44 + 100), v.get("label", "PLANES IN THE SKY"), 40, c(WH, kc), "ExtraBold")
         if v.get("sub"):
             text(s, (cw * 0.77, ch * 0.44 + 152), v["sub"], 30, c(DIM, kc), "Bold")
