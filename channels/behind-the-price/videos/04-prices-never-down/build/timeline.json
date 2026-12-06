@@ -197,16 +197,7 @@
    "t0": 22.762,
    "dur": 8.091,
    "voice_at": 23.112,
-   "callouts": [
-    {
-     "t": 3.67,
-     "text": ""
-    },
-    {
-     "t": 6.79,
-     "text": ""
-    }
-   ],
+   "callouts": [],
    "voice_dur": 7.291,
    "chapter": "PART 1 \u00b7 DOWN DOESN'T MEAN BACK",
    "chapter_new": true,
@@ -215,22 +206,15 @@
     {
      "start": 0.0,
      "visual": {
-      "type": "speedo",
-      "vals": [
-       2.0
+      "type": "kinetic",
+      "words": [
+       "INFLATION",
+       "IS A",
+       "SPEED.",
+       "NOT A",
+       "PRICE."
       ],
-      "labels": [
-       "NORMAL-ISH"
-      ],
-      "at": [
-       null
-      ],
-      "big": "INFLATION",
-      "sub": "= SPEED, NOT PRICE",
-      "chapter": "PART 1 \u00b7 DOWN DOESN'T MEAN BACK",
-      "_t": [
-       null
-      ]
+      "chapter": "PART 1 \u00b7 DOWN DOESN'T MEAN BACK"
      },
      "end": 8.091083333333334
     }
@@ -1327,11 +1311,11 @@
        ]
       ],
       "at": [
-       "pay",
+       null,
        "prices"
       ],
       "_t": [
-       0.7999999999999999,
+       null,
        6.3999999999999995
       ]
      },

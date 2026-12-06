@@ -1,0 +1,335 @@
+1
+00:00:00,000 --> 00:00:05,799
+Same sandwich, same brand, before security, $8 after
+
+2
+00:00:05,799 --> 00:00:06,780
+security 14.
+
+3
+00:00:07,445 --> 00:00:09,585
+The only difference is a short walk through
+
+4
+00:00:09,585 --> 00:00:10,265
+a metal detector.
+
+5
+00:00:10,945 --> 00:00:13,304
+Airport food isn't expensive by accident.
+
+6
+00:00:14,065 --> 00:00:15,865
+It's built into how an airport works.
+
+7
+00:00:16,585 --> 00:00:17,725
+Let's follow your sandwich.
+
+8
+00:00:19,015 --> 00:00:21,955
+An airport restaurant lives behind a security checkpoint,
+
+9
+00:00:22,655 --> 00:00:24,655
+and so does everything it sells.
+
+10
+00:00:25,649 --> 00:00:27,969
+So every delivery has to be screened before
+
+11
+00:00:27,969 --> 00:00:30,969
+it reaches the gates, often at night, when
+
+12
+00:00:30,969 --> 00:00:31,989
+the terminals are quiet.
+
+13
+00:00:32,878 --> 00:00:36,478
+There's very little storage behind security, so restaurants
+
+14
+00:00:36,478 --> 00:00:39,718
+get small, frequent deliveries instead of cheap bulk
+
+15
+00:00:39,718 --> 00:00:40,058
+orders.
+
+16
+00:00:40,899 --> 00:00:43,478
+Workers need a special badge, and that badge
+
+17
+00:00:43,478 --> 00:00:45,418
+requires a fingerprint background check.
+
+18
+00:00:46,225 --> 00:00:47,725
+Wages can be higher, too.
+
+19
+00:00:48,465 --> 00:00:51,605
+At JFK, LaGuardia, and Newark, the airport minimum
+
+20
+00:00:51,605 --> 00:00:55,505
+wage in 2026 is 21.25 an hour.
+
+21
+00:00:56,334 --> 00:00:58,874
+And once you're past security, you can't walk
+
+22
+00:00:58,874 --> 00:01:00,754
+to the next block for a cheaper lunch.
+
+23
+00:01:01,754 --> 00:01:03,993
+Economists call that a captive market.
+
+24
+00:01:05,207 --> 00:01:06,227
+Then comes rent.
+
+25
+00:01:07,367 --> 00:01:09,807
+Most airport restaurants hand the airport a slice
+
+26
+00:01:09,807 --> 00:01:13,067
+of every sale, often somewhere around 10 to
+
+27
+00:01:13,067 --> 00:01:13,927
+18 percent.
+
+28
+00:01:14,859 --> 00:01:17,599
+Many also promise a minimum payment every year.
+
+29
+00:01:18,319 --> 00:01:20,280
+The airport collects whichever is bigger.
+
+30
+00:01:21,161 --> 00:01:23,900
+Restaurant spots are usually won in competitive bids,
+
+31
+00:01:24,441 --> 00:01:26,281
+and the contracts often run for years.
+
+32
+00:01:27,084 --> 00:01:29,304
+So is your sandwich paying for the whole
+
+33
+00:01:29,304 --> 00:01:29,784
+airport?
+
+34
+00:01:30,664 --> 00:01:31,183
+Not really.
+
+35
+00:01:32,289 --> 00:01:35,808
+In 2023, U.S. airports made about $13 billion
+
+36
+00:01:35,808 --> 00:01:37,868
+from everything other than airline fees.
+
+37
+00:01:38,730 --> 00:01:41,070
+Food and drinks were only about 7% of
+
+38
+00:01:41,070 --> 00:01:41,390
+it.
+
+39
+00:01:42,010 --> 00:01:45,010
+The biggest earner by far was parking at
+
+40
+00:01:45,010 --> 00:01:46,550
+about 46%.
+
+41
+00:01:47,213 --> 00:01:50,173
+So your sandwich is expensive, mostly because the
+
+42
+00:01:50,173 --> 00:01:51,853
+restaurant is expensive to run.
+
+43
+00:01:52,614 --> 00:01:54,554
+Inside a building that takes a cut of
+
+44
+00:01:54,554 --> 00:01:55,293
+every sale.
+
+45
+00:01:56,365 --> 00:01:58,365
+But there's a rule many travelers never hear
+
+46
+00:01:58,365 --> 00:01:58,706
+about.
+
+47
+00:01:59,406 --> 00:02:00,686
+It's called street pricing.
+
+48
+00:02:01,748 --> 00:02:04,228
+An airport shop can't charge more than the
+
+49
+00:02:04,228 --> 00:02:06,948
+same item costs in town, plus a set
+
+50
+00:02:06,948 --> 00:02:07,348
+markup.
+
+51
+00:02:08,188 --> 00:02:10,929
+Say $10 in town and a 15% markup.
+
+52
+00:02:11,568 --> 00:02:13,608
+The most it can charge is $11.50.
+
+53
+00:02:14,413 --> 00:02:17,533
+In a 2025 industry survey, more than three
+
+54
+00:02:17,533 --> 00:02:20,313
+in four airports said they used street pricing
+
+55
+00:02:20,313 --> 00:02:21,273
+plus a markup.
+
+56
+00:02:22,247 --> 00:02:25,647
+Atlanta and Detroit allow 15%.
+
+57
+00:02:25,647 --> 00:02:27,367
+San Francisco 10.
+
+58
+00:02:28,147 --> 00:02:30,627
+Portland and Pittsburgh allow no markup at all.
+
+59
+00:02:31,381 --> 00:02:35,420
+In 2021, a traveler at LaGuardia paid $27
+
+60
+00:02:35,420 --> 00:02:37,020
+for one beer.
+
+61
+00:02:38,341 --> 00:02:40,621
+Investigators found the vendor broke the airport's pricing
+
+62
+00:02:40,621 --> 00:02:41,021
+rule.
+
+63
+00:02:41,021 --> 00:02:41,341
+For more information on the KELOLAND dot com
+
+64
+00:02:41,816 --> 00:02:44,915
+Each 25 customers got refunds, and the Port
+
+65
+00:02:44,915 --> 00:02:47,716
+Authority asked travelers to report prices that look
+
+66
+00:02:47,716 --> 00:02:48,056
+wrong.
+
+67
+00:02:49,203 --> 00:02:52,043
+So if a price looks wild, you can
+
+68
+00:02:52,043 --> 00:02:52,503
+ask.
+
+69
+00:02:53,462 --> 00:02:56,342
+Most big airports publish a pricing rule and
+
+70
+00:02:56,342 --> 00:02:57,163
+a way to complain.
+
+71
+00:02:58,205 --> 00:02:59,185
+Bring an empty bottle.
+
+72
+00:02:59,945 --> 00:03:02,925
+It passes security, and the water fountain on
+
+73
+00:03:02,925 --> 00:03:04,105
+the other side is free.
+
+74
+00:03:04,971 --> 00:03:06,811
+And solid food from home is allowed through
+
+75
+00:03:06,811 --> 00:03:07,390
+the checkpoint.
+
+76
+00:03:08,450 --> 00:03:12,070
+Just keep liquids within the 3 -1 -1
+
+77
+00:03:12,070 --> 00:03:12,350
+rule.
+
+78
+00:03:13,223 --> 00:03:15,023
+Airport prices aren't random.
+
+79
+00:03:15,923 --> 00:03:16,583
+They're a system.
+
+80
+00:03:17,403 --> 00:03:19,323
+Security, rent and rules you can check.
+
+81
+00:03:20,453 --> 00:03:22,332
+There's a hidden system behind every part of
+
+82
+00:03:22,332 --> 00:03:22,753
+your flight.
+
+83
+00:03:23,733 --> 00:03:26,052
+Subscribe to Runway Logic, and we'll show you
+
+84
+00:03:26,052 --> 00:03:26,652
+the next one.

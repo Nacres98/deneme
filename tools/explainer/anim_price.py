@@ -371,8 +371,8 @@ def v_race(img, d, T, W, H, t, dur, v):
     sw = (x1 - x0) / n
     for i in range(n):  # background staircase
         top = yb - (yb - yt) * (i + 1) / n
-        s.rectangle((x0 + i * sw, top, x0 + (i + 1) * sw, yb), fill=c((40, 52, 80), 0.8))
-        s.line((x0 + i * sw, top, x0 + (i + 1) * sw, top), fill=c(DIM, 0.6), width=3)
+        s.rectangle((x0 + i * sw, top, x0 + (i + 1) * sw, yb), fill=c((58, 76, 116), 0.95))
+        s.line((x0 + i * sw, top, x0 + (i + 1) * sw, top), fill=c(WH, 0.85), width=5)
     text(s, (x0, yb + 32), v.get("from", "JAN 2020"), 30, c(DIM), "Black", anchor="lm")
     text(s, (x1, yb + 32), v.get("to", "OCT 2026"), 30, c(DIM), "Black", anchor="rm")
     for j, (lab, val, ck) in enumerate(racers):

@@ -158,18 +158,14 @@
    "id": "s01",
    "text": "First, the trick in the word. Inflation is a speed, not a price. It tells you how fast prices are climbing.",
    "visual": {
-    "type": "speedo",
-    "vals": [
-     2.0
+    "type": "kinetic",
+    "words": [
+     "INFLATION",
+     "IS A",
+     "SPEED.",
+     "NOT A",
+     "PRICE."
     ],
-    "labels": [
-     "NORMAL-ISH"
-    ],
-    "at": [
-     null
-    ],
-    "big": "INFLATION",
-    "sub": "= SPEED, NOT PRICE",
     "chapter": "PART 1 · DOWN DOESN'T MEAN BACK"
    },
    "source": "concept"
@@ -764,7 +760,7 @@
      ]
     ],
     "at": [
-     "pay",
+     null,
      "prices"
     ]
    },
