@@ -1,6 +1,6 @@
 # Video 02: How 44,000 Flights a Day Don't Crash Into Each Other (How Air Traffic Control Works)
 
-Status: **script draft, waiting for approval** · Format: long-form 16:9, ~5.5–6 min (with Parts 5–6 added) · Shorts: 3 fresh scripts later · Facts: `../facts.md` (Video 02)
+Status: **approved 2026-12-04 (title A, + busiest day & controller shortage)** · Format: long-form 16:9, ~5.5–6 min (with Parts 5–6 added) · Shorts: 3 fresh scripts later · Facts: `../facts.md` (Video 02)
 
 ## Why this topic
 - Everyone has looked up at a sky full of contrails and wondered how nobody collides. Huge evergreen curiosity in the US.

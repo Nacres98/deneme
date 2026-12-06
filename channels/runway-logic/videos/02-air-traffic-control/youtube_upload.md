@@ -13,7 +13,15 @@
 More than 44,000 flights a day in US skies, no painted lanes, no traffic lights, and they almost never touch. Here's the invisible system: floors of altitude, a "bubble" around every plane, a relay race between control rooms, the 1956 disaster that created the FAA, holding patterns, the busiest day ever, why there aren't enough controllers, how planes cross the ocean without radar, and the last line of defense.
 
 Chapters
-__CHAPTERS__
+0:00 44,000 flights, no lanes
+0:27 The Invisible Highways
+1:04 The Relay Race
+1:49 Rules Written in the Sky (1956)
+2:25 The Traffic Jam in the Sky
+2:58 The Busiest Day
+3:47 Why There Aren't Enough Controllers
+4:45 No Radar Over the Ocean
+5:13 The Last Line of Defense
 
 Sources
 - FAA, Air Traffic By the Numbers (daily flights, aircraft at peak, towers, controllers): https://www.faa.gov/airtraffic/air-traffic-numbers
