@@ -113,8 +113,10 @@ def video_entry(vdir, V, kind="long", uid=""):
     files = []
     vid = b / ("video.mp4" if kind == "long" else "short.mp4")
     dur = duration(vid) if vid.exists() else None
-    if vid.exists():
-        files.append({"kind": "video", "label": "Final video (1080p, MP4)" if kind == "long" else "Final Short (1080×1920, MP4)", "file": V.add(vid.read_bytes(), f"{vdir.name}.mp4")})
+    if vid.exists() and dur:  # dur is None while a render is still writing the file
+        # added later by fit_videos(), in upload order, as long as the panel stays under its size limit
+        files.append({"kind": "video", "label": "Final video (1080p, MP4)" if kind == "long" else "Final Short (1080×1920, MP4)",
+                      "pending": str(vid), "name": f"{vdir.name}.mp4"})
     # upload pack: everything YouTube Studio asks for, in one zip
     buf = io.BytesIO()
     with zipfile.ZipFile(buf, "w", zipfile.ZIP_DEFLATED) as z:
@@ -237,6 +239,28 @@ def schedule(chans):
     return {"events": events, "rules": rules, "why": cfg.get("why", []), "dst": "ABD yaz saati 14 Mart 2027'de başlar, 7 Kasım 2027'de biter; bu tarihler arasında TR saatleri 1 saat erkene kayar."}
 
 
+BUDGET = 245_000_000  # bytes on disk (base64); the artifact may hold 256 MiB in all
+DOWNLOADED = Path(__file__).parent / "downloaded.json"  # uids marked "İndirildi" in the panel: their video file is dropped
+
+
+def fit_videos(chans, V):
+    """Add video files in upload order (soonest first) until the panel is full; the rest get a note instead."""
+    done = set(json.loads(DOWNLOADED.read_text())) if DOWNLOADED.exists() else set()
+    vids = [v for c in chans for v in c["videos"] if any("pending" in f for f in v["files"])]
+    vids.sort(key=lambda v: (v["status"] == "uploaded", v.get("plan", {}).get("tr", "9999")))
+    used = sum(len(b) for b in V.blobs.values()) * 4 // 3 + 200_000
+    for v in vids:
+        f = next(f for f in v["files"] if "pending" in f)
+        size = Path(f["pending"]).stat().st_size
+        if v["uid"] in done or v["status"] == "uploaded":
+            v["files"].remove(f); v["video_note"] = "Video dosyası indirildiği için panelden kaldırıldı (yer açmak için). Tekrar lazım olursa söyle."
+        elif used + size * 4 // 3 + 64 > BUDGET:
+            v["files"].remove(f); v["video_note"] = "Video dosyası panele sığmadı (256 MB sınırı). Önceki videoları indirip “İndirildi” olunca bir sonraki yenilemede eklenecek."
+        else:
+            f["file"] = V.add(Path(f.pop("pending")).read_bytes(), f.pop("name")); used += size * 4 // 3 + 64
+            v["files"].insert(0, v["files"].pop(v["files"].index(f)))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--new-password", action="store_true")
@@ -251,7 +275,9 @@ def main():
         raise SystemExit("set PANEL_PASSWORD or run with --new-password")
     V = Vault(pw)
     chans = [channel_entry(ROOT / "channels" / s, V) for s in CHANNEL_ORDER if (ROOT / "channels" / s).exists()]
-    manifest = {"generated": datetime.now().strftime("%Y-%m-%d %H:%M"), "channels": chans, "schedule": schedule(chans)}
+    sched = schedule(chans)
+    fit_videos(chans, V)
+    manifest = {"generated": datetime.now().strftime("%Y-%m-%d %H:%M"), "channels": chans, "schedule": sched}
     if OUT.exists():
         shutil.rmtree(OUT)
     (OUT / "d").mkdir(parents=True)
