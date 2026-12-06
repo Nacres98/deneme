@@ -1079,7 +1079,7 @@ def v_daystrip(img, d, T, W, H, t, dur, v):
     """Row of calendar days; marked days light up at their anchor: busy = red tile + a crowd stacking up + planes taking off,
     quiet = green tile + one lonely traveller. Levels are qualitative (pattern from past years), never fake counts."""
     box = card(W, H); cw, ch = box[2] - box[0], box[3] - box[1]
-    a0 = appear(t, 0.0, 0.4)
+    a0 = 1.0  # hard cut: consecutive daystrip beats must not blink to an empty card
     sc = bg(cw, ch, (18, 22, 30), (10, 12, 18)); s = ImageDraw.Draw(sc, "RGBA")
     days = v["days"]; n = len(days)
     marks = v.get("marks", [])  # [[index, "BUSIEST", "busy"|"quiet"], ...] revealed in order via "at"
