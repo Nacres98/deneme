@@ -49,3 +49,12 @@ Official pages (faa.gov) are not reachable from the build container; figures com
 | Controllers must retire at 56 (Public Law 92-297, 1972) | confirmed (FAA CAMI report) | https://www.faa.gov/data_research/research/med_humanfacs/oamtechreports/2000s/2005/0506 |
 | Hiring alone is projected not to close the gap because of expected departures | reported (Flying, on the FAA plan) | https://www.flyingmag.com/faa-unveils-atc-staffing-blueprint |
 | TCAS II resolution advisories are coordinated between two equipped aircraft so they don't manoeuvre in the same direction | confirmed (FAA) | FAA AC 120-55C, https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC%20120-55C.pdf |
+
+## Shorts 07–08: Christmas travel (added 2026-12-06)
+| Claim | Label | Source |
+|---|---|---|
+| TSA expected to screen about 44.3 million travelers Dec 19, 2025 – Jan 4, 2026; busiest projected day Sunday Dec 28, about 2.86 million | confirmed (TSA forecast; page read via news, tsa.gov unreachable from the build container) | https://www.tsa.gov/news/press/releases/2025/12/22/tsa-prepares-for-holiday-travel-season-cap-record-year ; https://thehill.com/policy/transportation/5661194-tsa-predicts-record-breaking-holiday-travel/ |
+| A4A named Dec 19, 20, 21, 26 and 28 (2025) as the busiest days of the winter holiday period; 52.6M passengers expected | confirmed (Airlines for America) | https://airlines.org/news-update/u-s-airlines-expecting-record-number-of-passengers-over-the-winter-holidays/ |
+| NerdWallet analysis of TSA checkpoint numbers 2021–2025: Dec 25 the least crowded day of the holiday stretch, Dec 24 second; New Year's Eve/Day the quietest return days | reported (NerdWallet) | https://www.nerdwallet.com/travel/learn/flying-for-christmas-best-days ; https://www.travelpulse.com/news/airlines-airports/heres-your-last-minute-christmas-travel-cheat-sheet |
+| Christmas 2026 falls on a Friday; Sunday after = Dec 27, 2026 | calendar | — |
+| "Sunday Dec 27, 2026 likely busiest" | our estimate (pattern of past years; official 2026 forecast not yet published on Dec 6) | — |

@@ -809,8 +809,14 @@ def v_crowd(img, d, T, W, H, t, dur, v):
         person_icon(s, x, y + 40, 52, [CY, OR, WH, DIM][(i + j) % 4], 0.85)
     kc = appear(t, ET(v, 0, 0.8), 0.4)
     val = v["value"] * ease((t - ET(v, 0, 0.8)) / 1.8)
-    text(s, (cw * 0.8, ch * 0.42), v.get("fmt", "{:.2f}M").format(val), 140, c(OR, kc), "Black")
-    text(s, (cw * 0.8, ch * 0.42 + 100), v.get("label", "TRAVELERS SCREENED"), 38, c(WH, kc), "ExtraBold")
+    fs = 140
+    while fs > 70 and F(fs, "Black").getlength(v.get("fmt", "{:.2f}M").format(v["value"])) > cw * 0.36:
+        fs -= 6
+    lab = v.get("label", "TRAVELERS SCREENED"); ls = 38
+    while ls > 22 and F(ls, "ExtraBold").getlength(lab) > cw * 0.38:
+        ls -= 2
+    text(s, (cw * 0.8, ch * 0.42), v.get("fmt", "{:.2f}M").format(val), fs, c(OR, kc), "Black")
+    text(s, (cw * 0.8, ch * 0.42 + 100), lab, ls, c(WH, kc), "ExtraBold")
     text(s, (cw * 0.8, ch * 0.42 + 152), v.get("sub", ""), 28, c(DIM, kc), "Bold")
     paste_card(img, sc, box, a0)
 
@@ -1067,6 +1073,62 @@ def _mini_tcas(s, x0, y0, w, h, t, a):
     s.polygon([(ax, ay - 14), (ax - 14, ay + 10), (ax + 14, ay + 10)], fill=c(GRN, a))
     bx, by = x0 + w * 0.68, y0 + h * 0.82
     s.polygon([(bx, by + 14), (bx - 14, by - 10), (bx + 14, by - 10)], fill=c(OR, a))
+
+
+def v_daystrip(img, d, T, W, H, t, dur, v):
+    """Row of calendar days; marked days light up at their anchor: busy = red tile + a crowd stacking up + planes taking off,
+    quiet = green tile + one lonely traveller. Levels are qualitative (pattern from past years), never fake counts."""
+    box = card(W, H); cw, ch = box[2] - box[0], box[3] - box[1]
+    a0 = appear(t, 0.0, 0.4)
+    sc = bg(cw, ch, (18, 22, 30), (10, 12, 18)); s = ImageDraw.Draw(sc, "RGBA")
+    days = v["days"]; n = len(days)
+    marks = v.get("marks", [])  # [[index, "BUSIEST", "busy"|"quiet"], ...] revealed in order via "at"
+    gap = 14; tw = (cw - 60 - gap * (n - 1)) / n; th = min(tw * 1.25, ch * 0.30)
+    y0 = ch - th - 70
+    if v.get("title"):
+        text(s, (cw / 2, 56), v["title"], 40, c(WH, appear(t, 0.1, 0.4)), "Black")
+    state = {}
+    for k, (idx, label, kind) in enumerate(marks):
+        state[idx] = (appear(t, ET(v, k, 0.4 + k * 0.9), 0.45), label, kind)
+    for i, (wd, dd) in enumerate(days):
+        ka = appear(t, 0.1 + i * 0.06, 0.35)
+        x = 30 + i * (tw + gap)
+        m = state.get(i)
+        hl = m[0] if m else 0.0
+        col = (RD if m and m[2] == "busy" else GRN) if m else (60, 68, 82)
+        yy = y0 - 18 * ease(hl)
+        s.rounded_rectangle((x, yy, x + tw, yy + th), 18, fill=c(mix((34, 40, 52), (40, 30, 34) if m and m[2] == "busy" else (26, 44, 36), hl), ka),
+                            outline=c(mix((70, 80, 96), col, hl), ka), width=3 + int(3 * hl))
+        s.rounded_rectangle((x, yy, x + tw, yy + th * 0.28), 18, fill=c(mix((70, 80, 96), col, hl), ka))
+        s.rectangle((x, yy + th * 0.18, x + tw, yy + th * 0.28), fill=c(mix((70, 80, 96), col, hl), ka))
+        text(s, (x + tw / 2, yy + th * 0.14), wd, int(min(30, tw * 0.28)), c((14, 18, 26), ka), "Black")
+        text(s, (x + tw / 2, yy + th * 0.63), dd, int(min(84, tw * 0.62)), c(WH, ka), "Black")
+        if not m or hl <= 0:
+            continue
+        cx = x + tw / 2
+        if m[2] == "busy":  # crowd stacks up above the tile, planes leave
+            rows = 4; per = max(2, int(tw // 34))
+            for r in range(rows):
+                for q in range(per):
+                    kk = clamp((hl * 1.6) - (r * per + q) / (rows * per))
+                    if kk > 0:
+                        person_icon(s, x + 20 + q * (tw - 40) / max(per - 1, 1), yy - 16 - r * 50, 40, RD if (r + q) % 3 else OR, kk)
+            for j in range(2):
+                u = ((t - ET(v, 0, 0) * 0) * 0.35 + j * 0.5) % 1.0
+                plane_side(s, cx - 60 + u * 180, yy - 230 - u * 120, 50, WH, hl * (1 - u))
+        else:  # one lonely traveller, walking
+            bob = math.sin(t * 6) * 3
+            person_icon(s, cx + math.sin(t * 1.2) * tw * 0.2, yy - 16 + bob, 44, GRN, hl)
+        lab = m[1]
+        fz = 34; f = F(fz, "Black")
+        while f.getlength(lab) > max(tw * 2.2, 200) and fz > 20:
+            fz -= 2; f = F(fz, "Black")
+        order = [mk[0] for mk in marks].index(i)
+        near = any(abs(mk[0] - i) == 1 for mk in marks)
+        ly = yy - (260 if m[2] == "busy" else 110) - 20 - (70 if near and order % 2 else 0)  # neighbours: stagger labels
+        lx = min(max(cx, f.getlength(lab) / 2 + 40), cw - f.getlength(lab) / 2 - 40)
+        chip(s, lx, ly, lab, RD if m[2] == "busy" else GRN, hl, size=fz)
+    paste_card(img, sc, box, a0)
 
 
 VISUALS = {k[2:]: f for k, f in dict(globals()).items() if k.startswith("v_")}

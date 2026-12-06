@@ -1,0 +1,233 @@
+{
+ "theme": "aviation",
+ "brand": "RUNWAY LOGIC",
+ "format": "short",
+ "fps": 30,
+ "voice_draft": {
+  "engine": "kokoro",
+  "voice": "am_michael",
+  "speed": 0.95
+ },
+ "music": {
+  "on": true,
+  "db": -26
+ },
+ "pad": 0.3,
+ "subtitles": true,
+ "ambient": true,
+ "max_still": 3.5,
+ "mascot": {
+  "on": true,
+  "height": 300,
+  "character": "pip"
+ },
+ "sfx_pack": "aviation",
+ "title": "The Busiest Day to Fly This Christmas",
+ "headline": [
+  [
+   "THE BUSIEST DAY",
+   "w"
+  ],
+  [
+   "TO FLY THIS CHRISTMAS",
+   "g"
+  ]
+ ],
+ "callout_skip": [
+  "plane",
+  "planes",
+  "sky",
+  "airport",
+  "airports"
+ ],
+ "pad_overrides": {},
+ "callouts_numeric": true,
+ "scenes": [
+  {
+   "id": "a1",
+   "text": "The busiest day to fly this Christmas probably isn't before Christmas at all. It's the Sunday after.",
+   "visual": {
+    "type": "daystrip",
+    "title": "CHRISTMAS 2026",
+    "days": [
+     [
+      "WED",
+      "23"
+     ],
+     [
+      "THU",
+      "24"
+     ],
+     [
+      "FRI",
+      "25"
+     ],
+     [
+      "SAT",
+      "26"
+     ],
+     [
+      "SUN",
+      "27"
+     ]
+    ],
+    "marks": [
+     [
+      2,
+      "CHRISTMAS",
+      "quiet"
+     ],
+     [
+      4,
+      "THE SUNDAY AFTER",
+      "busy"
+     ]
+    ],
+    "at": [
+     "Christmas",
+     "Sunday"
+    ]
+   }
+  },
+  {
+   "id": "a2",
+   "text": "Last season, the TSA expected its single busiest holiday day to be Sunday, December twenty-eighth, with about two point eight six million people.",
+   "visual": {
+    "type": "calendar",
+    "cal": [
+     "DEC",
+     "28",
+     "SUNDAY"
+    ],
+    "value": 2.86,
+    "fmt": "{:.2f}M",
+    "label": "TRAVELERS (TSA FORECAST)",
+    "sub": "2025 HOLIDAY SEASON",
+    "at": [
+     "Sunday",
+     "million"
+    ]
+   },
+   "source": "TSA holiday forecast, Dec 2025"
+  },
+  {
+   "id": "a3",
+   "text": "Why? Millions of people head home on the same weekend, right before work and school start again.",
+   "visual": {
+    "type": "crowd",
+    "value": 2.86,
+    "label": "PEAK DAY (TSA FORECAST)",
+    "at": [
+     "Millions"
+    ],
+    "sub": "2025 HOLIDAY SEASON"
+   }
+  },
+  {
+   "id": "a4",
+   "text": "This year, Christmas is on a Friday. So the big wave home should hit on Sunday, December twenty-seventh. That's our estimate, based on past years.",
+   "visual": {
+    "type": "daystrip",
+    "title": "CHRISTMAS 2026 · OUR ESTIMATE",
+    "days": [
+     [
+      "WED",
+      "23"
+     ],
+     [
+      "THU",
+      "24"
+     ],
+     [
+      "FRI",
+      "25"
+     ],
+     [
+      "SAT",
+      "26"
+     ],
+     [
+      "SUN",
+      "27"
+     ]
+    ],
+    "marks": [
+     [
+      2,
+      "CHRISTMAS",
+      "quiet"
+     ],
+     [
+      4,
+      "LIKELY BUSIEST",
+      "busy"
+     ]
+    ],
+    "at": [
+     "Friday",
+     "wave"
+    ]
+   }
+  },
+  {
+   "id": "a5",
+   "text": "And going out? Last year, airlines named the weekend before Christmas among the busiest days too.",
+   "visual": {
+    "type": "daystrip",
+    "title": "THE WEEKEND BEFORE",
+    "days": [
+     [
+      "FRI",
+      "18"
+     ],
+     [
+      "SAT",
+      "19"
+     ],
+     [
+      "SUN",
+      "20"
+     ],
+     [
+      "MON",
+      "21"
+     ],
+     [
+      "TUE",
+      "22"
+     ]
+    ],
+    "marks": [
+     [
+      0,
+      "BUSY",
+      "busy"
+     ],
+     [
+      2,
+      "BUSY",
+      "busy"
+     ]
+    ],
+    "at": [
+     "weekend",
+     "busiest"
+    ]
+   },
+   "source": "Airlines for America, 2025"
+  },
+  {
+   "id": "a6",
+   "text": "Want the quietest day instead? That's our next Short. Follow Runway Logic.",
+   "visual": {
+    "type": "title",
+    "lines": [
+     "RUNWAY",
+     "LOGIC"
+    ],
+    "accent": 1,
+    "sub": "FOLLOW FOR MORE"
+   }
+  }
+ ]
+}

@@ -1,0 +1,275 @@
+{
+ "theme": "aviation",
+ "brand": "RUNWAY LOGIC",
+ "format": "short",
+ "fps": 30,
+ "voice_draft": {
+  "engine": "kokoro",
+  "voice": "am_michael",
+  "speed": 0.95
+ },
+ "music": {
+  "on": true,
+  "db": -26
+ },
+ "pad": 0.3,
+ "subtitles": true,
+ "ambient": true,
+ "max_still": 3.5,
+ "mascot": {
+  "on": true,
+  "height": 300,
+  "character": "pip"
+ },
+ "sfx_pack": "aviation",
+ "title": "The Quietest Day to Fly for Christmas",
+ "headline": [
+  [
+   "THE QUIETEST DAY",
+   "w"
+  ],
+  [
+   "TO FLY FOR CHRISTMAS",
+   "g"
+  ]
+ ],
+ "callout_skip": [
+  "plane",
+  "planes",
+  "sky",
+  "airport",
+  "airports"
+ ],
+ "pad_overrides": {},
+ "callouts_numeric": true,
+ "scenes": [
+  {
+   "id": "a1",
+   "text": "Want a nearly empty airport this Christmas? Fly on Christmas Day.",
+   "visual": {
+    "type": "daystrip",
+    "title": "CHRISTMAS 2026",
+    "days": [
+     [
+      "WED",
+      "23"
+     ],
+     [
+      "THU",
+      "24"
+     ],
+     [
+      "FRI",
+      "25"
+     ],
+     [
+      "SAT",
+      "26"
+     ],
+     [
+      "SUN",
+      "27"
+     ]
+    ],
+    "marks": [
+     [
+      2,
+      "CHRISTMAS DAY",
+      "quiet"
+     ]
+    ],
+    "at": [
+     "Christmas"
+    ]
+   }
+  },
+  {
+   "id": "a2",
+   "text": "NerdWallet looked at TSA checkpoint numbers from 2021 to 2025. December twenty-fifth was the least crowded day of the whole holiday stretch.",
+   "visual": {
+    "type": "daystrip",
+    "title": "TSA DATA 2021–2025 (NERDWALLET)",
+    "days": [
+     [
+      "WED",
+      "23"
+     ],
+     [
+      "THU",
+      "24"
+     ],
+     [
+      "FRI",
+      "25"
+     ],
+     [
+      "SAT",
+      "26"
+     ],
+     [
+      "SUN",
+      "27"
+     ]
+    ],
+    "marks": [
+     [
+      2,
+      "LEAST CROWDED",
+      "quiet"
+     ]
+    ],
+    "at": [
+     "least"
+    ]
+   },
+   "source": "NerdWallet analysis of TSA data (reported)"
+  },
+  {
+   "id": "a3",
+   "text": "Christmas Eve came in second. Most people are already where they want to be.",
+   "visual": {
+    "type": "daystrip",
+    "title": "TSA DATA 2021–2025 (NERDWALLET)",
+    "days": [
+     [
+      "WED",
+      "23"
+     ],
+     [
+      "THU",
+      "24"
+     ],
+     [
+      "FRI",
+      "25"
+     ],
+     [
+      "SAT",
+      "26"
+     ],
+     [
+      "SUN",
+      "27"
+     ]
+    ],
+    "marks": [
+     [
+      2,
+      "QUIETEST",
+      "quiet"
+     ],
+     [
+      1,
+      "2ND QUIETEST",
+      "quiet"
+     ]
+    ],
+    "at": [
+     null,
+     "Eve"
+    ]
+   },
+   "source": "NerdWallet analysis of TSA data (reported)"
+  },
+  {
+   "id": "a4",
+   "text": "The day after is a different story. The rush home starts, and it peaks around the Sunday after Christmas.",
+   "visual": {
+    "type": "daystrip",
+    "title": "THE RUSH HOME",
+    "days": [
+     [
+      "WED",
+      "23"
+     ],
+     [
+      "THU",
+      "24"
+     ],
+     [
+      "FRI",
+      "25"
+     ],
+     [
+      "SAT",
+      "26"
+     ],
+     [
+      "SUN",
+      "27"
+     ]
+    ],
+    "marks": [
+     [
+      2,
+      "QUIET",
+      "quiet"
+     ],
+     [
+      3,
+      "BUSY",
+      "busy"
+     ],
+     [
+      4,
+      "BUSIEST",
+      "busy"
+     ]
+    ],
+    "at": [
+     null,
+     "after",
+     "Sunday"
+    ]
+   },
+   "source": "TSA / Airlines for America, 2025"
+  },
+  {
+   "id": "a5",
+   "text": "Flying back later? New Year's Eve and New Year's Day are usually quiet too. Follow Runway Logic for more.",
+   "visual": {
+    "type": "daystrip",
+    "title": "THE WAY BACK",
+    "days": [
+     [
+      "MON",
+      "28"
+     ],
+     [
+      "TUE",
+      "29"
+     ],
+     [
+      "WED",
+      "30"
+     ],
+     [
+      "THU",
+      "31"
+     ],
+     [
+      "FRI",
+      "1"
+     ]
+    ],
+    "marks": [
+     [
+      3,
+      "NEW YEAR'S EVE",
+      "quiet"
+     ],
+     [
+      4,
+      "NEW YEAR'S DAY",
+      "quiet"
+     ]
+    ],
+    "at": [
+     "Eve",
+     "Day"
+    ]
+   },
+   "source": "NerdWallet analysis of TSA data (reported)"
+  }
+ ]
+}
