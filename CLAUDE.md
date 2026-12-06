@@ -16,3 +16,5 @@
   every new video/Short must land in the upload calendar (`channels/schedule.json` rules: 2 long videos a week per channel, Shorts one a day after them).
 - Explainer videos/Shorts: follow `channels/retention_playbook.md` (consistent script, never boring, no empty frames); run
   `python3 -m tools.explainer.qa <proj>` after every final render and fix every FAIL before sending or publishing.
+- New explainer topics start from proven demand: `python3 -m tools.research.outliers channels/<slug>` and
+  `channels/research_workflow.md` (score, gap list, own angle). Never copy another creator's script, title, thumbnail or footage.
