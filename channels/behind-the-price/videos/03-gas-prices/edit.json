@@ -112,7 +112,7 @@
    "visual": {
     "type": "rocket",
     "at": [
-     "wallet",
+     null,
      "fell"
     ],
     "tag": "shrug"
@@ -347,7 +347,7 @@
     ],
     "accent": 0,
     "at": [
-     "called",
+     null,
      "supply",
      "history"
     ]
@@ -408,7 +408,7 @@
      "SO WHY CARE?"
     ],
     "at": [
-     "producer",
+     null,
      "strait"
     ],
     "chapter": "PART 3 · WHY AMERICA'S OIL DOESN'T PROTECT YOU",
@@ -494,7 +494,7 @@
    "visual": {
     "type": "rocket",
     "at": [
-     "shoot",
+     null,
      "drift"
     ],
     "tag": "point"

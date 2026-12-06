@@ -13,7 +13,13 @@
 Gas went from about $2.98 a gallon in February to $4.56 in May. That's more than 50% in three months, in a country that pumps more crude oil than any nation in history. So how did a war on the other side of the world empty American wallets? We follow the gallon: the four bills hidden inside every gallon, the 21-mile-wide Strait of Hormuz, why America's own oil doesn't protect you from world prices, why gas falls like a feather after rising like a rocket, and where prices stand now.
 
 Chapters
-{CHAPTERS}
+0:00 $2.98 to $4.56 in three months
+0:26 What's Inside a Gallon
+1:01 The World's Most Dangerous Shortcut
+1:41 Why America's Oil Doesn't Protect You
+2:11 Rockets and Feathers
+2:56 The Price That Spreads
+3:22 Where It Stands Now
 
 Sources
 - AAA national average gas prices and newsroom: https://gasprices.aaa.com/ · https://newsroom.aaa.com/2026/04/for-the-first-time-in-four-years-national-average-exceeds-4-gallon/
