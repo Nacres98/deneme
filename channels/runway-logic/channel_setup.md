@@ -23,7 +23,7 @@ Every video is researched from official sources (FAA, NTSB, ICAO, airline report
 🗺️ Why routes, hubs and schedules look the way they do
 🚆 The engineering and economics of moving people
 
-New videos every week.
+New videos twice a week.
 
 Business inquiries: [kanal iş e-postası]
 ```
@@ -34,7 +34,7 @@ Business inquiries: [kanal iş e-postası]
 | Ülke | Gerçekte yaşadığın ülke (Türkiye) |
 | Anahtar kelimeler | `aviation explained, how airlines make money, airports explained, air travel, airplane facts, air traffic control, transport explained, aviation documentary` |
 | Kitle | Hayır, çocuklara özel değil |
-| Kategori | Science & Technology |
+| Kategori | Education (yükleme sayfalarıyla aynı) |
 | Video / başlık dili | English (United States) |
 | Açıklama sonu | `Sources are linked above. Not affiliated with any airline or manufacturer.` |
 

@@ -28,7 +28,7 @@ Every video is researched from public data (BLS, Federal Reserve, company filing
 🏢 How big companies really make money
 🇺🇸 The US economy, explained simply
 
-New videos every week.
+New videos twice a week.
 
 Business inquiries: [kanal iş e-postası]
 
