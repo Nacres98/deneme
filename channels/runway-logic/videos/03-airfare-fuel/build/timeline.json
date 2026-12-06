@@ -527,7 +527,7 @@
       "chapter": "PART 3 \u00b7 WHY FARES JUMPED MORE THAN FUEL",
       "tag": "shrug",
       "_t": [
-       null
+       0.89
       ]
      },
      "end": 6.7443124999999995
@@ -780,12 +780,12 @@
       "type": "rocket",
       "at": [
        null,
-       "barely"
+       null
       ],
       "tag": "surprised",
       "_t": [
        null,
-       0.54
+       null
       ]
      },
      "end": 1.9825208333333333
@@ -1172,7 +1172,7 @@
    "voice_at": 205.997,
    "callouts": [
     {
-     "t": 1.98,
+     "t": 2.2,
      "text": ""
     },
     {
@@ -1190,12 +1190,12 @@
      "visual": {
       "type": "rocket",
       "at": [
-       "fast",
-       "down"
+       null,
+       "slowly"
       ],
       "_t": [
-       3.3,
-       4.42
+       null,
+       4.74
       ]
      },
      "end": 6.312125
