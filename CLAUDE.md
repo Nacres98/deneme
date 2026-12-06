@@ -14,3 +14,5 @@
   (not a cut of the long video), same scene schema + `headline`; hard cuts, no empty frames, under 60 s.
 - Upload panel for both channels (encrypted, claude.ai artifact): after every finished video/Short, refresh it as described in `channels/README.md` ("Yükleme paneli");
   every new video/Short must land in the upload calendar (`channels/schedule.json` rules: 2 long videos a week per channel, Shorts one a day after them).
+- Explainer videos/Shorts: follow `channels/retention_playbook.md` (consistent script, never boring, no empty frames); run
+  `python3 -m tools.explainer.qa <proj>` after every final render and fix every FAIL before sending or publishing.

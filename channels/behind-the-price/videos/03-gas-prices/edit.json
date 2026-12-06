@@ -778,5 +778,9 @@
     "tag_expr": "shrug"
    }
   ]
+ },
+ "sub_fix": {
+  "straight": "strait",
+  "pass": "passed"
  }
 }

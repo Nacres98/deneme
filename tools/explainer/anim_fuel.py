@@ -449,8 +449,16 @@ def v_rocket(img, d, T, W, H, t, dur, v):
         paste_card(img, sc, box, a0)
         return
     kr = appear(t, ET(v, 0, 0.3), 0.3); kf = appear(t, ET(v, 1, dur * 0.45), 0.3)
-    # rocket: steep line up on the left
+    ks = appear(t, 0.0, 0.3)  # the stage (both paths, both labels, rocket on the pad) is on from the first frame
     x0, y0 = cw * 0.1, ch * 0.86
+    dashed(s, (x0, y0), (x0 + cw * 0.22, y0 - ch * 0.66), R, 0.3 * ks, 4, 18, 14)
+    dashed(s, (cw * 0.58, ch * 0.18), (cw * 0.88, ch * 0.78), G, 0.3 * ks, 4, 18, 14)
+    if kr <= 0:
+        rocket_shape(s, x0, y0, 70, 0.6 * ks, -math.pi / 2 + 0.32)
+        text(s, (cw * 0.22, ch * 0.92), "UP LIKE A ROCKET", 36, c(R, 0.4 * ks), "Black")
+    if kf <= 0:
+        feather(s, cw * 0.58, ch * 0.18, 70, 0.3, 0.45 * ks)
+        text(s, (cw * 0.74, ch * 0.92), "DOWN LIKE A FEATHER", 36, c(G, 0.4 * ks), "Black")
     ur = ease(clamp((t - ET(v, 0, 0.3)) / 1.0))
     rx, ry = x0 + cw * 0.22 * ur, y0 - ch * 0.66 * ur
     s.line((x0, y0, rx, ry), fill=c(R, kr), width=10)
@@ -583,7 +591,7 @@ def v_domino(img, d, T, W, H, t, dur, v):
         w, h = 46, ch * 0.42
         ca, sa = math.cos(ang), math.sin(ang)
         P = lambda px, py: (x + w + px * ca - py * sa, gy + px * sa + py * ca)
-        col = mix((70, 84, 110), R if i else Y, fall)
+        col = mix((120, 134, 160), R if i else Y, fall)
         s.polygon([P(-w, 0), P(0, 0), P(0, -h), P(-w, -h)], fill=c(col))
         lx, ly = P(w / 2, -h * 0.5)
         text(s, (x + w / 2 + 10, gy + 50), lab, fit(lab, 34, gap - 8), c(WH, appear(t, 0.1 + i * 0.1, 0.3)), "Black")
