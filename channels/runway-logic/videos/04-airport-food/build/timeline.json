@@ -1,18 +1,22 @@
 {
- "total": 232.44999999999996,
+ "total": 207.35116666666664,
  "scenes": [
   {
    "id": "h1",
    "t0": 0.0,
-   "dur": 7.1,
+   "dur": 7.445,
    "voice_at": 0.0,
    "callouts": [
     {
-     "t": 3.44,
+     "t": 2.34,
+     "text": ""
+    },
+    {
+     "t": 3.94,
      "text": "$8"
     }
    ],
-   "voice_dur": 6.9,
+   "voice_dur": 7.245,
    "chapter": null,
    "chapter_new": false,
    "cut": true,
@@ -36,26 +40,21 @@
       ],
       "tag": "surprised",
       "_t": [
-       2.34,
-       4.3999999999999995
+       2.32,
+       4.38
       ]
      },
-     "end": 7.1000000000000005
+     "end": 7.444645833333333
     }
    ]
   },
   {
    "id": "h2",
-   "t0": 7.1,
-   "dur": 4.875,
-   "voice_at": 7.1,
-   "callouts": [
-    {
-     "t": 3.26,
-     "text": ""
-    }
-   ],
-   "voice_dur": 4.625,
+   "t0": 7.445,
+   "dur": 3.501,
+   "voice_at": 7.445,
+   "callouts": [],
+   "voice_dur": 3.251,
    "chapter": null,
    "chapter_new": false,
    "cut": true,
@@ -79,20 +78,20 @@
       "_t": [
        null,
        null,
-       1.92
+       1.2799999999999998
       ]
      },
-     "end": 4.875
+     "end": 3.5008125
     }
    ]
   },
   {
    "id": "h3",
-   "t0": 11.975,
-   "dur": 6.475,
-   "voice_at": 11.975,
+   "t0": 10.945,
+   "dur": 5.641,
+   "voice_at": 10.945,
    "callouts": [],
-   "voice_dur": 6.175,
+   "voice_dur": 5.341,
    "chapter": null,
    "chapter_new": false,
    "cut": true,
@@ -112,20 +111,20 @@
       ],
       "_t": [
        null,
-       3.6999999999999997
+       3.1399999999999997
       ]
      },
-     "end": 6.475
+     "end": 5.640604166666667
     }
    ]
   },
   {
    "id": "h4",
-   "t0": 18.45,
-   "dur": 2.925,
-   "voice_at": 18.45,
+   "t0": 16.586,
+   "dur": 2.079,
+   "voice_at": 16.586,
    "callouts": [],
-   "voice_dur": 2.425,
+   "voice_dur": 1.579,
    "chapter": null,
    "chapter_new": false,
    "cut": true,
@@ -140,26 +139,26 @@
       ],
       "accent": 1
      },
-     "end": 2.925
+     "end": 2.0789583333333335
     }
    ]
   },
   {
    "id": "s01",
-   "t0": 21.375,
-   "dur": 7.65,
-   "voice_at": 21.725,
+   "t0": 18.665,
+   "dur": 6.884,
+   "voice_at": 19.015,
    "callouts": [
     {
-     "t": 3.31,
+     "t": 2.63,
      "text": ""
     },
     {
-     "t": 5.93,
+     "t": 5.53,
      "text": ""
     }
    ],
-   "voice_dur": 6.85,
+   "voice_dur": 6.084,
    "chapter": "PART 1 \u00b7 A RESTAURANT INSIDE A FORTRESS",
    "chapter_new": true,
    "cut": false,
@@ -184,29 +183,29 @@
       "chapter": "PART 1 \u00b7 A RESTAURANT INSIDE A FORTRESS",
       "_t": [
        null,
-       5.1499999999999995
+       4.81
       ]
      },
-     "end": 7.6499999999999995
+     "end": 6.8836458333333335
     }
    ]
   },
   {
    "id": "s02",
-   "t0": 29.025,
-   "dur": 8.5,
-   "voice_at": 29.125,
+   "t0": 25.549,
+   "dur": 7.23,
+   "voice_at": 25.649,
    "callouts": [
     {
-     "t": 3.14,
+     "t": 2.5,
      "text": ""
     },
     {
-     "t": 6.22,
+     "t": 5.48,
      "text": ""
     }
    ],
-   "voice_dur": 8.05,
+   "voice_dur": 6.78,
    "chapter": "PART 1 \u00b7 A RESTAURANT INSIDE A FORTRESS",
    "chapter_new": false,
    "cut": false,
@@ -221,30 +220,30 @@
        "night"
       ],
       "_t": [
-       0.9600000000000001,
-       5.119999999999999
+       0.54,
+       4.34
       ]
      },
-     "end": 8.5
+     "end": 7.230229166666667
     }
    ]
   },
   {
    "id": "s03",
-   "t0": 37.525,
-   "dur": 9.35,
-   "voice_at": 37.625,
+   "t0": 32.779,
+   "dur": 8.02,
+   "voice_at": 32.879,
    "callouts": [
     {
-     "t": 1.68,
+     "t": 3.88,
      "text": ""
     },
     {
-     "t": 5.52,
+     "t": 5.18,
      "text": ""
     }
    ],
-   "voice_dur": 8.9,
+   "voice_dur": 7.57,
    "chapter": "PART 1 \u00b7 A RESTAURANT INSIDE A FORTRESS",
    "chapter_new": false,
    "cut": false,
@@ -259,26 +258,26 @@
        "small"
       ],
       "_t": [
-       1.12,
-       4.34
+       0.82,
+       3.86
       ]
      },
-     "end": 9.35
+     "end": 8.019708333333334
     }
    ]
   },
   {
    "id": "s04",
-   "t0": 46.875,
-   "dur": 6.85,
-   "voice_at": 46.975,
+   "t0": 40.799,
+   "dur": 5.326,
+   "voice_at": 40.899,
    "callouts": [
     {
-     "t": 3.46,
+     "t": 3.26,
      "text": ""
     }
    ],
-   "voice_dur": 6.4,
+   "voice_dur": 4.876,
    "chapter": "PART 1 \u00b7 A RESTAURANT INSIDE A FORTRESS",
    "chapter_new": false,
    "cut": false,
@@ -292,38 +291,30 @@
        "fingerprint"
       ],
       "_t": [
-       1.62,
-       4.279999999999999
+       1.12,
+       3.2399999999999998
       ]
      },
-     "end": 6.8500000000000005
+     "end": 5.326208333333334
     }
    ]
   },
   {
    "id": "s05",
-   "t0": 53.725,
-   "dur": 11.475,
-   "voice_at": 53.825,
+   "t0": 46.125,
+   "dur": 10.11,
+   "voice_at": 46.225,
    "callouts": [
     {
-     "t": 1.2,
+     "t": 3.84,
      "text": ""
     },
     {
-     "t": 4.04,
-     "text": ""
-    },
-    {
-     "t": 7.14,
-     "text": "2026"
-    },
-    {
-     "t": 8.38,
+     "t": 7.68,
      "text": "21.25"
     }
    ],
-   "voice_dur": 11.025,
+   "voice_dur": 9.66,
    "chapter": "PART 1 \u00b7 A RESTAURANT INSIDE A FORTRESS",
    "chapter_new": false,
    "cut": false,
@@ -338,20 +329,20 @@
        "minimum"
       ],
       "_t": [
-       6.039999999999999
+       4.9399999999999995
       ]
      },
-     "end": 11.475
+     "end": 10.109520833333333
     }
    ]
   },
   {
    "id": "s05b",
-   "t0": 65.2,
-   "dur": 8.925,
-   "voice_at": 65.3,
+   "t0": 56.234,
+   "dur": 8.623,
+   "voice_at": 56.334,
    "callouts": [],
-   "voice_dur": 8.475,
+   "voice_dur": 8.173,
    "chapter": "PART 1 \u00b7 A RESTAURANT INSIDE A FORTRESS",
    "chapter_new": false,
    "cut": false,
@@ -373,38 +364,38 @@
       ],
       "_t": [
        null,
-       3.52,
-       6.999999999999999
+       3.02,
+       6.88
       ]
      },
-     "end": 8.924999999999999
+     "end": 8.6234375
     }
    ]
   },
   {
    "id": "s06",
-   "t0": 74.125,
-   "dur": 10.625,
-   "voice_at": 74.475,
+   "t0": 64.858,
+   "dur": 9.902,
+   "voice_at": 65.208,
    "callouts": [
     {
-     "t": 2.29,
+     "t": 2.31,
      "text": ""
     },
     {
-     "t": 4.59,
+     "t": 4.61,
      "text": ""
     },
     {
-     "t": 6.77,
+     "t": 6.65,
      "text": ""
     },
     {
-     "t": 8.39,
+     "t": 8.11,
      "text": "18%"
     }
    ],
-   "voice_dur": 9.825,
+   "voice_dur": 9.102,
    "chapter": "PART 2 \u00b7 THE AIRPORT TAKES A CUT",
    "chapter_new": true,
    "cut": false,
@@ -420,29 +411,29 @@
       ],
       "chapter": "PART 2 \u00b7 THE AIRPORT TAKES A CUT",
       "_t": [
-       4.569999999999999
+       4.59
       ]
      },
-     "end": 10.624999999999998
+     "end": 9.902229166666666
     }
    ]
   },
   {
    "id": "s07",
-   "t0": 84.75,
-   "dur": 7.2,
-   "voice_at": 84.85,
+   "t0": 74.76,
+   "dur": 6.301,
+   "voice_at": 74.86,
    "callouts": [
     {
-     "t": 2.1,
+     "t": 1.6,
      "text": ""
     },
     {
-     "t": 4.92,
+     "t": 4.52,
      "text": ""
     }
    ],
-   "voice_dur": 6.75,
+   "voice_dur": 5.851,
    "chapter": "PART 2 \u00b7 THE AIRPORT TAKES A CUT",
    "chapter_new": false,
    "cut": false,
@@ -463,26 +454,21 @@
       ],
       "_t": [
        null,
-       1.8000000000000003,
-       5.68
+       1.3400000000000003,
+       5.18
       ]
      },
-     "end": 7.2
+     "end": 6.3014375000000005
     }
    ]
   },
   {
    "id": "s07b",
-   "t0": 91.95,
-   "dur": 7.6,
-   "voice_at": 92.05,
-   "callouts": [
-    {
-     "t": 2.66,
-     "text": ""
-    }
-   ],
-   "voice_dur": 7.15,
+   "t0": 81.061,
+   "dur": 6.023,
+   "voice_at": 81.161,
+   "callouts": [],
+   "voice_dur": 5.573,
    "chapter": "PART 2 \u00b7 THE AIRPORT TAKES A CUT",
    "chapter_new": false,
    "cut": false,
@@ -509,20 +495,20 @@
       ],
       "_t": [
        null,
-       4.46
+       3.44
       ]
      },
-     "end": 7.6000000000000005
+     "end": 6.0227916666666665
     }
    ]
   },
   {
    "id": "s08",
-   "t0": 99.55,
-   "dur": 5.175,
-   "voice_at": 99.55,
+   "t0": 87.084,
+   "dur": 5.105,
+   "voice_at": 87.084,
    "callouts": [],
-   "voice_dur": 4.575,
+   "voice_dur": 4.505,
    "chapter": "PART 2 \u00b7 THE AIRPORT TAKES A CUT",
    "chapter_new": false,
    "cut": true,
@@ -539,26 +525,22 @@
       "accent": 2,
       "tag": "think"
      },
-     "end": 5.175
+     "end": 5.1046875
     }
    ]
   },
   {
    "id": "s09",
-   "t0": 104.725,
-   "dur": 8.7,
-   "voice_at": 104.825,
+   "t0": 92.189,
+   "dur": 6.441,
+   "voice_at": 92.289,
    "callouts": [
     {
-     "t": 3.6,
+     "t": 2.58,
      "text": "$13B"
-    },
-    {
-     "t": 6.56,
-     "text": ""
     }
    ],
-   "voice_dur": 8.25,
+   "voice_dur": 5.991,
    "chapter": "PART 2 \u00b7 THE AIRPORT TAKES A CUT",
    "chapter_new": false,
    "cut": false,
@@ -574,22 +556,22 @@
       "color": "y",
       "count": 1.3
      },
-     "end": 8.7
+     "end": 6.44075
     }
    ]
   },
   {
    "id": "s10",
-   "t0": 113.425,
-   "dur": 9.4,
-   "voice_at": 113.525,
+   "t0": 98.63,
+   "dur": 8.484,
+   "voice_at": 98.73,
    "callouts": [
     {
-     "t": 7.06,
+     "t": 6.52,
      "text": "46%"
     }
    ],
-   "voice_dur": 8.95,
+   "voice_dur": 8.034,
    "chapter": "PART 2 \u00b7 THE AIRPORT TAKES A CUT",
    "chapter_new": false,
    "cut": false,
@@ -628,17 +610,17 @@
        0.0
       ]
      },
-     "end": 9.399999999999999
+     "end": 8.484124999999999
     }
    ]
   },
   {
    "id": "s11",
-   "t0": 122.825,
-   "dur": 10.525,
-   "voice_at": 122.925,
+   "t0": 107.114,
+   "dur": 8.902,
+   "voice_at": 107.214,
    "callouts": [],
-   "voice_dur": 10.075,
+   "voice_dur": 8.452,
    "chapter": "PART 2 \u00b7 THE AIRPORT TAKES A CUT",
    "chapter_new": false,
    "cut": false,
@@ -660,21 +642,21 @@
       ],
       "_t": [
        null,
-       3.7399999999999998,
-       6.96
+       2.94,
+       5.9399999999999995
       ]
      },
-     "end": 10.524999999999999
+     "end": 8.902083333333332
     }
    ]
   },
   {
    "id": "s12",
-   "t0": 133.35,
-   "dur": 6.5,
-   "voice_at": 133.7,
+   "t0": 116.016,
+   "dur": 5.633,
+   "voice_at": 116.366,
    "callouts": [],
-   "voice_dur": 5.65,
+   "voice_dur": 4.783,
    "chapter": "PART 3 \u00b7 THE RULE YOU CAN CHECK",
    "chapter_new": true,
    "cut": true,
@@ -692,38 +674,34 @@
       ],
       "chapter": "PART 3 \u00b7 THE RULE YOU CAN CHECK"
      },
-     "end": 6.5
+     "end": 5.6333125
     }
    ]
   },
   {
    "id": "s13",
-   "t0": 139.85,
-   "dur": 14.2,
-   "voice_at": 139.95,
+   "t0": 121.649,
+   "dur": 12.664,
+   "voice_at": 121.749,
    "callouts": [
     {
-     "t": 1.84,
+     "t": 2.96,
      "text": ""
     },
     {
-     "t": 5.5,
-     "text": ""
-    },
-    {
-     "t": 6.86,
+     "t": 6.66,
      "text": "$10"
     },
     {
-     "t": 8.78,
+     "t": 8.08,
      "text": "15%"
     },
     {
-     "t": 12.14,
+     "t": 11.06,
      "text": "$11.50"
     }
    ],
-   "voice_dur": 13.75,
+   "voice_dur": 12.214,
    "chapter": "PART 3 \u00b7 THE RULE YOU CAN CHECK",
    "chapter_new": false,
    "cut": false,
@@ -742,30 +720,30 @@
       ],
       "_t": [
        null,
-       5.4799999999999995,
-       6.579999999999999
+       5.18,
+       6.42
       ]
      },
-     "end": 14.2
+     "end": 12.663708333333332
     }
    ]
   },
   {
    "id": "s14",
-   "t0": 154.05,
-   "dur": 8.725,
-   "voice_at": 154.15,
+   "t0": 134.313,
+   "dur": 7.834,
+   "voice_at": 134.413,
    "callouts": [
     {
-     "t": 3.48,
+     "t": 2.86,
      "text": ""
     },
     {
-     "t": 6.1,
+     "t": 5.42,
      "text": ""
     }
    ],
-   "voice_dur": 8.275,
+   "voice_dur": 7.384,
    "chapter": "PART 3 \u00b7 THE RULE YOU CAN CHECK",
    "chapter_new": false,
    "cut": false,
@@ -781,17 +759,17 @@
       "color": "g",
       "count": 1.2
      },
-     "end": 8.725
+     "end": 7.833958333333333
     }
    ]
   },
   {
    "id": "s15",
-   "t0": 162.775,
-   "dur": 9.625,
-   "voice_at": 162.875,
+   "t0": 142.147,
+   "dur": 9.134,
+   "voice_at": 142.247,
    "callouts": [],
-   "voice_dur": 9.175,
+   "voice_dur": 8.684,
    "chapter": "PART 3 \u00b7 THE RULE YOU CAN CHECK",
    "chapter_new": false,
    "cut": false,
@@ -824,34 +802,30 @@
       ],
       "_t": [
        0.0,
-       3.78,
-       6.279999999999999
+       3.38,
+       5.88
       ]
      },
-     "end": 9.625
+     "end": 9.134270833333332
     }
    ]
   },
   {
    "id": "s16",
-   "t0": 172.4,
-   "dur": 11.55,
-   "voice_at": 172.5,
+   "t0": 151.281,
+   "dur": 10.435,
+   "voice_at": 151.381,
    "callouts": [
     {
-     "t": 3.88,
+     "t": 3.32,
      "text": "$27"
     },
     {
-     "t": 7.42,
-     "text": ""
-    },
-    {
-     "t": 8.96,
+     "t": 6.96,
      "text": ""
     }
    ],
-   "voice_dur": 11.1,
+   "voice_dur": 9.985,
    "chapter": "PART 3 \u00b7 THE RULE YOU CAN CHECK",
    "chapter_new": false,
    "cut": false,
@@ -868,22 +842,17 @@
       "count": 1.0,
       "tag": "surprised"
      },
-     "end": 11.549999999999999
+     "end": 10.434583333333332
     }
    ]
   },
   {
    "id": "s17",
-   "t0": 183.95,
-   "dur": 8.225,
-   "voice_at": 184.05,
-   "callouts": [
-    {
-     "t": 5.34,
-     "text": ""
-    }
-   ],
-   "voice_dur": 7.775,
+   "t0": 161.716,
+   "dur": 7.137,
+   "voice_at": 161.816,
+   "callouts": [],
+   "voice_dur": 6.687,
    "chapter": "PART 3 \u00b7 THE RULE YOU CAN CHECK",
    "chapter_new": false,
    "cut": false,
@@ -905,21 +874,21 @@
       ],
       "_t": [
        null,
-       3.22,
-       3.96
+       2.9,
+       3.52
       ]
      },
-     "end": 8.225
+     "end": 7.137354166666666
     }
    ]
   },
   {
    "id": "s18",
-   "t0": 192.175,
-   "dur": 8.575,
-   "voice_at": 192.525,
+   "t0": 168.853,
+   "dur": 9.252,
+   "voice_at": 169.203,
    "callouts": [],
-   "voice_dur": 7.775,
+   "voice_dur": 8.452,
    "chapter": "PART 4 \u00b7 HOW TO PAY LESS",
    "chapter_new": true,
    "cut": false,
@@ -939,30 +908,30 @@
       ],
       "chapter": "PART 4 \u00b7 HOW TO PAY LESS",
       "_t": [
-       2.57,
-       4.59
+       3.07,
+       5.31
       ]
      },
-     "end": 8.575
+     "end": 9.252083333333331
     }
    ]
   },
   {
    "id": "s19",
-   "t0": 200.75,
-   "dur": 7.25,
-   "voice_at": 200.85,
+   "t0": 178.105,
+   "dur": 6.766,
+   "voice_at": 178.205,
    "callouts": [
     {
-     "t": 2.28,
+     "t": 1.86,
      "text": ""
     },
     {
-     "t": 4.18,
+     "t": 4.04,
      "text": ""
     }
    ],
-   "voice_dur": 6.8,
+   "voice_dur": 6.316,
    "chapter": "PART 4 \u00b7 HOW TO PAY LESS",
    "chapter_new": false,
    "cut": false,
@@ -976,34 +945,30 @@
        "fountain"
       ],
       "_t": [
-       0.76,
-       4.159999999999999
+       0.33999999999999997,
+       4.02
       ]
      },
-     "end": 7.25
+     "end": 6.765833333333333
     }
    ]
   },
   {
    "id": "s20",
-   "t0": 208.0,
-   "dur": 8.525,
-   "voice_at": 208.1,
+   "t0": 184.871,
+   "dur": 8.252,
+   "voice_at": 184.971,
    "callouts": [
     {
-     "t": 2.84,
+     "t": 2.0,
      "text": ""
     },
     {
-     "t": 4.42,
-     "text": ""
-    },
-    {
-     "t": 5.38,
-     "text": ""
+     "t": 5.58,
+     "text": "3"
     }
    ],
-   "voice_dur": 8.075,
+   "voice_dur": 7.802,
    "chapter": "PART 4 \u00b7 HOW TO PAY LESS",
    "chapter_new": false,
    "cut": false,
@@ -1026,21 +991,21 @@
        "liquids"
       ],
       "_t": [
-       0.52,
-       4.3999999999999995
+       0.16000000000000003,
+       4.579999999999999
       ]
      },
-     "end": 8.524999999999999
+     "end": 8.251916666666666
     }
    ]
   },
   {
    "id": "s21",
-   "t0": 216.525,
-   "dur": 7.2,
-   "voice_at": 216.625,
+   "t0": 193.123,
+   "dur": 7.23,
+   "voice_at": 193.223,
    "callouts": [],
-   "voice_dur": 6.75,
+   "voice_dur": 6.78,
    "chapter": "PART 4 \u00b7 HOW TO PAY LESS",
    "chapter_new": false,
    "cut": false,
@@ -1057,26 +1022,22 @@
        "CHECK."
       ]
      },
-     "end": 7.2
+     "end": 7.230229166666667
     }
    ]
   },
   {
    "id": "s22",
-   "t0": 223.725,
-   "dur": 8.725,
-   "voice_at": 223.825,
+   "t0": 200.353,
+   "dur": 6.998,
+   "voice_at": 200.453,
    "callouts": [
     {
-     "t": 4.1,
-     "text": ""
-    },
-    {
-     "t": 5.22,
+     "t": 3.28,
      "text": ""
     }
    ],
-   "voice_dur": 8.275,
+   "voice_dur": 6.548,
    "chapter": "PART 4 \u00b7 HOW TO PAY LESS",
    "chapter_new": false,
    "cut": false,
@@ -1093,7 +1054,7 @@
       "sub": "SUBSCRIBE FOR THE NEXT ONE",
       "subscribe": true
      },
-     "end": 8.725
+     "end": 6.9980416666666665
     }
    ]
   }
