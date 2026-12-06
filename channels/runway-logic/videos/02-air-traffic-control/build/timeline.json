@@ -1,5 +1,5 @@
 {
- "total": 64.822,
+ "total": 358.6998958333333,
  "scenes": [
   {
    "id": "h1",
@@ -352,6 +352,1308 @@
       ]
      },
      "end": 5.2333125
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "t0": 64.822,
+   "dur": 6.884,
+   "voice_at": 65.172,
+   "callouts": [
+    {
+     "t": 3.11,
+     "text": ""
+    }
+   ],
+   "voice_dur": 6.084,
+   "chapter": "PART 2 \u00b7 THE RELAY RACE",
+   "chapter_new": true,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "relay",
+      "chapter": "PART 2 \u00b7 THE RELAY RACE"
+     },
+     "end": 6.8836458333333335
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "t0": 71.706,
+   "dur": 7.23,
+   "voice_at": 71.806,
+   "callouts": [
+    {
+     "t": 2.08,
+     "text": ""
+    },
+    {
+     "t": 4.04,
+     "text": "527"
+    }
+   ],
+   "voice_dur": 6.78,
+   "chapter": "PART 2 \u00b7 THE RELAY RACE",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "tower",
+      "counter": 527,
+      "label": "FAA CONTROL TOWERS",
+      "at": [
+       "There"
+      ],
+      "_t": [
+       3.7399999999999998
+      ]
+     },
+     "end": 7.230229166666667
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "t0": 78.936,
+   "dur": 7.648,
+   "voice_at": 79.036,
+   "callouts": [
+    {
+     "t": 3.4,
+     "text": ""
+    },
+    {
+     "t": 6.44,
+     "text": ""
+    }
+   ],
+   "voice_dur": 7.198,
+   "chapter": "PART 2 \u00b7 THE RELAY RACE",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "terminal"
+     },
+     "end": 7.648187500000001
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "t0": 86.584,
+   "dur": 6.952,
+   "voice_at": 86.684,
+   "callouts": [
+    {
+     "t": 2.64,
+     "text": ""
+    },
+    {
+     "t": 5.72,
+     "text": ""
+    }
+   ],
+   "voice_dur": 6.502,
+   "chapter": "PART 2 \u00b7 THE RELAY RACE",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "usmap"
+     },
+     "end": 6.951604166666667
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "t0": 93.536,
+   "dur": 9.088,
+   "voice_at": 93.636,
+   "callouts": [
+    {
+     "t": 2.5,
+     "text": ""
+    },
+    {
+     "t": 5.68,
+     "text": ""
+    }
+   ],
+   "voice_dur": 8.638,
+   "chapter": "PART 2 \u00b7 THE RELAY RACE",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "readback",
+      "at": [
+       "contact",
+       "reads"
+      ],
+      "_t": [
+       2.48,
+       5.88
+      ]
+     },
+     "end": 9.087833333333332
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "t0": 102.624,
+   "dur": 6.952,
+   "voice_at": 102.724,
+   "callouts": [
+    {
+     "t": 2.16,
+     "text": ""
+    },
+    {
+     "t": 5.64,
+     "text": ""
+    }
+   ],
+   "voice_dur": 6.502,
+   "chapter": "PART 2 \u00b7 THE RELAY RACE",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "relay",
+      "plus": true
+     },
+     "end": 6.951604166666667
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "t0": 109.575,
+   "dur": 2.947,
+   "voice_at": 109.925,
+   "callouts": [],
+   "voice_dur": 1.997,
+   "chapter": "PART 3 \u00b7 RULES WRITTEN IN THE SKY",
+   "chapter_new": true,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "history",
+      "mode": "intro",
+      "chapter": "PART 3 \u00b7 RULES WRITTEN IN THE SKY"
+     },
+     "end": 2.9469166666666666
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "t0": 112.522,
+   "dur": 5.744,
+   "voice_at": 112.622,
+   "callouts": [
+    {
+     "t": 3.64,
+     "text": ""
+    }
+   ],
+   "voice_dur": 5.294,
+   "chapter": "PART 3 \u00b7 RULES WRITTEN IN THE SKY",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "history",
+      "mode": "takeoff"
+     },
+     "end": 5.744166666666667
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "t0": 118.266,
+   "dur": 6.719,
+   "voice_at": 118.366,
+   "callouts": [
+    {
+     "t": 2.96,
+     "text": ""
+    }
+   ],
+   "voice_dur": 6.269,
+   "chapter": "PART 3 \u00b7 RULES WRITTEN IN THE SKY",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "history",
+      "mode": "open",
+      "at": [
+       "airways"
+      ],
+      "_t": [
+       3.96
+      ]
+     },
+     "end": 6.7193958333333335
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "t0": 124.986,
+   "dur": 8.516,
+   "voice_at": 124.986,
+   "callouts": [
+    {
+     "t": 3.62,
+     "text": "128"
+    },
+    {
+     "t": 6.16,
+     "text": ""
+    }
+   ],
+   "voice_dur": 7.616,
+   "chapter": "PART 3 \u00b7 RULES WRITTEN IN THE SKY",
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "history",
+      "mode": "collide",
+      "at": [
+       "collided",
+       "All"
+      ],
+      "_t": [
+       1.9,
+       3.44
+      ]
+     },
+     "end": 8.516145833333333
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "t0": 133.502,
+   "dur": 8.17,
+   "voice_at": 133.502,
+   "callouts": [
+    {
+     "t": 3.34,
+     "text": ""
+    },
+    {
+     "t": 4.54,
+     "text": ""
+    }
+   ],
+   "voice_dur": 7.57,
+   "chapter": "PART 3 \u00b7 RULES WRITTEN IN THE SKY",
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "history",
+      "mode": "law",
+      "at": [
+       "Congress"
+      ],
+      "_t": [
+       3.32
+      ]
+     },
+     "end": 8.169708333333334
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "t0": 141.671,
+   "dur": 3.747,
+   "voice_at": 141.771,
+   "callouts": [],
+   "voice_dur": 3.297,
+   "chapter": "PART 3 \u00b7 RULES WRITTEN IN THE SKY",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "history",
+      "mode": "legacy"
+     },
+     "end": 3.74725
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "t0": 145.419,
+   "dur": 4.469,
+   "voice_at": 145.769,
+   "callouts": [
+    {
+     "t": 1.11,
+     "text": ""
+    }
+   ],
+   "voice_dur": 3.669,
+   "chapter": "PART 4 \u00b7 THE TRAFFIC JAM IN THE SKY",
+   "chapter_new": true,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "holding",
+      "mode": "funnel",
+      "chapter": "PART 4 \u00b7 THE TRAFFIC JAM IN THE SKY"
+     },
+     "end": 4.468770833333333
+    }
+   ]
+  },
+  {
+   "id": "s21",
+   "t0": 149.887,
+   "dur": 7.23,
+   "voice_at": 149.987,
+   "callouts": [
+    {
+     "t": 3.86,
+     "text": ""
+    }
+   ],
+   "voice_dur": 6.78,
+   "chapter": "PART 4 \u00b7 THE TRAFFIC JAM IN THE SKY",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "holding",
+      "mode": "race",
+      "at": [
+       "holding"
+      ],
+      "_t": [
+       3.84
+      ]
+     },
+     "end": 7.230229166666667
+    }
+   ]
+  },
+  {
+   "id": "s22",
+   "t0": 157.118,
+   "dur": 4.119,
+   "voice_at": 157.218,
+   "callouts": [
+    {
+     "t": 1.54,
+     "text": ""
+    }
+   ],
+   "voice_dur": 3.669,
+   "chapter": "PART 4 \u00b7 THE TRAFFIC JAM IN THE SKY",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "holding",
+      "mode": "timer",
+      "at": [
+       "minute"
+      ],
+      "_t": [
+       3.0
+      ]
+     },
+     "end": 4.1187708333333335
+    }
+   ]
+  },
+  {
+   "id": "s23",
+   "t0": 161.236,
+   "dur": 8.856,
+   "voice_at": 161.336,
+   "callouts": [
+    {
+     "t": 3.68,
+     "text": "1,000"
+    },
+    {
+     "t": 6.0,
+     "text": ""
+    }
+   ],
+   "voice_dur": 8.406,
+   "chapter": "PART 4 \u00b7 THE TRAFFIC JAM IN THE SKY",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "holding",
+      "mode": "stack",
+      "at": [
+       "stacked",
+       "peeled"
+      ],
+      "_t": [
+       2.06,
+       5.9799999999999995
+      ]
+     },
+     "end": 8.855625
+    }
+   ]
+  },
+  {
+   "id": "s24",
+   "t0": 170.092,
+   "dur": 8.205,
+   "voice_at": 170.192,
+   "callouts": [
+    {
+     "t": 1.18,
+     "text": ""
+    },
+    {
+     "t": 5.0,
+     "text": ""
+    }
+   ],
+   "voice_dur": 7.755,
+   "chapter": "PART 4 \u00b7 THE TRAFFIC JAM IN THE SKY",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "holding",
+      "mode": "gate"
+     },
+     "end": 8.205479166666667
+    }
+   ]
+  },
+  {
+   "id": "b1",
+   "t0": 178.298,
+   "dur": 11.203,
+   "voice_at": 178.648,
+   "callouts": [
+    {
+     "t": 2.69,
+     "text": "2025"
+    },
+    {
+     "t": 5.83,
+     "text": "17M"
+    },
+    {
+     "t": 9.47,
+     "text": "15"
+    }
+   ],
+   "voice_dur": 10.403,
+   "chapter": "PART 5 \u00b7 THE BUSIEST DAY",
+   "chapter_new": true,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "calendar",
+      "chapter": "PART 5 \u00b7 THE BUSIEST DAY",
+      "cal": [
+       "2025",
+       "17M+",
+       "FLIGHTS"
+      ],
+      "value": 17.2,
+      "fmt": "{:.1f}M",
+      "label": "FLIGHTS IN 2025",
+      "sub": "BUSIEST YEAR IN 15+ YEARS",
+      "at": [
+       "busy",
+       "handled"
+      ],
+      "_t": [
+       0.63,
+       4.7299999999999995
+      ]
+     },
+     "end": 11.202541666666665
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "t0": 189.5,
+   "dur": 8.113,
+   "voice_at": 189.6,
+   "callouts": [
+    {
+     "t": 3.7,
+     "text": "56,676"
+    },
+    {
+     "t": 5.91,
+     "text": ""
+    }
+   ],
+   "voice_dur": 7.663,
+   "chapter": "PART 5 \u00b7 THE BUSIEST DAY",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "calendar",
+      "cal": [
+       "JULY",
+       "17",
+       "THURSDAY, 2025"
+      ],
+      "value": 56676,
+      "label": "FLIGHTS IN ONE DAY",
+      "sub": "BUSIEST DAY OF 2025",
+      "at": [
+       "busiest",
+       "Thursday"
+      ],
+      "_t": [
+       0.42000000000000004,
+       1.48
+      ]
+     },
+     "end": 8.112604166666667
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "t0": 197.613,
+   "dur": 9.088,
+   "voice_at": 197.713,
+   "callouts": [
+    {
+     "t": 5.6,
+     "text": ""
+    }
+   ],
+   "voice_dur": 8.638,
+   "chapter": "PART 5 \u00b7 THE BUSIEST DAY",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "bars",
+      "items": [
+       [
+        "AVERAGE DAY",
+        44360,
+        "w"
+       ],
+       [
+        "JULY 17, 2025",
+        56676,
+        "g"
+       ]
+      ],
+      "fmt": "{:,.0f}",
+      "title": "FLIGHTS HANDLED IN A DAY",
+      "chip": "+28% \u00b7 OUR MATH"
+     },
+     "end": 9.087833333333332
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "t0": 206.701,
+   "dur": 9.831,
+   "voice_at": 206.801,
+   "callouts": [
+    {
+     "t": 3.64,
+     "text": ""
+    },
+    {
+     "t": 5.72,
+     "text": ""
+    },
+    {
+     "t": 7.42,
+     "text": ""
+    }
+   ],
+   "voice_dur": 9.381,
+   "chapter": "PART 5 \u00b7 THE BUSIEST DAY",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "storm",
+      "at": [
+       "thunderstorms"
+      ],
+      "_t": [
+       3.62
+      ]
+     },
+     "end": 9.830874999999999
+    }
+   ]
+  },
+  {
+   "id": "b5",
+   "t0": 216.531,
+   "dur": 10.574,
+   "voice_at": 216.631,
+   "callouts": [
+    {
+     "t": 1.8,
+     "text": ""
+    },
+    {
+     "t": 5.16,
+     "text": "3.13M"
+    },
+    {
+     "t": 8.66,
+     "text": "2025"
+    }
+   ],
+   "voice_dur": 10.124,
+   "chapter": "PART 5 \u00b7 THE BUSIEST DAY",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "crowd",
+      "value": 3.13,
+      "sub": "SUNDAY AFTER THANKSGIVING 2025 \u00b7 TSA",
+      "at": [
+       "record"
+      ],
+      "_t": [
+       1.2600000000000002
+      ]
+     },
+     "end": 10.573916666666666
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "t0": 227.105,
+   "dur": 4.84,
+   "voice_at": 227.455,
+   "callouts": [
+    {
+     "t": 2.35,
+     "text": ""
+    }
+   ],
+   "voice_dur": 4.04,
+   "chapter": "PART 6 \u00b7 WHY THERE AREN'T ENOUGH CONTROLLERS",
+   "chapter_new": true,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "controller",
+      "chapter": "PART 6 \u00b7 WHY THERE AREN'T ENOUGH CONTROLLERS"
+     },
+     "end": 4.840291666666666
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "t0": 231.946,
+   "dur": 10.156,
+   "voice_at": 232.046,
+   "callouts": [
+    {
+     "t": 3.56,
+     "text": "11,000"
+    },
+    {
+     "t": 7.12,
+     "text": ""
+    }
+   ],
+   "voice_dur": 9.706,
+   "chapter": "PART 6 \u00b7 WHY THERE AREN'T ENOUGH CONTROLLERS",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "headcount",
+      "at": [
+       "FAA",
+       "target"
+      ],
+      "_t": [
+       2.56,
+       7.1
+      ]
+     },
+     "end": 10.155958333333333
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "t0": 242.102,
+   "dur": 10.481,
+   "voice_at": 242.202,
+   "callouts": [
+    {
+     "t": 2.28,
+     "text": ""
+    },
+    {
+     "t": 5.08,
+     "text": ""
+    },
+    {
+     "t": 6.78,
+     "text": ""
+    }
+   ],
+   "voice_dur": 10.031,
+   "chapter": "PART 6 \u00b7 WHY THERE AREN'T ENOUGH CONTROLLERS",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "pipeline",
+      "at": [
+       "classes",
+       "simulators",
+       "supervised"
+      ],
+      "_t": [
+       5.8,
+       6.76,
+       7.72
+      ]
+     },
+     "end": 10.481020833333332
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "t0": 252.583,
+   "dur": 7.695,
+   "voice_at": 252.683,
+   "callouts": [
+    {
+     "t": 3.04,
+     "text": ""
+    },
+    {
+     "t": 6.18,
+     "text": "56"
+    }
+   ],
+   "voice_dur": 7.245,
+   "chapter": "PART 6 \u00b7 WHY THERE AREN'T ENOUGH CONTROLLERS",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "pipeline",
+      "drops": true,
+      "retire": true,
+      "at": [
+       null,
+       null,
+       null,
+       "law"
+      ],
+      "_t": [
+       null,
+       null,
+       null,
+       4.18
+      ]
+     },
+     "end": 7.694645833333333
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "t0": 260.277,
+   "dur": 11.549,
+   "voice_at": 260.377,
+   "callouts": [
+    {
+     "t": 5.04,
+     "text": "2008"
+    },
+    {
+     "t": 8.9,
+     "text": ""
+    }
+   ],
+   "voice_dur": 11.099,
+   "chapter": "PART 6 \u00b7 WHY THERE AREN'T ENOUGH CONTROLLERS",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "bignum",
+      "value": 2028,
+      "fmt": "{:,.0f}",
+      "label": "CONTROLLER TRAINEES HIRED \u00b7 FY2025",
+      "sub": "MOST SINCE 2008 \u00b7 FAA",
+      "color": "g",
+      "count": 1.6
+     },
+     "end": 11.549145833333332
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "t0": 271.826,
+   "dur": 13.918,
+   "voice_at": 271.926,
+   "callouts": [
+    {
+     "t": 3.76,
+     "text": ""
+    },
+    {
+     "t": 6.66,
+     "text": ""
+    },
+    {
+     "t": 8.84,
+     "text": ""
+    },
+    {
+     "t": 11.48,
+     "text": ""
+    }
+   ],
+   "voice_dur": 13.468,
+   "chapter": "PART 6 \u00b7 WHY THERE AREN'T ENOUGH CONTROLLERS",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "delayboard"
+     },
+     "end": 13.917583333333333
+    }
+   ]
+  },
+  {
+   "id": "s25",
+   "t0": 285.744,
+   "dur": 4.562,
+   "voice_at": 286.094,
+   "callouts": [
+    {
+     "t": 1.41,
+     "text": ""
+    }
+   ],
+   "voice_dur": 3.762,
+   "chapter": "PART 7 \u00b7 NO RADAR OVER THE OCEAN",
+   "chapter_new": true,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "ocean",
+      "mode": "coast",
+      "chapter": "PART 7 \u00b7 NO RADAR OVER THE OCEAN"
+     },
+     "end": 4.5616458333333325
+    }
+   ]
+  },
+  {
+   "id": "s26",
+   "t0": 290.306,
+   "dur": 7.416,
+   "voice_at": 290.406,
+   "callouts": [
+    {
+     "t": 3.54,
+     "text": ""
+    }
+   ],
+   "voice_dur": 6.966,
+   "chapter": "PART 7 \u00b7 NO RADAR OVER THE OCEAN",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "ocean",
+      "mode": "reports"
+     },
+     "end": 7.416
+    }
+   ]
+  },
+  {
+   "id": "s27",
+   "t0": 297.722,
+   "dur": 7.788,
+   "voice_at": 297.822,
+   "callouts": [
+    {
+     "t": 3.72,
+     "text": ""
+    },
+    {
+     "t": 6.06,
+     "text": ""
+    }
+   ],
+   "voice_dur": 7.338,
+   "chapter": "PART 7 \u00b7 NO RADAR OVER THE OCEAN",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "ocean",
+      "mode": "tracks"
+     },
+     "end": 7.787520833333334
+    }
+   ]
+  },
+  {
+   "id": "s28",
+   "t0": 305.509,
+   "dur": 7.509,
+   "voice_at": 305.609,
+   "callouts": [
+    {
+     "t": 2.5,
+     "text": ""
+    },
+    {
+     "t": 4.88,
+     "text": ""
+    }
+   ],
+   "voice_dur": 7.059,
+   "chapter": "PART 7 \u00b7 NO RADAR OVER THE OCEAN",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "ocean",
+      "mode": "sat",
+      "at": [
+       "satellites"
+      ],
+      "_t": [
+       1.8200000000000003
+      ]
+     },
+     "end": 7.508875
+    }
+   ]
+  },
+  {
+   "id": "s29",
+   "t0": 313.018,
+   "dur": 4.515,
+   "voice_at": 313.368,
+   "callouts": [
+    {
+     "t": 3.37,
+     "text": ""
+    }
+   ],
+   "voice_dur": 3.715,
+   "chapter": "PART 8 \u00b7 THE LAST LINE OF DEFENSE",
+   "chapter_new": true,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "tcas",
+      "mode": "talk",
+      "chapter": "PART 8 \u00b7 THE LAST LINE OF DEFENSE"
+     },
+     "end": 4.515208333333333
+    }
+   ]
+  },
+  {
+   "id": "s30",
+   "t0": 317.533,
+   "dur": 10.481,
+   "voice_at": 317.633,
+   "callouts": [
+    {
+     "t": 1.48,
+     "text": ""
+    },
+    {
+     "t": 4.94,
+     "text": ""
+    },
+    {
+     "t": 6.46,
+     "text": ""
+    },
+    {
+     "t": 9.3,
+     "text": ""
+    }
+   ],
+   "voice_dur": 10.031,
+   "chapter": "PART 8 \u00b7 THE LAST LINE OF DEFENSE",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "tcas",
+      "mode": "ra",
+      "at": [
+       "climb"
+      ],
+      "_t": [
+       7.46
+      ]
+     },
+     "end": 10.481020833333332
+    }
+   ]
+  },
+  {
+   "id": "s31",
+   "t0": 328.014,
+   "dur": 4.862,
+   "voice_at": 328.114,
+   "callouts": [
+    {
+     "t": 3.14,
+     "text": "1990S"
+    }
+   ],
+   "voice_dur": 4.412,
+   "chapter": "PART 8 \u00b7 THE LAST LINE OF DEFENSE",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "tcas",
+      "mode": "stamp",
+      "at": [
+       "required"
+      ],
+      "_t": [
+       0.9600000000000001
+      ]
+     },
+     "end": 4.861791666666667
+    }
+   ]
+  },
+  {
+   "id": "s32",
+   "t0": 332.876,
+   "dur": 10.388,
+   "voice_at": 332.976,
+   "callouts": [
+    {
+     "t": 3.8,
+     "text": ""
+    },
+    {
+     "t": 4.9,
+     "text": ""
+    },
+    {
+     "t": 8.48,
+     "text": ""
+    }
+   ],
+   "voice_dur": 9.938,
+   "chapter": "PART 8 \u00b7 THE LAST LINE OF DEFENSE",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "threeideas",
+      "labels": [
+       "FLOORS",
+       "BUBBLES",
+       "THE RELAY",
+       "TCAS"
+      ],
+      "at": [
+       "Floors",
+       "bubbles",
+       "relay",
+       "computer"
+      ],
+      "_t": [
+       0.0,
+       1.1800000000000002,
+       2.32,
+       3.78
+      ]
+     },
+     "end": 10.388145833333333
+    }
+   ]
+  },
+  {
+   "id": "s33",
+   "t0": 343.264,
+   "dur": 10.342,
+   "voice_at": 343.364,
+   "callouts": [
+    {
+     "t": 2.2,
+     "text": ""
+    },
+    {
+     "t": 6.1,
+     "text": ""
+    },
+    {
+     "t": 7.84,
+     "text": ""
+    }
+   ],
+   "voice_dur": 9.892,
+   "chapter": "PART 8 \u00b7 THE LAST LINE OF DEFENSE",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "tcas",
+      "mode": "cross",
+      "at": [
+       "probably"
+      ],
+      "_t": [
+       5.52
+      ]
+     },
+     "end": 10.341708333333333
+    }
+   ]
+  },
+  {
+   "id": "s34",
+   "t0": 353.606,
+   "dur": 5.094,
+   "voice_at": 353.706,
+   "callouts": [
+    {
+     "t": 2.84,
+     "text": ""
+    }
+   ],
+   "voice_dur": 4.644,
+   "chapter": "PART 8 \u00b7 THE LAST LINE OF DEFENSE",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "title",
+      "lines": [
+       "RUNWAY LOGIC"
+      ],
+      "accent": 0,
+      "sub": "THE HIDDEN SYSTEMS BEHIND FLYING"
+     },
+     "end": 5.094
     }
    ]
   }

@@ -1,0 +1,531 @@
+1
+00:00:00,000 --> 00:00:03,439
+Right now, about 5,500 planes are flying over
+
+2
+00:00:03,439 --> 00:00:04,259
+the United States.
+
+3
+00:00:04,889 --> 00:00:07,389
+There are no painted lanes up there, no
+
+4
+00:00:07,389 --> 00:00:09,330
+traffic lights, no brakes.
+
+5
+00:00:10,012 --> 00:00:12,393
+And yet, on an average day, the FAA
+
+6
+00:00:12,393 --> 00:00:16,152
+handles more than 44,000 flights, and they almost
+
+7
+00:00:16,152 --> 00:00:16,932
+never touch.
+
+8
+00:00:17,600 --> 00:00:20,521
+The secret is an invisible system, lanes you
+
+9
+00:00:20,521 --> 00:00:23,680
+can't see, bubbles around every plane, and a
+
+10
+00:00:23,680 --> 00:00:25,320
+relay race between control rooms.
+
+11
+00:00:26,070 --> 00:00:27,089
+Here's how it actually works.
+
+12
+00:00:28,314 --> 00:00:29,594
+Welcome to runway logic.
+
+13
+00:00:30,353 --> 00:00:32,113
+Think of the sky as a giant stack
+
+14
+00:00:32,113 --> 00:00:32,634
+of floors.
+
+15
+00:00:33,740 --> 00:00:36,640
+Planes are given a floor, an altitude, and
+
+16
+00:00:36,640 --> 00:00:39,460
+usually at least a thousand feet separates one
+
+17
+00:00:39,460 --> 00:00:40,400
+floor from the next.
+
+18
+00:00:41,249 --> 00:00:43,749
+Even planes going in opposite directions get different
+
+19
+00:00:43,749 --> 00:00:46,429
+floors, like a highway with the two sides
+
+20
+00:00:46,429 --> 00:00:47,789
+stacked on top of each other.
+
+21
+00:00:48,572 --> 00:00:51,572
+Then, on the same floor, every plane carries
+
+22
+00:00:51,572 --> 00:00:52,512
+an invisible bubble.
+
+23
+00:00:53,433 --> 00:00:55,954
+Near airports, it's about 3 miles wide.
+
+24
+00:00:56,713 --> 00:00:58,833
+Up at cruising altitude, about 5.
+
+25
+00:00:59,689 --> 00:01:02,609
+A controller's whole job in one sentence, never
+
+26
+00:01:02,609 --> 00:01:03,948
+let two bubbles touch.
+
+27
+00:01:05,171 --> 00:01:07,792
+No single person watches your flight from start
+
+28
+00:01:07,792 --> 00:01:08,352
+to finish.
+
+29
+00:01:09,152 --> 00:01:10,871
+It's passed along like a baton.
+
+30
+00:01:11,805 --> 00:01:13,885
+At the gate and on the runway, you
+
+31
+00:01:13,885 --> 00:01:14,865
+belong to the tower.
+
+32
+00:01:15,566 --> 00:01:18,105
+There are 527 FAA towers.
+
+33
+00:01:19,036 --> 00:01:21,596
+A few minutes after takeoff, you're handed to
+
+34
+00:01:21,596 --> 00:01:25,096
+the approach and departure controllers, who juggle everything
+
+35
+00:01:25,096 --> 00:01:25,796
+near the airport.
+
+36
+00:01:26,683 --> 00:01:29,724
+Then, at cruise, one of 21 big regional
+
+37
+00:01:29,724 --> 00:01:32,804
+centers takes over, each one sliced into sectors.
+
+38
+00:01:33,635 --> 00:01:35,036
+Every border is a handoff.
+
+39
+00:01:36,135 --> 00:01:38,135
+Contact the next controller on this frequency.
+
+40
+00:01:39,195 --> 00:01:41,495
+The pilot reads it back, word for word.
+
+41
+00:01:42,724 --> 00:01:44,884
+On a cross -country flight, you might be
+
+42
+00:01:44,884 --> 00:01:47,864
+passed along more than a dozen times, and
+
+43
+00:01:47,864 --> 00:01:48,784
+you'd never notice.
+
+44
+00:01:49,924 --> 00:01:51,364
+It wasn't always like this.
+
+45
+00:01:52,621 --> 00:01:56,262
+On June 30, 1956, two airliners left Los
+
+46
+00:01:56,262 --> 00:01:57,501
+Angeles minutes apart.
+
+47
+00:01:58,365 --> 00:02:00,525
+Back then, much of the sky was uncontrolled.
+
+48
+00:02:01,325 --> 00:02:03,525
+Pilots could fly off airways and simply look
+
+49
+00:02:03,525 --> 00:02:04,325
+out for each other.
+
+50
+00:02:04,986 --> 00:02:07,686
+Over the Grand Canyon, the two planes collided.
+
+51
+00:02:08,545 --> 00:02:11,545
+All 128 people on board were killed.
+
+52
+00:02:13,502 --> 00:02:14,942
+The shock changed everything.
+
+53
+00:02:15,742 --> 00:02:18,602
+Two years later, Congress created the Federal Aviation
+
+54
+00:02:18,602 --> 00:02:20,502
+Agency, today's FAA.
+
+55
+00:02:21,770 --> 00:02:23,631
+Many of the rules you just saw exist
+
+56
+00:02:23,631 --> 00:02:24,730
+because of that day.
+
+57
+00:02:25,769 --> 00:02:28,629
+So, what happens when too many planes arrive
+
+58
+00:02:28,629 --> 00:02:29,069
+at once?
+
+59
+00:02:29,986 --> 00:02:31,686
+You can't park a plane in the air.
+
+60
+00:02:32,306 --> 00:02:34,586
+So controllers send it into a holding pattern,
+
+61
+00:02:35,067 --> 00:02:36,326
+a racetrack in the sky.
+
+62
+00:02:37,217 --> 00:02:37,897
+Lower down.
+
+63
+00:02:38,637 --> 00:02:40,537
+Each straight leg takes about one minute.
+
+64
+00:02:41,336 --> 00:02:44,716
+And when several planes wait, they're stacked, each
+
+65
+00:02:44,716 --> 00:02:47,856
+one 1,000 feet above the next, peeled off
+
+66
+00:02:47,856 --> 00:02:49,456
+from the bottom one at a time.
+
+67
+00:02:50,192 --> 00:02:52,652
+Often the smarter move happens before takeoff.
+
+68
+00:02:53,532 --> 00:02:55,652
+Keep the plane at the gate, where waiting
+
+69
+00:02:55,652 --> 00:02:57,312
+doesn't burn fuel in the air.
+
+70
+00:02:58,647 --> 00:03:00,108
+So how busy can it get?
+
+71
+00:03:00,907 --> 00:03:04,807
+In 2025, the FAA handled more than 17
+
+72
+00:03:04,807 --> 00:03:08,247
+million flights, its busiest year in over 15
+
+73
+00:03:08,247 --> 00:03:08,608
+years.
+
+74
+00:03:09,599 --> 00:03:13,259
+The single busiest day was Thursday, July 17th,
+
+75
+00:03:13,299 --> 00:03:16,759
+56,676 flights.
+
+76
+00:03:17,712 --> 00:03:20,393
+That's almost 30% more than an average day,
+
+77
+00:03:20,832 --> 00:03:23,852
+squeezed through the same sky, the same runways,
+
+78
+00:03:24,772 --> 00:03:25,772
+and the same controllers.
+
+79
+00:03:26,800 --> 00:03:27,940
+Summer is the hardest.
+
+80
+00:03:28,720 --> 00:03:29,280
+More flights.
+
+81
+00:03:30,040 --> 00:03:31,800
+And afternoon thunderstorms that close.
+
+82
+00:03:32,520 --> 00:03:33,480
+Whole chunks of sky.
+
+83
+00:03:34,040 --> 00:03:35,900
+So traffic has to squeeze around them.
+
+84
+00:03:36,631 --> 00:03:37,091
+And people.
+
+85
+00:03:37,790 --> 00:03:40,371
+The record for travelers screened at U.S. airports
+
+86
+00:03:40,371 --> 00:03:44,290
+in one day is 3.13 million on the
+
+87
+00:03:44,290 --> 00:03:46,031
+Sunday after Thanksgiving 2025.
+
+88
+00:03:47,455 --> 00:03:48,715
+Which raises a question.
+
+89
+00:03:49,555 --> 00:03:50,915
+Who's watching all of this?
+
+90
+00:03:52,045 --> 00:03:55,605
+As of spring 2026, the FAA had about
+
+91
+00:03:55,605 --> 00:03:57,846
+11,000 fully certified controllers.
+
+92
+00:03:58,846 --> 00:04:00,965
+Its own target is more than 12,500.
+
+93
+00:04:02,201 --> 00:04:03,401
+Why not just hire more?
+
+94
+00:04:04,002 --> 00:04:06,461
+Because it takes years to fully train one.
+
+95
+00:04:07,282 --> 00:04:10,901
+Several years of classes, simulators, and supervised work
+
+96
+00:04:10,901 --> 00:04:11,841
+on live traffic.
+
+97
+00:04:12,682 --> 00:04:14,822
+Many trainees never make it to the end,
+
+98
+00:04:15,242 --> 00:04:17,362
+and at the other end, the law says
+
+99
+00:04:17,362 --> 00:04:19,242
+controllers must retire at 56.
+
+100
+00:04:20,377 --> 00:04:23,076
+The FAA hired more than 2,000 trainees in
+
+101
+00:04:23,076 --> 00:04:26,177
+2025, the most since 2008.
+
+102
+00:04:27,237 --> 00:04:29,677
+But with people leaving, even that isn't expected
+
+103
+00:04:29,677 --> 00:04:30,937
+to close the gap quickly.
+
+104
+00:04:31,925 --> 00:04:34,526
+So, a lot of controllers work over time,
+
+105
+00:04:35,146 --> 00:04:37,605
+and when a facility is short -staffed, the
+
+106
+00:04:37,605 --> 00:04:40,605
+fix is simple and frustrating, fewer planes are
+
+107
+00:04:40,605 --> 00:04:43,026
+let through, which is one reason your flight
+
+108
+00:04:43,026 --> 00:04:45,005
+can be delayed on a clear, sunny day.
+
+109
+00:04:46,093 --> 00:04:48,473
+Now fly out over the Atlantic, and the
+
+110
+00:04:48,473 --> 00:04:49,493
+radar runs out.
+
+111
+00:04:50,406 --> 00:04:53,946
+For decades, controllers there worked partly blind, using
+
+112
+00:04:53,946 --> 00:04:56,966
+position reports that came roughly every 14 minutes.
+
+113
+00:04:57,822 --> 00:05:00,021
+So the ocean got its own invisible highways,
+
+114
+00:05:00,701 --> 00:05:03,601
+a fresh set of parallel tracks drawn every
+
+115
+00:05:03,601 --> 00:05:04,641
+day around the winds.
+
+116
+00:05:05,608 --> 00:05:09,788
+Since 2019, satellites have changed the game, picking
+
+117
+00:05:09,788 --> 00:05:12,209
+up a plane's position about every eight seconds.
+
+118
+00:05:13,367 --> 00:05:15,887
+And if everything else fails, the planes can
+
+119
+00:05:15,887 --> 00:05:16,728
+talk to each other.
+
+120
+00:05:17,632 --> 00:05:20,853
+A system called TSAS watches the planes nearby.
+
+121
+00:05:21,772 --> 00:05:24,092
+If two get too close, it gives one
+
+122
+00:05:24,092 --> 00:05:27,212
+pilot, climb, and the other, descend.
+
+123
+00:05:28,113 --> 00:05:30,213
+In the U.S., it's been required on airliners
+
+124
+00:05:30,213 --> 00:05:32,253
+since the early 1990s.
+
+125
+00:05:32,975 --> 00:05:36,776
+Floors, bubbles, a relay of controllers, and a
+
+126
+00:05:36,776 --> 00:05:38,555
+computer as a final safety net.
+
+127
+00:05:39,656 --> 00:05:42,216
+That's why a sky this busy stays this
+
+128
+00:05:42,216 --> 00:05:42,516
+safe.
+
+129
+00:05:43,363 --> 00:05:45,563
+Next time you look up and see two
+
+130
+00:05:45,563 --> 00:05:50,084
+contrails crossing, remember, they're probably a thousand feet
+
+131
+00:05:50,084 --> 00:05:52,463
+apart and someone's watching both.
+
+132
+00:05:53,706 --> 00:05:56,545
+Follow runway logic for more of the hidden
+
+133
+00:05:56,545 --> 00:05:57,946
+systems behind flying.
