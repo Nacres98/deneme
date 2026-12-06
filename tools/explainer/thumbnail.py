@@ -106,9 +106,54 @@ def popcorn(v, T, out):
     base.save(out, quality=92)
 
 
+def radar(v, T, out):
+    """Radar scope with two blips on a collision line, big question on the right, Pip reacting."""
+    from tools.explainer import pip
+    from tools.explainer.anim_avi import plane_top, dashed, GRN, OR, RD
+    img = gradient(W, H, T["bg"]).convert("RGB")
+    d = ImageDraw.Draw(img, "RGBA")
+    cx, cy, R = 330, 380, 300
+    glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    ImageDraw.Draw(glow).ellipse((cx - R - 60, cy - R - 60, cx + R + 60, cy + R + 60), fill=GRN + (70,))
+    img.paste(glow.filter(ImageFilter.GaussianBlur(60)), (0, 0), glow.filter(ImageFilter.GaussianBlur(60)))
+    d.ellipse((cx - R, cy - R, cx + R, cy + R), fill=(6, 20, 14, 255), outline=GRN + (200,), width=6)
+    for k in (1, 2, 3):
+        r = R * k / 4
+        d.ellipse((cx - r, cy - r, cx + r, cy + r), outline=GRN + (60,), width=3)
+    import math
+    sw = -0.6
+    for k in range(30):
+        a1 = sw - k * 0.03
+        d.polygon([(cx, cy), (cx + math.cos(a1) * R, cy + math.sin(a1) * R), (cx + math.cos(a1 - 0.03) * R, cy + math.sin(a1 - 0.03) * R)], fill=GRN + (int(70 * (1 - k / 30)),))
+    for bx, by in ((cx - 150, cy + 120), (cx + 160, cy - 170), (cx - 60, cy - 200), (cx + 120, cy + 180), (cx - 220, cy - 40)):
+        d.ellipse((bx - 7, by - 7, bx + 7, by + 7), fill=GRN + (230,))
+    p1, p2 = (cx - 190, cy + 20), (cx + 190, cy + 20)
+    dashed(d, (p1[0] + 40, p1[1]), (p2[0] - 40, p2[1]), RD, 1.0, 7, 22, 12)
+    plane_top(d, p1[0], p1[1], 0, 48, OR); plane_top(d, p2[0], p2[1], math.pi, 48, OR)
+    d.text((cx, cy - 70), "?", font=F(150, "Black"), fill=RD + (255,), anchor="mm", stroke_width=8, stroke_fill=(5, 10, 20, 255))
+    y = 70
+    for word, c in v["words"]:
+        size = 118; f = F(size, "Black")
+        while f.getlength(word) > 560 and size > 40:
+            size -= 4; f = F(size, "Black")
+        d.text((1240, y), word, font=f, fill=T[c] + (255,), anchor="rt", stroke_width=7, stroke_fill=(5, 10, 20, 255))
+        y += size + 8
+    if v.get("small"):
+        f = F(42, "Black"); tw = f.getlength(v["small"])
+        d.rounded_rectangle((1240 - tw - 40, y + 16, 1240, y + 88), 14, fill=T[v.get("pill", "g")] + (255,))
+        d.text((1240 - tw / 2 - 20, y + 52), v["small"], font=f, fill=(10, 10, 10, 255), anchor="mm")
+    p = pip.draw_pose(v.get("pip", "surprised"), 0.6, 0.3, -1)
+    p = p.crop(p.getbbox())
+    p = p.resize((int(p.width * 270 / p.height), 270), Image.LANCZOS)
+    img.paste(p, (700 - p.width // 2, H - p.height + 20), p)
+    img.save(out, quality=92)
+
+
 def make(v, T, out):
     if v.get("layout") == "seats":
         return seats(v, T, out)
+    if v.get("layout") == "radar":
+        return radar(v, T, out)
     if v.get("layout") == "popcorn":
         return popcorn(v, T, out)
     img = gradient(W, H, v.get("bg", T["bg"]))

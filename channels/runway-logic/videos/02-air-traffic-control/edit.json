@@ -616,5 +616,61 @@
     "sub": "THE HIDDEN SYSTEMS BEHIND FLYING"
    }
   }
- ]
+ ],
+ "thumbnail": {
+  "variants": [
+   {
+    "layout": "radar",
+    "words": [
+     [
+      "44,000",
+      "g"
+     ],
+     [
+      "FLIGHTS",
+      "w"
+     ],
+     [
+      "A DAY",
+      "w"
+     ]
+    ],
+    "small": "WHY NO CRASH?"
+   },
+   {
+    "layout": "radar",
+    "words": [
+     [
+      "WHY",
+      "w"
+     ],
+     [
+      "NO",
+      "g"
+     ],
+     [
+      "CRASH?",
+      "w"
+     ]
+    ],
+    "small": "THE HIDDEN SYSTEM",
+    "pill": "y"
+   },
+   {
+    "layout": "radar",
+    "words": [
+     [
+      "INVISIBLE",
+      "w"
+     ],
+     [
+      "HIGHWAYS",
+      "g"
+     ]
+    ],
+    "small": "ABOVE YOUR HEAD",
+    "pill": "y"
+   }
+  ]
+ }
 }
