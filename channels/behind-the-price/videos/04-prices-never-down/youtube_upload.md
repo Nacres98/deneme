@@ -15,11 +15,11 @@ Inflation is "down" from its 2022 peak. So why does a grocery run still cost mor
 
 Chapters
 0:00 Inflation is down. So why is everything still expensive?
-0:22 Down Doesn't Mean Back
+0:23 Down Doesn't Mean Back
 0:56 Why It Feels Worse
-1:32 The Prices That Did Fall
+1:33 The Prices That Did Fall
 2:18 Why the Staircase Never Drops
-3:08 The Twist
+3:09 The Twist
 
 Sources (all BLS series are the official Consumer Price Index / average prices; FRED pages mirror the BLS data)
 - BLS Consumer Price Index home: https://www.bls.gov/cpi/
