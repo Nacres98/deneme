@@ -15,7 +15,10 @@ Same sandwich, same brand. Before security it's cheap; after security it can cos
 
 Chapters
 0:00 Same sandwich, double the price
-CHAPTERS_FINAL
+0:18 A Restaurant Inside a Fortress
+1:04 The Airport Takes a Cut
+1:56 The Rule You Can Check
+2:48 How to Pay Less
 
 Sources
 - Port Authority of NY & NJ, airport minimum wage 2026 ($21.25): https://www.panynj.gov/content/dam/airports/index/amended-airport-minimum-wage-2025.pdf
