@@ -759,15 +759,26 @@ def make_voice(proj, spec, draft):
     return vdir
 
 
+SUB_FIX = {"yata": "IATA", "iata": "IATA", "eia": "EIA", "iea": "IEA"}  # whisper mishearings of acronyms
+
+
+def _fix_words(words):
+    for w in words:
+        core = re.sub(r"[^\w]", "", w["w"]).lower()
+        if core in SUB_FIX:
+            w["w"] = re.sub(r"[\w]+", SUB_FIX[core], w["w"], count=1)
+    return words
+
+
 def scene_words(vdir, sid):
     """Whisper word timings of a scene's narration (cached next to the wav)."""
     cache = vdir / f"{sid}.words.json"
     wav = vdir / f"{sid}.wav"
     if cache.exists() and cache.stat().st_mtime >= wav.stat().st_mtime:
-        return merge_split_numbers(json.loads(cache.read_text()))
+        return _fix_words(merge_split_numbers(json.loads(cache.read_text())))
     words = voice.whisper_words(wav)
     cache.write_text(json.dumps(words))
-    return merge_split_numbers(words)
+    return _fix_words(merge_split_numbers(words))
 
 
 def merge_split_numbers(words):

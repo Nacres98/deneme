@@ -1,0 +1,1332 @@
+{
+ "total": 255.99999999999997,
+ "scenes": [
+  {
+   "id": "h1",
+   "t0": 0.0,
+   "dur": 6.0,
+   "voice_at": 0.0,
+   "callouts": [
+    {
+     "t": 2.02,
+     "text": ""
+    }
+   ],
+   "voice_dur": 5.8,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "seesaw",
+      "fare0": 180,
+      "fare1": 220,
+      "chip_note": "ILLUSTRATIVE FARE",
+      "at": [
+       "shockingly"
+      ],
+      "tag": "surprised",
+      "_t": [
+       2.0
+      ]
+     },
+     "end": 6.0
+    }
+   ]
+  },
+  {
+   "id": "h2",
+   "t0": 6.0,
+   "dur": 6.45,
+   "voice_at": 6.0,
+   "callouts": [
+    {
+     "t": 3.02,
+     "text": "22%"
+    }
+   ],
+   "voice_dur": 6.25,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "bignum",
+      "value": 22.4,
+      "fmt": "+{:.1f}%",
+      "label": "US AIRLINE FARES VS. A YEAR EARLIER",
+      "sub": "BLS CONSUMER PRICE INDEX \u00b7 SEPT 2026",
+      "color": "y",
+      "count": 1.4
+     },
+     "end": 6.45
+    }
+   ]
+  },
+  {
+   "id": "h3",
+   "t0": 12.45,
+   "dur": 8.3,
+   "voice_at": 12.45,
+   "callouts": [
+    {
+     "t": 3.14,
+     "text": ""
+    },
+    {
+     "t": 5.88,
+     "text": ""
+    }
+   ],
+   "voice_dur": 8.05,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "rocket",
+      "at": [
+       "fuel",
+       "cheaper"
+      ],
+      "tag": "shrug",
+      "_t": [
+       1.2000000000000002,
+       5.86
+      ]
+     },
+     "end": 8.3
+    }
+   ]
+  },
+  {
+   "id": "h4",
+   "t0": 20.75,
+   "dur": 4.9,
+   "voice_at": 20.75,
+   "callouts": [
+    {
+     "t": 3.04,
+     "text": ""
+    }
+   ],
+   "voice_dur": 4.65,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "fueltank",
+      "mode": "coins",
+      "label": "FROM THE BARREL TO YOUR BOARDING PASS",
+      "at": [
+       "barrel"
+      ],
+      "_t": [
+       0.86
+      ]
+     },
+     "end": 4.9
+    }
+   ]
+  },
+  {
+   "id": "h5",
+   "t0": 25.65,
+   "dur": 2.725,
+   "voice_at": 25.65,
+   "callouts": [],
+   "voice_dur": 2.225,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "title",
+      "lines": [
+       "FOLLOW",
+       "THE FUEL"
+      ],
+      "accent": 1
+     },
+     "end": 2.725
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "t0": 28.375,
+   "dur": 11.725,
+   "voice_at": 28.725,
+   "callouts": [
+    {
+     "t": 1.29,
+     "text": ""
+    },
+    {
+     "t": 3.91,
+     "text": ""
+    },
+    {
+     "t": 6.13,
+     "text": ""
+    },
+    {
+     "t": 9.69,
+     "text": ""
+    }
+   ],
+   "voice_dur": 10.925,
+   "chapter": "PART 1 \u00b7 A FUEL TANK WITH WINGS",
+   "chapter_new": true,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "fueltank",
+      "mode": "fill",
+      "at": [
+       "wings"
+      ],
+      "chapter": "PART 1 \u00b7 A FUEL TANK WITH WINGS",
+      "_t": [
+       6.109999999999999
+      ]
+     },
+     "end": 11.725
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "t0": 40.1,
+   "dur": 9.225,
+   "voice_at": 40.2,
+   "callouts": [
+    {
+     "t": 3.22,
+     "text": ""
+    },
+    {
+     "t": 5.58,
+     "text": "800"
+    }
+   ],
+   "voice_dur": 8.775,
+   "chapter": "PART 1 \u00b7 A FUEL TANK WITH WINGS",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "fueltank",
+      "mode": "counter",
+      "rate": 800,
+      "hours": 1,
+      "sub": "APPROXIMATE \u00b7 SINGLE-AISLE JET AT CRUISE",
+      "at": [
+       "burns"
+      ],
+      "_t": [
+       4.84
+      ]
+     },
+     "end": 9.225
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "t0": 49.325,
+   "dur": 7.575,
+   "voice_at": 49.425,
+   "callouts": [
+    {
+     "t": 2.24,
+     "text": "5"
+    },
+    {
+     "t": 4.2,
+     "text": "4,000"
+    }
+   ],
+   "voice_dur": 7.125,
+   "chapter": "PART 1 \u00b7 A FUEL TANK WITH WINGS",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "fueltank",
+      "mode": "route",
+      "rate": 800,
+      "hours": 5,
+      "sub": "OUR MATH \u00b7 APPROXIMATE",
+      "at": [
+       "coast"
+      ],
+      "_t": [
+       0.62
+      ]
+     },
+     "end": 7.575
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "t0": 56.9,
+   "dur": 11.5,
+   "voice_at": 57.0,
+   "callouts": [
+    {
+     "t": 2.0,
+     "text": ""
+    },
+    {
+     "t": 4.44,
+     "text": ""
+    },
+    {
+     "t": 7.38,
+     "text": ""
+    },
+    {
+     "t": 8.62,
+     "text": ""
+    }
+   ],
+   "voice_dur": 11.05,
+   "chapter": "PART 1 \u00b7 A FUEL TANK WITH WINGS",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "costpie",
+      "from": 25,
+      "to": 33,
+      "at": [
+       "quarter",
+       "third"
+      ],
+      "_t": [
+       4.42,
+       9.9
+      ]
+     },
+     "end": 11.5
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "t0": 68.4,
+   "dur": 8.6,
+   "voice_at": 68.75,
+   "callouts": [
+    {
+     "t": 3.39,
+     "text": ""
+    },
+    {
+     "t": 5.11,
+     "text": ""
+    }
+   ],
+   "voice_dur": 7.8,
+   "chapter": "PART 2 \u00b7 THE PRICE SHOCK",
+   "chapter_new": true,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "strait",
+      "mode": "danger",
+      "warn": "OIL SHIPPING DISRUPTED",
+      "at": [
+       "disrupted"
+      ],
+      "chapter": "PART 2 \u00b7 THE PRICE SHOCK",
+      "_t": [
+       5.09
+      ]
+     },
+     "end": 8.6
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "t0": 77.0,
+   "dur": 8.325,
+   "voice_at": 77.1,
+   "callouts": [
+    {
+     "t": 3.58,
+     "text": ""
+    },
+    {
+     "t": 6.5,
+     "text": "$200"
+    }
+   ],
+   "voice_dur": 7.875,
+   "chapter": "PART 2 \u00b7 THE PRICE SHOCK",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "linechart",
+      "points": [
+       [
+        2,
+        99,
+        "\u2248 $99"
+       ],
+       [
+        4,
+        209,
+        "$209"
+       ]
+      ],
+      "xlabels": [
+       "FEB",
+       "APR"
+      ],
+      "tip": false,
+      "ymax": 250,
+      "title": "JET FUEL \u00b7 $ PER BARREL \u00b7 2026",
+      "at": [
+       "Jet",
+       "April"
+      ],
+      "_t": [
+       0.0,
+       4.96
+      ]
+     },
+     "end": 8.325
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "t0": 85.325,
+   "dur": 14.65,
+   "voice_at": 85.425,
+   "callouts": [
+    {
+     "t": 2.62,
+     "text": ""
+    },
+    {
+     "t": 4.9,
+     "text": "$230"
+    },
+    {
+     "t": 8.54,
+     "text": "$386"
+    },
+    {
+     "t": 10.34,
+     "text": "2026"
+    },
+    {
+     "t": 12.28,
+     "text": "68%"
+    }
+   ],
+   "voice_dur": 14.2,
+   "chapter": "PART 2 \u00b7 THE PRICE SHOCK",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "pump",
+      "values": [
+       2.3,
+       3.86
+      ],
+      "labels": [
+       "SEPT 2025",
+       "SEPT 2026"
+      ],
+      "chips": [
+       null,
+       "+68%"
+      ],
+      "unit": "JET FUEL \u00b7 PER GALLON",
+      "title": "WHAT US AIRLINES PAID",
+      "at": [
+       "paid",
+       "three"
+      ],
+      "_t": [
+       2.2,
+       null
+      ]
+     },
+     "end": 14.649999999999999
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "t0": 99.975,
+   "dur": 13.6,
+   "voice_at": 100.075,
+   "callouts": [
+    {
+     "t": 3.46,
+     "text": "$6,000"
+    }
+   ],
+   "voice_dur": 13.15,
+   "chapter": "PART 2 \u00b7 THE PRICE SHOCK",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "calc",
+      "rows": [
+       "4,000 GAL \u00d7 $1.56",
+       "= $6,240 MORE",
+       "\u00f7 160 SEATS",
+       "= \u2248 $39 EACH"
+      ],
+      "at": [
+       "math",
+       "more",
+       "Split",
+       "roughly"
+      ],
+      "_t": [
+       0.6799999999999999,
+       4.699999999999999,
+       7.3,
+       10.26
+      ]
+     },
+     "end": 13.6
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "t0": 113.575,
+   "dur": 6.825,
+   "voice_at": 113.925,
+   "callouts": [
+    {
+     "t": 3.61,
+     "text": ""
+    }
+   ],
+   "voice_dur": 6.025,
+   "chapter": "PART 3 \u00b7 WHY FARES JUMPED MORE THAN FUEL",
+   "chapter_new": true,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "fueltank",
+      "mode": "split",
+      "label": "\u2248 $39 PER SEAT \u00b7 BUT FARES ROSE MORE",
+      "at": [
+       "hurts"
+      ],
+      "chapter": "PART 3 \u00b7 WHY FARES JUMPED MORE THAN FUEL",
+      "tag": "shrug",
+      "_t": [
+       null
+      ]
+     },
+     "end": 6.825
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "t0": 120.4,
+   "dur": 5.1,
+   "voice_at": 120.5,
+   "callouts": [
+    {
+     "t": 1.12,
+     "text": ""
+    }
+   ],
+   "voice_dur": 4.65,
+   "chapter": "PART 3 \u00b7 WHY FARES JUMPED MORE THAN FUEL",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "board",
+      "cut": [
+       1,
+       3
+      ],
+      "label": "FEWER FLIGHTS \u00b7 EXAMPLE BOARD",
+      "at": [
+       "flew",
+       "less"
+      ],
+      "_t": [
+       3.2399999999999998,
+       3.52
+      ]
+     },
+     "end": 5.1000000000000005
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "t0": 125.5,
+   "dur": 10.125,
+   "voice_at": 125.6,
+   "callouts": [],
+   "voice_dur": 9.675,
+   "chapter": "PART 3 \u00b7 WHY FARES JUMPED MORE THAN FUEL",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "list",
+      "title": "AIRLINES FLEW LESS",
+      "items": [
+       "UNITED: \u2248 5% OF ITS FLYING",
+       "DELTA: \u2248 3.5 POINTS",
+       "SOUTHWEST: PLANNED GROWTH HALVED"
+      ],
+      "at": [
+       "United",
+       "Delta",
+       "Southwest"
+      ],
+      "_t": [
+       0.0,
+       3.84,
+       6.8
+      ]
+     },
+     "end": 10.125
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "t0": 135.625,
+   "dur": 10.25,
+   "voice_at": 135.725,
+   "callouts": [
+    {
+     "t": 2.7,
+     "text": ""
+    },
+    {
+     "t": 5.68,
+     "text": ""
+    },
+    {
+     "t": 7.0,
+     "text": ""
+    }
+   ],
+   "voice_dur": 9.8,
+   "chapter": "PART 3 \u00b7 WHY FARES JUMPED MORE THAN FUEL",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "board",
+      "label": "EXAMPLE: THE CHEAP, OFF-PEAK FLIGHTS GO FIRST",
+      "at": [
+       "first",
+       "off-peak",
+       "thin",
+       "barely"
+      ],
+      "_t": [
+       0.6,
+       null,
+       5.38,
+       6.279999999999999
+      ]
+     },
+     "end": 10.25
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "t0": 145.875,
+   "dur": 13.75,
+   "voice_at": 145.975,
+   "callouts": [
+    {
+     "t": 1.78,
+     "text": ""
+    },
+    {
+     "t": 4.46,
+     "text": ""
+    }
+   ],
+   "voice_dur": 13.3,
+   "chapter": "PART 3 \u00b7 WHY FARES JUMPED MORE THAN FUEL",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "buckets",
+      "boxes": [
+       [
+        "Q",
+        "$89"
+       ],
+       [
+        "M",
+        "$149"
+       ],
+       [
+        "H",
+        "$219"
+       ],
+       [
+        "B",
+        "$309"
+       ],
+       [
+        "Y",
+        "$412"
+       ]
+      ],
+      "close": 2,
+      "chip": "EXAMPLE PRICES",
+      "caption": "SCARCE SEATS \u00b7 CHEAP BOXES GO FIRST",
+      "sub_at": "pushed",
+      "at": [
+       "scarce",
+       "sell"
+      ],
+      "_t": [
+       7.159999999999999,
+       8.88
+      ],
+      "_tsub": 11.040000000000001
+     },
+     "end": 13.75
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "t0": 159.625,
+   "dur": 8.225,
+   "voice_at": 159.975,
+   "callouts": [
+    {
+     "t": 3.23,
+     "text": "488"
+    },
+    {
+     "t": 6.15,
+     "text": "270"
+    }
+   ],
+   "voice_dur": 7.425,
+   "chapter": "PART 4 \u00b7 ROCKETS AND FEATHERS, AIRLINE EDITION",
+   "chapter_new": true,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "pump",
+      "start": 4.88,
+      "values": [
+       4.88,
+       2.7
+      ],
+      "labels": [
+       "APRIL PEAK",
+       "JUNE"
+      ],
+      "unit": "JET FUEL \u00b7 PER GALLON",
+      "title": "US JET FUEL INDEX",
+      "at": [
+       "dropped",
+       "seventy"
+      ],
+      "chapter": "PART 4 \u00b7 ROCKETS AND FEATHERS, AIRLINE EDITION",
+      "_t": [
+       2.39,
+       null
+      ]
+     },
+     "end": 8.225
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "t0": 167.85,
+   "dur": 2.825,
+   "voice_at": 167.95,
+   "callouts": [],
+   "voice_dur": 2.375,
+   "chapter": "PART 4 \u00b7 ROCKETS AND FEATHERS, AIRLINE EDITION",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "rocket",
+      "at": [
+       null,
+       "barely"
+      ],
+      "tag": "surprised",
+      "_t": [
+       null,
+       0.9
+      ]
+     },
+     "end": 2.825
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "t0": 170.675,
+   "dur": 10.975,
+   "voice_at": 170.775,
+   "callouts": [
+    {
+     "t": 3.16,
+     "text": ""
+    },
+    {
+     "t": 4.44,
+     "text": ""
+    },
+    {
+     "t": 8.16,
+     "text": ""
+    }
+   ],
+   "voice_dur": 10.525,
+   "chapter": "PART 4 \u00b7 ROCKETS AND FEATHERS, AIRLINE EDITION",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "seesaw",
+      "fare0": 180,
+      "fare1": 260,
+      "chip_note": "ILLUSTRATIVE FARE",
+      "title": "\u201cSUPPLY AND DEMAND\u201d",
+      "at": [
+       "seats"
+      ],
+      "_t": [
+       8.540000000000001
+      ]
+     },
+     "end": 10.975
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "t0": 181.65,
+   "dur": 9.6,
+   "voice_at": 181.75,
+   "callouts": [
+    {
+     "t": 2.8,
+     "text": ""
+    },
+    {
+     "t": 4.2,
+     "text": ""
+    },
+    {
+     "t": 5.42,
+     "text": ""
+    },
+    {
+     "t": 7.04,
+     "text": ""
+    }
+   ],
+   "voice_dur": 9.15,
+   "chapter": "PART 4 \u00b7 ROCKETS AND FEATHERS, AIRLINE EDITION",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "board",
+      "cut": [
+       0,
+       2,
+       4
+      ],
+      "label": "SCHEDULES ARE SET MONTHS AHEAD",
+      "at": [
+       "cut",
+       "overnight",
+       "months"
+      ],
+      "_t": [
+       1.2800000000000002,
+       2.78,
+       5.079999999999999
+      ]
+     },
+     "end": 9.6
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "t0": 191.25,
+   "dur": 6.45,
+   "voice_at": 191.35,
+   "callouts": [
+    {
+     "t": 3.42,
+     "text": ""
+    }
+   ],
+   "voice_dur": 6.0,
+   "chapter": "PART 4 \u00b7 ROCKETS AND FEATHERS, AIRLINE EDITION",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "pump",
+      "start": 2.7,
+      "values": [
+       4.37
+      ],
+      "labels": [
+       "SEPT 2026 \u00b7 RECORD MONTH"
+      ],
+      "chips": [
+       "RECORD"
+      ],
+      "unit": "JET FUEL \u00b7 PER GALLON",
+      "title": "A SECOND SPIKE",
+      "at": [
+       "spiked"
+      ],
+      "_t": [
+       1.0
+      ]
+     },
+     "end": 6.45
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "t0": 197.7,
+   "dur": 5.475,
+   "voice_at": 198.05,
+   "callouts": [
+    {
+     "t": 1.77,
+     "text": ""
+    }
+   ],
+   "voice_dur": 4.675,
+   "chapter": "PART 5 \u00b7 SO AIRLINES MUST BE RICH?",
+   "chapter_new": true,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "moneybag",
+      "at": [
+       "Not"
+      ],
+      "chapter": "PART 5 \u00b7 SO AIRLINES MUST BE RICH?",
+      "tag": "shrug",
+      "_t": [
+       3.63
+      ]
+     },
+     "end": 5.475
+    }
+   ]
+  },
+  {
+   "id": "s21",
+   "t0": 203.175,
+   "dur": 11.85,
+   "voice_at": 203.275,
+   "callouts": [
+    {
+     "t": 1.62,
+     "text": "$6B"
+    },
+    {
+     "t": 3.82,
+     "text": ""
+    },
+    {
+     "t": 5.74,
+     "text": ""
+    },
+    {
+     "t": 7.76,
+     "text": ""
+    },
+    {
+     "t": 9.9,
+     "text": ""
+    }
+   ],
+   "voice_dur": 11.4,
+   "chapter": "PART 5 \u00b7 SO AIRLINES MUST BE RICH?",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "moneybag",
+      "label": "RECORD REVENUE \u00b7 LOWER PROFIT FORECASTS",
+      "at": [
+       "record"
+      ],
+      "_t": [
+       7.3999999999999995
+      ]
+     },
+     "end": 11.85
+    }
+   ]
+  },
+  {
+   "id": "s22",
+   "t0": 215.025,
+   "dur": 5.425,
+   "voice_at": 215.125,
+   "callouts": [
+    {
+     "t": 2.86,
+     "text": ""
+    }
+   ],
+   "voice_dur": 4.975,
+   "chapter": "PART 5 \u00b7 SO AIRLINES MUST BE RICH?",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "fueltank",
+      "mode": "coins",
+      "at": [
+       "straight"
+      ],
+      "_t": [
+       2.84
+      ]
+     },
+     "end": 5.425
+    }
+   ]
+  },
+  {
+   "id": "s23",
+   "t0": 220.45,
+   "dur": 3.7,
+   "voice_at": 220.8,
+   "callouts": [],
+   "voice_dur": 2.9,
+   "chapter": "PART 6 \u00b7 HOW TO PAY LESS RIGHT NOW",
+   "chapter_new": true,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "threeideas",
+      "chapter": "PART 6 \u00b7 HOW TO PAY LESS RIGHT NOW",
+      "tag": "think",
+      "labels": [
+       "BOOK EARLY",
+       "SHIFT A DAY",
+       "KNOW THE PATTERN"
+      ]
+     },
+     "end": 3.7
+    }
+   ]
+  },
+  {
+   "id": "s24",
+   "t0": 224.15,
+   "dur": 4.9,
+   "voice_at": 224.25,
+   "callouts": [],
+   "voice_dur": 4.45,
+   "chapter": "PART 6 \u00b7 HOW TO PAY LESS RIGHT NOW",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "buckets",
+      "boxes": [
+       [
+        "Q",
+        "$89"
+       ],
+       [
+        "M",
+        "$149"
+       ],
+       [
+        "H",
+        "$219"
+       ],
+       [
+        "B",
+        "$309"
+       ],
+       [
+        "Y",
+        "$412"
+       ]
+      ],
+      "chip": "EXAMPLE PRICES",
+      "caption": "EARLY: THE CHEAP BOXES ARE OPEN",
+      "sub_at": "open",
+      "_tsub": 3.34
+     },
+     "end": 4.9
+    }
+   ]
+  },
+  {
+   "id": "s25",
+   "t0": 229.05,
+   "dur": 6.675,
+   "voice_at": 229.15,
+   "callouts": [
+    {
+     "t": 1.82,
+     "text": ""
+    },
+    {
+     "t": 4.82,
+     "text": ""
+    }
+   ],
+   "voice_dur": 6.225,
+   "chapter": "PART 6 \u00b7 HOW TO PAY LESS RIGHT NOW",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "daystrip",
+      "title": "SHIFT BY ONE DAY",
+      "days": [
+       [
+        "THU",
+        ""
+       ],
+       [
+        "FRI",
+        ""
+       ],
+       [
+        "SAT",
+        ""
+       ],
+       [
+        "SUN",
+        ""
+       ],
+       [
+        "MON",
+        ""
+       ]
+      ],
+      "marks": [
+       [
+        1,
+        "PEAK DAY",
+        "busy"
+       ],
+       [
+        2,
+        "CAN BE CHEAPER",
+        "quiet"
+       ]
+      ],
+      "at": [
+       "dates",
+       "cheaper"
+      ],
+      "_t": [
+       1.8000000000000003,
+       4.8
+      ]
+     },
+     "end": 6.675
+    }
+   ]
+  },
+  {
+   "id": "s26",
+   "t0": 235.725,
+   "dur": 5.875,
+   "voice_at": 235.825,
+   "callouts": [
+    {
+     "t": 2.32,
+     "text": ""
+    }
+   ],
+   "voice_dur": 5.425,
+   "chapter": "PART 6 \u00b7 HOW TO PAY LESS RIGHT NOW",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "rocket",
+      "at": [
+       "up",
+       "slowly"
+      ],
+      "_t": [
+       2.9,
+       4.1
+      ]
+     },
+     "end": 5.875
+    }
+   ]
+  },
+  {
+   "id": "s27",
+   "t0": 241.6,
+   "dur": 8.85,
+   "voice_at": 241.7,
+   "callouts": [
+    {
+     "t": 3.74,
+     "text": ""
+    },
+    {
+     "t": 6.58,
+     "text": ""
+    }
+   ],
+   "voice_dur": 8.4,
+   "chapter": "PART 6 \u00b7 HOW TO PAY LESS RIGHT NOW",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "fueltank",
+      "mode": "split",
+      "at": [
+       "splitting"
+      ],
+      "_t": [
+       3.72
+      ]
+     },
+     "end": 8.85
+    }
+   ]
+  },
+  {
+   "id": "s28",
+   "t0": 250.45,
+   "dur": 5.55,
+   "voice_at": 250.55,
+   "callouts": [
+    {
+     "t": 2.7,
+     "text": ""
+    }
+   ],
+   "voice_dur": 5.1,
+   "chapter": "PART 6 \u00b7 HOW TO PAY LESS RIGHT NOW",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "title",
+      "lines": [
+       "RUNWAY",
+       "LOGIC"
+      ],
+      "accent": 1,
+      "sub": "FOLLOW FOR MORE",
+      "subscribe": true
+     },
+     "end": 5.55
+    }
+   ]
+  }
+ ]
+}

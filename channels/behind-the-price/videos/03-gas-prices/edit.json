@@ -20,7 +20,12 @@
   "h2": 0.15,
   "h3": 0.25,
   "h4": 0.2,
-  "h5": 0.5
+  "h5": 0.5,
+  "s11": 0.6,
+  "s22": 0.7,
+  "s25": 0.9,
+  "s20": 0.6,
+  "s12": 0.5
  },
  "subtitles": true,
  "ambient": true,
@@ -108,7 +113,7 @@
     "type": "rocket",
     "at": [
      "wallet",
-     "follow"
+     "fell"
     ],
     "tag": "shrug"
    }
@@ -342,9 +347,9 @@
     ],
     "accent": 0,
     "at": [
-     "largest",
-     "history",
-     "markets"
+     "called",
+     "supply",
+     "history"
     ]
    },
    "source": "IEA via AP (reported)"
@@ -381,8 +386,8 @@
     "title": "CRUDE OIL · $ PER BARREL · 2026",
     "at": [
      "went",
-     "more",
-     "spring"
+     "January",
+     "more"
     ]
    },
    "source": "AP / Fortune (reported)"
@@ -446,7 +451,7 @@
     "mode": "equal",
     "at": [
      "less",
-     "world"
+     "pay"
     ]
    }
   },
@@ -504,7 +509,7 @@
     "mode": "bars",
     "at": [
      "rise",
-     "fall"
+     "times"
     ]
    },
    "source": "FTC working paper 302"
@@ -535,8 +540,8 @@
     "label": "FOR GAS TO SETTLE BACK",
     "sub": "ST. LOUIS FED MODEL · 2026",
     "at": [
-     "model",
-     "settle"
+     "Fed",
+     "take"
     ]
    },
    "source": "St. Louis Fed (2026)"
@@ -689,7 +694,7 @@
     "highlight": 0,
     "stamp": [
      "≈ 21 MILES",
-     "THE SHORTCUT INSIDE YOUR GALLON"
+     "IN EVERY GALLON"
     ],
     "at": [
      null,

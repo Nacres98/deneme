@@ -30,7 +30,11 @@
   "h2": 0.2,
   "h3": 0.25,
   "h4": 0.25,
-  "h5": 0.5
+  "h5": 0.5,
+  "s09": 0.8,
+  "s17": 0.6,
+  "s26": 0.6,
+  "s12": 0.5
  },
  "callout_skip": [
   "fuel",
@@ -248,9 +252,9 @@
     ],
     "at": [
      "math",
-     "more",
+     "fuel",
      "Split",
-     "roughly"
+     "seats"
     ]
    },
    "source": "our math, illustrative"
@@ -275,8 +279,8 @@
    "visual": {
     "type": "board",
     "cut": [
-     1,
-     3
+     5,
+     2
     ],
     "label": "FEWER FLIGHTS · EXAMPLE BOARD",
     "at": [
@@ -402,7 +406,7 @@
     "chip_note": "ILLUSTRATIVE FARE",
     "title": "“SUPPLY AND DEMAND”",
     "at": [
-     "seats"
+     "supply"
     ]
    },
    "source": "Delta CEO (reported)"
@@ -458,7 +462,8 @@
      "Not"
     ],
     "chapter": "PART 5 · SO AIRLINES MUST BE RICH?",
-    "tag": "shrug"
+    "tag": "shrug",
+    "label": "SWIMMING IN MONEY?"
    }
   },
   {
@@ -488,14 +493,14 @@
    "id": "s23",
    "text": "So how do you fly for less right now?",
    "visual": {
-    "type": "threeideas",
+    "type": "statement",
+    "lines": [
+     "HOW DO YOU",
+     "FLY FOR LESS?"
+    ],
+    "accent": 1,
     "chapter": "PART 6 · HOW TO PAY LESS RIGHT NOW",
-    "tag": "think",
-    "labels": [
-     "BOOK EARLY",
-     "SHIFT A DAY",
-     "KNOW THE PATTERN"
-    ]
+    "tag": "think"
    }
   },
   {
@@ -582,8 +587,8 @@
    "visual": {
     "type": "rocket",
     "at": [
-     "up",
-     "slowly"
+     "fast",
+     "down"
     ]
    }
   },

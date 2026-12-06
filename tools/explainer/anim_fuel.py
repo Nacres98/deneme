@@ -241,7 +241,7 @@ def v_strait(img, d, T, W, H, t, dur, v):
             dashed(l, M(LANE[i]), M(LANE[i + 1]), WH, 0.18, 2, 12, 12)
         text(l, M((0.16, 0.36)), "PERSIAN GULF", 26, c((170, 210, 240), 0.8), "ExtraBold")
         text(l, M((0.88, 0.47)), "GULF OF OMAN", 26, c((170, 210, 240), 0.8), "ExtraBold")
-        text(l, M((0.5, 0.12)), "IRAN", 30, c(LAND_D), "Black")
+        text(l, M((0.3, 0.13)), "IRAN", 30, c(LAND_D), "Black")
         text(l, M((0.2, 0.85)), "ARABIAN PENINSULA", 26, c(LAND_D), "Black")
         # tankers along the lane
         speed = {"danger": 0.0, "calm": 0.025}.get(mode, 0.05)
@@ -264,7 +264,9 @@ def v_strait(img, d, T, W, H, t, dur, v):
             l.polygon([(wx, wy - 46), (wx + 42, wy + 30), (wx - 42, wy + 30)], fill=c(Y, kw))
             text(l, (wx, wy + 6), "!", 44, c(INK, kw), "Black")
             lab = v.get("warn", "SHIPPING DISRUPTED" if mode == "danger" else "ATTACKS ON SHIPS STILL REPORTED")
-            text(l, (mw / 2, ch - 50), lab, fit(lab, 40, mw - 80), c(R, kw), "Black", stroke=4)
+            fs_ = fit(lab, 40, mw - 120); tw_ = F(fs_, "Black").getlength(lab)
+            l.rounded_rectangle((mw / 2 - tw_ / 2 - 24, ch - 50 - fs_ * 0.75, mw / 2 + tw_ / 2 + 24, ch - 50 + fs_ * 0.75), 16, fill=c((14, 20, 32), 0.85 * max(kw, 0.6 * (mode == "calm"))))
+            text(l, (mw / 2, ch - 50), lab, fs_, c(R if mode == "danger" else Y, max(kw, 0.7 * (mode == "calm"))), "Black", stroke=4)
         if mode in ("ruler", "zoom"):
             kr = appear(t, ET(v, 1 if mode == "zoom" else 0, dur * 0.4), 0.6)
             a_, b_ = M((0.6, 0.37)), M((0.6, 0.47))
