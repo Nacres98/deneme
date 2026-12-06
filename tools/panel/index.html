@@ -87,10 +87,11 @@ pre{white-space:pre-wrap;word-break:break-word;background:light-dark(#f1f4f8,#0a
 .checks li{margin:4px 0}
 .del{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:12px}.btn.danger{background:transparent;color:#e5484d;border:1.5px solid #e5484d}.btn.danger.solid{background:#e5484d;color:#fff}.done{display:inline-block;padding:3px 10px;border-radius:999px;font-size:13px;font-weight:600;border:1.5px solid var(--sup);color:inherit}
 .up{margin-top:28px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 24px}.up ol{margin:8px 0 0;padding-left:22px}.up li{padding:6px 0;border-bottom:1px solid var(--line)}.up li:last-child{border:0}
-.kinds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-top:20px;padding:6px;border-radius:14px;background:var(--card);border:1px solid var(--line)}
+.kinds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:20px;padding:6px;border-radius:14px;background:var(--card);border:1px solid var(--line)}
 .kind{min-height:48px;border:0;border-radius:10px;background:transparent;color:var(--ink);font-weight:600;font-size:16px}
 .kind span{display:inline-block;min-width:26px;padding:1px 8px;margin-left:6px;border-radius:999px;background:var(--line);font-size:13px}
 .kind[aria-selected=true]{background:var(--acc);color:var(--accInk)}.kind[aria-selected=true] span{background:rgba(0,0,0,.15)}
+.cal{margin:18px 0}.callist{list-style:none;padding:0;margin:8px 0}.calday{margin:16px 0 6px;font-weight:800;text-transform:capitalize}.calrow{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:8px 10px;border-radius:12px;background:rgba(127,127,127,.07);margin:4px 0}.calrow.mine{outline:1.5px solid var(--acc)}.caltime{font-weight:800;min-width:52px}.plan{margin:10px 0 0}
 .shorts-of{margin-top:12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}.chip{display:inline-block;padding:3px 10px;border-radius:999px;background:rgba(127,127,127,.16);font-size:13px}
 .slate.short .slatehead{grid-template-columns:minmax(0,260px) minmax(0,1fr)}.slate.short .hero{aspect-ratio:9/16}
 .slate.short .thumbs figure{flex:0 0 160px}.slate.short .thumbs img{aspect-ratio:9/16}
@@ -203,7 +204,7 @@ async function start(){
   route();
 }
 function route(){
-  const h=location.hash.slice(1);KIND=h.endsWith('-shorts')?'short':'long';const slug=h.replace(/-shorts$/,'');
+  const h=location.hash.slice(1);KIND=h.endsWith('-shorts')?'short':h.endsWith('-cal')?'cal':'long';const slug=h.replace(/-(shorts|cal)$/,'');
   const i=Math.max(0,M.channels.findIndex(c=>c.slug===slug));CH=i;
   document.querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-selected',String(+t.dataset.i===i)));
   const c=M.channels[i],r=document.documentElement.style;r.setProperty('--navy',c.colors.bg);r.setProperty('--acc',c.colors.accent);r.setProperty('--sup',c.colors.support);
@@ -223,11 +224,12 @@ function render(c){
     ${c.about?`<details><summary>Kanal açıklaması (Özelleştirme → Temel bilgiler)</summary><pre>${esc(c.about)}</pre><button class="btn sm" data-copy="about">Kopyala</button></details>`:''}
   </article>
   ${(()=>{const n=k=>vis(c).filter(v=>kindOf(v)===k).length;
-    return `<div class="kinds" role="tablist"><button class="kind" role="tab" data-kind="long" aria-selected="${KIND==='long'}">Uzun videolar <span>${n('long')}</span></button><button class="kind" role="tab" data-kind="short" aria-selected="${KIND==='short'}">Shorts <span>${n('short')}</span></button></div>`})()}
-  ${(()=>{const mine=c.videos.filter(v=>kindOf(v)===KIND),live=mine.filter(v=>!isDel(c,v));const word=KIND==='short'?'Short':'uzun video';
+    return `<div class="kinds" role="tablist"><button class="kind" role="tab" data-kind="long" aria-selected="${KIND==='long'}">Uzun videolar <span>${n('long')}</span></button><button class="kind" role="tab" data-kind="short" aria-selected="${KIND==='short'}">Shorts <span>${n('short')}</span></button><button class="kind" role="tab" data-kind="cal" aria-selected="${KIND==='cal'}">Yükleme takvimi <span>${calEvents().length}</span></button></div>`})()}
+  ${KIND==='cal'?calendarView():''}
+  ${KIND==='cal'?'':(()=>{const mine=c.videos.filter(v=>kindOf(v)===KIND),live=mine.filter(v=>!isDel(c,v));const word=KIND==='short'?'Short':'uzun video';
     return live.length?c.videos.map((v,k)=>isDel(c,v)||kindOf(v)!==KIND?'':slate(c,v,k)).join(''):`<div class="empty"><h3>Bekleyen ${word} yok</h3><p>${mine.length?`Hazır ${word}ların hepsini indirip sildin. Yenisi hazırlandığında burada görünecek.`:`Bu kanalın ilk ${word}su hazırlandığında burada görünecek.`}</p></div>`})()}
-  <section class="up"><h3>Sırada · ${KIND==='short'?'Shorts':'uzun videolar'}</h3>${(c.upcoming||[]).filter(u=>(u.kind||'long')===KIND).length?`<ol>${c.upcoming.filter(u=>(u.kind||'long')===KIND).map(u=>`<li><b>${esc(u.title)}</b> <span class="muted">${esc(u.note||'')}</span></li>`).join('')}</ol>`:`<p class="muted">Şu an planlanmış başka video yok.</p>`}
-  ${(()=>{const n=c.videos.filter(v=>isDel(c,v)&&kindOf(v)===KIND).length;return n?`<p class="muted">${n} ${KIND==='short'?'Short':'video'} panelden silindi.</p>`:''})()}</section>`;
+  ${KIND==='cal'?'':`<section class="up"><h3>Sırada · ${KIND==='short'?'Shorts':'uzun videolar'}</h3>${(c.upcoming||[]).filter(u=>(u.kind||'long')===KIND).length?`<ol>${c.upcoming.filter(u=>(u.kind||'long')===KIND).map(u=>`<li><b>${esc(u.title)}</b> <span class="muted">${esc(u.note||'')}</span></li>`).join('')}</ol>`:`<p class="muted">Şu an planlanmış başka video yok.</p>`}
+  ${(()=>{const n=c.videos.filter(v=>isDel(c,v)&&kindOf(v)===KIND).length;return n?`<p class="muted">${n} ${KIND==='short'?'Short':'video'} panelden silindi.</p>`:''})()}</section>`}`;
   if(banner)urlOf(banner.file).then(u=>{const e=$('#bn');if(e)e.style.backgroundImage=`url("${u}")`});
   if(c.brand[0])urlOf(c.brand[0].file).then(u=>{const e=$('#av');if(e)e.src=u});
   document.querySelectorAll('[data-thumb]').forEach(im=>{const [k,t]=im.dataset.thumb.split('-');urlOf(c.videos[k].thumbs[t].file).then(u=>im.src=u)});
@@ -245,6 +247,7 @@ function slate(c,v,k){const dd=ST.downloaded[uid(c,v)];
       <div class="facts"><div><span class="muted">Süre</span><b>${mmss(v.duration)}</b></div>${kindOf(v)==='short'?'<div><span class="muted">Format</span><b>9:16</b></div>':`<div><span class="muted">Bölüm</span><b>${v.chapters.length}</b></div>`}<div><span class="muted">Render</span><b style="font-size:15px">${esc(v.built||'–')}</b></div></div>
       <div class="dl">${v.files.map((f,j)=>`<button class="dlb ${j===0?'primary':''}" data-file="${k}-${j}"><span>${esc(f.label)}</span><small>${mb(f.file.size)}</small></button><div class="bar hide" id="bar-${k}-${j}"><i></i></div>`).join('')}</div>
       <div class="del">${dd?`<span class="done">İndirildi · ${esc(dd)}</span>`:''}<button class="btn danger sm" data-del="${k}">Panelden sil</button><span id="ask-${k}"></span></div>
+      ${v.plan?`<p class="plan">Planlanan yükleme: <b>${esc(trWhen(v.plan.tr))}</b> <span class="muted">(TR) · ${esc(v.plan.et)}</span></p>`:''}
       ${v.uploaded_url?`<p><a href="${esc(v.uploaded_url)}">YouTube'da aç</a></p>`:''}
       ${kindOf(v)==='long'?shortsBox(c,v,k):''}
     </div>
@@ -265,6 +268,17 @@ function slate(c,v,k){const dd=ST.downloaded[uid(c,v)];
   </div></article>`;
 }
 
+function trWhen(iso){const d=new Date(iso);try{return d.toLocaleDateString('tr-TR',{timeZone:'Europe/Istanbul',weekday:'long',day:'numeric',month:'long',year:'numeric'})+' · '+d.toLocaleTimeString('tr-TR',{timeZone:'Europe/Istanbul',hour:'2-digit',minute:'2-digit'})}catch(_){return iso.slice(0,16).replace('T',' ')}}
+function calEvents(){const S=M.schedule||{};return (S.events||[]).filter(e=>!ST.deleted.includes(e.uid))}
+function calendarView(){const S=M.schedule||{};const ev=calEvents();let lastDay='';
+  const rules=(S.rules||[]).map(r=>`<li><b>${esc(r.name)}</b>: uzun video her <b>${esc(r.long_day)}</b> ${esc(r.long_tr_winter)} (TR, kış) / ${esc(r.long_tr_summer)} (TR, yaz) · ABD Doğu ${esc(r.long_et)}. Shorts uzun videodan ${r.offsets.join(', ')} gün sonra ${esc(r.short_tr_winter)} (kış) / ${esc(r.short_tr_summer)} (yaz) · ABD Doğu ${esc(r.short_et)}.</li>`).join('');
+  const rows=ev.map(e=>{const d=new Date(e.tr);const day=d.toLocaleDateString('tr-TR',{timeZone:'Europe/Istanbul',weekday:'long',day:'numeric',month:'long',year:'numeric'});
+    const tm=d.toLocaleTimeString('tr-TR',{timeZone:'Europe/Istanbul',hour:'2-digit',minute:'2-digit'});const head=day!==lastDay?`<li class="calday">${esc(day)}</li>`:'';lastDay=day;
+    return head+`<li class="calrow ${e.ch===M.channels[CH].slug?'mine':''}"><span class="caltime">${esc(tm)}</span><span class="chip">${esc(e.name)}</span><span class="badge ${e.kind==='short'?'wip':''}">${e.kind==='short'?'Short':'Uzun video'}</span><span>${esc(e.title)}</span><span class="muted">${esc(e.et)}</span></li>`}).join('');
+  return `<section class="cal"><h3>Genel yükleme programı</h3><ul class="checks">${rules}</ul>${(S.why||[]).length?`<details><summary>Neden bu saatler?</summary><ul>${S.why.map(w=>`<li>${esc(w)}</li>`).join('')}</ul></details>`:''}
+    <p class="muted">${esc(S.dst||'')}</p>
+    <h3>Takvim · Türkiye saati</h3>${rows?`<ul class="callist">${rows}</ul>`:'<p class="muted">Planlanacak video yok.</p>'}
+    <p class="muted">Takvim her panel güncellemesinde yeniden hesaplanır: yüklenen videolar düşer, kalanlar sıradaki boş günlere kayar.</p></section>`}
 function shortsBox(c,v,k){const sh=v.shorts||[];const rq=ST.requests[uid(c,v)];
   if(sh.length)return `<div class="shorts-of"><span class="muted">Bu videonun Shorts'ları (${sh.length}):</span> ${sh.map(t=>`<span class="chip">${esc(t)}</span>`).join(' ')}</div>`;
   if(rq)return `<div class="shorts-of"><span class="badge wip">Shorts istendi · ${esc(rq.at||'')}</span> <span class="muted">Claude bir sonraki oturumda hazırlar.</span> <button class="btn ghost sm" data-shmsg="${k}">Mesajı kopyala</button> <button class="btn ghost sm" data-shno="${k}">İsteği geri al</button></div>`;
@@ -283,8 +297,8 @@ async function save(f,barId,mark){
 }
 document.addEventListener('click',async e=>{
   const b=e.target.closest('button');if(!b||!M)return;const c=M.channels[CH];
-  if(b.classList.contains('tab')){location.hash=M.channels[+b.dataset.i].slug+(KIND==='short'?'-shorts':'');return}
-  if(b.dataset.kind){location.hash=c.slug+(b.dataset.kind==='short'?'-shorts':'');return}
+  if(b.classList.contains('tab')){location.hash=M.channels[+b.dataset.i].slug+(KIND==='short'?'-shorts':KIND==='cal'?'-cal':'');return}
+  if(b.dataset.kind){location.hash=c.slug+(b.dataset.kind==='short'?'-shorts':b.dataset.kind==='cal'?'-cal':'');return}
   if(b.dataset.brand){save(c.brand[+b.dataset.brand].file);return}
   if(b.dataset.file){const [k,j]=b.dataset.file.split('-');const v=c.videos[k];save(v.files[j].file,'bar-'+k+'-'+j,v.files[j].kind==='video'?uid(c,v):null);return}
   if(b.dataset.tdl){const [k,j]=b.dataset.tdl.split('-');save(c.videos[k].thumbs[j].file);return}

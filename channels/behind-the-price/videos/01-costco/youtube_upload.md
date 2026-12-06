@@ -46,4 +46,4 @@ costco, how costco makes money, costco membership, costco business model, costco
   If the final uses the ElevenLabs voice, this still does not need the label: it is a narrator, not a real person's voice.
 - Audience: not made for kids · Comments: on
 - End screen: subscribe + "best for viewer" video (after we have more videos)
-- Schedule: Tue–Thu, 15:00–17:00 US Eastern (22:00–00:00 Turkey time)
+- Schedule: see the panel "Yükleme takvimi" (long videos 15:00 US Eastern = 23:00 Turkey time in winter, 22:00 in US summer time)

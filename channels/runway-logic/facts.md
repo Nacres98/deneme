@@ -48,3 +48,4 @@ Official pages (faa.gov) are not reachable from the build container; figures com
 | Becoming fully certified takes years (CBS: "roughly four years"; varies by facility) | reported | https://www.cbsnews.com/news/air-traffic-controller-shortage-government-shutdown |
 | Controllers must retire at 56 (Public Law 92-297, 1972) | confirmed (FAA CAMI report) | https://www.faa.gov/data_research/research/med_humanfacs/oamtechreports/2000s/2005/0506 |
 | Hiring alone is projected not to close the gap because of expected departures | reported (Flying, on the FAA plan) | https://www.flyingmag.com/faa-unveils-atc-staffing-blueprint |
+| TCAS II resolution advisories are coordinated between two equipped aircraft so they don't manoeuvre in the same direction | confirmed (FAA) | FAA AC 120-55C, https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC%20120-55C.pdf |

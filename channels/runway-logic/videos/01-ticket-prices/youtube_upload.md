@@ -45,7 +45,7 @@ airline ticket prices, why flight prices change, fare classes explained, airline
 - Altered or synthetic content: **No** (drawn graphics, a cartoon mascot and a designed narrator voice; no realistic people or events).
 - Audience: not made for kids · Comments: on
 - End screen: subscribe (+ best-for-viewer video once the channel has more)
-- Schedule: Tue–Thu, 15:00–17:00 US Eastern (22:00–00:00 Turkey time)
+- Schedule: see the panel "Yükleme takvimi" (long videos 15:00 US Eastern = 23:00 Turkey time in winter, 22:00 in US summer time)
 
 ## Before upload (TODO)
 - Re-check every figure in `../../facts.md` on the official pages (they were unreachable from the build container).

@@ -189,6 +189,54 @@ def channel_entry(cdir, V):
             "upcoming": upcoming}
 
 
+def schedule(chans):
+    """Assign every not-yet-uploaded long video (and its Shorts) to upcoming slots; times in US Eastern, shown in Turkey time."""
+    from datetime import date, time as dtime, timedelta
+    from zoneinfo import ZoneInfo
+    f = ROOT / "channels" / "schedule.json"
+    if not f.exists():
+        return {}
+    cfg = json.loads(f.read_text())
+    ny, tr = ZoneInfo("America/New_York"), ZoneInfo("Europe/Istanbul")
+    start = max(date.fromisoformat(cfg["start"]), date.today() + timedelta(days=1))
+
+    def at(d, hhmm):
+        h, m = map(int, hhmm.split(":"))
+        x = datetime.combine(d, dtime(h, m), ny)
+        return {"tr": x.astimezone(tr).isoformat(), "et": x.strftime("%a %b %d, %H:%M ET")}
+
+    events, rules = [], []
+    for c in chans:
+        r = cfg["channels"].get(c["slug"])
+        if not r:
+            continue
+        pend = lambda v: v["status"] != "uploaded"
+        longs = [v for v in c["videos"] if v["kind"] == "long" and pend(v)]
+        d0 = start + timedelta(days=(r["long_weekday"] - start.weekday()) % 7)
+        placed = set()
+        for i, v in enumerate(longs):
+            d = d0 + timedelta(weeks=i * cfg.get("every_weeks", 1))
+            v["plan"] = at(d, r["long_et"]); placed.add(v["id"])
+            events.append({"ch": c["slug"], "name": c["name"], "uid": v["uid"], "kind": "long", "title": v["titles"][0] if v["titles"] else v["id"], **v["plan"]})
+            shorts = [s_ for s_ in c["videos"] if s_["kind"] == "short" and pend(s_) and s_.get("parent") == v["id"]]
+            for j, s_ in enumerate(shorts):
+                off = r["short_offsets"][j] if j < len(r["short_offsets"]) else r["short_offsets"][-1] + (j - len(r["short_offsets"]) + 1)
+                s_["plan"] = at(d + timedelta(days=off), r["short_et"])
+                events.append({"ch": c["slug"], "name": c["name"], "uid": s_["uid"], "kind": "short", "title": s_["titles"][0] if s_["titles"] else s_["id"], **s_["plan"]})
+        # Shorts whose long video is already uploaded: next short slots from the start date
+        orphan = [s_ for s_ in c["videos"] if s_["kind"] == "short" and pend(s_) and s_.get("parent") not in placed]
+        for j, s_ in enumerate(orphan):
+            s_["plan"] = at(start + timedelta(days=1 + 2 * j), r["short_et"])
+            events.append({"ch": c["slug"], "name": c["name"], "uid": s_["uid"], "kind": "short", "title": s_["titles"][0] if s_["titles"] else s_["id"], **s_["plan"]})
+        days = ["Pazartesi", "Salı", "Çarşamba", "Perşembe", "Cuma", "Cumartesi", "Pazar"]
+        rules.append({"name": c["name"], "long_day": days[r["long_weekday"]], "long_et": r["long_et"], "short_et": r["short_et"],
+                      "offsets": r["short_offsets"],
+                      "long_tr_winter": at(date(2027, 1, 5), r["long_et"])["tr"][11:16], "long_tr_summer": at(date(2027, 6, 1), r["long_et"])["tr"][11:16],
+                      "short_tr_winter": at(date(2027, 1, 5), r["short_et"])["tr"][11:16], "short_tr_summer": at(date(2027, 6, 1), r["short_et"])["tr"][11:16]})
+    events.sort(key=lambda e: e["tr"])
+    return {"events": events, "rules": rules, "why": cfg.get("why", []), "dst": "ABD yaz saati 14 Mart 2027'de başlar, 7 Kasım 2027'de biter; bu tarihler arasında TR saatleri 1 saat erkene kayar."}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--new-password", action="store_true")
@@ -203,7 +251,7 @@ def main():
         raise SystemExit("set PANEL_PASSWORD or run with --new-password")
     V = Vault(pw)
     chans = [channel_entry(ROOT / "channels" / s, V) for s in CHANNEL_ORDER if (ROOT / "channels" / s).exists()]
-    manifest = {"generated": datetime.now().strftime("%Y-%m-%d %H:%M"), "channels": chans}
+    manifest = {"generated": datetime.now().strftime("%Y-%m-%d %H:%M"), "channels": chans, "schedule": schedule(chans)}
     if OUT.exists():
         shutil.rmtree(OUT)
     (OUT / "d").mkdir(parents=True)

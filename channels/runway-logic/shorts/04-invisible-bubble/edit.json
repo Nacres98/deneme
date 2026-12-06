@@ -1,0 +1,105 @@
+{
+ "parent": "02-air-traffic-control",
+ "theme": "aviation",
+ "brand": "RUNWAY LOGIC",
+ "format": "short",
+ "fps": 30,
+ "voice_draft": {
+  "engine": "kokoro",
+  "voice": "am_michael",
+  "speed": 0.95
+ },
+ "music": {
+  "on": true,
+  "db": -26
+ },
+ "pad": 0.3,
+ "subtitles": true,
+ "ambient": true,
+ "max_still": 3.5,
+ "mascot": {
+  "on": true,
+  "height": 300,
+  "character": "pip"
+ },
+ "sfx_pack": "aviation",
+ "title": "Every Plane Flies Inside an Invisible Bubble",
+ "headline": [
+  [
+   "EVERY PLANE HAS",
+   "w"
+  ],
+  [
+   "AN INVISIBLE BUBBLE",
+   "g"
+  ]
+ ],
+ "callout_skip": [
+  "plane",
+  "planes",
+  "sky"
+ ],
+ "pad_overrides": {
+  "a1": 0.15
+ },
+ "callouts_numeric": true,
+ "scenes": [
+  {
+   "id": "a1",
+   "text": "Every plane in the sky is flying inside an invisible bubble.",
+   "visual": {
+    "type": "bubble",
+    "at": [
+     "bubble"
+    ]
+   }
+  },
+  {
+   "id": "a2",
+   "text": "Near airports, it's about three miles wide. At cruising altitude, about five.",
+   "visual": {
+    "type": "bubble",
+    "at": [
+     null,
+     "cruising"
+    ]
+   },
+   "source": "FAA JO 7110.65"
+  },
+  {
+   "id": "a3",
+   "text": "And the sky is stacked in floors, usually at least a thousand feet apart, with opposite directions on different floors.",
+   "visual": {
+    "type": "layers",
+    "at": [
+     "thousand",
+     "opposite"
+    ],
+    "chip": "SIMPLIFIED"
+   },
+   "source": "FAA JO 7110.65"
+  },
+  {
+   "id": "a4",
+   "text": "An air traffic controller's whole job, in one sentence: never let two bubbles touch.",
+   "visual": {
+    "type": "bubble",
+    "mode": "nudge",
+    "at": [
+     "never"
+    ]
+   }
+  },
+  {
+   "id": "a5",
+   "text": "That's how more than forty-four thousand flights a day share one sky. Follow Runway Logic for more.",
+   "visual": {
+    "type": "radar",
+    "counter": 44360,
+    "label": "FLIGHTS A DAY (FAA)",
+    "count": 1.8
+   },
+   "source": "FAA Air Traffic By the Numbers"
+  }
+ ]
+}

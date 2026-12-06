@@ -1,0 +1,102 @@
+{
+ "parent": "02-air-traffic-control",
+ "theme": "aviation",
+ "brand": "RUNWAY LOGIC",
+ "format": "short",
+ "fps": 30,
+ "voice_draft": {
+  "engine": "kokoro",
+  "voice": "am_michael",
+  "speed": 0.95
+ },
+ "music": {
+  "on": true,
+  "db": -26
+ },
+ "pad": 0.3,
+ "subtitles": true,
+ "ambient": true,
+ "max_still": 3.5,
+ "mascot": {
+  "on": true,
+  "height": 300,
+  "character": "pip"
+ },
+ "sfx_pack": "aviation",
+ "title": "The 1956 Crash That Created the FAA",
+ "headline": [
+  [
+   "THE CRASH THAT",
+   "w"
+  ],
+  [
+   "CREATED THE FAA",
+   "g"
+  ]
+ ],
+ "callout_skip": [
+  "planes",
+  "plane"
+ ],
+ "pad_overrides": {
+  "a1": 0.15
+ },
+ "callouts_numeric": true,
+ "scenes": [
+  {
+   "id": "a1",
+   "text": "In 1956, much of the American sky had no air traffic control at all.",
+   "visual": {
+    "type": "history",
+    "mode": "intro"
+   },
+   "source": "FAA Lessons Learned"
+  },
+  {
+   "id": "a2",
+   "text": "On June thirtieth, two airliners left Los Angeles minutes apart.",
+   "visual": {
+    "type": "history",
+    "mode": "takeoff"
+   },
+   "source": "FAA Lessons Learned"
+  },
+  {
+   "id": "a3",
+   "text": "Pilots could fly off the airways and simply look out for each other.",
+   "visual": {
+    "type": "history",
+    "mode": "open",
+    "at": [
+     "airways"
+    ]
+   },
+   "source": "FAA Lessons Learned"
+  },
+  {
+   "id": "a4",
+   "text": "Over the Grand Canyon, the two planes collided. All one hundred twenty-eight people on board were killed.",
+   "visual": {
+    "type": "history",
+    "mode": "collide",
+    "at": [
+     "collided",
+     "All"
+    ]
+   },
+   "source": "FAA Lessons Learned"
+  },
+  {
+   "id": "a5",
+   "text": "Two years later, Congress created the Federal Aviation Agency, today's FAA. Many of the rules that keep you safe began that day. Follow Runway Logic.",
+   "visual": {
+    "type": "history",
+    "mode": "law",
+    "at": [
+     "Congress"
+    ]
+   },
+   "source": "FAA Historical Chronology"
+  }
+ ]
+}

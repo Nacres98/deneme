@@ -1,0 +1,106 @@
+{
+ "parent": "02-movie-popcorn",
+ "theme": "economy",
+ "brand": "BEHIND THE PRICE",
+ "format": "short",
+ "fps": 30,
+ "voice_draft": {
+  "engine": "kokoro",
+  "voice": "am_fenrir",
+  "speed": 0.95
+ },
+ "music": {
+  "on": true,
+  "db": -26
+ },
+ "pad": 0.3,
+ "subtitles": true,
+ "ambient": true,
+ "max_still": 3.5,
+ "mascot": {
+  "on": true,
+  "height": 300
+ },
+ "title": "How Popcorn Saved Movie Theaters",
+ "headline": [
+  [
+   "HOW POPCORN",
+   "w"
+  ],
+  [
+   "SAVED THE MOVIES",
+   "g"
+  ]
+ ],
+ "callout_skip": [
+  "popcorn",
+  "theater",
+  "theaters"
+ ],
+ "pad_overrides": {
+  "a1": 0.15
+ },
+ "callouts_numeric": true,
+ "scenes": [
+  {
+   "id": "a1",
+   "text": "Movie theaters once refused to sell popcorn.",
+   "visual": {
+    "type": "oldtheater",
+    "mode": "vendor",
+    "caption": "NO POPCORN INSIDE"
+   },
+   "source": "Smithsonian (reported)"
+  },
+  {
+   "id": "a2",
+   "text": "Owners wanted their cinemas to feel like fancy theaters, and popcorn meant crumbs on the carpet. So street vendors sold it outside.",
+   "visual": {
+    "type": "oldtheater",
+    "mode": "vendor",
+    "caption": "POPCORN WAS SOLD OUTSIDE"
+   },
+   "source": "Smithsonian (reported)"
+  },
+  {
+   "id": "a3",
+   "text": "Then the Great Depression hit. A bag of popcorn cost a nickel or a dime, one of the few treats people could still afford.",
+   "visual": {
+    "type": "oldtheater",
+    "mode": "row",
+    "survivor": 1,
+    "at": [
+     "Depression"
+    ],
+    "caption": "THE GREAT DEPRESSION"
+   },
+   "source": "Smithsonian (reported)"
+  },
+  {
+   "id": "a4",
+   "text": "Theaters that brought popcorn inside found a new source of money, and many of them made it through while others closed.",
+   "visual": {
+    "type": "oldtheater",
+    "mode": "row",
+    "survivor": 1,
+    "at": [
+     null,
+     null,
+     null,
+     "popcorn"
+    ],
+    "caption": "POPCORN MOVED INSIDE",
+    "instant": true
+   },
+   "source": "Smithsonian / Andrew F. Smith (reported)"
+  },
+  {
+   "id": "a5",
+   "text": "Almost a hundred years later, it's the same deal. The popcorn still pays the bills. Follow Behind The Price for more.",
+   "visual": {
+    "type": "cinema",
+    "glow_at": 0.6
+   }
+  }
+ ]
+}

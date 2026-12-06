@@ -1,0 +1,114 @@
+{
+ "parent": "02-movie-popcorn",
+ "theme": "economy",
+ "brand": "BEHIND THE PRICE",
+ "format": "short",
+ "fps": 30,
+ "voice_draft": {
+  "engine": "kokoro",
+  "voice": "am_fenrir",
+  "speed": 0.95
+ },
+ "music": {
+  "on": true,
+  "db": -26
+ },
+ "pad": 0.3,
+ "subtitles": true,
+ "ambient": true,
+ "max_still": 3.5,
+ "mascot": {
+  "on": true,
+  "height": 300
+ },
+ "title": "The Medium Popcorn Is a Trap",
+ "headline": [
+  [
+   "THE MEDIUM POPCORN",
+   "w"
+  ],
+  [
+   "IS A TRAP",
+   "g"
+  ]
+ ],
+ "callout_skip": [
+  "popcorn",
+  "medium",
+  "large",
+  "small"
+ ],
+ "pad_overrides": {
+  "a1": 0.15
+ },
+ "callouts_numeric": true,
+ "scenes": [
+  {
+   "id": "a1",
+   "text": "Ever noticed the medium popcorn costs almost as much as the large? That's not an accident.",
+   "visual": {
+    "type": "decoy",
+    "chip": "EXAMPLE PRICES",
+    "at": [
+     null,
+     "medium",
+     "large"
+    ]
+   }
+  },
+  {
+   "id": "a2",
+   "text": "Say the small is seven fifty, the medium is eight seventy-five, and the large is nine twenty-five. These are example prices.",
+   "visual": {
+    "type": "decoy",
+    "chip": "EXAMPLE PRICES",
+    "at": [
+     "small",
+     "medium",
+     "large"
+    ]
+   }
+  },
+  {
+   "id": "a3",
+   "text": "Next to the medium, the large suddenly looks like a bargain. Just fifty cents more for a lot more popcorn.",
+   "visual": {
+    "type": "decoy",
+    "chip": "EXAMPLE PRICES",
+    "at": [
+     null,
+     null,
+     "bargain"
+    ]
+   }
+  },
+  {
+   "id": "a4",
+   "text": "Economists call that middle option a decoy. It's there to make the bigger option look smarter.",
+   "visual": {
+    "type": "decoy",
+    "chip": "EXAMPLE PRICES",
+    "at": [
+     null,
+     null,
+     null,
+     "decoy"
+    ]
+   },
+   "source": "Huber, Payne & Puto (1982)"
+  },
+  {
+   "id": "a5",
+   "text": "And for the theater, popcorn is the most profitable thing in the building. Follow Behind The Price for more.",
+   "visual": {
+    "type": "title",
+    "lines": [
+     "BEHIND",
+     "THE PRICE"
+    ],
+    "accent": 1,
+    "sub": "FOLLOW FOR MORE"
+   }
+  }
+ ]
+}

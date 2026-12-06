@@ -1,0 +1,115 @@
+{
+ "parent": "02-movie-popcorn",
+ "theme": "economy",
+ "brand": "BEHIND THE PRICE",
+ "format": "short",
+ "fps": 30,
+ "voice_draft": {
+  "engine": "kokoro",
+  "voice": "am_fenrir",
+  "speed": 0.95
+ },
+ "music": {
+  "on": true,
+  "db": -26
+ },
+ "pad": 0.3,
+ "subtitles": true,
+ "ambient": true,
+ "max_still": 3.5,
+ "mascot": {
+  "on": true,
+  "height": 300
+ },
+ "title": "Popcorn Costs the Theater 19 Cents per Dollar",
+ "headline": [
+  [
+   "YOUR POPCORN",
+   "w"
+  ],
+  [
+   "COSTS THEM 19¢",
+   "g"
+  ]
+ ],
+ "callout_skip": [
+  "popcorn",
+  "amc",
+  "theater",
+  "theaters"
+ ],
+ "pad_overrides": {
+  "a1": 0.15
+ },
+ "callouts_numeric": true,
+ "scenes": [
+  {
+   "id": "a1",
+   "text": "For every dollar you spend on popcorn and soda at AMC, the food itself costs the theater about nineteen cents.",
+   "visual": {
+    "type": "coinsplit",
+    "at": [
+     null,
+     "food"
+    ],
+    "caption": "PER $1 OF POPCORN & SODA"
+   },
+   "source": "AMC 10-Q Q3 2024 (our math)"
+  },
+  {
+   "id": "a2",
+   "text": "Your ticket is different. Roughly half of it leaves the building and goes to the studio that made the film.",
+   "visual": {
+    "type": "tickettear",
+    "price": "TICKET",
+    "at": [
+     "half"
+    ],
+    "labels": [
+     "~51¢ STAYS",
+     "~49¢ TO THE STUDIO"
+    ]
+   },
+   "source": "AMC 10-Q Q3 2024 (our math)"
+  },
+  {
+   "id": "a3",
+   "text": "So the snack bar is where a theater actually keeps its money. The movie brings you in. The popcorn pays the bills.",
+   "visual": {
+    "type": "cinema",
+    "glow_at": 1.0,
+    "at": [
+     null,
+     "popcorn"
+    ]
+   }
+  },
+  {
+   "id": "a4",
+   "text": "And it's not new. During the Great Depression, theaters that started selling popcorn were often the ones that survived.",
+   "visual": {
+    "type": "oldtheater",
+    "mode": "row",
+    "survivor": 1,
+    "at": [
+     "Depression"
+    ],
+    "caption": "THE GREAT DEPRESSION"
+   },
+   "source": "Smithsonian (reported)"
+  },
+  {
+   "id": "a5",
+   "text": "So next time you pay for popcorn, you know where the money goes. Follow Behind The Price for more.",
+   "visual": {
+    "type": "title",
+    "lines": [
+     "BEHIND",
+     "THE PRICE"
+    ],
+    "accent": 1,
+    "sub": "FOLLOW FOR MORE"
+   }
+  }
+ ]
+}

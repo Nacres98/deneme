@@ -1,0 +1,103 @@
+{
+ "parent": "02-air-traffic-control",
+ "theme": "aviation",
+ "brand": "RUNWAY LOGIC",
+ "format": "short",
+ "fps": 30,
+ "voice_draft": {
+  "engine": "kokoro",
+  "voice": "am_michael",
+  "speed": 0.95
+ },
+ "music": {
+  "on": true,
+  "db": -26
+ },
+ "pad": 0.3,
+ "subtitles": true,
+ "ambient": true,
+ "max_still": 3.5,
+ "mascot": {
+  "on": true,
+  "height": 300,
+  "character": "pip"
+ },
+ "sfx_pack": "aviation",
+ "title": "What Happens When Two Planes Get Too Close",
+ "headline": [
+  [
+   "TWO PLANES",
+   "w"
+  ],
+  [
+   "TOO CLOSE?",
+   "g"
+  ]
+ ],
+ "callout_skip": [
+  "plane",
+  "planes"
+ ],
+ "pad_overrides": {
+  "a1": 0.15
+ },
+ "callouts_numeric": true,
+ "scenes": [
+  {
+   "id": "a1",
+   "text": "What happens if two planes get too close and nobody notices?",
+   "visual": {
+    "type": "bubble",
+    "mode": "nudge",
+    "at": [
+     null
+    ],
+    "call": "?"
+   }
+  },
+  {
+   "id": "a2",
+   "text": "First, there's a controller watching both on radar. But there's one more layer: the planes can talk to each other.",
+   "visual": {
+    "type": "tcas",
+    "mode": "talk"
+   }
+  },
+  {
+   "id": "a3",
+   "text": "A system called TCAS tracks the planes around you. If two get too close, it tells one pilot to climb and the other to descend.",
+   "visual": {
+    "type": "tcas",
+    "mode": "ra",
+    "at": [
+     "climb"
+    ]
+   },
+   "source": "FAA AC 120-55C"
+  },
+  {
+   "id": "a4",
+   "text": "The two instructions are coordinated, so both planes never move the same way.",
+   "visual": {
+    "type": "tcas",
+    "mode": "ra",
+    "at": [
+     null
+    ]
+   },
+   "source": "FAA AC 120-55C"
+  },
+  {
+   "id": "a5",
+   "text": "In the US, it's been required on airliners since the early nineteen-nineties. Follow Runway Logic for more.",
+   "visual": {
+    "type": "tcas",
+    "mode": "stamp",
+    "at": [
+     "required"
+    ]
+   },
+   "source": "Flight Safety Foundation (reported)"
+  }
+ ]
+}
