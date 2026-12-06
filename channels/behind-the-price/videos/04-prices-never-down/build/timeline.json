@@ -1,0 +1,1533 @@
+{
+ "total": 228.2057916666666,
+ "scenes": [
+  {
+   "id": "h1",
+   "t0": 0.0,
+   "dur": 5.537,
+   "voice_at": 0.0,
+   "callouts": [
+    {
+     "t": 3.12,
+     "text": ""
+    }
+   ],
+   "voice_dur": 5.387,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "staircase",
+      "mode": "climb",
+      "steps": [
+       [
+        "2020",
+        100.0
+       ],
+       [
+        "2021",
+        101.4
+       ],
+       [
+        "2022",
+        109.0
+       ],
+       [
+        "2023",
+        116.0
+       ],
+       [
+        "2024",
+        119.6
+       ],
+       [
+        "2025",
+        123.1
+       ],
+       [
+        "2026",
+        126.1
+       ],
+       [
+        "NOW",
+        130.8
+       ]
+      ],
+      "at": [
+       null,
+       "ever"
+      ],
+      "tag": "shrug",
+      "_t": [
+       null,
+       4.72
+      ]
+     },
+     "end": 5.537041666666667
+    }
+   ]
+  },
+  {
+   "id": "h2",
+   "t0": 5.537,
+   "dur": 4.937,
+   "voice_at": 5.537,
+   "callouts": [],
+   "voice_dur": 4.737,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "bignum",
+      "value": 30.8,
+      "fmt": "+{:.0f}%",
+      "label": "US CONSUMER PRICES SINCE JAN 2020",
+      "sub": "BLS CPI-U \u00b7 OCT 2026",
+      "color": "r",
+      "count": 1.3
+     },
+     "end": 4.936875000000001
+    }
+   ]
+  },
+  {
+   "id": "h3",
+   "t0": 10.474,
+   "dur": 4.94,
+   "voice_at": 10.474,
+   "callouts": [],
+   "voice_dur": 4.69,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "calc",
+      "rows": [
+       "$100 CART (2020)",
+       "\u00d7 1.31",
+       "= $131 (2026)"
+      ],
+      "at": [
+       null,
+       "costs",
+       "today"
+      ],
+      "_t": [
+       null,
+       2.2199999999999998,
+       3.6
+      ]
+     },
+     "end": 4.9404375
+    }
+   ]
+  },
+  {
+   "id": "h4",
+   "t0": 15.414,
+   "dur": 5.083,
+   "voice_at": 15.414,
+   "callouts": [],
+   "voice_dur": 4.783,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "\u201cINFLATION IS DOWN\u201d",
+       "\u2260",
+       "PRICES GO BACK"
+      ],
+      "accent": 2,
+      "at": [
+       null,
+       "never",
+       "back"
+      ],
+      "_t": [
+       null,
+       2.78,
+       4.0
+      ]
+     },
+     "end": 5.0833125
+    }
+   ]
+  },
+  {
+   "id": "h5",
+   "t0": 20.498,
+   "dur": 2.265,
+   "voice_at": 20.498,
+   "callouts": [],
+   "voice_dur": 1.765,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "title",
+      "lines": [
+       "THE PRICE",
+       "STAIRCASE"
+      ],
+      "accent": 1
+     },
+     "end": 2.2647291666666667
+    }
+   ]
+  },
+  {
+   "id": "s01",
+   "t0": 22.762,
+   "dur": 8.091,
+   "voice_at": 23.112,
+   "callouts": [
+    {
+     "t": 3.67,
+     "text": ""
+    },
+    {
+     "t": 6.79,
+     "text": ""
+    }
+   ],
+   "voice_dur": 7.291,
+   "chapter": "PART 1 \u00b7 DOWN DOESN'T MEAN BACK",
+   "chapter_new": true,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "speedo",
+      "vals": [
+       2.0
+      ],
+      "labels": [
+       "NORMAL-ISH"
+      ],
+      "at": [
+       null
+      ],
+      "big": "INFLATION",
+      "sub": "= SPEED, NOT PRICE",
+      "chapter": "PART 1 \u00b7 DOWN DOESN'T MEAN BACK",
+      "_t": [
+       null
+      ]
+     },
+     "end": 8.091083333333334
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "t0": 30.853,
+   "dur": 6.441,
+   "voice_at": 30.953,
+   "callouts": [
+    {
+     "t": 2.24,
+     "text": "9%"
+    },
+    {
+     "t": 4.32,
+     "text": ""
+    }
+   ],
+   "voice_dur": 5.991,
+   "chapter": "PART 1 \u00b7 DOWN DOESN'T MEAN BACK",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "speedo",
+      "vals": [
+       2.0,
+       9.1
+      ],
+      "labels": [
+       "",
+       "FASTEST SINCE 1981"
+      ],
+      "at": [
+       null,
+       "speed"
+      ],
+      "big": "JUNE 2022",
+      "sub": "12-MONTH CPI CHANGE",
+      "tag": "surprised",
+      "_t": [
+       null,
+       1.58
+      ]
+     },
+     "end": 6.44075
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "t0": 37.294,
+   "dur": 7.184,
+   "voice_at": 37.394,
+   "callouts": [
+    {
+     "t": 3.82,
+     "text": ""
+    }
+   ],
+   "voice_dur": 6.734,
+   "chapter": "PART 1 \u00b7 DOWN DOESN'T MEAN BACK",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "speedo",
+      "vals": [
+       9.1,
+       3.7
+      ],
+      "labels": [
+       "",
+       "SLOWER. STILL MOVING."
+      ],
+      "at": [
+       null,
+       "September"
+      ],
+      "big": "SEPT 2026",
+      "sub": "12-MONTH CPI CHANGE",
+      "_t": [
+       null,
+       1.2400000000000002
+      ]
+     },
+     "end": 7.183791666666667
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "t0": 44.478,
+   "dur": 5.883,
+   "voice_at": 44.578,
+   "callouts": [
+    {
+     "t": 2.86,
+     "text": ""
+    }
+   ],
+   "voice_dur": 5.433,
+   "chapter": "PART 1 \u00b7 DOWN DOESN'T MEAN BACK",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "staircase",
+      "mode": "slow",
+      "steps": [
+       [
+        "2020",
+        100.0
+       ],
+       [
+        "2021",
+        101.4
+       ],
+       [
+        "2022",
+        109.0
+       ],
+       [
+        "2023",
+        116.0
+       ],
+       [
+        "2024",
+        119.6
+       ],
+       [
+        "2025",
+        123.1
+       ],
+       [
+        "2026",
+        126.1
+       ],
+       [
+        "NOW",
+        130.8
+       ]
+      ],
+      "note": "SMALLER STEPS. STILL UP.",
+      "at": [
+       null,
+       "staircase",
+       "step"
+      ],
+      "cart_label": false,
+      "_t": [
+       null,
+       3.16,
+       4.8
+      ]
+     },
+     "end": 5.883479166666667
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "t0": 50.361,
+   "dur": 5.698,
+   "voice_at": 50.462,
+   "callouts": [
+    {
+     "t": 1.94,
+     "text": ""
+    }
+   ],
+   "voice_dur": 5.248,
+   "chapter": "PART 1 \u00b7 DOWN DOESN'T MEAN BACK",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "staircase",
+      "mode": "ghost",
+      "steps": [
+       [
+        "2020",
+        100.0
+       ],
+       [
+        "2021",
+        101.4
+       ],
+       [
+        "2022",
+        109.0
+       ],
+       [
+        "2023",
+        116.0
+       ],
+       [
+        "2024",
+        119.6
+       ],
+       [
+        "2025",
+        123.1
+       ],
+       [
+        "2026",
+        126.1
+       ],
+       [
+        "NOW",
+        130.8
+       ]
+      ],
+      "ghost_label": "BACK TO 2020 PRICES?",
+      "stamp": "NOT HOW IT WORKS",
+      "at": [
+       null,
+       "shorter",
+       "never"
+      ],
+      "cart_label": false,
+      "tag": "shrug",
+      "_t": [
+       null,
+       1.92,
+       3.7399999999999998
+      ]
+     },
+     "end": 5.697729166666667
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "t0": 56.059,
+   "dur": 6.419,
+   "voice_at": 56.409,
+   "callouts": [
+    {
+     "t": 1.75,
+     "text": ""
+    },
+    {
+     "t": 4.83,
+     "text": ""
+    }
+   ],
+   "voice_dur": 5.619,
+   "chapter": "PART 2 \u00b7 WHY IT FEELS WORSE",
+   "chapter_new": true,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "frequency",
+      "rows": [
+       [
+        "EGGS \u00b7 BREAD \u00b7 GROCERIES",
+        "EVERY WEEK",
+        52
+       ],
+       [
+        "A NEW LAPTOP",
+        "EVERY FEW YEARS",
+        1
+       ]
+      ],
+      "at": [
+       null,
+       "buy"
+      ],
+      "chapter": "PART 2 \u00b7 WHY IT FEELS WORSE",
+      "_t": [
+       null,
+       4.1899999999999995
+      ]
+     },
+     "end": 6.419229166666667
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "t0": 62.478,
+   "dur": 9.459,
+   "voice_at": 62.578,
+   "callouts": [
+    {
+     "t": 2.3,
+     "text": ""
+    }
+   ],
+   "voice_dur": 9.009,
+   "chapter": "PART 2 \u00b7 WHY IT FEELS WORSE",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "bars",
+      "items": [
+       [
+        "ELECTRICITY",
+        45.1,
+        "r"
+       ],
+       [
+        "RESTAURANT MEALS",
+        38.6,
+        "r"
+       ]
+      ],
+      "fmt": "+{:.0f}%",
+      "title": "PRICE CHANGE \u00b7 JAN 2020 \u2192 OCT 2026",
+      "at": [
+       "Electricity",
+       "Restaurant"
+      ],
+      "_t": [
+       4.52,
+       6.659999999999999
+      ]
+     },
+     "end": 9.459354166666666
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "t0": 71.938,
+   "dur": 6.023,
+   "voice_at": 72.038,
+   "callouts": [],
+   "voice_dur": 5.573,
+   "chapter": "PART 2 \u00b7 WHY IT FEELS WORSE",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "bars",
+      "items": [
+       [
+        "WHITE BREAD (LB)",
+        37.8,
+        "y"
+       ],
+       [
+        "RENT",
+        33.6,
+        "y"
+       ],
+       [
+        "GROCERIES",
+        32.8,
+        "y"
+       ]
+      ],
+      "fmt": "+{:.0f}%",
+      "title": "PRICE CHANGE \u00b7 JAN 2020 \u2192 OCT 2026",
+      "at": [
+       "bread",
+       "Rent",
+       "Groceries"
+      ],
+      "_t": [
+       0.44000000000000006,
+       1.96,
+       3.82
+      ]
+     },
+     "end": 6.0227916666666665
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "t0": 77.961,
+   "dur": 7.323,
+   "voice_at": 78.061,
+   "callouts": [],
+   "voice_dur": 6.873,
+   "chapter": "PART 2 \u00b7 WHY IT FEELS WORSE",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "cards",
+      "items": [
+       [
+        "CLOTHES",
+        "+15%",
+        "BOUGHT A FEW TIMES A YEAR"
+       ],
+       [
+        "NEW CARS",
+        "+22%",
+        "EVERY FEW YEARS"
+       ],
+       [
+        "COMPUTERS",
+        "+3%",
+        "EVERY FEW YEARS"
+       ]
+      ],
+      "note": "BOUGHT RARELY \u00b7 JAN 2020 \u2192 OCT 2026",
+      "at": [
+       "Clothes",
+       "cars",
+       "Computers"
+      ],
+      "_t": [
+       2.44,
+       4.18,
+       5.819999999999999
+      ]
+     },
+     "end": 7.323125
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "t0": 85.284,
+   "dur": 7.555,
+   "voice_at": 85.384,
+   "callouts": [],
+   "voice_dur": 7.105,
+   "chapter": "PART 2 \u00b7 WHY IT FEELS WORSE",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "YOU FEEL",
+       "WHAT YOU BUY",
+       "MOST OFTEN"
+      ],
+      "accent": 2,
+      "at": [
+       null,
+       "laptop",
+       "gut"
+      ],
+      "_t": [
+       null,
+       1.8599999999999999,
+       4.96
+      ]
+     },
+     "end": 7.5553125
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "t0": 92.839,
+   "dur": 4.194,
+   "voice_at": 93.189,
+   "callouts": [],
+   "voice_dur": 3.344,
+   "chapter": "PART 3 \u00b7 THE PRICES THAT DID FALL",
+   "chapter_new": true,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "kinetic",
+      "words": [
+       "SOME",
+       "PRICES",
+       "DID",
+       "FALL"
+      ],
+      "chapter": "PART 3 \u00b7 THE PRICES THAT DID FALL"
+     },
+     "end": 4.1936875
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "t0": 97.033,
+   "dur": 12.153,
+   "voice_at": 97.133,
+   "callouts": [
+    {
+     "t": 2.98,
+     "text": ""
+    },
+    {
+     "t": 4.58,
+     "text": "$6.23"
+    },
+    {
+     "t": 6.64,
+     "text": "2025"
+    },
+    {
+     "t": 9.22,
+     "text": "2026"
+    }
+   ],
+   "voice_dur": 11.703,
+   "chapter": "PART 3 \u00b7 THE PRICES THAT DID FALL",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "peakdrop",
+      "icon": "egg",
+      "points": [
+       [
+        "JAN 2020",
+        1.461,
+        ""
+       ],
+       [
+        "MAR 2025",
+        6.227,
+        "RECORD"
+       ],
+       [
+        "OCT 2026",
+        2.32,
+        ""
+       ]
+      ],
+      "stamp": "\u221263%",
+      "why": "BIRD FLU FADED",
+      "title": "EGGS \u00b7 GRADE A LARGE \u00b7 PER DOZEN",
+      "at": [
+       null,
+       "record",
+       "October"
+      ],
+      "_t": [
+       null,
+       4.319999999999999,
+       8.9
+      ]
+     },
+     "end": 12.152875
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "t0": 109.186,
+   "dur": 9.134,
+   "voice_at": 109.286,
+   "callouts": [
+    {
+     "t": 2.88,
+     "text": ""
+    },
+    {
+     "t": 5.14,
+     "text": "20022"
+    }
+   ],
+   "voice_dur": 8.684,
+   "chapter": "PART 3 \u00b7 THE PRICES THAT DID FALL",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "peakdrop",
+      "icon": "car",
+      "fmt": "{:.0f}",
+      "points": [
+       [
+        "JAN 2020",
+        136.1,
+        ""
+       ],
+       [
+        "JUL 2022",
+        213.7,
+        "PEAK"
+       ],
+       [
+        "OCT 2026",
+        180.8,
+        ""
+       ]
+      ],
+      "stamp": "\u221215%",
+      "why": "CHIPS CAME BACK",
+      "title": "USED CARS & TRUCKS \u00b7 PRICE INDEX",
+      "at": [
+       null,
+       "peak",
+       "down"
+      ],
+      "_t": [
+       null,
+       6.159999999999999,
+       6.999999999999999
+      ]
+     },
+     "end": 9.134270833333332
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "t0": 118.32,
+   "dur": 10.62,
+   "voice_at": 118.42,
+   "callouts": [
+    {
+     "t": 3.66,
+     "text": "$3.24"
+    },
+    {
+     "t": 6.14,
+     "text": ""
+    },
+    {
+     "t": 8.06,
+     "text": ""
+    }
+   ],
+   "voice_dur": 10.17,
+   "chapter": "PART 3 \u00b7 THE PRICES THAT DID FALL",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "linechart",
+      "points": [
+       [
+        2020,
+        2.57,
+        "$2.57"
+       ],
+       [
+        2022.5,
+        5.06,
+        "$5.06"
+       ],
+       [
+        2025.8,
+        3.24,
+        "$3.24"
+       ],
+       [
+        2026.8,
+        4.45,
+        "$4.45"
+       ]
+      ],
+      "xlabels": [
+       "2020",
+       "2022",
+       "2025",
+       "2026"
+      ],
+      "tip": false,
+      "ymax": 6,
+      "fmt": "${:.2f}",
+      "title": "REGULAR GAS \u00b7 US AVERAGE $ PER GALLON",
+      "at": [
+       "Gas",
+       "June",
+       "October",
+       "oil"
+      ],
+      "_t": [
+       0.0,
+       1.96,
+       4.779999999999999,
+       8.32
+      ]
+     },
+     "end": 10.620354166666665
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "t0": 128.94,
+   "dur": 9.506,
+   "voice_at": 129.04,
+   "callouts": [
+    {
+     "t": 6.86,
+     "text": ""
+    }
+   ],
+   "voice_dur": 9.056,
+   "chapter": "PART 3 \u00b7 THE PRICES THAT DID FALL",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "split",
+      "left": [
+       "ONE PRICE",
+       "ONE SHOCK",
+       "CAN FALL"
+      ],
+      "right": [
+       "ALL PRICES",
+       "WAGES & RENT",
+       "DON'T"
+      ],
+      "at": [
+       null,
+       "shock"
+      ],
+      "_t": [
+       null,
+       3.7399999999999998
+      ]
+     },
+     "end": 9.505791666666665
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "t0": 138.446,
+   "dur": 7.394,
+   "voice_at": 138.796,
+   "callouts": [
+    {
+     "t": 3.15,
+     "text": ""
+    },
+    {
+     "t": 4.31,
+     "text": ""
+    }
+   ],
+   "voice_dur": 6.594,
+   "chapter": "PART 4 \u00b7 WHY THE STAIRCASE NEVER DROPS",
+   "chapter_new": true,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "ratchet",
+      "labels": [
+       "WAGES",
+       "RENT"
+      ],
+      "at": [
+       "wages",
+       "rent"
+      ],
+      "stamp": "LOCKED",
+      "chapter": "PART 4 \u00b7 WHY THE STAIRCASE NEVER DROPS",
+      "_t": [
+       5.489999999999999,
+       6.21
+      ]
+     },
+     "end": 7.394479166666667
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "t0": 145.84,
+   "dur": 8.02,
+   "voice_at": 145.94,
+   "callouts": [
+    {
+     "t": 1.74,
+     "text": ""
+    },
+    {
+     "t": 4.96,
+     "text": ""
+    }
+   ],
+   "voice_dur": 7.57,
+   "chapter": "PART 4 \u00b7 WHY THE STAIRCASE NEVER DROPS",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "ratchet",
+      "labels": [
+       "PAY CUTS: RARE",
+       "RENT CUTS: RARE"
+      ],
+      "at": [
+       null,
+       "landlords",
+       "ratchet"
+      ],
+      "down": "GO BACK DOWN?",
+      "stamp": "STAYS UP",
+      "_t": [
+       null,
+       1.7200000000000002,
+       6.92
+      ]
+     },
+     "end": 8.019708333333334
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "t0": 153.86,
+   "dur": 11.735,
+   "voice_at": 153.96,
+   "callouts": [
+    {
+     "t": 2.92,
+     "text": "1950"
+    },
+    {
+     "t": 4.32,
+     "text": ""
+    },
+    {
+     "t": 7.32,
+     "text": "1955"
+    }
+   ],
+   "voice_dur": 11.285,
+   "chapter": "PART 4 \u00b7 WHY THE STAIRCASE NEVER DROPS",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "cards",
+      "items": [
+       [
+        "1955",
+        "\u22120.3%",
+        "YEARLY AVERAGE PRICES"
+       ],
+       [
+        "2009",
+        "\u22120.4%",
+        "YEARLY AVERAGE PRICES"
+       ]
+      ],
+      "note": "THE ONLY TWO YEARS PRICES FELL SINCE 1950 \u00b7 BLS CPI",
+      "at": [
+       null,
+       "2009"
+      ],
+      "_t": [
+       null,
+       8.6
+      ]
+     },
+     "end": 11.734916666666665
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "t0": 165.595,
+   "dur": 8.205,
+   "voice_at": 165.695,
+   "callouts": [
+    {
+     "t": 3.84,
+     "text": "1933"
+    },
+    {
+     "t": 6.1,
+     "text": "27%"
+    }
+   ],
+   "voice_dur": 7.755,
+   "chapter": "PART 4 \u00b7 WHY THE STAIRCASE NEVER DROPS",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "staircase",
+      "mode": "fall",
+      "steps": [
+       [
+        "1929",
+        100
+       ],
+       [
+        "1930",
+        97
+       ],
+       [
+        "1931",
+        88
+       ],
+       [
+        "1932",
+        79
+       ],
+       [
+        "1933",
+        73
+       ]
+      ],
+      "ymin": 60,
+      "ymax": 104,
+      "note": "\u221227%",
+      "at": [
+       null,
+       "Depression",
+       "fell"
+      ],
+      "cart": false,
+      "_t": [
+       null,
+       1.38,
+       5.52
+      ]
+     },
+     "end": 8.205479166666667
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "t0": 173.801,
+   "dur": 6.348,
+   "voice_at": 173.901,
+   "callouts": [
+    {
+     "t": 2.62,
+     "text": ""
+    }
+   ],
+   "voice_dur": 5.898,
+   "chapter": "PART 4 \u00b7 WHY THE STAIRCASE NEVER DROPS",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "people",
+      "count": 24,
+      "every": 4,
+      "big": "1 IN 4",
+      "label": "WORKERS JOBLESS",
+      "sub": "US \u00b7 1933 \u00b7 BLS ESTIMATE",
+      "at": [
+       null
+      ],
+      "_t": [
+       null
+      ]
+     },
+     "end": 6.347875
+    }
+   ]
+  },
+  {
+   "id": "s21",
+   "t0": 180.148,
+   "dur": 8.531,
+   "voice_at": 180.248,
+   "callouts": [
+    {
+     "t": 2.3,
+     "text": ""
+    },
+    {
+     "t": 4.6,
+     "text": "2%"
+    }
+   ],
+   "voice_dur": 8.081,
+   "chapter": "PART 4 \u00b7 WHY THE STAIRCASE NEVER DROPS",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "target",
+      "bull": "2%",
+      "not": "0%",
+      "note": "SMALL, STEADY STEPS",
+      "at": [
+       null,
+       "aim"
+      ],
+      "_t": [
+       null,
+       1.6
+      ]
+     },
+     "end": 8.530562499999998
+    }
+   ]
+  },
+  {
+   "id": "s22",
+   "t0": 188.679,
+   "dur": 3.504,
+   "voice_at": 189.029,
+   "callouts": [],
+   "voice_dur": 2.554,
+   "chapter": "PART 5 \u00b7 THE TWIST",
+   "chapter_new": true,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "SO ARE WE",
+       "ALL POORER?"
+      ],
+      "accent": 1,
+      "tag": "thinking",
+      "chapter": "PART 5 \u00b7 THE TWIST"
+     },
+     "end": 3.5042083333333336
+    }
+   ]
+  },
+  {
+   "id": "s23",
+   "t0": 192.183,
+   "dur": 7.695,
+   "voice_at": 192.283,
+   "callouts": [
+    {
+     "t": 3.62,
+     "text": ""
+    },
+    {
+     "t": 5.62,
+     "text": ""
+    }
+   ],
+   "voice_dur": 7.245,
+   "chapter": "PART 5 \u00b7 THE TWIST",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "race",
+      "racers": [
+       [
+        "AVG HOURLY PAY",
+        33.7,
+        "g"
+       ],
+       [
+        "PRICES",
+        30.8,
+        "r"
+       ]
+      ],
+      "at": [
+       "pay",
+       "prices"
+      ],
+      "_t": [
+       0.7999999999999999,
+       6.3999999999999995
+      ]
+     },
+     "end": 7.694645833333333
+    }
+   ]
+  },
+  {
+   "id": "s24",
+   "t0": 199.878,
+   "dur": 7.927,
+   "voice_at": 199.978,
+   "callouts": [
+    {
+     "t": 2.74,
+     "text": ""
+    },
+    {
+     "t": 5.28,
+     "text": ""
+    }
+   ],
+   "voice_dur": 7.477,
+   "chapter": "PART 5 \u00b7 THE TWIST",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "race",
+      "racers": [
+       [
+        "AVG HOURLY PAY",
+        33.7,
+        "g"
+       ],
+       [
+        "PRICES",
+        30.8,
+        "r"
+       ],
+       [
+        "SMALLER RAISE?",
+        18,
+        "y"
+       ]
+      ],
+      "note": "AN AVERAGE HIDES PEOPLE",
+      "at": [
+       null,
+       null,
+       "raise",
+       "skip"
+      ],
+      "_t": [
+       null,
+       null,
+       1.38,
+       6.9399999999999995
+      ]
+     },
+     "end": 7.926833333333334
+    }
+   ]
+  },
+  {
+   "id": "s25",
+   "t0": 207.805,
+   "dur": 7.834,
+   "voice_at": 207.905,
+   "callouts": [
+    {
+     "t": 1.3,
+     "text": "2019"
+    },
+    {
+     "t": 3.98,
+     "text": ""
+    }
+   ],
+   "voice_dur": 7.384,
+   "chapter": "PART 5 \u00b7 THE TWIST",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "staircase",
+      "mode": "climb",
+      "steps": [
+       [
+        "2020",
+        100.0
+       ],
+       [
+        "2021",
+        101.4
+       ],
+       [
+        "2022",
+        109.0
+       ],
+       [
+        "2023",
+        116.0
+       ],
+       [
+        "2024",
+        119.6
+       ],
+       [
+        "2025",
+        123.1
+       ],
+       [
+        "2026",
+        126.1
+       ],
+       [
+        "NOW",
+        130.8
+       ]
+      ],
+      "at": [
+       null,
+       "pay"
+      ],
+      "cart_label": true,
+      "_t": [
+       null,
+       5.239999999999999
+      ]
+     },
+     "end": 7.833958333333333
+    }
+   ]
+  },
+  {
+   "id": "s26",
+   "t0": 215.639,
+   "dur": 5.755,
+   "voice_at": 215.639,
+   "callouts": [],
+   "voice_dur": 5.155,
+   "chapter": "PART 5 \u00b7 THE TWIST",
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "kinetic",
+      "words": [
+       "SMALLER",
+       "STEPS.",
+       "STILL",
+       "UP."
+      ]
+     },
+     "end": 5.754833333333333
+    }
+   ]
+  },
+  {
+   "id": "s27",
+   "t0": 221.394,
+   "dur": 6.812,
+   "voice_at": 221.494,
+   "callouts": [
+    {
+     "t": 3.06,
+     "text": ""
+    }
+   ],
+   "voice_dur": 6.362,
+   "chapter": "PART 5 \u00b7 THE TWIST",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "title",
+      "lines": [
+       "BEHIND",
+       "THE PRICE"
+      ],
+      "accent": 1,
+      "sub": "SUBSCRIBE FOR THE NEXT ONE",
+      "subscribe": true
+     },
+     "end": 6.812270833333334
+    }
+   ]
+  }
+ ]
+}

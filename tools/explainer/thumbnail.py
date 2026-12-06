@@ -240,7 +240,48 @@ def fare(v, T, out):
     img.convert("RGB").save(out, quality=92)
 
 
+def stairs(v, T, out):
+    """Price staircase: green steps climbing left to right, a cart + price tag on top, a dashed 'back down?' arrow struck out."""
+    from tools.explainer.mascot import draw_tag
+    img = gradient(W, H, T["bg"]); _glow(img, (0, 120, 760, 820), T["g"], 80)
+    d = ImageDraw.Draw(img, "RGBA")
+    n, x0, sw, yb = 6, 40, 100, 690
+    for i in range(n):
+        top = yb - 90 - i * 78
+        col = tuple(int(a + (b - a) * (0.35 + 0.65 * i / (n - 1))) for a, b in zip((20, 60, 50), T["g"]))
+        d.rectangle((x0 + i * sw, top, x0 + (i + 1) * sw, yb + 40), fill=col + (255,))
+        d.line((x0 + i * sw, top, x0 + (i + 1) * sw, top), fill=(240, 244, 248, 255), width=6)
+    # cart and tag on the top step
+    cart(d, x0 + (n - 1) * sw + 4, yb - 90 - (n - 1) * 78 - 92, 90, (240, 244, 248, 255))
+    tag = Image.new("RGBA", (330, 170), (0, 0, 0, 0)); g = ImageDraw.Draw(tag)
+    g.polygon([(0, 85), (60, 6), (324, 6), (324, 164), (60, 164)], fill=(255, 214, 92, 255), outline=(5, 10, 20, 255))
+    g.ellipse((30, 70, 60, 100), fill=(10, 14, 24, 255))
+    g.text((195, 88), v.get("new", "$131"), font=F(100, "Black"), fill=(10, 14, 24, 255), anchor="mm")
+    tag = tag.rotate(12, expand=True, resample=Image.BICUBIC)
+    img.alpha_composite(tag, (v.get("tag_px", 250), 24))
+    # old price at the bottom step
+    d.text((x0 + sw / 2, yb - 40), v.get("old", "$100"), font=F(44, "Black"), fill=(10, 14, 24, 255), anchor="mm")
+    # dashed arrow 'back down?' struck out
+    p0, p1 = (520, 230), (120, 500)
+    L = ((p1[0] - p0[0]) ** 2 + (p1[1] - p0[1]) ** 2) ** 0.5
+    for k in range(0, int(L), 34):
+        a, b = k / L, min(1, (k + 20) / L)
+        d.line((p0[0] + (p1[0] - p0[0]) * a, p0[1] + (p1[1] - p0[1]) * a, p0[0] + (p1[0] - p0[0]) * b, p0[1] + (p1[1] - p0[1]) * b),
+               fill=T["y"] + (255,), width=10)
+    d.polygon([(p1[0] - 10, p1[1] + 20), (p1[0] + 40, p1[1] - 40), (p1[0] + 58, p1[1] + 6)], fill=T["y"] + (255,))
+    cx, cy = 300, 380
+    d.line((cx - 80, cy - 80, cx + 80, cy + 80), fill=(235, 60, 50, 255), width=22)
+    d.line((cx - 80, cy + 80, cx + 80, cy - 80), fill=(235, 60, 50, 255), width=22)
+    _words(d, v, T, maxw=560)
+    t = draw_tag(v.get("tag_expr", "shrug"), 0.6, 0.0, 0.3, (-0.5, 0), -1)
+    t = t.crop(t.getbbox()); t = t.resize((int(t.width * 280 / t.height), 280), Image.LANCZOS)
+    img.alpha_composite(t, (v.get("tag_x", 600) - t.width // 2, H - t.height + 30))
+    img.convert("RGB").save(out, quality=92)
+
+
 def make(v, T, out):
+    if v.get("layout") == "stairs":
+        return stairs(v, T, out)
     if v.get("layout") == "pump":
         return pump(v, T, out)
     if v.get("layout") == "fare":

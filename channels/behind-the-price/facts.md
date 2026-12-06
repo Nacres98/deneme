@@ -72,3 +72,31 @@ of the filings. Re-check each on the filing before upload (TODO).
 | "Rockets and feathers" (Bacon, 1991); search-cost explanation; ~6 months to settle within 25¢ after an oil drop | confirmed (St. Louis Fed, 2014 and 2026) | https://www.stlouisfed.org/on-the-economy/2026/aug/when-oil-prices-drop-why-do-gasoline-prices-stay-elevated |
 | CPI, 12 months to Sep 2026: gasoline +34.2%, fuel oil +74.2%, airline fares +22.4% | confirmed (BLS CPI) | https://www.bls.gov/news.release/pdf/cpi.pdf |
 | Attacks on shipping near Hormuz continue (IMO: 151 incidents as of Dec 3) | reported | https://www.bnnbloomberg.ca/markets/oil/2026/12/02/oil-is-still-flowing-from-the-mideast-but-the-situation-is-fragile-and-vulnerable-to-escalation/ |
+
+## Video 04: prices never come back down (added 2026-12-07; BLS data read via FRED CSV downloads, 2026-12-07)
+All CPI series are BLS CPI-U, US city average. FRED pages are copies of the BLS series (series id in brackets).
+| Claim | Label | Source |
+|---|---|---|
+| CPI-U all items (NSA): Jan 2020 = 257.971, Oct 2026 = 337.511 → +30.8% (≈ 31%); $100 → ≈ $131 | confirmed (BLS) / our math | [CPIAUCNS] https://fred.stlouisfed.org/series/CPIAUCNS ; https://www.bls.gov/cpi/ |
+| 12-month change, June 2022: +9.1% (296.311 vs 271.696), largest since Nov 1981 | confirmed (BLS) / our math | same series; BLS CPI release June 2022, https://www.bls.gov/news.release/archives/cpi_07132022.htm |
+| 12-month change, Sep 2026: +3.7% (336.940 vs 324.800) | confirmed (BLS release Oct 14, 2026) | https://www.bls.gov/news.release/archives/cpi_10142026.htm |
+| No 12-month change for Oct 2026: Oct 2025 prices were not collected (lapse in appropriations) | confirmed (BLS) | https://www.bls.gov/news.release/cpi.htm |
+| Jan 2020 → Oct 2026: electricity +45.1% (212.018 → 307.673) | confirmed (BLS) / our math | [CUUR0000SEHF01] https://fred.stlouisfed.org/series/CUUR0000SEHF01 |
+| food away from home (restaurant meals) +38.6% (289.137 → 400.850) | confirmed / our math | [CUUR0000SEFV] |
+| rent of primary residence +33.6% (337.825 → 451.486) | confirmed / our math | [CUUR0000SEHA] |
+| food at home (groceries) +32.8% (243.110 → 322.876) | confirmed / our math | [CUUR0000SAF11] |
+| white bread average price $1.351 → $1.861 per lb (+37.8%) | confirmed (BLS average price) / our math | [APU0000702111] |
+| apparel +14.6% (120.853 → 138.437) | confirmed / our math | [CPIAPPNS] |
+| new vehicles +22.3% (147.253 → 180.039) | confirmed / our math | [CUUR0000SETA01] |
+| computers, peripherals & smart home assistants (SA) +2.7% (37.728 → 38.761) | confirmed / our math | [CUSR0000SEEE01] |
+| Eggs, grade A large, avg price per dozen: $1.461 (Jan 2020); highest $6.227 (Mar 2025); $2.320 (Oct 2026) → −63% from the peak | confirmed (BLS) / our math | [APU0000708111] https://fred.stlouisfed.org/series/APU0000708111 |
+| Egg spike driven by highly pathogenic avian influenza (bird flu) losses of laying hens | reported (USDA ERS) | https://www.ers.usda.gov/topics/food-markets-prices/food-prices-expenditures-and-food-security/food-price-outlook/summary-findings |
+| Used cars & trucks index: peak 213.683 (Jul 2022) → 180.768 (Oct 2026), −15.4%; still +32.9% vs Jan 2020 (136.064) | confirmed (BLS) / our math | [CUUR0000SETA02] |
+| 2021–22 used-car surge linked to the semiconductor shortage cutting new-car production | reported (BLS Beyond the Numbers) | https://www.bls.gov/opub/btn/volume-12/the-semiconductor-shortage-and-its-effects-on-new-and-used-vehicle-prices.htm |
+| Regular gasoline avg price: $2.567 (Jan 2020), $5.058 (Jun 2022), $3.239 (Oct 2025), $4.454 (Oct 2026) | confirmed (BLS average price) | [APU000074714] ; oil shock context: BTP03 facts |
+| Average hourly earnings, all private employees (SA): $28.43 (Jan 2020) → $38.02 (Oct 2026), +33.7% (≈ 34%) | confirmed (BLS CES) / our math | [CES0500000003] https://fred.stlouisfed.org/series/CES0500000003 |
+| Since 1950 the annual-average CPI fell only in 1955 (26.85 → 26.78) and 2009 (215.30 → 214.54) | confirmed (BLS index) / our math | [CPIAUCNS] annual averages |
+| CPI Sep 1929 = 17.3 → Mar 1933 = 12.6: −27% | confirmed (BLS) / our math | [CPIAUCNS] |
+| Unemployment about 25% in 1933 ("about one in four workers") | reported (BLS estimate, Monthly Labor Review 1948) | https://www.bls.gov/opub/mlr/1948/article/pdf/labor-force-employment-and-unemployment-1929-39-estimating-methods.pdf |
+| The Fed's longer-run inflation goal is 2% (PCE), judged most consistent with its mandate | confirmed (FOMC) | https://www.federalreserve.gov/faqs/economy_14400.htm |
+| Wages are rarely cut in nominal terms ("downward nominal wage rigidity") | reported (San Francisco Fed research) | https://www.frbsf.org/research-and-insights/publications/economic-letter/2014/january/wage-rigidity-unemployment-recession/ |
