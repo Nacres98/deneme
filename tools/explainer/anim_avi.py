@@ -799,7 +799,7 @@ def v_crowd(img, d, T, W, H, t, dur, v):
     a0 = appear(t, 0.0, 0.4)
     sc = bg(cw, ch, (18, 22, 30), (10, 12, 18)); s = ImageDraw.Draw(sc, "RGBA")
     cols, rows = 22, 7
-    fill = ease(clamp((t - 0.3) / max(dur * 0.6, 1)))
+    fill = 0.2 + 0.8 * ease(clamp(t / max(dur * 0.6, 1)))  # never an empty card
     rng = np.random.default_rng(3)
     order = rng.permutation(cols * rows)
     shown = int(cols * rows * fill)
@@ -1086,12 +1086,12 @@ def v_daystrip(img, d, T, W, H, t, dur, v):
     gap = 14; tw = (cw - 60 - gap * (n - 1)) / n; th = min(tw * 1.25, ch * 0.30)
     y0 = ch - th - 70
     if v.get("title"):
-        text(s, (cw / 2, 56), v["title"], 40, c(WH, appear(t, 0.1, 0.4)), "Black")
+        text(s, (cw / 2, 56), v["title"], 40, c(WH), "Black")
     state = {}
     for k, (idx, label, kind) in enumerate(marks):
         state[idx] = (appear(t, ET(v, k, 0.4 + k * 0.9), 0.45), label, kind)
     for i, (wd, dd) in enumerate(days):
-        ka = appear(t, 0.1 + i * 0.06, 0.35)
+        ka = 1.0  # days are on from the first frame (hard cuts between beats)
         x = 30 + i * (tw + gap)
         m = state.get(i)
         hl = m[0] if m else 0.0

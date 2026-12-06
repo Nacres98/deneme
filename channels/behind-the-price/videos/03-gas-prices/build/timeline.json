@@ -150,12 +150,12 @@
      "visual": {
       "type": "rocket",
       "at": [
-       "wallet",
+       null,
        "fell"
       ],
       "tag": "shrug",
       "_t": [
-       2.44,
+       null,
        4.82
       ]
      },
@@ -630,12 +630,12 @@
       ],
       "accent": 0,
       "at": [
-       "called",
+       null,
        "supply",
        "history"
       ],
       "_t": [
-       1.6400000000000001,
+       null,
        2.6599999999999997,
        4.08
       ]
@@ -730,13 +730,13 @@
        "SO WHY CARE?"
       ],
       "at": [
-       "producer",
+       null,
        "strait"
       ],
       "chapter": "PART 3 \u00b7 WHY AMERICA'S OIL DOESN'T PROTECT YOU",
       "tag": "shrug",
       "_t": [
-       2.51,
+       null,
        null
       ]
      },
@@ -966,12 +966,12 @@
      "visual": {
       "type": "rocket",
       "at": [
-       "shoot",
+       null,
        "drift"
       ],
       "tag": "point",
       "_t": [
-       4.06,
+       null,
        5.539999999999999
       ]
      },
