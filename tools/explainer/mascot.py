@@ -218,7 +218,8 @@ def expr_for_visual(v):
     if ty in ("cinema", "booth"):
         return "talk"
     if ty in ("coinsplit", "tickettear", "linechart", "lobby", "decoy", "coinstacks", "twopaths", "nocut", "oldtheater",
-              "radar", "skyroad", "threeideas", "layers", "bubble"):
+              "radar", "skyroad", "threeideas", "layers", "bubble", "relay", "usmap", "readback", "tower", "terminal",
+              "history", "holding", "calendar", "storm", "crowd", "controller", "headcount", "pipeline", "delayboard", "ocean", "tcas"):
         return "point"
     if ty in ("bars", "stack", "grid", "donut", "calc", "split", "cards", "flywheel", "dollar", "seats", "buckets", "planefill"):
         return "point"

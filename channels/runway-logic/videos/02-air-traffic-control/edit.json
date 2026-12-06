@@ -30,7 +30,10 @@
   "h2": 0.2,
   "h3": 0.25,
   "h4": 0.25,
-  "h5": 0.5
+  "h5": 0.5,
+  "s14": 0.6,
+  "s17": 0.9,
+  "s18": 0.6
  },
  "callout_skip": [
   "planes",
@@ -167,6 +170,450 @@
     "at": [
      "never"
     ]
+   }
+  },
+  {
+   "id": "s08",
+   "text": "No single person watches your flight from start to finish. It's passed along like a baton.",
+   "visual": {
+    "type": "relay",
+    "chapter": "PART 2 · THE RELAY RACE"
+   }
+  },
+  {
+   "id": "s09",
+   "text": "At the gate and on the runway, you belong to the tower. There are five hundred twenty-seven FAA towers.",
+   "visual": {
+    "type": "tower",
+    "counter": 527,
+    "label": "FAA CONTROL TOWERS",
+    "at": [
+     "There"
+    ]
+   },
+   "source": "FAA Air Traffic By the Numbers"
+  },
+  {
+   "id": "s10",
+   "text": "A few minutes after takeoff, you're handed to the approach and departure controllers, who juggle everything near the airport.",
+   "visual": {
+    "type": "terminal"
+   }
+  },
+  {
+   "id": "s11",
+   "text": "Then, at cruise, one of twenty-one big regional centers takes over, each one sliced into sectors.",
+   "visual": {
+    "type": "usmap"
+   },
+   "source": "FAA ATC facilities"
+  },
+  {
+   "id": "s12",
+   "text": "Every border is a handoff: \"contact the next controller on this frequency.\" The pilot reads it back, word for word.",
+   "visual": {
+    "type": "readback",
+    "at": [
+     "contact",
+     "reads"
+    ]
+   },
+   "source": "FAA AIM"
+  },
+  {
+   "id": "s13",
+   "text": "On a cross-country flight, you might be passed along more than a dozen times, and you'd never notice.",
+   "visual": {
+    "type": "relay",
+    "plus": true
+   }
+  },
+  {
+   "id": "s14",
+   "text": "It wasn't always like this.",
+   "visual": {
+    "type": "history",
+    "mode": "intro",
+    "chapter": "PART 3 · RULES WRITTEN IN THE SKY"
+   }
+  },
+  {
+   "id": "s15",
+   "text": "On June 30, 1956, two airliners left Los Angeles minutes apart.",
+   "visual": {
+    "type": "history",
+    "mode": "takeoff"
+   },
+   "source": "FAA Lessons Learned"
+  },
+  {
+   "id": "s16",
+   "text": "Back then, much of the sky was uncontrolled. Pilots could fly \"off airways\" and simply look out for each other.",
+   "visual": {
+    "type": "history",
+    "mode": "open",
+    "at": [
+     "airways"
+    ]
+   },
+   "source": "FAA Lessons Learned"
+  },
+  {
+   "id": "s17",
+   "text": "Over the Grand Canyon, the two planes collided. All one hundred twenty-eight people on board were killed.",
+   "visual": {
+    "type": "history",
+    "mode": "collide",
+    "at": [
+     "collided",
+     "All"
+    ]
+   },
+   "source": "FAA Lessons Learned"
+  },
+  {
+   "id": "s18",
+   "text": "The shock changed everything. Two years later, Congress created the Federal Aviation Agency, today's FAA.",
+   "visual": {
+    "type": "history",
+    "mode": "law",
+    "at": [
+     "Congress"
+    ]
+   },
+   "source": "FAA Historical Chronology"
+  },
+  {
+   "id": "s19",
+   "text": "Many of the rules you just saw exist because of that day.",
+   "visual": {
+    "type": "history",
+    "mode": "legacy"
+   }
+  },
+  {
+   "id": "s20",
+   "text": "So what happens when too many planes arrive at once?",
+   "visual": {
+    "type": "holding",
+    "mode": "funnel",
+    "chapter": "PART 4 · THE TRAFFIC JAM IN THE SKY"
+   }
+  },
+  {
+   "id": "s21",
+   "text": "You can't park a plane in the air. So controllers send it into a holding pattern: a racetrack in the sky.",
+   "visual": {
+    "type": "holding",
+    "mode": "race",
+    "at": [
+     "holding"
+    ]
+   },
+   "source": "FAA AIM 5-3-8"
+  },
+  {
+   "id": "s22",
+   "text": "Lower down, each straight leg takes about one minute.",
+   "visual": {
+    "type": "holding",
+    "mode": "timer",
+    "at": [
+     "minute"
+    ]
+   },
+   "source": "FAA AIM 5-3-8"
+  },
+  {
+   "id": "s23",
+   "text": "And when several planes wait, they're stacked, each one a thousand feet above the next, peeled off from the bottom one at a time.",
+   "visual": {
+    "type": "holding",
+    "mode": "stack",
+    "at": [
+     "stacked",
+     "peeled"
+    ]
+   }
+  },
+  {
+   "id": "s24",
+   "text": "Often the smarter move happens before takeoff: keep the plane at the gate, where waiting doesn't burn fuel in the air.",
+   "visual": {
+    "type": "holding",
+    "mode": "gate"
+   }
+  },
+  {
+   "id": "b1",
+   "text": "So how busy can it get? In 2025, the FAA handled more than seventeen million flights, its busiest year in over fifteen years.",
+   "visual": {
+    "type": "calendar",
+    "chapter": "PART 5 · THE BUSIEST DAY",
+    "cal": [
+     "2025",
+     "17M+",
+     "FLIGHTS"
+    ],
+    "value": 17.2,
+    "fmt": "{:.1f}M",
+    "label": "FLIGHTS IN 2025",
+    "sub": "BUSIEST YEAR IN 15+ YEARS",
+    "at": [
+     "busy",
+     "handled"
+    ]
+   },
+   "source": "FAA, 8 Jan 2026"
+  },
+  {
+   "id": "b2",
+   "text": "The single busiest day was Thursday, July seventeenth: fifty-six thousand, six hundred seventy-six flights.",
+   "visual": {
+    "type": "calendar",
+    "cal": [
+     "JULY",
+     "17",
+     "THURSDAY, 2025"
+    ],
+    "value": 56676,
+    "label": "FLIGHTS IN ONE DAY",
+    "sub": "BUSIEST DAY OF 2025",
+    "at": [
+     "busiest",
+     "Thursday"
+    ]
+   },
+   "source": "FAA, 8 Jan 2026"
+  },
+  {
+   "id": "b3",
+   "text": "That's almost thirty percent more than an average day, squeezed through the same sky, the same runways, and the same controllers.",
+   "visual": {
+    "type": "bars",
+    "items": [
+     [
+      "AVERAGE DAY",
+      44360,
+      "w"
+     ],
+     [
+      "JULY 17, 2025",
+      56676,
+      "g"
+     ]
+    ],
+    "fmt": "{:,.0f}",
+    "title": "FLIGHTS HANDLED IN A DAY",
+    "chip": "+28% · OUR MATH"
+   },
+   "source": "FAA (our math)"
+  },
+  {
+   "id": "b4",
+   "text": "Summer is the hardest: more flights, and afternoon thunderstorms that close whole chunks of sky, so traffic has to squeeze around them.",
+   "visual": {
+    "type": "storm",
+    "at": [
+     "thunderstorms"
+    ]
+   }
+  },
+  {
+   "id": "b5",
+   "text": "And people? The record for travelers screened at US airports in one day is three point one three million, on the Sunday after Thanksgiving, 2025.",
+   "visual": {
+    "type": "crowd",
+    "value": 3.13,
+    "sub": "SUNDAY AFTER THANKSGIVING 2025 · TSA",
+    "at": [
+     "record"
+    ]
+   },
+   "source": "TSA via AP (reported)"
+  },
+  {
+   "id": "c1",
+   "text": "Which raises a question: who's watching all of this?",
+   "visual": {
+    "type": "controller",
+    "chapter": "PART 6 · WHY THERE AREN'T ENOUGH CONTROLLERS"
+   }
+  },
+  {
+   "id": "c2",
+   "text": "As of spring 2026, the FAA had about eleven thousand fully certified controllers. Its own target is more than twelve and a half thousand.",
+   "visual": {
+    "type": "headcount",
+    "at": [
+     "FAA",
+     "target"
+    ]
+   },
+   "source": "FAA workforce plan 2026–2028"
+  },
+  {
+   "id": "c3",
+   "text": "Why not just hire more? Because it takes years to fully train one. Several years of classes, simulators, and supervised work on live traffic.",
+   "visual": {
+    "type": "pipeline",
+    "at": [
+     "classes",
+     "simulators",
+     "supervised"
+    ]
+   },
+   "source": "CBS News (reported)"
+  },
+  {
+   "id": "c4",
+   "text": "Many trainees never make it to the end, and at the other end, the law says controllers must retire at fifty-six.",
+   "visual": {
+    "type": "pipeline",
+    "drops": true,
+    "retire": true,
+    "at": [
+     null,
+     null,
+     null,
+     "law"
+    ]
+   },
+   "source": "FAA CAMI (retirement at 56)"
+  },
+  {
+   "id": "c5",
+   "text": "The FAA hired more than two thousand trainees in 2025, the most since 2008. But with people leaving, even that isn't expected to close the gap quickly.",
+   "visual": {
+    "type": "bignum",
+    "value": 2028,
+    "fmt": "{:,.0f}",
+    "label": "CONTROLLER TRAINEES HIRED · FY2025",
+    "sub": "MOST SINCE 2008 · FAA",
+    "color": "g",
+    "count": 1.6
+   },
+   "source": "FAA; Flying (reported)"
+  },
+  {
+   "id": "c6",
+   "text": "So a lot of controllers work overtime. And when a facility is short-staffed, the fix is simple and frustrating: fewer planes are let through, which is one reason your flight can be delayed on a clear, sunny day.",
+   "visual": {
+    "type": "delayboard"
+   }
+  },
+  {
+   "id": "s25",
+   "text": "Now fly out over the Atlantic, and the radar runs out.",
+   "visual": {
+    "type": "ocean",
+    "mode": "coast",
+    "chapter": "PART 7 · NO RADAR OVER THE OCEAN"
+   }
+  },
+  {
+   "id": "s26",
+   "text": "For decades, controllers there worked partly blind, using position reports that came roughly every fourteen minutes.",
+   "visual": {
+    "type": "ocean",
+    "mode": "reports"
+   },
+   "source": "reported"
+  },
+  {
+   "id": "s27",
+   "text": "So the ocean got its own invisible highways: a fresh set of parallel tracks, drawn every day around the winds.",
+   "visual": {
+    "type": "ocean",
+    "mode": "tracks"
+   },
+   "source": "NAV CANADA / NATS"
+  },
+  {
+   "id": "s28",
+   "text": "Since 2019, satellites have changed the game, picking up a plane's position about every eight seconds.",
+   "visual": {
+    "type": "ocean",
+    "mode": "sat",
+    "at": [
+     "satellites"
+    ]
+   },
+   "source": "NAV CANADA (reported)"
+  },
+  {
+   "id": "s29",
+   "text": "And if everything else fails, the planes can talk to each other.",
+   "visual": {
+    "type": "tcas",
+    "mode": "talk",
+    "chapter": "PART 8 · THE LAST LINE OF DEFENSE"
+   }
+  },
+  {
+   "id": "s30",
+   "text": "A system called TCAS watches the planes nearby. If two get too close, it gives one pilot \"climb\" and the other \"descend\".",
+   "visual": {
+    "type": "tcas",
+    "mode": "ra",
+    "at": [
+     "climb"
+    ]
+   },
+   "source": "FAA AC 120-55C"
+  },
+  {
+   "id": "s31",
+   "text": "In the US it's been required on airliners since the early nineteen-nineties.",
+   "visual": {
+    "type": "tcas",
+    "mode": "stamp",
+    "at": [
+     "required"
+    ]
+   },
+   "source": "Flight Safety Foundation (reported)"
+  },
+  {
+   "id": "s32",
+   "text": "Floors, bubbles, a relay of controllers, and a computer as a final safety net. That's why a sky this busy stays this safe.",
+   "visual": {
+    "type": "threeideas",
+    "labels": [
+     "FLOORS",
+     "BUBBLES",
+     "THE RELAY",
+     "TCAS"
+    ],
+    "at": [
+     "Floors",
+     "bubbles",
+     "relay",
+     "computer"
+    ]
+   }
+  },
+  {
+   "id": "s33",
+   "text": "Next time you look up and see two contrails crossing, remember: they're probably a thousand feet apart, and someone's watching both.",
+   "visual": {
+    "type": "tcas",
+    "mode": "cross",
+    "at": [
+     "probably"
+    ]
+   }
+  },
+  {
+   "id": "s34",
+   "text": "Follow Runway Logic for more of the hidden systems behind flying.",
+   "visual": {
+    "type": "title",
+    "lines": [
+     "RUNWAY LOGIC"
+    ],
+    "accent": 0,
+    "sub": "THE HIDDEN SYSTEMS BEHIND FLYING"
    }
   }
  ]

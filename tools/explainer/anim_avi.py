@@ -217,9 +217,10 @@ def v_threeideas(img, d, T, W, H, t, dur, v):
     a0 = appear(t, 0.0, 0.4)
     sc = bg(cw, ch, (16, 20, 28), (10, 12, 18)); s = ImageDraw.Draw(sc, "RGBA")
     labels = v.get("labels", ["INVISIBLE LANES", "A BUBBLE PER PLANE", "A RELAY RACE"])
-    fns = [_mini_layers, _mini_bubble, _mini_relay]
-    pw = (cw - 160) / 3
-    for i in range(3):
+    fns = [_mini_layers, _mini_bubble, _mini_relay, _mini_tcas][:len(labels)]
+    n = len(labels)
+    pw = (cw - 40 * (n + 1)) / n
+    for i in range(n):
         st = ET(v, i, 0.3 + i * dur * 0.25)
         a = appear(t, st, 0.45)
         if a <= 0:
@@ -227,7 +228,7 @@ def v_threeideas(img, d, T, W, H, t, dur, v):
         x0 = 40 + i * (pw + 40); y0 = 90 + (1 - a) * 40
         s.rounded_rectangle((x0, y0, x0 + pw, y0 + ch * 0.62), 26, fill=c((26, 32, 44), a), outline=c(OR if i == 1 else CY, 0.5 * a), width=3)
         fns[i](s, x0, y0, pw, ch * 0.62, t, a)
-        text(s, (x0 + pw / 2, y0 + ch * 0.62 + 56), labels[i], 40, c(WH, a), "Black")
+        text(s, (x0 + pw / 2, y0 + ch * 0.62 + 56), labels[i], 40 if n == 3 else 32, c(WH, a), "Black")
         text(s, (x0 + pw / 2, y0 - 38), str(i + 1), 44, c(OR, a), "Black")
     paste_card(img, sc, box, a0)
 
@@ -325,6 +326,737 @@ def v_bubble(img, d, T, W, H, t, dur, v):
     if v.get("caption"):
         text(s, (cw / 2, 52), v["caption"], 40, c(WH, appear(t, 0.2, 0.4)), "Black", stroke=4)
     paste_card(img, sc, box, a0, border=(40, 70, 90))
+
+
+
+# ================================================================ part 2: the relay race
+STAGES = ["TOWER", "DEPARTURE", "CENTER", "CENTER", "CENTER", "APPROACH", "TOWER"]
+
+
+def _node(s, x, y, label, active, done, a):
+    col = OR if active else (CY if done else DIM)
+    r = 46 if active else 36
+    if active:
+        for k in range(4, 0, -1):
+            s.ellipse((x - r - k * 8, y - r - k * 8, x + r + k * 8, y + r + k * 8), outline=c(OR, 0.08 * k * a), width=3)
+    s.ellipse((x - r, y - r, x + r, y + r), fill=c((24, 30, 42), a), outline=c(col, a), width=5)
+    # headset glyph
+    s.arc((x - r * 0.5, y - r * 0.55, x + r * 0.5, y + r * 0.35), 180, 360, fill=c(col, a), width=5)
+    s.rounded_rectangle((x - r * 0.6, y - r * 0.12, x - r * 0.36, y + r * 0.3), 5, fill=c(col, a))
+    s.rounded_rectangle((x + r * 0.36, y - r * 0.12, x + r * 0.6, y + r * 0.3), 5, fill=c(col, a))
+    text(s, (x, y + r + 34), label, 26 if not active else 30, c(WH if active else DIM, a), "Black")
+
+
+def v_relay(img, d, T, W, H, t, dur, v):
+    """A chain of control positions; the plane flies along, the active one glows, a baton jumps between them."""
+    box = card(W, H); cw, ch = box[2] - box[0], box[3] - box[1]
+    a0 = appear(t, 0.0, 0.4)
+    sc = bg(cw, ch, (16, 22, 32), (8, 12, 18)); s = ImageDraw.Draw(sc, "RGBA")
+    st = v.get("stages", STAGES); n = len(st)
+    xs = [120 + (cw - 240) * i / (n - 1) for i in range(n)]
+    y = ch * 0.58
+    focus = v.get("focus")
+    if focus is None:  # run through all stages over the scene
+        prog = clamp((t - 0.3) / max(dur - 0.8, 1)) * (n - 1)
+    else:
+        prog = focus + min(0.0, 0)
+    for i in range(n - 1):
+        s.line((xs[i] + 40, y, xs[i + 1] - 40, y), fill=c(CY if i < prog else DIM, 0.6), width=4)
+    for i, lab in enumerate(st):
+        _node(s, xs[i], y, lab, int(round(prog)) == i if focus is None else i == focus, i < prog, appear(t, 0.1 + i * 0.06, 0.3))
+    # plane on an arc above the chain
+    px = xs[0] + (xs[-1] - xs[0]) * prog / (n - 1)
+    py = y - 150 - math.sin(clamp(prog / (n - 1)) * math.pi) * 120
+    plane_side(s, px, py, 62, WH, 1.0, 1)
+    if focus is None:  # baton hop between neighbours
+        fr = prog % 1.0
+        i0 = int(prog)
+        if i0 < n - 1 and fr > 0.55:
+            k = ease((fr - 0.55) / 0.45)
+            bx = xs[i0] + (xs[i0 + 1] - xs[i0]) * k; by = y - 70 - math.sin(k * math.pi) * 60
+            s.rounded_rectangle((bx - 28, by - 9, bx + 28, by + 9), 9, fill=c(OR))
+        hand = min(n - 1, int(prog))
+        text(s, (cw / 2, 60), f"HANDOFFS: {hand}" + ("+" if hand >= n - 1 and v.get("plus") else ""), 44, c(OR, a0), "Black")
+    if v.get("counter"):
+        kc = appear(t, ET(v, 0, 0.6), 0.4)
+        val = v["counter"] * ease((t - ET(v, 0, 0.6)) / 1.4)
+        text(s, (cw / 2, 92), f"{val:,.0f}", 110, c(OR, kc), "Black")
+        text(s, (cw / 2, 172), v.get("label", ""), 36, c(WH, kc), "ExtraBold")
+    if v.get("caption"):
+        text(s, (cw / 2, 60), v["caption"], 40, c(WH, appear(t, 0.2, 0.4)), "Black", stroke=4)
+    paste_card(img, sc, box, a0)
+
+
+US = [(0.06, 0.18), (0.13, 0.08), (0.30, 0.10), (0.48, 0.13), (0.62, 0.12), (0.72, 0.2), (0.80, 0.14), (0.90, 0.10), (0.95, 0.2),
+      (0.88, 0.34), (0.86, 0.48), (0.80, 0.62), (0.84, 0.86), (0.78, 0.9), (0.72, 0.72), (0.60, 0.74), (0.50, 0.88), (0.42, 0.80),
+      (0.30, 0.74), (0.18, 0.66), (0.08, 0.52), (0.04, 0.34)]
+_MAP = {}
+
+
+def _centers_map(w, h):
+    if (w, h) in _MAP:
+        return _MAP[(w, h)]
+    m = Image.new("L", (w, h), 0)
+    ImageDraw.Draw(m).polygon([(x * w, y * h) for x, y in US], fill=255)
+    mask = np.array(m) > 0
+    rng = np.random.default_rng(21)
+    pts = []
+    while len(pts) < 21:
+        x, y = rng.random() * w, rng.random() * h
+        if mask[int(y), int(x)] and all(math.dist((x, y), q) > w * 0.09 for q in pts):
+            pts.append((x, y))
+    yy, xx = np.mgrid[0:h, 0:w]
+    dd = np.stack([(xx - px) ** 2 + (yy - py) ** 2 for px, py in pts])
+    lab = dd.argmin(0)
+    lab[~mask] = -1
+    edge = np.zeros_like(mask)
+    edge[:, 1:] |= lab[:, 1:] != lab[:, :-1]; edge[1:, :] |= lab[1:, :] != lab[:-1, :]
+    edge &= mask | np.roll(mask, 1, 0) | np.roll(mask, 1, 1)
+    _MAP[(w, h)] = (lab, edge, pts)
+    return _MAP[(w, h)]
+
+
+def v_usmap(img, d, T, W, H, t, dur, v):
+    """Simplified map split into 21 en-route centers; a flight crosses and lights up each center (and its sectors)."""
+    box = card(W, H); cw, ch = box[2] - box[0], box[3] - box[1]
+    a0 = appear(t, 0.0, 0.4)
+    sc = bg(cw, ch, (14, 20, 30), (8, 12, 18))
+    mw, mh = int(cw * 0.78), int(ch * 0.78)
+    lab, edge, pts = _centers_map(mw // 2, mh // 2)
+    path0, path1 = (0.10, 0.30), (0.88, 0.36)
+    u = clamp((t - 0.4) / max(dur - 0.8, 1))
+    px, py = path0[0] + (path1[0] - path0[0]) * u, path0[1] + (path1[1] - path0[1]) * u - math.sin(u * math.pi) * 0.08
+    cur = lab[min(lab.shape[0] - 1, int(py * lab.shape[0])), min(lab.shape[1] - 1, int(px * lab.shape[1]))]
+    visited = set()
+    for k in range(40):
+        uu = u * k / 39
+        qx, qy = path0[0] + (path1[0] - path0[0]) * uu, path0[1] + (path1[1] - path0[1]) * uu - math.sin(uu * math.pi) * 0.08
+        visited.add(int(lab[int(qy * lab.shape[0]), int(qx * lab.shape[1])]))
+    rgb = np.zeros(lab.shape + (3,), np.float32); al = np.zeros(lab.shape, np.float32)
+    inside = lab >= 0
+    rgb[inside] = (34, 44, 60); al[inside] = 1
+    for vv in visited:
+        if vv >= 0:
+            rgb[lab == vv] = (30, 70, 96)
+    if cur >= 0:
+        rgb[lab == cur] = (120, 70, 30)
+    rgb[edge] = (79, 195, 247); al[edge] = 1
+    layer = Image.fromarray(rgb.astype(np.uint8)).resize((mw, mh), Image.NEAREST)
+    mask = Image.fromarray((al * 255 * appear(t, 0.1, 0.5)).astype(np.uint8)).resize((mw, mh), Image.NEAREST)
+    ox, oy = int((cw - mw) / 2), int(ch * 0.14)
+    sc.paste(layer, (ox, oy), mask)
+    s = ImageDraw.Draw(sc, "RGBA")
+    if cur >= 0 and v.get("sectors", True):  # dashed sector lines inside the active center
+        cx, cy = pts[cur][0] * 2 + ox, pts[cur][1] * 2 + oy
+        for k in range(3):
+            ang = t * 0.2 + k * 2.1
+            dashed(s, (cx, cy), (cx + math.cos(ang) * 90, cy + math.sin(ang) * 90), OR, 0.7, 2, 8, 6)
+    pts_path = []
+    for k in range(int(40 * u) + 1):
+        uu = k / 39
+        pts_path.append((ox + mw * (path0[0] + (path1[0] - path0[0]) * uu), oy + mh * (path0[1] + (path1[1] - path0[1]) * uu - math.sin(uu * math.pi) * 0.08)))
+    if len(pts_path) > 1:
+        s.line(pts_path, fill=c(WH, 0.8), width=4)
+    plane_top(s, ox + mw * px, oy + mh * py, math.atan2((path1[1] - path0[1]) - math.cos(u * math.pi) * math.pi * 0.08, path1[0] - path0[0]), 26, WH)
+    text(s, (cw / 2, 52), v.get("caption", "21 EN-ROUTE CENTERS"), 42, c(WH, a0), "Black", stroke=4)
+    text(s, (cw - 30, ch - 30), "SIMPLIFIED MAP", 24, c(DIM, a0), "Bold", "rb")
+    paste_card(img, sc, box, a0)
+
+
+def _bubble_box(s, x, y, w, h, txt, col, a, tail="left", size=36):
+    s.rounded_rectangle((x, y, x + w, y + h), 26, fill=c((24, 30, 42), 0.95 * a), outline=c(col, a), width=4)
+    tx = x + 60 if tail == "left" else x + w - 60
+    s.polygon([(tx - 20, y + h - 2), (tx + 20, y + h - 2), (tx + (-30 if tail == "left" else 30), y + h + 40)], fill=c(col, a))
+    for i, line in enumerate(txt.split("\n")):
+        text(s, (x + 36, y + 46 + i * (size + 14)), line, size, c(WH, a), "ExtraBold", "lm")
+
+
+def v_readback(img, d, T, W, H, t, dur, v):
+    box = card(W, H); cw, ch = box[2] - box[0], box[3] - box[1]
+    a0 = appear(t, 0.0, 0.4)
+    sc = bg(cw, ch, (16, 22, 32), (8, 12, 18)); s = ImageDraw.Draw(sc, "RGBA")
+    # controller headset (left) and cockpit (right)
+    _node(s, cw * 0.14, ch * 0.72, "CONTROLLER", True, False, 1.0)
+    plane_side(s, cw * 0.84, ch * 0.74, 110, WH, 1.0, -1)
+    for q in range(5):  # radio waves travelling
+        u = (t * 0.5 + q / 5) % 1.0
+        x = cw * 0.22 + (cw * 0.52) * u
+        s.arc((x - 30, ch * 0.72 - 50, x + 30, ch * 0.72 + 50), -50, 50, fill=c(CY, 0.6 * (1 - u)), width=4)
+    k1 = appear(t, ET(v, 0, 0.3), 0.4); k2 = appear(t, ET(v, 1, dur * 0.55), 0.4)
+    _bubble_box(s, cw * 0.06, ch * 0.10, cw * 0.5, 150, v.get("call", "RUNWAY 42, CONTACT CENTER\nON 132.45."), OR, k1, "left")
+    _bubble_box(s, cw * 0.44, ch * 0.36, cw * 0.5, 150, v.get("reply", "132.45,\nRUNWAY 42."), CY, k2, "right")
+    if k2 > 0:
+        text(s, (cw * 0.69, ch * 0.36 - 30), "READ BACK, WORD FOR WORD", 28, c(CY, k2), "Black")
+    text(s, (cw - 30, ch - 30), "EXAMPLE CALL", 24, c(DIM, a0), "Bold", "rb")
+    paste_card(img, sc, box, a0)
+
+
+def v_tower(img, d, T, W, H, t, dur, v):
+    """Airport at dusk: control tower, runway lights, a plane rolling and lifting off."""
+    box = card(W, H); cw, ch = box[2] - box[0], box[3] - box[1]
+    a0 = appear(t, 0.0, 0.4)
+    sc, s = sky(cw, ch, t)
+    gy = ch * 0.78
+    s.rectangle((0, gy, cw, ch), fill=c((22, 26, 32)))
+    s.rectangle((0, gy + 40, cw, gy + 90), fill=c((40, 44, 52)))
+    for k in range(0, int(cw), 60):  # runway centre line + edge lights
+        s.rectangle((k, gy + 63, k + 30, gy + 67), fill=c(WH, 0.6))
+        s.ellipse((k - 3, gy + 37, k + 3, gy + 43), fill=c(OR, 0.5 + 0.5 * math.sin(t * 4 + k)))
+    tx = cw * 0.2
+    s.rectangle((tx - 22, gy - 300, tx + 22, gy), fill=c((60, 70, 86)))
+    s.polygon([(tx - 90, gy - 380), (tx + 90, gy - 380), (tx + 60, gy - 300), (tx - 60, gy - 300)], fill=c((40, 90, 120)))
+    s.polygon([(tx - 84, gy - 374), (tx + 84, gy - 374), (tx + 58, gy - 308), (tx - 58, gy - 308)], fill=c(CY, 0.35 + 0.1 * math.sin(t * 2)))
+    s.rectangle((tx - 100, gy - 396, tx + 100, gy - 380), fill=c((60, 70, 86)))
+    s.ellipse((tx - 8, gy - 420, tx + 8, gy - 404), fill=c(RD, 0.5 + 0.5 * (math.sin(t * 5) > 0)))
+    u = clamp((t - 0.5) / max(dur - 0.5, 1))
+    px = cw * 0.35 + cw * 0.6 * ease(u); lift = max(0, ease(u) - 0.45) * 2
+    py = gy + 30 - lift * 240
+    plane_side(s, px, py, 90, WH, 1.0, 1)
+    if v.get("counter"):
+        kc = appear(t, ET(v, 0, 0.6), 0.4)
+        val = v["counter"] * ease((t - ET(v, 0, 0.6)) / 1.4)
+        text(s, (cw * 0.66, ch * 0.3), f"{val:,.0f}", 140, c(OR, kc), "Black")
+        text(s, (cw * 0.66, ch * 0.3 + 100), v.get("label", "FAA CONTROL TOWERS"), 40, c(WH, kc), "ExtraBold")
+    if v.get("caption"):
+        text(s, (cw / 2, 52), v["caption"], 40, c(WH, appear(t, 0.2, 0.4)), "Black", stroke=4)
+    paste_card(img, sc, box, a0)
+
+
+def v_terminal(img, d, T, W, H, t, dur, v):
+    """Top view of an airport with the approach/departure radar rings; planes climb out and line up."""
+    box = card(W, H); cw, ch = box[2] - box[0], box[3] - box[1]
+    a0 = appear(t, 0.0, 0.4)
+    sc = bg(cw, ch, (14, 22, 30), (8, 12, 18)); s = ImageDraw.Draw(sc, "RGBA")
+    cx, cy = cw * 0.5, ch * 0.55
+    for k in range(1, 5):
+        r = k * ch * 0.11
+        s.ellipse((cx - r * 1.6, cy - r, cx + r * 1.6, cy + r), outline=c(CY, 0.18), width=2)
+    s.rounded_rectangle((cx - 90, cy - 12, cx + 90, cy + 12), 6, fill=c((70, 76, 88)))
+    s.rounded_rectangle((cx - 30, cy - 70, cx + 30, cy + 70), 6, fill=c((60, 66, 78)))
+    for q in range(6):  # traffic around the airport
+        ang = t * 0.25 * (1 if q % 2 else -1) + q * 1.05
+        rr = ch * (0.18 + 0.05 * (q % 3))
+        x = cx + math.cos(ang) * rr * 1.6; y = cy + math.sin(ang) * rr
+        hd = ang + (math.pi / 2 if q % 2 else -math.pi / 2)
+        plane_top(s, x, y, hd, 22, OR if q == 0 else WH)
+    text(s, (cw / 2, 52), v.get("caption", "APPROACH & DEPARTURE"), 42, c(WH, a0), "Black", stroke=4)
+    paste_card(img, sc, box, a0, border=(40, 70, 90))
+
+
+# ================================================================ part 3: 1956 (sepia, respectful)
+SEP_T, SEP_B = (70, 56, 40), (34, 26, 18)
+SEP = (232, 214, 180)
+
+
+def propliner(s, x, y, size, col, a=1.0, facing=1):
+    plane_side(s, x, y, size, col, a, facing)
+    for k in (0.15, -0.05):  # propeller discs
+        px = x + k * size * facing
+        s.ellipse((px - 4, y + 0.12 * size, px + 4, y + 0.45 * size), fill=c(col, 0.6 * a))
+
+
+def v_history(img, d, T, W, H, t, dur, v):
+    box = card(W, H); cw, ch = box[2] - box[0], box[3] - box[1]
+    a0 = appear(t, 0.0, 0.5)
+    sc = bg(cw, ch, SEP_T, SEP_B); s = ImageDraw.Draw(sc, "RGBA")
+    mode = v.get("mode", "intro")
+    gy = ch * 0.8
+    # canyon silhouette
+    rng = np.random.default_rng(56)
+    ridge = [(0, ch)]
+    for k in range(0, 21):
+        ridge.append((cw * k / 20, gy - rng.uniform(0, 90) - (60 if 6 < k < 14 else 0)))
+    ridge.append((cw, ch))
+    s.polygon(ridge, fill=c((60, 42, 28)))
+    s.polygon([(cw * 0.35, ch), (cw * 0.42, gy - 20), (cw * 0.58, gy - 10), (cw * 0.66, ch)], fill=c((40, 28, 20)))
+    if mode == "intro":
+        text(s, (cw / 2, ch * 0.38), "1956", 200, c(SEP, appear(t, 0.2, 0.6)), "Black")
+    elif mode == "takeoff":
+        u = clamp(t / max(dur, 1))
+        for i in range(2):
+            ui = clamp(u * 1.3 - i * 0.25)
+            propliner(s, cw * (0.08 + 0.7 * ui), ch * (0.62 - 0.32 * ui - 0.08 * i), 70, SEP, appear(t, i * 0.6, 0.4), 1)
+        text(s, (cw * 0.1, ch * 0.88), "LOS ANGELES", 34, c(SEP, a0), "Black", "lm")
+        text(s, (cw / 2, 60), "JUNE 30, 1956", 46, c(SEP, a0), "Black")
+    elif mode == "open":
+        for i in range(2):
+            ph = t * 0.06 + i * 0.5
+            x = (cw * 0.1 + cw * 0.8 * (ph % 1.0)); y = ch * (0.3 + 0.14 * i) + math.sin(t * 0.5 + i) * 20
+            propliner(s, x, y, 60, SEP, 1.0, 1)
+        k = appear(t, ET(v, 0, 0.8), 0.5)
+        f = F(40, "Black"); lab = "OFF AIRWAYS · \"SEE AND BE SEEN\""
+        text(s, (cw / 2, 60), lab, 40, c(SEP, k), "Black")
+    elif mode == "collide":
+        # two flight paths converge over the canyon, then fade to black; no fire, no wreckage
+        meet = ET(v, 0, dur * 0.45)
+        u = clamp(t / max(meet, 0.5))
+        p = (cw * 0.5, ch * 0.36)
+        a1 = (cw * 0.12, ch * 0.30); a2 = (cw * 0.16, ch * 0.52)
+        for st_, col in ((a1, SEP), (a2, SEP)):
+            e = (st_[0] + (p[0] - st_[0]) * u, st_[1] + (p[1] - st_[1]) * u)
+            dashed(s, st_, e, col, 0.8 * (1 - appear(t, meet, 0.6)), 4)
+        dark = appear(t, meet, 0.8)
+        s.rectangle((0, 0, cw, ch), fill=c((0, 0, 0), 0.88 * dark))
+        k = appear(t, ET(v, 1, meet + 1.0), 0.6)
+        text(s, (cw / 2, ch * 0.42), "128", 190, c(WH, k), "Black")
+        text(s, (cw / 2, ch * 0.42 + 130), "LIVES LOST · GRAND CANYON, 1956", 40, c(WH, k), "ExtraBold")
+    elif mode == "law":
+        k = appear(t, ET(v, 0, 0.6), 0.25)
+        s.rounded_rectangle((cw * 0.3, ch * 0.12, cw * 0.7, ch * 0.88), 10, fill=c((236, 222, 192)))
+        for i in range(10):
+            y = ch * (0.24 + 0.055 * i)
+            s.line((cw * 0.34, y, cw * (0.66 - 0.08 * (i % 3)), y), fill=c((150, 130, 100)), width=5)
+        text(s, (cw / 2, ch * 0.18), "FEDERAL AVIATION ACT", 34, c((80, 60, 40)), "Black")
+        if k > 0:
+            st = Image.new("RGBA", (520, 170), (0, 0, 0, 0)); g = ImageDraw.Draw(st)
+            g.rounded_rectangle((6, 6, 514, 164), 20, outline=c(RD, k), width=10)
+            text(g, (260, 62), "1958", 70, c(RD, k), "Black")
+            text(g, (260, 126), "FEDERAL AVIATION AGENCY", 30, c(RD, k), "Black")
+            sz = 1 + 0.6 * (1 - k)
+            st = st.resize((int(520 * sz), int(170 * sz))).rotate(-8, expand=True, resample=Image.BICUBIC)
+            sc.paste(st, (int(cw / 2 - st.width / 2), int(ch * 0.62 - st.height / 2)), st)
+    elif mode == "legacy":
+        k = appear(t, 0.4, 0.8)
+        for i in range(4):
+            y = ch * (0.2 + 0.12 * i)
+            dashed(s, (40, y), (cw - 40, y), mix(SEP, CY, k), 0.6 * k, 3, 16, 10)
+        for i in range(3):
+            x = cw * (0.25 + 0.25 * i) + math.sin(t + i) * 20; y = ch * (0.2 + 0.12 * i) - 4
+            r = 54
+            s.ellipse((x - r, y - r * 0.7, x + r, y + r * 0.7), outline=c(CY, 0.7 * k), width=3)
+            plane_side(s, x, y, 40, mix(SEP, WH, k), 1.0, 1)
+    paste_card(img, sc, box, a0, border=(120, 96, 70))
+
+
+# ================================================================ part 4: holding
+def _race(s, cx, cy, w, h, col, a, width=4):
+    r = h / 2
+    s.arc((cx - w / 2 - r, cy - r, cx - w / 2 + r, cy + r), 90, 270, fill=c(col, a), width=width)
+    s.arc((cx + w / 2 - r, cy - r, cx + w / 2 + r, cy + r), 270, 90, fill=c(col, a), width=width)
+    s.line((cx - w / 2, cy - r, cx + w / 2, cy - r), fill=c(col, a), width=width)
+    s.line((cx - w / 2, cy + r, cx + w / 2, cy + r), fill=c(col, a), width=width)
+
+
+def _race_pos(cx, cy, w, h, u):
+    r = h / 2; L = 2 * w + 2 * math.pi * r; d_ = (u % 1.0) * L
+    if d_ < w:
+        return cx - w / 2 + d_, cy - r, 0
+    d_ -= w
+    if d_ < math.pi * r:
+        ang = -math.pi / 2 + d_ / r; return cx + w / 2 + math.cos(ang) * r, cy + math.sin(ang) * r, ang + math.pi / 2
+    d_ -= math.pi * r
+    if d_ < w:
+        return cx + w / 2 - d_, cy + r, math.pi
+    d_ -= w
+    ang = math.pi / 2 + d_ / r; return cx - w / 2 + math.cos(ang) * r, cy + math.sin(ang) * r, ang + math.pi / 2
+
+
+def v_holding(img, d, T, W, H, t, dur, v):
+    box = card(W, H); cw, ch = box[2] - box[0], box[3] - box[1]
+    a0 = appear(t, 0.0, 0.4)
+    mode = v.get("mode", "race")
+    if mode == "stack":
+        sc, s = sky(cw, ch, t, clouds=False)
+    else:
+        sc = bg(cw, ch, (14, 22, 30), (8, 12, 18)); s = ImageDraw.Draw(sc, "RGBA")
+    if mode == "funnel":
+        rx, ry = cw * 0.86, ch * 0.55
+        s.rounded_rectangle((rx - 30, ry - 120, rx + 30, ry + 120), 8, fill=c((70, 76, 88)))
+        text(s, (rx, ry + 160), "1 RUNWAY", 30, c(WH, a0), "Black")
+        for q in range(10):
+            u = (t * 0.12 + q * 0.1) % 1.0
+            lane = (q % 5 - 2) * 0.12
+            x = cw * 0.06 + (rx - 80 - cw * 0.06) * u
+            y = ry + ch * lane * (1 - u) ** 0.7
+            plane_top(s, x, y, math.atan2(-ch * lane * 0.7, rx - cw * 0.06), 24, WH if q % 3 else OR)
+        k = appear(t, 0.8, 0.5)
+        text(s, (cw * 0.4, 60), "TOO MANY ARRIVALS AT ONCE", 42, c(OR, k), "Black")
+    elif mode in ("race", "timer"):
+        cx, cy, w, h = cw * 0.5, ch * 0.52, cw * 0.36, ch * 0.42
+        k = appear(t, ET(v, 0, 0.3), 0.6)
+        _race(s, cx, cy, w, h, CY, 0.7 * k, 5)
+        s.ellipse((cx - w / 2 - 12, cy - h / 2 - 12, cx - w / 2 + 12, cy - h / 2 + 12), fill=c(OR, k))
+        text(s, (cx - w / 2, cy - h / 2 - 40), "FIX", 28, c(OR, k), "Black")
+        x, y, hd = _race_pos(cx, cy, w, h, t * 0.09)
+        plane_top(s, x, y, hd, 36, WH, k)
+        if mode == "timer":
+            kt = appear(t, ET(v, 0, 0.5), 0.4)
+            sx, sy = cx, cy - h / 2 - 90
+            s.ellipse((sx - 60, sy - 60, sx + 60, sy + 60), fill=c((24, 30, 42), kt), outline=c(OR, kt), width=6)
+            ang = -math.pi / 2 + (t * 1.2 % (2 * math.pi))
+            s.line((sx, sy, sx + math.cos(ang) * 46, sy + math.sin(ang) * 46), fill=c(OR, kt), width=6)
+            text(s, (cx, cy), "1 MIN", 90, c(OR, kt), "Black")
+            text(s, (cx, cy + 80), "EACH STRAIGHT LEG", 34, c(WH, kt), "ExtraBold")
+        else:
+            text(s, (cw / 2, 60), "HOLDING PATTERN", 44, c(WH, k), "Black")
+    elif mode == "stack":
+        n = 5; leave = ET(v, 1, dur * 0.55)
+        step = ease(clamp((t - leave) / 1.2))
+        base = ch * 0.82
+        for i in range(n):
+            lvl = i - step  # everyone steps down one level after the bottom plane leaves
+            y = base - lvl * ch * 0.14
+            ka = appear(t, 0.1 + i * 0.15, 0.4)
+            if i == 0:
+                ka *= 1 - step
+            cx, w, h = cw * 0.5, cw * 0.30, ch * 0.075
+            _race(s, cx, y, w, h, CY, 0.25 * ka, 3)
+            x, yy, hd = _race_pos(cx, y, w, h, t * 0.08 + i * 0.21)
+            ex = (cw * 0.9 - x) * step if i == 0 else 0
+            plane_top(s, x + ex, yy, hd if i else hd * (1 - step), 26, OR if i == 0 else WH, ka if i else max(0.0, 1 - step) + 0.0)
+            if i >= 1:
+                text(s, (cw * 0.12, y), f"{(int(round(10 + lvl)) )},000 FT", 30, c(WH, ka), "ExtraBold", "lm")
+        k = appear(t, ET(v, 0, 0.8), 0.4)
+        s.line((cw * 0.8, base - ch * 0.14 * 2, cw * 0.8, base - ch * 0.14 * 3), fill=c(OR, k), width=5)
+        text(s, (cw * 0.82, base - ch * 0.14 * 2.5), "1,000 FT", 34, c(OR, k), "Black", "lm")
+        if step > 0:
+            text(s, (cw * 0.8, base + 40), "→ CLEARED TO LAND", 32, c(OR, step), "Black")
+    elif mode == "gate":
+        gy = ch * 0.74
+        s.rectangle((0, gy, cw, ch), fill=c((22, 26, 32)))
+        s.rounded_rectangle((cw * 0.05, gy - 230, cw * 0.38, gy), 12, fill=c((40, 48, 60)))
+        for k in range(6):
+            s.rectangle((cw * 0.07 + k * 70, gy - 200, cw * 0.07 + k * 70 + 48, gy - 120), fill=c(CY, 0.25))
+        plane_side(s, cw * 0.58, gy - 40, 140, WH, 1.0, -1)
+        kb = appear(t, 0.5, 0.4)
+        bx, by = cw * 0.62, ch * 0.10
+        s.rounded_rectangle((bx, by, bx + 520, by + 190), 14, fill=c((10, 12, 16), kb), outline=c(OR, kb), width=4)
+        text(s, (bx + 260, by + 50), "GROUND DELAY", 44, c(OR, kb), "Black")
+        text(s, (bx + 260, by + 120), "WAIT AT THE GATE · NOT IN THE AIR", 26, c(WH, kb), "ExtraBold")
+        sx, sy = cw * 0.86, gy + 90
+        ang = -math.pi / 2 + t * 1.5
+        s.ellipse((sx - 40, sy - 40, sx + 40, sy + 40), outline=c(WH, kb), width=5)
+        s.line((sx, sy, sx + math.cos(ang) * 30, sy + math.sin(ang) * 30), fill=c(WH, kb), width=5)
+    paste_card(img, sc, box, a0, border=(40, 70, 90))
+
+
+# ================================================================ part 5: the busiest day
+def v_calendar(img, d, T, W, H, t, dur, v):
+    box = card(W, H); cw, ch = box[2] - box[0], box[3] - box[1]
+    a0 = appear(t, 0.0, 0.4)
+    sc = bg(cw, ch, (18, 22, 30), (10, 12, 18)); s = ImageDraw.Draw(sc, "RGBA")
+    x0, y0, w, h = cw * 0.1, ch * 0.16, cw * 0.32, ch * 0.66
+    flip = appear(t, ET(v, 0, 0.5), 0.5)
+    s.rounded_rectangle((x0, y0, x0 + w, y0 + h), 24, fill=c(WH))
+    s.rounded_rectangle((x0, y0, x0 + w, y0 + h * 0.26), 24, fill=c(RD))
+    s.rectangle((x0, y0 + h * 0.18, x0 + w, y0 + h * 0.26), fill=c(RD))
+    top, big, sub = v.get("cal", ["2025", "", "FULL YEAR"])
+    text(s, (x0 + w / 2, y0 + h * 0.13), top, 60, c(WH), "Black")
+    text(s, (x0 + w / 2, y0 + h * 0.58), big, 200 if len(big) < 4 else 110, c((20, 24, 32), flip), "Black")
+    text(s, (x0 + w / 2, y0 + h * 0.86), sub, 36, c((90, 96, 110), flip), "Black")
+    for k in range(2):
+        s.ellipse((x0 + w * (0.3 + 0.4 * k) - 14, y0 - 14, x0 + w * (0.3 + 0.4 * k) + 14, y0 + 14), fill=c(DIM))
+    kc = appear(t, ET(v, 1, 0.8), 0.4)
+    val = v["value"] * ease((t - ET(v, 1, 0.8)) / v.get("count", 1.8))
+    txt = v.get("fmt", "{:,.0f}").format(val)
+    text(s, (cw * 0.7, ch * 0.42), txt, 150, c(OR, kc), "Black")
+    text(s, (cw * 0.7, ch * 0.42 + 110), v.get("label", "FLIGHTS"), 42, c(WH, kc), "ExtraBold")
+    if v.get("sub"):
+        text(s, (cw * 0.7, ch * 0.42 + 166), v["sub"], 30, c(DIM, kc), "Bold")
+    paste_card(img, sc, box, a0)
+
+
+def v_storm(img, d, T, W, H, t, dur, v):
+    """Weather radar: a thunderstorm cell blocks the lane, the stream of planes bends around it."""
+    box = card(W, H); cw, ch = box[2] - box[0], box[3] - box[1]
+    a0 = appear(t, 0.0, 0.4)
+    sc = bg(cw, ch, (10, 16, 20), (6, 10, 12)); s = ImageDraw.Draw(sc, "RGBA")
+    ks = appear(t, ET(v, 0, 0.6), 1.0)
+    scx, scy = cw * 0.5, ch * 0.5
+    for i, (col, r) in enumerate((((40, 160, 70), 1.0), ((230, 200, 40), 0.7), ((230, 70, 50), 0.42))):
+        rr = ch * 0.32 * r * ks * (1 + 0.03 * math.sin(t * 2 + i))
+        pts = [(scx + math.cos(a) * rr * (1 + 0.18 * math.sin(a * 3 + t * 0.7 + i)), scy + math.sin(a) * rr * 0.8 * (1 + 0.15 * math.cos(a * 4 + i))) for a in np.linspace(0, 2 * math.pi, 40)]
+        s.polygon(pts, fill=c(col, 0.45))
+    dev = ks
+    for q in range(8):
+        u = (t * 0.08 + q / 8) % 1.0
+        x = cw * 0.04 + cw * 0.92 * u
+        off = math.exp(-((x - scx) / (cw * 0.18)) ** 2) * ch * 0.42 * dev
+        y = scy - off
+        plane_top(s, x, y, -math.atan2(math.exp(-((x - scx) / (cw * 0.18)) ** 2) * (-2 * (x - scx) / (cw * 0.18) ** 2) * ch * 0.42 * dev, 1), 22, WH)
+    dashed(s, (cw * 0.04, scy), (cw * 0.96, scy), DIM, 0.3 * (1 - dev) + 0.15, 2)
+    text(s, (cw / 2, 52), v.get("caption", "SUMMER THUNDERSTORMS"), 42, c(WH, a0), "Black", stroke=4)
+    paste_card(img, sc, box, a0, border=(40, 80, 60))
+
+
+def person_icon(s, x, y, sz, col, a=1.0):
+    s.ellipse((x - sz * 0.22, y - sz, x + sz * 0.22, y - sz * 0.56), fill=c(col, a))
+    s.rounded_rectangle((x - sz * 0.34, y - sz * 0.5, x + sz * 0.34, y), int(sz * 0.18), fill=c(col, a))
+
+
+def v_crowd(img, d, T, W, H, t, dur, v):
+    box = card(W, H); cw, ch = box[2] - box[0], box[3] - box[1]
+    a0 = appear(t, 0.0, 0.4)
+    sc = bg(cw, ch, (18, 22, 30), (10, 12, 18)); s = ImageDraw.Draw(sc, "RGBA")
+    cols, rows = 22, 7
+    fill = ease(clamp((t - 0.3) / max(dur * 0.6, 1)))
+    rng = np.random.default_rng(3)
+    order = rng.permutation(cols * rows)
+    shown = int(cols * rows * fill)
+    for idx in order[:shown]:
+        i, j = idx % cols, idx // cols
+        x = cw * 0.06 + (cw * 0.52) * i / (cols - 1); y = ch * 0.3 + j * 70
+        person_icon(s, x, y + 40, 52, [CY, OR, WH, DIM][(i + j) % 4], 0.85)
+    kc = appear(t, ET(v, 0, 0.8), 0.4)
+    val = v["value"] * ease((t - ET(v, 0, 0.8)) / 1.8)
+    text(s, (cw * 0.8, ch * 0.42), v.get("fmt", "{:.2f}M").format(val), 140, c(OR, kc), "Black")
+    text(s, (cw * 0.8, ch * 0.42 + 100), v.get("label", "TRAVELERS SCREENED"), 38, c(WH, kc), "ExtraBold")
+    text(s, (cw * 0.8, ch * 0.42 + 152), v.get("sub", ""), 28, c(DIM, kc), "Bold")
+    paste_card(img, sc, box, a0)
+
+
+# ================================================================ part 6: controllers
+def v_controller(img, d, T, W, H, t, dur, v):
+    """Dark radar room: a controller silhouette at a glowing scope."""
+    box = card(W, H); cw, ch = box[2] - box[0], box[3] - box[1]
+    a0 = appear(t, 0.0, 0.4)
+    sc = bg(cw, ch, (8, 12, 14), (4, 6, 8)); s = ImageDraw.Draw(sc, "RGBA")
+    cx, cy, R = cw * 0.62, ch * 0.45, ch * 0.3
+    s.ellipse((cx - R - 30, cy - R - 30, cx + R + 30, cy + R + 30), fill=c((20, 26, 30)))
+    s.ellipse((cx - R, cy - R, cx + R, cy + R), fill=c((6, 20, 14)))
+    sw = (t * 1.5) % (2 * math.pi)
+    for k in range(20):
+        a1 = sw - k * 0.035
+        s.polygon([(cx, cy), (cx + math.cos(a1) * R, cy + math.sin(a1) * R), (cx + math.cos(a1 - 0.035) * R, cy + math.sin(a1 - 0.035) * R)], fill=c(GRN, 0.2 * (1 - k / 20)))
+    rng = np.random.default_rng(4)
+    for i in range(24):
+        rr = R * math.sqrt(rng.random()) * 0.92; a = rng.random() * 2 * math.pi
+        s.ellipse((cx + math.cos(a) * rr - 4, cy + math.sin(a) * rr - 4, cx + math.cos(a) * rr + 4, cy + math.sin(a) * rr + 4), fill=c(GRN, 0.8))
+    for k in range(6, 0, -1):  # scope glow on the room
+        s.ellipse((cx - R - k * 40, cy - R - k * 30, cx + R + k * 40, cy + R + k * 30), fill=c(GRN, 0.012))
+    hx, hy = cw * 0.3, ch * 0.62
+    s.ellipse((hx - 70, hy - 230, hx + 70, hy - 90), fill=c((14, 18, 20)))
+    s.arc((hx - 84, hy - 250, hx + 84, hy - 90), 200, 340, fill=c((40, 50, 54)), width=10)
+    s.rounded_rectangle((hx - 150, hy - 90, hx + 150, ch + 40), 70, fill=c((14, 18, 20)))
+    s.arc((hx - 74, hy - 232, hx + 74, hy - 88), 300, 20, fill=c(GRN, 0.5), width=4)
+    s.rectangle((0, ch * 0.86, cw, ch), fill=c((18, 22, 26)))
+    if v.get("caption"):
+        text(s, (cw / 2, 52), v["caption"], 40, c(WH, appear(t, 0.2, 0.4)), "Black", stroke=4)
+    paste_card(img, sc, box, a0, border=(40, 80, 60))
+
+
+def v_headcount(img, d, T, W, H, t, dur, v):
+    """Two grids of people icons: have vs need; the missing ones blink as empty outlines."""
+    box = card(W, H); cw, ch = box[2] - box[0], box[3] - box[1]
+    a0 = appear(t, 0.0, 0.4)
+    sc = bg(cw, ch, (18, 22, 30), (10, 12, 18)); s = ImageDraw.Draw(sc, "RGBA")
+    have, need = v.get("values", [11000, 12563])
+    per = v.get("per", 250)
+    nh, nn = round(have / per), round(need / per)
+    cols = 10
+    k1 = appear(t, ET(v, 0, 0.3), 0.5); k2 = appear(t, ET(v, 1, dur * 0.5), 0.5)
+    for idx in range(nn):
+        i, j = idx % cols, idx // cols
+        x = cw * 0.2 + i * 64; y = ch * 0.84 - j * 70
+        if idx < nh:
+            person_icon(s, x, y, 56, CY, k1 * appear(t, ET(v, 0, 0.3) + idx * 0.02, 0.2))
+        else:
+            ka = k2 * (0.55 + 0.45 * math.sin(t * 5))
+            s.ellipse((x - 12, y - 56, x + 12, y - 31), outline=c(OR, ka), width=3)
+            s.rounded_rectangle((x - 19, y - 28, x + 19, y), 9, outline=c(OR, ka), width=3)
+    text(s, (cw * 0.76, ch * 0.32), f"{have:,}", 110, c(CY, k1), "Black")
+    text(s, (cw * 0.76, ch * 0.32 + 76), "CERTIFIED CONTROLLERS", 32, c(WH, k1), "ExtraBold")
+    text(s, (cw * 0.76, ch * 0.62), f"{need:,}", 110, c(OR, k2), "Black")
+    text(s, (cw * 0.76, ch * 0.62 + 76), "FAA'S OWN TARGET", 32, c(WH, k2), "ExtraBold")
+    text(s, (cw * 0.2 + 4.5 * 64, 52), f"EACH ICON ≈ {per} PEOPLE · SPRING 2026", 26, c(DIM, a0), "Bold")
+    paste_card(img, sc, box, a0)
+
+
+def v_pipeline(img, d, T, W, H, t, dur, v):
+    """Training pipeline: people enter, move through stages over years; some drop out; mode 'retire' adds the 56 clock."""
+    box = card(W, H); cw, ch = box[2] - box[0], box[3] - box[1]
+    a0 = appear(t, 0.0, 0.4)
+    sc = bg(cw, ch, (18, 22, 30), (10, 12, 18)); s = ImageDraw.Draw(sc, "RGBA")
+    stages = v.get("stages", ["CLASSES", "SIMULATORS", "LIVE TRAFFIC"])
+    n = len(stages); x0, x1 = cw * 0.08, cw * 0.78; y = ch * 0.5
+    for i, lab in enumerate(stages):
+        a = appear(t, ET(v, i, 0.3 + i * 0.6), 0.4)
+        sx0 = x0 + (x1 - x0) * i / n; sx1 = x0 + (x1 - x0) * (i + 1) / n - 16
+        hh = 150 - i * 28
+        s.rounded_rectangle((sx0, y - hh / 2, sx1, y + hh / 2), 20, fill=c((30, 38, 52), a), outline=c(CY, 0.6 * a), width=3)
+        text(s, ((sx0 + sx1) / 2, y - hh / 2 - 34), lab, 32, c(WH, a), "Black")
+    rng = np.random.default_rng(9)
+    for q in range(16):
+        u = (t * 0.1 + q / 16) % 1.0
+        drop = rng.random() < (0.35 if v.get("drops") else 0.0)
+        dpos = rng.uniform(0.3, 0.8)
+        x = x0 + (x1 - x0 + 80) * u
+        yy = y + (q % 3 - 1) * 26
+        if drop and u > dpos:
+            yy += (u - dpos) * ch * 1.6
+            if yy > ch:
+                continue
+        person_icon(s, x, yy + 20, 40, RD if drop and u > dpos else WH, 0.9)
+    s.line([(x1 + 40, y), (x1 + 62, y + 24), (x1 + 104, y - 26)], fill=c(GRN, a0), width=12, joint="curve")
+    kt = appear(t, 0.4, 0.4)
+    text(s, (cw * 0.43, ch * 0.86), v.get("bottom", "YEARS OF TRAINING"), 38, c(OR, kt), "Black")
+    if v.get("retire"):
+        kr = appear(t, ET(v, n, dur * 0.55), 0.4)
+        rx, ry = cw * 0.9, ch * 0.24
+        s.ellipse((rx - 70, ry - 70, rx + 70, ry + 70), fill=c((24, 30, 42), kr), outline=c(RD, kr), width=6)
+        text(s, (rx, ry), "56", 70, c(RD, kr), "Black")
+        text(s, (rx, ry + 106), "MANDATORY\nRETIREMENT", 26, c(WH, kr), "Black")
+    paste_card(img, sc, box, a0)
+
+
+def v_delayboard(img, d, T, W, H, t, dur, v):
+    """Clear sunny sky, but the departures board says DELAYED; a funnel lets fewer planes through."""
+    box = card(W, H); cw, ch = box[2] - box[0], box[3] - box[1]
+    a0 = appear(t, 0.0, 0.4)
+    sc = bg(cw, ch, (70, 140, 210), (160, 205, 240)); s = ImageDraw.Draw(sc, "RGBA")
+    sx, sy = cw * 0.14, ch * 0.24
+    for k in range(5, 0, -1):
+        s.ellipse((sx - 60 - k * 14, sy - 60 - k * 14, sx + 60 + k * 14, sy + 60 + k * 14), fill=c((255, 230, 120), 0.08))
+    s.ellipse((sx - 60, sy - 60, sx + 60, sy + 60), fill=c((255, 220, 90)))
+    bx, by, bw = cw * 0.42, ch * 0.12, cw * 0.52
+    s.rounded_rectangle((bx, by, bx + bw, by + ch * 0.72), 16, fill=c((14, 16, 22)))
+    text(s, (bx + 30, by + 46), "DEPARTURES", 40, c(WH), "Black", "lm")
+    rows = v.get("rows", [("DENVER", "14:05"), ("CHICAGO", "14:20"), ("NEW YORK", "14:35"), ("ATLANTA", "14:50"), ("DALLAS", "15:05")])
+    for i, (city, tm) in enumerate(rows):
+        y = by + 120 + i * 78
+        ka = appear(t, 0.3 + i * 0.25, 0.3)
+        text(s, (bx + 30, y), tm, 34, c(WH, ka), "ExtraBold", "lm")
+        text(s, (bx + 170, y), city, 34, c(WH, ka), "ExtraBold", "lm")
+        kd = appear(t, 0.8 + i * 0.35, 0.2)
+        blink = 0.6 + 0.4 * (math.sin(t * 6 + i) > 0)
+        text(s, (bx + bw - 30, y), "DELAYED" if i % 2 == 0 or i == 3 else "ON TIME", 32, c(OR if i % 2 == 0 or i == 3 else GRN, ka * (blink if (i % 2 == 0 or i == 3) and kd > 0 else 1)), "Black", "rm")
+    text(s, (cw * 0.2, ch * 0.78), "CLEAR SKIES", 44, c((20, 40, 70), a0), "Black")
+    paste_card(img, sc, box, a0)
+
+
+# ================================================================ part 7: ocean
+def v_ocean(img, d, T, W, H, t, dur, v):
+    box = card(W, H); cw, ch = box[2] - box[0], box[3] - box[1]
+    a0 = appear(t, 0.0, 0.4)
+    sc = bg(cw, ch, (10, 26, 44), (6, 16, 30)); s = ImageDraw.Draw(sc, "RGBA")
+    mode = v.get("mode", "coast")
+    # coasts: North America left, Europe right (stylised)
+    s.polygon([(0, 0), (cw * 0.16, 0), (cw * 0.13, ch * 0.3), (cw * 0.18, ch * 0.5), (cw * 0.12, ch * 0.75), (cw * 0.15, ch), (0, ch)], fill=c((34, 46, 40)))
+    s.polygon([(cw, 0), (cw * 0.86, 0), (cw * 0.88, ch * 0.25), (cw * 0.84, ch * 0.45), (cw * 0.9, ch * 0.7), (cw * 0.87, ch), (cw, ch)], fill=c((34, 46, 40)))
+    text(s, (cw * 0.06, ch * 0.92), "NORTH AMERICA", 24, c(DIM, a0), "Bold", "lm")
+    text(s, (cw * 0.94, ch * 0.92), "EUROPE", 24, c(DIM, a0), "Bold", "rm")
+    for k in range(40):  # waves
+        x = (k * 97 + t * 20) % cw; y = (k * 53) % ch
+        s.arc((x - 20, y - 6, x + 20, y + 6), 200, 340, fill=c(CY, 0.08), width=2)
+    if mode == "coast":
+        k = appear(t, 0.2, 0.6)
+        for cx_, cy_ in ((cw * 0.12, ch * 0.3), (cw * 0.15, ch * 0.62), (cw * 0.88, ch * 0.35), (cw * 0.86, ch * 0.66)):
+            r = ch * 0.24
+            s.ellipse((cx_ - r, cy_ - r, cx_ + r, cy_ + r), fill=c(GRN, 0.10 * k), outline=c(GRN, 0.5 * k), width=3)
+        u = (t * 0.1) % 1.0
+        px = cw * 0.1 + cw * 0.8 * u
+        out = cw * 0.32 < px < cw * 0.66
+        plane_top(s, px, ch * 0.45, 0, 30, DIM if out else WH)
+        if out:
+            text(s, (px, ch * 0.45 - 60), "NO RADAR", 30, c(RD, 0.8), "Black")
+        text(s, (cw / 2, 52), "RADAR COVERAGE ENDS AT THE COAST", 40, c(WH, a0), "Black", stroke=4)
+    elif mode == "reports":  # the controller only sees a jump every "14 minutes"
+        period = 1.6
+        u = (t * 0.08) % 1.0
+        step = math.floor(t / period) * period
+        uj = (step * 0.08) % 1.0
+        px = cw * 0.2 + cw * 0.6 * uj
+        plane_top(s, cw * 0.2 + cw * 0.6 * u, ch * 0.5, 0, 26, DIM, 0.3)
+        s.ellipse((px - 12, ch * 0.5 - 12, px + 12, ch * 0.5 + 12), fill=c(OR))
+        fl = 1 - clamp((t - step) / 0.5)
+        s.ellipse((px - 12 - 30 * fl, ch * 0.5 - 12 - 30 * fl, px + 12 + 30 * fl, ch * 0.5 + 12 + 30 * fl), outline=c(OR, fl), width=3)
+        text(s, (cw / 2, ch * 0.24), "POSITION REPORT ≈ EVERY 14 MIN", 40, c(OR, a0), "Black")
+        text(s, (cw / 2, ch * 0.78), "(BEFORE SATELLITES)", 30, c(DIM, a0), "Bold")
+    elif mode == "tracks":
+        letters = "ABCDEF"
+        for i, L in enumerate(letters):
+            k = appear(t, 0.3 + i * 0.25, 0.5)
+            pts = [(cw * (0.17 + 0.68 * u), ch * (0.2 + 0.11 * i) - math.sin(u * math.pi) * ch * 0.12 + math.sin(t * 0.3 + i) * 3) for u in np.linspace(0, k, 30)]
+            if len(pts) > 1:
+                s.line(pts, fill=c(CY, 0.7), width=4)
+            text(s, (cw * 0.15, ch * (0.2 + 0.11 * i)), L, 30, c(OR, k), "Black", "rm")
+            u = (t * 0.06 + i * 0.13) % 1.0
+            if u < k:
+                plane_top(s, cw * (0.17 + 0.68 * u), ch * (0.2 + 0.11 * i) - math.sin(u * math.pi) * ch * 0.12, -math.cos(u * math.pi) * 0.5, 20, WH)
+        text(s, (cw / 2, ch * 0.93), "REDRAWN EVERY DAY AROUND THE WINDS", 32, c(WH, a0), "Black")
+    elif mode == "sat":
+        for i in range(3):
+            sx = (cw * (0.2 + 0.3 * i) + t * 40) % cw; sy = ch * 0.12
+            s.rectangle((sx - 14, sy - 10, sx + 14, sy + 10), fill=c(WH))
+            s.rectangle((sx - 60, sy - 6, sx - 18, sy + 6), fill=c(CY)); s.rectangle((sx + 18, sy - 6, sx + 60, sy + 6), fill=c(CY))
+        for q in range(4):
+            u = (t * 0.05 + q * 0.23) % 1.0
+            px = cw * 0.18 + cw * 0.64 * u; py = ch * (0.38 + 0.12 * q)
+            plane_top(s, px, py, 0, 24, WH)
+            ph = (t / 0.8 + q * 0.3) % 1.0
+            if ph < 0.4:
+                s.line((px, py - 20, cw * 0.5, ch * 0.14), fill=c(CY, 0.5 * (1 - ph / 0.4)), width=2)
+        k = appear(t, ET(v, 0, 0.6), 0.4)
+        text(s, (cw / 2, ch * 0.92), "SATELLITE ADS-B · POSITION ≈ EVERY 8 SECONDS", 34, c(OR, k), "Black")
+    paste_card(img, sc, box, a0, border=(40, 70, 90))
+
+
+# ================================================================ part 8: TCAS
+def v_tcas(img, d, T, W, H, t, dur, v):
+    box = card(W, H); cw, ch = box[2] - box[0], box[3] - box[1]
+    a0 = appear(t, 0.0, 0.4)
+    mode = v.get("mode", "ra")
+    sc, s = sky(cw, ch, t)
+    if mode == "talk":
+        x1, x2, y = cw * 0.25, cw * 0.75, ch * 0.5
+        plane_side(s, x1 + math.sin(t) * 10, y, 110, WH, 1.0, 1); plane_side(s, x2 - math.sin(t) * 10, y, 110, WH, 1.0, -1)
+        for q in range(4):
+            u = (t * 0.6 + q / 4) % 1.0
+            r = 40 + u * (x2 - x1) * 0.45
+            s.arc((x1 + 60 - r, y - r, x1 + 60 + r, y + r), -30, 30, fill=c(CY, 0.6 * (1 - u)), width=4)
+            s.arc((x2 - 60 - r, y - r, x2 - 60 + r, y + r), 150, 210, fill=c(OR, 0.6 * (1 - u)), width=4)
+    elif mode == "ra":
+        T0 = ET(v, 0, dur * 0.45)
+        k = ease(clamp((t - T0) / 1.6))
+        u = clamp(t / max(dur, 1))
+        y = ch * 0.5
+        x1 = cw * (0.12 + 0.3 * u); x2 = cw * (0.88 - 0.3 * u)
+        plane_side(s, x1, y - k * ch * 0.22, 100, WH, 1.0, 1)
+        plane_side(s, x2, y + k * ch * 0.22, 100, WH, 1.0, -1)
+        kr = appear(t, T0, 0.3)
+        if kr > 0:
+            for (xx, yy, lab, col, up) in ((x1, y - k * ch * 0.22 - 110, "CLIMB", GRN, True), (x2, y + k * ch * 0.22 + 120, "DESCEND", OR, False)):
+                f = F(44, "Black"); tw = f.getlength(lab)
+                s.rounded_rectangle((xx - tw / 2 - 60, yy - 36, xx + tw / 2 + 24, yy + 36), 14, fill=c((10, 12, 16), 0.9 * kr), outline=c(col, kr), width=4)
+                ax = xx - tw / 2 - 30
+                if up:
+                    s.polygon([(ax, yy - 22), (ax - 16, yy + 6), (ax + 16, yy + 6)], fill=c(col, kr))
+                else:
+                    s.polygon([(ax, yy + 22), (ax - 16, yy - 6), (ax + 16, yy - 6)], fill=c(col, kr))
+                text(s, (xx + 4 - 18, yy + 1), lab, 44, c(col, kr), "Black")
+        text(s, (cw / 2, 52), "TCAS · RESOLUTION ADVISORY", 40, c(WH, a0), "Black", stroke=4)
+    elif mode == "stamp":
+        plane_side(s, cw * 0.5, ch * 0.5, 160, WH, 1.0, 1)
+        k = appear(t, ET(v, 0, 0.6), 0.25)
+        if k > 0:
+            st = Image.new("RGBA", (760, 150), (0, 0, 0, 0)); g = ImageDraw.Draw(st)
+            g.rounded_rectangle((6, 6, 754, 144), 20, outline=c(OR, k), width=10)
+            text(g, (380, 76), v.get("stamp", "REQUIRED · EARLY 1990s"), 48, c(OR, k), "Black")
+            sz = 1 + 0.6 * (1 - k)
+            st = st.resize((int(760 * sz), int(150 * sz))).rotate(-8, expand=True, resample=Image.BICUBIC)
+            sc.paste(st, (int(cw / 2 - st.width / 2), int(ch * 0.25 - st.height / 2)), st)
+    elif mode == "cross":  # outro: two contrails crossing, 1,000 ft apart
+        u = clamp(t / max(dur * 0.7, 1))
+        for i, (p0, p1, col) in enumerate((((-0.05, 0.75), (1.05, 0.2), WH), ((-0.05, 0.25), (1.05, 0.7), WH))):
+            pts = [(cw * (p0[0] + (p1[0] - p0[0]) * q), ch * (p0[1] + (p1[1] - p0[1]) * q)) for q in np.linspace(0, u, 40)]
+            if len(pts) > 1:
+                s.line(pts, fill=c(WH, 0.55), width=10 - i * 3)
+            plane_top(s, pts[-1][0], pts[-1][1], math.atan2(p1[1] - p0[1], p1[0] - p0[0]), 24 - i * 6, WH)
+        k = appear(t, ET(v, 0, dur * 0.5), 0.4)
+        f = F(44, "Black"); lab = "≈ 1,000 FT APART"; tw = f.getlength(lab)
+        s.rounded_rectangle((cw / 2 - tw / 2 - 30, ch * 0.47 - 36, cw / 2 + tw / 2 + 30, ch * 0.47 + 36), 16, fill=c(OR, k))
+        text(s, (cw / 2, ch * 0.47 + 1), lab, 44, c((16, 18, 24), k), "Black")
+    paste_card(img, sc, box, a0)
+
+
+def _mini_tcas(s, x0, y0, w, h, t, a):
+    k = 0.5 + 0.5 * math.sin(t * 1.2)
+    plane_side(s, x0 + w * 0.32, y0 + h * 0.5 - k * h * 0.18, 34, WH, a, 1)
+    plane_side(s, x0 + w * 0.68, y0 + h * 0.5 + k * h * 0.18, 34, WH, a, -1)
+    ax, ay = x0 + w * 0.32, y0 + h * 0.2
+    s.polygon([(ax, ay - 14), (ax - 14, ay + 10), (ax + 14, ay + 10)], fill=c(GRN, a))
+    bx, by = x0 + w * 0.68, y0 + h * 0.82
+    s.polygon([(bx, by + 14), (bx - 14, by - 10), (bx + 14, by - 10)], fill=c(OR, a))
 
 
 VISUALS = {k[2:]: f for k, f in dict(globals()).items() if k.startswith("v_")}

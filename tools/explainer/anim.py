@@ -61,7 +61,24 @@ def mix(a, b, k):
 
 
 def text(d, xy, s, size, fill, weight="ExtraBold", anchor="mm", stroke=0):
-    d.text(xy, s, font=F(size, weight), fill=fill, anchor=anchor, stroke_width=stroke, stroke_fill=(5, 8, 16, fill[3] if len(fill) > 3 else 255))
+    """ImageDraw ignores the alpha of text fills, so translucent text is drawn on a patch and pasted with a scaled mask."""
+    a = fill[3] if len(fill) > 3 else 255
+    if a <= 0:
+        return
+    f = F(size, weight)
+    if a >= 255:
+        d.text(xy, s, font=f, fill=fill, anchor=anchor, stroke_width=stroke, stroke_fill=(5, 8, 16, 255))
+        return
+    l, t_, r, b = d.textbbox(xy, s, font=f, anchor=anchor, stroke_width=stroke)
+    l, t_ = int(math.floor(l)) - 2, int(math.floor(t_)) - 2
+    w, h = int(math.ceil(r)) - l + 4, int(math.ceil(b)) - t_ + 4
+    if w <= 0 or h <= 0:
+        return
+    patch = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    ImageDraw.Draw(patch).text((xy[0] - l, xy[1] - t_), s, font=f, fill=tuple(fill[:3]) + (255,), anchor=anchor,
+                               stroke_width=stroke, stroke_fill=(5, 8, 16, 255))
+    m = patch.getchannel("A").point(lambda v: v * a // 255)
+    d._image.paste(patch.convert("RGB") if d._image.mode == "RGB" else patch, (l, t_), m)
 
 
 def card(W, H):
