@@ -627,7 +627,8 @@ def wing_fill_plane(sc, cx, cy, size, fill_k, t, col_body=(230, 234, 242), fuel=
     span = size * 0.9 * fill_k
     m = Image.new("L", sc.size, 0)
     wob = math.sin(t * 5) * 6
-    ImageDraw.Draw(m).rectangle((cx - span - wob, 0, cx + span + wob, sc.size[1]), fill=255)
+    half = max(0.0, span + wob * (fill_k > 0.05))
+    ImageDraw.Draw(m).rectangle((cx - half, 0, cx + half, sc.size[1]), fill=255)
     a = np.minimum(np.array(m), np.array(lay.getchannel("A")))
     sc.paste(lay, (0, 0), Image.fromarray(a))
     return s

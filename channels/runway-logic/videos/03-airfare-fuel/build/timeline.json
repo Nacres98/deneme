@@ -1,18 +1,18 @@
 {
- "total": 255.99999999999997,
+ "total": 224.35466666666667,
  "scenes": [
   {
    "id": "h1",
    "t0": 0.0,
-   "dur": 6.0,
+   "dur": 4.983,
    "voice_at": 0.0,
    "callouts": [
     {
-     "t": 2.02,
+     "t": 1.36,
      "text": ""
     }
    ],
-   "voice_dur": 5.8,
+   "voice_dur": 4.783,
    "chapter": null,
    "chapter_new": false,
    "cut": true,
@@ -29,25 +29,20 @@
       ],
       "tag": "surprised",
       "_t": [
-       2.0
+       1.3399999999999999
       ]
      },
-     "end": 6.0
+     "end": 4.9833125
     }
    ]
   },
   {
    "id": "h2",
-   "t0": 6.0,
-   "dur": 6.45,
-   "voice_at": 6.0,
-   "callouts": [
-    {
-     "t": 3.02,
-     "text": "22%"
-    }
-   ],
-   "voice_dur": 6.25,
+   "t0": 4.983,
+   "dur": 5.076,
+   "voice_at": 4.983,
+   "callouts": [],
+   "voice_dur": 4.876,
    "chapter": null,
    "chapter_new": false,
    "cut": true,
@@ -63,26 +58,26 @@
       "color": "y",
       "count": 1.4
      },
-     "end": 6.45
+     "end": 5.076208333333334
     }
    ]
   },
   {
    "id": "h3",
-   "t0": 12.45,
-   "dur": 8.3,
-   "voice_at": 12.45,
+   "t0": 10.06,
+   "dur": 7.866,
+   "voice_at": 10.06,
    "callouts": [
     {
-     "t": 3.14,
+     "t": 2.94,
      "text": ""
     },
     {
-     "t": 5.88,
+     "t": 5.56,
      "text": ""
     }
    ],
-   "voice_dur": 8.05,
+   "voice_dur": 7.616,
    "chapter": null,
    "chapter_new": false,
    "cut": true,
@@ -97,26 +92,21 @@
       ],
       "tag": "shrug",
       "_t": [
-       1.2000000000000002,
-       5.86
+       0.86,
+       5.54
       ]
      },
-     "end": 8.3
+     "end": 7.866145833333333
     }
    ]
   },
   {
    "id": "h4",
-   "t0": 20.75,
-   "dur": 4.9,
-   "voice_at": 20.75,
-   "callouts": [
-    {
-     "t": 3.04,
-     "text": ""
-    }
-   ],
-   "voice_dur": 4.65,
+   "t0": 17.926,
+   "dur": 3.733,
+   "voice_at": 17.926,
+   "callouts": [],
+   "voice_dur": 3.483,
    "chapter": null,
    "chapter_new": false,
    "cut": true,
@@ -131,20 +121,20 @@
        "barrel"
       ],
       "_t": [
-       0.86
+       0.5
       ]
      },
-     "end": 4.9
+     "end": 3.733
     }
    ]
   },
   {
    "id": "h5",
-   "t0": 25.65,
-   "dur": 2.725,
-   "voice_at": 25.65,
+   "t0": 21.659,
+   "dur": 2.172,
+   "voice_at": 21.659,
    "callouts": [],
-   "voice_dur": 2.225,
+   "voice_dur": 1.672,
    "chapter": null,
    "chapter_new": false,
    "cut": true,
@@ -159,34 +149,30 @@
       ],
       "accent": 1
      },
-     "end": 2.725
+     "end": 2.171854166666667
     }
    ]
   },
   {
    "id": "s02",
-   "t0": 28.375,
-   "dur": 11.725,
-   "voice_at": 28.725,
+   "t0": 23.831,
+   "dur": 10.134,
+   "voice_at": 24.181,
    "callouts": [
     {
-     "t": 1.29,
+     "t": 3.69,
      "text": ""
     },
     {
-     "t": 3.91,
+     "t": 5.43,
      "text": ""
     },
     {
-     "t": 6.13,
-     "text": ""
-    },
-    {
-     "t": 9.69,
+     "t": 8.65,
      "text": ""
     }
    ],
-   "voice_dur": 10.925,
+   "voice_dur": 9.334,
    "chapter": "PART 1 \u00b7 A FUEL TANK WITH WINGS",
    "chapter_new": true,
    "cut": false,
@@ -201,29 +187,29 @@
       ],
       "chapter": "PART 1 \u00b7 A FUEL TANK WITH WINGS",
       "_t": [
-       6.109999999999999
+       5.409999999999999
       ]
      },
-     "end": 11.725
+     "end": 10.134437499999999
     }
    ]
   },
   {
    "id": "s03",
-   "t0": 40.1,
-   "dur": 9.225,
-   "voice_at": 40.2,
+   "t0": 33.965,
+   "dur": 8.252,
+   "voice_at": 34.065,
    "callouts": [
     {
-     "t": 3.22,
+     "t": 2.74,
      "text": ""
     },
     {
-     "t": 5.58,
+     "t": 5.0,
      "text": "800"
     }
    ],
-   "voice_dur": 8.775,
+   "voice_dur": 7.802,
    "chapter": "PART 1 \u00b7 A FUEL TANK WITH WINGS",
    "chapter_new": false,
    "cut": false,
@@ -240,29 +226,25 @@
        "burns"
       ],
       "_t": [
-       4.84
+       4.279999999999999
       ]
      },
-     "end": 9.225
+     "end": 8.251916666666666
     }
    ]
   },
   {
    "id": "s04",
-   "t0": 49.325,
-   "dur": 7.575,
-   "voice_at": 49.425,
+   "t0": 42.217,
+   "dur": 6.627,
+   "voice_at": 42.317,
    "callouts": [
     {
-     "t": 2.24,
-     "text": "5"
-    },
-    {
-     "t": 4.2,
-     "text": "4,000"
+     "t": 3.68,
+     "text": ""
     }
    ],
-   "voice_dur": 7.125,
+   "voice_dur": 6.177,
    "chapter": "PART 1 \u00b7 A FUEL TANK WITH WINGS",
    "chapter_new": false,
    "cut": false,
@@ -279,37 +261,29 @@
        "coast"
       ],
       "_t": [
-       0.62
+       0.26
       ]
      },
-     "end": 7.575
+     "end": 6.626520833333333
     }
    ]
   },
   {
    "id": "s05",
-   "t0": 56.9,
-   "dur": 11.5,
-   "voice_at": 57.0,
+   "t0": 48.843,
+   "dur": 10.527,
+   "voice_at": 48.943,
    "callouts": [
     {
-     "t": 2.0,
+     "t": 3.68,
      "text": ""
     },
     {
-     "t": 4.44,
-     "text": ""
-    },
-    {
-     "t": 7.38,
-     "text": ""
-    },
-    {
-     "t": 8.62,
+     "t": 6.84,
      "text": ""
     }
    ],
-   "voice_dur": 11.05,
+   "voice_dur": 10.077,
    "chapter": "PART 1 \u00b7 A FUEL TANK WITH WINGS",
    "chapter_new": false,
    "cut": false,
@@ -325,30 +299,26 @@
        "third"
       ],
       "_t": [
-       4.42,
-       9.9
+       3.66,
+       9.280000000000001
       ]
      },
-     "end": 11.5
+     "end": 10.527479166666666
     }
    ]
   },
   {
    "id": "s06",
-   "t0": 68.4,
-   "dur": 8.6,
-   "voice_at": 68.75,
+   "t0": 59.371,
+   "dur": 7.116,
+   "voice_at": 59.721,
    "callouts": [
     {
-     "t": 3.39,
-     "text": ""
-    },
-    {
-     "t": 5.11,
+     "t": 3.35,
      "text": ""
     }
    ],
-   "voice_dur": 7.8,
+   "voice_dur": 6.316,
    "chapter": "PART 2 \u00b7 THE PRICE SHOCK",
    "chapter_new": true,
    "cut": false,
@@ -364,29 +334,29 @@
       ],
       "chapter": "PART 2 \u00b7 THE PRICE SHOCK",
       "_t": [
-       5.09
+       4.249999999999999
       ]
      },
-     "end": 8.6
+     "end": 7.115833333333333
     }
    ]
   },
   {
    "id": "s07",
-   "t0": 77.0,
-   "dur": 8.325,
-   "voice_at": 77.1,
+   "t0": 66.487,
+   "dur": 7.323,
+   "voice_at": 66.587,
    "callouts": [
     {
-     "t": 3.58,
+     "t": 2.86,
      "text": ""
     },
     {
-     "t": 6.5,
+     "t": 5.86,
      "text": "$200"
     }
    ],
-   "voice_dur": 7.875,
+   "voice_dur": 6.873,
    "chapter": "PART 2 \u00b7 THE PRICE SHOCK",
    "chapter_new": false,
    "cut": false,
@@ -420,41 +390,37 @@
       ],
       "_t": [
        0.0,
-       4.96
+       4.239999999999999
       ]
      },
-     "end": 8.325
+     "end": 7.323125
     }
    ]
   },
   {
    "id": "s08",
-   "t0": 85.325,
-   "dur": 14.65,
-   "voice_at": 85.425,
+   "t0": 73.81,
+   "dur": 13.082,
+   "voice_at": 73.91,
    "callouts": [
     {
-     "t": 2.62,
+     "t": 2.0,
      "text": ""
     },
     {
-     "t": 4.9,
-     "text": "$230"
+     "t": 4.44,
+     "text": "$2.30"
     },
     {
-     "t": 8.54,
-     "text": "$386"
+     "t": 7.76,
+     "text": "$3.86"
     },
     {
-     "t": 10.34,
+     "t": 9.1,
      "text": "2026"
-    },
-    {
-     "t": 12.28,
-     "text": "68%"
     }
    ],
-   "voice_dur": 14.2,
+   "voice_dur": 12.632,
    "chapter": "PART 2 \u00b7 THE PRICE SHOCK",
    "chapter_new": false,
    "cut": false,
@@ -482,29 +448,29 @@
        "three"
       ],
       "_t": [
-       2.2,
+       1.5,
        null
       ]
      },
-     "end": 14.649999999999999
+     "end": 13.081666666666665
     }
    ]
   },
   {
    "id": "s09",
-   "t0": 99.975,
-   "dur": 13.6,
-   "voice_at": 100.075,
+   "t0": 86.891,
+   "dur": 12.038,
+   "voice_at": 86.891,
    "callouts": [
     {
-     "t": 3.46,
-     "text": "$6,000"
+     "t": 9.42,
+     "text": "$40"
     }
    ],
-   "voice_dur": 13.15,
+   "voice_dur": 11.238,
    "chapter": "PART 2 \u00b7 THE PRICE SHOCK",
    "chapter_new": false,
-   "cut": false,
+   "cut": true,
    "beats": [
     {
      "start": 0.0,
@@ -518,33 +484,33 @@
       ],
       "at": [
        "math",
-       "more",
+       "fuel",
        "Split",
-       "roughly"
+       "seats"
       ],
       "_t": [
-       0.6799999999999999,
-       4.699999999999999,
-       7.3,
-       10.26
+       0.16000000000000003,
+       4.1,
+       6.24,
+       7.5
       ]
      },
-     "end": 13.6
+     "end": 12.038458333333335
     }
    ]
   },
   {
    "id": "s10",
-   "t0": 113.575,
-   "dur": 6.825,
-   "voice_at": 113.925,
+   "t0": 98.93,
+   "dur": 6.744,
+   "voice_at": 99.28,
    "callouts": [
     {
-     "t": 3.61,
+     "t": 3.87,
      "text": ""
     }
    ],
-   "voice_dur": 6.025,
+   "voice_dur": 5.944,
    "chapter": "PART 3 \u00b7 WHY FARES JUMPED MORE THAN FUEL",
    "chapter_new": true,
    "cut": false,
@@ -564,22 +530,22 @@
        null
       ]
      },
-     "end": 6.825
+     "end": 6.7443124999999995
     }
    ]
   },
   {
    "id": "s11",
-   "t0": 120.4,
-   "dur": 5.1,
-   "voice_at": 120.5,
+   "t0": 105.674,
+   "dur": 4.537,
+   "voice_at": 105.774,
    "callouts": [
     {
-     "t": 1.12,
+     "t": 1.58,
      "text": ""
     }
    ],
-   "voice_dur": 4.65,
+   "voice_dur": 4.087,
    "chapter": "PART 3 \u00b7 WHY FARES JUMPED MORE THAN FUEL",
    "chapter_new": false,
    "cut": false,
@@ -589,8 +555,8 @@
      "visual": {
       "type": "board",
       "cut": [
-       1,
-       3
+       5,
+       2
       ],
       "label": "FEWER FLIGHTS \u00b7 EXAMPLE BOARD",
       "at": [
@@ -598,24 +564,24 @@
        "less"
       ],
       "_t": [
-       3.2399999999999998,
-       3.52
+       3.06,
+       3.3
       ]
      },
-     "end": 5.1000000000000005
+     "end": 4.5367291666666665
     }
    ]
   },
   {
    "id": "s12",
-   "t0": 125.5,
-   "dur": 10.125,
-   "voice_at": 125.6,
+   "t0": 110.211,
+   "dur": 9.695,
+   "voice_at": 110.211,
    "callouts": [],
-   "voice_dur": 9.675,
+   "voice_dur": 9.195,
    "chapter": "PART 3 \u00b7 WHY FARES JUMPED MORE THAN FUEL",
    "chapter_new": false,
-   "cut": false,
+   "cut": true,
    "beats": [
     {
      "start": 0.0,
@@ -634,34 +600,30 @@
       ],
       "_t": [
        0.0,
-       3.84,
-       6.8
+       3.44,
+       6.54
       ]
      },
-     "end": 10.125
+     "end": 9.695104166666667
     }
    ]
   },
   {
    "id": "s13",
-   "t0": 135.625,
-   "dur": 10.25,
-   "voice_at": 135.725,
+   "t0": 119.906,
+   "dur": 9.041,
+   "voice_at": 120.006,
    "callouts": [
     {
-     "t": 2.7,
+     "t": 2.44,
      "text": ""
     },
     {
-     "t": 5.68,
-     "text": ""
-    },
-    {
-     "t": 7.0,
+     "t": 5.6,
      "text": ""
     }
    ],
-   "voice_dur": 9.8,
+   "voice_dur": 8.591,
    "chapter": "PART 3 \u00b7 WHY FARES JUMPED MORE THAN FUEL",
    "chapter_new": false,
    "cut": false,
@@ -678,32 +640,32 @@
        "barely"
       ],
       "_t": [
-       0.6,
+       0.32000000000000006,
        null,
        5.38,
-       6.279999999999999
+       6.119999999999999
       ]
      },
-     "end": 10.25
+     "end": 9.041395833333333
     }
    ]
   },
   {
    "id": "s14",
-   "t0": 145.875,
-   "dur": 13.75,
-   "voice_at": 145.975,
+   "t0": 128.947,
+   "dur": 11.967,
+   "voice_at": 129.047,
    "callouts": [
     {
-     "t": 1.78,
+     "t": 1.22,
      "text": ""
     },
     {
-     "t": 4.46,
+     "t": 4.04,
      "text": ""
     }
    ],
-   "voice_dur": 13.3,
+   "voice_dur": 11.517,
    "chapter": "PART 3 \u00b7 WHY FARES JUMPED MORE THAN FUEL",
    "chapter_new": false,
    "cut": false,
@@ -743,31 +705,31 @@
        "sell"
       ],
       "_t": [
-       7.159999999999999,
-       8.88
+       6.499999999999999,
+       7.84
       ],
-      "_tsub": 11.040000000000001
+      "_tsub": 9.700000000000001
      },
-     "end": 13.75
+     "end": 11.967104166666665
     }
    ]
   },
   {
    "id": "s15",
-   "t0": 159.625,
-   "dur": 8.225,
-   "voice_at": 159.975,
+   "t0": 140.915,
+   "dur": 7.116,
+   "voice_at": 141.265,
    "callouts": [
     {
-     "t": 3.23,
+     "t": 2.75,
      "text": "488"
     },
     {
-     "t": 6.15,
+     "t": 5.49,
      "text": "270"
     }
    ],
-   "voice_dur": 7.425,
+   "voice_dur": 6.316,
    "chapter": "PART 4 \u00b7 ROCKETS AND FEATHERS, AIRLINE EDITION",
    "chapter_new": true,
    "cut": false,
@@ -793,21 +755,21 @@
       ],
       "chapter": "PART 4 \u00b7 ROCKETS AND FEATHERS, AIRLINE EDITION",
       "_t": [
-       2.39,
+       1.9099999999999997,
        null
       ]
      },
-     "end": 8.225
+     "end": 7.115833333333333
     }
    ]
   },
   {
    "id": "s16",
-   "t0": 167.85,
-   "dur": 2.825,
-   "voice_at": 167.95,
+   "t0": 148.03,
+   "dur": 1.983,
+   "voice_at": 148.13,
    "callouts": [],
-   "voice_dur": 2.375,
+   "voice_dur": 1.533,
    "chapter": "PART 4 \u00b7 ROCKETS AND FEATHERS, AIRLINE EDITION",
    "chapter_new": false,
    "cut": false,
@@ -823,36 +785,32 @@
       "tag": "surprised",
       "_t": [
        null,
-       0.9
+       0.54
       ]
      },
-     "end": 2.825
+     "end": 1.9825208333333333
     }
    ]
   },
   {
    "id": "s17",
-   "t0": 170.675,
-   "dur": 10.975,
-   "voice_at": 170.775,
+   "t0": 150.013,
+   "dur": 10.213,
+   "voice_at": 150.013,
    "callouts": [
     {
-     "t": 3.16,
+     "t": 3.52,
      "text": ""
     },
     {
-     "t": 4.44,
-     "text": ""
-    },
-    {
-     "t": 8.16,
+     "t": 6.58,
      "text": ""
     }
    ],
-   "voice_dur": 10.525,
+   "voice_dur": 9.613,
    "chapter": "PART 4 \u00b7 ROCKETS AND FEATHERS, AIRLINE EDITION",
    "chapter_new": false,
-   "cut": false,
+   "cut": true,
    "beats": [
     {
      "start": 0.0,
@@ -863,40 +821,32 @@
       "chip_note": "ILLUSTRATIVE FARE",
       "title": "\u201cSUPPLY AND DEMAND\u201d",
       "at": [
-       "seats"
+       "supply"
       ],
       "_t": [
-       8.540000000000001
+       4.0
       ]
      },
-     "end": 10.975
+     "end": 10.2130625
     }
    ]
   },
   {
    "id": "s18",
-   "t0": 181.65,
-   "dur": 9.6,
-   "voice_at": 181.75,
+   "t0": 160.226,
+   "dur": 8.809,
+   "voice_at": 160.326,
    "callouts": [
     {
-     "t": 2.8,
+     "t": 3.82,
      "text": ""
     },
     {
-     "t": 4.2,
-     "text": ""
-    },
-    {
-     "t": 5.42,
-     "text": ""
-    },
-    {
-     "t": 7.04,
+     "t": 4.98,
      "text": ""
     }
    ],
-   "voice_dur": 9.15,
+   "voice_dur": 8.359,
    "chapter": "PART 4 \u00b7 ROCKETS AND FEATHERS, AIRLINE EDITION",
    "chapter_new": false,
    "cut": false,
@@ -917,27 +867,27 @@
        "months"
       ],
       "_t": [
-       1.2800000000000002,
-       2.78,
-       5.079999999999999
+       0.9,
+       2.44,
+       4.64
       ]
      },
-     "end": 9.6
+     "end": 8.8091875
     }
    ]
   },
   {
    "id": "s19",
-   "t0": 191.25,
-   "dur": 6.45,
-   "voice_at": 191.35,
+   "t0": 169.035,
+   "dur": 5.001,
+   "voice_at": 169.135,
    "callouts": [
     {
-     "t": 3.42,
+     "t": 3.74,
      "text": ""
     }
    ],
-   "voice_dur": 6.0,
+   "voice_dur": 4.551,
    "chapter": "PART 4 \u00b7 ROCKETS AND FEATHERS, AIRLINE EDITION",
    "chapter_new": false,
    "cut": false,
@@ -962,25 +912,25 @@
        "spiked"
       ],
       "_t": [
-       1.0
+       0.5599999999999999
       ]
      },
-     "end": 6.45
+     "end": 5.001125
     }
    ]
   },
   {
    "id": "s20",
-   "t0": 197.7,
-   "dur": 5.475,
-   "voice_at": 198.05,
+   "t0": 174.036,
+   "dur": 5.119,
+   "voice_at": 174.386,
    "callouts": [
     {
-     "t": 1.77,
+     "t": 1.37,
      "text": ""
     }
    ],
-   "voice_dur": 4.675,
+   "voice_dur": 4.319,
    "chapter": "PART 5 \u00b7 SO AIRLINES MUST BE RICH?",
    "chapter_new": true,
    "cut": false,
@@ -994,42 +944,39 @@
       ],
       "chapter": "PART 5 \u00b7 SO AIRLINES MUST BE RICH?",
       "tag": "shrug",
+      "label": "SWIMMING IN MONEY?",
       "_t": [
-       3.63
+       3.75
       ]
      },
-     "end": 5.475
+     "end": 5.118916666666666
     }
    ]
   },
   {
    "id": "s21",
-   "t0": 203.175,
-   "dur": 11.85,
-   "voice_at": 203.275,
+   "t0": 179.155,
+   "dur": 10.249,
+   "voice_at": 179.255,
    "callouts": [
     {
-     "t": 1.62,
+     "t": 1.0,
      "text": "$6B"
     },
     {
-     "t": 3.82,
+     "t": 2.92,
      "text": ""
     },
     {
-     "t": 5.74,
+     "t": 5.02,
      "text": ""
     },
     {
-     "t": 7.76,
-     "text": ""
-    },
-    {
-     "t": 9.9,
+     "t": 8.68,
      "text": ""
     }
    ],
-   "voice_dur": 11.4,
+   "voice_dur": 9.799,
    "chapter": "PART 5 \u00b7 SO AIRLINES MUST BE RICH?",
    "chapter_new": false,
    "cut": false,
@@ -1043,25 +990,20 @@
        "record"
       ],
       "_t": [
-       7.3999999999999995
+       6.38
       ]
      },
-     "end": 11.85
+     "end": 10.248833333333332
     }
    ]
   },
   {
    "id": "s22",
-   "t0": 215.025,
-   "dur": 5.425,
-   "voice_at": 215.125,
-   "callouts": [
-    {
-     "t": 2.86,
-     "text": ""
-    }
-   ],
-   "voice_dur": 4.975,
+   "t0": 189.404,
+   "dur": 3.608,
+   "voice_at": 189.504,
+   "callouts": [],
+   "voice_dur": 3.158,
    "chapter": "PART 5 \u00b7 SO AIRLINES MUST BE RICH?",
    "chapter_new": false,
    "cut": false,
@@ -1075,20 +1017,20 @@
        "straight"
       ],
       "_t": [
-       2.84
+       1.62
       ]
      },
-     "end": 5.425
+     "end": 3.6079166666666667
     }
    ]
   },
   {
    "id": "s23",
-   "t0": 220.45,
-   "dur": 3.7,
-   "voice_at": 220.8,
+   "t0": 193.012,
+   "dur": 3.865,
+   "voice_at": 193.362,
    "callouts": [],
-   "voice_dur": 2.9,
+   "voice_dur": 3.065,
    "chapter": "PART 6 \u00b7 HOW TO PAY LESS RIGHT NOW",
    "chapter_new": true,
    "cut": false,
@@ -1096,26 +1038,26 @@
     {
      "start": 0.0,
      "visual": {
-      "type": "threeideas",
+      "type": "statement",
+      "lines": [
+       "HOW DO YOU",
+       "FLY FOR LESS?"
+      ],
+      "accent": 1,
       "chapter": "PART 6 \u00b7 HOW TO PAY LESS RIGHT NOW",
-      "tag": "think",
-      "labels": [
-       "BOOK EARLY",
-       "SHIFT A DAY",
-       "KNOW THE PATTERN"
-      ]
+      "tag": "think"
      },
-     "end": 3.7
+     "end": 3.865041666666667
     }
    ]
   },
   {
    "id": "s24",
-   "t0": 224.15,
-   "dur": 4.9,
-   "voice_at": 224.25,
+   "t0": 196.877,
+   "dur": 3.747,
+   "voice_at": 196.977,
    "callouts": [],
-   "voice_dur": 4.45,
+   "voice_dur": 3.297,
    "chapter": "PART 6 \u00b7 HOW TO PAY LESS RIGHT NOW",
    "chapter_new": false,
    "cut": false,
@@ -1149,28 +1091,24 @@
       "chip": "EXAMPLE PRICES",
       "caption": "EARLY: THE CHEAP BOXES ARE OPEN",
       "sub_at": "open",
-      "_tsub": 3.34
+      "_tsub": 2.64
      },
-     "end": 4.9
+     "end": 3.74725
     }
    ]
   },
   {
    "id": "s25",
-   "t0": 229.05,
-   "dur": 6.675,
-   "voice_at": 229.15,
+   "t0": 200.624,
+   "dur": 5.373,
+   "voice_at": 200.724,
    "callouts": [
     {
-     "t": 1.82,
-     "text": ""
-    },
-    {
-     "t": 4.82,
+     "t": 3.84,
      "text": ""
     }
    ],
-   "voice_dur": 6.225,
+   "voice_dur": 4.923,
    "chapter": "PART 6 \u00b7 HOW TO PAY LESS RIGHT NOW",
    "chapter_new": false,
    "cut": false,
@@ -1219,63 +1157,67 @@
        "cheaper"
       ],
       "_t": [
-       1.8000000000000003,
-       4.8
+       1.3400000000000003,
+       3.82
       ]
      },
-     "end": 6.675
+     "end": 5.372645833333333
     }
    ]
   },
   {
    "id": "s26",
-   "t0": 235.725,
-   "dur": 5.875,
-   "voice_at": 235.825,
+   "t0": 205.997,
+   "dur": 6.312,
+   "voice_at": 205.997,
    "callouts": [
     {
-     "t": 2.32,
+     "t": 1.98,
+     "text": ""
+    },
+    {
+     "t": 4.76,
      "text": ""
     }
    ],
-   "voice_dur": 5.425,
+   "voice_dur": 5.712,
    "chapter": "PART 6 \u00b7 HOW TO PAY LESS RIGHT NOW",
    "chapter_new": false,
-   "cut": false,
+   "cut": true,
    "beats": [
     {
      "start": 0.0,
      "visual": {
       "type": "rocket",
       "at": [
-       "up",
-       "slowly"
+       "fast",
+       "down"
       ],
       "_t": [
-       2.9,
-       4.1
+       3.3,
+       4.42
       ]
      },
-     "end": 5.875
+     "end": 6.312125
     }
    ]
   },
   {
    "id": "s27",
-   "t0": 241.6,
-   "dur": 8.85,
-   "voice_at": 241.7,
+   "t0": 212.309,
+   "dur": 7.788,
+   "voice_at": 212.409,
    "callouts": [
     {
-     "t": 3.74,
+     "t": 3.72,
      "text": ""
     },
     {
-     "t": 6.58,
+     "t": 6.1,
      "text": ""
     }
    ],
-   "voice_dur": 8.4,
+   "voice_dur": 7.338,
    "chapter": "PART 6 \u00b7 HOW TO PAY LESS RIGHT NOW",
    "chapter_new": false,
    "cut": false,
@@ -1289,25 +1231,20 @@
        "splitting"
       ],
       "_t": [
-       3.72
+       3.7
       ]
      },
-     "end": 8.85
+     "end": 7.787520833333334
     }
    ]
   },
   {
    "id": "s28",
-   "t0": 250.45,
-   "dur": 5.55,
-   "voice_at": 250.55,
-   "callouts": [
-    {
-     "t": 2.7,
-     "text": ""
-    }
-   ],
-   "voice_dur": 5.1,
+   "t0": 220.097,
+   "dur": 4.258,
+   "voice_at": 220.197,
+   "callouts": [],
+   "voice_dur": 3.808,
    "chapter": "PART 6 \u00b7 HOW TO PAY LESS RIGHT NOW",
    "chapter_new": false,
    "cut": false,
@@ -1324,7 +1261,7 @@
       "sub": "FOLLOW FOR MORE",
       "subscribe": true
      },
-     "end": 5.55
+     "end": 4.258083333333333
     }
    ]
   }
