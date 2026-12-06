@@ -459,7 +459,7 @@ def v_usmap(img, d, T, W, H, t, dur, v):
         s.line(pts_path, fill=c(WH, 0.8), width=4)
     plane_top(s, ox + mw * px, oy + mh * py, math.atan2((path1[1] - path0[1]) - math.cos(u * math.pi) * math.pi * 0.08, path1[0] - path0[0]), 26, WH)
     text(s, (cw / 2, 52), v.get("caption", "21 EN-ROUTE CENTERS"), 42, c(WH, a0), "Black", stroke=4)
-    text(s, (cw - 30, ch - 30), "SIMPLIFIED MAP", 24, c(DIM, a0), "Bold", "rb")
+    text(s, (cw - 30, 30), "SIMPLIFIED MAP", 24, c(DIM, a0), "Bold", "rt")
     paste_card(img, sc, box, a0)
 
 
@@ -487,7 +487,7 @@ def v_readback(img, d, T, W, H, t, dur, v):
     _bubble_box(s, cw * 0.44, ch * 0.36, cw * 0.5, 150, v.get("reply", "132.45,\nRUNWAY 42."), CY, k2, "right")
     if k2 > 0:
         text(s, (cw * 0.69, ch * 0.36 - 30), "READ BACK, WORD FOR WORD", 28, c(CY, k2), "Black")
-    text(s, (cw - 30, ch - 30), "EXAMPLE CALL", 24, c(DIM, a0), "Bold", "rb")
+    text(s, (cw - 30, 30), "EXAMPLE CALL", 24, c(DIM, a0), "Bold", "rt")
     paste_card(img, sc, box, a0)
 
 
@@ -673,7 +673,7 @@ def v_holding(img, d, T, W, H, t, dur, v):
         text(s, (cw * 0.4, 60), "TOO MANY ARRIVALS AT ONCE", 42, c(OR, k), "Black")
     elif mode in ("race", "timer"):
         cx, cy, w, h = cw * 0.5, ch * 0.52, cw * 0.36, ch * 0.42
-        k = appear(t, ET(v, 0, 0.3), 0.6)
+        k = appear(t, ET(v, 0, 0.3) if mode == "race" else 0.2, 0.6)
         _race(s, cx, cy, w, h, CY, 0.7 * k, 5)
         s.ellipse((cx - w / 2 - 12, cy - h / 2 - 12, cx - w / 2 + 12, cy - h / 2 + 12), fill=c(OR, k))
         text(s, (cx - w / 2, cy - h / 2 - 40), "FIX", 28, c(OR, k), "Black")
