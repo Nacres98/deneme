@@ -247,89 +247,85 @@ Investigators found the vendor broke the airport's pricing
 rule.
 
 63
-00:02:41,021 --> 00:02:41,341
-For more information on the KELOLAND dot com
-
-64
 00:02:41,816 --> 00:02:44,955
 In the end, 25 customers got refunds, and
 
-65
+64
 00:02:44,955 --> 00:02:47,396
 the Port Authority asked travelers to report prices
 
-66
+65
 00:02:47,396 --> 00:02:48,135
 that look wrong.
 
-67
+66
 00:02:49,248 --> 00:02:52,088
 So if a price looks wild, you can
 
-68
+67
 00:02:52,088 --> 00:02:52,549
 ask.
 
-69
+68
 00:02:53,508 --> 00:02:56,388
 Most big airports publish a pricing rule and
 
-70
+69
 00:02:56,388 --> 00:02:57,209
 a way to complain.
 
-71
+70
 00:02:58,252 --> 00:02:59,231
 Bring an empty bottle.
 
-72
+71
 00:02:59,992 --> 00:03:02,972
 It passes security, and the water fountain on
 
-73
+72
 00:03:02,972 --> 00:03:04,152
 the other side is free.
 
-74
+73
 00:03:05,016 --> 00:03:06,856
 And solid food from home is allowed through
 
-75
+74
 00:03:06,856 --> 00:03:07,436
 the checkpoint.
 
-76
+75
 00:03:08,496 --> 00:03:12,116
 Just keep liquids within the 3 -1 -1
 
-77
+76
 00:03:12,116 --> 00:03:12,396
 rule.
 
-78
+77
 00:03:13,269 --> 00:03:15,069
 Airport prices aren't random.
 
-79
+78
 00:03:15,968 --> 00:03:16,629
 They're a system.
 
-80
+79
 00:03:17,449 --> 00:03:19,368
 Security, rent and rules you can check.
 
-81
+80
 00:03:20,500 --> 00:03:22,379
 There's a hidden system behind every part of
 
-82
+81
 00:03:22,379 --> 00:03:22,800
 your flight.
 
-83
+82
 00:03:23,780 --> 00:03:26,099
 Subscribe to Runway Logic, and we'll show you
 
-84
+83
 00:03:26,099 --> 00:03:26,699
 the next one.

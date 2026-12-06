@@ -971,7 +971,7 @@ def build_timeline(proj, spec, vdir):
         pd = spec.get("pad_overrides", {}).get(s["id"], pad)
         dur = vdur + pd + (0.35 if new_ch else 0)
         lead = 0.35 if new_ch else (0.0 if s["id"] in spec.get("pad_overrides", {}) else 0.1)
-        words = scene_words(vdir, s["id"])
+        words = clean_words(s, scene_words(vdir, s["id"]))
         beats = resolve_beats(s, words, lead)
         for b_ in beats:
             if b_["end"] is None:
@@ -991,6 +991,22 @@ def build_timeline(proj, spec, vdir):
     return tl, t
 
 
+def clean_words(s, words):
+    """Drop whisper hallucinations: invented lead-in words and tails in the trailing silence."""
+    first = s["text"].split()[0].strip(",.?!").lower()
+    if len(words) > 1 and words[0]["w"].strip(",.?!").lower() != first and words[0]["s"] == words[1]["s"]:
+        words = words[1:]  # whisper sometimes invents a zero-length lead-in word ("And nobody")
+    # ...or a whole hallucinated lead-in squeezed into a fraction of a second ("For more information on ... dot com")
+    k = next((i for i, w in enumerate(words[:14]) if w["w"].strip(",.?!").lower() == first), 0)
+    if k > 1 and words[k]["s"] - words[0]["s"] < 1.0:
+        words = words[k:]
+    last = s["text"].split()[-1].strip(",.?!\"'”").lower()
+    j = max((i for i, w in enumerate(words) if w["w"].strip(",.?!\"'”").lower() == last), default=len(words) - 1)
+    if j < len(words) - 1 and len(words) - 1 - j >= 2 and words[-1]["e"] - words[j + 1]["s"] < 1.5:
+        words = words[:j + 1]  # hallucinated tail in the trailing silence
+    return words
+
+
 def captions_srt(proj, spec, vdir, tl):
     def ts(x):
         h, r = divmod(x, 3600); m, s = divmod(r, 60)
@@ -1003,9 +1019,7 @@ def captions_srt(proj, spec, vdir, tl):
             print("[srt] whisper failed, even spacing:", e)
             ws = s["text"].split(); step = seg["voice_dur"] / len(ws)
             words = [{"w": w, "s": i * step, "e": (i + 1) * step} for i, w in enumerate(ws)]
-        first = s["text"].split()[0].strip(",.?!").lower()
-        if len(words) > 1 and words[0]["w"].strip(",.?!").lower() != first and words[0]["s"] == words[1]["s"]:
-            words = words[1:]  # whisper sometimes invents a zero-length lead-in word ("And nobody")
+        words = clean_words(s, words)
         if words and words[0]["w"][:1].islower() and s["text"][:1].isupper():
             words = [dict(words[0], w=words[0]["w"][:1].upper() + words[0]["w"][1:])] + words[1:]
         chunk = []
