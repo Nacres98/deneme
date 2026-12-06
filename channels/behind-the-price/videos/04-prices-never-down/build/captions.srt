@@ -1,0 +1,359 @@
+1
+00:00:00,000 --> 00:00:02,960
+Inflation is down from its peak, so why
+
+2
+00:00:02,960 --> 00:00:04,839
+does a grocery run still cost more than
+
+3
+00:00:04,839 --> 00:00:05,059
+ever?
+
+4
+00:00:05,536 --> 00:00:08,737
+Since January 2020, prices in America are up
+
+5
+00:00:08,737 --> 00:00:09,996
+about 31%.
+
+6
+00:00:10,474 --> 00:00:13,153
+A cart that cost $100 back then costs
+
+7
+00:00:13,153 --> 00:00:14,794
+about $131 today.
+
+8
+00:00:15,413 --> 00:00:17,693
+And here's what nobody says out loud, inflation
+
+9
+00:00:17,693 --> 00:00:19,833
+going down never meant prices going back.
+
+10
+00:00:20,498 --> 00:00:21,798
+Let's climb the price staircase.
+
+11
+00:00:23,111 --> 00:00:24,351
+First the trick in the word.
+
+12
+00:00:25,751 --> 00:00:27,651
+Inflation is a speed, not a price.
+
+13
+00:00:28,231 --> 00:00:29,951
+It tells you how fast prices are climbing.
+
+14
+00:00:30,952 --> 00:00:33,772
+In June 2022, that speed hit about 9%
+
+15
+00:00:33,772 --> 00:00:36,432
+a year, the fastest in four decades.
+
+16
+00:00:37,393 --> 00:00:38,073
+Then it slowed.
+
+17
+00:00:38,553 --> 00:00:42,073
+In September 2026, prices were still rising about
+
+18
+00:00:42,073 --> 00:00:43,853
+3.7% a year.
+
+19
+00:00:44,578 --> 00:00:46,478
+Slowing down still means moving forward.
+
+20
+00:00:47,438 --> 00:00:48,138
+Picture a staircase.
+
+21
+00:00:48,458 --> 00:00:49,638
+Every year adds a step.
+
+22
+00:00:50,462 --> 00:00:52,762
+Lower inflation makes the next step shorter.
+
+23
+00:00:54,042 --> 00:00:55,362
+It never takes a step away.
+
+24
+00:00:56,408 --> 00:00:58,808
+31% is an average across everything.
+
+25
+00:00:59,829 --> 00:01:01,609
+But you don't buy everything every week.
+
+26
+00:01:02,578 --> 00:01:04,457
+And the things you pay for most often
+
+27
+00:01:04,457 --> 00:01:05,338
+climb the fastest.
+
+28
+00:01:07,118 --> 00:01:09,258
+Electricity, up 45%.
+
+29
+00:01:09,258 --> 00:01:11,558
+Restaurant meals, 39%.
+
+30
+00:01:12,037 --> 00:01:14,677
+A loaf of bread 38, rent 34.
+
+31
+00:01:15,878 --> 00:01:17,078
+Groceries overall 33.
+
+32
+00:01:18,061 --> 00:01:19,341
+Now the things you buy rarely.
+
+33
+00:01:20,521 --> 00:01:24,221
+Clothes up 15%, new cars 22, computers barely
+
+34
+00:01:24,221 --> 00:01:24,581
+3.
+
+35
+00:01:25,384 --> 00:01:26,884
+You see the price of bread every week
+
+36
+00:01:26,884 --> 00:01:28,564
+and a laptop every few years.
+
+37
+00:01:29,924 --> 00:01:32,063
+So your gut counts the fast risers most.
+
+38
+00:01:33,188 --> 00:01:35,668
+But here's a surprise, some prices did come
+
+39
+00:01:35,668 --> 00:01:36,208
+back down.
+
+40
+00:01:37,132 --> 00:01:40,813
+Eggs After bird flu hit egg farms, a
+
+41
+00:01:40,813 --> 00:01:44,712
+dozen reached a record $6.23 in March 2025.
+
+42
+00:01:45,792 --> 00:01:48,253
+By October 2026, 232.
+
+43
+00:01:49,286 --> 00:01:51,626
+Used cars jumped when the chip shortage slowed
+
+44
+00:01:51,626 --> 00:01:52,646
+new car factories.
+
+45
+00:01:54,025 --> 00:01:57,706
+Since their 20022 peak, they're down about 15%.
+
+46
+00:01:58,420 --> 00:02:01,439
+Gas fell from about $5 in June 2022
+
+47
+00:02:01,439 --> 00:02:06,760
+to $3.24 by October 2025 before this year's
+
+48
+00:02:06,760 --> 00:02:08,300
+oil shock pushed it back up.
+
+49
+00:02:09,039 --> 00:02:09,659
+See the pattern?
+
+50
+00:02:11,120 --> 00:02:13,459
+One price falls when the one shock behind
+
+51
+00:02:13,459 --> 00:02:14,319
+it goes away.
+
+52
+00:02:15,539 --> 00:02:16,299
+Bird flu fades.
+
+53
+00:02:17,120 --> 00:02:17,780
+Chips come back.
+
+54
+00:02:18,795 --> 00:02:20,415
+The overall price level is different.
+
+55
+00:02:21,395 --> 00:02:23,376
+It's built on costs that almost never go
+
+56
+00:02:23,376 --> 00:02:24,975
+down, wages and rent.
+
+57
+00:02:25,939 --> 00:02:28,639
+Companies rarely cut pay, and landlords rarely cut
+
+58
+00:02:28,639 --> 00:02:28,900
+rent.
+
+59
+00:02:30,479 --> 00:02:32,500
+Once those costs click up, they stay up
+
+60
+00:02:32,500 --> 00:02:33,240
+like a ratchet.
+
+61
+00:02:33,960 --> 00:02:35,760
+Has the whole staircase ever gone down?
+
+62
+00:02:36,760 --> 00:02:40,120
+Since 1950, yearly average prices fell only twice,
+
+63
+00:02:40,740 --> 00:02:44,780
+in 1955 and 2009, both times, barely.
+
+64
+00:02:45,694 --> 00:02:47,474
+The big drop came in the Great Depression.
+
+65
+00:02:48,094 --> 00:02:53,114
+From 1929 to 1933, prices fell about 27%.
+
+66
+00:02:53,901 --> 00:02:55,641
+And about 1 in 4 workers had no
+
+67
+00:02:55,641 --> 00:02:55,921
+job.
+
+68
+00:02:56,521 --> 00:02:58,881
+Falling prices came with falling paychecks and shuttered
+
+69
+00:02:58,881 --> 00:02:59,261
+businesses.
+
+70
+00:03:00,247 --> 00:03:02,207
+That's why the Federal Reserve doesn't aim for
+
+71
+00:03:02,207 --> 00:03:02,447
+zero.
+
+72
+00:03:04,087 --> 00:03:06,407
+It aims for about 2% a year, small
+
+73
+00:03:06,407 --> 00:03:07,787
+steady steps on purpose.
+
+74
+00:03:09,028 --> 00:03:10,248
+So are we all just poorer?
+
+75
+00:03:10,609 --> 00:03:11,188
+Here's the twist.
+
+76
+00:03:12,282 --> 00:03:15,682
+Average hourly pay rose about 34% over the
+
+77
+00:03:15,682 --> 00:03:19,062
+same stretch a little faster than prices
+
+78
+00:03:19,978 --> 00:03:20,838
+But that's an average.
+
+79
+00:03:21,138 --> 00:03:23,098
+If your raise was smaller, you fell behind.
+
+80
+00:03:24,478 --> 00:03:26,237
+And the costs that jumped most are the
+
+81
+00:03:26,237 --> 00:03:27,098
+ones you can't skip.
+
+82
+00:03:27,905 --> 00:03:29,925
+So prices won't go back to 2019.
+
+83
+00:03:31,525 --> 00:03:33,664
+The real question is whether your pay keeps
+
+84
+00:03:33,664 --> 00:03:34,905
+climbing the staircase, too.
+
+85
+00:03:35,639 --> 00:03:37,959
+Next time you hear inflation is down, you'll
+
+86
+00:03:37,959 --> 00:03:40,319
+know what it means, smaller steps still going
+
+87
+00:03:40,319 --> 00:03:40,519
+up.
+
+88
+00:03:41,493 --> 00:03:43,653
+Every price has a story behind it.
+
+89
+00:03:44,554 --> 00:03:46,794
+Subscribe to Behind the Price and we'll open
+
+90
+00:03:46,794 --> 00:03:47,554
+up the next one.

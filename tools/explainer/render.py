@@ -730,6 +730,8 @@ from tools.explainer import anim_fuel  # noqa: E402
 VISUALS.update(anim_fuel.VISUALS)
 from tools.explainer import anim_price  # noqa: E402
 VISUALS.update(anim_price.VISUALS)
+from tools.explainer import anim_airport  # noqa: E402
+VISUALS.update(anim_airport.VISUALS)
 
 
 # ------------------------------------------------------------------ voice + timeline

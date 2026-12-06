@@ -530,8 +530,8 @@
    "voice_at": 62.578,
    "callouts": [
     {
-     "t": 2.3,
-     "text": ""
+     "t": 5.1,
+     "text": "45%"
     }
    ],
    "voice_dur": 9.009,
@@ -558,11 +558,11 @@
       "fmt": "+{:.0f}%",
       "title": "PRICE CHANGE \u00b7 JAN 2020 \u2192 OCT 2026",
       "at": [
-       "Electricity",
+       null,
        "Restaurant"
       ],
       "_t": [
-       4.52,
+       null,
        6.659999999999999
       ]
      },
@@ -653,12 +653,12 @@
       ],
       "note": "BOUGHT RARELY \u00b7 JAN 2020 \u2192 OCT 2026",
       "at": [
-       "Clothes",
+       null,
        "cars",
        "Computers"
       ],
       "_t": [
-       2.44,
+       null,
        4.18,
        5.819999999999999
       ]
@@ -1008,13 +1008,13 @@
        "RENT"
       ],
       "at": [
-       "wages",
+       null,
        "rent"
       ],
       "stamp": "LOCKED",
       "chapter": "PART 4 \u00b7 WHY THE STAIRCASE NEVER DROPS",
       "_t": [
-       5.489999999999999,
+       null,
        6.21
       ]
      },
@@ -1283,7 +1283,7 @@
        "ALL POORER?"
       ],
       "accent": 1,
-      "tag": "thinking",
+      "tag": "think",
       "chapter": "PART 5 \u00b7 THE TWIST"
      },
      "end": 3.5042083333333336

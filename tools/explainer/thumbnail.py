@@ -279,7 +279,47 @@ def stairs(v, T, out):
     img.convert("RGB").save(out, quality=92)
 
 
+def gate(v, T, out):
+    """Two identical sandwiches split by a security arch: cheap green tag before, big red tag after; Pip staring."""
+    from tools.explainer import pip
+    from tools.explainer.anim_airport import sandwich
+    img = gradient(W, H, T["bg"]); _glow(img, (300, 60, 760, 700), (230, 70, 60), 90); _glow(img, (-120, 160, 360, 700), (80, 200, 140), 70)
+    d = ImageDraw.Draw(img, "RGBA")
+    base = 560
+    d.rectangle((0, base, 760, H), fill=(52, 60, 78, 255))
+    # arch
+    ax = 300
+    d.rounded_rectangle((ax - 60, 250, ax - 30, base), 8, fill=(160, 170, 190, 255))
+    d.rounded_rectangle((ax + 30, 250, ax + 60, base), 8, fill=(160, 170, 190, 255))
+    d.rounded_rectangle((ax - 60, 220, ax + 60, 260), 10, fill=(120, 130, 150, 255))
+    d.text((ax, 196), "SECURITY", font=F(30, "Black"), fill=(240, 244, 248, 255), anchor="mm", stroke_width=4, stroke_fill=(5, 10, 20, 255))
+    sandwich(d, 120, base - 10, 150)
+    sandwich(d, 520, base - 10, 210)
+
+    def ptag(x, y, w, label, col, ink, ang):
+        h = w * 0.5
+        lay = Image.new("RGBA", (int(w * 1.3), int(w * 1.3)), (0, 0, 0, 0)); g = ImageDraw.Draw(lay)
+        ox, oy = lay.width / 2 - w / 2, lay.height / 2 - h / 2
+        g.polygon([(ox, oy + h / 2), (ox + h * 0.4, oy), (ox + w, oy), (ox + w, oy + h), (ox + h * 0.4, oy + h)], fill=col + (255,), outline=(5, 10, 20, 255))
+        g.ellipse((ox + h * 0.18, oy + h * 0.4, ox + h * 0.38, oy + h * 0.6), fill=(10, 14, 24, 255))
+        size = int(h * 0.62)
+        while F(size, "Black").getlength(label) > w - h * 0.55 and size > 20:
+            size -= 4
+        g.text((ox + w * 0.58, oy + h / 2), label, font=F(size, "Black"), fill=ink, anchor="mm")
+        lay = lay.rotate(ang, resample=Image.BICUBIC)
+        img.alpha_composite(lay, (int(x - lay.width / 2), int(y - lay.height / 2)))
+    ptag(130, 330, 200, v.get("old", "$8"), (110, 230, 160), (10, 14, 24, 255), 6)
+    ptag(500, 250, 300, v.get("new", "$14"), (240, 70, 60), (255, 255, 255, 255), -8)
+    _words(d, v, T, maxw=520)
+    p = pip.draw_pose(v.get("pip", "surprised"), 0.6, 0.3, -1)
+    p = p.crop(p.getbbox()); p = p.resize((int(p.width * 260 / p.height), 260), Image.LANCZOS)
+    img.alpha_composite(p, (v.get("pip_x", 690) - p.width // 2, H - p.height + 20))
+    img.convert("RGB").save(out, quality=92)
+
+
 def make(v, T, out):
+    if v.get("layout") == "gate":
+        return gate(v, T, out)
     if v.get("layout") == "stairs":
         return stairs(v, T, out)
     if v.get("layout") == "pump":

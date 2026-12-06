@@ -1,6 +1,6 @@
 # Video 04: Why a $4 Sandwich Costs $16 at the Airport
 
-Status: **idea bank (picked from outlier research 2026-12-06, pick score 23/25)** · Format: long-form 16:9, 4.5–6 min, fully animated, ElevenLabs narration
+Status: **in production as `videos/04-airport-food`** · pick score 23/25 · Format: long-form 16:9, 4.5–6 min, fully animated, ElevenLabs narration
 Research: `../research/outliers_2026-12-06.md`, `../research/picks_2026-12-06.md` · Workflow: `../../research_workflow.md` · Retention: `../../retention_playbook.md`
 
 Reference videos are demand/style evidence only: no copying of script, title, thumbnail, footage or beat order.

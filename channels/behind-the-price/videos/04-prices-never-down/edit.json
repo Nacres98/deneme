@@ -41,7 +41,9 @@
   "on": true,
   "height": 235
  },
- "sub_fix": {},
+ "sub_fix": {
+  "alofa": "a loaf of"
+ },
  "scenes": [
   {
    "id": "h1",
@@ -361,7 +363,7 @@
     "fmt": "+{:.0f}%",
     "title": "PRICE CHANGE · JAN 2020 → OCT 2026",
     "at": [
-     "Electricity",
+     null,
      "Restaurant"
     ]
    },
@@ -423,7 +425,7 @@
     ],
     "note": "BOUGHT RARELY · JAN 2020 → OCT 2026",
     "at": [
-     "Clothes",
+     null,
      "cars",
      "Computers"
     ]
@@ -608,7 +610,7 @@
      "RENT"
     ],
     "at": [
-     "wages",
+     null,
      "rent"
     ],
     "stamp": "LOCKED",
@@ -740,7 +742,7 @@
      "ALL POORER?"
     ],
     "accent": 1,
-    "tag": "thinking",
+    "tag": "think",
     "chapter": "PART 5 · THE TWIST"
    }
   },

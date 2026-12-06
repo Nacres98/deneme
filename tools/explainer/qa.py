@@ -65,6 +65,8 @@ def main():
                 if w and (i >= len(ts) or ts[i] is None):
                     add("WARN", sid, "anchor", f"anchor '{w}' not found in the narration (default timing used)")
             first = next((x for x in ts if x is not None), None)
+            if at and at[0] is None:
+                first = 0.0  # index 0 null = the visual starts at once
             bd = b["end"] - b["start"]
             if first is not None and bd > 2 and first / bd > 0.5:
                 add("FAIL" if first / bd > 0.8 else "WARN", sid, "late",

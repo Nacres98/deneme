@@ -1,0 +1,1101 @@
+{
+ "total": 232.44999999999996,
+ "scenes": [
+  {
+   "id": "h1",
+   "t0": 0.0,
+   "dur": 7.1,
+   "voice_at": 0.0,
+   "callouts": [
+    {
+     "t": 3.44,
+     "text": "$8"
+    }
+   ],
+   "voice_dur": 6.9,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "checkpoint",
+      "prices": [
+       "$8",
+       "$14"
+      ],
+      "labels": [
+       "BEFORE SECURITY",
+       "AFTER SECURITY"
+      ],
+      "chip": "EXAMPLE",
+      "at": [
+       "Before",
+       "After"
+      ],
+      "tag": "surprised",
+      "_t": [
+       2.34,
+       4.3999999999999995
+      ]
+     },
+     "end": 7.1000000000000005
+    }
+   ]
+  },
+  {
+   "id": "h2",
+   "t0": 7.1,
+   "dur": 4.875,
+   "voice_at": 7.1,
+   "callouts": [
+    {
+     "t": 3.26,
+     "text": ""
+    }
+   ],
+   "voice_dur": 4.625,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "checkpoint",
+      "prices": [
+       "$8",
+       "$14"
+      ],
+      "mode": "walk",
+      "diff": "A 2-MINUTE WALK",
+      "chip": "EXAMPLE",
+      "at": [
+       null,
+       null,
+       "walk"
+      ],
+      "_t": [
+       null,
+       null,
+       1.92
+      ]
+     },
+     "end": 4.875
+    }
+   ]
+  },
+  {
+   "id": "h3",
+   "t0": 11.975,
+   "dur": 6.475,
+   "voice_at": 11.975,
+   "callouts": [],
+   "voice_dur": 6.175,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "NOT AN ACCIDENT.",
+       "A SYSTEM."
+      ],
+      "accent": 1,
+      "at": [
+       null,
+       "built"
+      ],
+      "_t": [
+       null,
+       3.6999999999999997
+      ]
+     },
+     "end": 6.475
+    }
+   ]
+  },
+  {
+   "id": "h4",
+   "t0": 18.45,
+   "dur": 2.925,
+   "voice_at": 18.45,
+   "callouts": [],
+   "voice_dur": 2.425,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "title",
+      "lines": [
+       "FOLLOW",
+       "THE SANDWICH"
+      ],
+      "accent": 1
+     },
+     "end": 2.925
+    }
+   ]
+  },
+  {
+   "id": "s01",
+   "t0": 21.375,
+   "dur": 7.65,
+   "voice_at": 21.725,
+   "callouts": [
+    {
+     "t": 3.31,
+     "text": ""
+    },
+    {
+     "t": 5.93,
+     "text": ""
+    }
+   ],
+   "voice_dur": 6.85,
+   "chapter": "PART 1 \u00b7 A RESTAURANT INSIDE A FORTRESS",
+   "chapter_new": true,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "checkpoint",
+      "prices": [
+       "",
+       ""
+      ],
+      "labels": [
+       "LANDSIDE",
+       "AIRSIDE"
+      ],
+      "item": "sandwich",
+      "at": [
+       null,
+       "everything"
+      ],
+      "chapter": "PART 1 \u00b7 A RESTAURANT INSIDE A FORTRESS",
+      "_t": [
+       null,
+       5.1499999999999995
+      ]
+     },
+     "end": 7.6499999999999995
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "t0": 29.025,
+   "dur": 8.5,
+   "voice_at": 29.125,
+   "callouts": [
+    {
+     "t": 3.14,
+     "text": ""
+    },
+    {
+     "t": 6.22,
+     "text": ""
+    }
+   ],
+   "voice_dur": 8.05,
+   "chapter": "PART 1 \u00b7 A RESTAURANT INSIDE A FORTRESS",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "delivery",
+      "mode": "screen",
+      "at": [
+       "delivery",
+       "night"
+      ],
+      "_t": [
+       0.9600000000000001,
+       5.119999999999999
+      ]
+     },
+     "end": 8.5
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "t0": 37.525,
+   "dur": 9.35,
+   "voice_at": 37.625,
+   "callouts": [
+    {
+     "t": 1.68,
+     "text": ""
+    },
+    {
+     "t": 5.52,
+     "text": ""
+    }
+   ],
+   "voice_dur": 8.9,
+   "chapter": "PART 1 \u00b7 A RESTAURANT INSIDE A FORTRESS",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "delivery",
+      "mode": "small",
+      "at": [
+       "storage",
+       "small"
+      ],
+      "_t": [
+       1.12,
+       4.34
+      ]
+     },
+     "end": 9.35
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "t0": 46.875,
+   "dur": 6.85,
+   "voice_at": 46.975,
+   "callouts": [
+    {
+     "t": 3.46,
+     "text": ""
+    }
+   ],
+   "voice_dur": 6.4,
+   "chapter": "PART 1 \u00b7 A RESTAURANT INSIDE A FORTRESS",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "badge",
+      "at": [
+       "badge",
+       "fingerprint"
+      ],
+      "_t": [
+       1.62,
+       4.279999999999999
+      ]
+     },
+     "end": 6.8500000000000005
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "t0": 53.725,
+   "dur": 11.475,
+   "voice_at": 53.825,
+   "callouts": [
+    {
+     "t": 1.2,
+     "text": ""
+    },
+    {
+     "t": 4.04,
+     "text": ""
+    },
+    {
+     "t": 7.14,
+     "text": "2026"
+    },
+    {
+     "t": 8.38,
+     "text": "21.25"
+    }
+   ],
+   "voice_dur": 11.025,
+   "chapter": "PART 1 \u00b7 A RESTAURANT INSIDE A FORTRESS",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "badge",
+      "mode": "wage",
+      "value": 21.25,
+      "at": [
+       "minimum"
+      ],
+      "_t": [
+       6.039999999999999
+      ]
+     },
+     "end": 11.475
+    }
+   ]
+  },
+  {
+   "id": "s05b",
+   "t0": 65.2,
+   "dur": 8.925,
+   "voice_at": 65.3,
+   "callouts": [],
+   "voice_dur": 8.475,
+   "chapter": "PART 1 \u00b7 A RESTAURANT INSIDE A FORTRESS",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "NO \"NEXT BLOCK\"",
+       "BEHIND SECURITY:",
+       "A CAPTIVE MARKET"
+      ],
+      "accent": 2,
+      "at": [
+       null,
+       "block",
+       "captive"
+      ],
+      "_t": [
+       null,
+       3.52,
+       6.999999999999999
+      ]
+     },
+     "end": 8.924999999999999
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "t0": 74.125,
+   "dur": 10.625,
+   "voice_at": 74.475,
+   "callouts": [
+    {
+     "t": 2.29,
+     "text": ""
+    },
+    {
+     "t": 4.59,
+     "text": ""
+    },
+    {
+     "t": 6.77,
+     "text": ""
+    },
+    {
+     "t": 8.39,
+     "text": "18%"
+    }
+   ],
+   "voice_dur": 9.825,
+   "chapter": "PART 2 \u00b7 THE AIRPORT TAKES A CUT",
+   "chapter_new": true,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "salesplit",
+      "pct": "\u2248 10\u201318% OF EVERY SALE",
+      "sub": "TYPICAL FOOD & DRINK CONCESSION FEE",
+      "at": [
+       "slice"
+      ],
+      "chapter": "PART 2 \u00b7 THE AIRPORT TAKES A CUT",
+      "_t": [
+       4.569999999999999
+      ]
+     },
+     "end": 10.624999999999998
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "t0": 84.75,
+   "dur": 7.2,
+   "voice_at": 84.85,
+   "callouts": [
+    {
+     "t": 2.1,
+     "text": ""
+    },
+    {
+     "t": 4.92,
+     "text": ""
+    }
+   ],
+   "voice_dur": 6.75,
+   "chapter": "PART 2 \u00b7 THE AIRPORT TAKES A CUT",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "salesplit",
+      "mode": "mag",
+      "values": [
+       0.72,
+       1.0
+      ],
+      "at": [
+       null,
+       "minimum",
+       "bigger"
+      ],
+      "_t": [
+       null,
+       1.8000000000000003,
+       5.68
+      ]
+     },
+     "end": 7.2
+    }
+   ]
+  },
+  {
+   "id": "s07b",
+   "t0": 91.95,
+   "dur": 7.6,
+   "voice_at": 92.05,
+   "callouts": [
+    {
+     "t": 2.66,
+     "text": ""
+    }
+   ],
+   "voice_dur": 7.15,
+   "chapter": "PART 2 \u00b7 THE AIRPORT TAKES A CUT",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "cards",
+      "items": [
+       [
+        "THE SPOT",
+        "BID",
+        "WON IN A COMPETITION"
+       ],
+       [
+        "THE CONTRACT",
+        "YEARS",
+        "LONG-TERM DEAL"
+       ]
+      ],
+      "at": [
+       null,
+       "contracts"
+      ],
+      "_t": [
+       null,
+       4.46
+      ]
+     },
+     "end": 7.6000000000000005
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "t0": 99.55,
+   "dur": 5.175,
+   "voice_at": 99.55,
+   "callouts": [],
+   "voice_dur": 4.575,
+   "chapter": "PART 2 \u00b7 THE AIRPORT TAKES A CUT",
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "IS YOUR SANDWICH",
+       "PAYING FOR",
+       "THE AIRPORT?"
+      ],
+      "accent": 2,
+      "tag": "think"
+     },
+     "end": 5.175
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "t0": 104.725,
+   "dur": 8.7,
+   "voice_at": 104.825,
+   "callouts": [
+    {
+     "t": 3.6,
+     "text": "$13B"
+    },
+    {
+     "t": 6.56,
+     "text": ""
+    }
+   ],
+   "voice_dur": 8.25,
+   "chapter": "PART 2 \u00b7 THE AIRPORT TAKES A CUT",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "bignum",
+      "value": 13.2,
+      "fmt": "${:.1f}B",
+      "label": "US AIRPORTS' NON-AIRLINE REVENUE \u00b7 2023",
+      "sub": "FAA CATS DATA VIA ACI-NA",
+      "color": "y",
+      "count": 1.3
+     },
+     "end": 8.7
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "t0": 113.425,
+   "dur": 9.4,
+   "voice_at": 113.525,
+   "callouts": [
+    {
+     "t": 7.06,
+     "text": "46%"
+    }
+   ],
+   "voice_dur": 8.95,
+   "chapter": "PART 2 \u00b7 THE AIRPORT TAKES A CUT",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "bars",
+      "items": [
+       [
+        "PARKING & RIDES",
+        46,
+        "y"
+       ],
+       [
+        "RENTAL CARS",
+        18,
+        "w"
+       ],
+       [
+        "FOOD & DRINKS",
+        7,
+        "g"
+       ]
+      ],
+      "fmt": "{:.0f}%",
+      "title": "SHARE OF NON-AIRLINE REVENUE \u00b7 US AIRPORTS 2023",
+      "at": [
+       null,
+       null,
+       "Food"
+      ],
+      "_t": [
+       null,
+       null,
+       0.0
+      ]
+     },
+     "end": 9.399999999999999
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "t0": 122.825,
+   "dur": 10.525,
+   "voice_at": 122.925,
+   "callouts": [],
+   "voice_dur": 10.075,
+   "chapter": "PART 2 \u00b7 THE AIRPORT TAKES A CUT",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "list",
+      "title": "WHY THE SANDWICH COSTS MORE",
+      "items": [
+       "SCREENED DELIVERIES",
+       "BADGES & HIGHER WAGES",
+       "A CUT OF EVERY SALE"
+      ],
+      "at": [
+       null,
+       "restaurant",
+       "building"
+      ],
+      "_t": [
+       null,
+       3.7399999999999998,
+       6.96
+      ]
+     },
+     "end": 10.524999999999999
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "t0": 133.35,
+   "dur": 6.5,
+   "voice_at": 133.7,
+   "callouts": [],
+   "voice_dur": 5.65,
+   "chapter": "PART 3 \u00b7 THE RULE YOU CAN CHECK",
+   "chapter_new": true,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "kinetic",
+      "words": [
+       "THE RULE",
+       "NOBODY",
+       "TELLS YOU:",
+       "STREET",
+       "PRICING"
+      ],
+      "chapter": "PART 3 \u00b7 THE RULE YOU CAN CHECK"
+     },
+     "end": 6.5
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "t0": 139.85,
+   "dur": 14.2,
+   "voice_at": 139.95,
+   "callouts": [
+    {
+     "t": 1.84,
+     "text": ""
+    },
+    {
+     "t": 5.5,
+     "text": ""
+    },
+    {
+     "t": 6.86,
+     "text": "$10"
+    },
+    {
+     "t": 8.78,
+     "text": "15%"
+    },
+    {
+     "t": 12.14,
+     "text": "$11.50"
+    }
+   ],
+   "voice_dur": 13.75,
+   "chapter": "PART 3 \u00b7 THE RULE YOU CAN CHECK",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "streetcap",
+      "street": 10.0,
+      "markup": 15,
+      "chip": "EXAMPLE",
+      "at": [
+       null,
+       "markup",
+       "Say"
+      ],
+      "_t": [
+       null,
+       5.4799999999999995,
+       6.579999999999999
+      ]
+     },
+     "end": 14.2
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "t0": 154.05,
+   "dur": 8.725,
+   "voice_at": 154.15,
+   "callouts": [
+    {
+     "t": 3.48,
+     "text": ""
+    },
+    {
+     "t": 6.1,
+     "text": ""
+    }
+   ],
+   "voice_dur": 8.275,
+   "chapter": "PART 3 \u00b7 THE RULE YOU CAN CHECK",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "bignum",
+      "value": 77,
+      "fmt": "{:.0f}%",
+      "label": "OF RESPONDING AIRPORTS USE STREET PRICING + A MARKUP",
+      "sub": "ACI-NA CONCESSIONS SURVEY 2025",
+      "color": "g",
+      "count": 1.2
+     },
+     "end": 8.725
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "t0": 162.775,
+   "dur": 9.625,
+   "voice_at": 162.875,
+   "callouts": [],
+   "voice_dur": 9.175,
+   "chapter": "PART 3 \u00b7 THE RULE YOU CAN CHECK",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "cards",
+      "items": [
+       [
+        "ATL \u00b7 DTW",
+        "+15%",
+        "ABOVE STREET PRICE"
+       ],
+       [
+        "SFO",
+        "+10%",
+        "PLUS A 2% HEALTH FEE"
+       ],
+       [
+        "PDX \u00b7 PIT",
+        "+0%",
+        "PURE STREET PRICING"
+       ]
+      ],
+      "at": [
+       "Atlanta",
+       "San",
+       "Portland"
+      ],
+      "_t": [
+       0.0,
+       3.78,
+       6.279999999999999
+      ]
+     },
+     "end": 9.625
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "t0": 172.4,
+   "dur": 11.55,
+   "voice_at": 172.5,
+   "callouts": [
+    {
+     "t": 3.88,
+     "text": "$27"
+    },
+    {
+     "t": 7.42,
+     "text": ""
+    },
+    {
+     "t": 8.96,
+     "text": ""
+    }
+   ],
+   "voice_dur": 11.1,
+   "chapter": "PART 3 \u00b7 THE RULE YOU CAN CHECK",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "bignum",
+      "value": 27,
+      "fmt": "${:.0f}",
+      "label": "ONE BEER \u00b7 LAGUARDIA \u00b7 2021",
+      "sub": "BROKE THE AIRPORT'S STREET PRICING RULE",
+      "color": "r",
+      "count": 1.0,
+      "tag": "surprised"
+     },
+     "end": 11.549999999999999
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "t0": 183.95,
+   "dur": 8.225,
+   "voice_at": 184.05,
+   "callouts": [
+    {
+     "t": 5.34,
+     "text": ""
+    }
+   ],
+   "voice_dur": 7.775,
+   "chapter": "PART 3 \u00b7 THE RULE YOU CAN CHECK",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "25 REFUNDS",
+       "+ REPORT PRICES",
+       "THAT LOOK WRONG"
+      ],
+      "accent": 0,
+      "at": [
+       null,
+       "Port",
+       "asked"
+      ],
+      "_t": [
+       null,
+       3.22,
+       3.96
+      ]
+     },
+     "end": 8.225
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "t0": 192.175,
+   "dur": 8.575,
+   "voice_at": 192.525,
+   "callouts": [],
+   "voice_dur": 7.775,
+   "chapter": "PART 4 \u00b7 HOW TO PAY LESS",
+   "chapter_new": true,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "list",
+      "title": "BEAT THE AIRPORT MARKUP",
+      "items": [
+       "ASK ABOUT STREET PRICING",
+       "REPORT PRICES THAT LOOK WRONG"
+      ],
+      "at": [
+       "ask",
+       "publish"
+      ],
+      "chapter": "PART 4 \u00b7 HOW TO PAY LESS",
+      "_t": [
+       2.57,
+       4.59
+      ]
+     },
+     "end": 8.575
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "t0": 200.75,
+   "dur": 7.25,
+   "voice_at": 200.85,
+   "callouts": [
+    {
+     "t": 2.28,
+     "text": ""
+    },
+    {
+     "t": 4.18,
+     "text": ""
+    }
+   ],
+   "voice_dur": 6.8,
+   "chapter": "PART 4 \u00b7 HOW TO PAY LESS",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "bottle",
+      "at": [
+       "empty",
+       "fountain"
+      ],
+      "_t": [
+       0.76,
+       4.159999999999999
+      ]
+     },
+     "end": 7.25
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "t0": 208.0,
+   "dur": 8.525,
+   "voice_at": 208.1,
+   "callouts": [
+    {
+     "t": 2.84,
+     "text": ""
+    },
+    {
+     "t": 4.42,
+     "text": ""
+    },
+    {
+     "t": 5.38,
+     "text": ""
+    }
+   ],
+   "voice_dur": 8.075,
+   "chapter": "PART 4 \u00b7 HOW TO PAY LESS",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "checkpoint",
+      "prices": [
+       "$0",
+       "$0"
+      ],
+      "labels": [
+       "PACKED AT HOME",
+       "STILL YOURS AFTER SECURITY"
+      ],
+      "item": "sandwich",
+      "at": [
+       "solid",
+       "liquids"
+      ],
+      "_t": [
+       0.52,
+       4.3999999999999995
+      ]
+     },
+     "end": 8.524999999999999
+    }
+   ]
+  },
+  {
+   "id": "s21",
+   "t0": 216.525,
+   "dur": 7.2,
+   "voice_at": 216.625,
+   "callouts": [],
+   "voice_dur": 6.75,
+   "chapter": "PART 4 \u00b7 HOW TO PAY LESS",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "kinetic",
+      "words": [
+       "SECURITY.",
+       "RENT.",
+       "RULES",
+       "YOU CAN",
+       "CHECK."
+      ]
+     },
+     "end": 7.2
+    }
+   ]
+  },
+  {
+   "id": "s22",
+   "t0": 223.725,
+   "dur": 8.725,
+   "voice_at": 223.825,
+   "callouts": [
+    {
+     "t": 4.1,
+     "text": ""
+    },
+    {
+     "t": 5.22,
+     "text": ""
+    }
+   ],
+   "voice_dur": 8.275,
+   "chapter": "PART 4 \u00b7 HOW TO PAY LESS",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "title",
+      "lines": [
+       "RUNWAY",
+       "LOGIC"
+      ],
+      "accent": 1,
+      "sub": "SUBSCRIBE FOR THE NEXT ONE",
+      "subscribe": true
+     },
+     "end": 8.725
+    }
+   ]
+  }
+ ]
+}

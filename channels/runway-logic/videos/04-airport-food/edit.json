@@ -1,0 +1,593 @@
+{
+ "theme": "aviation",
+ "brand": "RUNWAY LOGIC",
+ "width": 1920,
+ "height": 1080,
+ "fps": 30,
+ "voice_draft": {
+  "engine": "kokoro",
+  "voice": "am_michael",
+  "speed": 0.95
+ },
+ "music": {
+  "on": true,
+  "db": -27
+ },
+ "pad": 0.45,
+ "subtitles": true,
+ "ambient": true,
+ "max_still": 4.0,
+ "mascot": {
+  "on": true,
+  "height": 290,
+  "character": "pip"
+ },
+ "callouts_numeric": true,
+ "sfx_pack": "aviation",
+ "title": "Why a Sandwich Costs Twice as Much at the Airport",
+ "pad_overrides": {
+  "h1": 0.2,
+  "h2": 0.25,
+  "h3": 0.3,
+  "h4": 0.5,
+  "s08": 0.6,
+  "s12": 0.5
+ },
+ "callout_skip": [
+  "airport",
+  "airports",
+  "sandwich",
+  "security",
+  "food",
+  "price",
+  "prices",
+  "restaurant",
+  "restaurants"
+ ],
+ "sub_fix": {},
+ "scenes": [
+  {
+   "id": "h1",
+   "text": "Same sandwich, same brand. Before security: eight dollars. After security: fourteen.",
+   "visual": {
+    "type": "checkpoint",
+    "prices": [
+     "$8",
+     "$14"
+    ],
+    "labels": [
+     "BEFORE SECURITY",
+     "AFTER SECURITY"
+    ],
+    "chip": "EXAMPLE",
+    "at": [
+     "Before",
+     "After"
+    ],
+    "tag": "surprised"
+   },
+   "source": "illustrative example"
+  },
+  {
+   "id": "h2",
+   "text": "The only difference is a short walk through a metal detector.",
+   "visual": {
+    "type": "checkpoint",
+    "prices": [
+     "$8",
+     "$14"
+    ],
+    "mode": "walk",
+    "diff": "A 2-MINUTE WALK",
+    "chip": "EXAMPLE",
+    "at": [
+     null,
+     null,
+     "walk"
+    ]
+   },
+   "source": "illustrative example"
+  },
+  {
+   "id": "h3",
+   "text": "Airport food isn't expensive by accident. It's built into how an airport works.",
+   "visual": {
+    "type": "statement",
+    "lines": [
+     "NOT AN ACCIDENT.",
+     "A SYSTEM."
+    ],
+    "accent": 1,
+    "at": [
+     null,
+     "built"
+    ]
+   }
+  },
+  {
+   "id": "h4",
+   "text": "Let's follow your sandwich.",
+   "visual": {
+    "type": "title",
+    "lines": [
+     "FOLLOW",
+     "THE SANDWICH"
+    ],
+    "accent": 1
+   }
+  },
+  {
+   "id": "s01",
+   "text": "An airport restaurant lives behind a security checkpoint. And so does everything it sells.",
+   "visual": {
+    "type": "checkpoint",
+    "prices": [
+     "",
+     ""
+    ],
+    "labels": [
+     "LANDSIDE",
+     "AIRSIDE"
+    ],
+    "item": "sandwich",
+    "at": [
+     null,
+     "everything"
+    ],
+    "chapter": "PART 1 · A RESTAURANT INSIDE A FORTRESS"
+   }
+  },
+  {
+   "id": "s02",
+   "text": "So every delivery has to be screened before it reaches the gates, often at night, when the terminals are quiet.",
+   "visual": {
+    "type": "delivery",
+    "mode": "screen",
+    "at": [
+     "delivery",
+     "night"
+    ]
+   },
+   "source": "industry explainers (reported)"
+  },
+  {
+   "id": "s03",
+   "text": "There's very little storage behind security. So restaurants get small, frequent deliveries instead of cheap bulk orders.",
+   "visual": {
+    "type": "delivery",
+    "mode": "small",
+    "at": [
+     "storage",
+     "small"
+    ]
+   },
+   "source": "industry explainers (reported)"
+  },
+  {
+   "id": "s04",
+   "text": "Workers need a special badge, and that badge requires a fingerprint background check.",
+   "visual": {
+    "type": "badge",
+    "at": [
+     "badge",
+     "fingerprint"
+    ]
+   },
+   "source": "TSA, 49 CFR 1542.209"
+  },
+  {
+   "id": "s05",
+   "text": "Wages can be higher too. At JFK, LaGuardia and Newark, the airport minimum wage in 2026 is twenty-one twenty-five an hour.",
+   "visual": {
+    "type": "badge",
+    "mode": "wage",
+    "value": 21.25,
+    "at": [
+     "minimum"
+    ]
+   },
+   "source": "Port Authority of NY & NJ"
+  },
+  {
+   "id": "s05b",
+   "text": "And once you're past security, you can't walk to the next block for a cheaper lunch. Economists call that a captive market.",
+   "visual": {
+    "type": "statement",
+    "lines": [
+     "NO \"NEXT BLOCK\"",
+     "BEHIND SECURITY:",
+     "A CAPTIVE MARKET"
+    ],
+    "accent": 2,
+    "at": [
+     null,
+     "block",
+     "captive"
+    ]
+   }
+  },
+  {
+   "id": "s06",
+   "text": "Then comes rent. Most airport restaurants hand the airport a slice of every sale, often somewhere around ten to eighteen percent.",
+   "visual": {
+    "type": "salesplit",
+    "pct": "≈ 10–18% OF EVERY SALE",
+    "sub": "TYPICAL FOOD & DRINK CONCESSION FEE",
+    "at": [
+     "slice"
+    ],
+    "chapter": "PART 2 · THE AIRPORT TAKES A CUT"
+   },
+   "source": "ACRP / ACI-NA (reported)"
+  },
+  {
+   "id": "s07",
+   "text": "Many also promise a minimum payment every year. The airport collects whichever is bigger.",
+   "visual": {
+    "type": "salesplit",
+    "mode": "mag",
+    "values": [
+     0.72,
+     1.0
+    ],
+    "at": [
+     null,
+     "minimum",
+     "bigger"
+    ]
+   },
+   "source": "ACRP Report 54"
+  },
+  {
+   "id": "s07b",
+   "text": "Restaurant spots are usually won in competitive bids, and the contracts often run for years.",
+   "visual": {
+    "type": "cards",
+    "items": [
+     [
+      "THE SPOT",
+      "BID",
+      "WON IN A COMPETITION"
+     ],
+     [
+      "THE CONTRACT",
+      "YEARS",
+      "LONG-TERM DEAL"
+     ]
+    ],
+    "at": [
+     null,
+     "contracts"
+    ]
+   },
+   "source": "ACRP Report 54 (reported)"
+  },
+  {
+   "id": "s08",
+   "text": "So is your sandwich paying for the whole airport? Not really.",
+   "visual": {
+    "type": "statement",
+    "lines": [
+     "IS YOUR SANDWICH",
+     "PAYING FOR",
+     "THE AIRPORT?"
+    ],
+    "accent": 2,
+    "tag": "think"
+   }
+  },
+  {
+   "id": "s09",
+   "text": "In 2023, US airports made about thirteen billion dollars from everything other than airline fees.",
+   "visual": {
+    "type": "bignum",
+    "value": 13.2,
+    "fmt": "${:.1f}B",
+    "label": "US AIRPORTS' NON-AIRLINE REVENUE · 2023",
+    "sub": "FAA CATS DATA VIA ACI-NA",
+    "color": "y",
+    "count": 1.3
+   },
+   "source": "FAA CATS via ACI-NA (reported)"
+  },
+  {
+   "id": "s10",
+   "text": "Food and drinks were only about seven percent of it. The biggest earner by far was parking, at about forty-six percent.",
+   "visual": {
+    "type": "bars",
+    "items": [
+     [
+      "PARKING & RIDES",
+      46,
+      "y"
+     ],
+     [
+      "RENTAL CARS",
+      18,
+      "w"
+     ],
+     [
+      "FOOD & DRINKS",
+      7,
+      "g"
+     ]
+    ],
+    "fmt": "{:.0f}%",
+    "title": "SHARE OF NON-AIRLINE REVENUE · US AIRPORTS 2023",
+    "at": [
+     null,
+     null,
+     "Food"
+    ]
+   },
+   "source": "FAA CATS via ACI-NA (reported)"
+  },
+  {
+   "id": "s11",
+   "text": "So your sandwich is expensive mostly because the restaurant is expensive to run, inside a building that takes a cut of every sale.",
+   "visual": {
+    "type": "list",
+    "title": "WHY THE SANDWICH COSTS MORE",
+    "items": [
+     "SCREENED DELIVERIES",
+     "BADGES & HIGHER WAGES",
+     "A CUT OF EVERY SALE"
+    ],
+    "at": [
+     null,
+     "restaurant",
+     "building"
+    ]
+   }
+  },
+  {
+   "id": "s12",
+   "text": "But there's a rule many travelers never hear about. It's called street pricing.",
+   "visual": {
+    "type": "kinetic",
+    "words": [
+     "THE RULE",
+     "NOBODY",
+     "TELLS YOU:",
+     "STREET",
+     "PRICING"
+    ],
+    "chapter": "PART 3 · THE RULE YOU CAN CHECK"
+   }
+  },
+  {
+   "id": "s13",
+   "text": "An airport shop can't charge more than the same item costs in town, plus a set markup. Say ten dollars in town and a fifteen percent markup: the most it can charge is eleven fifty.",
+   "visual": {
+    "type": "streetcap",
+    "street": 10.0,
+    "markup": 15,
+    "chip": "EXAMPLE",
+    "at": [
+     null,
+     "markup",
+     "Say"
+    ]
+   },
+   "source": "example"
+  },
+  {
+   "id": "s14",
+   "text": "In a 2025 industry survey, more than three in four airports said they use street pricing plus a markup.",
+   "visual": {
+    "type": "bignum",
+    "value": 77,
+    "fmt": "{:.0f}%",
+    "label": "OF RESPONDING AIRPORTS USE STREET PRICING + A MARKUP",
+    "sub": "ACI-NA CONCESSIONS SURVEY 2025",
+    "color": "g",
+    "count": 1.2
+   },
+   "source": "ACI-NA (reported)"
+  },
+  {
+   "id": "s15",
+   "text": "Atlanta and Detroit allow fifteen percent. San Francisco, ten. Portland and Pittsburgh allow no markup at all.",
+   "visual": {
+    "type": "cards",
+    "items": [
+     [
+      "ATL · DTW",
+      "+15%",
+      "ABOVE STREET PRICE"
+     ],
+     [
+      "SFO",
+      "+10%",
+      "PLUS A 2% HEALTH FEE"
+     ],
+     [
+      "PDX · PIT",
+      "+0%",
+      "PURE STREET PRICING"
+     ]
+    ],
+    "at": [
+     "Atlanta",
+     "San",
+     "Portland"
+    ]
+   },
+   "source": "airport policies (reported)"
+  },
+  {
+   "id": "s16",
+   "text": "In 2021, a traveler at LaGuardia paid twenty-seven dollars for one beer. Investigators found the vendor broke the airport's pricing rule.",
+   "visual": {
+    "type": "bignum",
+    "value": 27,
+    "fmt": "${:.0f}",
+    "label": "ONE BEER · LAGUARDIA · 2021",
+    "sub": "BROKE THE AIRPORT'S STREET PRICING RULE",
+    "color": "r",
+    "count": 1.0,
+    "tag": "surprised"
+   },
+   "source": "CBS News, Fortune (reported)"
+  },
+  {
+   "id": "s17",
+   "text": "Twenty-five customers got refunds, and the Port Authority asked travelers to report prices that look wrong.",
+   "visual": {
+    "type": "statement",
+    "lines": [
+     "25 REFUNDS",
+     "+ REPORT PRICES",
+     "THAT LOOK WRONG"
+    ],
+    "accent": 0,
+    "at": [
+     null,
+     "Port",
+     "asked"
+    ]
+   },
+   "source": "CBS News, Fortune (reported)"
+  },
+  {
+   "id": "s18",
+   "text": "So if a price looks wild, you can ask. Most big airports publish a pricing rule and a way to complain.",
+   "visual": {
+    "type": "list",
+    "title": "BEAT THE AIRPORT MARKUP",
+    "items": [
+     "ASK ABOUT STREET PRICING",
+     "REPORT PRICES THAT LOOK WRONG"
+    ],
+    "at": [
+     "ask",
+     "publish"
+    ],
+    "chapter": "PART 4 · HOW TO PAY LESS"
+   }
+  },
+  {
+   "id": "s19",
+   "text": "Bring an empty bottle. It passes security, and the water fountain on the other side is free.",
+   "visual": {
+    "type": "bottle",
+    "at": [
+     "empty",
+     "fountain"
+    ]
+   },
+   "source": "TSA"
+  },
+  {
+   "id": "s20",
+   "text": "And solid food from home is allowed through the checkpoint. Just keep liquids within the three, one, one rule.",
+   "visual": {
+    "type": "checkpoint",
+    "prices": [
+     "$0",
+     "$0"
+    ],
+    "labels": [
+     "PACKED AT HOME",
+     "STILL YOURS AFTER SECURITY"
+    ],
+    "item": "sandwich",
+    "at": [
+     "solid",
+     "liquids"
+    ]
+   },
+   "source": "TSA"
+  },
+  {
+   "id": "s21",
+   "text": "Airport prices aren't random. They're a system: security, rent, and rules you can check.",
+   "visual": {
+    "type": "kinetic",
+    "words": [
+     "SECURITY.",
+     "RENT.",
+     "RULES",
+     "YOU CAN",
+     "CHECK."
+    ]
+   }
+  },
+  {
+   "id": "s22",
+   "text": "There's a hidden system behind every part of your flight. Subscribe to Runway Logic, and we'll show you the next one.",
+   "visual": {
+    "type": "title",
+    "lines": [
+     "RUNWAY",
+     "LOGIC"
+    ],
+    "accent": 1,
+    "sub": "SUBSCRIBE FOR THE NEXT ONE",
+    "subscribe": true
+   }
+  }
+ ],
+ "thumbnail": {
+  "variants": [
+   {
+    "layout": "gate",
+    "words": [
+     [
+      "SAME",
+      "w"
+     ],
+     [
+      "SANDWICH.",
+      "w"
+     ],
+     [
+      "2× PRICE.",
+      "r"
+     ]
+    ],
+    "small": "WHY?",
+    "pill": "y"
+   },
+   {
+    "layout": "gate",
+    "words": [
+     [
+      "THE",
+      "w"
+     ],
+     [
+      "AIRPORT",
+      "y"
+     ],
+     [
+      "MARKUP",
+      "r"
+     ]
+    ],
+    "small": "STREET PRICING",
+    "pill": "y",
+    "pip": "worried"
+   },
+   {
+    "layout": "gate",
+    "words": [
+     [
+      "WHY",
+      "w"
+     ],
+     [
+      "SO",
+      "w"
+     ],
+     [
+      "PRICEY?",
+      "r"
+     ]
+    ],
+    "small": "AFTER SECURITY",
+    "pill": "y"
+   }
+  ]
+ }
+}
