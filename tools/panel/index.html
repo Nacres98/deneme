@@ -270,7 +270,7 @@ function slate(c,v,k){const dd=ST.downloaded[uid(c,v)];
 
 function trWhen(iso){const d=new Date(iso);try{return d.toLocaleDateString('tr-TR',{timeZone:'Europe/Istanbul',weekday:'long',day:'numeric',month:'long',year:'numeric'})+' · '+d.toLocaleTimeString('tr-TR',{timeZone:'Europe/Istanbul',hour:'2-digit',minute:'2-digit'})}catch(_){return iso.slice(0,16).replace('T',' ')}}
 function calEvents(){const S=M.schedule||{};return (S.events||[]).filter(e=>!ST.deleted.includes(e.uid))}
-function calendarView(){const S=M.schedule||{};const ev=calEvents();let lastDay='';
+function calendarView(){const S=M.schedule||{};const ev=calEvents();const done=(S.events||[]).length-ev.length;let lastDay='';
   const rules=(S.rules||[]).map(r=>`<li><b>${esc(r.name)}</b>: uzun video her <b>${esc(r.long_day)}</b> ${esc(r.long_tr_winter)} (TR, kış) / ${esc(r.long_tr_summer)} (TR, yaz) · ABD Doğu ${esc(r.long_et)}. Shorts uzun videodan sonraki günlerde, günde en fazla 1 tane (uzun video günü hariç), ${esc(r.short_tr_winter)} (kış) / ${esc(r.short_tr_summer)} (yaz) · ABD Doğu ${esc(r.short_et)}.</li>`).join('');
   const rows=ev.map(e=>{const d=new Date(e.tr);const day=d.toLocaleDateString('tr-TR',{timeZone:'Europe/Istanbul',weekday:'long',day:'numeric',month:'long',year:'numeric'});
     const tm=d.toLocaleTimeString('tr-TR',{timeZone:'Europe/Istanbul',hour:'2-digit',minute:'2-digit'});const head=day!==lastDay?`<li class="calday">${esc(day)}</li>`:'';lastDay=day;
@@ -278,7 +278,8 @@ function calendarView(){const S=M.schedule||{};const ev=calEvents();let lastDay=
   return `<section class="cal"><h3>Genel yükleme programı</h3><ul class="checks">${rules}</ul>${(S.why||[]).length?`<details><summary>Neden bu saatler?</summary><ul>${S.why.map(w=>`<li>${esc(w)}</li>`).join('')}</ul></details>`:''}
     <p class="muted">${esc(S.dst||'')}</p>
     <h3>Takvim · Türkiye saati</h3>${rows?`<ul class="callist">${rows}</ul>`:'<p class="muted">Planlanacak video yok.</p>'}
-    <p class="muted">Takvim her panel güncellemesinde yeniden hesaplanır: yüklenen videolar düşer, kalanlar sıradaki boş günlere kayar.</p></section>`}
+    ${done?`<p><span class="done">Yapıldı · ${done} video</span> <span class="muted">(panelden sildiğin videolar yüklenmiş sayılır ve takvimden düşer)</span></p>`:''}
+    <p class="muted">Yeni her video ve Short hazır olunca bu kurallarla otomatik olarak sıradaki boş güne eklenir. Videoyu YouTube'a yükleyip panelden sildiğinde takvimden de silinir.</p></section>`}
 function shortsBox(c,v,k){const sh=v.shorts||[];const rq=ST.requests[uid(c,v)];
   if(sh.length)return `<div class="shorts-of"><span class="muted">Bu videonun Shorts'ları (${sh.length}):</span> ${sh.map(t=>`<span class="chip">${esc(t)}</span>`).join(' ')}</div>`;
   if(rq)return `<div class="shorts-of"><span class="badge wip">Shorts istendi · ${esc(rq.at||'')}</span> <span class="muted">Claude bir sonraki oturumda hazırlar.</span> <button class="btn ghost sm" data-shmsg="${k}">Mesajı kopyala</button> <button class="btn ghost sm" data-shno="${k}">İsteği geri al</button></div>`;

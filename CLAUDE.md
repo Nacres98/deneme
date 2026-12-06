@@ -12,4 +12,5 @@
 - The user writes in Turkish; reply in Turkish. Video narration and on-screen text are English (US audience).
 - Shorts (9:16): `python3 -m tools.explainer.short channels/<slug>/shorts/<id> [--draft] [--still]`; write a fresh short script
   (not a cut of the long video), same scene schema + `headline`; hard cuts, no empty frames, under 60 s.
-- Upload panel for both channels (encrypted, claude.ai artifact): after every finished video/Short, refresh it as described in `channels/README.md` ("Yükleme paneli").
+- Upload panel for both channels (encrypted, claude.ai artifact): after every finished video/Short, refresh it as described in `channels/README.md` ("Yükleme paneli");
+  every new video/Short must land in the upload calendar (`channels/schedule.json` rules: 2 long videos a week per channel, Shorts one a day after them).

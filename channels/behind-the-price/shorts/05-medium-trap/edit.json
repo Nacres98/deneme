@@ -47,12 +47,15 @@
    "id": "a1",
    "text": "Ever noticed the medium popcorn costs almost as much as the large? That's not an accident.",
    "visual": {
-    "type": "decoy",
-    "chip": "EXAMPLE PRICES",
+    "type": "statement",
+    "lines": [
+     "MEDIUM ≈ LARGE?",
+     "NOT AN ACCIDENT."
+    ],
+    "accent": 1,
     "at": [
      null,
-     "medium",
-     "large"
+     "accident"
     ]
    }
   },
@@ -86,11 +89,14 @@
    "id": "a4",
    "text": "Economists call that middle option a decoy. It's there to make the bigger option look smarter.",
    "visual": {
-    "type": "decoy",
-    "chip": "EXAMPLE PRICES",
+    "type": "statement",
+    "lines": [
+     "THE DECOY",
+     "EFFECT"
+    ],
+    "accent": 1,
+    "chip": "HUBER, PAYNE & PUTO (1982)",
     "at": [
-     null,
-     null,
      null,
      "decoy"
     ]
