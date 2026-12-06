@@ -131,8 +131,8 @@ def video_entry(vdir, V, kind="long", uid=""):
     files.append({"kind": "zip", "label": "Upload pack (thumbnails, captions.srt, description, tags)",
                   "file": V.add(buf.getvalue(), f"{vdir.name}_upload_pack.zip")})
     if srt:
-        files.append({"kind": "zip", "label": "Captions only (captions.srt in a zip)",
-                      "file": V.add(zipped("captions.srt", srt), f"{vdir.name}_captions.zip")})
+        files.append({"kind": "srt", "label": "Altyazı dosyası (captions.srt, YouTube'a direkt yüklenir)",
+                      "file": V.add(srt.encode("utf-8"), f"{vdir.name}_captions.srt")})
     meta = json.loads((vdir / "panel.json").read_text()) if (vdir / "panel.json").exists() else {}
     ej = json.loads((vdir / "edit.json").read_text()) if (vdir / "edit.json").exists() else {}
     status = meta.get("status") or ("ready" if vid.exists() else "in_progress")

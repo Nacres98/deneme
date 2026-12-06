@@ -129,7 +129,7 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const hex=h=>new Uint8Array(h.match(/../g).map(x=>parseInt(x,16)));
 const mb=n=>n>=1e6?(n/1e6).toFixed(1)+' MB':Math.max(1,Math.round(n/1e3))+' KB';
 const mmss=s=>s?Math.floor(s/60)+':'+String(Math.round(s%60)).padStart(2,'0'):'–';
-const MIME={jpg:'image/jpeg',mp4:'video/mp4',zip:'application/zip'};
+const MIME={jpg:'image/jpeg',mp4:'video/mp4',zip:'application/zip',srt:'text/plain'};
 let KEY=null, M=null, CH=0, DB=null, ST={deleted:[],downloaded:{},requests:{}}, ASK=null; const urls={}; let dlp=null;
 const toast=t=>{const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),2600)};
 
