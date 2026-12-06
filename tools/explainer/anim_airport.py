@@ -323,7 +323,7 @@ def v_bottle(img, d, T, W, H, t, dur, v):
     fill = clamp((t - ET(v, 1, st + 2.4)) / 1.5)
     s.rounded_rectangle((bx - 26, by - 130, bx + 26, by), 14, outline=c(WH), width=5, fill=c((40, 50, 70), 0.3))
     if fill > 0:
-        s.rounded_rectangle((bx - 21, by - 125 * fill, bx + 21, by - 5), 12, fill=c((80, 170, 250), 0.9))
+        s.rounded_rectangle((bx - 21, min(by - 125 * fill, by - 30), bx + 21, by - 5), 12, fill=c((80, 170, 250), 0.9))
         s.line((fx + 40, base - 250, bx, by - 130), fill=c((80, 170, 250), 0.8 * (fill < 1)), width=6)
     s.rectangle((bx - 14, by - 148, bx + 14, by - 130), fill=c((40, 120, 220)))
     if u > 0.45:

@@ -44,7 +44,9 @@
   "restaurant",
   "restaurants"
  ],
- "sub_fix": {},
+ "sub_fix": {
+  "used": "use"
+ },
  "scenes": [
   {
    "id": "h1",
