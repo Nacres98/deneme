@@ -58,3 +58,20 @@ Official pages (faa.gov) are not reachable from the build container; figures com
 | NerdWallet analysis of TSA checkpoint numbers 2021–2025: Dec 25 the least crowded day of the holiday stretch, Dec 24 second; New Year's Eve/Day the quietest return days | reported (NerdWallet) | https://www.nerdwallet.com/travel/learn/flying-for-christmas-best-days ; https://www.travelpulse.com/news/airlines-airports/heres-your-last-minute-christmas-travel-cheat-sheet |
 | Christmas 2026 falls on a Friday; Sunday after = Dec 27, 2026 | calendar | — |
 | "Sunday Dec 27, 2026 likely busiest" | our estimate (pattern of past years; official 2026 forecast not yet published on Dec 6) | — |
+
+## Video 03: airfares and jet fuel (added 2026-12-06; official pages unreachable from the build container, read via search; recheck before upload)
+| Claim | Label | Source |
+|---|---|---|
+| CPI airline fares +22.4%, Sep 2025 → Sep 2026 | confirmed (BLS) | https://www.bls.gov/news.release/pdf/cpi.pdf |
+| Jet fuel ~$99/bbl in February 2026, $209 in April (IATA jet fuel monitor) | reported (NPR / Fortune citing IATA) | https://www.kjzz.org/npr-top-stories/2026-10-23/jet-fuel-prices-hit-a-record-and-holiday-airfares-soar-higher |
+| Fuel nearly one third of airline operating costs in 2026, vs about a quarter in 2025 | reported (IATA) | same |
+| US airlines' cost per gallon: $2.30 (Sep 2025) → $3.86 (Sep 2026), +67.7% | confirmed (BTS) | https://www.bts.gov/newsroom/us-airlines-september-2026-aviation-fuel-cost-down-43-consumption-down-78-and-fuel-cost |
+| A 737-800 burns roughly 850 US gal/hour at cruise (MAX 8 ~720–750) | reported (approximate, aviation references) | https://flyawaysimulation.com/ask/answers/boeing-737-fuel-consumption-per-hour/ |
+| ~4,000 gal coast to coast; +$1.56/gal ≈ +$6,240 per trip ≈ +$39 per seat (160 seats) | our math, illustrative | — |
+| Capacity: United ~5% trim, Delta ~3.5 points, Southwest halved planned growth | reported | https://abc17news.com/money/cnn-business-consumer/2026/09/17/airlines-are-cutting-cheaper-flights-amid-latest-jet-fuel-spike/ ; https://www.travelerstoday.com/articles/61016/20260920/fewer-flights-higher-fares-three-us-airlines-warn-q4-capacity-cuts-amid-fuel-spike.htm |
+| Airlines cutting cheaper/off-peak flights first | reported (CNN) | https://abc17news.com/money/cnn-business-consumer/2026/09/17/airlines-are-cutting-cheaper-flights-amid-latest-jet-fuel-spike/ |
+| Argus US Jet Fuel Index: $4.88/gal early April peak → $2.70 in June; fares stayed elevated | reported (NPR) | https://www.kjzz.org/npr-top-stories/2026-10-23/jet-fuel-prices-hit-a-record-and-holiday-airfares-soar-higher |
+| Delta CEO: "Airfares are a function of supply and demand" | reported | https://www.scrippsnews.com/us-news/airlines-looking-for-fare-increases-to-stick-even-when-jet-fuel-costs-fall |
+| Few spare aircraft; four large US carriers | reported (Boston Globe) | https://www.bostonglobe.com/2026/09/28/nation/high-airfares-could-stick-around-even-if-jet-fuel-prices-fall/ |
+| September 2026 all-time monthly high for jet fuel ($4.37/gal spot, A4A) | reported (Skift) | https://skift.com/2026/10/08/higher-airfares-are-here-to-stay-but-dont-expect-airline-profits-to-increase/ |
+| Delta expects ~$6B higher fuel costs in 2026; several carriers cut 2026 profit forecasts despite record revenue | reported (Reuters via aggregators) | https://www.travelerstoday.com/articles/61016/20260920/fewer-flights-higher-fares-three-us-airlines-warn-q4-capacity-cuts-amid-fuel-spike.htm |

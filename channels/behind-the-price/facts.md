@@ -53,3 +53,22 @@ of the filings. Re-check each on the filing before upload (TODO).
 | 2010 ≈ $7.89 (NATO, +39¢ vs 2009) | reported | CBS News, https://www.cbsnews.com/news/nato-movie-ticket-prices-hit-all-time-high |
 | 2023 ≈ $10.78 (estimate; NATO stopped publishing after 2019) | reported (third-party estimate) | The Numbers, https://www.the-numbers.com/news/256580830-Ticket-prices-rose-4-to-10-78-in-2023 |
 | CPI-U annual average 1979 = 72.6, 2023 = 304.702 → $2.47 (1979) ≈ $10.37 (2023) | confirmed (CPI) / estimate (math) | BLS CPI-U series CUUR0000SA0 (re-check on bls.gov before final) |
+
+## Video 03: gas prices (added 2026-12-06; official pages unreachable from the build container, read via search; recheck before upload)
+| Claim | Label | Source |
+|---|---|---|
+| AAA national average regular: $2.98 on Feb 26, 2026; above $4 on Apr 2 (first time since Aug 2022); 2026 high $4.56 on May 21 | confirmed (AAA) | https://newsroom.aaa.com/2026/04/for-the-first-time-in-four-years-national-average-exceeds-4-gallon/ ; https://gasprices.aaa.com/ |
+| $2.98 → $4.56 = +53% | our math | — |
+| National average $4.41 on Oct 1, 2026; about $3.50 on Dec 4, 2026; Dec 2025 average dipped below $3 | reported (AAA via StockAnalysis/TravelPulse) / confirmed (AAA Dec 2025) | https://www.travelpulse.com/news/car-rail/gas-prices-continue-to-ease-across-the-country ; https://newsroom.aaa.com/2025/12/national-average-dips-below-3-a-gallon-for-first-time-in-4-years/ |
+| US crude production record 13.6 million b/d in 2025; largest crude producer ever | confirmed (EIA) | https://www.eia.gov/todayinenergy/detail.php?id=67404 |
+| 2025 gasoline price shares: crude ~51%, refining ~14%, distribution & marketing ~18%, taxes ~17% | confirmed (EIA "Gasoline explained"; shares read from chart, recheck) | https://www.eia.gov/energyexplained/gasoline/factors-affecting-gasoline-prices.php |
+| Federal gasoline tax 18.4 cents/gal (unchanged since 1993) | confirmed (EIA; 1993 Omnibus Budget Reconciliation Act) | https://www.eia.gov/tools/faqs/faq.php?id=10&t=5 |
+| Strait of Hormuz ~21 miles wide at its narrowest | confirmed (EIA chokepoints) | https://www.eia.gov/international/analysis/special-topics/World_Oil_Transit_Chokepoints |
+| About 20 million b/d through Hormuz in 2024, about 20% of global petroleum liquids consumption | confirmed (EIA) | https://www.eia.gov/todayinenergy/detail.php?id=65504 |
+| IEA: effective closure of Hormuz = largest supply disruption in the history of oil markets | reported (AP, quoting the IEA) | https://www.wsls.com/business/2026/05/06/why-gasoline-costs-52-more-in-the-us-than-it-did-before-the-iran-war/ |
+| Crude about $60/bbl in January 2026, about $102 by May (peak ~$112 in early April) | reported (AP / Fortune) | same as above ; https://fortune.com/2026/03/18/us-gas-prices-highest-level-since-2023-iran-war-diesel-aaa/ |
+| Gasoline is a globally traded commodity; prices correlate across world markets | confirmed (EIA gasoline price study) | https://www.eia.gov/analysis/studies/gasoline/ |
+| FTC: retail pump prices rise more than four times as fast as they fall (on average) | confirmed (FTC working paper 302) | https://www.ftc.gov/sites/default/files/documents/reports/asymmetric-pass-through-u.s.gasoline-prices/wp302_0.pdf |
+| "Rockets and feathers" (Bacon, 1991); search-cost explanation; ~6 months to settle within 25¢ after an oil drop | confirmed (St. Louis Fed, 2014 and 2026) | https://www.stlouisfed.org/on-the-economy/2026/aug/when-oil-prices-drop-why-do-gasoline-prices-stay-elevated |
+| CPI, 12 months to Sep 2026: gasoline +34.2%, fuel oil +74.2%, airline fares +22.4% | confirmed (BLS CPI) | https://www.bls.gov/news.release/pdf/cpi.pdf |
+| Attacks on shipping near Hormuz continue (IMO: 151 incidents as of Dec 3) | reported | https://www.bnnbloomberg.ca/markets/oil/2026/12/02/oil-is-still-flowing-from-the-mideast-but-the-situation-is-fragile-and-vulnerable-to-escalation/ |
