@@ -231,8 +231,9 @@ def v_salesplit(img, d, T, W, H, t, dur, v):
             win = i == vals.index(max(vals))
             s.rounded_rectangle((x - 110, ch * 0.82 - hh, x + 110, ch * 0.82), 16, fill=c(OR if win else (100, 110, 130)))
             text(s, (x, ch * 0.9), lab, 34, c(WH), "Black")
+        text(s, (cw * 0.5, ch * 0.12), v.get("head", "TWO WAYS TO PAY THE AIRPORT"), 46, c(WH, appear(t, 0.0, 0.3)), "Black", stroke=3)
         kw = appear(t, ET(v, 2, dur * 0.7), 0.4)
-        text(s, (cw * 0.5, ch * 0.12), v.get("caption", "THE AIRPORT GETS WHICHEVER IS BIGGER"), 46, c(YEL, kw), "Black", stroke=3)
+        text(s, (cw * 0.5, ch * 0.22), v.get("caption", "THE AIRPORT GETS WHICHEVER IS BIGGER"), 40, c(YEL, kw), "Black", stroke=3)
         paste_card(img, sc, box, 1.0)
         return
     # receipt on the left
