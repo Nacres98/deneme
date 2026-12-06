@@ -6,7 +6,7 @@
 - C: Where Your $11 Movie Ticket Really Goes
 
 ## Thumbnails
-**Main: `build/thumbnail_A.jpg`** (bucket "COSTS 19¢" / "SOLD FOR $1", Tag surprised). Test & Compare: A vs B vs C.
+**Main: `build/thumbnail_A.jpg`** (bucket "COSTS 19¢" / "SOLD FOR $1", Tag surprised). Test & Compare: A vs B ("THE REAL PRODUCT") vs C ("WHY SO EXPENSIVE?").
 
 ## Description
 ```

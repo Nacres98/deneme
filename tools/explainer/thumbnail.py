@@ -127,10 +127,12 @@ def radar(v, T, out):
         d.polygon([(cx, cy), (cx + math.cos(a1) * R, cy + math.sin(a1) * R), (cx + math.cos(a1 - 0.03) * R, cy + math.sin(a1 - 0.03) * R)], fill=GRN + (int(70 * (1 - k / 30)),))
     for bx, by in ((cx - 150, cy + 120), (cx + 160, cy - 170), (cx - 60, cy - 200), (cx + 120, cy + 180), (cx - 220, cy - 40)):
         d.ellipse((bx - 7, by - 7, bx + 7, by + 7), fill=GRN + (230,))
-    p1, p2 = (cx - 190, cy + 20), (cx + 190, cy + 20)
-    dashed(d, (p1[0] + 40, p1[1]), (p2[0] - 40, p2[1]), RD, 1.0, 7, 22, 12)
-    plane_top(d, p1[0], p1[1], 0, 48, OR); plane_top(d, p2[0], p2[1], math.pi, 48, OR)
-    d.text((cx, cy - 70), "?", font=F(150, "Black"), fill=RD + (255,), anchor="mm", stroke_width=8, stroke_fill=(5, 10, 20, 255))
+    p1, p2 = (cx - 175, cy + 40), (cx + 175, cy + 40)
+    dashed(d, (p1[0] + 60, p1[1]), (p2[0] - 60, p2[1]), RD, 1.0, 9, 24, 12)
+    for (px, py), hd in ((p1, 0), (p2, math.pi)):  # dark halo so the planes read at phone size
+        d.ellipse((px - 70, py - 70, px + 70, py + 70), fill=(6, 20, 14, 200))
+        plane_top(d, px, py, hd, 84, OR)
+    d.text((cx, cy - 90), "?", font=F(200, "Black"), fill=RD + (255,), anchor="mm", stroke_width=10, stroke_fill=(5, 10, 20, 255))
     y = 70
     for word, c in v["words"]:
         size = 118; f = F(size, "Black")
@@ -144,8 +146,8 @@ def radar(v, T, out):
         d.text((1240 - tw / 2 - 20, y + 52), v["small"], font=f, fill=(10, 10, 10, 255), anchor="mm")
     p = pip.draw_pose(v.get("pip", "surprised"), 0.6, 0.3, -1)
     p = p.crop(p.getbbox())
-    p = p.resize((int(p.width * 270 / p.height), 270), Image.LANCZOS)
-    img.paste(p, (700 - p.width // 2, H - p.height + 20), p)
+    p = p.resize((int(p.width * 300 / p.height), 300), Image.LANCZOS)
+    img.paste(p, (v.get("pip_x", 620) - p.width // 2, H - p.height + 20), p)
     img.save(out, quality=92)
 
 
@@ -172,7 +174,12 @@ def make(v, T, out):
     img.alpha_composite(sh.filter(ImageFilter.GaussianBlur(18)), (70, 200))
     img.alpha_composite(card, (50, 170))
     # small grey cart = "the groceries" (de-emphasised)
-    cart(d, 520, 520, 130, (120, 135, 150, 255))
+    cart(d, 380, 590, 100, (120, 135, 150, 255))
+    if v.get("tag_expr", "surprised"):
+        from tools.explainer.mascot import draw_tag
+        tg = draw_tag(v.get("tag_expr", "surprised"), 0.6, 0.0, 0.3, (-0.5, 0), -1)
+        tg = tg.crop(tg.getbbox()); tg = tg.resize((int(tg.width * 300 / tg.height), 300), Image.LANCZOS)
+        img.alpha_composite(tg, (590 - tg.width // 2, H - tg.height + 30))
     # words on the right
     y = 150
     for word, c in v["words"]:

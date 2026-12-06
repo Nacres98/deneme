@@ -1273,19 +1273,21 @@
     "card_label": "MEMBERSHIP",
     "words": [
      [
-      "COSTCO'S",
+      "THEY",
       "w"
      ],
      [
-      "REAL",
+      "DON'T NEED",
+      "w"
+     ],
+     [
+      "YOUR CART",
       "g"
-     ],
-     [
-      "PRODUCT",
-      "w"
      ]
     ],
-    "small": "NOT THE GROCERIES"
+    "small": "THE CARD PAYS",
+    "pill": "r",
+    "tag_expr": "shrug"
    },
    {
     "big": "$65",
