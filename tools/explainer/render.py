@@ -759,7 +759,7 @@ def make_voice(proj, spec, draft):
     return vdir
 
 
-SUB_FIX = {"yata": "IATA", "iata": "IATA", "eia": "EIA", "iea": "IEA"}  # whisper mishearings of acronyms
+SUB_FIX = {"yata": "IATA", "iata": "IATA", "aida": "IATA", "eia": "EIA", "iea": "IEA"}  # whisper mishearings of acronyms
 
 
 def _fix_words(words):
@@ -1199,6 +1199,7 @@ def main():
     a = ap.parse_args()
     proj = Path(a.project).resolve()
     spec = json.loads((proj / "edit.json").read_text())
+    SUB_FIX.update({k.lower(): v for k, v in spec.get("sub_fix", {}).items()})
     (proj / "build").mkdir(exist_ok=True)
     T = THEMES[spec["theme"]]; W, H, fps = spec["width"], spec["height"], spec["fps"]
     chrome = Chrome(T, W, H, spec["brand"])

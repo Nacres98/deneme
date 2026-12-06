@@ -391,7 +391,7 @@
     "type": "rocket",
     "at": [
      null,
-     "barely"
+     null
     ],
     "tag": "surprised"
    }
@@ -587,8 +587,8 @@
    "visual": {
     "type": "rocket",
     "at": [
-     "fast",
-     "down"
+     null,
+     "slowly"
     ]
    }
   },
@@ -675,5 +675,9 @@
     "pip": "surprised"
    }
   ]
+ },
+ "sub_fix": {
+  "fairs": "fares",
+  "Hertz": "hurts"
  }
 }

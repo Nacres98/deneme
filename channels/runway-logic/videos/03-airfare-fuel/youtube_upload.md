@@ -13,7 +13,13 @@
 US airfares were about 22% higher in September 2026 than a year earlier. The cause starts in the wings: jet fuel more than doubled this spring. But here's the strange part: when fuel got cheaper, fares didn't. We follow the fuel, from a 4,000-gallon coast-to-coast trip to the price on your boarding pass: why fares rose more than the fuel bill, how airlines cutting flights closes the cheapest fare boxes, why fares fall slowly, whether airlines are actually getting rich, and how to pay less right now.
 
 Chapters
-{CHAPTERS}
+0:00 Why fares jumped 22%
+0:23 A Fuel Tank With Wings
+0:59 The Price Shock
+1:38 Why Fares Jumped More Than Fuel
+2:20 Rockets and Feathers, Airline Edition
+2:54 So Airlines Must Be Rich?
+3:13 How to Pay Less Right Now
 
 Sources
 - BLS Consumer Price Index, September 2026 (airline fares): https://www.bls.gov/news.release/pdf/cpi.pdf

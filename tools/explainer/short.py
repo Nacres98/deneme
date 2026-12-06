@@ -116,6 +116,8 @@ def main():
     a = ap.parse_args()
     proj = Path(a.project).resolve()
     spec = json.loads((proj / "edit.json").read_text())
+    from tools.explainer.render import SUB_FIX
+    SUB_FIX.update({k.lower(): v for k, v in spec.get("sub_fix", {}).items()})
     (proj / "build").mkdir(exist_ok=True)
     T = THEMES[spec["theme"]]; fps = spec.get("fps", 30)
     scenes = {s["id"]: s for s in spec["scenes"]}
