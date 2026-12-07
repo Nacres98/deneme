@@ -1,0 +1,13 @@
+{
+ "lufs": -11.22,
+ "peak_db": -1.0,
+ "seconds": 67.0,
+ "lr_correlation": 0.872,
+ "band_energy_%": {
+  "sub<60": 32.1,
+  "bass60-250": 40.2,
+  "low-mid250-2k": 22.2,
+  "hi-mid2k-6k": 1.4,
+  "air6k+": 4.1
+ }
+}
