@@ -249,3 +249,43 @@ def lead(note, gate, rng=None):
     n = len(env)
     out = supersaw(f, n, voices=7, detune=0.2, rng=rng) + pan(saw(f * 2, n) * 0.25)
     return filt(out, "lp", 5000, 0.9) * env
+
+
+# ---------------------------------------------------------------- organic / afro-house kit
+def conga(pitch=220.0, slap=False, rng=None):
+    n = int(0.4 * SR)
+    t = secs(n)
+    f = pitch * (1 + 0.25 * np.exp(-t * 60))
+    body = np.sin(2 * np.pi * np.cumsum(f) / SR) * expdec(n, 0.12 if not slap else 0.05)
+    skin = filt(noise(n, rng), "bp", 1800 if slap else 900, 1.5) * expdec(n, 0.012 if not slap else 0.02)
+    return np.tanh(body * 1.2 + skin * (0.9 if slap else 0.4))
+
+
+def rim(rng=None):
+    n = int(0.08 * SR)
+    t = secs(n)
+    tone = np.sin(2 * np.pi * 1700 * t) * expdec(n, 0.008) + np.sin(2 * np.pi * 820 * t) * expdec(n, 0.012)
+    return (tone + filt(noise(n, rng), "bp", 3000, 2) * expdec(n, 0.006) * 0.6) * 0.8
+
+
+def soft_kick():
+    return kick(length=0.4, punch=0.7, pitch=50.0) * 0.95
+
+
+def round_bass(note, gate, rng=None):
+    f = midi_hz(note)
+    env = adsr(gate, 0.008, 0.2, 0.8, 0.08)
+    n = len(env)
+    y = sine(f, n) + 0.25 * sine(2 * f, n) + 0.08 * filt(saw(f, n), "lp", 400)
+    return np.tanh(y * env * 1.4) * 0.8
+
+
+def marimba(note, gate=0.3, vel=1.0, rng=None):
+    """FM mallet: modulator at 4x carrier, fast decaying index."""
+    f = float(midi_hz(note))
+    n = int((gate + 0.8) * SR)
+    t = secs(n)
+    idx = 3.0 * np.exp(-t * 30) * vel
+    y = np.sin(2 * np.pi * f * t + idx * np.sin(2 * np.pi * 4 * f * t))
+    y += 0.3 * np.sin(2 * np.pi * 2 * f * t) * np.exp(-t * 9)
+    return y * np.exp(-t * 4.5) * vel
