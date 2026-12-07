@@ -732,6 +732,10 @@ from tools.explainer import anim_price  # noqa: E402
 VISUALS.update(anim_price.VISUALS)
 from tools.explainer import anim_airport  # noqa: E402
 VISUALS.update(anim_airport.VISUALS)
+from tools.explainer import anim_bag  # noqa: E402
+VISUALS.update(anim_bag.VISUALS)
+from tools.explainer import anim_burger  # noqa: E402
+VISUALS.update(anim_burger.VISUALS)
 
 
 # ------------------------------------------------------------------ voice + timeline
@@ -771,7 +775,7 @@ def _fix_words(words):
         core = re.sub(r"[^\w]", "", w["w"]).lower()
         if core in SUB_FIX:
             w["w"] = re.sub(r"[\w]+", SUB_FIX[core], w["w"], count=1)
-    return words
+    return [w for w in words if w["w"].strip(" .,?!")]  # a sub_fix to "" drops a hallucinated word
 
 
 def scene_words(vdir, sid):

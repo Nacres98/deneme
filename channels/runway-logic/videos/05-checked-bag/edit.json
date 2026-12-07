@@ -1,0 +1,582 @@
+{
+ "theme": "aviation",
+ "brand": "RUNWAY LOGIC",
+ "width": 1920,
+ "height": 1080,
+ "fps": 30,
+ "voice_draft": {
+  "engine": "kokoro",
+  "voice": "am_michael",
+  "speed": 0.95
+ },
+ "music": {
+  "on": true,
+  "db": -27
+ },
+ "pad": 0.45,
+ "subtitles": true,
+ "ambient": true,
+ "max_still": 4.0,
+ "mascot": {
+  "on": true,
+  "height": 290,
+  "character": "pip"
+ },
+ "callouts_numeric": true,
+ "sfx_pack": "aviation",
+ "title": "Where Your Checked Bag Goes in 45 Minutes",
+ "pad_overrides": {
+  "h1": 0.2,
+  "h2": 0.25,
+  "h3": 0.3,
+  "h4": 0.5
+ },
+ "callout_skip": [
+  "bag",
+  "bags",
+  "tag",
+  "plane",
+  "airport",
+  "airline",
+  "airlines",
+  "belt",
+  "flight"
+ ],
+ "sub_fix": {},
+ "thumbnail": {
+  "variants": [
+   {
+    "layout": "maze",
+    "words": [
+     [
+      "WHERE",
+      "w"
+     ],
+     [
+      "YOUR BAG",
+      "y"
+     ],
+     [
+      "REALLY GOES",
+      "w"
+     ]
+    ],
+    "small": "45 MINUTES",
+    "pill": "y"
+   },
+   {
+    "layout": "maze",
+    "words": [
+     [
+      "WHY",
+      "w"
+     ],
+     [
+      "BAGS",
+      "y"
+     ],
+     [
+      "GET LOST",
+      "r"
+     ]
+    ],
+    "small": "AND WHAT YOU'RE OWED",
+    "pill": "y",
+    "pip": "worried"
+   },
+   {
+    "layout": "maze",
+    "words": [
+     [
+      "THE",
+      "w"
+     ],
+     [
+      "HIDDEN",
+      "y"
+     ],
+     [
+      "MAZE",
+      "r"
+     ]
+    ],
+    "small": "UNDER EVERY AIRPORT",
+    "pill": "y"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "id": "h1",
+   "text": "You hand over your bag at the counter. Forty-five minutes later, it's in the belly of the right plane. Usually.",
+   "visual": {
+    "type": "beltmaze",
+    "mode": "trip",
+    "minutes": 45,
+    "chip": "EXAMPLE",
+    "tag": "talk"
+   },
+   "source": "illustrative timing"
+  },
+  {
+   "id": "h2",
+   "text": "In September alone, US airlines mishandled almost one hundred forty thousand bags.",
+   "visual": {
+    "type": "bignum",
+    "value": 139962,
+    "fmt": "{:,.0f}",
+    "label": "MISHANDLED BAGS · US AIRLINES · SEPT 2026",
+    "sub": "US DOT AIR TRAVEL CONSUMER REPORT",
+    "color": "r",
+    "count": 1.2,
+    "tag": "surprised"
+   },
+   "source": "DOT ATCR Nov 2026"
+  },
+  {
+   "id": "h3",
+   "text": "So what really happens down there? And why do some bags end up in the wrong city?",
+   "visual": {
+    "type": "beltmaze",
+    "mode": "wrong",
+    "at": [
+     null,
+     null,
+     "wrong"
+    ],
+    "wrong": "WRONG CITY"
+   }
+  },
+  {
+   "id": "h4",
+   "text": "Let's follow one bag, from the counter to the cargo hold.",
+   "visual": {
+    "type": "title",
+    "lines": [
+     "FOLLOW",
+     "THE BAG"
+    ],
+    "accent": 1
+   }
+  },
+  {
+   "id": "s01",
+   "text": "It starts with the sticker the agent loops around your handle. That tag is your bag's passport.",
+   "visual": {
+    "type": "bagtag",
+    "mode": "wrap",
+    "code": "ORD",
+    "at": [
+     "sticker",
+     "passport"
+    ],
+    "chapter": "PART 1 · THE STICKER THAT DOES EVERYTHING"
+   }
+  },
+  {
+   "id": "s02",
+   "text": "Under the barcode sits a ten-digit number. In the airline's system, it's linked to your name, your flights, and your final airport.",
+   "visual": {
+    "type": "bagtag",
+    "mode": "zoom",
+    "code": "ORD",
+    "chip": "EXAMPLE",
+    "at": [
+     "barcode",
+     "name",
+     "flights",
+     "final"
+    ]
+   },
+   "source": "IATA licence plate"
+  },
+  {
+   "id": "s04",
+   "text": "Since twenty eighteen, an airline industry rule asks carriers to track bags at four points at least: check-in, loading, transfer, and arrival.",
+   "visual": {
+    "type": "trackpoints",
+    "at": [
+     null,
+     "loading",
+     "transfer",
+     "arrival"
+    ],
+    "tag": "point"
+   },
+   "source": "IATA Resolution 753"
+  },
+  {
+   "id": "s03",
+   "text": "The big letters are for people. The barcode is for machines, and machines run most of your bag's trip.",
+   "visual": {
+    "type": "bagtag",
+    "mode": "scan",
+    "code": "ORD",
+    "at": [
+     "barcode",
+     "machines"
+    ]
+   }
+  },
+  {
+   "id": "s05",
+   "text": "Then your bag drops behind the wall, onto a conveyor belt, into a maze most passengers never see.",
+   "visual": {
+    "type": "beltmaze",
+    "mode": "trip",
+    "focus": 0,
+    "at": [
+     "conveyor"
+    ],
+    "chapter": "PART 2 · THE MAZE UNDER YOUR FEET"
+   }
+  },
+  {
+   "id": "s06",
+   "text": "First stop: security. The TSA screens about one point three million checked bags a day, mostly with big scanners.",
+   "visual": {
+    "type": "bignum",
+    "value": 1.3,
+    "fmt": "{:.1f}M",
+    "label": "CHECKED BAGS SCREENED BY TSA · PER DAY",
+    "sub": "TSA.GOV",
+    "color": "y",
+    "count": 1.0
+   },
+   "source": "TSA"
+  },
+  {
+   "id": "s07",
+   "text": "If the scanner flags something, an officer opens the bag by hand, and leaves a notice inside so you know it was inspected.",
+   "visual": {
+    "type": "beltmaze",
+    "mode": "inspect",
+    "focus": 1,
+    "at": [
+     null,
+     "opens",
+     "notice"
+    ]
+   },
+   "source": "TSA"
+  },
+  {
+   "id": "s08",
+   "text": "Cleared bags roll on to the sorter. Scanners read every tag, and the system pushes each bag onto the belt for its flight.",
+   "visual": {
+    "type": "beltmaze",
+    "mode": "sort",
+    "focus": 2,
+    "at": [
+     "sorter",
+     "pushes"
+    ]
+   }
+  },
+  {
+   "id": "s09",
+   "text": "At the end of that belt, handlers stack the bags onto carts. The carts drive out to the plane, and a belt loader lifts them into the hold.",
+   "visual": {
+    "type": "ramp",
+    "at": [
+     null,
+     "loader"
+    ]
+   }
+  },
+  {
+   "id": "s10",
+   "text": "Each step adds a scan. When it all works, the airline can tell you exactly where your bag is.",
+   "visual": {
+    "type": "trackpoints",
+    "mode": "located",
+    "at": [
+     null,
+     "exactly"
+    ],
+    "tag": "happy"
+   }
+  },
+  {
+   "id": "s11",
+   "text": "So how do bags get lost? Mostly, they don't. They get late.",
+   "visual": {
+    "type": "statement",
+    "lines": [
+     "LOST?",
+     "MOSTLY JUST",
+     "LATE."
+    ],
+    "accent": 2,
+    "at": [
+     null,
+     "Mostly",
+     "late"
+    ],
+    "chapter": "PART 3 · WHERE IT GOES WRONG",
+    "tag": "think"
+   }
+  },
+  {
+   "id": "s12",
+   "text": "Worldwide in twenty twenty-four, about three in four mishandled bags were simply delayed. Eighteen percent were damaged. Only eight percent were lost or stolen.",
+   "visual": {
+    "type": "bars",
+    "items": [
+     [
+      "DELAYED",
+      74,
+      "y"
+     ],
+     [
+      "DAMAGED",
+      18,
+      "w"
+     ],
+     [
+      "LOST OR STOLEN",
+      8,
+      "r"
+     ]
+    ],
+    "fmt": "{:.0f}%",
+    "title": "MISHANDLED BAGS WORLDWIDE · 2024",
+    "at": [
+     "delayed",
+     "damaged",
+     "lost"
+    ]
+   },
+   "source": "SITA 2025"
+  },
+  {
+   "id": "s13",
+   "text": "The riskiest moment is the connection. Your bag has to leave one plane, cross the airport, and reach another, sometimes in under an hour.",
+   "visual": {
+    "type": "transfer",
+    "minutes": 45,
+    "at": [
+     "connection"
+    ]
+   }
+  },
+  {
+   "id": "s14",
+   "text": "If the first flight lands late, the bag can lose the race, and the second plane leaves without it.",
+   "visual": {
+    "type": "transfer",
+    "mode": "miss",
+    "minutes": 30,
+    "at": [
+     null,
+     "leaves"
+    ],
+    "tag": "worried"
+   }
+  },
+  {
+   "id": "s15",
+   "text": "In twenty twenty-five, transfers were involved in thirty-nine percent of all mishandled bags worldwide.",
+   "visual": {
+    "type": "bignum",
+    "value": 39,
+    "fmt": "{:.0f}%",
+    "label": "OF MISHANDLED BAGS INVOLVED A TRANSFER · 2025",
+    "sub": "SITA BAGGAGE IT INSIGHTS 2026",
+    "color": "y",
+    "count": 1.0
+   },
+   "source": "SITA 2026"
+  },
+  {
+   "id": "s16",
+   "text": "The other usual suspects: a tag the scanner can't read, a bag checked in too late, or one that simply never gets loaded.",
+   "visual": {
+    "type": "cards",
+    "items": [
+     [
+      "THE TAG",
+      "TORN",
+      "OR UNREADABLE"
+     ],
+     [
+      "THE CLOCK",
+      "LATE",
+      "CHECKED IN LAST MINUTE"
+     ],
+     [
+      "THE RAMP",
+      "LEFT",
+      "NEVER LOADED"
+     ]
+    ],
+    "at": [
+     null,
+     "late",
+     "loaded"
+    ]
+   },
+   "source": "SITA cause categories"
+  },
+  {
+   "id": "s17",
+   "text": "Here's the good news. In September, US airlines mishandled about four bags in every thousand. That's roughly one in two hundred fifty.",
+   "visual": {
+    "type": "onein",
+    "label": "≈ 1 IN 250 BAGS",
+    "sub": "US AIRLINES · SEPT 2026 · 0.39 PER 100 BAGS (DOT)",
+    "at": [
+     null
+    ],
+    "tag": "happy"
+   },
+   "source": "DOT ATCR; our math"
+  },
+  {
+   "id": "s18",
+   "text": "And it's getting better. Worldwide, the mishandling rate fell by almost a quarter in twenty twenty-five.",
+   "visual": {
+    "type": "bars",
+    "items": [
+     [
+      "2024",
+      6.3,
+      "w"
+     ],
+     [
+      "2025",
+      4.9,
+      "g"
+     ]
+    ],
+    "fmt": "{:.1f}",
+    "title": "MISHANDLED BAGS PER 1,000 PASSENGERS · WORLDWIDE",
+    "at": [
+     null,
+     "fell"
+    ]
+   },
+   "source": "SITA"
+  },
+  {
+   "id": "s19",
+   "text": "Why do airlines care? Because every mishandled bag costs them money. Around six billion dollars a year, worldwide.",
+   "visual": {
+    "type": "bignum",
+    "value": 6.3,
+    "fmt": "${:.1f}B",
+    "label": "COST OF MISHANDLED BAGS · 2025",
+    "sub": "≈ $260 PER BAG · SITA",
+    "color": "y",
+    "count": 1.0
+   },
+   "source": "SITA 2026"
+  },
+  {
+   "id": "s20",
+   "text": "Now, your rights. Under a US rule in force since late twenty twenty-four, if your checked bag is badly delayed, you get your bag fee back.",
+   "visual": {
+    "type": "refund",
+    "hours": 12,
+    "at": [
+     null,
+     "back"
+    ],
+    "chapter": "PART 4 · WHAT YOU'RE OWED"
+   },
+   "source": "DOT final rule 2024"
+  },
+  {
+   "id": "s21",
+   "text": "Badly delayed means not delivered within twelve hours of a domestic flight landing. For international trips, it's fifteen or thirty hours, depending on flight length.",
+   "visual": {
+    "type": "refund",
+    "mode": "limits",
+    "at": [
+     null,
+     "international",
+     "or"
+    ]
+   },
+   "source": "DOT final rule 2024"
+  },
+  {
+   "id": "s22",
+   "text": "The catch: you have to report it. File a mishandled bag report before you leave the airport.",
+   "visual": {
+    "type": "statement",
+    "lines": [
+     "THE CATCH:",
+     "REPORT IT",
+     "AT THE AIRPORT"
+    ],
+    "accent": 1,
+    "at": [
+     null,
+     "report",
+     "airport"
+    ],
+    "tag": "point"
+   },
+   "source": "DOT final rule 2024"
+  },
+  {
+   "id": "s23",
+   "text": "And a few habits help before you fly. Peel off old tags, so no scanner reads the wrong barcode. Take a photo of your bag and your tag receipt.",
+   "visual": {
+    "type": "list",
+    "title": "BEFORE YOU FLY",
+    "items": [
+     "PEEL OFF OLD TAGS",
+     "PHOTO OF BAG + TAG RECEIPT"
+    ],
+    "at": [
+     "Peel",
+     "photo"
+    ]
+   }
+  },
+  {
+   "id": "s24",
+   "text": "Put your name and phone number inside the bag, not just on the outside. And on a tight connection, think about carrying on.",
+   "visual": {
+    "type": "list",
+    "title": "BEFORE YOU FLY",
+    "items": [
+     "NAME & PHONE INSIDE",
+     "TIGHT CONNECTION? CARRY ON"
+    ],
+    "at": [
+     "inside",
+     "connection"
+    ]
+   }
+  },
+  {
+   "id": "s25",
+   "text": "A sticker, a maze, and a clock. That's the hidden trip behind every checked bag.",
+   "visual": {
+    "type": "kinetic",
+    "words": [
+     "A STICKER.",
+     "A MAZE.",
+     "A CLOCK."
+    ]
+   }
+  },
+  {
+   "id": "s26",
+   "text": "There's a hidden system behind every part of your flight. Subscribe to Runway Logic, and we'll show you the next one.",
+   "visual": {
+    "type": "title",
+    "lines": [
+     "RUNWAY",
+     "LOGIC"
+    ],
+    "accent": 1,
+    "sub": "SUBSCRIBE FOR THE NEXT ONE",
+    "subscribe": true
+   }
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 # Video 06: McDonald's Is a Landlord That Sells Burgers
 
-Status: **idea bank (picked from outlier research 2026-12-06, pick score 22/25)** · Format: long-form 16:9, 4.5–6 min, fully animated, ElevenLabs narration
+Status: **in production (2026-12-07, videos/05-fast-food-landlord; merged with the "why fast food got expensive" demand)** · Format: long-form 16:9, 4.5–6 min, fully animated, ElevenLabs narration
 Research: `../research/outliers_2026-12-06.md`, `../research/picks_2026-12-06.md` · Workflow: `../../research_workflow.md` · Retention: `../../retention_playbook.md`
 
 Reference videos are demand/style evidence only: no copying of script, title, thumbnail, footage or beat order.

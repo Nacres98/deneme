@@ -1,0 +1,1161 @@
+{
+ "total": 240.5590833333333,
+ "scenes": [
+  {
+   "id": "h1",
+   "t0": 0.0,
+   "dur": 7.723,
+   "voice_at": 0.0,
+   "callouts": [
+    {
+     "t": 2.44,
+     "text": "45"
+    },
+    {
+     "t": 4.52,
+     "text": ""
+    }
+   ],
+   "voice_dur": 7.523,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "beltmaze",
+      "mode": "trip",
+      "minutes": 45,
+      "chip": "EXAMPLE",
+      "tag": "talk"
+     },
+     "end": 7.723270833333333
+    }
+   ]
+  },
+  {
+   "id": "h2",
+   "t0": 7.723,
+   "dur": 5.776,
+   "voice_at": 7.723,
+   "callouts": [
+    {
+     "t": 3.28,
+     "text": "140,000"
+    }
+   ],
+   "voice_dur": 5.526,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "bignum",
+      "value": 139962,
+      "fmt": "{:,.0f}",
+      "label": "MISHANDLED BAGS \u00b7 US AIRLINES \u00b7 SEPT 2026",
+      "sub": "US DOT AIR TRAVEL CONSUMER REPORT",
+      "color": "r",
+      "count": 1.2,
+      "tag": "surprised"
+     },
+     "end": 5.776354166666667
+    }
+   ]
+  },
+  {
+   "id": "h3",
+   "t0": 13.5,
+   "dur": 5.037,
+   "voice_at": 13.5,
+   "callouts": [
+    {
+     "t": 3.68,
+     "text": ""
+    }
+   ],
+   "voice_dur": 4.737,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "beltmaze",
+      "mode": "wrong",
+      "at": [
+       null,
+       null,
+       "wrong"
+      ],
+      "wrong": "WRONG CITY",
+      "_t": [
+       null,
+       null,
+       3.6599999999999997
+      ]
+     },
+     "end": 5.036875
+    }
+   ]
+  },
+  {
+   "id": "h4",
+   "t0": 18.537,
+   "dur": 3.565,
+   "voice_at": 18.537,
+   "callouts": [],
+   "voice_dur": 3.065,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "title",
+      "lines": [
+       "FOLLOW",
+       "THE BAG"
+      ],
+      "accent": 1
+     },
+     "end": 3.5650416666666667
+    }
+   ]
+  },
+  {
+   "id": "s01",
+   "t0": 22.102,
+   "dur": 7.023,
+   "voice_at": 22.452,
+   "callouts": [
+    {
+     "t": 2.39,
+     "text": ""
+    },
+    {
+     "t": 5.59,
+     "text": ""
+    }
+   ],
+   "voice_dur": 6.223,
+   "chapter": "PART 1 \u00b7 THE STICKER THAT DOES EVERYTHING",
+   "chapter_new": true,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "bagtag",
+      "mode": "wrap",
+      "code": "ORD",
+      "at": [
+       "sticker",
+       "passport"
+      ],
+      "chapter": "PART 1 \u00b7 THE STICKER THAT DOES EVERYTHING",
+      "_t": [
+       0.9899999999999999,
+       5.569999999999999
+      ]
+     },
+     "end": 7.022958333333333
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "t0": 29.124,
+   "dur": 9.877,
+   "voice_at": 29.224,
+   "callouts": [
+    {
+     "t": 3.8,
+     "text": ""
+    },
+    {
+     "t": 6.92,
+     "text": ""
+    }
+   ],
+   "voice_dur": 9.427,
+   "chapter": "PART 1 \u00b7 THE STICKER THAT DOES EVERYTHING",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "bagtag",
+      "mode": "zoom",
+      "code": "ORD",
+      "chip": "EXAMPLE",
+      "at": [
+       "barcode",
+       "name",
+       "flights",
+       "final"
+      ],
+      "_t": [
+       0.36,
+       5.8,
+       6.8999999999999995,
+       8.24
+      ]
+     },
+     "end": 9.877312499999999
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "t0": 39.002,
+   "dur": 11.085,
+   "voice_at": 39.102,
+   "callouts": [
+    {
+     "t": 2.22,
+     "text": ""
+    },
+    {
+     "t": 3.42,
+     "text": ""
+    },
+    {
+     "t": 7.0,
+     "text": ""
+    },
+    {
+     "t": 8.62,
+     "text": ""
+    }
+   ],
+   "voice_dur": 10.635,
+   "chapter": "PART 1 \u00b7 THE STICKER THAT DOES EVERYTHING",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "trackpoints",
+      "at": [
+       null,
+       "loading",
+       "transfer",
+       "arrival"
+      ],
+      "tag": "point",
+      "_t": [
+       null,
+       7.96,
+       8.6,
+       9.82
+      ]
+     },
+     "end": 11.08475
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "t0": 50.087,
+   "dur": 7.927,
+   "voice_at": 50.187,
+   "callouts": [
+    {
+     "t": 3.66,
+     "text": ""
+    },
+    {
+     "t": 4.92,
+     "text": ""
+    }
+   ],
+   "voice_dur": 7.477,
+   "chapter": "PART 1 \u00b7 THE STICKER THAT DOES EVERYTHING",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "bagtag",
+      "mode": "scan",
+      "code": "ORD",
+      "at": [
+       "barcode",
+       "machines"
+      ],
+      "_t": [
+       2.52,
+       3.64
+      ]
+     },
+     "end": 7.926833333333334
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "t0": 58.013,
+   "dur": 7.441,
+   "voice_at": 58.363,
+   "callouts": [
+    {
+     "t": 3.05,
+     "text": ""
+    },
+    {
+     "t": 5.29,
+     "text": ""
+    }
+   ],
+   "voice_dur": 6.641,
+   "chapter": "PART 2 \u00b7 THE MAZE UNDER YOUR FEET",
+   "chapter_new": true,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "beltmaze",
+      "mode": "trip",
+      "focus": 0,
+      "at": [
+       "conveyor"
+      ],
+      "chapter": "PART 2 \u00b7 THE MAZE UNDER YOUR FEET",
+      "_t": [
+       3.03
+      ]
+     },
+     "end": 7.440916666666666
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "t0": 65.454,
+   "dur": 8.577,
+   "voice_at": 65.554,
+   "callouts": [
+    {
+     "t": 3.86,
+     "text": "1.3M"
+    },
+    {
+     "t": 7.46,
+     "text": ""
+    }
+   ],
+   "voice_dur": 8.127,
+   "chapter": "PART 2 \u00b7 THE MAZE UNDER YOUR FEET",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "bignum",
+      "value": 1.3,
+      "fmt": "{:.1f}M",
+      "label": "CHECKED BAGS SCREENED BY TSA \u00b7 PER DAY",
+      "sub": "TSA.GOV",
+      "color": "y",
+      "count": 1.0
+     },
+     "end": 8.577
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "t0": 74.031,
+   "dur": 6.394,
+   "voice_at": 74.131,
+   "callouts": [
+    {
+     "t": 3.18,
+     "text": ""
+    }
+   ],
+   "voice_dur": 5.944,
+   "chapter": "PART 2 \u00b7 THE MAZE UNDER YOUR FEET",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "beltmaze",
+      "mode": "inspect",
+      "focus": 1,
+      "at": [
+       null,
+       "opens",
+       "notice"
+      ],
+      "_t": [
+       null,
+       1.8000000000000003,
+       3.56
+      ]
+     },
+     "end": 6.3943125
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "t0": 80.426,
+   "dur": 8.252,
+   "voice_at": 80.526,
+   "callouts": [
+    {
+     "t": 2.7,
+     "text": ""
+    },
+    {
+     "t": 4.62,
+     "text": ""
+    }
+   ],
+   "voice_dur": 7.802,
+   "chapter": "PART 2 \u00b7 THE MAZE UNDER YOUR FEET",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "beltmaze",
+      "mode": "sort",
+      "focus": 2,
+      "at": [
+       "sorter",
+       "pushes"
+      ],
+      "_t": [
+       1.42,
+       4.88
+      ]
+     },
+     "end": 8.251916666666666
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "t0": 88.678,
+   "dur": 9.134,
+   "voice_at": 88.778,
+   "callouts": [
+    {
+     "t": 3.06,
+     "text": ""
+    },
+    {
+     "t": 6.76,
+     "text": ""
+    }
+   ],
+   "voice_dur": 8.684,
+   "chapter": "PART 2 \u00b7 THE MAZE UNDER YOUR FEET",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "ramp",
+      "at": [
+       null,
+       "loader"
+      ],
+      "_t": [
+       null,
+       6.739999999999999
+      ]
+     },
+     "end": 9.134270833333332
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "t0": 97.812,
+   "dur": 6.859,
+   "voice_at": 97.912,
+   "callouts": [
+    {
+     "t": 2.66,
+     "text": ""
+    },
+    {
+     "t": 4.56,
+     "text": ""
+    }
+   ],
+   "voice_dur": 6.409,
+   "chapter": "PART 2 \u00b7 THE MAZE UNDER YOUR FEET",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "trackpoints",
+      "mode": "located",
+      "at": [
+       null,
+       "exactly"
+      ],
+      "tag": "happy",
+      "_t": [
+       null,
+       4.539999999999999
+      ]
+     },
+     "end": 6.858708333333333
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "t0": 104.671,
+   "dur": 5.258,
+   "voice_at": 105.021,
+   "callouts": [],
+   "voice_dur": 4.458,
+   "chapter": "PART 3 \u00b7 WHERE IT GOES WRONG",
+   "chapter_new": true,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "LOST?",
+       "MOSTLY JUST",
+       "LATE."
+      ],
+      "accent": 2,
+      "at": [
+       null,
+       "Mostly",
+       "late"
+      ],
+      "chapter": "PART 3 \u00b7 WHERE IT GOES WRONG",
+      "tag": "think",
+      "_t": [
+       null,
+       2.47,
+       4.109999999999999
+      ]
+     },
+     "end": 5.258249999999999
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "t0": 109.929,
+   "dur": 11.642,
+   "voice_at": 110.029,
+   "callouts": [
+    {
+     "t": 2.54,
+     "text": "3"
+    }
+   ],
+   "voice_dur": 11.192,
+   "chapter": "PART 3 \u00b7 WHERE IT GOES WRONG",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "bars",
+      "items": [
+       [
+        "DELAYED",
+        74,
+        "y"
+       ],
+       [
+        "DAMAGED",
+        18,
+        "w"
+       ],
+       [
+        "LOST OR STOLEN",
+        8,
+        "r"
+       ]
+      ],
+      "fmt": "{:.0f}%",
+      "title": "MISHANDLED BAGS WORLDWIDE \u00b7 2024",
+      "at": [
+       "delayed",
+       "damaged",
+       "lost"
+      ],
+      "_t": [
+       4.999999999999999,
+       7.3999999999999995,
+       9.64
+      ]
+     },
+     "end": 11.642020833333333
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "t0": 121.571,
+   "dur": 9.924,
+   "voice_at": 121.671,
+   "callouts": [
+    {
+     "t": 3.8,
+     "text": ""
+    },
+    {
+     "t": 6.86,
+     "text": ""
+    }
+   ],
+   "voice_dur": 9.474,
+   "chapter": "PART 3 \u00b7 WHERE IT GOES WRONG",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "transfer",
+      "minutes": 45,
+      "at": [
+       "connection"
+      ],
+      "_t": [
+       1.58
+      ]
+     },
+     "end": 9.92375
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "t0": 131.495,
+   "dur": 6.905,
+   "voice_at": 131.595,
+   "callouts": [
+    {
+     "t": 2.26,
+     "text": ""
+    },
+    {
+     "t": 4.52,
+     "text": ""
+    },
+    {
+     "t": 5.48,
+     "text": ""
+    }
+   ],
+   "voice_dur": 6.455,
+   "chapter": "PART 3 \u00b7 WHERE IT GOES WRONG",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "transfer",
+      "mode": "miss",
+      "minutes": 30,
+      "at": [
+       null,
+       "leaves"
+      ],
+      "tag": "worried",
+      "_t": [
+       null,
+       5.119999999999999
+      ]
+     },
+     "end": 6.905166666666667
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "t0": 138.4,
+   "dur": 7.462,
+   "voice_at": 138.5,
+   "callouts": [
+    {
+     "t": 2.84,
+     "text": "39%"
+    },
+    {
+     "t": 4.84,
+     "text": ""
+    }
+   ],
+   "voice_dur": 7.012,
+   "chapter": "PART 3 \u00b7 WHERE IT GOES WRONG",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "bignum",
+      "value": 39,
+      "fmt": "{:.0f}%",
+      "label": "OF MISHANDLED BAGS INVOLVED A TRANSFER \u00b7 2025",
+      "sub": "SITA BAGGAGE IT INSIGHTS 2026",
+      "color": "y",
+      "count": 1.0
+     },
+     "end": 7.4624375
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "t0": 145.862,
+   "dur": 7.88,
+   "voice_at": 145.962,
+   "callouts": [
+    {
+     "t": 2.32,
+     "text": ""
+    }
+   ],
+   "voice_dur": 7.43,
+   "chapter": "PART 3 \u00b7 WHERE IT GOES WRONG",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "cards",
+      "items": [
+       [
+        "THE TAG",
+        "TORN",
+        "OR UNREADABLE"
+       ],
+       [
+        "THE CLOCK",
+        "LATE",
+        "CHECKED IN LAST MINUTE"
+       ],
+       [
+        "THE RAMP",
+        "LEFT",
+        "NEVER LOADED"
+       ]
+      ],
+      "at": [
+       null,
+       "late",
+       "loaded"
+      ],
+      "_t": [
+       null,
+       4.579999999999999,
+       6.72
+      ]
+     },
+     "end": 7.880395833333334
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "t0": 153.743,
+   "dur": 9.877,
+   "voice_at": 153.843,
+   "callouts": [
+    {
+     "t": 3.58,
+     "text": ""
+    },
+    {
+     "t": 5.84,
+     "text": ""
+    },
+    {
+     "t": 8.2,
+     "text": "250"
+    }
+   ],
+   "voice_dur": 9.427,
+   "chapter": "PART 3 \u00b7 WHERE IT GOES WRONG",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "onein",
+      "label": "\u2248 1 IN 250 BAGS",
+      "sub": "US AIRLINES \u00b7 SEPT 2026 \u00b7 0.39 PER 100 BAGS (DOT)",
+      "at": [
+       null
+      ],
+      "tag": "happy",
+      "_t": [
+       null
+      ]
+     },
+     "end": 9.877312499999999
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "t0": 163.62,
+   "dur": 7.091,
+   "voice_at": 163.72,
+   "callouts": [],
+   "voice_dur": 6.641,
+   "chapter": "PART 3 \u00b7 WHERE IT GOES WRONG",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "bars",
+      "items": [
+       [
+        "2024",
+        6.3,
+        "w"
+       ],
+       [
+        "2025",
+        4.9,
+        "g"
+       ]
+      ],
+      "fmt": "{:.1f}",
+      "title": "MISHANDLED BAGS PER 1,000 PASSENGERS \u00b7 WORLDWIDE",
+      "at": [
+       null,
+       "fell"
+      ],
+      "_t": [
+       null,
+       3.86
+      ]
+     },
+     "end": 7.090916666666667
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "t0": 170.711,
+   "dur": 8.809,
+   "voice_at": 170.811,
+   "callouts": [
+    {
+     "t": 3.42,
+     "text": ""
+    },
+    {
+     "t": 5.4,
+     "text": "6B"
+    }
+   ],
+   "voice_dur": 8.359,
+   "chapter": "PART 3 \u00b7 WHERE IT GOES WRONG",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "bignum",
+      "value": 6.3,
+      "fmt": "${:.1f}B",
+      "label": "COST OF MISHANDLED BAGS \u00b7 2025",
+      "sub": "\u2248 $260 PER BAG \u00b7 SITA",
+      "color": "y",
+      "count": 1.0
+     },
+     "end": 8.8091875
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "t0": 179.52,
+   "dur": 10.506,
+   "voice_at": 179.87,
+   "callouts": [
+    {
+     "t": 3.75,
+     "text": ""
+    },
+    {
+     "t": 6.37,
+     "text": ""
+    },
+    {
+     "t": 7.43,
+     "text": ""
+    }
+   ],
+   "voice_dur": 9.706,
+   "chapter": "PART 4 \u00b7 WHAT YOU'RE OWED",
+   "chapter_new": true,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "refund",
+      "hours": 12,
+      "at": [
+       null,
+       "back"
+      ],
+      "chapter": "PART 4 \u00b7 WHAT YOU'RE OWED",
+      "_t": [
+       null,
+       9.27
+      ]
+     },
+     "end": 10.505958333333332
+    }
+   ]
+  },
+  {
+   "id": "s21",
+   "t0": 190.026,
+   "dur": 10.806,
+   "voice_at": 190.126,
+   "callouts": [
+    {
+     "t": 3.82,
+     "text": ""
+    },
+    {
+     "t": 6.9,
+     "text": "15"
+    }
+   ],
+   "voice_dur": 10.356,
+   "chapter": "PART 4 \u00b7 WHAT YOU'RE OWED",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "refund",
+      "mode": "limits",
+      "at": [
+       null,
+       "international",
+       "or"
+      ],
+      "_t": [
+       null,
+       5.14,
+       7.22
+      ]
+     },
+     "end": 10.806104166666666
+    }
+   ]
+  },
+  {
+   "id": "s22",
+   "t0": 200.832,
+   "dur": 8.066,
+   "voice_at": 200.932,
+   "callouts": [
+    {
+     "t": 4.0,
+     "text": ""
+    }
+   ],
+   "voice_dur": 7.616,
+   "chapter": "PART 4 \u00b7 WHAT YOU'RE OWED",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "statement",
+      "lines": [
+       "THE CATCH:",
+       "REPORT IT",
+       "AT THE AIRPORT"
+      ],
+      "accent": 1,
+      "at": [
+       null,
+       "report",
+       "airport"
+      ],
+      "tag": "point",
+      "_t": [
+       null,
+       2.02,
+       6.819999999999999
+      ]
+     },
+     "end": 8.066145833333334
+    }
+   ]
+  },
+  {
+   "id": "s23",
+   "t0": 208.898,
+   "dur": 9.831,
+   "voice_at": 208.998,
+   "callouts": [
+    {
+     "t": 4.66,
+     "text": ""
+    }
+   ],
+   "voice_dur": 9.381,
+   "chapter": "PART 4 \u00b7 WHAT YOU'RE OWED",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "list",
+      "title": "BEFORE YOU FLY",
+      "items": [
+       "PEEL OFF OLD TAGS",
+       "PHOTO OF BAG + TAG RECEIPT"
+      ],
+      "at": [
+       "Peel",
+       "photo"
+      ],
+      "_t": [
+       2.88,
+       7.159999999999999
+      ]
+     },
+     "end": 9.830874999999999
+    }
+   ]
+  },
+  {
+   "id": "s24",
+   "t0": 218.729,
+   "dur": 8.484,
+   "voice_at": 218.829,
+   "callouts": [],
+   "voice_dur": 8.034,
+   "chapter": "PART 4 \u00b7 WHAT YOU'RE OWED",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "list",
+      "title": "BEFORE YOU FLY",
+      "items": [
+       "NAME & PHONE INSIDE",
+       "TIGHT CONNECTION? CARRY ON"
+      ],
+      "at": [
+       "inside",
+       "connection"
+      ],
+      "_t": [
+       1.3200000000000003,
+       5.319999999999999
+      ]
+     },
+     "end": 8.484124999999999
+    }
+   ]
+  },
+  {
+   "id": "s25",
+   "t0": 227.213,
+   "dur": 6.209,
+   "voice_at": 227.313,
+   "callouts": [],
+   "voice_dur": 5.759,
+   "chapter": "PART 4 \u00b7 WHAT YOU'RE OWED",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "kinetic",
+      "words": [
+       "A STICKER.",
+       "A MAZE.",
+       "A CLOCK."
+      ]
+     },
+     "end": 6.2085625
+    }
+   ]
+  },
+  {
+   "id": "s26",
+   "t0": 233.422,
+   "dur": 7.137,
+   "voice_at": 233.522,
+   "callouts": [
+    {
+     "t": 3.48,
+     "text": ""
+    }
+   ],
+   "voice_dur": 6.687,
+   "chapter": "PART 4 \u00b7 WHAT YOU'RE OWED",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "title",
+      "lines": [
+       "RUNWAY",
+       "LOGIC"
+      ],
+      "accent": 1,
+      "sub": "SUBSCRIBE FOR THE NEXT ONE",
+      "subscribe": true
+     },
+     "end": 7.137354166666666
+    }
+   ]
+  }
+ ]
+}

@@ -317,7 +317,62 @@ def gate(v, T, out):
     img.convert("RGB").save(out, quality=92)
 
 
+def maze(v, T, out):
+    """A suitcase on a maze of conveyor belts; the green branch reaches the plane, a red branch heads the wrong way; Pip pointing."""
+    from tools.explainer import pip
+    from tools.explainer.anim_bag import suitcase, tag_card
+    from tools.explainer.anim_avi import plane_top
+    img = gradient(W, H, T["bg"]); _glow(img, (120, 80, 700, 660), (79, 195, 247), 70); _glow(img, (340, 420, 760, 760), (230, 70, 60), 90)
+    d = ImageDraw.Draw(img, "RGBA")
+    belt = (70, 80, 104, 255)
+    for seg in [((40, 470), (330, 470)), ((330, 470), (330, 190)), ((330, 190), (480, 190)), ((330, 470), (560, 470)), ((560, 470), (560, 690))]:
+        d.line(seg, fill=belt, width=46)
+    for x, y in [(330, 470), (330, 190), (560, 470)]:
+        d.ellipse((x - 23, y - 23, x + 23, y + 23), fill=belt)
+    d.line(((330, 190), (480, 190)), fill=(110, 230, 160, 200), width=10)
+    d.line(((330, 470), (560, 470), (560, 690)), fill=(240, 70, 60, 230), width=10)
+    d.polygon([(536, 650), (584, 650), (560, 700)], fill=(240, 70, 60, 255))
+    plane_top(d, 560, 190, 0, 85, (230, 236, 246))
+    d.text((560, 380), "?", font=F(130, "Black"), fill=(240, 70, 60, 255), anchor="mm", stroke_width=6, stroke_fill=(5, 10, 20, 255))
+    suitcase(d, 170, 470, 170, (70, 140, 220))
+    tag_card(d, 280, 300, 170, v.get("code", "ORD"), num=False)
+    _words(d, v, T, maxw=500)
+    p = pip.draw_pose(v.get("pip", "point"), 0.6, 0.3, -1)
+    p = p.crop(p.getbbox()); p = p.resize((int(p.width * 225 / p.height), 225), Image.LANCZOS)
+    img.alpha_composite(p, (v.get("pip_x", 1130) - p.width // 2, H - p.height + 20))
+    img.convert("RGB").save(out, quality=92)
+
+
+def landlord(v, T, out):
+    """A giant burger sitting on top of a restaurant on a glowing land plot; coins stream to a RENT tag; Tag surprised."""
+    from tools.explainer.mascot import draw_tag
+    from tools.explainer.anim_burger import restaurant, burger, coin
+    img = gradient(W, H, T["bg"]); _glow(img, (40, 200, 640, 760), (255, 206, 84), 80); _glow(img, (300, 0, 760, 360), T["g"], 70)
+    d = ImageDraw.Draw(img, "RGBA")
+    d.polygon([(20, 640), (560, 640), (620, 720), (-40, 720)], fill=(70, 120, 60, 255))
+    restaurant(d, 270, 650, 380)
+    burger(d, 270, 290, 250)
+    for i in range(5):
+        u = i / 4
+        coin(d, 500 + 40 * u, 560 - 300 * u, 22)
+    big = Image.new("RGBA", (360, 180), (0, 0, 0, 0)); g = ImageDraw.Draw(big)
+    g.polygon([(0, 90), (60, 6), (354, 6), (354, 174), (60, 174)], fill=(255, 214, 92, 255), outline=(5, 10, 20, 255))
+    g.ellipse((30, 75, 60, 105), fill=(10, 14, 24, 255))
+    g.text((205, 92), v.get("tagtext", "RENT"), font=F(96, "Black"), fill=(10, 14, 24, 255), anchor="mm")
+    big = big.rotate(-10, expand=True, resample=Image.BICUBIC)
+    img.alpha_composite(big, (v.get("tag_px", 380), 16))
+    _words(d, v, T, y=v.get("words_y", 230), maxw=520)
+    t = draw_tag(v.get("tag_expr", "surprised"), 0.6, 0.0, 0.3, (-0.5, 0), -1)
+    t = t.crop(t.getbbox()); t = t.resize((int(t.width * 240 / t.height), 240), Image.LANCZOS)
+    img.alpha_composite(t, (v.get("tag_x", 590) - t.width // 2, H - t.height + 30))
+    img.convert("RGB").save(out, quality=92)
+
+
 def make(v, T, out):
+    if v.get("layout") == "landlord":
+        return landlord(v, T, out)
+    if v.get("layout") == "maze":
+        return maze(v, T, out)
     if v.get("layout") == "gate":
         return gate(v, T, out)
     if v.get("layout") == "stairs":
