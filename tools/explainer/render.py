@@ -140,6 +140,8 @@ def aviation_sfx(seg, b, at):
 THEMES = {
     "economy": dict(bg=[(0, (8, 14, 30)), (1, (14, 32, 52))], g=(46, 204, 113), r=(231, 76, 60),
                     w=(240, 244, 248), dim=(120, 140, 165), panel=(18, 30, 50), grid=False, y=(255, 212, 0)),
+    "story": dict(bg=[(0, (20, 18, 40)), (1, (40, 30, 70))], g=(255, 214, 64), r=(255, 84, 112),
+                  w=(255, 255, 255), dim=(190, 186, 214), panel=(28, 24, 52), grid=False, y=(120, 220, 255)),
     "aviation": dict(bg=[(0, (13, 15, 19)), (0.6, (24, 29, 36)), (1, (40, 48, 58))], g=(255, 140, 40),   # cockpit graphite
                      r=(255, 90, 90), w=(245, 248, 252), dim=(160, 172, 188), panel=(30, 36, 46), grid=False, y=(79, 195, 247),
                      glow=(255, 140, 40), dust=(220, 220, 225)),
@@ -736,6 +738,8 @@ from tools.explainer import anim_bag  # noqa: E402
 VISUALS.update(anim_bag.VISUALS)
 from tools.explainer import anim_burger  # noqa: E402
 VISUALS.update(anim_burger.VISUALS)
+from tools.explainer import anim_story  # noqa: E402
+VISUALS.update(anim_story.VISUALS)
 
 
 # ------------------------------------------------------------------ voice + timeline
@@ -748,6 +752,8 @@ def make_voice(proj, spec, draft):
         # nearest channels/<slug>/channel.json above the project wins over the GTA default
         chan = next((p / "channel.json" for p in proj.parents if (p / "channel.json").exists()), ROOT / "config" / "channel.json")
         vc = json.loads(chan.read_text())["voice_final"]
+        if vc.get("engine") == "kokoro":  # free channels: the final uses the same local voice as the draft
+            return make_voice(proj, dict(spec, voice_draft={"engine": "kokoro", "voice": vc["voice"], "speed": vc.get("speed", 1.0)}), True)
         vdir = proj / "audio" / "elevenlabs"
         sig = lambda s: s["text"] + f"|el|{vc['voice_id']}|{vc['model']}|{vc['settings'].get('speed', 1.0)}"
     vdir.mkdir(parents=True, exist_ok=True)
@@ -771,6 +777,14 @@ SUB_FIX = {"yata": "IATA", "iata": "IATA", "aida": "IATA", "eia": "EIA", "iea": 
 
 
 def _fix_words(words):
+    for key in [k for k in SUB_FIX if " " in k]:  # "ghost moth" -> "Ghostmoth": join split tokens into one word
+        toks, i = key.split(), 0
+        while i + len(toks) <= len(words):
+            if [re.sub(r"[^\w]", "", w["w"]).lower() for w in words[i:i + len(toks)]] == toks:
+                tail = re.sub(r"^[\w]+", "", words[i + len(toks) - 1]["w"].lstrip())
+                words[i:i + len(toks)] = [dict(words[i], w=" " * words[i]["w"].startswith(" ") + SUB_FIX[key] + tail,
+                                               e=words[i + len(toks) - 1]["e"])]
+            i += 1
     for w in words:
         core = re.sub(r"[^\w]", "", w["w"]).lower()
         if core in SUB_FIX:
@@ -1224,7 +1238,7 @@ def main():
     SUB_FIX.update({k.lower(): v for k, v in spec.get("sub_fix", {}).items()})
     (proj / "build").mkdir(exist_ok=True)
     T = THEMES[spec["theme"]]; W, H, fps = spec["width"], spec["height"], spec["fps"]
-    chrome = Chrome(T, W, H, spec["brand"])
+    chrome = Chrome(T, W, H, spec["brand"] if spec.get("brand_mark", True) else "")
     scenes = {s["id"]: s for s in spec["scenes"]}
     ambient = Ambient(T, W, H) if spec.get("ambient", True) else None
     subs = spec.get("subtitles", True)

@@ -1,0 +1,3654 @@
+{
+ "total": 488.80000000000024,
+ "scenes": [
+  {
+   "id": "s01",
+   "t0": 0.0,
+   "dur": 4.3,
+   "voice_at": 0.1,
+   "callouts": [],
+   "voice_dur": 4.05,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "classroom",
+      "chars": [
+       {
+        "who": "mira",
+        "x": 0.5,
+        "expr": "shy",
+        "pose": "idle",
+        "look": -0.6
+       }
+      ],
+      "caption": [
+       [
+        "WHAT IF",
+        "w"
+       ],
+       [
+        "THE QUIET GIRL",
+        "y"
+       ]
+      ],
+      "cam": {
+       "zoom": 1.08
+      },
+      "zoom": 1.0
+     },
+     "end": 4.3
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "t0": 4.3,
+   "dur": 4.175,
+   "voice_at": 4.4,
+   "callouts": [],
+   "voice_dur": 3.925,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "bedroom",
+      "chars": [
+       {
+        "who": "mira",
+        "x": 0.42,
+        "expr": "determined",
+        "pose": "hold",
+        "hold": "controller"
+       }
+      ],
+      "tint": "night",
+      "fx": [
+       "sparkle"
+      ],
+      "caption": [
+       [
+        "WAS SECRETLY",
+        "w"
+       ],
+       [
+        "A GAMING LEGEND?",
+        "r"
+       ]
+      ],
+      "zoom": 1.0
+     },
+     "end": 4.175
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "t0": 8.475,
+   "dur": 2.925,
+   "voice_at": 8.575,
+   "callouts": [],
+   "voice_dur": 2.675,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "library",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.35,
+        "expr": "shock",
+        "pose": "up",
+        "fx": [
+         "exclaim"
+        ]
+       },
+       {
+        "who": "mira",
+        "x": 0.68,
+        "expr": "scared",
+        "pose": "idle",
+        "face": -1
+       }
+      ],
+      "cam": {
+       "zoom": 1.12,
+       "move": "snap",
+       "at": 0,
+       "x": 0.5
+      },
+      "at": [
+       "only"
+      ],
+      "zoom": 1.0,
+      "_t": [
+       0.78
+      ]
+     },
+     "end": 2.925
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "t0": 11.4,
+   "dur": 6.925,
+   "voice_at": 11.5,
+   "callouts": [],
+   "voice_dur": 6.675,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "schoolfront",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.5,
+        "expr": "determined",
+        "pose": "hips"
+       }
+      ],
+      "fx": [
+       "sparkle"
+      ],
+      "cam": {
+       "zoom": 1.1,
+       "move": "pull"
+      },
+      "zoom": 1.0
+     },
+     "end": 6.925
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "t0": 18.325,
+   "dur": 5.325,
+   "voice_at": 18.425,
+   "callouts": [],
+   "voice_dur": 5.075,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "card",
+      "lines": [
+       [
+        "YOU'RE",
+        "w"
+       ],
+       [
+        "KAI",
+        "y"
+       ]
+      ],
+      "char": "kai",
+      "expr": "happy",
+      "pose": "wave",
+      "zoom": 1.0
+     },
+     "end": 5.325
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "t0": 23.65,
+   "dur": 4.525,
+   "voice_at": 23.75,
+   "callouts": [],
+   "voice_dur": 4.275,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "bedroom",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.55,
+        "expr": "determined",
+        "pose": "hold",
+        "hold": "controller"
+       }
+      ],
+      "title": "EVERY. SINGLE. DAY.",
+      "at": [
+       "lose"
+      ],
+      "bubble": {
+       "who": 0,
+       "text": "GAME OVER?! AGAIN?!",
+       "kind": "shout",
+       "at": 0
+      },
+      "zoom": 1.0,
+      "_t": [
+       3.38
+      ]
+     },
+     "end": 4.525
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "t0": 28.175,
+   "dur": 5.525,
+   "voice_at": 28.275,
+   "callouts": [],
+   "voice_dur": 5.275,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "bedroom",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.3,
+        "expr": "love",
+        "pose": "hold",
+        "hold": "phone",
+        "fx": [
+         "hearts"
+        ]
+       }
+      ],
+      "props": [
+       {
+        "kind": "bigscreen",
+        "x": 0.68,
+        "y": 0.42,
+        "s": 1.2
+       }
+      ],
+      "bubble": {
+       "text": "GHOSTMOTH \u00b7 RANK #1",
+       "kind": "say",
+       "at": 0,
+       "size": 42
+      },
+      "at": [
+       "Ghostmoth"
+      ],
+      "zoom": 1.0,
+      "_t": [
+       1.62
+      ]
+     },
+     "end": 5.525
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "t0": 33.7,
+   "dur": 7.75,
+   "voice_at": 33.8,
+   "callouts": [],
+   "voice_dur": 7.5,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "night",
+      "chars": [
+       {
+        "who": "kid1",
+        "x": 0.2,
+        "expr": "surprised",
+        "pose": "idle"
+       },
+       {
+        "who": "kid2",
+        "x": 0.5,
+        "expr": "love",
+        "pose": "idle"
+       },
+       {
+        "who": "kid3",
+        "x": 0.8,
+        "expr": "surprised",
+        "pose": "idle",
+        "face": -1
+       }
+      ],
+      "fx": [
+       "sparkle"
+      ],
+      "zoom": 1.0
+     },
+     "end": 7.75
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "t0": 41.45,
+   "dur": 6.15,
+   "voice_at": 41.55,
+   "callouts": [],
+   "voice_dur": 5.9,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "classroom",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.35,
+        "expr": "normal",
+        "pose": "idle",
+        "look": 0.8
+       },
+       {
+        "who": "mira",
+        "x": 0.7,
+        "expr": "normal",
+        "pose": "idle",
+        "face": -1,
+        "look": 0.5
+       }
+      ],
+      "title": "ROOM 12",
+      "cam": {
+       "zoom": 1.12,
+       "x": 0.65
+      },
+      "zoom": 1.0
+     },
+     "end": 6.15
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "t0": 47.6,
+   "dur": 4.425,
+   "voice_at": 47.7,
+   "callouts": [],
+   "voice_dur": 4.175,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "classroom",
+      "chars": [
+       {
+        "who": "mira",
+        "x": 0.5,
+        "expr": "shy",
+        "pose": "idle"
+       }
+      ],
+      "caption": [
+       [
+        "WORDS SPOKEN:",
+        "w"
+       ],
+       [
+        "0",
+        "y"
+       ]
+      ],
+      "zoom": 1.0
+     },
+     "end": 4.425
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "t0": 52.025,
+   "dur": 7.15,
+   "voice_at": 52.125,
+   "callouts": [],
+   "voice_dur": 6.9,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "hallway",
+      "chars": [
+       {
+        "who": "ollie",
+        "x": 0.35,
+        "expr": "talk",
+        "pose": "point",
+        "talk": true
+       },
+       {
+        "who": "kai",
+        "x": 0.68,
+        "expr": "normal",
+        "pose": "idle",
+        "face": -1
+       }
+      ],
+      "bubble": {
+       "who": 0,
+       "text": "She's a SPY.",
+       "at": 0
+      },
+      "zoom": 1.0
+     },
+     "end": 7.15
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "t0": 59.175,
+   "dur": 5.6,
+   "voice_at": 59.275,
+   "callouts": [],
+   "voice_dur": 5.35,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "hallway",
+      "chars": [
+       {
+        "who": "ollie",
+        "x": 0.35,
+        "expr": "smirk",
+        "pose": "cross"
+       },
+       {
+        "who": "kai",
+        "x": 0.68,
+        "expr": "normal",
+        "pose": "facepalm",
+        "face": -1
+       }
+      ],
+      "bubble": {
+       "who": 0,
+       "text": "Exactly.",
+       "at": 0
+      },
+      "zoom": 1.0
+     },
+     "end": 5.6
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "t0": 64.775,
+   "dur": 5.25,
+   "voice_at": 64.875,
+   "callouts": [],
+   "voice_dur": 5.0,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "classroom",
+      "chars": [
+       {
+        "who": "principal",
+        "x": 0.5,
+        "expr": "talk",
+        "pose": "hips",
+        "talk": true
+       }
+      ],
+      "title": "MONDAY \u00b7 8:02 AM",
+      "fx": [
+       "speed"
+      ],
+      "zoom": 1.0
+     },
+     "end": 5.25
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "t0": 70.025,
+   "dur": 8.325,
+   "voice_at": 70.125,
+   "callouts": [],
+   "voice_dur": 8.075,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "gym",
+      "chars": [
+       {
+        "who": "principal",
+        "x": 0.5,
+        "expr": "proud",
+        "pose": "up",
+        "talk": true
+       }
+      ],
+      "fx": [
+       "confetti"
+      ],
+      "bubble": {
+       "who": 0,
+       "text": "SKY RUSH TOURNAMENT!",
+       "kind": "shout",
+       "at": 0
+      },
+      "at": [
+       "tournament"
+      ],
+      "zoom": 1.0,
+      "_t": [
+       3.44
+      ]
+     },
+     "end": 8.325
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "t0": 78.35,
+   "dur": 4.7,
+   "voice_at": 78.45,
+   "callouts": [],
+   "voice_dur": 4.45,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "gym",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.5,
+        "expr": "worried",
+        "pose": "idle"
+       }
+      ],
+      "fx": [
+       "crowd"
+      ],
+      "at": [
+       "Except"
+      ],
+      "cam": {
+       "zoom": 1.15,
+       "y": 0.4
+      },
+      "zoom": 1.0,
+      "_t": [
+       2.38
+      ]
+     },
+     "end": 4.7
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "t0": 83.05,
+   "dur": 6.75,
+   "voice_at": 83.15,
+   "callouts": [],
+   "voice_dur": 6.5,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "hallway",
+      "chars": [
+       {
+        "who": "kid1",
+        "x": 0.2,
+        "expr": "smirk",
+        "pose": "idle",
+        "face": 1
+       },
+       {
+        "who": "kai",
+        "x": 0.5,
+        "expr": "sad",
+        "pose": "idle",
+        "fx": [
+         "gloom"
+        ]
+       },
+       {
+        "who": "kid2",
+        "x": 0.8,
+        "expr": "smirk",
+        "pose": "idle",
+        "face": -1
+       }
+      ],
+      "zoom": 1.0
+     },
+     "end": 6.75
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "t0": 89.8,
+   "dur": 5.75,
+   "voice_at": 89.9,
+   "callouts": [],
+   "voice_dur": 5.5,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "hallway",
+      "chars": [
+       {
+        "who": "brick",
+        "x": 0.62,
+        "expr": "smirk",
+        "pose": "cross"
+       },
+       {
+        "who": "kai",
+        "x": 0.3,
+        "expr": "worried",
+        "pose": "idle"
+       }
+      ],
+      "at": [
+       "Brick"
+      ],
+      "cam": {
+       "zoom": 1.12,
+       "x": 0.6
+      },
+      "zoom": 1.0,
+      "_t": [
+       1.06
+      ]
+     },
+     "end": 5.75
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "t0": 95.55,
+   "dur": 6.7,
+   "voice_at": 95.65,
+   "callouts": [],
+   "voice_dur": 6.45,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "hallway",
+      "chars": [
+       {
+        "who": "brick",
+        "x": 0.62,
+        "expr": "talk",
+        "pose": "point",
+        "talk": true,
+        "face": -1
+       },
+       {
+        "who": "kai",
+        "x": 0.3,
+        "expr": "sad",
+        "pose": "idle"
+       }
+      ],
+      "bubble": {
+       "who": 0,
+       "text": "My grandma plays better!",
+       "at": 0
+      },
+      "zoom": 1.0
+     },
+     "end": 6.7
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "t0": 102.25,
+   "dur": 6.65,
+   "voice_at": 102.35,
+   "callouts": [],
+   "voice_dur": 6.4,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "hallway",
+      "chars": [
+       {
+        "who": "zara",
+        "x": 0.5,
+        "expr": "happy",
+        "pose": "hold",
+        "hold": "phone"
+       }
+      ],
+      "fx": [
+       "sparkle"
+      ],
+      "zoom": 1.0
+     },
+     "end": 6.65
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "t0": 108.9,
+   "dur": 5.175,
+   "voice_at": 109.0,
+   "callouts": [],
+   "voice_dur": 4.925,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "library",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.4,
+        "expr": "sad",
+        "pose": "hold",
+        "hold": "tray"
+       }
+      ],
+      "title": "LUNCH \u00b7 LIBRARY",
+      "cam": {
+       "zoom": 1.08
+      },
+      "zoom": 1.0
+     },
+     "end": 5.175
+    }
+   ]
+  },
+  {
+   "id": "s21",
+   "t0": 114.075,
+   "dur": 4.125,
+   "voice_at": 114.175,
+   "callouts": [],
+   "voice_dur": 3.875,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "library",
+      "chars": [
+       {
+        "who": "mira",
+        "x": 0.7,
+        "expr": "determined",
+        "pose": "hold",
+        "hold": "laptop"
+       }
+      ],
+      "at": [
+       "Mira"
+      ],
+      "cam": {
+       "zoom": 1.18,
+       "x": 0.65,
+       "move": "push"
+      },
+      "zoom": 1.0,
+      "_t": [
+       3.04
+      ]
+     },
+     "end": 4.125
+    }
+   ]
+  },
+  {
+   "id": "s22",
+   "t0": 118.2,
+   "dur": 5.775,
+   "voice_at": 118.3,
+   "callouts": [],
+   "voice_dur": 5.525,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "library",
+      "chars": [
+       {
+        "who": "mira",
+        "x": 0.6,
+        "expr": "determined",
+        "pose": "hold",
+        "hold": "laptop"
+       }
+      ],
+      "fx": [
+       "speed"
+      ],
+      "cam": {
+       "zoom": 1.25,
+       "x": 0.6,
+       "y": 0.55
+      },
+      "zoom": 1.0
+     },
+     "end": 5.775
+    }
+   ]
+  },
+  {
+   "id": "s23",
+   "t0": 123.975,
+   "dur": 4.925,
+   "voice_at": 124.075,
+   "callouts": [],
+   "voice_dur": 4.675,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "library",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.35,
+        "expr": "surprised",
+        "pose": "idle",
+        "look": 1.0
+       },
+       {
+        "who": "mira",
+        "x": 0.62,
+        "expr": "determined",
+        "pose": "hold",
+        "hold": "laptop",
+        "face": -1
+       }
+      ],
+      "cam": {
+       "zoom": 1.15
+      },
+      "zoom": 1.0
+     },
+     "end": 4.925
+    }
+   ]
+  },
+  {
+   "id": "s24",
+   "t0": 128.9,
+   "dur": 1.8,
+   "voice_at": 129.0,
+   "callouts": [],
+   "voice_dur": 1.55,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "library",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.5,
+        "expr": "shock",
+        "pose": "up"
+       }
+      ],
+      "caption": [
+       [
+        "GHOSTMOTH",
+        "y"
+       ]
+      ],
+      "fx": [
+       "gasp"
+      ],
+      "cam": {
+       "zoom": 1.2,
+       "move": "snap",
+       "at": 0
+      },
+      "at": [
+       "Ghostmoth"
+      ],
+      "zoom": 1.0,
+      "_t": [
+       0.0
+      ]
+     },
+     "end": 1.8
+    }
+   ]
+  },
+  {
+   "id": "s25",
+   "t0": 130.7,
+   "dur": 4.725,
+   "voice_at": 130.8,
+   "callouts": [],
+   "voice_dur": 4.475,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "library",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.4,
+        "expr": "shock",
+        "pose": "up"
+       },
+       {
+        "who": "mira",
+        "x": 0.65,
+        "expr": "scared",
+        "pose": "idle",
+        "face": -1,
+        "fx": [
+         "exclaim"
+        ]
+       }
+      ],
+      "cam": {
+       "zoom": 1.1,
+       "shake": 1,
+       "shake_at": 0
+      },
+      "at": [
+       "gasp"
+      ],
+      "zoom": 1.0,
+      "_t": [
+       0.38
+      ]
+     },
+     "end": 4.725
+    }
+   ]
+  },
+  {
+   "id": "s26",
+   "t0": 135.425,
+   "dur": 6.1,
+   "voice_at": 135.525,
+   "callouts": [],
+   "voice_dur": 5.85,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "library",
+      "chars": [
+       {
+        "who": "mira",
+        "x": 0.55,
+        "expr": "scared",
+        "pose": "idle"
+       }
+      ],
+      "cam": {
+       "zoom": 1.25,
+       "y": 0.42
+      },
+      "at": [
+       "slams",
+       "speaks"
+      ],
+      "zoom": 1.0,
+      "_t": [
+       0.6799999999999999,
+       4.88
+      ]
+     },
+     "end": 6.1
+    }
+   ]
+  },
+  {
+   "id": "s27",
+   "t0": 141.525,
+   "dur": 2.375,
+   "voice_at": 141.625,
+   "callouts": [],
+   "voice_dur": 2.125,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "library",
+      "chars": [
+       {
+        "who": "mira",
+        "x": 0.55,
+        "expr": "worried",
+        "pose": "idle",
+        "talk": true
+       }
+      ],
+      "bubble": {
+       "who": 0,
+       "text": "Please. Don't tell anyone.",
+       "at": 0
+      },
+      "cam": {
+       "zoom": 1.3,
+       "y": 0.4,
+       "move": "still"
+      },
+      "zoom": 1.0
+     },
+     "end": 2.375
+    }
+   ]
+  },
+  {
+   "id": "s28",
+   "t0": 143.9,
+   "dur": 3.85,
+   "voice_at": 144.0,
+   "callouts": [],
+   "voice_dur": 3.6,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "library",
+      "chars": [
+       {
+        "who": "mira",
+        "x": 0.6,
+        "expr": "shy",
+        "pose": "idle",
+        "look": -0.7
+       },
+       {
+        "who": "kai",
+        "x": 0.3,
+        "expr": "surprised",
+        "pose": "idle"
+       }
+      ],
+      "zoom": 1.0
+     },
+     "end": 3.85
+    }
+   ]
+  },
+  {
+   "id": "s29",
+   "t0": 147.75,
+   "dur": 7.3,
+   "voice_at": 147.85,
+   "callouts": [],
+   "voice_dur": 7.05,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "library",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.35,
+        "expr": "surprised",
+        "pose": "point",
+        "talk": true
+       },
+       {
+        "who": "mira",
+        "x": 0.65,
+        "expr": "worried",
+        "pose": "idle",
+        "face": -1
+       }
+      ],
+      "bubble": {
+       "who": 1,
+       "text": "I can't do stares.",
+       "at": 0
+      },
+      "at": [
+       "stare"
+      ],
+      "zoom": 1.0,
+      "_t": [
+       4.96
+      ]
+     },
+     "end": 7.3
+    }
+   ]
+  },
+  {
+   "id": "s30",
+   "t0": 155.05,
+   "dur": 7.375,
+   "voice_at": 155.15,
+   "callouts": [],
+   "voice_dur": 7.125,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "library",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.5,
+        "expr": "think",
+        "pose": "think"
+       }
+      ],
+      "fx": [
+       "sparkle"
+      ],
+      "bubble": {
+       "who": 0,
+       "text": "Biggest. Secret. Ever.",
+       "kind": "think",
+       "at": 0
+      },
+      "zoom": 1.0
+     },
+     "end": 7.375
+    }
+   ]
+  },
+  {
+   "id": "s31",
+   "t0": 162.425,
+   "dur": 3.375,
+   "voice_at": 162.525,
+   "callouts": [],
+   "voice_dur": 3.125,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "library",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.38,
+        "expr": "determined",
+        "pose": "point"
+       },
+       {
+        "who": "mira",
+        "x": 0.62,
+        "expr": "surprised",
+        "pose": "idle",
+        "face": -1
+       }
+      ],
+      "bubble": {
+       "who": 0,
+       "text": "I promise.",
+       "at": 0
+      },
+      "at": [
+       "promise"
+      ],
+      "zoom": 1.0,
+      "_t": [
+       2.12
+      ]
+     },
+     "end": 3.375
+    }
+   ]
+  },
+  {
+   "id": "s32",
+   "t0": 165.8,
+   "dur": 6.375,
+   "voice_at": 165.9,
+   "callouts": [],
+   "voice_dur": 6.125,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "library",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.42,
+        "expr": "happy",
+        "pose": "point"
+       },
+       {
+        "who": "mira",
+        "x": 0.58,
+        "expr": "shy",
+        "pose": "point",
+        "face": -1,
+        "blush": true
+       }
+      ],
+      "cam": {
+       "zoom": 1.3,
+       "y": 0.55
+      },
+      "at": [
+       "hooks"
+      ],
+      "zoom": 1.0,
+      "_t": [
+       4.739999999999999
+      ]
+     },
+     "end": 6.375
+    }
+   ]
+  },
+  {
+   "id": "s33",
+   "t0": 172.175,
+   "dur": 3.95,
+   "voice_at": 172.275,
+   "callouts": [],
+   "voice_dur": 3.7,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "library",
+      "chars": [
+       {
+        "who": "mira",
+        "x": 0.6,
+        "expr": "smirk",
+        "pose": "idle"
+       }
+      ],
+      "cam": {
+       "zoom": 1.15
+      },
+      "zoom": 1.0
+     },
+     "end": 3.95
+    }
+   ]
+  },
+  {
+   "id": "s34",
+   "t0": 176.125,
+   "dur": 2.425,
+   "voice_at": 176.225,
+   "callouts": [],
+   "voice_dur": 2.175,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "library",
+      "chars": [
+       {
+        "who": "mira",
+        "x": 0.6,
+        "expr": "smirk",
+        "pose": "idle",
+        "talk": true
+       },
+       {
+        "who": "kai",
+        "x": 0.3,
+        "expr": "shock",
+        "pose": "idle",
+        "fx": [
+         "question"
+        ]
+       }
+      ],
+      "bubble": {
+       "who": 0,
+       "text": "You hold your controller wrong.",
+       "at": 0
+      },
+      "zoom": 1.0
+     },
+     "end": 2.425
+    }
+   ]
+  },
+  {
+   "id": "s35",
+   "t0": 178.55,
+   "dur": 7.625,
+   "voice_at": 178.65,
+   "callouts": [],
+   "voice_dur": 7.375,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "library",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.38,
+        "expr": "determined",
+        "pose": "hold",
+        "hold": "controller"
+       },
+       {
+        "who": "mira",
+        "x": 0.64,
+        "expr": "normal",
+        "pose": "point",
+        "face": -1
+       }
+      ],
+      "title": "DAY 1",
+      "at": [
+       "trains"
+      ],
+      "zoom": 1.0,
+      "_t": [
+       5.199999999999999
+      ]
+     },
+     "end": 7.625
+    }
+   ]
+  },
+  {
+   "id": "s36",
+   "t0": 186.175,
+   "dur": 7.4,
+   "voice_at": 186.275,
+   "callouts": [],
+   "voice_dur": 7.15,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "library",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.38,
+        "expr": "cry",
+        "pose": "hold",
+        "hold": "controller"
+       },
+       {
+        "who": "mira",
+        "x": 0.64,
+        "expr": "normal",
+        "pose": "hold",
+        "hold": "book",
+        "face": -1
+       }
+      ],
+      "title": "DAY 1 \u00b7 40 LOSSES",
+      "zoom": 1.0
+     },
+     "end": 7.4
+    }
+   ]
+  },
+  {
+   "id": "s37",
+   "t0": 193.575,
+   "dur": 8.3,
+   "voice_at": 193.675,
+   "callouts": [],
+   "voice_dur": 8.05,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "library",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.35,
+        "expr": "happy",
+        "pose": "hold",
+        "hold": "controller"
+       },
+       {
+        "who": "mira",
+        "x": 0.6,
+        "expr": "smirk",
+        "pose": "idle",
+        "face": -1
+       },
+       {
+        "who": "ollie",
+        "x": 0.85,
+        "expr": "happy",
+        "pose": "up",
+        "face": -1
+       }
+      ],
+      "title": "DAY 5 \u00b7 20 LOSSES",
+      "zoom": 1.0
+     },
+     "end": 8.3
+    }
+   ]
+  },
+  {
+   "id": "s38",
+   "t0": 201.875,
+   "dur": 7.25,
+   "voice_at": 201.975,
+   "callouts": [],
+   "voice_dur": 7.0,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "library",
+      "chars": [
+       {
+        "who": "ollie",
+        "x": 0.5,
+        "expr": "proud",
+        "pose": "up",
+        "fx": [
+         "sparkle"
+        ]
+       }
+      ],
+      "title": "DAY 2",
+      "cam": {
+       "zoom": 1.15
+      },
+      "zoom": 1.0
+     },
+     "end": 7.25
+    }
+   ]
+  },
+  {
+   "id": "s39",
+   "t0": 209.125,
+   "dur": 4.125,
+   "voice_at": 209.225,
+   "callouts": [],
+   "voice_dur": 3.875,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "bedroom",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.5,
+        "expr": "shock",
+        "pose": "up",
+        "hold": "controller"
+       }
+      ],
+      "title": "DAY 10",
+      "fx": [
+       "confetti"
+      ],
+      "at": [
+       "win"
+      ],
+      "cam": {
+       "zoom": 1.1,
+       "move": "snap",
+       "at": 0
+      },
+      "zoom": 1.0,
+      "_t": [
+       3.06
+      ]
+     },
+     "end": 4.125
+    }
+   ]
+  },
+  {
+   "id": "s40",
+   "t0": 213.25,
+   "dur": 4.1,
+   "voice_at": 213.35,
+   "callouts": [],
+   "voice_dur": 3.85,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "bedroom",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.35,
+        "expr": "happy",
+        "pose": "up"
+       },
+       {
+        "who": "mom",
+        "x": 0.7,
+        "expr": "shock",
+        "pose": "hips",
+        "face": -1,
+        "fx": [
+         "exclaim"
+        ]
+       }
+      ],
+      "at": [
+       "mom"
+      ],
+      "zoom": 1.0,
+      "_t": [
+       1.54
+      ]
+     },
+     "end": 4.1
+    }
+   ]
+  },
+  {
+   "id": "s41",
+   "t0": 217.35,
+   "dur": 5.425,
+   "voice_at": 217.45,
+   "callouts": [],
+   "voice_dur": 5.175,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "library",
+      "chars": [
+       {
+        "who": "mira",
+        "x": 0.6,
+        "expr": "happy",
+        "pose": "idle",
+        "talk": true
+       },
+       {
+        "who": "kai",
+        "x": 0.35,
+        "expr": "love",
+        "pose": "idle",
+        "blush": true
+       }
+      ],
+      "fx": [
+       "hearts"
+      ],
+      "zoom": 1.0
+     },
+     "end": 5.425
+    }
+   ]
+  },
+  {
+   "id": "s42",
+   "t0": 222.775,
+   "dur": 9.925,
+   "voice_at": 222.875,
+   "callouts": [],
+   "voice_dur": 9.675,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "night",
+      "chars": [
+       {
+        "who": "mira",
+        "x": 0.5,
+        "expr": "shy",
+        "pose": "idle",
+        "look": 0.5
+       }
+      ],
+      "fx": [
+       "sparkle"
+      ],
+      "zoom": 1.0
+     },
+     "end": 9.925
+    }
+   ]
+  },
+  {
+   "id": "s43",
+   "t0": 232.7,
+   "dur": 7.525,
+   "voice_at": 232.8,
+   "callouts": [],
+   "voice_dur": 7.275,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "park",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.38,
+        "expr": "shy",
+        "pose": "idle",
+        "blush": true
+       },
+       {
+        "who": "mira",
+        "x": 0.62,
+        "expr": "shy",
+        "pose": "idle",
+        "face": -1,
+        "blush": true
+       }
+      ],
+      "tint": "sunset",
+      "zoom": 1.0
+     },
+     "end": 7.525
+    }
+   ]
+  },
+  {
+   "id": "s44",
+   "t0": 240.225,
+   "dur": 4.125,
+   "voice_at": 240.325,
+   "callouts": [],
+   "voice_dur": 3.875,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "hallway",
+      "chars": [
+       {
+        "who": "zara",
+        "x": 0.5,
+        "expr": "smirk",
+        "pose": "hold",
+        "hold": "phone"
+       }
+      ],
+      "title": "ONE WEEK LEFT",
+      "cam": {
+       "zoom": 1.12
+      },
+      "zoom": 1.0
+     },
+     "end": 4.125
+    }
+   ]
+  },
+  {
+   "id": "s45",
+   "t0": 244.35,
+   "dur": 7.15,
+   "voice_at": 244.45,
+   "callouts": [],
+   "voice_dur": 6.9,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "hallway",
+      "chars": [
+       {
+        "who": "zara",
+        "x": 0.25,
+        "expr": "smirk",
+        "pose": "hold",
+        "hold": "phone"
+       },
+       {
+        "who": "kid1",
+        "x": 0.55,
+        "expr": "surprised",
+        "pose": "idle"
+       },
+       {
+        "who": "kid2",
+        "x": 0.82,
+        "expr": "love",
+        "pose": "idle",
+        "face": -1
+       }
+      ],
+      "bubble": {
+       "text": "Kai + silent girl = LOVE?",
+       "kind": "shout",
+       "at": 0
+      },
+      "at": [
+       "caption"
+      ],
+      "zoom": 1.0,
+      "_t": [
+       3.32
+      ]
+     },
+     "end": 7.15
+    }
+   ]
+  },
+  {
+   "id": "s46",
+   "t0": 251.5,
+   "dur": 5.65,
+   "voice_at": 251.6,
+   "callouts": [],
+   "voice_dur": 5.4,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "cafeteria",
+      "chars": [
+       {
+        "who": "mira",
+        "x": 0.5,
+        "expr": "scared",
+        "pose": "idle"
+       }
+      ],
+      "fx": [
+       "crowd"
+      ],
+      "cam": {
+       "zoom": 1.15,
+       "y": 0.4
+      },
+      "zoom": 1.0
+     },
+     "end": 5.65
+    }
+   ]
+  },
+  {
+   "id": "s47",
+   "t0": 257.15,
+   "dur": 6.625,
+   "voice_at": 257.25,
+   "callouts": [],
+   "voice_dur": 6.375,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "library",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.5,
+        "expr": "sad",
+        "pose": "idle",
+        "fx": [
+         "gloom"
+        ]
+       }
+      ],
+      "tint": "night",
+      "zoom": 1.0
+     },
+     "end": 6.625
+    }
+   ]
+  },
+  {
+   "id": "s48",
+   "t0": 263.775,
+   "dur": 6.85,
+   "voice_at": 263.875,
+   "callouts": [],
+   "voice_dur": 6.6,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "bedroom",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.5,
+        "expr": "cry",
+        "pose": "hold",
+        "hold": "controller"
+       }
+      ],
+      "tint": "night",
+      "fx": [
+       "rain"
+      ],
+      "zoom": 1.0
+     },
+     "end": 6.85
+    }
+   ]
+  },
+  {
+   "id": "s49",
+   "t0": 270.625,
+   "dur": 4.15,
+   "voice_at": 270.725,
+   "callouts": [],
+   "voice_dur": 3.9,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "hallway",
+      "chars": [
+       {
+        "who": "brick",
+        "x": 0.62,
+        "expr": "smirk",
+        "pose": "cross",
+        "face": -1
+       },
+       {
+        "who": "kai",
+        "x": 0.3,
+        "expr": "worried",
+        "pose": "idle"
+       }
+      ],
+      "zoom": 1.0
+     },
+     "end": 4.15
+    }
+   ]
+  },
+  {
+   "id": "s50",
+   "t0": 274.775,
+   "dur": 5.6,
+   "voice_at": 274.875,
+   "callouts": [],
+   "voice_dur": 5.35,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "hallway",
+      "chars": [
+       {
+        "who": "brick",
+        "x": 0.62,
+        "expr": "talk",
+        "pose": "point",
+        "talk": true,
+        "face": -1
+       },
+       {
+        "who": "kai",
+        "x": 0.3,
+        "expr": "shock",
+        "pose": "idle"
+       }
+      ],
+      "bubble": {
+       "who": 0,
+       "text": "Ghostmoth is my COUSIN.",
+       "at": 0
+      },
+      "at": [
+       "cousin"
+      ],
+      "zoom": 1.0,
+      "_t": [
+       2.22
+      ]
+     },
+     "end": 5.6
+    }
+   ]
+  },
+  {
+   "id": "s51",
+   "t0": 280.375,
+   "dur": 8.025,
+   "voice_at": 280.475,
+   "callouts": [],
+   "voice_dur": 7.775,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "classroom",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.35,
+        "expr": "smirk",
+        "pose": "idle"
+       },
+       {
+        "who": "mira",
+        "x": 0.7,
+        "expr": "sad",
+        "pose": "idle",
+        "face": -1
+       }
+      ],
+      "cam": {
+       "zoom": 1.12,
+       "x": 0.6
+      },
+      "zoom": 1.0
+     },
+     "end": 8.025
+    }
+   ]
+  },
+  {
+   "id": "s52",
+   "t0": 288.4,
+   "dur": 2.85,
+   "voice_at": 288.5,
+   "callouts": [],
+   "voice_dur": 2.6,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "hallway",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.5,
+        "expr": "determined",
+        "pose": "idle"
+       }
+      ],
+      "cam": {
+       "zoom": 1.2,
+       "y": 0.42
+      },
+      "zoom": 1.0
+     },
+     "end": 2.85
+    }
+   ]
+  },
+  {
+   "id": "s53",
+   "t0": 291.25,
+   "dur": 7.8,
+   "voice_at": 291.35,
+   "callouts": [],
+   "voice_dur": 7.55,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "arena",
+      "chars": [
+       {
+        "who": "principal",
+        "x": 0.5,
+        "expr": "proud",
+        "pose": "up"
+       }
+      ],
+      "fx": [
+       "crowd",
+       "confetti"
+      ],
+      "title": "TOURNAMENT DAY",
+      "at": [
+       "packed"
+      ],
+      "zoom": 1.0,
+      "_t": [
+       1.88
+      ]
+     },
+     "end": 7.8
+    }
+   ]
+  },
+  {
+   "id": "s54",
+   "t0": 299.05,
+   "dur": 7.2,
+   "voice_at": 299.15,
+   "callouts": [],
+   "voice_dur": 6.95,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "arena",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.4,
+        "expr": "worried",
+        "pose": "idle"
+       },
+       {
+        "who": "ollie",
+        "x": 0.7,
+        "expr": "cry",
+        "pose": "idle",
+        "face": -1
+       }
+      ],
+      "fx": [
+       "crowd"
+      ],
+      "zoom": 1.0
+     },
+     "end": 7.2
+    }
+   ]
+  },
+  {
+   "id": "s55",
+   "t0": 306.25,
+   "dur": 5.775,
+   "voice_at": 306.35,
+   "callouts": [],
+   "voice_dur": 5.525,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "arena",
+      "chars": [
+       {
+        "who": "brick",
+        "x": 0.62,
+        "expr": "happy",
+        "pose": "point",
+        "face": -1,
+        "talk": true
+       },
+       {
+        "who": "kai",
+        "x": 0.3,
+        "expr": "sad",
+        "pose": "idle",
+        "fx": [
+         "gloom"
+        ]
+       }
+      ],
+      "fx": [
+       "crowd"
+      ],
+      "bubble": {
+       "who": 0,
+       "text": "Even the teams don't want him!",
+       "at": 0
+      },
+      "zoom": 1.0
+     },
+     "end": 5.775
+    }
+   ]
+  },
+  {
+   "id": "s56",
+   "t0": 312.025,
+   "dur": 4.35,
+   "voice_at": 312.125,
+   "callouts": [],
+   "voice_dur": 4.1,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "arena",
+      "chars": [
+       {
+        "who": "principal",
+        "x": 0.5,
+        "expr": "worried",
+        "pose": "idle",
+        "talk": true
+       }
+      ],
+      "fx": [
+       "crowd"
+      ],
+      "bubble": {
+       "who": 0,
+       "text": "Anyone?",
+       "at": 0
+      },
+      "zoom": 1.0
+     },
+     "end": 4.35
+    }
+   ]
+  },
+  {
+   "id": "s57",
+   "t0": 316.375,
+   "dur": 3.35,
+   "voice_at": 316.475,
+   "callouts": [],
+   "voice_dur": 3.1,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "arena",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.5,
+        "expr": "sad",
+        "pose": "idle"
+       }
+      ],
+      "fx": [
+       "crowd",
+       "gloom"
+      ],
+      "cam": {
+       "zoom": 1.2,
+       "y": 0.45,
+       "move": "push"
+      },
+      "zoom": 1.0
+     },
+     "end": 3.35
+    }
+   ]
+  },
+  {
+   "id": "s58",
+   "t0": 319.725,
+   "dur": 3.6,
+   "voice_at": 319.825,
+   "callouts": [],
+   "voice_dur": 3.35,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "arena",
+      "chars": [
+       {
+        "who": "mira",
+        "x": 0.5,
+        "expr": "determined",
+        "pose": "wave"
+       }
+      ],
+      "fx": [
+       "crowd",
+       "spot"
+      ],
+      "at": [
+       "hand"
+      ],
+      "cam": {
+       "zoom": 1.15,
+       "move": "snap",
+       "at": 0
+      },
+      "zoom": 1.0,
+      "_t": [
+       2.08
+      ]
+     },
+     "end": 3.6
+    }
+   ]
+  },
+  {
+   "id": "s59",
+   "t0": 323.325,
+   "dur": 1.825,
+   "voice_at": 323.425,
+   "callouts": [],
+   "voice_dur": 1.575,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "arena",
+      "chars": [
+       {
+        "who": "mira",
+        "x": 0.5,
+        "expr": "determined",
+        "pose": "wave"
+       }
+      ],
+      "caption": [
+       [
+        "IT'S",
+        "w"
+       ],
+       [
+        "MIRA",
+        "y"
+       ]
+      ],
+      "fx": [
+       "spot"
+      ],
+      "zoom": 1.0
+     },
+     "end": 1.825
+    }
+   ]
+  },
+  {
+   "id": "s60",
+   "t0": 325.15,
+   "dur": 6.6,
+   "voice_at": 325.25,
+   "callouts": [],
+   "voice_dur": 6.35,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "arena",
+      "chars": [
+       {
+        "who": "mira",
+        "x": 0.5,
+        "expr": "scared",
+        "pose": "idle"
+       }
+      ],
+      "fx": [
+       "crowd",
+       "gasp"
+      ],
+      "cam": {
+       "zoom": 1.2,
+       "y": 0.45
+      },
+      "zoom": 1.0
+     },
+     "end": 6.6
+    }
+   ]
+  },
+  {
+   "id": "s61",
+   "t0": 331.75,
+   "dur": 6.875,
+   "voice_at": 331.85,
+   "callouts": [],
+   "voice_dur": 6.625,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "arena",
+      "chars": [
+       {
+        "who": "mira",
+        "x": 0.6,
+        "expr": "determined",
+        "pose": "idle",
+        "from": 0.15
+       },
+       {
+        "who": "kai",
+        "x": 0.8,
+        "expr": "surprised",
+        "pose": "idle",
+        "face": -1
+       }
+      ],
+      "fx": [
+       "crowd"
+      ],
+      "zoom": 1.0
+     },
+     "end": 6.875
+    }
+   ]
+  },
+  {
+   "id": "s62",
+   "t0": 338.625,
+   "dur": 6.2,
+   "voice_at": 338.725,
+   "callouts": [],
+   "voice_dur": 5.95,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "arena",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.38,
+        "expr": "love",
+        "pose": "hold",
+        "hold": "controller",
+        "blush": true
+       },
+       {
+        "who": "mira",
+        "x": 0.62,
+        "expr": "smirk",
+        "pose": "hold",
+        "hold": "controller",
+        "face": -1
+       }
+      ],
+      "bubble": {
+       "who": 1,
+       "text": "You hold it right now.",
+       "at": 0
+      },
+      "at": [
+       "whispers"
+      ],
+      "zoom": 1.0,
+      "_t": [
+       3.78
+      ]
+     },
+     "end": 6.2
+    }
+   ]
+  },
+  {
+   "id": "s63",
+   "t0": 344.825,
+   "dur": 5.15,
+   "voice_at": 344.925,
+   "callouts": [],
+   "voice_dur": 4.9,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "arena",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.2,
+        "expr": "determined",
+        "pose": "hold",
+        "hold": "controller"
+       },
+       {
+        "who": "mira",
+        "x": 0.36,
+        "expr": "determined",
+        "pose": "hold",
+        "hold": "controller"
+       },
+       {
+        "who": "brick",
+        "x": 0.66,
+        "expr": "smirk",
+        "pose": "hold",
+        "hold": "controller",
+        "face": -1
+       },
+       {
+        "who": "kid3",
+        "x": 0.82,
+        "expr": "smirk",
+        "pose": "hold",
+        "hold": "controller",
+        "face": -1
+       }
+      ],
+      "title": "FINAL \u00b7 ROUND 1",
+      "zoom": 1.0
+     },
+     "end": 5.15
+    }
+   ]
+  },
+  {
+   "id": "s64",
+   "t0": 349.975,
+   "dur": 6.875,
+   "voice_at": 350.075,
+   "callouts": [],
+   "voice_dur": 6.625,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "arena",
+      "chars": [
+       {
+        "who": "brick",
+        "x": 0.5,
+        "expr": "happy",
+        "pose": "up"
+       }
+      ],
+      "fx": [
+       "crowd",
+       "confetti"
+      ],
+      "bubble": {
+       "who": 0,
+       "text": "BRICK! BRICK!",
+       "kind": "shout",
+       "at": 0
+      },
+      "zoom": 1.0
+     },
+     "end": 6.875
+    }
+   ]
+  },
+  {
+   "id": "s65",
+   "t0": 356.85,
+   "dur": 3.725,
+   "voice_at": 356.95,
+   "callouts": [],
+   "voice_dur": 3.475,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "arena",
+      "chars": [
+       {
+        "who": "mira",
+        "x": 0.55,
+        "expr": "determined",
+        "pose": "idle",
+        "talk": true
+       }
+      ],
+      "bubble": {
+       "who": 0,
+       "text": "Now.",
+       "at": 0
+      },
+      "cam": {
+       "zoom": 1.3,
+       "y": 0.42,
+       "move": "still"
+      },
+      "zoom": 1.0
+     },
+     "end": 3.725
+    }
+   ]
+  },
+  {
+   "id": "s66",
+   "t0": 360.575,
+   "dur": 7.8,
+   "voice_at": 360.675,
+   "callouts": [],
+   "voice_dur": 7.55,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "arena",
+      "chars": [
+       {
+        "who": "mira",
+        "x": 0.5,
+        "expr": "determined",
+        "pose": "hold",
+        "hold": "controller"
+       }
+      ],
+      "fx": [
+       "speed",
+       "sparkle"
+      ],
+      "cam": {
+       "zoom": 1.15,
+       "move": "push"
+      },
+      "zoom": 1.0
+     },
+     "end": 7.8
+    }
+   ]
+  },
+  {
+   "id": "s67",
+   "t0": 368.375,
+   "dur": 5.55,
+   "voice_at": 368.475,
+   "callouts": [],
+   "voice_dur": 5.3,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "arena",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.5,
+        "expr": "shock",
+        "pose": "up"
+       }
+      ],
+      "caption": [
+       [
+        "THE MOTH",
+        "y"
+       ],
+       [
+        "SPIRAL",
+        "y"
+       ]
+      ],
+      "fx": [
+       "gasp"
+      ],
+      "zoom": 1.0
+     },
+     "end": 5.55
+    }
+   ]
+  },
+  {
+   "id": "s68",
+   "t0": 373.925,
+   "dur": 6.8,
+   "voice_at": 374.025,
+   "callouts": [],
+   "voice_dur": 6.55,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "arena",
+      "chars": [
+       {
+        "who": "brick",
+        "x": 0.5,
+        "expr": "shock",
+        "pose": "up",
+        "fx": [
+         "exclaim"
+        ]
+       }
+      ],
+      "cam": {
+       "zoom": 1.15,
+       "shake": 1,
+       "shake_at": 0
+      },
+      "bubble": {
+       "who": 0,
+       "text": "Only ONE person can do that.",
+       "at": 0
+      },
+      "zoom": 1.0
+     },
+     "end": 6.8
+    }
+   ]
+  },
+  {
+   "id": "s69",
+   "t0": 380.725,
+   "dur": 7.625,
+   "voice_at": 380.825,
+   "callouts": [],
+   "voice_dur": 7.375,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "arena",
+      "chars": [
+       {
+        "who": "zara",
+        "x": 0.5,
+        "expr": "shock",
+        "pose": "hold",
+        "hold": "phone"
+       }
+      ],
+      "fx": [
+       "crowd"
+      ],
+      "zoom": 1.0
+     },
+     "end": 7.625
+    }
+   ]
+  },
+  {
+   "id": "s70",
+   "t0": 388.35,
+   "dur": 6.05,
+   "voice_at": 388.45,
+   "callouts": [],
+   "voice_dur": 5.8,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "arena",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.4,
+        "expr": "determined",
+        "pose": "hold",
+        "hold": "controller"
+       },
+       {
+        "who": "mira",
+        "x": 0.62,
+        "expr": "smirk",
+        "pose": "idle",
+        "face": -1
+       }
+      ],
+      "cam": {
+       "zoom": 1.2
+      },
+      "zoom": 1.0
+     },
+     "end": 6.05
+    }
+   ]
+  },
+  {
+   "id": "s71",
+   "t0": 394.4,
+   "dur": 6.225,
+   "voice_at": 394.5,
+   "callouts": [],
+   "voice_dur": 5.975,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "arena",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.5,
+        "expr": "determined",
+        "pose": "hold",
+        "hold": "controller"
+       }
+      ],
+      "fx": [
+       "spot"
+      ],
+      "cam": {
+       "zoom": 1.3,
+       "y": 0.45,
+       "move": "push"
+      },
+      "zoom": 1.0
+     },
+     "end": 6.225
+    }
+   ]
+  },
+  {
+   "id": "s72",
+   "t0": 400.625,
+   "dur": 2.625,
+   "voice_at": 400.725,
+   "callouts": [],
+   "voice_dur": 2.375,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "arena",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.4,
+        "expr": "happy",
+        "pose": "up"
+       },
+       {
+        "who": "mira",
+        "x": 0.62,
+        "expr": "happy",
+        "pose": "up",
+        "face": -1
+       }
+      ],
+      "fx": [
+       "confetti",
+       "crowd"
+      ],
+      "at": [
+       "win"
+      ],
+      "cam": {
+       "zoom": 1.15,
+       "move": "snap",
+       "at": 0
+      },
+      "zoom": 1.0,
+      "_t": [
+       1.54
+      ]
+     },
+     "end": 2.625
+    }
+   ]
+  },
+  {
+   "id": "s73",
+   "t0": 403.25,
+   "dur": 8.35,
+   "voice_at": 403.35,
+   "callouts": [],
+   "voice_dur": 8.1,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "arena",
+      "chars": [
+       {
+        "who": "principal",
+        "x": 0.5,
+        "expr": "happy",
+        "pose": "up"
+       }
+      ],
+      "fx": [
+       "confetti",
+       "crowd"
+      ],
+      "zoom": 1.0
+     },
+     "end": 8.35
+    }
+   ]
+  },
+  {
+   "id": "s74",
+   "t0": 411.6,
+   "dur": 4.625,
+   "voice_at": 411.7,
+   "callouts": [],
+   "voice_dur": 4.375,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "arena",
+      "chars": [
+       {
+        "who": "mira",
+        "x": 0.5,
+        "expr": "shy",
+        "pose": "idle"
+       }
+      ],
+      "fx": [
+       "crowd"
+      ],
+      "cam": {
+       "zoom": 1.2,
+       "y": 0.42
+      },
+      "zoom": 1.0
+     },
+     "end": 4.625
+    }
+   ]
+  },
+  {
+   "id": "s75",
+   "t0": 416.225,
+   "dur": 5.375,
+   "voice_at": 416.325,
+   "callouts": [],
+   "voice_dur": 5.125,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "arena",
+      "chars": [
+       {
+        "who": "zara",
+        "x": 0.35,
+        "expr": "surprised",
+        "pose": "point",
+        "hold": "phone",
+        "talk": true
+       },
+       {
+        "who": "mira",
+        "x": 0.65,
+        "expr": "worried",
+        "pose": "idle",
+        "face": -1
+       }
+      ],
+      "bubble": {
+       "who": 0,
+       "text": "Are you... Ghostmoth?",
+       "at": 0
+      },
+      "zoom": 1.0
+     },
+     "end": 5.375
+    }
+   ]
+  },
+  {
+   "id": "s76",
+   "t0": 421.6,
+   "dur": 5.325,
+   "voice_at": 421.7,
+   "callouts": [],
+   "voice_dur": 5.075,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "arena",
+      "chars": [
+       {
+        "who": "mira",
+        "x": 0.62,
+        "expr": "worried",
+        "pose": "idle",
+        "face": -1,
+        "look": -0.8
+       },
+       {
+        "who": "kai",
+        "x": 0.35,
+        "expr": "determined",
+        "pose": "idle"
+       }
+      ],
+      "zoom": 1.0
+     },
+     "end": 5.325
+    }
+   ]
+  },
+  {
+   "id": "s77",
+   "t0": 426.925,
+   "dur": 6.975,
+   "voice_at": 427.025,
+   "callouts": [],
+   "voice_dur": 6.725,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "arena",
+      "chars": [
+       {
+        "who": "mira",
+        "x": 0.5,
+        "expr": "happy",
+        "pose": "idle"
+       }
+      ],
+      "cam": {
+       "zoom": 1.3,
+       "y": 0.42
+      },
+      "zoom": 1.0
+     },
+     "end": 6.975
+    }
+   ]
+  },
+  {
+   "id": "s78",
+   "t0": 433.9,
+   "dur": 2.775,
+   "voice_at": 434.0,
+   "callouts": [],
+   "voice_dur": 2.525,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "arena",
+      "chars": [
+       {
+        "who": "mira",
+        "x": 0.62,
+        "expr": "proud",
+        "pose": "point",
+        "face": -1,
+        "talk": true
+       },
+       {
+        "who": "kai",
+        "x": 0.35,
+        "expr": "shock",
+        "pose": "idle",
+        "blush": true
+       }
+      ],
+      "fx": [
+       "confetti"
+      ],
+      "bubble": {
+       "who": 0,
+       "text": "But Kai made the winning shot.",
+       "at": 0
+      },
+      "zoom": 1.0
+     },
+     "end": 2.775
+    }
+   ]
+  },
+  {
+   "id": "s79",
+   "t0": 436.675,
+   "dur": 5.625,
+   "voice_at": 436.775,
+   "callouts": [],
+   "voice_dur": 5.375,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "arena",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.5,
+        "expr": "happy",
+        "pose": "up"
+       }
+      ],
+      "fx": [
+       "crowd",
+       "confetti",
+       "sparkle"
+      ],
+      "bubble": {
+       "text": "KAI! KAI! KAI!",
+       "kind": "shout",
+       "at": 0
+      },
+      "zoom": 1.0
+     },
+     "end": 5.625
+    }
+   ]
+  },
+  {
+   "id": "s80",
+   "t0": 442.3,
+   "dur": 6.325,
+   "voice_at": 442.4,
+   "callouts": [],
+   "voice_dur": 6.075,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "arena",
+      "chars": [
+       {
+        "who": "brick",
+        "x": 0.62,
+        "expr": "shy",
+        "pose": "idle",
+        "face": -1
+       },
+       {
+        "who": "kai",
+        "x": 0.38,
+        "expr": "surprised",
+        "pose": "idle"
+       }
+      ],
+      "bubble": {
+       "who": 0,
+       "text": "...Teach me the spiral?",
+       "at": 0
+      },
+      "zoom": 1.0
+     },
+     "end": 6.325
+    }
+   ]
+  },
+  {
+   "id": "s81",
+   "t0": 448.625,
+   "dur": 6.725,
+   "voice_at": 448.725,
+   "callouts": [],
+   "voice_dur": 6.475,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "arena",
+      "chars": [
+       {
+        "who": "mira",
+        "x": 0.38,
+        "expr": "smirk",
+        "pose": "idle",
+        "talk": true
+       },
+       {
+        "who": "brick",
+        "x": 0.66,
+        "expr": "shock",
+        "pose": "hold",
+        "hold": "controller",
+        "face": -1
+       }
+      ],
+      "zoom": 1.0
+     },
+     "end": 6.725
+    }
+   ]
+  },
+  {
+   "id": "s82",
+   "t0": 455.35,
+   "dur": 3.725,
+   "voice_at": 455.45,
+   "callouts": [],
+   "voice_dur": 3.475,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "bedroom",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.5,
+        "expr": "surprised",
+        "pose": "hold",
+        "hold": "phone"
+       }
+      ],
+      "tint": "night",
+      "fx": [
+       "sparkle"
+      ],
+      "at": [
+       "Ghostmoth"
+      ],
+      "zoom": 1.0,
+      "_t": [
+       1.8200000000000003
+      ]
+     },
+     "end": 3.725
+    }
+   ]
+  },
+  {
+   "id": "s83",
+   "t0": 459.075,
+   "dur": 7.3,
+   "voice_at": 459.175,
+   "callouts": [],
+   "voice_dur": 7.05,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "bedroom",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.5,
+        "expr": "shy",
+        "pose": "hold",
+        "hold": "phone"
+       }
+      ],
+      "tint": "night",
+      "zoom": 1.0
+     },
+     "end": 7.3
+    }
+   ]
+  },
+  {
+   "id": "s84",
+   "t0": 466.375,
+   "dur": 1.85,
+   "voice_at": 466.475,
+   "callouts": [],
+   "voice_dur": 1.6,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "night",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.5,
+        "expr": "love",
+        "pose": "idle",
+        "blush": true
+       }
+      ],
+      "bubble": {
+       "text": "I promise.",
+       "at": 0
+      },
+      "fx": [
+       "hearts"
+      ],
+      "zoom": 1.0
+     },
+     "end": 1.85
+    }
+   ]
+  },
+  {
+   "id": "s85",
+   "t0": 468.225,
+   "dur": 10.225,
+   "voice_at": 468.325,
+   "callouts": [],
+   "voice_dur": 9.975,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "bedroom",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.5,
+        "expr": "love",
+        "pose": "up",
+        "fx": [
+         "hearts"
+        ]
+       }
+      ],
+      "tint": "night",
+      "fx": [
+       "hearts"
+      ],
+      "props": [
+       {
+        "kind": "milk",
+        "x": 0.25,
+        "y": 0.82
+       },
+       {
+        "kind": "milk",
+        "x": 0.3,
+        "y": 0.82
+       }
+      ],
+      "zoom": 1.0
+     },
+     "end": 10.225
+    }
+   ]
+  },
+  {
+   "id": "s86",
+   "t0": 478.45,
+   "dur": 5.15,
+   "voice_at": 478.55,
+   "callouts": [],
+   "voice_dur": 4.9,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "schoolfront",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.38,
+        "expr": "happy",
+        "pose": "wave"
+       },
+       {
+        "who": "mira",
+        "x": 0.62,
+        "expr": "happy",
+        "pose": "wave",
+        "face": -1
+       }
+      ],
+      "tint": "sunset",
+      "fx": [
+       "sparkle"
+      ],
+      "caption": [
+       [
+        "WOULD YOU",
+        "w"
+       ],
+       [
+        "KEEP THE SECRET?",
+        "y"
+       ]
+      ],
+      "zoom": 1.0
+     },
+     "end": 5.15
+    }
+   ]
+  },
+  {
+   "id": "s87",
+   "t0": 483.6,
+   "dur": 5.2,
+   "voice_at": 483.7,
+   "callouts": [],
+   "voice_dur": 4.95,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "card",
+      "lines": [
+       [
+        "PLOT TWIST",
+        "y"
+       ],
+       [
+        "YOU",
+        "w"
+       ],
+       [
+        "SUBSCRIBE",
+        "r"
+       ]
+      ],
+      "char": "mira",
+      "expr": "smirk",
+      "pose": "wave",
+      "zoom": 1.0
+     },
+     "end": 5.2
+    }
+   ]
+  }
+ ]
+}

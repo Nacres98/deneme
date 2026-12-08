@@ -1,0 +1,2604 @@
+{
+ "title": "What If the Quiet Girl Was Secretly a Gaming Legend?",
+ "theme": "story",
+ "brand": "PLOT TWIST YOU",
+ "brand_mark": false,
+ "callouts": false,
+ "width": 1920,
+ "height": 1080,
+ "fps": 30,
+ "voice_draft": {
+  "engine": "kokoro",
+  "voice": "af_heart",
+  "speed": 1.0
+ },
+ "music": {
+  "on": true,
+  "db": -26
+ },
+ "pad": 0.25,
+ "subtitles": true,
+ "ambient": false,
+ "max_still": 5.0,
+ "mascot": {
+  "on": false
+ },
+ "callouts_numeric": false,
+ "callout_skip": [],
+ "sub_fix": {
+  "ru ghost moth": "are you... Ghostmoth",
+  "ghost moths": "Ghostmoth's",
+  "ghost moth": "Ghostmoth",
+  "meyer a": "Mira's",
+  "myra": "Mira",
+  "myras": "Mira"
+ },
+ "scenes": [
+  {
+   "id": "s01",
+   "text": "What if the quietest girl in your class never said a single word?",
+   "visual": {
+    "type": "shot",
+    "set": "classroom",
+    "chars": [
+     {
+      "who": "mira",
+      "x": 0.5,
+      "expr": "shy",
+      "pose": "idle",
+      "look": -0.6
+     }
+    ],
+    "caption": [
+     [
+      "WHAT IF",
+      "w"
+     ],
+     [
+      "THE QUIET GIRL",
+      "y"
+     ]
+    ],
+    "cam": {
+     "zoom": 1.08
+    },
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s02",
+   "text": "But online... she was the most famous gamer in the whole world?",
+   "visual": {
+    "type": "shot",
+    "set": "bedroom",
+    "chars": [
+     {
+      "who": "mira",
+      "x": 0.42,
+      "expr": "determined",
+      "pose": "hold",
+      "hold": "controller"
+     }
+    ],
+    "tint": "night",
+    "fx": [
+     "sparkle"
+    ],
+    "caption": [
+     [
+      "WAS SECRETLY",
+      "w"
+     ],
+     [
+      "A GAMING LEGEND?",
+      "r"
+     ]
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s03",
+   "text": "And you were the only person who found out.",
+   "visual": {
+    "type": "shot",
+    "set": "library",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.35,
+      "expr": "shock",
+      "pose": "up",
+      "fx": [
+       "exclaim"
+      ]
+     },
+     {
+      "who": "mira",
+      "x": 0.68,
+      "expr": "scared",
+      "pose": "idle",
+      "face": -1
+     }
+    ],
+    "cam": {
+     "zoom": 1.12,
+     "move": "snap",
+     "at": 0,
+     "x": 0.5
+    },
+    "at": [
+     "only"
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s04",
+   "text": "So stay until the very end, because one tiny secret is about to turn your whole school upside down.",
+   "visual": {
+    "type": "shot",
+    "set": "schoolfront",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.5,
+      "expr": "determined",
+      "pose": "hips"
+     }
+    ],
+    "fx": [
+     "sparkle"
+    ],
+    "cam": {
+     "zoom": 1.1,
+     "move": "pull"
+    },
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s05",
+   "text": "You're Kai. And you are, without a doubt, the worst gamer at Maple Grove Middle.",
+   "visual": {
+    "type": "card",
+    "lines": [
+     [
+      "YOU'RE",
+      "w"
+     ],
+     [
+      "KAI",
+      "y"
+     ]
+    ],
+    "char": "kai",
+    "expr": "happy",
+    "pose": "wave",
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s06",
+   "text": "Every day after school, you play Sky Rush. Every day, you lose.",
+   "visual": {
+    "type": "shot",
+    "set": "bedroom",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.55,
+      "expr": "determined",
+      "pose": "hold",
+      "hold": "controller"
+     }
+    ],
+    "title": "EVERY. SINGLE. DAY.",
+    "at": [
+     "lose"
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "GAME OVER?! AGAIN?!",
+     "kind": "shout",
+     "at": 0
+    },
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s07",
+   "text": "Your hero is a player called Ghostmoth. The number one Sky Rush player on Earth.",
+   "visual": {
+    "type": "shot",
+    "set": "bedroom",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.3,
+      "expr": "love",
+      "pose": "hold",
+      "hold": "phone",
+      "fx": [
+       "hearts"
+      ]
+     }
+    ],
+    "props": [
+     {
+      "kind": "bigscreen",
+      "x": 0.68,
+      "y": 0.42,
+      "s": 1.2
+     }
+    ],
+    "bubble": {
+     "text": "GHOSTMOTH · RANK #1",
+     "kind": "say",
+     "at": 0,
+     "size": 42
+    },
+    "at": [
+     "Ghostmoth"
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s08",
+   "text": "Nobody knows Ghostmoth's real name. Nobody has ever seen their face. Ten million fans, and zero photos.",
+   "visual": {
+    "type": "shot",
+    "set": "night",
+    "chars": [
+     {
+      "who": "kid1",
+      "x": 0.2,
+      "expr": "surprised",
+      "pose": "idle"
+     },
+     {
+      "who": "kid2",
+      "x": 0.5,
+      "expr": "love",
+      "pose": "idle"
+     },
+     {
+      "who": "kid3",
+      "x": 0.8,
+      "expr": "surprised",
+      "pose": "idle",
+      "face": -1
+     }
+    ],
+    "fx": [
+     "sparkle"
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s09",
+   "text": "At school, you sit in front of Mira. Long black hair. Giant white headphones. Always.",
+   "visual": {
+    "type": "shot",
+    "set": "classroom",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.35,
+      "expr": "normal",
+      "pose": "idle",
+      "look": 0.8
+     },
+     {
+      "who": "mira",
+      "x": 0.7,
+      "expr": "normal",
+      "pose": "idle",
+      "face": -1,
+      "look": 0.5
+     }
+    ],
+    "title": "ROOM 12",
+    "cam": {
+     "zoom": 1.12,
+     "x": 0.65
+    },
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s10",
+   "text": "In three years, you have heard Mira say exactly zero words.",
+   "visual": {
+    "type": "shot",
+    "set": "classroom",
+    "chars": [
+     {
+      "who": "mira",
+      "x": 0.5,
+      "expr": "shy",
+      "pose": "idle"
+     }
+    ],
+    "caption": [
+     [
+      "WORDS SPOKEN:",
+      "w"
+     ],
+     [
+      "0",
+      "y"
+     ]
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s11",
+   "text": "Your best friend Ollie has a theory. \"She's a spy,\" he whispers. \"Those headphones are for secret missions.\"",
+   "visual": {
+    "type": "shot",
+    "set": "hallway",
+    "chars": [
+     {
+      "who": "ollie",
+      "x": 0.35,
+      "expr": "talk",
+      "pose": "point",
+      "talk": true
+     },
+     {
+      "who": "kai",
+      "x": 0.68,
+      "expr": "normal",
+      "pose": "idle",
+      "face": -1
+     }
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "She's a SPY.",
+     "at": 0
+    },
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s12",
+   "text": "\"Ollie, she's twelve.\" \"Exactly,\" he says. \"Nobody suspects a twelve-year-old.\"",
+   "visual": {
+    "type": "shot",
+    "set": "hallway",
+    "chars": [
+     {
+      "who": "ollie",
+      "x": 0.35,
+      "expr": "smirk",
+      "pose": "cross"
+     },
+     {
+      "who": "kai",
+      "x": 0.68,
+      "expr": "normal",
+      "pose": "facepalm",
+      "face": -1
+     }
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Exactly.",
+     "at": 0
+    },
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s13",
+   "text": "Then on Monday, Principal Hawthorne makes an announcement that changes everything.",
+   "visual": {
+    "type": "shot",
+    "set": "classroom",
+    "chars": [
+     {
+      "who": "principal",
+      "x": 0.5,
+      "expr": "talk",
+      "pose": "hips",
+      "talk": true
+     }
+    ],
+    "title": "MONDAY · 8:02 AM",
+    "fx": [
+     "speed"
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s14",
+   "text": "\"For the first time ever, Maple Grove will host a Sky Rush tournament! The winners play on the big screen. In front of the whole school!\"",
+   "visual": {
+    "type": "shot",
+    "set": "gym",
+    "chars": [
+     {
+      "who": "principal",
+      "x": 0.5,
+      "expr": "proud",
+      "pose": "up",
+      "talk": true
+     }
+    ],
+    "fx": [
+     "confetti"
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "SKY RUSH TOURNAMENT!",
+     "kind": "shout",
+     "at": 0
+    },
+    "at": [
+     "tournament"
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s15",
+   "text": "The gym explodes. Everybody cheers. Except you. You feel sick.",
+   "visual": {
+    "type": "shot",
+    "set": "gym",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.5,
+      "expr": "worried",
+      "pose": "idle"
+     }
+    ],
+    "fx": [
+     "crowd"
+    ],
+    "at": [
+     "Except"
+    ],
+    "cam": {
+     "zoom": 1.15,
+     "y": 0.4
+    },
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s16",
+   "text": "Because it's a team tournament. Two players per team. And nobody wants the worst gamer at Maple Grove.",
+   "visual": {
+    "type": "shot",
+    "set": "hallway",
+    "chars": [
+     {
+      "who": "kid1",
+      "x": 0.2,
+      "expr": "smirk",
+      "pose": "idle",
+      "face": 1
+     },
+     {
+      "who": "kai",
+      "x": 0.5,
+      "expr": "sad",
+      "pose": "idle",
+      "fx": [
+       "gloom"
+      ]
+     },
+     {
+      "who": "kid2",
+      "x": 0.8,
+      "expr": "smirk",
+      "pose": "idle",
+      "face": -1
+     }
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s17",
+   "text": "Especially not Brick. Brick is the school's best player, and he never lets you forget it.",
+   "visual": {
+    "type": "shot",
+    "set": "hallway",
+    "chars": [
+     {
+      "who": "brick",
+      "x": 0.62,
+      "expr": "smirk",
+      "pose": "cross"
+     },
+     {
+      "who": "kai",
+      "x": 0.3,
+      "expr": "worried",
+      "pose": "idle"
+     }
+    ],
+    "at": [
+     "Brick"
+    ],
+    "cam": {
+     "zoom": 1.12,
+     "x": 0.6
+    },
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s18",
+   "text": "\"Hey Kai! I saw your score last night. My grandma plays better than that. And she plays with her elbows.\"",
+   "visual": {
+    "type": "shot",
+    "set": "hallway",
+    "chars": [
+     {
+      "who": "brick",
+      "x": 0.62,
+      "expr": "talk",
+      "pose": "point",
+      "talk": true,
+      "face": -1
+     },
+     {
+      "who": "kai",
+      "x": 0.3,
+      "expr": "sad",
+      "pose": "idle"
+     }
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "My grandma plays better!",
+     "at": 0
+    },
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s19",
+   "text": "Zara, who knows every secret in school before it even happens, laughs so hard she drops her phone.",
+   "visual": {
+    "type": "shot",
+    "set": "hallway",
+    "chars": [
+     {
+      "who": "zara",
+      "x": 0.5,
+      "expr": "happy",
+      "pose": "hold",
+      "hold": "phone"
+     }
+    ],
+    "fx": [
+     "sparkle"
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s20",
+   "text": "At lunch, you hide in the library. It's the only place nobody laughs at you.",
+   "visual": {
+    "type": "shot",
+    "set": "library",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.4,
+      "expr": "sad",
+      "pose": "hold",
+      "hold": "tray"
+     }
+    ],
+    "title": "LUNCH · LIBRARY",
+    "cam": {
+     "zoom": 1.08
+    },
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s21",
+   "text": "But today, someone else is there. In the back corner. Mira.",
+   "visual": {
+    "type": "shot",
+    "set": "library",
+    "chars": [
+     {
+      "who": "mira",
+      "x": 0.7,
+      "expr": "determined",
+      "pose": "hold",
+      "hold": "laptop"
+     }
+    ],
+    "at": [
+     "Mira"
+    ],
+    "cam": {
+     "zoom": 1.18,
+     "x": 0.65,
+     "move": "push"
+    },
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s22",
+   "text": "She's playing Sky Rush on a laptop. Her fingers are moving so fast they look blurry.",
+   "visual": {
+    "type": "shot",
+    "set": "library",
+    "chars": [
+     {
+      "who": "mira",
+      "x": 0.6,
+      "expr": "determined",
+      "pose": "hold",
+      "hold": "laptop"
+     }
+    ],
+    "fx": [
+     "speed"
+    ],
+    "cam": {
+     "zoom": 1.25,
+     "x": 0.6,
+     "y": 0.55
+    },
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s23",
+   "text": "You lean in. Just a little. And you see the name in the corner of her screen.",
+   "visual": {
+    "type": "shot",
+    "set": "library",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.35,
+      "expr": "surprised",
+      "pose": "idle",
+      "look": 1.0
+     },
+     {
+      "who": "mira",
+      "x": 0.62,
+      "expr": "determined",
+      "pose": "hold",
+      "hold": "laptop",
+      "face": -1
+     }
+    ],
+    "cam": {
+     "zoom": 1.15
+    },
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s24",
+   "text": "Ghostmoth.",
+   "visual": {
+    "type": "shot",
+    "set": "library",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.5,
+      "expr": "shock",
+      "pose": "up"
+     }
+    ],
+    "caption": [
+     [
+      "GHOSTMOTH",
+      "y"
+     ]
+    ],
+    "fx": [
+     "gasp"
+    ],
+    "cam": {
+     "zoom": 1.2,
+     "move": "snap",
+     "at": 0
+    },
+    "at": [
+     "Ghostmoth"
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s25",
+   "text": "You gasp so loudly the librarian shushes you from three rooms away.",
+   "visual": {
+    "type": "shot",
+    "set": "library",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.4,
+      "expr": "shock",
+      "pose": "up"
+     },
+     {
+      "who": "mira",
+      "x": 0.65,
+      "expr": "scared",
+      "pose": "idle",
+      "face": -1,
+      "fx": [
+       "exclaim"
+      ]
+     }
+    ],
+    "cam": {
+     "zoom": 1.1,
+     "shake": 1,
+     "shake_at": 0
+    },
+    "at": [
+     "gasp"
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s26",
+   "text": "Mira slams the laptop shut. She looks at you. And for the first time ever... she speaks.",
+   "visual": {
+    "type": "shot",
+    "set": "library",
+    "chars": [
+     {
+      "who": "mira",
+      "x": 0.55,
+      "expr": "scared",
+      "pose": "idle"
+     }
+    ],
+    "cam": {
+     "zoom": 1.25,
+     "y": 0.42
+    },
+    "at": [
+     "slams",
+     "speaks"
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s27",
+   "text": "\"Please. Don't tell anyone.\"",
+   "visual": {
+    "type": "shot",
+    "set": "library",
+    "chars": [
+     {
+      "who": "mira",
+      "x": 0.55,
+      "expr": "worried",
+      "pose": "idle",
+      "talk": true
+     }
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Please. Don't tell anyone.",
+     "at": 0
+    },
+    "cam": {
+     "zoom": 1.3,
+     "y": 0.4,
+     "move": "still"
+    },
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s28",
+   "text": "Her voice is tiny. Like she hasn't used it in a while.",
+   "visual": {
+    "type": "shot",
+    "set": "library",
+    "chars": [
+     {
+      "who": "mira",
+      "x": 0.6,
+      "expr": "shy",
+      "pose": "idle",
+      "look": -0.7
+     },
+     {
+      "who": "kai",
+      "x": 0.3,
+      "expr": "surprised",
+      "pose": "idle"
+     }
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s29",
+   "text": "\"You're... Ghostmoth? THE Ghostmoth?\" She nods. \"If people find out, everyone will stare. I can't do stares.\"",
+   "visual": {
+    "type": "shot",
+    "set": "library",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.35,
+      "expr": "surprised",
+      "pose": "point",
+      "talk": true
+     },
+     {
+      "who": "mira",
+      "x": 0.65,
+      "expr": "worried",
+      "pose": "idle",
+      "face": -1
+     }
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "I can't do stares.",
+     "at": 0
+    },
+    "at": [
+     "stare"
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s30",
+   "text": "You think about it. This is the biggest secret in the history of Maple Grove. Zara would trade her whole phone for it.",
+   "visual": {
+    "type": "shot",
+    "set": "library",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.5,
+      "expr": "think",
+      "pose": "think"
+     }
+    ],
+    "fx": [
+     "sparkle"
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Biggest. Secret. Ever.",
+     "kind": "think",
+     "at": 0
+    },
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s31",
+   "text": "And then you hold out your pinky. \"I promise.\"",
+   "visual": {
+    "type": "shot",
+    "set": "library",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.38,
+      "expr": "determined",
+      "pose": "point"
+     },
+     {
+      "who": "mira",
+      "x": 0.62,
+      "expr": "surprised",
+      "pose": "idle",
+      "face": -1
+     }
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "I promise.",
+     "at": 0
+    },
+    "at": [
+     "promise"
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s32",
+   "text": "Mira stares at your pinky like it's a strange bug. Then, very slowly, she hooks it with hers.",
+   "visual": {
+    "type": "shot",
+    "set": "library",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.42,
+      "expr": "happy",
+      "pose": "point"
+     },
+     {
+      "who": "mira",
+      "x": 0.58,
+      "expr": "shy",
+      "pose": "point",
+      "face": -1,
+      "blush": true
+     }
+    ],
+    "cam": {
+     "zoom": 1.3,
+     "y": 0.55
+    },
+    "at": [
+     "hooks"
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s33",
+   "text": "And then she says the second thing you have ever heard her say.",
+   "visual": {
+    "type": "shot",
+    "set": "library",
+    "chars": [
+     {
+      "who": "mira",
+      "x": 0.6,
+      "expr": "smirk",
+      "pose": "idle"
+     }
+    ],
+    "cam": {
+     "zoom": 1.15
+    },
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s34",
+   "text": "\"You hold your controller wrong.\"",
+   "visual": {
+    "type": "shot",
+    "set": "library",
+    "chars": [
+     {
+      "who": "mira",
+      "x": 0.6,
+      "expr": "smirk",
+      "pose": "idle",
+      "talk": true
+     },
+     {
+      "who": "kai",
+      "x": 0.3,
+      "expr": "shock",
+      "pose": "idle",
+      "fx": [
+       "question"
+      ]
+     }
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "You hold your controller wrong.",
+     "at": 0
+    },
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s35",
+   "text": "So that's how it starts. Every lunch, in the library, the world's best gamer secretly trains the world's worst one.",
+   "visual": {
+    "type": "shot",
+    "set": "library",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.38,
+      "expr": "determined",
+      "pose": "hold",
+      "hold": "controller"
+     },
+     {
+      "who": "mira",
+      "x": 0.64,
+      "expr": "normal",
+      "pose": "point",
+      "face": -1
+     }
+    ],
+    "title": "DAY 1",
+    "at": [
+     "trains"
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s36",
+   "text": "Day one: you lose forty times. Mira doesn't say anything. She just writes notes on a tiny pink notebook.",
+   "visual": {
+    "type": "shot",
+    "set": "library",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.38,
+      "expr": "cry",
+      "pose": "hold",
+      "hold": "controller"
+     },
+     {
+      "who": "mira",
+      "x": 0.64,
+      "expr": "normal",
+      "pose": "hold",
+      "hold": "book",
+      "face": -1
+     }
+    ],
+    "title": "DAY 1 · 40 LOSSES",
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s37",
+   "text": "Day five: you lose only twenty times. Mira nods once. Ollie says a nod from her is like a parade from anyone else.",
+   "visual": {
+    "type": "shot",
+    "set": "library",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.35,
+      "expr": "happy",
+      "pose": "hold",
+      "hold": "controller"
+     },
+     {
+      "who": "mira",
+      "x": 0.6,
+      "expr": "smirk",
+      "pose": "idle",
+      "face": -1
+     },
+     {
+      "who": "ollie",
+      "x": 0.85,
+      "expr": "happy",
+      "pose": "up",
+      "face": -1
+     }
+    ],
+    "title": "DAY 5 · 20 LOSSES",
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s38",
+   "text": "Oh, right. Ollie found out on day two. He climbed in through the library window, because \"spies use windows.\"",
+   "visual": {
+    "type": "shot",
+    "set": "library",
+    "chars": [
+     {
+      "who": "ollie",
+      "x": 0.5,
+      "expr": "proud",
+      "pose": "up",
+      "fx": [
+       "sparkle"
+      ]
+     }
+    ],
+    "title": "DAY 2",
+    "cam": {
+     "zoom": 1.15
+    },
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s39",
+   "text": "Day ten. You play Brick's little brother online. And you win.",
+   "visual": {
+    "type": "shot",
+    "set": "bedroom",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.5,
+      "expr": "shock",
+      "pose": "up",
+      "hold": "controller"
+     }
+    ],
+    "title": "DAY 10",
+    "fx": [
+     "confetti"
+    ],
+    "at": [
+     "win"
+    ],
+    "cam": {
+     "zoom": 1.1,
+     "move": "snap",
+     "at": 0
+    },
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s40",
+   "text": "You scream so loudly your mom runs in with a frying pan.",
+   "visual": {
+    "type": "shot",
+    "set": "bedroom",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.35,
+      "expr": "happy",
+      "pose": "up"
+     },
+     {
+      "who": "mom",
+      "x": 0.7,
+      "expr": "shock",
+      "pose": "hips",
+      "face": -1,
+      "fx": [
+       "exclaim"
+      ]
+     }
+    ],
+    "at": [
+     "mom"
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s41",
+   "text": "And something else happens too. Mira starts talking. Not a lot. But to you.",
+   "visual": {
+    "type": "shot",
+    "set": "library",
+    "chars": [
+     {
+      "who": "mira",
+      "x": 0.6,
+      "expr": "happy",
+      "pose": "idle",
+      "talk": true
+     },
+     {
+      "who": "kai",
+      "x": 0.35,
+      "expr": "love",
+      "pose": "idle",
+      "blush": true
+     }
+    ],
+    "fx": [
+     "hearts"
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s42",
+   "text": "She tells you she started playing when her family moved four times in two years. New schools are scary. But in Sky Rush, the sky is the same everywhere.",
+   "visual": {
+    "type": "shot",
+    "set": "night",
+    "chars": [
+     {
+      "who": "mira",
+      "x": 0.5,
+      "expr": "shy",
+      "pose": "idle",
+      "look": 0.5
+     }
+    ],
+    "fx": [
+     "sparkle"
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s43",
+   "text": "You tell her you're scared of being laughed at. She says, \"Me too.\" And it's the nicest thing anyone's ever said to you.",
+   "visual": {
+    "type": "shot",
+    "set": "park",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.38,
+      "expr": "shy",
+      "pose": "idle",
+      "blush": true
+     },
+     {
+      "who": "mira",
+      "x": 0.62,
+      "expr": "shy",
+      "pose": "idle",
+      "face": -1,
+      "blush": true
+     }
+    ],
+    "tint": "sunset",
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s44",
+   "text": "Then, one week before the tournament, Zara posts something.",
+   "visual": {
+    "type": "shot",
+    "set": "hallway",
+    "chars": [
+     {
+      "who": "zara",
+      "x": 0.5,
+      "expr": "smirk",
+      "pose": "hold",
+      "hold": "phone"
+     }
+    ],
+    "title": "ONE WEEK LEFT",
+    "cam": {
+     "zoom": 1.12
+    },
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s45",
+   "text": "A blurry photo of you and Mira in the library. With a caption: \"Kai and the silent girl. Secret LOVE?\"",
+   "visual": {
+    "type": "shot",
+    "set": "hallway",
+    "chars": [
+     {
+      "who": "zara",
+      "x": 0.25,
+      "expr": "smirk",
+      "pose": "hold",
+      "hold": "phone"
+     },
+     {
+      "who": "kid1",
+      "x": 0.55,
+      "expr": "surprised",
+      "pose": "idle"
+     },
+     {
+      "who": "kid2",
+      "x": 0.82,
+      "expr": "love",
+      "pose": "idle",
+      "face": -1
+     }
+    ],
+    "bubble": {
+     "text": "Kai + silent girl = LOVE?",
+     "kind": "shout",
+     "at": 0
+    },
+    "at": [
+     "caption"
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s46",
+   "text": "By lunchtime, the whole school is staring at Mira. Exactly what she was afraid of.",
+   "visual": {
+    "type": "shot",
+    "set": "cafeteria",
+    "chars": [
+     {
+      "who": "mira",
+      "x": 0.5,
+      "expr": "scared",
+      "pose": "idle"
+     }
+    ],
+    "fx": [
+     "crowd"
+    ],
+    "cam": {
+     "zoom": 1.15,
+     "y": 0.4
+    },
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s47",
+   "text": "Mira puts her headphones back on. Turns them all the way up. And she stops coming to the library.",
+   "visual": {
+    "type": "shot",
+    "set": "library",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.5,
+      "expr": "sad",
+      "pose": "idle",
+      "fx": [
+       "gloom"
+      ]
+     }
+    ],
+    "tint": "night",
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s48",
+   "text": "Day one without her, you lose forty times again. It turns out the controller felt lighter when she was there.",
+   "visual": {
+    "type": "shot",
+    "set": "bedroom",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.5,
+      "expr": "cry",
+      "pose": "hold",
+      "hold": "controller"
+     }
+    ],
+    "tint": "night",
+    "fx": [
+     "rain"
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s49",
+   "text": "Then Brick walks up to your locker with the worst news of all.",
+   "visual": {
+    "type": "shot",
+    "set": "hallway",
+    "chars": [
+     {
+      "who": "brick",
+      "x": 0.62,
+      "expr": "smirk",
+      "pose": "cross",
+      "face": -1
+     },
+     {
+      "who": "kai",
+      "x": 0.3,
+      "expr": "worried",
+      "pose": "idle"
+     }
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s50",
+   "text": "\"Guess what, loser. Ghostmoth is my cousin. And she's coming to watch ME win the final.\"",
+   "visual": {
+    "type": "shot",
+    "set": "hallway",
+    "chars": [
+     {
+      "who": "brick",
+      "x": 0.62,
+      "expr": "talk",
+      "pose": "point",
+      "talk": true,
+      "face": -1
+     },
+     {
+      "who": "kai",
+      "x": 0.3,
+      "expr": "shock",
+      "pose": "idle"
+     }
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Ghostmoth is my COUSIN.",
+     "at": 0
+    },
+    "at": [
+     "cousin"
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s51",
+   "text": "You almost laugh. Brick's cousin is not Ghostmoth. Ghostmoth is sitting in Room 12, behind you, with headphones on.",
+   "visual": {
+    "type": "shot",
+    "set": "classroom",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.35,
+      "expr": "smirk",
+      "pose": "idle"
+     },
+     {
+      "who": "mira",
+      "x": 0.7,
+      "expr": "sad",
+      "pose": "idle",
+      "face": -1
+     }
+    ],
+    "cam": {
+     "zoom": 1.12,
+     "x": 0.6
+    },
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s52",
+   "text": "But you promised. So you say nothing.",
+   "visual": {
+    "type": "shot",
+    "set": "hallway",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.5,
+      "expr": "determined",
+      "pose": "idle"
+     }
+    ],
+    "cam": {
+     "zoom": 1.2,
+     "y": 0.42
+    },
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s53",
+   "text": "Tournament day. The gym is packed. Two hundred kids. A giant screen. Principal Hawthorne in a sparkly tie.",
+   "visual": {
+    "type": "shot",
+    "set": "arena",
+    "chars": [
+     {
+      "who": "principal",
+      "x": 0.5,
+      "expr": "proud",
+      "pose": "up"
+     }
+    ],
+    "fx": [
+     "crowd",
+     "confetti"
+    ],
+    "title": "TOURNAMENT DAY",
+    "at": [
+     "packed"
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s54",
+   "text": "And you have a problem. Ollie's mom said no gaming until his math grade goes up. So you have no partner.",
+   "visual": {
+    "type": "shot",
+    "set": "arena",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.4,
+      "expr": "worried",
+      "pose": "idle"
+     },
+     {
+      "who": "ollie",
+      "x": 0.7,
+      "expr": "cry",
+      "pose": "idle",
+      "face": -1
+     }
+    ],
+    "fx": [
+     "crowd"
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s55",
+   "text": "\"Kai has no teammate!\" Brick shouts. \"Even the teams don't want him!\" The whole gym laughs.",
+   "visual": {
+    "type": "shot",
+    "set": "arena",
+    "chars": [
+     {
+      "who": "brick",
+      "x": 0.62,
+      "expr": "happy",
+      "pose": "point",
+      "face": -1,
+      "talk": true
+     },
+     {
+      "who": "kai",
+      "x": 0.3,
+      "expr": "sad",
+      "pose": "idle",
+      "fx": [
+       "gloom"
+      ]
+     }
+    ],
+    "fx": [
+     "crowd"
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Even the teams don't want him!",
+     "at": 0
+    },
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s56",
+   "text": "Principal Hawthorne sighs. \"Does anyone want to join Kai's team?\"",
+   "visual": {
+    "type": "shot",
+    "set": "arena",
+    "chars": [
+     {
+      "who": "principal",
+      "x": 0.5,
+      "expr": "worried",
+      "pose": "idle",
+      "talk": true
+     }
+    ],
+    "fx": [
+     "crowd"
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Anyone?",
+     "at": 0
+    },
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s57",
+   "text": "Silence. Somebody coughs. A chair squeaks.",
+   "visual": {
+    "type": "shot",
+    "set": "arena",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.5,
+      "expr": "sad",
+      "pose": "idle"
+     }
+    ],
+    "fx": [
+     "crowd",
+     "gloom"
+    ],
+    "cam": {
+     "zoom": 1.2,
+     "y": 0.45,
+     "move": "push"
+    },
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s58",
+   "text": "And then, in the very back row... a hand goes up.",
+   "visual": {
+    "type": "shot",
+    "set": "arena",
+    "chars": [
+     {
+      "who": "mira",
+      "x": 0.5,
+      "expr": "determined",
+      "pose": "wave"
+     }
+    ],
+    "fx": [
+     "crowd",
+     "spot"
+    ],
+    "at": [
+     "hand"
+    ],
+    "cam": {
+     "zoom": 1.15,
+     "move": "snap",
+     "at": 0
+    },
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s59",
+   "text": "It's Mira.",
+   "visual": {
+    "type": "shot",
+    "set": "arena",
+    "chars": [
+     {
+      "who": "mira",
+      "x": 0.5,
+      "expr": "determined",
+      "pose": "wave"
+     }
+    ],
+    "caption": [
+     [
+      "IT'S",
+      "w"
+     ],
+     [
+      "MIRA",
+      "y"
+     ]
+    ],
+    "fx": [
+     "spot"
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s60",
+   "text": "The whole gym turns around. Two hundred kids. All staring. Exactly what she was afraid of.",
+   "visual": {
+    "type": "shot",
+    "set": "arena",
+    "chars": [
+     {
+      "who": "mira",
+      "x": 0.5,
+      "expr": "scared",
+      "pose": "idle"
+     }
+    ],
+    "fx": [
+     "crowd",
+     "gasp"
+    ],
+    "cam": {
+     "zoom": 1.2,
+     "y": 0.45
+    },
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s61",
+   "text": "Her hands are shaking. But she walks down the stairs anyway. One step. Then another. All the way to the stage.",
+   "visual": {
+    "type": "shot",
+    "set": "arena",
+    "chars": [
+     {
+      "who": "mira",
+      "x": 0.6,
+      "expr": "determined",
+      "pose": "idle",
+      "from": 0.15
+     },
+     {
+      "who": "kai",
+      "x": 0.8,
+      "expr": "surprised",
+      "pose": "idle",
+      "face": -1
+     }
+    ],
+    "fx": [
+     "crowd"
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s62",
+   "text": "She sits down next to you. She takes off her headphones. And she whispers, \"You hold it right now.\"",
+   "visual": {
+    "type": "shot",
+    "set": "arena",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.38,
+      "expr": "love",
+      "pose": "hold",
+      "hold": "controller",
+      "blush": true
+     },
+     {
+      "who": "mira",
+      "x": 0.62,
+      "expr": "smirk",
+      "pose": "hold",
+      "hold": "controller",
+      "face": -1
+     }
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "You hold it right now.",
+     "at": 0
+    },
+    "at": [
+     "whispers"
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s63",
+   "text": "The final starts. You and the silent girl, against Brick and his best friend.",
+   "visual": {
+    "type": "shot",
+    "set": "arena",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.2,
+      "expr": "determined",
+      "pose": "hold",
+      "hold": "controller"
+     },
+     {
+      "who": "mira",
+      "x": 0.36,
+      "expr": "determined",
+      "pose": "hold",
+      "hold": "controller"
+     },
+     {
+      "who": "brick",
+      "x": 0.66,
+      "expr": "smirk",
+      "pose": "hold",
+      "hold": "controller",
+      "face": -1
+     },
+     {
+      "who": "kid3",
+      "x": 0.82,
+      "expr": "smirk",
+      "pose": "hold",
+      "hold": "controller",
+      "face": -1
+     }
+    ],
+    "title": "FINAL · ROUND 1",
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s64",
+   "text": "For the first two minutes, Brick wins every fight. The crowd is chanting his name. \"BRICK! BRICK! BRICK!\"",
+   "visual": {
+    "type": "shot",
+    "set": "arena",
+    "chars": [
+     {
+      "who": "brick",
+      "x": 0.5,
+      "expr": "happy",
+      "pose": "up"
+     }
+    ],
+    "fx": [
+     "crowd",
+     "confetti"
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "BRICK! BRICK!",
+     "kind": "shout",
+     "at": 0
+    },
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s65",
+   "text": "Then Mira leans over and says one word. \"Now.\"",
+   "visual": {
+    "type": "shot",
+    "set": "arena",
+    "chars": [
+     {
+      "who": "mira",
+      "x": 0.55,
+      "expr": "determined",
+      "pose": "idle",
+      "talk": true
+     }
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Now.",
+     "at": 0
+    },
+    "cam": {
+     "zoom": 1.3,
+     "y": 0.42,
+     "move": "still"
+    },
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s66",
+   "text": "And her ship does something nobody in the gym has ever seen in real life. A perfect spiral, straight up into the clouds.",
+   "visual": {
+    "type": "shot",
+    "set": "arena",
+    "chars": [
+     {
+      "who": "mira",
+      "x": 0.5,
+      "expr": "determined",
+      "pose": "hold",
+      "hold": "controller"
+     }
+    ],
+    "fx": [
+     "speed",
+     "sparkle"
+    ],
+    "cam": {
+     "zoom": 1.15,
+     "move": "push"
+    },
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s67",
+   "text": "The Moth Spiral. Ghostmoth's famous move. The one you've watched a thousand times.",
+   "visual": {
+    "type": "shot",
+    "set": "arena",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.5,
+      "expr": "shock",
+      "pose": "up"
+     }
+    ],
+    "caption": [
+     [
+      "THE MOTH",
+      "y"
+     ],
+     [
+      "SPIRAL",
+      "y"
+     ]
+    ],
+    "fx": [
+     "gasp"
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s68",
+   "text": "Brick drops his controller. \"No way. That's... that's impossible. Only one person can do that.\"",
+   "visual": {
+    "type": "shot",
+    "set": "arena",
+    "chars": [
+     {
+      "who": "brick",
+      "x": 0.5,
+      "expr": "shock",
+      "pose": "up",
+      "fx": [
+       "exclaim"
+      ]
+     }
+    ],
+    "cam": {
+     "zoom": 1.15,
+     "shake": 1,
+     "shake_at": 0
+    },
+    "bubble": {
+     "who": 0,
+     "text": "Only ONE person can do that.",
+     "at": 0
+    },
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s69",
+   "text": "Zara's phone is recording. Her mouth is wide open. For the first time in her life, she is too surprised to post.",
+   "visual": {
+    "type": "shot",
+    "set": "arena",
+    "chars": [
+     {
+      "who": "zara",
+      "x": 0.5,
+      "expr": "shock",
+      "pose": "hold",
+      "hold": "phone"
+     }
+    ],
+    "fx": [
+     "crowd"
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s70",
+   "text": "Now it's your turn. Mira traps Brick in the corner, and gives you the last shot. The winning shot.",
+   "visual": {
+    "type": "shot",
+    "set": "arena",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.4,
+      "expr": "determined",
+      "pose": "hold",
+      "hold": "controller"
+     },
+     {
+      "who": "mira",
+      "x": 0.62,
+      "expr": "smirk",
+      "pose": "idle",
+      "face": -1
+     }
+    ],
+    "cam": {
+     "zoom": 1.2
+    },
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s71",
+   "text": "Forty losses on day one. A hundred hours in the library. It all comes down to this.",
+   "visual": {
+    "type": "shot",
+    "set": "arena",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.5,
+      "expr": "determined",
+      "pose": "hold",
+      "hold": "controller"
+     }
+    ],
+    "fx": [
+     "spot"
+    ],
+    "cam": {
+     "zoom": 1.3,
+     "y": 0.45,
+     "move": "push"
+    },
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s72",
+   "text": "You press the button. And you win.",
+   "visual": {
+    "type": "shot",
+    "set": "arena",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.4,
+      "expr": "happy",
+      "pose": "up"
+     },
+     {
+      "who": "mira",
+      "x": 0.62,
+      "expr": "happy",
+      "pose": "up",
+      "face": -1
+     }
+    ],
+    "fx": [
+     "confetti",
+     "crowd"
+    ],
+    "at": [
+     "win"
+    ],
+    "cam": {
+     "zoom": 1.15,
+     "move": "snap",
+     "at": 0
+    },
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s73",
+   "text": "The gym goes absolutely bananas. Kids are jumping on the bleachers. Principal Hawthorne's sparkly tie flies into the air.",
+   "visual": {
+    "type": "shot",
+    "set": "arena",
+    "chars": [
+     {
+      "who": "principal",
+      "x": 0.5,
+      "expr": "happy",
+      "pose": "up"
+     }
+    ],
+    "fx": [
+     "confetti",
+     "crowd"
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s74",
+   "text": "Then the gym goes quiet. Because everyone wants to know the same thing.",
+   "visual": {
+    "type": "shot",
+    "set": "arena",
+    "chars": [
+     {
+      "who": "mira",
+      "x": 0.5,
+      "expr": "shy",
+      "pose": "idle"
+     }
+    ],
+    "fx": [
+     "crowd"
+    ],
+    "cam": {
+     "zoom": 1.2,
+     "y": 0.42
+    },
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s75",
+   "text": "Zara holds out her phone like a microphone. \"Mira. Are you... Ghostmoth?\"",
+   "visual": {
+    "type": "shot",
+    "set": "arena",
+    "chars": [
+     {
+      "who": "zara",
+      "x": 0.35,
+      "expr": "surprised",
+      "pose": "point",
+      "hold": "phone",
+      "talk": true
+     },
+     {
+      "who": "mira",
+      "x": 0.65,
+      "expr": "worried",
+      "pose": "idle",
+      "face": -1
+     }
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Are you... Ghostmoth?",
+     "at": 0
+    },
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s76",
+   "text": "Mira looks at the crowd. Then she looks at you. You don't say a word. You promised.",
+   "visual": {
+    "type": "shot",
+    "set": "arena",
+    "chars": [
+     {
+      "who": "mira",
+      "x": 0.62,
+      "expr": "worried",
+      "pose": "idle",
+      "face": -1,
+      "look": -0.8
+     },
+     {
+      "who": "kai",
+      "x": 0.35,
+      "expr": "determined",
+      "pose": "idle"
+     }
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s77",
+   "text": "And then Mira smiles. A real smile. And she says, into the phone, loud enough for everyone to hear...",
+   "visual": {
+    "type": "shot",
+    "set": "arena",
+    "chars": [
+     {
+      "who": "mira",
+      "x": 0.5,
+      "expr": "happy",
+      "pose": "idle"
+     }
+    ],
+    "cam": {
+     "zoom": 1.3,
+     "y": 0.42
+    },
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s78",
+   "text": "\"Yeah. But Kai made the winning shot.\"",
+   "visual": {
+    "type": "shot",
+    "set": "arena",
+    "chars": [
+     {
+      "who": "mira",
+      "x": 0.62,
+      "expr": "proud",
+      "pose": "point",
+      "face": -1,
+      "talk": true
+     },
+     {
+      "who": "kai",
+      "x": 0.35,
+      "expr": "shock",
+      "pose": "idle",
+      "blush": true
+     }
+    ],
+    "fx": [
+     "confetti"
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "But Kai made the winning shot.",
+     "at": 0
+    },
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s79",
+   "text": "Two hundred kids start chanting a new name. And for the first time ever, it's yours.",
+   "visual": {
+    "type": "shot",
+    "set": "arena",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.5,
+      "expr": "happy",
+      "pose": "up"
+     }
+    ],
+    "fx": [
+     "crowd",
+     "confetti",
+     "sparkle"
+    ],
+    "bubble": {
+     "text": "KAI! KAI! KAI!",
+     "kind": "shout",
+     "at": 0
+    },
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s80",
+   "text": "Brick walks over. You get ready for the worst. Instead he mumbles, \"Can you guys teach me the spiral?\"",
+   "visual": {
+    "type": "shot",
+    "set": "arena",
+    "chars": [
+     {
+      "who": "brick",
+      "x": 0.62,
+      "expr": "shy",
+      "pose": "idle",
+      "face": -1
+     },
+     {
+      "who": "kai",
+      "x": 0.38,
+      "expr": "surprised",
+      "pose": "idle"
+     }
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "...Teach me the spiral?",
+     "at": 0
+    },
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s81",
+   "text": "Mira thinks about it. \"Hold your controller right first.\" Brick looks down. He's holding it upside down.",
+   "visual": {
+    "type": "shot",
+    "set": "arena",
+    "chars": [
+     {
+      "who": "mira",
+      "x": 0.38,
+      "expr": "smirk",
+      "pose": "idle",
+      "talk": true
+     },
+     {
+      "who": "brick",
+      "x": 0.66,
+      "expr": "shock",
+      "pose": "hold",
+      "hold": "controller",
+      "face": -1
+     }
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s82",
+   "text": "That night, you get a message. From Ghostmoth. To you.",
+   "visual": {
+    "type": "shot",
+    "set": "bedroom",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.5,
+      "expr": "surprised",
+      "pose": "hold",
+      "hold": "phone"
+     }
+    ],
+    "tint": "night",
+    "fx": [
+     "sparkle"
+    ],
+    "at": [
+     "Ghostmoth"
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s83",
+   "text": "It's a voice message. You press play. And you hear yourself. Your own voice, from the library, on the very first day.",
+   "visual": {
+    "type": "shot",
+    "set": "bedroom",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.5,
+      "expr": "shy",
+      "pose": "hold",
+      "hold": "phone"
+     }
+    ],
+    "tint": "night",
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s84",
+   "text": "\"I promise.\"",
+   "visual": {
+    "type": "shot",
+    "set": "night",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.5,
+      "expr": "love",
+      "pose": "idle",
+      "blush": true
+     }
+    ],
+    "bubble": {
+     "text": "I promise.",
+     "at": 0
+    },
+    "fx": [
+     "hearts"
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s85",
+   "text": "Under it, Mira wrote: \"I saved it. Best thing anyone ever said to me. Practice tomorrow? Bring two chocolate milks.\" And next to it... one tiny heart.",
+   "visual": {
+    "type": "shot",
+    "set": "bedroom",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.5,
+      "expr": "love",
+      "pose": "up",
+      "fx": [
+       "hearts"
+      ]
+     }
+    ],
+    "tint": "night",
+    "fx": [
+     "hearts"
+    ],
+    "props": [
+     {
+      "kind": "milk",
+      "x": 0.25,
+      "y": 0.82
+     },
+     {
+      "kind": "milk",
+      "x": 0.3,
+      "y": 0.82
+     }
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s86",
+   "text": "So, would YOU have kept Mira's secret? Yes or no? Tell me in the comments.",
+   "visual": {
+    "type": "shot",
+    "set": "schoolfront",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.38,
+      "expr": "happy",
+      "pose": "wave"
+     },
+     {
+      "who": "mira",
+      "x": 0.62,
+      "expr": "happy",
+      "pose": "wave",
+      "face": -1
+     }
+    ],
+    "tint": "sunset",
+    "fx": [
+     "sparkle"
+    ],
+    "caption": [
+     [
+      "WOULD YOU",
+      "w"
+     ],
+     [
+      "KEEP THE SECRET?",
+      "y"
+     ]
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s87",
+   "text": "And subscribe, so you don't miss what happens when Mira's headphones go missing.",
+   "visual": {
+    "type": "card",
+    "lines": [
+     [
+      "PLOT TWIST",
+      "y"
+     ],
+     [
+      "YOU",
+      "w"
+     ],
+     [
+      "SUBSCRIBE",
+      "r"
+     ]
+    ],
+    "char": "mira",
+    "expr": "smirk",
+    "pose": "wave",
+    "zoom": 1.0
+   }
+  }
+ ],
+ "thumbnail": {
+  "variants": [
+   {
+    "layout": "story",
+    "set": "arena",
+    "words": [
+     [
+      "SHE'S",
+      "w"
+     ],
+     [
+      "SECRETLY",
+      "y"
+     ],
+     [
+      "#1",
+      "r"
+     ]
+    ],
+    "side": "left",
+    "chars": [
+     {
+      "who": "mira",
+      "x": 0.73,
+      "expr": "smirk",
+      "hold": "controller",
+      "face": -1,
+      "glow": "y",
+      "h": 1.0
+     },
+     {
+      "who": "kai",
+      "x": 0.2,
+      "expr": "shock",
+      "h": 0.62,
+      "base": 1.3
+     }
+    ]
+   },
+   {
+    "layout": "story",
+    "set": "classroom",
+    "words": [
+     [
+      "THE QUIET",
+      "w"
+     ],
+     [
+      "GIRL",
+      "w"
+     ],
+     [
+      "IS A LEGEND",
+      "y"
+     ]
+    ],
+    "side": "left",
+    "chars": [
+     {
+      "who": "mira",
+      "x": 0.74,
+      "expr": "shy",
+      "face": -1,
+      "glow": "c",
+      "h": 1.0,
+      "blush": true
+     }
+    ],
+    "badge": "WORLD RANK #1",
+    "badge_col": "y",
+    "badge_xy": [
+     0.74,
+     0.1
+    ]
+   },
+   {
+    "layout": "story",
+    "set": "library",
+    "tint": "night",
+    "words": [
+     [
+      "NOBODY",
+      "w"
+     ],
+     [
+      "KNOWS",
+      "w"
+     ],
+     [
+      "HER SECRET",
+      "y"
+     ]
+    ],
+    "side": "left",
+    "chars": [
+     {
+      "who": "mira",
+      "x": 0.7,
+      "expr": "worried",
+      "hold": "phone",
+      "face": -1,
+      "h": 0.95
+     },
+     {
+      "who": "kai",
+      "x": 0.9,
+      "expr": "surprised",
+      "face": -1,
+      "h": 0.8,
+      "base": 1.25
+     }
+    ],
+    "fx": [
+     "sparkle"
+    ]
+   }
+  ]
+ }
+}

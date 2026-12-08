@@ -1,0 +1,12 @@
+{
+ "channel_name": "Plot Twist You",
+ "theme": "story",
+ "format": "second-person 'What if...' animated stories, 9-12 min, original cast drawn in code",
+ "voice_final": {
+  "engine": "kokoro",
+  "voice": "af_heart",
+  "speed": 1.0,
+  "note": "Free local voice for now (user choice 2026-12-08); switch to an ElevenLabs designed voice later if the channel takes off"
+ },
+ "voice_draft": {"engine": "kokoro", "voice": "af_heart", "speed": 1.0}
+}

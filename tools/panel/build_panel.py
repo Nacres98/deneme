@@ -26,9 +26,10 @@ SALTFILE = Path(__file__).parent / "salt.txt"
 ITER = 600_000
 CHUNK = 20 * 1024 * 1024
 DELETED = Path(__file__).parent / "deleted.json"  # videos removed from the panel; never re-added
-CHANNEL_ORDER = ["behind-the-price", "runway-logic"]
+CHANNEL_ORDER = ["behind-the-price", "runway-logic", "plot-twist-you"]
 COLORS = {"economy": {"bg": "#0b1a2e", "accent": "#ffd400", "support": "#2ecc71"},
-          "aviation": {"bg": "#181d24", "accent": "#ff8a3d", "support": "#4fc3f7"}}
+          "aviation": {"bg": "#181d24", "accent": "#ff8a3d", "support": "#4fc3f7"},
+          "story": {"bg": "#1c1630", "accent": "#ffd640", "support": "#ff5470"}}
 
 
 class Vault:

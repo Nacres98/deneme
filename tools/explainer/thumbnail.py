@@ -369,6 +369,9 @@ def landlord(v, T, out):
 
 
 def make(v, T, out):
+    if v.get("layout") == "story":
+        from tools.explainer.anim_story import thumb
+        return thumb(v, out)
     if v.get("layout") == "landlord":
         return landlord(v, T, out)
     if v.get("layout") == "maze":
