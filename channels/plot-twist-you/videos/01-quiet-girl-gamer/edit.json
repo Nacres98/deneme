@@ -27,11 +27,15 @@
  "callout_skip": [],
  "sub_fix": {
   "ru ghost moth": "are you... Ghostmoth",
-  "ghost moths": "Ghostmoth's",
+  "ghost moths": "Ghostmoth",
   "ghost moth": "Ghostmoth",
   "meyer a": "Mira's",
   "myra": "Mira",
-  "myras": "Mira"
+  "myras": "Mira",
+  "mayra": "Mira",
+  "ali": "Ollie",
+  "alis": "Ollie",
+  "syes": "sighs"
  },
  "scenes": [
   {

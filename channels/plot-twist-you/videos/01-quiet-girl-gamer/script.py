@@ -228,7 +228,7 @@ SPEC = {
     "theme": "story", "brand": "PLOT TWIST YOU", "brand_mark": False, "callouts": False, "width": 1920, "height": 1080, "fps": 30,
     "voice_draft": {"engine": "kokoro", "voice": "af_heart", "speed": 1.0},
     "music": {"on": True, "db": -26}, "pad": 0.25, "subtitles": True, "ambient": False, "max_still": 5.0,
-    "mascot": {"on": False}, "callouts_numeric": False, "callout_skip": [], "sub_fix": {"ru ghost moth": "are you... Ghostmoth", "ghost moths": "Ghostmoth's", "ghost moth": "Ghostmoth", "meyer a": "Mira's", "myra": "Mira", "myras": "Mira"},
+    "mascot": {"on": False}, "callouts_numeric": False, "callout_skip": [], "sub_fix": {"ru ghost moth": "are you... Ghostmoth", "ghost moths": "Ghostmoth", "ghost moth": "Ghostmoth", "meyer a": "Mira's", "myra": "Mira", "myras": "Mira", "mayra": "Mira", "ali": "Ollie", "alis": "Ollie", "syes": "sighs"},
     "scenes": SCENES,
     "thumbnail": {"variants": [
         {"layout": "story", "set": "arena", "words": [["SHE'S", "w"], ["SECRETLY", "y"], ["#1", "r"]], "side": "left",
