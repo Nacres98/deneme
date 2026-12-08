@@ -1,6 +1,6 @@
 # Plot Twist You: channel bible (channel 3, started 2026-12-08)
 
-Working name "Plot Twist You" (user can rename; slug `plot-twist-you`). English narration and on-screen text (US audience).
+Working name "Plot Twist You" (user decides the final name this week; slug `plot-twist-you`). Launch: week of 2026-12-14 (first upload Wed Dec 16), then every Wed + Sat (`../schedule.json`). English narration and on-screen text (US audience).
 
 ## Format (modelled on the "What If" POV-story genre; reference study: `../research_whatif_2026-12-08.md`)
 - Second-person story: "What if ...? ... You're Kai." 9–12 min, one warm narrator, dialogue in quotes and speech bubbles.

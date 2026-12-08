@@ -24,7 +24,8 @@
     5
    ],
    "long_et": "16:00",
-   "short_et": "11:00"
+   "short_et": "11:00",
+   "start": "2026-12-14"
   }
  },
  "why": [
@@ -33,6 +34,6 @@
   "Shorts uzun videodan sonraki günlerde, günde en fazla 1 tane, ABD öğle arasında (Doğu 12:00/13:00) çıkar; her Short uzun videoya izleyici taşır.",
   "Haftada 2 uzun video için stokta en az 2 hazır video olmalı; stok biterse takvim kendiliğinden kısalır, kalite düşürülmez.",
   "YouTube Studio'da videoyu önceden yükleyip 'Planla' (Schedule) ile bu saate kurabilirsin; Studio saati kendi saat diliminde (TR) gösterir.",
-  "Plot Twist You (hikâye kanalı) Çarşamba + Cumartesi, Doğu 16:00: hedef kitle okul sonrası ve hafta sonu izliyor; diğer iki kanalın günleriyle çakışmıyor."
+  "Plot Twist You (hikâye kanalı) 14 Aralık haftasında başlar (kanal adı bu hafta kararlaştırılıyor); Çarşamba + Cumartesi, Doğu 16:00: hedef kitle okul sonrası ve hafta sonu izliyor; diğer iki kanalın günleriyle çakışmıyor."
  ]
 }

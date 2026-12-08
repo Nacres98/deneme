@@ -216,7 +216,8 @@ def schedule(chans):
         pend = lambda v: v["status"] != "uploaded"
         longs = [v for v in c["videos"] if v["kind"] == "long" and pend(v)]
         wds = r.get("long_weekdays") or [r["long_weekday"]]
-        slots, d = [], start
+        cstart = max(start, date.fromisoformat(r["start"])) if r.get("start") else start  # a channel can launch later
+        slots, d = [], cstart
         while len(slots) < len(longs):  # next free long-video days, in order
             if d.weekday() in wds:
                 slots.append(d)
@@ -237,7 +238,7 @@ def schedule(chans):
         # Shorts whose long video is already uploaded: next short slots from the start date
         orphan = [s_ for s_ in c["videos"] if s_["kind"] == "short" and pend(s_) and s_.get("parent") not in placed]
         for j, s_ in enumerate(orphan):
-            s_["plan"] = at(free_day(start), r["short_et"])
+            s_["plan"] = at(free_day(cstart), r["short_et"])
             events.append({"ch": c["slug"], "name": c["name"], "uid": s_["uid"], "kind": "short", "title": s_["titles"][0] if s_["titles"] else s_["id"], **s_["plan"]})
         days = ["Pazartesi", "Salı", "Çarşamba", "Perşembe", "Cuma", "Cumartesi", "Pazar"]
         rules.append({"name": c["name"], "long_day": " ve ".join(days[w] for w in wds), "long_et": r["long_et"], "short_et": r["short_et"],
