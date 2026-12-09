@@ -1,17 +1,12 @@
 {
- "total": 232.32781249999996,
+ "total": 230.22781250000006,
  "scenes": [
   {
    "id": "h1",
    "t0": 0.0,
    "dur": 5.537,
    "voice_at": 0.0,
-   "callouts": [
-    {
-     "t": 3.34,
-     "text": "$2.98"
-    }
-   ],
+   "callouts": [],
    "voice_dur": 5.387,
    "chapter": null,
    "chapter_new": false,
@@ -20,17 +15,56 @@
     {
      "start": 0.0,
      "visual": {
-      "type": "pump",
-      "values": [
-       2.98
+      "type": "illo",
+      "set": "station",
+      "people": [
+       {
+        "x": 0.84,
+        "look": "host",
+        "pose": "pointl",
+        "expr": "talk",
+        "h": 0.52,
+        "base": 0.98
+       },
+       {
+        "x": 0.56,
+        "look": "fan2",
+        "pose": "idle",
+        "expr": "happy",
+        "h": 0.46,
+        "base": 0.97
+       }
       ],
       "labels": [
-       "FEB 26, 2026"
+       {
+        "text": "REGULAR \u00b7 FEBRUARY",
+        "x": 0.3,
+        "y": 0.3,
+        "style": "dark",
+        "size": 30,
+        "at": null
+       },
+       {
+        "text": "$2.98",
+        "x": 0.3,
+        "y": 0.44,
+        "style": "tag",
+        "size": 56,
+        "at": 0,
+        "color": [
+         200,
+         245,
+         200
+        ]
+       }
       ],
       "at": [
        "cost"
       ],
-      "tag": "talk",
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        2.6
       ]
@@ -44,12 +78,7 @@
    "t0": 5.537,
    "dur": 6.234,
    "voice_at": 5.537,
-   "callouts": [
-    {
-     "t": 3.56,
-     "text": "50%"
-    }
-   ],
+   "callouts": [],
    "voice_dur": 6.084,
    "chapter": null,
    "chapter_new": false,
@@ -58,25 +87,65 @@
     {
      "start": 0.0,
      "visual": {
-      "type": "pump",
-      "start": 2.98,
-      "values": [
-       2.98,
-       4.56
+      "type": "illo",
+      "set": "station",
+      "people": [
+       {
+        "x": 0.84,
+        "look": "host",
+        "pose": "pointl",
+        "expr": "talk",
+        "h": 0.52,
+        "base": 0.98
+       },
+       {
+        "x": 0.56,
+        "look": "fan2",
+        "pose": "idle",
+        "expr": "shock",
+        "h": 0.46,
+        "base": 0.97
+       }
       ],
       "labels": [
-       "FEB 26, 2026",
-       "MAY 21, 2026 \u00b7 2026 HIGH"
-      ],
-      "chips": [
-       null,
-       "+53%"
+       {
+        "text": "REGULAR \u00b7 MAY",
+        "x": 0.3,
+        "y": 0.3,
+        "style": "dark",
+        "size": 30,
+        "at": null
+       },
+       {
+        "text": "$4.56",
+        "x": 0.3,
+        "y": 0.44,
+        "style": "tag",
+        "size": 56,
+        "at": 1,
+        "color": [
+         255,
+         210,
+         200
+        ]
+       },
+       {
+        "text": "+50% IN ~3 MONTHS",
+        "x": 0.62,
+        "y": 0.24,
+        "style": "burst",
+        "size": 34,
+        "at": 1
+       }
       ],
       "at": [
        null,
        "hit"
       ],
-      "tag": "surprised",
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        null,
        0.68
@@ -91,12 +160,7 @@
    "t0": 11.771,
    "dur": 5.405,
    "voice_at": 11.771,
-   "callouts": [
-    {
-     "t": 1.6,
-     "text": ""
-    }
-   ],
+   "callouts": [],
    "voice_dur": 5.155,
    "chapter": null,
    "chapter_new": false,
@@ -105,14 +169,40 @@
     {
      "start": 0.0,
      "visual": {
-      "type": "barrels",
-      "mode": "derricks",
-      "value": 13.6,
-      "label": "MILLION BARRELS OF CRUDE A DAY",
-      "sub": "US \u00b7 2025 \u00b7 ALL-TIME RECORD",
+      "type": "illo",
+      "set": "ocean",
+      "props": [
+       {
+        "kind": "tanker",
+        "x": 0.3,
+        "y": 0.76,
+        "s": 2.4,
+        "label": "CRUDE"
+       },
+       {
+        "kind": "tanker",
+        "x": 0.78,
+        "y": 0.9,
+        "s": 1.8
+       }
+      ],
+      "labels": [
+       {
+        "text": "THE US PUMPS MORE CRUDE\nTHAN ANY COUNTRY IN HISTORY",
+        "x": 0.5,
+        "y": 0.22,
+        "style": "sign",
+        "size": 34,
+        "at": 0
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
       "at": [
        "pumps"
       ],
+      "zoom": 1.0,
       "_t": [
        2.1
       ]
@@ -126,20 +216,7 @@
    "t0": 17.176,
    "dur": 7.863,
    "voice_at": 17.176,
-   "callouts": [
-    {
-     "t": 2.46,
-     "text": ""
-    },
-    {
-     "t": 4.68,
-     "text": ""
-    },
-    {
-     "t": 6.9,
-     "text": ""
-    }
-   ],
+   "callouts": [],
    "voice_dur": 7.663,
    "chapter": null,
    "chapter_new": false,
@@ -148,12 +225,52 @@
     {
      "start": 0.0,
      "visual": {
-      "type": "rocket",
+      "type": "illo",
+      "set": "station",
+      "people": [
+       {
+        "x": 0.84,
+        "look": "host",
+        "pose": "think",
+        "expr": "worried",
+        "h": 0.52,
+        "base": 0.98
+       },
+       {
+        "x": 0.56,
+        "look": "fan2",
+        "pose": "idle",
+        "expr": "angry",
+        "h": 0.46,
+        "base": 0.97
+       }
+      ],
+      "labels": [
+       {
+        "text": "A WAR FAR AWAY\u2026",
+        "x": 0.3,
+        "y": 0.3,
+        "style": "red",
+        "size": 34,
+        "at": null
+       },
+       {
+        "text": "OIL FELL. WHY DID\nGAS TAKE SO LONG?",
+        "x": 0.62,
+        "y": 0.24,
+        "style": "sign",
+        "size": 30,
+        "at": 1
+       }
+      ],
       "at": [
        null,
        "fell"
       ],
-      "tag": "shrug",
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        null,
        4.82
@@ -177,12 +294,32 @@
     {
      "start": 0.0,
      "visual": {
-      "type": "title",
-      "lines": [
-       "FOLLOW",
-       "THE GALLON"
+      "type": "illo",
+      "set": "station",
+      "people": [
+       {
+        "x": 0.84,
+        "look": "host",
+        "pose": "wave",
+        "expr": "happy",
+        "h": 0.52,
+        "base": 0.98
+       }
       ],
-      "accent": 1
+      "labels": [
+       {
+        "text": "FOLLOW THE GALLON",
+        "x": 0.3,
+        "y": 0.3,
+        "style": "dark",
+        "size": 36,
+        "at": null
+       }
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
      },
      "end": 1.8932083333333334
     }
@@ -191,52 +328,49 @@
   {
    "id": "s02",
    "t0": 26.931,
-   "dur": 6.559,
-   "voice_at": 27.281,
-   "callouts": [
-    {
-     "t": 3.01,
-     "text": ""
-    }
-   ],
+   "dur": 6.209,
+   "voice_at": 27.031,
+   "callouts": [],
    "voice_dur": 5.759,
-   "chapter": "PART 1 \u00b7 WHAT'S INSIDE A GALLON",
-   "chapter_new": true,
+   "chapter": null,
+   "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "gallon",
-      "slices": [
-       [
-        "CRUDE OIL",
-        51,
-        "o"
-       ],
-       [
-        "REFINING",
-        14,
-        "b"
-       ],
-       [
-        "STATION & SHIPPING",
-        18,
-        "g"
-       ],
-       [
-        "TAXES",
-        17,
-        "y"
-       ]
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "host",
+        "pose": "present",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
       ],
+      "board": {
+       "kind": "list",
+       "title": "ONE GALLON = FOUR BILLS",
+       "items": [
+        "Crude oil",
+        "Refining",
+        "Shipping & the station",
+        "Taxes"
+       ]
+      },
       "at": [
        "four",
        null,
        null,
        null
       ],
-      "chapter": "PART 1 \u00b7 WHAT'S INSIDE A GALLON",
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        null,
        null,
@@ -244,32 +378,64 @@
        null
       ]
      },
-     "end": 6.5585625
+     "end": 6.2085625
     }
    ]
   },
   {
    "id": "s03",
-   "t0": 33.49,
+   "t0": 33.14,
    "dur": 7.509,
-   "voice_at": 33.59,
-   "callouts": [
-    {
-     "t": 4.52,
-     "text": "51"
-    }
-   ],
+   "voice_at": 33.24,
+   "callouts": [],
    "voice_dur": 7.059,
-   "chapter": "PART 1 \u00b7 WHAT'S INSIDE A GALLON",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "donut",
-      "value": 51,
-      "label": "CRUDE OIL \u00b7 SHARE OF EVERY PUMP DOLLAR (2025)"
+      "type": "illo",
+      "set": "boardroom",
+      "people": [
+       {
+        "x": 0.16,
+        "look": "host",
+        "pose": "point",
+        "expr": "talk",
+        "h": 0.62,
+        "base": 0.95
+       }
+      ],
+      "board": {
+       "kind": "split",
+       "title": "EVERY $1 AT THE PUMP \u00b7 2025",
+       "parts": [
+        [
+         "CRUDE OIL",
+         51,
+         [
+          60,
+          60,
+          70
+         ]
+        ],
+        [
+         "EVERYTHING ELSE",
+         49,
+         [
+          240,
+          180,
+          60
+         ]
+        ]
+       ]
+      },
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
      },
      "end": 7.508875
     }
@@ -277,50 +443,80 @@
   },
   {
    "id": "s04",
-   "t0": 40.999,
+   "t0": 40.649,
    "dur": 7.88,
-   "voice_at": 41.099,
-   "callouts": [
-    {
-     "t": 2.46,
-     "text": ""
-    },
-    {
-     "t": 4.46,
-     "text": ""
-    }
-   ],
+   "voice_at": 40.749,
+   "callouts": [],
    "voice_dur": 7.43,
-   "chapter": "PART 1 \u00b7 WHAT'S INSIDE A GALLON",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "gallon",
-      "slices": [
-       [
-        "CRUDE OIL",
-        51,
-        "o"
-       ],
-       [
-        "REFINING",
-        14,
-        "b"
-       ],
-       [
-        "STATION & SHIPPING",
-        18,
-        "g"
-       ]
+      "type": "illo",
+      "set": "boardroom",
+      "people": [
+       {
+        "x": 0.16,
+        "look": "host",
+        "pose": "point",
+        "expr": "talk",
+        "h": 0.62,
+        "base": 0.95
+       }
       ],
+      "board": {
+       "kind": "bars",
+       "title": "EVERY $1 AT THE PUMP \u00b7 2025",
+       "items": [
+        [
+         "CRUDE",
+         51,
+         [
+          60,
+          60,
+          70
+         ],
+         "51\u00a2"
+        ],
+        [
+         "REFINING",
+         14,
+         [
+          70,
+          120,
+          200
+         ],
+         "14\u00a2"
+        ],
+        [
+         "SHIP & SELL",
+         18,
+         [
+          240,
+          180,
+          60
+         ],
+         "18\u00a2"
+        ]
+       ],
+       "at": [
+        null,
+        1,
+        2
+       ]
+      },
       "at": [
        null,
        "Refining",
        "Shipping"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        null,
        0.0,
@@ -333,49 +529,91 @@
   },
   {
    "id": "s05",
-   "t0": 48.879,
+   "t0": 48.529,
    "dur": 8.252,
-   "voice_at": 48.979,
-   "callouts": [
-    {
-     "t": 3.54,
-     "text": "18.4"
-    },
-    {
-     "t": 6.5,
-     "text": "1993"
-    }
-   ],
+   "voice_at": 48.629,
+   "callouts": [],
    "voice_dur": 7.802,
-   "chapter": "PART 1 \u00b7 WHAT'S INSIDE A GALLON",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "gallon",
-      "slices": [
-       [
-        "CRUDE OIL",
-        51,
-        "o"
+      "type": "illo",
+      "set": "boardroom",
+      "people": [
+       {
+        "x": 0.16,
+        "look": "host",
+        "pose": "point",
+        "expr": "talk",
+        "h": 0.62,
+        "base": 0.95
+       }
+      ],
+      "board": {
+       "kind": "bars",
+       "title": "EVERY $1 AT THE PUMP \u00b7 2025",
+       "items": [
+        [
+         "CRUDE",
+         51,
+         [
+          60,
+          60,
+          70
+         ],
+         "51\u00a2"
+        ],
+        [
+         "REFINING",
+         14,
+         [
+          70,
+          120,
+          200
+         ],
+         "14\u00a2"
+        ],
+        [
+         "SHIP & SELL",
+         18,
+         [
+          240,
+          180,
+          60
+         ],
+         "18\u00a2"
+        ],
+        [
+         "TAXES",
+         17,
+         [
+          230,
+          80,
+          80
+         ],
+         "17\u00a2"
+        ]
        ],
-       [
-        "REFINING",
-        14,
-        "b"
-       ],
-       [
-        "STATION & SHIPPING",
-        18,
-        "g"
-       ],
-       [
-        "TAXES",
-        17,
-        "y"
+       "at": [
+        null,
+        null,
+        null,
+        3
        ]
+      },
+      "labels": [
+       {
+        "text": "FEDERAL TAX: 18.4\u00a2/GAL\nUNCHANGED SINCE 1993",
+        "x": 0.65,
+        "y": 0.66,
+        "style": "sign",
+        "size": 28,
+        "at": 4
+       }
       ],
       "at": [
        null,
@@ -384,10 +622,10 @@
        "taxes",
        "changed"
       ],
-      "stamp": [
-       "18.4\u00a2",
-       "FEDERAL TAX \u00b7 SINCE 1993"
-      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        null,
        null,
@@ -402,47 +640,64 @@
   },
   {
    "id": "s06",
-   "t0": 57.131,
+   "t0": 56.781,
    "dur": 4.351,
-   "voice_at": 57.231,
-   "callouts": [
-    {
-     "t": 1.88,
-     "text": ""
-    }
-   ],
+   "voice_at": 56.881,
+   "callouts": [],
    "voice_dur": 3.901,
-   "chapter": "PART 1 \u00b7 WHAT'S INSIDE A GALLON",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "gallon",
-      "slices": [
-       [
-        "CRUDE OIL",
-        51,
-        "o"
-       ],
-       [
-        "REFINING",
-        14,
-        "b"
-       ],
-       [
-        "STATION & SHIPPING",
-        18,
-        "g"
-       ],
-       [
-        "TAXES",
-        17,
-        "y"
-       ]
+      "type": "illo",
+      "set": "boardroom",
+      "people": [
+       {
+        "x": 0.16,
+        "look": "host",
+        "pose": "point",
+        "expr": "smirk",
+        "h": 0.62,
+        "base": 0.95
+       }
       ],
-      "highlight": 0,
+      "board": {
+       "kind": "split",
+       "title": "WHEN GAS JUMPS, LOOK HERE FIRST",
+       "parts": [
+        [
+         "THE OIL",
+         51,
+         [
+          60,
+          60,
+          70
+         ]
+        ],
+        [
+         "THE REST",
+         49,
+         [
+          196,
+          196,
+          204
+         ]
+        ]
+       ]
+      },
+      "labels": [
+       {
+        "text": "THE BIGGEST SLICE",
+        "x": 0.65,
+        "y": 0.66,
+        "style": "burst",
+        "size": 32,
+        "at": 4
+       }
+      ],
       "at": [
        null,
        null,
@@ -450,7 +705,10 @@
        null,
        "biggest"
       ],
-      "tag": "point",
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        null,
        null,
@@ -465,63 +723,140 @@
   },
   {
    "id": "s07",
-   "t0": 61.482,
-   "dur": 4.655,
-   "voice_at": 61.832,
-   "callouts": [
-    {
-     "t": 2.37,
-     "text": ""
-    }
-   ],
+   "t0": 61.132,
+   "dur": 4.305,
+   "voice_at": 61.232,
+   "callouts": [],
    "voice_dur": 3.855,
-   "chapter": "PART 2 \u00b7 THE WORLD'S MOST DANGEROUS SHORTCUT",
-   "chapter_new": true,
-   "cut": false,
-   "beats": [
-    {
-     "start": 0.0,
-     "visual": {
-      "type": "strait",
-      "mode": "zoom",
-      "at": [
-       "water",
-       "heard"
-      ],
-      "chapter": "PART 2 \u00b7 THE WORLD'S MOST DANGEROUS SHORTCUT",
-      "_t": [
-       1.5899999999999999,
-       3.37
-      ]
-     },
-     "end": 4.654520833333333
-    }
-   ]
-  },
-  {
-   "id": "s08",
-   "t0": 66.137,
-   "dur": 4.769,
-   "voice_at": 66.237,
-   "callouts": [
-    {
-     "t": 2.92,
-     "text": "21"
-    }
-   ],
-   "voice_dur": 4.319,
-   "chapter": "PART 2 \u00b7 THE WORLD'S MOST DANGEROUS SHORTCUT",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "strait",
-      "mode": "ruler",
+      "type": "illo",
+      "set": "strait",
+      "props": [
+       {
+        "kind": "tankertop",
+        "x": 0.12,
+        "y": 0.5,
+        "s": 2.2
+       },
+       {
+        "kind": "tankertop",
+        "x": 0.3,
+        "y": 0.54,
+        "s": 2.2
+       },
+       {
+        "kind": "tankertop",
+        "x": 0.72,
+        "y": 0.48,
+        "s": 2.2
+       },
+       {
+        "kind": "tankertop",
+        "x": 0.9,
+        "y": 0.53,
+        "s": 2.2
+       }
+      ],
+      "labels": [
+       {
+        "text": "A STRIP OF WATER\nMOST AMERICANS NEVER HEARD OF",
+        "x": 0.5,
+        "y": 0.86,
+        "style": "sign",
+        "size": 30,
+        "at": 0
+       }
+      ],
+      "cam": {
+       "zoom": 1.03
+      },
+      "at": [
+       "water",
+       "heard"
+      ],
+      "zoom": 1.0,
+      "_t": [
+       1.3400000000000003,
+       3.12
+      ]
+     },
+     "end": 4.304520833333333
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "t0": 65.437,
+   "dur": 4.769,
+   "voice_at": 65.537,
+   "callouts": [],
+   "voice_dur": 4.319,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "strait",
+      "props": [
+       {
+        "kind": "tankertop",
+        "x": 0.12,
+        "y": 0.5,
+        "s": 2.2
+       },
+       {
+        "kind": "tankertop",
+        "x": 0.3,
+        "y": 0.54,
+        "s": 2.2
+       },
+       {
+        "kind": "tankertop",
+        "x": 0.72,
+        "y": 0.48,
+        "s": 2.2
+       },
+       {
+        "kind": "tankertop",
+        "x": 0.9,
+        "y": 0.53,
+        "s": 2.2
+       }
+      ],
+      "labels": [
+       {
+        "text": "THE STRAIT OF HORMUZ",
+        "x": 0.5,
+        "y": 0.08,
+        "style": "dark",
+        "size": 36,
+        "at": null
+       },
+       {
+        "text": "~21 MILES WIDE",
+        "x": 0.5,
+        "y": 0.68,
+        "style": "burst",
+        "size": 34,
+        "at": 0
+       }
+      ],
+      "cam": {
+       "zoom": 1.03
+      },
       "at": [
        "narrowest"
       ],
+      "zoom": 1.0,
       "_t": [
        1.4
       ]
@@ -532,35 +867,74 @@
   },
   {
    "id": "s09",
-   "t0": 70.905,
+   "t0": 70.205,
    "dur": 9.599,
-   "voice_at": 71.005,
-   "callouts": [
-    {
-     "t": 3.26,
-     "text": ""
-    },
-    {
-     "t": 6.8,
-     "text": ""
-    }
-   ],
+   "voice_at": 70.305,
+   "callouts": [],
    "voice_dur": 9.149,
-   "chapter": "PART 2 \u00b7 THE WORLD'S MOST DANGEROUS SHORTCUT",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "strait",
-      "mode": "flow",
+      "type": "illo",
+      "set": "strait",
+      "props": [
+       {
+        "kind": "tankertop",
+        "x": 0.12,
+        "y": 0.5,
+        "s": 2.2
+       },
+       {
+        "kind": "tankertop",
+        "x": 0.3,
+        "y": 0.54,
+        "s": 2.2
+       },
+       {
+        "kind": "tankertop",
+        "x": 0.72,
+        "y": 0.48,
+        "s": 2.2
+       },
+       {
+        "kind": "tankertop",
+        "x": 0.9,
+        "y": 0.53,
+        "s": 2.2
+       }
+      ],
+      "labels": [
+       {
+        "text": "~20 MILLION BARRELS A DAY (2024)",
+        "x": 0.5,
+        "y": 0.86,
+        "style": "sign",
+        "size": 32,
+        "at": 0
+       },
+       {
+        "text": "\u2248 1 IN 5 OF THE WORLD'S BARRELS",
+        "x": 0.5,
+        "y": 0.94,
+        "style": "tag",
+        "size": 26,
+        "at": 1
+       }
+      ],
+      "cam": {
+       "zoom": 1.03
+      },
       "at": [
        "passed",
        "uses"
       ],
+      "zoom": 1.0,
       "_t": [
-       null,
+       2.88,
        8.3
       ]
      },
@@ -570,36 +944,53 @@
   },
   {
    "id": "s10",
-   "t0": 80.504,
+   "t0": 79.804,
    "dur": 9.32,
-   "voice_at": 80.604,
-   "callouts": [
-    {
-     "t": 2.62,
-     "text": ""
-    },
-    {
-     "t": 5.22,
-     "text": ""
-    },
-    {
-     "t": 7.96,
-     "text": ""
-    }
-   ],
+   "voice_at": 79.904,
+   "callouts": [],
    "voice_dur": 8.87,
-   "chapter": "PART 2 \u00b7 THE WORLD'S MOST DANGEROUS SHORTCUT",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "strait",
-      "mode": "danger",
+      "type": "illo",
+      "set": "strait",
+      "props": [
+       {
+        "kind": "tankertop",
+        "x": 0.1,
+        "y": 0.5,
+        "s": 2.2
+       }
+      ],
+      "labels": [
+       {
+        "text": "2026: A DANGER ZONE",
+        "x": 0.5,
+        "y": 0.86,
+        "style": "red",
+        "size": 36,
+        "at": 0
+       },
+       {
+        "text": "TANKER TRAFFIC COLLAPSES",
+        "x": 0.66,
+        "y": 0.48,
+        "style": "dark",
+        "size": 28,
+        "at": 0
+       }
+      ],
+      "cam": {
+       "zoom": 1.03
+      },
       "at": [
        "danger"
       ],
+      "zoom": 1.0,
       "_t": [
        6.199999999999999
       ]
@@ -610,30 +1001,52 @@
   },
   {
    "id": "s11",
-   "t0": 89.824,
+   "t0": 89.124,
    "dur": 6.359,
-   "voice_at": 89.824,
+   "voice_at": 89.124,
    "callouts": [],
    "voice_dur": 5.759,
-   "chapter": "PART 2 \u00b7 THE WORLD'S MOST DANGEROUS SHORTCUT",
+   "chapter": null,
    "chapter_new": false,
    "cut": true,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "statement",
-      "lines": [
-       "\u201cTHE LARGEST SUPPLY DISRUPTION",
-       "IN THE HISTORY OF",
-       "OIL MARKETS\u201d"
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "host",
+        "pose": "point",
+        "expr": "shock",
+        "h": 0.6,
+        "base": 0.98
+       }
       ],
-      "accent": 0,
+      "board": {
+       "kind": "big",
+       "value": "LARGEST SUPPLY\nDISRUPTION",
+       "sub": "IN THE HISTORY OF OIL MARKETS \u00b7 INTERNATIONAL ENERGY AGENCY",
+       "color": [
+        230,
+        80,
+        80
+       ],
+       "at": [
+        1
+       ]
+      },
       "at": [
        null,
        "supply",
        "history"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        null,
        2.6599999999999997,
@@ -646,54 +1059,69 @@
   },
   {
    "id": "s12",
-   "t0": 96.183,
+   "t0": 95.483,
    "dur": 5.376,
-   "voice_at": 96.183,
-   "callouts": [
-    {
-     "t": 3.58,
-     "text": "$100"
-    }
-   ],
+   "voice_at": 95.483,
+   "callouts": [],
    "voice_dur": 4.876,
-   "chapter": "PART 2 \u00b7 THE WORLD'S MOST DANGEROUS SHORTCUT",
+   "chapter": null,
    "chapter_new": false,
    "cut": true,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "linechart",
-      "points": [
-       [
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "host",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "bars",
+       "title": "CRUDE OIL, $ PER BARREL \u00b7 2026",
+       "items": [
+        [
+         "JANUARY",
+         60,
+         [
+          196,
+          196,
+          204
+         ],
+         "~$60"
+        ],
+        [
+         "SPRING",
+         100,
+         [
+          230,
+          80,
+          80
+         ],
+         "$100+"
+        ]
+       ],
+       "at": [
         1,
-        60,
-        "\u2248 $60"
-       ],
-       [
-        4,
-        112,
-        "\u2248 $112"
-       ],
-       [
-        5,
-        102,
-        "\u2248 $102"
+        2
        ]
-      ],
-      "xlabels": [
-       "JAN",
-       "APR",
-       "MAY"
-      ],
-      "tip": false,
-      "ymax": 135,
-      "title": "CRUDE OIL \u00b7 $ PER BARREL \u00b7 2026",
+      },
       "at": [
        "went",
        "January",
        "more"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        0.34,
        2.26,
@@ -706,76 +1134,126 @@
   },
   {
    "id": "s13",
-   "t0": 101.559,
-   "dur": 5.816,
-   "voice_at": 101.909,
+   "t0": 100.859,
+   "dur": 5.466,
+   "voice_at": 100.959,
    "callouts": [],
    "voice_dur": 5.016,
-   "chapter": "PART 3 \u00b7 WHY AMERICA'S OIL DOESN'T PROTECT YOU",
-   "chapter_new": true,
-   "cut": false,
-   "beats": [
-    {
-     "start": 0.0,
-     "visual": {
-      "type": "split",
-      "left": [
-       "UNITED STATES",
-       "13.6M",
-       "BARRELS A DAY"
-      ],
-      "right": [
-       "HORMUZ",
-       "FAR AWAY",
-       "SO WHY CARE?"
-      ],
-      "at": [
-       null,
-       "strait"
-      ],
-      "chapter": "PART 3 \u00b7 WHY AMERICA'S OIL DOESN'T PROTECT YOU",
-      "tag": "shrug",
-      "_t": [
-       null,
-       null
-      ]
-     },
-     "end": 5.815520833333333
-    }
-   ]
-  },
-  {
-   "id": "s14",
-   "t0": 107.374,
-   "dur": 7.973,
-   "voice_at": 107.474,
-   "callouts": [
-    {
-     "t": 1.86,
-     "text": ""
-    },
-    {
-     "t": 4.14,
-     "text": ""
-    },
-    {
-     "t": 6.08,
-     "text": ""
-    }
-   ],
-   "voice_dur": 7.523,
-   "chapter": "PART 3 \u00b7 WHY AMERICA'S OIL DOESN'T PROTECT YOU",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "barrels",
-      "mode": "market",
+      "type": "illo",
+      "set": "ocean",
+      "props": [
+       {
+        "kind": "tanker",
+        "x": 0.3,
+        "y": 0.76,
+        "s": 2.4,
+        "label": "CRUDE"
+       },
+       {
+        "kind": "tanker",
+        "x": 0.78,
+        "y": 0.9,
+        "s": 1.8
+       }
+      ],
+      "labels": [
+       {
+        "text": "TOP PRODUCER\u2026",
+        "x": 0.3,
+        "y": 0.22,
+        "style": "tag",
+        "size": 38,
+        "at": null
+       },
+       {
+        "text": "SO WHY DOES A STRAIT\nNEAR IRAN MATTER?",
+        "x": 0.7,
+        "y": 0.22,
+        "style": "red",
+        "size": 32,
+        "at": 1
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "at": [
+       null,
+       "strait"
+      ],
+      "zoom": 1.0,
+      "_t": [
+       null,
+       3.56
+      ]
+     },
+     "end": 5.465520833333334
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "t0": 106.324,
+   "dur": 7.973,
+   "voice_at": 106.424,
+   "callouts": [],
+   "voice_dur": 7.523,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "ocean",
+      "props": [
+       {
+        "kind": "tanker",
+        "x": 0.3,
+        "y": 0.76,
+        "s": 2.4,
+        "label": "CRUDE"
+       },
+       {
+        "kind": "tanker",
+        "x": 0.78,
+        "y": 0.9,
+        "s": 1.8
+       }
+      ],
+      "labels": [
+       {
+        "text": "ONE GIANT WORLD MARKET",
+        "x": 0.5,
+        "y": 0.18,
+        "style": "sign",
+        "size": 38,
+        "at": 0
+       },
+       {
+        "text": "A TEXAS BARREL CAN SELL ANYWHERE",
+        "x": 0.5,
+        "y": 0.32,
+        "style": "tag",
+        "size": 30,
+        "at": null
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
       "at": [
        "giant"
       ],
+      "zoom": 1.0,
       "_t": [
        1.38
       ]
@@ -786,40 +1264,73 @@
   },
   {
    "id": "s15",
-   "t0": 115.348,
+   "t0": 114.298,
    "dur": 8.856,
-   "voice_at": 115.448,
-   "callouts": [
-    {
-     "t": 2.22,
-     "text": ""
-    },
-    {
-     "t": 4.6,
-     "text": ""
-    },
-    {
-     "t": 6.62,
-     "text": ""
-    }
-   ],
+   "voice_at": 114.398,
+   "callouts": [],
    "voice_dur": 8.406,
-   "chapter": "PART 3 \u00b7 WHY AMERICA'S OIL DOESN'T PROTECT YOU",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "barrels",
-      "mode": "tags",
-      "prices": [
-       60,
-       100
+      "type": "illo",
+      "set": "office",
+      "people": [
+       {
+        "x": 0.25,
+        "look": "suit",
+        "pose": "point",
+        "expr": "talk",
+        "h": 0.55,
+        "base": 0.96
+       },
+       {
+        "x": 0.5,
+        "look": "suit2",
+        "pose": "cheer",
+        "expr": "laugh",
+        "h": 0.55,
+        "base": 0.96
+       },
+       {
+        "x": 0.82,
+        "look": "exec",
+        "pose": "hold",
+        "expr": "smirk",
+        "h": 0.5,
+        "base": 0.96,
+        "hold": "money"
+       }
+      ],
+      "props": [
+       {
+        "kind": "barrel",
+        "x": 0.66,
+        "y": 0.97,
+        "s": 1.6,
+        "label": "TEXAS"
+       }
+      ],
+      "labels": [
+       {
+        "text": "BUYERS BID UP\nEVERY BARREL",
+        "x": 0.48,
+        "y": 0.2,
+        "style": "burst",
+        "size": 36,
+        "at": 0
+       }
       ],
       "at": [
        "bid"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        5.119999999999999
       ]
@@ -830,33 +1341,50 @@
   },
   {
    "id": "s16",
-   "t0": 124.203,
+   "t0": 123.153,
    "dur": 7.695,
-   "voice_at": 124.303,
-   "callouts": [
-    {
-     "t": 2.36,
-     "text": ""
-    },
-    {
-     "t": 5.08,
-     "text": ""
-    }
-   ],
+   "voice_at": 123.253,
+   "callouts": [],
    "voice_dur": 7.245,
-   "chapter": "PART 3 \u00b7 WHY AMERICA'S OIL DOESN'T PROTECT YOU",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "barrels",
-      "mode": "equal",
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "host",
+        "pose": "present",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "list",
+       "title": "WHY AMERICANS PAY THE WORLD PRICE",
+       "items": [
+        "A producer won't sell at home for less\u2026",
+        "\u2026than a buyer overseas will pay"
+       ],
+       "at": [
+        0,
+        1
+       ]
+      },
       "at": [
        "less",
        "pay"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        1.6400000000000001,
        3.1
@@ -868,70 +1396,144 @@
   },
   {
    "id": "s17",
-   "t0": 131.898,
-   "dur": 5.398,
-   "voice_at": 132.248,
-   "callouts": [
-    {
-     "t": 1.73,
-     "text": ""
-    }
-   ],
+   "t0": 130.848,
+   "dur": 5.048,
+   "voice_at": 130.948,
+   "callouts": [],
    "voice_dur": 4.598,
-   "chapter": "PART 4 \u00b7 ROCKETS AND FEATHERS",
-   "chapter_new": true,
-   "cut": false,
-   "beats": [
-    {
-     "start": 0.0,
-     "visual": {
-      "type": "strait",
-      "mode": "calm",
-      "warn": "MORE SHIPS MOVING \u00b7 STILL TENSE",
-      "at": [
-       "moving"
-      ],
-      "chapter": "PART 4 \u00b7 ROCKETS AND FEATHERS",
-      "_t": [
-       1.71
-      ]
-     },
-     "end": 5.3975625
-    }
-   ]
-  },
-  {
-   "id": "s18",
-   "t0": 137.296,
-   "dur": 6.023,
-   "voice_at": 137.396,
-   "callouts": [
-    {
-     "t": 2.56,
-     "text": "1ST"
-    }
-   ],
-   "voice_dur": 5.573,
-   "chapter": "PART 4 \u00b7 ROCKETS AND FEATHERS",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "pump",
-      "start": 4.56,
-      "values": [
-       4.41
+      "type": "illo",
+      "set": "strait",
+      "props": [
+       {
+        "kind": "tankertop",
+        "x": 0.12,
+        "y": 0.5,
+        "s": 2.2
+       },
+       {
+        "kind": "tankertop",
+        "x": 0.3,
+        "y": 0.54,
+        "s": 2.2
+       },
+       {
+        "kind": "tankertop",
+        "x": 0.72,
+        "y": 0.48,
+        "s": 2.2
+       },
+       {
+        "kind": "tankertop",
+        "x": 0.9,
+        "y": 0.53,
+        "s": 2.2
+       }
       ],
       "labels": [
-       "OCT 1, 2026"
+       {
+        "text": "BY FALL: SHIPS MOVING AGAIN",
+        "x": 0.5,
+        "y": 0.86,
+        "style": "sign",
+        "size": 34,
+        "at": 0
+       }
       ],
-      "ghost": "MAY HIGH: $4.56",
+      "cam": {
+       "zoom": 1.03
+      },
+      "at": [
+       "moving"
+      ],
+      "zoom": 1.0,
+      "_t": [
+       1.46
+      ]
+     },
+     "end": 5.047562500000001
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "t0": 135.896,
+   "dur": 6.023,
+   "voice_at": 135.996,
+   "callouts": [],
+   "voice_dur": 5.573,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "station",
+      "people": [
+       {
+        "x": 0.84,
+        "look": "host",
+        "pose": "pointl",
+        "expr": "talk",
+        "h": 0.52,
+        "base": 0.98
+       },
+       {
+        "x": 0.56,
+        "look": "fan2",
+        "pose": "idle",
+        "expr": "angry",
+        "h": 0.46,
+        "base": 0.97
+       }
+      ],
+      "labels": [
+       {
+        "text": "OCTOBER 1",
+        "x": 0.3,
+        "y": 0.3,
+        "style": "dark",
+        "size": 30,
+        "at": null
+       },
+       {
+        "text": "$4.41",
+        "x": 0.3,
+        "y": 0.44,
+        "style": "tag",
+        "size": 56,
+        "at": 1,
+        "color": [
+         255,
+         230,
+         180
+        ]
+       },
+       {
+        "text": "DOWN\u2026 SLOWLY",
+        "x": 0.62,
+        "y": 0.24,
+        "style": "sign",
+        "size": 34,
+        "at": 0
+       }
+      ],
       "at": [
        "slowly",
        "still"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        1.3400000000000003,
        4.159999999999999
@@ -943,33 +1545,50 @@
   },
   {
    "id": "s19",
-   "t0": 143.318,
+   "t0": 141.918,
    "dur": 7.37,
-   "voice_at": 143.418,
-   "callouts": [
-    {
-     "t": 2.24,
-     "text": ""
-    },
-    {
-     "t": 3.94,
-     "text": ""
-    }
-   ],
+   "voice_at": 142.018,
+   "callouts": [],
    "voice_dur": 6.92,
-   "chapter": "PART 4 \u00b7 ROCKETS AND FEATHERS",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "rocket",
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "host",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "list",
+       "title": "ROCKETS AND FEATHERS",
+       "items": [
+        "Up like a rocket",
+        "Down like a feather"
+       ],
+       "at": [
+        null,
+        1
+       ]
+      },
       "at": [
        null,
        "drift"
       ],
-      "tag": "point",
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        null,
        5.539999999999999
@@ -981,33 +1600,51 @@
   },
   {
    "id": "s20",
-   "t0": 150.688,
+   "t0": 149.288,
    "dur": 7.287,
-   "voice_at": 150.688,
-   "callouts": [
-    {
-     "t": 2.32,
-     "text": ""
-    },
-    {
-     "t": 3.52,
-     "text": ""
-    }
-   ],
+   "voice_at": 149.288,
+   "callouts": [],
    "voice_dur": 6.687,
-   "chapter": "PART 4 \u00b7 ROCKETS AND FEATHERS",
+   "chapter": null,
    "chapter_new": false,
    "cut": true,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "rocket",
-      "mode": "bars",
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "host",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "big",
+       "value": "4\u00d7 FASTER",
+       "sub": "PUMP PRICES RISE MORE THAN 4\u00d7 AS FAST AS THEY FALL \u00b7 FTC STUDY",
+       "color": [
+        230,
+        80,
+        80
+       ],
+       "at": [
+        1
+       ]
+      },
       "at": [
        "rise",
        "times"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        3.8999999999999995,
        4.86
@@ -1019,31 +1656,63 @@
   },
   {
    "id": "s21",
-   "t0": 157.975,
+   "t0": 156.575,
    "dur": 11.503,
-   "voice_at": 158.075,
-   "callouts": [
-    {
-     "t": 3.78,
-     "text": ""
-    },
-    {
-     "t": 7.62,
-     "text": ""
-    }
-   ],
+   "voice_at": 156.675,
+   "callouts": [],
    "voice_dur": 11.053,
-   "chapter": "PART 4 \u00b7 ROCKETS AND FEATHERS",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "stations",
+      "type": "illo",
+      "set": "station",
+      "people": [
+       {
+        "x": 0.84,
+        "look": "host",
+        "pose": "pointl",
+        "expr": "talk",
+        "h": 0.52,
+        "base": 0.98
+       },
+       {
+        "x": 0.56,
+        "look": "fan2",
+        "pose": "idle",
+        "expr": "normal",
+        "h": 0.46,
+        "base": 0.97
+       }
+      ],
+      "labels": [
+       {
+        "text": "PRICES UP: DRIVERS HUNT\nFOR THE CHEAPEST STATION",
+        "x": 0.3,
+        "y": 0.3,
+        "style": "tag",
+        "size": 26,
+        "at": null
+       },
+       {
+        "text": "PRICES DOWN: THEY STOP\nSHOPPING AROUND",
+        "x": 0.62,
+        "y": 0.24,
+        "style": "red",
+        "size": 26,
+        "at": 0
+       }
+      ],
       "at": [
        "stop"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        7.34
       ]
@@ -1054,41 +1723,51 @@
   },
   {
    "id": "s22",
-   "t0": 169.478,
+   "t0": 168.078,
    "dur": 6.83,
-   "voice_at": 169.478,
-   "callouts": [
-    {
-     "t": 2.5,
-     "text": "6"
-    },
-    {
-     "t": 3.9,
-     "text": ""
-    }
-   ],
+   "voice_at": 168.078,
+   "callouts": [],
    "voice_dur": 6.13,
-   "chapter": "PART 4 \u00b7 ROCKETS AND FEATHERS",
+   "chapter": null,
    "chapter_new": false,
    "cut": true,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "calendar",
-      "cal": [
-       "OIL DROPS",
-       "6",
-       "MONTHS"
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "host",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
       ],
-      "value": 6,
-      "fmt": "\u2248 {:.0f} MONTHS",
-      "label": "FOR GAS TO SETTLE BACK",
-      "sub": "ST. LOUIS FED MODEL \u00b7 2026",
+      "board": {
+       "kind": "big",
+       "value": "~6 MONTHS",
+       "sub": "TO SETTLE BACK AFTER AN OIL PRICE DROP \u00b7 ST. LOUIS FED MODEL",
+       "color": [
+        70,
+        120,
+        200
+       ],
+       "at": [
+        1
+       ]
+      },
       "at": [
        "Fed",
        "take"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        0.62,
        2.02
@@ -1100,79 +1779,107 @@
   },
   {
    "id": "s23",
-   "t0": 176.308,
-   "dur": 2.658,
-   "voice_at": 176.658,
+   "t0": 174.908,
+   "dur": 2.308,
+   "voice_at": 175.008,
    "callouts": [],
    "voice_dur": 1.858,
-   "chapter": "PART 5 \u00b7 THE PRICE THAT SPREADS",
-   "chapter_new": true,
-   "cut": false,
-   "beats": [
-    {
-     "start": 0.0,
-     "visual": {
-      "type": "domino",
-      "labels": [
-       "OIL",
-       "GAS",
-       "DIESEL",
-       "FOOD",
-       "FLIGHTS"
-      ],
-      "at": [
-       "beginning"
-      ],
-      "chapter": "PART 5 \u00b7 THE PRICE THAT SPREADS",
-      "_t": [
-       1.3899999999999997
-      ]
-     },
-     "end": 2.6576041666666668
-    }
-   ]
-  },
-  {
-   "id": "s24",
-   "t0": 178.966,
-   "dur": 8.345,
-   "voice_at": 179.066,
-   "callouts": [
-    {
-     "t": 2.78,
-     "text": ""
-    },
-    {
-     "t": 6.58,
-     "text": ""
-    }
-   ],
-   "voice_dur": 7.895,
-   "chapter": "PART 5 \u00b7 THE PRICE THAT SPREADS",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "truck",
-      "items": [
-       [
-        "FOOD",
-        0
-       ],
-       [
-        "DRINKS",
-        0
-       ],
-       [
-        "GOODS",
-        0
-       ]
+      "type": "illo",
+      "set": "street",
+      "people": [
+       {
+        "x": 0.18,
+        "look": "host",
+        "pose": "point",
+        "expr": "smirk",
+        "h": 0.52,
+        "base": 0.98
+       }
+      ],
+      "labels": [
+       {
+        "text": "GAS IS ONLY\nTHE BEGINNING",
+        "x": 0.62,
+        "y": 0.3,
+        "style": "burst",
+        "size": 40,
+        "at": 0
+       }
+      ],
+      "at": [
+       "beginning"
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
+      "_t": [
+       1.1400000000000001
+      ]
+     },
+     "end": 2.3076041666666667
+    }
+   ]
+  },
+  {
+   "id": "s24",
+   "t0": 177.216,
+   "dur": 8.345,
+   "voice_at": 177.316,
+   "callouts": [],
+   "voice_dur": 7.895,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "street",
+      "props": [
+       {
+        "kind": "truck",
+        "x": 0.6,
+        "y": 0.95,
+        "s": 2.0,
+        "label": "GROCERIES"
+       }
+      ],
+      "people": [
+       {
+        "x": 0.14,
+        "look": "host",
+        "pose": "point",
+        "expr": "talk",
+        "h": 0.52,
+        "base": 0.98
+       }
+      ],
+      "labels": [
+       {
+        "text": "FUEL JUMPS \u2192 SO DOES THE\nCOST OF GETTING FOOD TO THE SHELF",
+        "x": 0.6,
+        "y": 0.18,
+        "style": "sign",
+        "size": 28,
+        "at": 0
+       }
       ],
       "at": [
        "jumps"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        4.999999999999999
       ]
@@ -1183,48 +1890,80 @@
   },
   {
    "id": "s25",
-   "t0": 187.31,
+   "t0": 185.56,
    "dur": 11.535,
-   "voice_at": 187.31,
-   "callouts": [
-    {
-     "t": 3.54,
-     "text": ""
-    }
-   ],
+   "voice_at": 185.56,
+   "callouts": [],
    "voice_dur": 10.635,
-   "chapter": "PART 5 \u00b7 THE PRICE THAT SPREADS",
+   "chapter": null,
    "chapter_new": false,
    "cut": true,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "bars",
-      "items": [
-       [
-        "GASOLINE",
-        34.2,
-        "r"
-       ],
-       [
-        "AIRLINE FARES",
-        22.4,
-        "y"
-       ],
-       [
-        "HEATING OIL",
-        74.2,
-        "r"
-       ]
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "host",
+        "pose": "point",
+        "expr": "surprised",
+        "h": 0.6,
+        "base": 0.98
+       }
       ],
-      "fmt": "+{:.0f}%",
-      "title": "PRICE CHANGE VS. A YEAR EARLIER \u00b7 SEPT 2026",
+      "board": {
+       "kind": "bars",
+       "title": "SEPTEMBER VS. A YEAR EARLIER",
+       "items": [
+        [
+         "GASOLINE",
+         34,
+         [
+          230,
+          80,
+          80
+         ],
+         "+34%"
+        ],
+        [
+         "AIRFARES",
+         22,
+         [
+          240,
+          180,
+          60
+         ],
+         "+22%"
+        ],
+        [
+         "HEATING OIL",
+         74,
+         [
+          150,
+          60,
+          60
+         ],
+         "+74%"
+        ]
+       ],
+       "at": [
+        0,
+        1,
+        2
+       ]
+      },
       "at": [
        "gasoline",
        "Airline",
        "Heating"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        0.92,
        5.56,
@@ -1237,22 +1976,50 @@
   },
   {
    "id": "s26",
-   "t0": 198.845,
+   "t0": 197.095,
    "dur": 3.561,
-   "voice_at": 198.945,
+   "voice_at": 197.195,
    "callouts": [],
    "voice_dur": 3.111,
-   "chapter": "PART 5 \u00b7 THE PRICE THAT SPREADS",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "thermo",
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "host",
+        "pose": "point",
+        "expr": "worried",
+        "h": 0.6,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "big",
+       "value": "INFLATION\nPICKED UP",
+       "sub": "THIS FALL",
+       "color": [
+        230,
+        80,
+        80
+       ],
+       "at": [
+        0
+       ]
+      },
       "at": [
        "inflation"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        1.2000000000000002
       ]
@@ -1263,75 +2030,141 @@
   },
   {
    "id": "s27",
-   "t0": 202.407,
-   "dur": 9.531,
-   "voice_at": 202.757,
-   "callouts": [
-    {
-     "t": 2.81,
-     "text": "$3.50"
-    },
-    {
-     "t": 6.63,
-     "text": ""
-    }
-   ],
+   "t0": 200.657,
+   "dur": 9.181,
+   "voice_at": 200.757,
+   "callouts": [],
    "voice_dur": 8.731,
-   "chapter": "PART 6 \u00b7 WHERE IT STANDS NOW",
-   "chapter_new": true,
-   "cut": false,
-   "beats": [
-    {
-     "start": 0.0,
-     "visual": {
-      "type": "pump",
-      "start": 4.41,
-      "values": [
-       3.5
-      ],
-      "labels": [
-       "EARLY DEC 2026"
-      ],
-      "ghost": "DEC 2025: UNDER $3.00",
-      "at": [
-       "average",
-       "last"
-      ],
-      "chapter": "PART 6 \u00b7 WHERE IT STANDS NOW",
-      "_t": [
-       2.03,
-       6.35
-      ]
-     },
-     "end": 9.530708333333333
-    }
-   ]
-  },
-  {
-   "id": "s28",
-   "t0": 211.937,
-   "dur": 6.766,
-   "voice_at": 212.037,
-   "callouts": [
-    {
-     "t": 3.0,
-     "text": ""
-    }
-   ],
-   "voice_dur": 6.316,
-   "chapter": "PART 6 \u00b7 WHERE IT STANDS NOW",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "strait",
-      "mode": "calm",
-      "warn": "ATTACKS ON SHIPS STILL REPORTED",
+      "type": "illo",
+      "set": "station",
+      "people": [
+       {
+        "x": 0.84,
+        "look": "host",
+        "pose": "pointl",
+        "expr": "talk",
+        "h": 0.52,
+        "base": 0.98
+       },
+       {
+        "x": 0.56,
+        "look": "fan2",
+        "pose": "idle",
+        "expr": "normal",
+        "h": 0.46,
+        "base": 0.97
+       }
+      ],
+      "labels": [
+       {
+        "text": "EARLY DECEMBER",
+        "x": 0.3,
+        "y": 0.3,
+        "style": "dark",
+        "size": 30,
+        "at": null
+       },
+       {
+        "text": "~$3.50",
+        "x": 0.3,
+        "y": 0.44,
+        "style": "tag",
+        "size": 56,
+        "at": 0,
+        "color": [
+         255,
+         230,
+         180
+        ]
+       },
+       {
+        "text": "LAST DECEMBER: UNDER $3",
+        "x": 0.62,
+        "y": 0.24,
+        "style": "tag",
+        "size": 28,
+        "at": 1
+       }
+      ],
+      "at": [
+       "average",
+       "last"
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
+      "_t": [
+       1.7800000000000002,
+       6.1
+      ]
+     },
+     "end": 9.180708333333333
+    }
+   ]
+  },
+  {
+   "id": "s28",
+   "t0": 209.837,
+   "dur": 6.766,
+   "voice_at": 209.937,
+   "callouts": [],
+   "voice_dur": 6.316,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "strait",
+      "props": [
+       {
+        "kind": "tankertop",
+        "x": 0.2,
+        "y": 0.5,
+        "s": 2.2
+       },
+       {
+        "kind": "tankertop",
+        "x": 0.8,
+        "y": 0.52,
+        "s": 2.2
+       }
+      ],
+      "labels": [
+       {
+        "text": "STILL NOT CALM",
+        "x": 0.5,
+        "y": 0.86,
+        "style": "red",
+        "size": 38,
+        "at": 0
+       },
+       {
+        "text": "PRICES CAN JUMP AGAIN",
+        "x": 0.66,
+        "y": 0.48,
+        "style": "dark",
+        "size": 28,
+        "at": null
+       }
+      ],
+      "cam": {
+       "zoom": 1.03
+      },
       "at": [
        "calm"
       ],
+      "zoom": 1.0,
       "_t": [
        1.2400000000000002
       ]
@@ -1342,54 +2175,47 @@
   },
   {
    "id": "s29",
-   "t0": 218.703,
+   "t0": 216.603,
    "dur": 7.927,
-   "voice_at": 218.803,
-   "callouts": [
-    {
-     "t": 3.82,
-     "text": ""
-    },
-    {
-     "t": 5.76,
-     "text": "21"
-    }
-   ],
+   "voice_at": 216.703,
+   "callouts": [],
    "voice_dur": 7.477,
-   "chapter": "PART 6 \u00b7 WHERE IT STANDS NOW",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "gallon",
-      "slices": [
-       [
-        "CRUDE OIL",
-        51,
-        "o"
-       ],
-       [
-        "REFINING",
-        14,
-        "b"
-       ],
-       [
-        "STATION & SHIPPING",
-        18,
-        "g"
-       ],
-       [
-        "TAXES",
-        17,
-        "y"
-       ]
+      "type": "illo",
+      "set": "station",
+      "people": [
+       {
+        "x": 0.84,
+        "look": "host",
+        "pose": "pointl",
+        "expr": "smirk",
+        "h": 0.52,
+        "base": 0.98
+       },
+       {
+        "x": 0.56,
+        "look": "fan2",
+        "pose": "idle",
+        "expr": "happy",
+        "h": 0.46,
+        "base": 0.97
+       }
       ],
-      "highlight": 0,
-      "stamp": [
-       "\u2248 21 MILES",
-       "IN EVERY GALLON"
+      "labels": [
+       {
+        "text": "YOU'RE PAYING FOR A\nSHORTCUT 21 MILES WIDE",
+        "x": 0.36,
+        "y": 0.3,
+        "style": "burst",
+        "size": 30,
+        "at": 5
+       }
       ],
       "at": [
        null,
@@ -1399,6 +2225,10 @@
        "gasoline",
        "shortcut"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        null,
        null,
@@ -1414,31 +2244,44 @@
   },
   {
    "id": "s30",
-   "t0": 226.63,
+   "t0": 224.53,
    "dur": 5.698,
-   "voice_at": 226.73,
-   "callouts": [
-    {
-     "t": 2.46,
-     "text": ""
-    }
-   ],
+   "voice_at": 224.63,
+   "callouts": [],
    "voice_dur": 5.248,
-   "chapter": "PART 6 \u00b7 WHERE IT STANDS NOW",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "title",
-      "lines": [
-       "BEHIND",
-       "THE PRICE"
+      "type": "illo",
+      "set": "station",
+      "people": [
+       {
+        "x": 0.84,
+        "look": "host",
+        "pose": "wave",
+        "expr": "happy",
+        "h": 0.52,
+        "base": 0.98
+       }
       ],
-      "accent": 1,
-      "sub": "SUBSCRIBE FOR THE NEXT ONE",
-      "subscribe": true
+      "labels": [
+       {
+        "text": "SUBSCRIBE\nBEHIND THE PRICE",
+        "x": 0.3,
+        "y": 0.32,
+        "style": "red",
+        "size": 36,
+        "at": null
+       }
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
      },
      "end": 5.697729166666667
     }

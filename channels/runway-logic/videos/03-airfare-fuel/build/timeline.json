@@ -1,17 +1,12 @@
 {
- "total": 224.35466666666667,
+ "total": 222.25466666666668,
  "scenes": [
   {
    "id": "h1",
    "t0": 0.0,
    "dur": 4.983,
    "voice_at": 0.0,
-   "callouts": [
-    {
-     "t": 1.36,
-     "text": ""
-    }
-   ],
+   "callouts": [],
    "voice_dur": 4.783,
    "chapter": null,
    "chapter_new": false,
@@ -20,14 +15,44 @@
     {
      "start": 0.0,
      "visual": {
-      "type": "seesaw",
-      "fare0": 180,
-      "fare1": 220,
-      "chip_note": "ILLUSTRATIVE FARE",
+      "type": "illo",
+      "set": "gate",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "fan2",
+        "pose": "hold",
+        "expr": "shock",
+        "h": 0.44,
+        "base": 0.93,
+        "hold": "phone"
+       },
+       {
+        "x": 0.86,
+        "look": "juno",
+        "pose": "pointl",
+        "expr": "smirk",
+        "h": 0.56,
+        "base": 0.99
+       }
+      ],
+      "labels": [
+       {
+        "text": "SHOCKINGLY\nEXPENSIVE?",
+        "x": 0.4,
+        "y": 0.68,
+        "style": "burst",
+        "size": 40,
+        "at": 0
+       }
+      ],
       "at": [
        "shockingly"
       ],
-      "tag": "surprised",
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        1.3399999999999999
       ]
@@ -50,13 +75,32 @@
     {
      "start": 0.0,
      "visual": {
-      "type": "bignum",
-      "value": 22.4,
-      "fmt": "+{:.1f}%",
-      "label": "US AIRLINE FARES VS. A YEAR EARLIER",
-      "sub": "BLS CONSUMER PRICE INDEX \u00b7 SEPT 2026",
-      "color": "y",
-      "count": 1.4
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "point",
+        "expr": "surprised",
+        "h": 0.6,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "big",
+       "value": "+22%",
+       "sub": "US AIRFARES IN SEPTEMBER VS. A YEAR EARLIER",
+       "color": [
+        230,
+        80,
+        80
+       ]
+      },
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
      },
      "end": 5.076208333333334
     }
@@ -67,16 +111,7 @@
    "t0": 10.06,
    "dur": 7.866,
    "voice_at": 10.06,
-   "callouts": [
-    {
-     "t": 2.94,
-     "text": ""
-    },
-    {
-     "t": 5.56,
-     "text": ""
-    }
-   ],
+   "callouts": [],
    "voice_dur": 7.616,
    "chapter": null,
    "chapter_new": false,
@@ -85,12 +120,52 @@
     {
      "start": 0.0,
      "visual": {
-      "type": "rocket",
+      "type": "illo",
+      "set": "apron",
+      "props": [
+       {
+        "kind": "fueltruck",
+        "x": 0.84,
+        "y": 0.99,
+        "s": 1.8
+       }
+      ],
+      "people": [
+       {
+        "x": 0.12,
+        "look": "juno",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.5,
+        "base": 0.99
+       }
+      ],
+      "labels": [
+       {
+        "text": "THE CAUSE: FUEL",
+        "x": 0.2,
+        "y": 0.12,
+        "style": "sign",
+        "size": 40,
+        "at": 0
+       },
+       {
+        "text": "FUEL GOT CHEAPER\u2026\nFARES DIDN'T",
+        "x": 0.8,
+        "y": 0.13,
+        "style": "red",
+        "size": 34,
+        "at": 1
+       }
+      ],
       "at": [
        "fuel",
        "cheaper"
       ],
-      "tag": "shrug",
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        0.86,
        5.54
@@ -114,12 +189,58 @@
     {
      "start": 0.0,
      "visual": {
-      "type": "fueltank",
-      "mode": "coins",
-      "label": "FROM THE BARREL TO YOUR BOARDING PASS",
+      "type": "illo",
+      "set": "apron",
+      "props": [
+       {
+        "kind": "barrel",
+        "x": 0.4,
+        "y": 0.98,
+        "s": 2.2,
+        "label": "JET FUEL"
+       },
+       {
+        "kind": "pass",
+        "x": 0.82,
+        "y": 0.96,
+        "s": 2.8
+       }
+      ],
+      "people": [
+       {
+        "x": 0.12,
+        "look": "juno",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.5,
+        "base": 0.99
+       }
+      ],
+      "labels": [
+       {
+        "text": "FROM A BARREL\u2026",
+        "x": 0.2,
+        "y": 0.12,
+        "style": "sign",
+        "size": 36,
+        "at": 0
+       },
+       {
+        "text": "\u2026TO YOUR BOARDING PASS",
+        "x": 0.78,
+        "y": 0.12,
+        "style": "tag",
+        "size": 32,
+        "at": null
+       }
+      ],
       "at": [
        "barrel"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        0.5
       ]
@@ -142,12 +263,40 @@
     {
      "start": 0.0,
      "visual": {
-      "type": "title",
-      "lines": [
-       "FOLLOW",
-       "THE FUEL"
+      "type": "illo",
+      "set": "apron",
+      "props": [
+       {
+        "kind": "fueltruck",
+        "x": 0.84,
+        "y": 0.99,
+        "s": 1.8
+       }
       ],
-      "accent": 1
+      "people": [
+       {
+        "x": 0.12,
+        "look": "juno",
+        "pose": "wave",
+        "expr": "happy",
+        "h": 0.5,
+        "base": 0.99
+       }
+      ],
+      "labels": [
+       {
+        "text": "FOLLOW THE FUEL",
+        "x": 0.5,
+        "y": 0.14,
+        "style": "dark",
+        "size": 40,
+        "at": null
+       }
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
      },
      "end": 2.171854166666667
     }
@@ -156,75 +305,108 @@
   {
    "id": "s02",
    "t0": 23.831,
-   "dur": 10.134,
-   "voice_at": 24.181,
-   "callouts": [
-    {
-     "t": 3.69,
-     "text": ""
-    },
-    {
-     "t": 5.43,
-     "text": ""
-    },
-    {
-     "t": 8.65,
-     "text": ""
-    }
-   ],
+   "dur": 9.784,
+   "voice_at": 23.931,
+   "callouts": [],
    "voice_dur": 9.334,
-   "chapter": "PART 1 \u00b7 A FUEL TANK WITH WINGS",
-   "chapter_new": true,
-   "cut": false,
-   "beats": [
-    {
-     "start": 0.0,
-     "visual": {
-      "type": "fueltank",
-      "mode": "fill",
-      "at": [
-       "wings"
-      ],
-      "chapter": "PART 1 \u00b7 A FUEL TANK WITH WINGS",
-      "_t": [
-       5.409999999999999
-      ]
-     },
-     "end": 10.134437499999999
-    }
-   ]
-  },
-  {
-   "id": "s03",
-   "t0": 33.965,
-   "dur": 8.252,
-   "voice_at": 34.065,
-   "callouts": [
-    {
-     "t": 2.74,
-     "text": ""
-    },
-    {
-     "t": 5.0,
-     "text": "800"
-    }
-   ],
-   "voice_dur": 7.802,
-   "chapter": "PART 1 \u00b7 A FUEL TANK WITH WINGS",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "fueltank",
-      "mode": "counter",
-      "rate": 800,
-      "hours": 1,
-      "sub": "APPROXIMATE \u00b7 SINGLE-AISLE JET AT CRUISE",
+      "type": "illo",
+      "set": "apron",
+      "props": [],
+      "people": [
+       {
+        "x": 0.12,
+        "look": "juno",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.5,
+        "base": 0.99
+       }
+      ],
+      "labels": [
+       {
+        "text": "MOST FUEL RIDES\nINSIDE THE WINGS",
+        "x": 0.66,
+        "y": 0.5,
+        "style": "sign",
+        "size": 36,
+        "at": 0,
+        "arrow": [
+         0.48,
+         0.8
+        ]
+       }
+      ],
+      "at": [
+       "wings"
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
+      "_t": [
+       5.159999999999999
+      ]
+     },
+     "end": 9.7844375
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "t0": 33.615,
+   "dur": 8.252,
+   "voice_at": 33.715,
+   "callouts": [],
+   "voice_dur": 7.802,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "sky",
+      "props": [
+       {
+        "kind": "jet",
+        "x": 0.5,
+        "y": 0.62,
+        "s": 1.4
+       }
+      ],
+      "labels": [
+       {
+        "text": "SINGLE-AISLE JET",
+        "x": 0.5,
+        "y": 0.14,
+        "style": "dark",
+        "size": 34,
+        "at": null
+       },
+       {
+        "text": "\u2248 800 GALLONS\nPER HOUR AT CRUISE",
+        "x": 0.5,
+        "y": 0.8,
+        "style": "burst",
+        "size": 36,
+        "at": 0
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
       "at": [
        "burns"
       ],
+      "zoom": 1.0,
       "_t": [
        4.279999999999999
       ]
@@ -235,31 +417,53 @@
   },
   {
    "id": "s04",
-   "t0": 42.217,
+   "t0": 41.867,
    "dur": 6.627,
-   "voice_at": 42.317,
-   "callouts": [
-    {
-     "t": 3.68,
-     "text": ""
-    }
-   ],
+   "voice_at": 41.967,
+   "callouts": [],
    "voice_dur": 6.177,
-   "chapter": "PART 1 \u00b7 A FUEL TANK WITH WINGS",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "fueltank",
-      "mode": "route",
-      "rate": 800,
-      "hours": 5,
-      "sub": "OUR MATH \u00b7 APPROXIMATE",
+      "type": "illo",
+      "set": "sky",
+      "props": [
+       {
+        "kind": "jet",
+        "x": 0.5,
+        "y": 0.55,
+        "s": 1.2
+       }
+      ],
+      "labels": [
+       {
+        "text": "COAST TO COAST \u2248 5 HOURS",
+        "x": 0.5,
+        "y": 0.14,
+        "style": "sign",
+        "size": 36,
+        "at": 0
+       },
+       {
+        "text": "\u2248 4,000 GALLONS",
+        "x": 0.5,
+        "y": 0.8,
+        "style": "burst",
+        "size": 40,
+        "at": 0
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
       "at": [
        "coast"
       ],
+      "zoom": 1.0,
       "_t": [
        0.26
       ]
@@ -270,34 +474,68 @@
   },
   {
    "id": "s05",
-   "t0": 48.843,
+   "t0": 48.493,
    "dur": 10.527,
-   "voice_at": 48.943,
-   "callouts": [
-    {
-     "t": 3.68,
-     "text": ""
-    },
-    {
-     "t": 6.84,
-     "text": ""
-    }
-   ],
+   "voice_at": 48.593,
+   "callouts": [],
    "voice_dur": 10.077,
-   "chapter": "PART 1 \u00b7 A FUEL TANK WITH WINGS",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "costpie",
-      "from": 25,
-      "to": 33,
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "bars",
+       "title": "FUEL'S SHARE OF AIRLINE COSTS",
+       "items": [
+        [
+         "BEFORE",
+         25,
+         [
+          196,
+          196,
+          204
+         ],
+         "~1/4"
+        ],
+        [
+         "THIS YEAR (IATA)",
+         33,
+         [
+          230,
+          80,
+          80
+         ],
+         "~1/3"
+        ]
+       ],
+       "at": [
+        0,
+        1
+       ]
+      },
       "at": [
        "quarter",
        "third"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        3.66,
        9.280000000000001
@@ -309,85 +547,122 @@
   },
   {
    "id": "s06",
-   "t0": 59.371,
-   "dur": 7.116,
-   "voice_at": 59.721,
-   "callouts": [
-    {
-     "t": 3.35,
-     "text": ""
-    }
-   ],
+   "t0": 59.021,
+   "dur": 6.766,
+   "voice_at": 59.121,
+   "callouts": [],
    "voice_dur": 6.316,
-   "chapter": "PART 2 \u00b7 THE PRICE SHOCK",
-   "chapter_new": true,
-   "cut": false,
-   "beats": [
-    {
-     "start": 0.0,
-     "visual": {
-      "type": "strait",
-      "mode": "danger",
-      "warn": "OIL SHIPPING DISRUPTED",
-      "at": [
-       "disrupted"
-      ],
-      "chapter": "PART 2 \u00b7 THE PRICE SHOCK",
-      "_t": [
-       4.249999999999999
-      ]
-     },
-     "end": 7.115833333333333
-    }
-   ]
-  },
-  {
-   "id": "s07",
-   "t0": 66.487,
-   "dur": 7.323,
-   "voice_at": 66.587,
-   "callouts": [
-    {
-     "t": 2.86,
-     "text": ""
-    },
-    {
-     "t": 5.86,
-     "text": "$200"
-    }
-   ],
-   "voice_dur": 6.873,
-   "chapter": "PART 2 \u00b7 THE PRICE SHOCK",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "linechart",
-      "points": [
-       [
-        2,
-        99,
-        "\u2248 $99"
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "point",
+        "expr": "worried",
+        "h": 0.6,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "big",
+       "value": "OIL SUPPLY\nDISRUPTED",
+       "sub": "CONFLICT INVOLVING IRAN \u00b7 EARLY 2026",
+       "color": [
+        230,
+        80,
+        80
        ],
-       [
-        4,
-        209,
-        "$209"
+       "at": [
+        0
        ]
+      },
+      "at": [
+       "disrupted"
       ],
-      "xlabels": [
-       "FEB",
-       "APR"
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
+      "_t": [
+       3.999999999999999
+      ]
+     },
+     "end": 6.765833333333333
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "t0": 65.787,
+   "dur": 7.323,
+   "voice_at": 65.887,
+   "callouts": [],
+   "voice_dur": 6.873,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "point",
+        "expr": "surprised",
+        "h": 0.6,
+        "base": 0.98
+       }
       ],
-      "tip": false,
-      "ymax": 250,
-      "title": "JET FUEL \u00b7 $ PER BARREL \u00b7 2026",
+      "board": {
+       "kind": "bars",
+       "title": "JET FUEL, $ PER BARREL \u00b7 2026",
+       "items": [
+        [
+         "FEBRUARY",
+         99,
+         [
+          196,
+          196,
+          204
+         ],
+         "~$99"
+        ],
+        [
+         "APRIL",
+         200,
+         [
+          230,
+          80,
+          80
+         ],
+         "$200+"
+        ]
+       ],
+       "at": [
+        0,
+        1
+       ]
+      },
       "at": [
        "Jet",
        "April"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        0.0,
        4.239999999999999
@@ -399,54 +674,78 @@
   },
   {
    "id": "s08",
-   "t0": 73.81,
+   "t0": 73.11,
    "dur": 13.082,
-   "voice_at": 73.91,
-   "callouts": [
-    {
-     "t": 2.0,
-     "text": ""
-    },
-    {
-     "t": 4.44,
-     "text": "$2.30"
-    },
-    {
-     "t": 7.76,
-     "text": "$3.86"
-    },
-    {
-     "t": 9.1,
-     "text": "2026"
-    }
-   ],
+   "voice_at": 73.21,
+   "callouts": [],
    "voice_dur": 12.632,
-   "chapter": "PART 2 \u00b7 THE PRICE SHOCK",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "pump",
-      "values": [
-       2.3,
-       3.86
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
       ],
+      "board": {
+       "kind": "bars",
+       "title": "WHAT US AIRLINES PAID PER GALLON",
+       "items": [
+        [
+         "SEPT 2025",
+         2.3,
+         [
+          196,
+          196,
+          204
+         ],
+         "$2.30"
+        ],
+        [
+         "SEPT 2026",
+         3.86,
+         [
+          230,
+          80,
+          80
+         ],
+         "$3.86"
+        ]
+       ],
+       "at": [
+        0,
+        1
+       ]
+      },
       "labels": [
-       "SEPT 2025",
-       "SEPT 2026"
+       {
+        "text": "+68%",
+        "x": 0.62,
+        "y": 0.76,
+        "style": "burst",
+        "size": 40,
+        "at": 1
+       }
       ],
-      "chips": [
-       null,
-       "+68%"
-      ],
-      "unit": "JET FUEL \u00b7 PER GALLON",
-      "title": "WHAT US AIRLINES PAID",
       "at": [
        "paid",
        "three"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        1.5,
        null
@@ -458,36 +757,54 @@
   },
   {
    "id": "s09",
-   "t0": 86.891,
+   "t0": 86.192,
    "dur": 12.038,
-   "voice_at": 86.891,
-   "callouts": [
-    {
-     "t": 9.42,
-     "text": "$40"
-    }
-   ],
+   "voice_at": 86.192,
+   "callouts": [],
    "voice_dur": 11.238,
-   "chapter": "PART 2 \u00b7 THE PRICE SHOCK",
+   "chapter": null,
    "chapter_new": false,
    "cut": true,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "calc",
-      "rows": [
-       "4,000 GAL \u00d7 $1.56",
-       "= $6,240 MORE",
-       "\u00f7 160 SEATS",
-       "= \u2248 $39 EACH"
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "present",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
       ],
+      "board": {
+       "kind": "list",
+       "title": "ONE CROSS-COUNTRY FLIGHT",
+       "items": [
+        "\u2248 $6,000 more fuel, every trip",
+        "\u00f7 160 seats",
+        "\u2248 $40 per passenger"
+       ],
+       "at": [
+        1,
+        2,
+        3
+       ]
+      },
       "at": [
        "math",
        "fuel",
        "Split",
        "seats"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        0.16000000000000003,
        4.1,
@@ -501,68 +818,144 @@
   },
   {
    "id": "s10",
-   "t0": 98.93,
-   "dur": 6.744,
-   "voice_at": 99.28,
-   "callouts": [
-    {
-     "t": 3.87,
-     "text": ""
-    }
-   ],
+   "t0": 98.23,
+   "dur": 6.394,
+   "voice_at": 98.33,
+   "callouts": [],
    "voice_dur": 5.944,
-   "chapter": "PART 3 \u00b7 WHY FARES JUMPED MORE THAN FUEL",
-   "chapter_new": true,
-   "cut": false,
-   "beats": [
-    {
-     "start": 0.0,
-     "visual": {
-      "type": "fueltank",
-      "mode": "split",
-      "label": "\u2248 $39 PER SEAT \u00b7 BUT FARES ROSE MORE",
-      "at": [
-       "hurts"
-      ],
-      "chapter": "PART 3 \u00b7 WHY FARES JUMPED MORE THAN FUEL",
-      "tag": "shrug",
-      "_t": [
-       0.89
-      ]
-     },
-     "end": 6.7443124999999995
-    }
-   ]
-  },
-  {
-   "id": "s11",
-   "t0": 105.674,
-   "dur": 4.537,
-   "voice_at": 105.774,
-   "callouts": [
-    {
-     "t": 1.58,
-     "text": ""
-    }
-   ],
-   "voice_dur": 4.087,
-   "chapter": "PART 3 \u00b7 WHY FARES JUMPED MORE THAN FUEL",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "board",
-      "cut": [
-       5,
-       2
+      "type": "illo",
+      "set": "cabin",
+      "people": [
+       {
+        "x": 0.2,
+        "look": "fan2",
+        "pose": "idle",
+        "expr": "worried",
+        "h": 0.48,
+        "base": 0.95,
+        "behind": true
+       },
+       {
+        "x": 0.36,
+        "look": "fan",
+        "pose": "idle",
+        "expr": "worried",
+        "h": 0.48,
+        "base": 0.95,
+        "behind": true
+       },
+       {
+        "x": 0.52,
+        "look": "fan3",
+        "pose": "idle",
+        "expr": "worried",
+        "h": 0.48,
+        "base": 0.95,
+        "behind": true
+       },
+       {
+        "x": 0.68,
+        "look": "suit",
+        "pose": "idle",
+        "expr": "worried",
+        "h": 0.48,
+        "base": 0.95,
+        "behind": true
+       }
       ],
-      "label": "FEWER FLIGHTS \u00b7 EXAMPLE BOARD",
+      "labels": [
+       {
+        "text": "+$40 HURTS\u2026",
+        "x": 0.3,
+        "y": 0.26,
+        "style": "tag",
+        "size": 40,
+        "at": 0
+       },
+       {
+        "text": "\u2026BUT FARES ROSE\nEVEN MORE. WHY?",
+        "x": 0.66,
+        "y": 0.26,
+        "style": "red",
+        "size": 34,
+        "at": null
+       }
+      ],
+      "at": [
+       "hurts"
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
+      "_t": [
+       0.64
+      ]
+     },
+     "end": 6.3943125
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "t0": 104.624,
+   "dur": 4.537,
+   "voice_at": 104.724,
+   "callouts": [],
+   "voice_dur": 4.087,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "gate",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "fan2",
+        "pose": "hold",
+        "expr": "shock",
+        "h": 0.44,
+        "base": 0.93,
+        "hold": "phone"
+       },
+       {
+        "x": 0.86,
+        "look": "juno",
+        "pose": "pointl",
+        "expr": "talk",
+        "h": 0.56,
+        "base": 0.99
+       }
+      ],
+      "labels": [
+       {
+        "text": "AIRLINES FLEW LESS",
+        "x": 0.4,
+        "y": 0.68,
+        "style": "burst",
+        "size": 40,
+        "at": 1
+       }
+      ],
       "at": [
        "flew",
        "less"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        3.06,
        3.3
@@ -574,30 +967,53 @@
   },
   {
    "id": "s12",
-   "t0": 110.211,
+   "t0": 109.161,
    "dur": 9.695,
-   "voice_at": 110.211,
+   "voice_at": 109.161,
    "callouts": [],
    "voice_dur": 9.195,
-   "chapter": "PART 3 \u00b7 WHY FARES JUMPED MORE THAN FUEL",
+   "chapter": null,
    "chapter_new": false,
    "cut": true,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "list",
-      "title": "AIRLINES FLEW LESS",
-      "items": [
-       "UNITED: \u2248 5% OF ITS FLYING",
-       "DELTA: \u2248 3.5 POINTS",
-       "SOUTHWEST: PLANNED GROWTH HALVED"
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "present",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
       ],
+      "board": {
+       "kind": "list",
+       "title": "WHO CUT FLYING",
+       "items": [
+        "United: ~5% less flying",
+        "Delta: ~3.5 points less",
+        "Southwest: planned growth cut in half"
+       ],
+       "at": [
+        0,
+        1,
+        2
+       ]
+      },
       "at": [
        "United",
        "Delta",
        "Southwest"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        0.0,
        3.44,
@@ -610,35 +1026,66 @@
   },
   {
    "id": "s13",
-   "t0": 119.906,
+   "t0": 118.856,
    "dur": 9.041,
-   "voice_at": 120.006,
-   "callouts": [
-    {
-     "t": 2.44,
-     "text": ""
-    },
-    {
-     "t": 5.6,
-     "text": ""
-    }
-   ],
+   "voice_at": 118.956,
+   "callouts": [],
    "voice_dur": 8.591,
-   "chapter": "PART 3 \u00b7 WHY FARES JUMPED MORE THAN FUEL",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "board",
-      "label": "EXAMPLE: THE CHEAP, OFF-PEAK FLIGHTS GO FIRST",
+      "type": "illo",
+      "set": "gate",
+      "people": [
+       {
+        "x": 0.86,
+        "look": "juno",
+        "pose": "pointl",
+        "expr": "talk",
+        "h": 0.56,
+        "base": 0.99
+       }
+      ],
+      "labels": [
+       {
+        "text": "FIRST TO GO:",
+        "x": 0.36,
+        "y": 0.64,
+        "style": "dark",
+        "size": 32,
+        "at": 0
+       },
+       {
+        "text": "OFF-PEAK TIMES",
+        "x": 0.2,
+        "y": 0.8,
+        "style": "red",
+        "size": 32,
+        "at": 1
+       },
+       {
+        "text": "THIN ROUTES",
+        "x": 0.52,
+        "y": 0.8,
+        "style": "red",
+        "size": 32,
+        "at": 2
+       }
+      ],
       "at": [
        "first",
        "off-peak",
        "thin",
        "barely"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        0.32000000000000006,
        null,
@@ -652,63 +1099,72 @@
   },
   {
    "id": "s14",
-   "t0": 128.947,
+   "t0": 127.898,
    "dur": 11.967,
-   "voice_at": 129.047,
-   "callouts": [
-    {
-     "t": 1.22,
-     "text": ""
-    },
-    {
-     "t": 4.04,
-     "text": ""
-    }
-   ],
+   "voice_at": 127.998,
+   "callouts": [],
    "voice_dur": 11.517,
-   "chapter": "PART 3 \u00b7 WHY FARES JUMPED MORE THAN FUEL",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "buckets",
-      "boxes": [
-       [
-        "Q",
-        "$89"
-       ],
-       [
-        "M",
-        "$149"
-       ],
-       [
-        "H",
-        "$219"
-       ],
-       [
-        "B",
-        "$309"
-       ],
-       [
-        "Y",
-        "$412"
-       ]
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "point",
+        "expr": "worried",
+        "h": 0.6,
+        "base": 0.98
+       }
       ],
-      "close": 2,
-      "chip": "EXAMPLE PRICES",
-      "caption": "SCARCE SEATS \u00b7 CHEAP BOXES GO FIRST",
-      "sub_at": "pushed",
+      "board": {
+       "kind": "boxes",
+       "title": "FEWER SEATS: CHEAP BOXES SELL OUT FIRST",
+       "items": [
+        [
+         "N",
+         "$89",
+         "",
+         "closed"
+        ],
+        [
+         "L",
+         "$139",
+         "",
+         "closed"
+        ],
+        [
+         "K",
+         "$219",
+         "",
+         "next"
+        ],
+        [
+         "Y",
+         "$412",
+         "",
+         "open"
+        ]
+       ]
+      },
       "at": [
        "scarce",
        "sell"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        6.499999999999999,
        7.84
-      ],
-      "_tsub": 9.700000000000001
+      ]
      },
      "end": 11.967104166666665
     }
@@ -716,73 +1172,149 @@
   },
   {
    "id": "s15",
-   "t0": 140.915,
-   "dur": 7.116,
-   "voice_at": 141.265,
-   "callouts": [
-    {
-     "t": 2.75,
-     "text": "488"
-    },
-    {
-     "t": 5.49,
-     "text": "270"
-    }
-   ],
-   "voice_dur": 6.316,
-   "chapter": "PART 4 \u00b7 ROCKETS AND FEATHERS, AIRLINE EDITION",
-   "chapter_new": true,
-   "cut": false,
-   "beats": [
-    {
-     "start": 0.0,
-     "visual": {
-      "type": "pump",
-      "start": 4.88,
-      "values": [
-       4.88,
-       2.7
-      ],
-      "labels": [
-       "APRIL PEAK",
-       "JUNE"
-      ],
-      "unit": "JET FUEL \u00b7 PER GALLON",
-      "title": "US JET FUEL INDEX",
-      "at": [
-       "dropped",
-       "seventy"
-      ],
-      "chapter": "PART 4 \u00b7 ROCKETS AND FEATHERS, AIRLINE EDITION",
-      "_t": [
-       1.9099999999999997,
-       null
-      ]
-     },
-     "end": 7.115833333333333
-    }
-   ]
-  },
-  {
-   "id": "s16",
-   "t0": 148.03,
-   "dur": 1.983,
-   "voice_at": 148.13,
+   "t0": 139.865,
+   "dur": 6.766,
+   "voice_at": 139.965,
    "callouts": [],
-   "voice_dur": 1.533,
-   "chapter": "PART 4 \u00b7 ROCKETS AND FEATHERS, AIRLINE EDITION",
+   "voice_dur": 6.316,
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "rocket",
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "bars",
+       "title": "JET FUEL, $ PER GALLON \u00b7 2026",
+       "items": [
+        [
+         "APRIL",
+         4.88,
+         [
+          230,
+          80,
+          80
+         ],
+         "~$4.88"
+        ],
+        [
+         "JUNE",
+         2.7,
+         [
+          100,
+          190,
+          110
+         ],
+         "~$2.70"
+        ]
+       ],
+       "at": [
+        null,
+        1
+       ]
+      },
+      "at": [
+       "dropped",
+       "seventy"
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
+      "_t": [
+       1.6600000000000001,
+       null
+      ]
+     },
+     "end": 6.765833333333333
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "t0": 146.63,
+   "dur": 1.983,
+   "voice_at": 146.73,
+   "callouts": [],
+   "voice_dur": 1.533,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "cabin",
+      "people": [
+       {
+        "x": 0.2,
+        "look": "fan2",
+        "pose": "idle",
+        "expr": "angry",
+        "h": 0.48,
+        "base": 0.95,
+        "behind": true
+       },
+       {
+        "x": 0.36,
+        "look": "fan",
+        "pose": "idle",
+        "expr": "angry",
+        "h": 0.48,
+        "base": 0.95,
+        "behind": true
+       },
+       {
+        "x": 0.52,
+        "look": "fan3",
+        "pose": "idle",
+        "expr": "angry",
+        "h": 0.48,
+        "base": 0.95,
+        "behind": true
+       },
+       {
+        "x": 0.68,
+        "look": "suit",
+        "pose": "idle",
+        "expr": "angry",
+        "h": 0.48,
+        "base": 0.95,
+        "behind": true
+       }
+      ],
+      "labels": [
+       {
+        "text": "FARES: BARELY MOVED",
+        "x": 0.5,
+        "y": 0.26,
+        "style": "red",
+        "size": 44,
+        "at": null
+       }
+      ],
       "at": [
        null,
        null
       ],
-      "tag": "surprised",
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        null,
        null
@@ -794,35 +1326,60 @@
   },
   {
    "id": "s17",
-   "t0": 150.013,
+   "t0": 148.613,
    "dur": 10.213,
-   "voice_at": 150.013,
-   "callouts": [
-    {
-     "t": 3.52,
-     "text": ""
-    },
-    {
-     "t": 6.58,
-     "text": ""
-    }
-   ],
+   "voice_at": 148.613,
+   "callouts": [],
    "voice_dur": 9.613,
-   "chapter": "PART 4 \u00b7 ROCKETS AND FEATHERS, AIRLINE EDITION",
+   "chapter": null,
    "chapter_new": false,
    "cut": true,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "seesaw",
-      "fare0": 180,
-      "fare1": 260,
-      "chip_note": "ILLUSTRATIVE FARE",
-      "title": "\u201cSUPPLY AND DEMAND\u201d",
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "big",
+       "value": "SUPPLY &\nDEMAND",
+       "sub": "FUEL SETS THE FLOOR \u00b7 THE NUMBER OF SEATS SETS THE PRICE",
+       "color": [
+        70,
+        120,
+        200
+       ],
+       "at": [
+        0
+       ]
+      },
+      "labels": [
+       {
+        "text": "\u2014 DELTA'S CEO",
+        "x": 0.62,
+        "y": 0.76,
+        "style": "dark",
+        "size": 28,
+        "at": null
+       }
+      ],
       "at": [
        "supply"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        4.0
       ]
@@ -833,39 +1390,51 @@
   },
   {
    "id": "s18",
-   "t0": 160.226,
+   "t0": 158.826,
    "dur": 8.809,
-   "voice_at": 160.326,
-   "callouts": [
-    {
-     "t": 3.82,
-     "text": ""
-    },
-    {
-     "t": 4.98,
-     "text": ""
-    }
-   ],
+   "voice_at": 158.926,
+   "callouts": [],
    "voice_dur": 8.359,
-   "chapter": "PART 4 \u00b7 ROCKETS AND FEATHERS, AIRLINE EDITION",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "board",
-      "cut": [
-       0,
-       2,
-       4
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "present",
+        "expr": "worried",
+        "h": 0.6,
+        "base": 0.98
+       }
       ],
-      "label": "SCHEDULES ARE SET MONTHS AHEAD",
+      "board": {
+       "kind": "list",
+       "title": "WHY CUT FLIGHTS DON'T COME BACK FAST",
+       "items": [
+        "Schedules are planned months ahead",
+        "Airlines are short of spare planes"
+       ],
+       "at": [
+        2,
+        2
+       ]
+      },
       "at": [
        "cut",
        "overnight",
        "months"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        0.9,
        2.44,
@@ -878,39 +1447,50 @@
   },
   {
    "id": "s19",
-   "t0": 169.035,
+   "t0": 167.635,
    "dur": 5.001,
-   "voice_at": 169.135,
-   "callouts": [
-    {
-     "t": 3.74,
-     "text": ""
-    }
-   ],
+   "voice_at": 167.735,
+   "callouts": [],
    "voice_dur": 4.551,
-   "chapter": "PART 4 \u00b7 ROCKETS AND FEATHERS, AIRLINE EDITION",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "pump",
-      "start": 2.7,
-      "values": [
-       4.37
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "point",
+        "expr": "shock",
+        "h": 0.6,
+        "base": 0.98
+       }
       ],
-      "labels": [
-       "SEPT 2026 \u00b7 RECORD MONTH"
-      ],
-      "chips": [
-       "RECORD"
-      ],
-      "unit": "JET FUEL \u00b7 PER GALLON",
-      "title": "A SECOND SPIKE",
+      "board": {
+       "kind": "big",
+       "value": "RECORD",
+       "sub": "MONTHLY AVERAGE JET FUEL PRICE \u00b7 SEPTEMBER",
+       "color": [
+        230,
+        80,
+        80
+       ],
+       "at": [
+        0
+       ]
+      },
       "at": [
        "spiked"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        0.5599999999999999
       ]
@@ -921,74 +1501,117 @@
   },
   {
    "id": "s20",
-   "t0": 174.036,
-   "dur": 5.119,
-   "voice_at": 174.386,
-   "callouts": [
-    {
-     "t": 1.37,
-     "text": ""
-    }
-   ],
+   "t0": 172.636,
+   "dur": 4.769,
+   "voice_at": 172.736,
+   "callouts": [],
    "voice_dur": 4.319,
-   "chapter": "PART 5 \u00b7 SO AIRLINES MUST BE RICH?",
-   "chapter_new": true,
-   "cut": false,
-   "beats": [
-    {
-     "start": 0.0,
-     "visual": {
-      "type": "moneybag",
-      "at": [
-       "Not"
-      ],
-      "chapter": "PART 5 \u00b7 SO AIRLINES MUST BE RICH?",
-      "tag": "shrug",
-      "label": "SWIMMING IN MONEY?",
-      "_t": [
-       3.75
-      ]
-     },
-     "end": 5.118916666666666
-    }
-   ]
-  },
-  {
-   "id": "s21",
-   "t0": 179.155,
-   "dur": 10.249,
-   "voice_at": 179.255,
-   "callouts": [
-    {
-     "t": 1.0,
-     "text": "$6B"
-    },
-    {
-     "t": 2.92,
-     "text": ""
-    },
-    {
-     "t": 5.02,
-     "text": ""
-    },
-    {
-     "t": 8.68,
-     "text": ""
-    }
-   ],
-   "voice_dur": 9.799,
-   "chapter": "PART 5 \u00b7 SO AIRLINES MUST BE RICH?",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "moneybag",
-      "label": "RECORD REVENUE \u00b7 LOWER PROFIT FORECASTS",
+      "type": "illo",
+      "set": "boardroom",
+      "people": [
+       {
+        "x": 0.16,
+        "look": "exec",
+        "pose": "shrug",
+        "expr": "worried",
+        "h": 0.62,
+        "base": 0.95
+       }
+      ],
+      "board": {
+       "kind": "big",
+       "value": "SWIMMING\nIN MONEY?",
+       "color": [
+        100,
+        190,
+        110
+       ]
+      },
+      "labels": [
+       {
+        "text": "NOT REALLY",
+        "x": 0.64,
+        "y": 0.66,
+        "style": "red",
+        "size": 40,
+        "at": 0
+       }
+      ],
+      "at": [
+       "Not"
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
+      "_t": [
+       3.5
+      ]
+     },
+     "end": 4.768916666666667
+    }
+   ]
+  },
+  {
+   "id": "s21",
+   "t0": 177.405,
+   "dur": 10.249,
+   "voice_at": 177.505,
+   "callouts": [],
+   "voice_dur": 9.799,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "big",
+       "value": "+$6 BILLION",
+       "sub": "DELTA'S EXPECTED EXTRA FUEL COST THIS YEAR",
+       "color": [
+        230,
+        80,
+        80
+       ]
+      },
+      "labels": [
+       {
+        "text": "RECORD REVENUE, LOWER PROFIT FORECASTS",
+        "x": 0.6,
+        "y": 0.76,
+        "style": "dark",
+        "size": 26,
+        "at": 0
+       }
+      ],
       "at": [
        "record"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        6.38
       ]
@@ -999,23 +1622,55 @@
   },
   {
    "id": "s22",
-   "t0": 189.404,
+   "t0": 187.654,
    "dur": 3.608,
-   "voice_at": 189.504,
+   "voice_at": 187.754,
    "callouts": [],
    "voice_dur": 3.158,
-   "chapter": "PART 5 \u00b7 SO AIRLINES MUST BE RICH?",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "fueltank",
-      "mode": "coins",
+      "type": "illo",
+      "set": "apron",
+      "props": [
+       {
+        "kind": "fueltruck",
+        "x": 0.84,
+        "y": 0.99,
+        "s": 1.8
+       }
+      ],
+      "people": [
+       {
+        "x": 0.12,
+        "look": "juno",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.5,
+        "base": 0.99
+       }
+      ],
+      "labels": [
+       {
+        "text": "THE EXTRA YOU PAY\n\u2192 STRAIGHT INTO THE TANK",
+        "x": 0.5,
+        "y": 0.14,
+        "style": "sign",
+        "size": 34,
+        "at": 0
+       }
+      ],
       "at": [
        "straight"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        1.62
       ]
@@ -1026,72 +1681,110 @@
   },
   {
    "id": "s23",
-   "t0": 193.012,
-   "dur": 3.865,
-   "voice_at": 193.362,
+   "t0": 191.262,
+   "dur": 3.515,
+   "voice_at": 191.362,
    "callouts": [],
    "voice_dur": 3.065,
-   "chapter": "PART 6 \u00b7 HOW TO PAY LESS RIGHT NOW",
-   "chapter_new": true,
-   "cut": false,
-   "beats": [
-    {
-     "start": 0.0,
-     "visual": {
-      "type": "statement",
-      "lines": [
-       "HOW DO YOU",
-       "FLY FOR LESS?"
-      ],
-      "accent": 1,
-      "chapter": "PART 6 \u00b7 HOW TO PAY LESS RIGHT NOW",
-      "tag": "think"
-     },
-     "end": 3.865041666666667
-    }
-   ]
-  },
-  {
-   "id": "s24",
-   "t0": 196.877,
-   "dur": 3.747,
-   "voice_at": 196.977,
-   "callouts": [],
-   "voice_dur": 3.297,
-   "chapter": "PART 6 \u00b7 HOW TO PAY LESS RIGHT NOW",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "buckets",
-      "boxes": [
-       [
-        "Q",
-        "$89"
-       ],
-       [
-        "M",
-        "$149"
-       ],
-       [
-        "H",
-        "$219"
-       ],
-       [
-        "B",
-        "$309"
-       ],
-       [
-        "Y",
-        "$412"
-       ]
+      "type": "illo",
+      "set": "office",
+      "people": [
+       {
+        "x": 0.18,
+        "look": "juno",
+        "pose": "hold",
+        "expr": "happy",
+        "h": 0.56,
+        "base": 0.96,
+        "hold": "phone"
+       }
       ],
-      "chip": "EXAMPLE PRICES",
-      "caption": "EARLY: THE CHEAP BOXES ARE OPEN",
-      "sub_at": "open",
-      "_tsub": 2.64
+      "labels": [
+       {
+        "text": "HOW TO FLY\nFOR LESS?",
+        "x": 0.62,
+        "y": 0.55,
+        "style": "burst",
+        "size": 40,
+        "at": null
+       }
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
+     },
+     "end": 3.515041666666667
+    }
+   ]
+  },
+  {
+   "id": "s24",
+   "t0": 194.777,
+   "dur": 3.747,
+   "voice_at": 194.877,
+   "callouts": [],
+   "voice_dur": 3.297,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "boxes",
+       "title": "BOOK EARLY: CHEAP BOXES STILL OPEN",
+       "items": [
+        [
+         "N",
+         "$89",
+         "",
+         "next"
+        ],
+        [
+         "L",
+         "$139",
+         "",
+         "open"
+        ],
+        [
+         "K",
+         "$219",
+         "",
+         "open"
+        ],
+        [
+         "Y",
+         "$412",
+         "",
+         "open"
+        ]
+       ]
+      },
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
      },
      "end": 3.74725
     }
@@ -1099,63 +1792,65 @@
   },
   {
    "id": "s25",
-   "t0": 200.624,
+   "t0": 198.524,
    "dur": 5.373,
-   "voice_at": 200.724,
-   "callouts": [
-    {
-     "t": 3.84,
-     "text": ""
-    }
-   ],
+   "voice_at": 198.624,
+   "callouts": [],
    "voice_dur": 4.923,
-   "chapter": "PART 6 \u00b7 HOW TO PAY LESS RIGHT NOW",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "daystrip",
-      "title": "SHIFT BY ONE DAY",
-      "days": [
-       [
-        "THU",
-        ""
-       ],
-       [
-        "FRI",
-        ""
-       ],
-       [
-        "SAT",
-        ""
-       ],
-       [
-        "SUN",
-        ""
-       ],
-       [
-        "MON",
-        ""
-       ]
+      "type": "illo",
+      "set": "office",
+      "people": [
+       {
+        "x": 0.18,
+        "look": "juno",
+        "pose": "hold",
+        "expr": "happy",
+        "h": 0.56,
+        "base": 0.96,
+        "hold": "phone"
+       }
       ],
-      "marks": [
-       [
-        1,
-        "PEAK DAY",
-        "busy"
-       ],
-       [
-        2,
-        "CAN BE CHEAPER",
-        "quiet"
-       ]
+      "labels": [
+       {
+        "text": "1. NEARBY AIRPORTS",
+        "x": 0.62,
+        "y": 0.2,
+        "style": "sign",
+        "size": 34,
+        "at": null
+       },
+       {
+        "text": "2. SHIFT ONE DAY",
+        "x": 0.62,
+        "y": 0.36,
+        "style": "sign",
+        "size": 34,
+        "at": 0
+       },
+       {
+        "text": "3. LAND IN A CHEAPER BOX",
+        "x": 0.62,
+        "y": 0.52,
+        "style": "sign",
+        "size": 34,
+        "at": 1
+       }
       ],
       "at": [
        "dates",
        "cheaper"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        1.3400000000000003,
        3.82
@@ -1167,32 +1862,50 @@
   },
   {
    "id": "s26",
-   "t0": 205.997,
+   "t0": 203.897,
    "dur": 6.312,
-   "voice_at": 205.997,
-   "callouts": [
-    {
-     "t": 2.2,
-     "text": ""
-    },
-    {
-     "t": 4.76,
-     "text": ""
-    }
-   ],
+   "voice_at": 203.897,
+   "callouts": [],
    "voice_dur": 5.712,
-   "chapter": "PART 6 \u00b7 HOW TO PAY LESS RIGHT NOW",
+   "chapter": null,
    "chapter_new": false,
    "cut": true,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "rocket",
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "list",
+       "title": "THE PATTERN",
+       "items": [
+        "Fares follow fuel UP fast\u2026",
+        "\u2026and DOWN slowly"
+       ],
+       "at": [
+        null,
+        1
+       ]
+      },
       "at": [
        null,
        "slowly"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        null,
        4.74
@@ -1204,32 +1917,83 @@
   },
   {
    "id": "s27",
-   "t0": 212.309,
+   "t0": 210.209,
    "dur": 7.788,
-   "voice_at": 212.409,
-   "callouts": [
-    {
-     "t": 3.72,
-     "text": ""
-    },
-    {
-     "t": 6.1,
-     "text": ""
-    }
-   ],
+   "voice_at": 210.309,
+   "callouts": [],
    "voice_dur": 7.338,
-   "chapter": "PART 6 \u00b7 HOW TO PAY LESS RIGHT NOW",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "fueltank",
-      "mode": "split",
+      "type": "illo",
+      "set": "cabin",
+      "people": [
+       {
+        "x": 0.2,
+        "look": "fan2",
+        "pose": "idle",
+        "expr": "happy",
+        "h": 0.48,
+        "base": 0.95,
+        "behind": true
+       },
+       {
+        "x": 0.36,
+        "look": "fan",
+        "pose": "idle",
+        "expr": "happy",
+        "h": 0.48,
+        "base": 0.95,
+        "behind": true
+       },
+       {
+        "x": 0.52,
+        "look": "fan3",
+        "pose": "idle",
+        "expr": "happy",
+        "h": 0.48,
+        "base": 0.95,
+        "behind": true
+       },
+       {
+        "x": 0.68,
+        "look": "suit",
+        "pose": "idle",
+        "expr": "happy",
+        "h": 0.48,
+        "base": 0.95,
+        "behind": true
+       },
+       {
+        "x": 0.88,
+        "look": "juno",
+        "pose": "pointl",
+        "expr": "smirk",
+        "h": 0.6,
+        "base": 1.0
+       }
+      ],
+      "labels": [
+       {
+        "text": "SPLITTING A 4,000-GALLON\nFUEL BILL WITH EVERYONE",
+        "x": 0.44,
+        "y": 0.24,
+        "style": "sign",
+        "size": 32,
+        "at": 0
+       }
+      ],
       "at": [
        "splitting"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        3.7
       ]
@@ -1240,26 +2004,45 @@
   },
   {
    "id": "s28",
-   "t0": 220.097,
+   "t0": 217.997,
    "dur": 4.258,
-   "voice_at": 220.197,
+   "voice_at": 218.097,
    "callouts": [],
    "voice_dur": 3.808,
-   "chapter": "PART 6 \u00b7 HOW TO PAY LESS RIGHT NOW",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "title",
-      "lines": [
-       "RUNWAY",
-       "LOGIC"
+      "type": "illo",
+      "set": "apron",
+      "props": [],
+      "people": [
+       {
+        "x": 0.12,
+        "look": "juno",
+        "pose": "wave",
+        "expr": "happy",
+        "h": 0.5,
+        "base": 0.99
+       }
       ],
-      "accent": 1,
-      "sub": "FOLLOW FOR MORE",
-      "subscribe": true
+      "labels": [
+       {
+        "text": "FOLLOW\nRUNWAY LOGIC",
+        "x": 0.5,
+        "y": 0.16,
+        "style": "red",
+        "size": 40,
+        "at": null
+       }
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
      },
      "end": 4.258083333333333
     }
