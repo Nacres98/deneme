@@ -46,7 +46,21 @@
  "thumbnail": {
   "variants": [
    {
-    "layout": "landlord",
+    "layout": "illo",
+    "scene": {
+     "type": "illo",
+     "set": "burgerlot",
+     "people": [
+      {
+       "x": 0.14,
+       "look": "host",
+       "pose": "point",
+       "expr": "smirk",
+       "h": 0.6,
+       "base": 1.0
+      }
+     ]
+    },
     "words": [
      [
       "McDONALD'S",
@@ -65,7 +79,21 @@
     "pill": "y"
    },
    {
-    "layout": "landlord",
+    "layout": "illo",
+    "scene": {
+     "type": "illo",
+     "set": "burgerlot",
+     "people": [
+      {
+       "x": 0.14,
+       "look": "host",
+       "pose": "point",
+       "expr": "smirk",
+       "h": 0.6,
+       "base": 1.0
+      }
+     ]
+    },
     "words": [
      [
       "WHERE YOUR",
@@ -84,7 +112,21 @@
     "pill": "y"
    },
    {
-    "layout": "landlord",
+    "layout": "illo",
+    "scene": {
+     "type": "illo",
+     "set": "burgerlot",
+     "people": [
+      {
+       "x": 0.14,
+       "look": "host",
+       "pose": "point",
+       "expr": "smirk",
+       "h": 0.6,
+       "base": 1.0
+      }
+     ]
+    },
     "words": [
      [
       "SAME",

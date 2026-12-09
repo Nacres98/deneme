@@ -2802,7 +2802,43 @@
  "thumbnail": {
   "variants": [
    {
-    "layout": "radar",
+    "layout": "illo",
+    "scene": {
+     "type": "illo",
+     "set": "sky",
+     "props": [
+      {
+       "kind": "bubble",
+       "x": 0.2,
+       "y": 0.42,
+       "r": 0.17
+      },
+      {
+       "kind": "jet",
+       "x": 0.2,
+       "y": 0.48,
+       "s": 0.7
+      },
+      {
+       "kind": "bubble",
+       "x": 0.34,
+       "y": 0.74,
+       "r": 0.17,
+       "color": [
+        60,
+        110,
+        220
+       ]
+      },
+      {
+       "kind": "jet",
+       "x": 0.34,
+       "y": 0.8,
+       "s": 0.7,
+       "flip": true
+      }
+     ]
+    },
     "words": [
      [
       "44,000",
@@ -2820,7 +2856,43 @@
     "small": "WHY NO CRASH?"
    },
    {
-    "layout": "radar",
+    "layout": "illo",
+    "scene": {
+     "type": "illo",
+     "set": "sky",
+     "props": [
+      {
+       "kind": "bubble",
+       "x": 0.2,
+       "y": 0.42,
+       "r": 0.17
+      },
+      {
+       "kind": "jet",
+       "x": 0.2,
+       "y": 0.48,
+       "s": 0.7
+      },
+      {
+       "kind": "bubble",
+       "x": 0.34,
+       "y": 0.74,
+       "r": 0.17,
+       "color": [
+        60,
+        110,
+        220
+       ]
+      },
+      {
+       "kind": "jet",
+       "x": 0.34,
+       "y": 0.8,
+       "s": 0.7,
+       "flip": true
+      }
+     ]
+    },
     "words": [
      [
       "WHY",
@@ -2839,7 +2911,43 @@
     "pill": "y"
    },
    {
-    "layout": "radar",
+    "layout": "illo",
+    "scene": {
+     "type": "illo",
+     "set": "sky",
+     "props": [
+      {
+       "kind": "bubble",
+       "x": 0.2,
+       "y": 0.42,
+       "r": 0.17
+      },
+      {
+       "kind": "jet",
+       "x": 0.2,
+       "y": 0.48,
+       "s": 0.7
+      },
+      {
+       "kind": "bubble",
+       "x": 0.34,
+       "y": 0.74,
+       "r": 0.17,
+       "color": [
+        60,
+        110,
+        220
+       ]
+      },
+      {
+       "kind": "jet",
+       "x": 0.34,
+       "y": 0.8,
+       "s": 0.7,
+       "flip": true
+      }
+     ]
+    },
     "words": [
      [
       "INVISIBLE",

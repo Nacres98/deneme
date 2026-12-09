@@ -1493,7 +1493,38 @@
  "thumbnail": {
   "variants": [
    {
-    "layout": "gate",
+    "layout": "illo",
+    "scene": {
+     "type": "illo",
+     "set": "airfood",
+     "people": [
+      {
+       "x": 0.3,
+       "look": "juno",
+       "pose": "shrug",
+       "expr": "shock",
+       "h": 0.6,
+       "base": 1.0
+      }
+     ],
+     "props": [
+      {
+       "kind": "sandwich",
+       "x": 0.12,
+       "y": 0.52,
+       "s": 2.2
+      }
+     ],
+     "labels": [
+      {
+       "text": "EXAMPLE",
+       "x": 0.12,
+       "y": 0.62,
+       "style": "dark",
+       "size": 30
+      }
+     ]
+    },
     "words": [
      [
       "SAME",
@@ -1512,7 +1543,38 @@
     "pill": "y"
    },
    {
-    "layout": "gate",
+    "layout": "illo",
+    "scene": {
+     "type": "illo",
+     "set": "airfood",
+     "people": [
+      {
+       "x": 0.3,
+       "look": "juno",
+       "pose": "shrug",
+       "expr": "shock",
+       "h": 0.6,
+       "base": 1.0
+      }
+     ],
+     "props": [
+      {
+       "kind": "sandwich",
+       "x": 0.12,
+       "y": 0.52,
+       "s": 2.2
+      }
+     ],
+     "labels": [
+      {
+       "text": "EXAMPLE",
+       "x": 0.12,
+       "y": 0.62,
+       "style": "dark",
+       "size": 30
+      }
+     ]
+    },
     "words": [
      [
       "THE",
@@ -1528,11 +1590,41 @@
      ]
     ],
     "small": "STREET PRICING",
-    "pill": "y",
-    "pip": "worried"
+    "pill": "y"
    },
    {
-    "layout": "gate",
+    "layout": "illo",
+    "scene": {
+     "type": "illo",
+     "set": "airfood",
+     "people": [
+      {
+       "x": 0.3,
+       "look": "juno",
+       "pose": "shrug",
+       "expr": "shock",
+       "h": 0.6,
+       "base": 1.0
+      }
+     ],
+     "props": [
+      {
+       "kind": "sandwich",
+       "x": 0.12,
+       "y": 0.52,
+       "s": 2.2
+      }
+     ],
+     "labels": [
+      {
+       "text": "EXAMPLE",
+       "x": 0.12,
+       "y": 0.62,
+       "style": "dark",
+       "size": 30
+      }
+     ]
+    },
     "words": [
      [
       "WHY",

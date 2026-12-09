@@ -44,7 +44,21 @@
  "thumbnail": {
   "variants": [
    {
-    "layout": "maze",
+    "layout": "illo",
+    "scene": {
+     "type": "illo",
+     "set": "baghall",
+     "people": [
+      {
+       "x": 0.2,
+       "look": "juno",
+       "pose": "shrug",
+       "expr": "surprised",
+       "h": 0.6,
+       "base": 1.0
+      }
+     ]
+    },
     "words": [
      [
       "WHERE",
@@ -63,7 +77,21 @@
     "pill": "y"
    },
    {
-    "layout": "maze",
+    "layout": "illo",
+    "scene": {
+     "type": "illo",
+     "set": "baghall",
+     "people": [
+      {
+       "x": 0.2,
+       "look": "juno",
+       "pose": "shrug",
+       "expr": "surprised",
+       "h": 0.6,
+       "base": 1.0
+      }
+     ]
+    },
     "words": [
      [
       "WHY",
@@ -79,11 +107,24 @@
      ]
     ],
     "small": "AND WHAT YOU'RE OWED",
-    "pill": "y",
-    "pip": "worried"
+    "pill": "y"
    },
    {
-    "layout": "maze",
+    "layout": "illo",
+    "scene": {
+     "type": "illo",
+     "set": "baghall",
+     "people": [
+      {
+       "x": 0.2,
+       "look": "juno",
+       "pose": "shrug",
+       "expr": "surprised",
+       "h": 0.6,
+       "base": 1.0
+      }
+     ]
+    },
     "words": [
      [
       "THE",

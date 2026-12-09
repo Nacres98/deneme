@@ -1621,4 +1621,35 @@ def v_illo(img, d, T, W, H, t, dur, v):
     img.alpha_composite(canvas)
 
 
+# ------------------------------------------------------------------ thumbnails (1280x720)
+def thumb(v, out):
+    """Illustrated thumbnail: an illo scene (fully built, no camera move) plus a big headline.
+    v: {"layout": "illo", "scene": {...illo visual...}, "words": [[text, colour key], ...], "small": str, "pill": key, "side": "right"|"left"}"""
+    W, H = 1280, 720
+    sc = dict(v["scene"])
+    img = Image.new("RGBA", (W, H), (0, 0, 0, 255))
+    v_illo(img, None, None, W, H, 99.0, 1.0, dict(sc, cam={"zoom": 1.0, "move": "still"}))
+    if sc.get("dim", 0.0):
+        img.alpha_composite(Image.new("RGBA", (W, H), (0, 0, 0, int(255 * sc["dim"]))))
+    d = ImageDraw.Draw(img)
+    right = v.get("side", "right") == "right"
+    x = W - 40 if right else 40
+    y = 34
+    for word, c in v["words"]:
+        size = 150
+        f = FH(size)
+        while f.getlength(word) > v.get("maxw", 620) and size > 50:
+            size -= 4; f = FH(size)
+        d.text((x, y), word, font=f, fill=COLS[c], anchor="rt" if right else "lt", stroke_width=9, stroke_fill=INK)
+        y += int(size * 0.92)
+    if v.get("small"):
+        f = F(40, "Black"); tw = f.getlength(v["small"])
+        pill = COLS[v.get("pill", "r")] if v.get("pill", "r") != "r" else RED
+        ink = INK if v.get("pill") in ("y", "w", "g") else WHITE
+        x0 = x - tw - 40 if right else x
+        d.rounded_rectangle((x0, y + 14, x0 + tw + 40, y + 82), 14, fill=pill, outline=INK, width=5)
+        d.text((x0 + tw / 2 + 20, y + 48), v["small"], font=f, fill=ink, anchor="mm")
+    img.convert("RGB").save(out, quality=92)
+
+
 VISUALS = {"illo": v_illo}

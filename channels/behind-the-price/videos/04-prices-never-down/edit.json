@@ -1863,7 +1863,60 @@
  "thumbnail": {
   "variants": [
    {
-    "layout": "stairs",
+    "layout": "illo",
+    "scene": {
+     "type": "illo",
+     "set": "studio",
+     "props": [
+      {
+       "kind": "stairs",
+       "x": 0.03,
+       "y": 0.95,
+       "w": 0.5,
+       "h": 0.52,
+       "steps": [
+        [
+         "2020",
+         3
+        ],
+        [
+         "2021",
+         4
+        ],
+        [
+         "2022",
+         6
+        ],
+        [
+         "2023",
+         7.2
+        ],
+        [
+         "2024",
+         8
+        ],
+        [
+         "2025",
+         8.8
+        ],
+        [
+         "2026",
+         9.6
+        ]
+       ]
+      }
+     ],
+     "people": [
+      {
+       "x": 0.493,
+       "look": "host",
+       "pose": "cheer",
+       "expr": "shock",
+       "h": 0.3,
+       "base": 0.435
+      }
+     ]
+    },
     "words": [
      [
       "PRICES",
@@ -1886,7 +1939,60 @@
     "pill": "y"
    },
    {
-    "layout": "stairs",
+    "layout": "illo",
+    "scene": {
+     "type": "illo",
+     "set": "studio",
+     "props": [
+      {
+       "kind": "stairs",
+       "x": 0.03,
+       "y": 0.95,
+       "w": 0.5,
+       "h": 0.52,
+       "steps": [
+        [
+         "2020",
+         3
+        ],
+        [
+         "2021",
+         4
+        ],
+        [
+         "2022",
+         6
+        ],
+        [
+         "2023",
+         7.2
+        ],
+        [
+         "2024",
+         8
+        ],
+        [
+         "2025",
+         8.8
+        ],
+        [
+         "2026",
+         9.6
+        ]
+       ]
+      }
+     ],
+     "people": [
+      {
+       "x": 0.493,
+       "look": "host",
+       "pose": "cheer",
+       "expr": "shock",
+       "h": 0.3,
+       "base": 0.435
+      }
+     ]
+    },
     "words": [
      [
       "“INFLATION",
@@ -1902,11 +2008,63 @@
      ]
     ],
     "small": "+31% SINCE 2020",
-    "pill": "y",
-    "tag_expr": "surprised"
+    "pill": "y"
    },
    {
-    "layout": "stairs",
+    "layout": "illo",
+    "scene": {
+     "type": "illo",
+     "set": "studio",
+     "props": [
+      {
+       "kind": "stairs",
+       "x": 0.03,
+       "y": 0.95,
+       "w": 0.5,
+       "h": 0.52,
+       "steps": [
+        [
+         "2020",
+         3
+        ],
+        [
+         "2021",
+         4
+        ],
+        [
+         "2022",
+         6
+        ],
+        [
+         "2023",
+         7.2
+        ],
+        [
+         "2024",
+         8
+        ],
+        [
+         "2025",
+         8.8
+        ],
+        [
+         "2026",
+         9.6
+        ]
+       ]
+      }
+     ],
+     "people": [
+      {
+       "x": 0.493,
+       "look": "host",
+       "pose": "cheer",
+       "expr": "shock",
+       "h": 0.3,
+       "base": 0.435
+      }
+     ]
+    },
     "words": [
      [
       "DOWN",

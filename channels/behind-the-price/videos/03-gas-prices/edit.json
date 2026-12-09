@@ -1787,7 +1787,35 @@
  "thumbnail": {
   "variants": [
    {
-    "layout": "pump",
+    "layout": "illo",
+    "scene": {
+     "type": "illo",
+     "set": "station",
+     "people": [
+      {
+       "x": 0.3,
+       "look": "host",
+       "pose": "shrug",
+       "expr": "shock",
+       "h": 0.62,
+       "base": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "$4.56",
+       "x": 0.16,
+       "y": 0.24,
+       "style": "tag",
+       "size": 70,
+       "color": [
+        255,
+        210,
+        200
+       ]
+      }
+     ]
+    },
     "words": [
      [
       "WHY",
@@ -1806,7 +1834,35 @@
     "pill": "y"
    },
    {
-    "layout": "pump",
+    "layout": "illo",
+    "scene": {
+     "type": "illo",
+     "set": "station",
+     "people": [
+      {
+       "x": 0.3,
+       "look": "host",
+       "pose": "shrug",
+       "expr": "shock",
+       "h": 0.62,
+       "base": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "$4.56",
+       "x": 0.16,
+       "y": 0.24,
+       "style": "tag",
+       "size": 70,
+       "color": [
+        255,
+        210,
+        200
+       ]
+      }
+     ]
+    },
     "words": [
      [
       "21 MILES",
@@ -1821,7 +1877,35 @@
     "pill": "r"
    },
    {
-    "layout": "pump",
+    "layout": "illo",
+    "scene": {
+     "type": "illo",
+     "set": "station",
+     "people": [
+      {
+       "x": 0.3,
+       "look": "host",
+       "pose": "shrug",
+       "expr": "shock",
+       "h": 0.62,
+       "base": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "$4.56",
+       "x": 0.16,
+       "y": 0.24,
+       "style": "tag",
+       "size": 70,
+       "color": [
+        255,
+        210,
+        200
+       ]
+      }
+     ]
+    },
     "words": [
      [
       "+53%",
@@ -1837,8 +1921,7 @@
      ]
     ],
     "small": "HERE'S WHY",
-    "pill": "y",
-    "tag_expr": "shrug"
+    "pill": "y"
    }
   ]
  },

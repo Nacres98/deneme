@@ -1595,7 +1595,30 @@
  "thumbnail": {
   "variants": [
    {
-    "layout": "fare",
+    "layout": "illo",
+    "scene": {
+     "type": "illo",
+     "set": "gate",
+     "people": [
+      {
+       "x": 0.13,
+       "look": "fan2",
+       "pose": "hold",
+       "expr": "shock",
+       "h": 0.5,
+       "base": 0.97,
+       "hold": "phone"
+      },
+      {
+       "x": 0.32,
+       "look": "juno",
+       "pose": "shrug",
+       "expr": "shock",
+       "h": 0.6,
+       "base": 1.0
+      }
+     ]
+    },
     "words": [
      [
       "+22%",
@@ -1610,7 +1633,30 @@
     "pill": "y"
    },
    {
-    "layout": "fare",
+    "layout": "illo",
+    "scene": {
+     "type": "illo",
+     "set": "gate",
+     "people": [
+      {
+       "x": 0.13,
+       "look": "fan2",
+       "pose": "hold",
+       "expr": "shock",
+       "h": 0.5,
+       "base": 0.97,
+       "hold": "phone"
+      },
+      {
+       "x": 0.32,
+       "look": "juno",
+       "pose": "shrug",
+       "expr": "shock",
+       "h": 0.6,
+       "base": 1.0
+      }
+     ]
+    },
     "words": [
      [
       "FUEL",
@@ -1629,7 +1675,30 @@
     "pill": "y"
    },
    {
-    "layout": "fare",
+    "layout": "illo",
+    "scene": {
+     "type": "illo",
+     "set": "gate",
+     "people": [
+      {
+       "x": 0.13,
+       "look": "fan2",
+       "pose": "hold",
+       "expr": "shock",
+       "h": 0.5,
+       "base": 0.97,
+       "hold": "phone"
+      },
+      {
+       "x": 0.32,
+       "look": "juno",
+       "pose": "shrug",
+       "expr": "shock",
+       "h": 0.6,
+       "base": 1.0
+      }
+     ]
+    },
     "words": [
      [
       "WHY",
@@ -1645,8 +1714,7 @@
      ]
     ],
     "small": "FOLLOW THE FUEL",
-    "pill": "y",
-    "pip": "surprised"
+    "pill": "y"
    }
   ]
  },

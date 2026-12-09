@@ -2071,9 +2071,31 @@
  "thumbnail": {
   "variants": [
    {
-    "layout": "popcorn",
-    "tag_label": "COSTS",
-    "tag_text": "19¢",
+    "layout": "illo",
+    "scene": {
+     "type": "illo",
+     "set": "concession",
+     "people": [
+      {
+       "x": 0.2,
+       "look": "host",
+       "pose": "hold",
+       "expr": "shock",
+       "h": 0.62,
+       "base": 1.0,
+       "hold": "popcorn"
+      }
+     ],
+     "labels": [
+      {
+       "text": "19¢",
+       "x": 0.36,
+       "y": 0.72,
+       "style": "burst",
+       "size": 80
+      }
+     ]
+    },
     "words": [
      [
       "SOLD",
@@ -2092,9 +2114,31 @@
     "pill": "y"
    },
    {
-    "layout": "popcorn",
-    "tag_label": "COSTS",
-    "tag_text": "19¢",
+    "layout": "illo",
+    "scene": {
+     "type": "illo",
+     "set": "concession",
+     "people": [
+      {
+       "x": 0.2,
+       "look": "host",
+       "pose": "hold",
+       "expr": "shock",
+       "h": 0.62,
+       "base": 1.0,
+       "hold": "popcorn"
+      }
+     ],
+     "labels": [
+      {
+       "text": "19¢",
+       "x": 0.36,
+       "y": 0.72,
+       "style": "burst",
+       "size": 80
+      }
+     ]
+    },
     "words": [
      [
       "THE",
@@ -2112,9 +2156,31 @@
     "small": "NOT THE MOVIE"
    },
    {
-    "layout": "popcorn",
-    "tag_label": "COSTS",
-    "tag_text": "19¢",
+    "layout": "illo",
+    "scene": {
+     "type": "illo",
+     "set": "concession",
+     "people": [
+      {
+       "x": 0.2,
+       "look": "host",
+       "pose": "hold",
+       "expr": "shock",
+       "h": 0.62,
+       "base": 1.0,
+       "hold": "popcorn"
+      }
+     ],
+     "labels": [
+      {
+       "text": "19¢",
+       "x": 0.36,
+       "y": 0.72,
+       "style": "burst",
+       "size": 80
+      }
+     ]
+    },
     "words": [
      [
       "WHY",
