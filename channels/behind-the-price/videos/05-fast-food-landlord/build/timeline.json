@@ -1,17 +1,12 @@
 {
- "total": 199.51393749999994,
+ "total": 198.11393749999996,
  "scenes": [
   {
    "id": "h1",
    "t0": 0.0,
    "dur": 5.258,
    "voice_at": 0.0,
-   "callouts": [
-    {
-     "t": 1.32,
-     "text": ""
-    }
-   ],
+   "callouts": [],
    "voice_dur": 5.108,
    "chapter": null,
    "chapter_new": false,
@@ -20,12 +15,44 @@
     {
      "start": 0.0,
      "visual": {
-      "type": "lot",
+      "type": "illo",
+      "set": "burgerlot",
+      "people": [
+       {
+        "x": 0.12,
+        "look": "host",
+        "pose": "point",
+        "expr": "talk",
+        "h": 0.5,
+        "base": 0.99
+       }
+      ],
+      "labels": [
+       {
+        "text": "IT'S NOT ABOUT THE BURGER\u2026",
+        "x": 0.5,
+        "y": 0.1,
+        "style": "sign",
+        "size": 34,
+        "at": null
+       },
+       {
+        "text": "IT'S THE GROUND UNDER IT",
+        "x": 0.5,
+        "y": 0.74,
+        "style": "burst",
+        "size": 34,
+        "at": 1
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
       "at": [
        null,
        "ground"
       ],
-      "tag": "talk",
+      "zoom": 1.0,
       "_t": [
        null,
        4.08
@@ -40,12 +67,7 @@
    "t0": 5.258,
    "dur": 6.144,
    "voice_at": 5.258,
-   "callouts": [
-    {
-     "t": 2.64,
-     "text": ""
-    }
-   ],
+   "callouts": [],
    "voice_dur": 5.944,
    "chapter": null,
    "chapter_new": false,
@@ -54,14 +76,32 @@
     {
      "start": 0.0,
      "visual": {
-      "type": "bignum",
-      "value": 10.4,
-      "fmt": "${:.1f}B",
-      "label": "McDONALD'S RENT FROM FRANCHISEES \u00b7 2025",
-      "sub": "McDONALD'S FY2025 RESULTS",
-      "color": "g",
-      "count": 1.2,
-      "tag": "surprised"
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "host",
+        "pose": "point",
+        "expr": "surprised",
+        "h": 0.6,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "big",
+       "value": "$10.4 BILLION",
+       "sub": "RENT McDONALD'S COLLECTED LAST YEAR (2025) \u00b7 ITS BIGGEST LINE",
+       "color": [
+        100,
+        190,
+        110
+       ]
+      },
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
      },
      "end": 6.1443125
     }
@@ -81,18 +121,62 @@
     {
      "start": 0.0,
      "visual": {
-      "type": "statement",
-      "lines": [
-       "WHO GETS",
-       "YOUR BURGER",
-       "MONEY?"
+      "type": "illo",
+      "set": "burgerbar",
+      "people": [
+       {
+        "x": 0.5,
+        "look": "worker",
+        "pose": "present",
+        "expr": "happy",
+        "h": 0.42,
+        "base": 0.66,
+        "behind": true
+       },
+       {
+        "x": 0.86,
+        "look": "host",
+        "pose": "pointl",
+        "expr": "talk",
+        "h": 0.54,
+        "base": 0.99
+       }
       ],
-      "accent": 1,
+      "labels": [
+       {
+        "text": "WHO GETS YOUR BURGER MONEY?",
+        "x": 0.36,
+        "y": 0.76,
+        "style": "sign",
+        "size": 30,
+        "at": 1
+       },
+       {
+        "text": "WHY SO PRICEY NOW?",
+        "x": 0.36,
+        "y": 0.88,
+        "style": "red",
+        "size": 28,
+        "at": 2
+       }
+      ],
+      "props": [
+       {
+        "kind": "burger",
+        "x": 0.32,
+        "y": 0.52,
+        "s": 1.4
+       }
+      ],
       "at": [
        null,
        "burger",
        "money"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        null,
        0.86,
@@ -117,12 +201,40 @@
     {
      "start": 0.0,
      "visual": {
-      "type": "title",
-      "lines": [
-       "FOLLOW",
-       "THE RENT"
+      "type": "illo",
+      "set": "burgerlot",
+      "people": [
+       {
+        "x": 0.12,
+        "look": "host",
+        "pose": "wave",
+        "expr": "happy",
+        "h": 0.5,
+        "base": 0.99
+       }
       ],
-      "accent": 1
+      "labels": [
+       {
+        "text": "FROM THE COUNTER\u2026",
+        "x": 0.5,
+        "y": 0.1,
+        "style": "sign",
+        "size": 34,
+        "at": null
+       },
+       {
+        "text": "\u2026TO THE LANDLORD",
+        "x": 0.5,
+        "y": 0.74,
+        "style": "tag",
+        "size": 32,
+        "at": null
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0
      },
      "end": 3.0935208333333333
     }
@@ -131,73 +243,132 @@
   {
    "id": "s01",
    "t0": 18.694,
-   "dur": 10.599,
-   "voice_at": 19.044,
-   "callouts": [
-    {
-     "t": 3.75,
-     "text": ""
-    },
-    {
-     "t": 7.15,
-     "text": ""
-    }
-   ],
+   "dur": 10.249,
+   "voice_at": 18.794,
+   "callouts": [],
    "voice_dur": 9.799,
-   "chapter": "PART 1 \u00b7 THE REAL BUSINESS",
-   "chapter_new": true,
-   "cut": false,
-   "beats": [
-    {
-     "start": 0.0,
-     "visual": {
-      "type": "storegrid",
-      "at": [
-       "surprise",
-       "franchisees"
-      ],
-      "chapter": "PART 1 \u00b7 THE REAL BUSINESS",
-      "_t": [
-       0.79,
-       7.6499999999999995
-      ]
-     },
-     "end": 10.598833333333332
-    }
-   ]
-  },
-  {
-   "id": "s02",
-   "t0": 29.292,
-   "dur": 10.017,
-   "voice_at": 29.392,
-   "callouts": [
-    {
-     "t": 2.16,
-     "text": ""
-    },
-    {
-     "t": 4.55,
-     "text": ""
-    },
-    {
-     "t": 6.94,
-     "text": ""
-    }
-   ],
-   "voice_dur": 9.567,
-   "chapter": "PART 1 \u00b7 THE REAL BUSINESS",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "lot",
+      "type": "illo",
+      "set": "burgerlot",
+      "people": [
+       {
+        "x": 0.12,
+        "look": "host",
+        "pose": "point",
+        "expr": "talk",
+        "h": 0.5,
+        "base": 0.99
+       },
+       {
+        "x": 0.62,
+        "look": "fan2",
+        "pose": "wave",
+        "expr": "happy",
+        "h": 0.36,
+        "base": 0.86
+       }
+      ],
+      "labels": [
+       {
+        "text": "~95% RUN BY FRANCHISEES",
+        "x": 0.5,
+        "y": 0.1,
+        "style": "burst",
+        "size": 34,
+        "at": 0
+       },
+       {
+        "text": "LOCAL BUSINESS OWNERS",
+        "x": 0.5,
+        "y": 0.74,
+        "style": "tag",
+        "size": 30,
+        "at": 1
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "at": [
+       "surprise",
+       "franchisees"
+      ],
+      "zoom": 1.0,
+      "_t": [
+       0.54,
+       7.3999999999999995
+      ]
+     },
+     "end": 10.248833333333332
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "t0": 28.942,
+   "dur": 10.017,
+   "voice_at": 29.042,
+   "callouts": [],
+   "voice_dur": 9.567,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "burgerlot",
+      "people": [
+       {
+        "x": 0.12,
+        "look": "host",
+        "pose": "point",
+        "expr": "talk",
+        "h": 0.5,
+        "base": 0.99
+       },
+       {
+        "x": 0.62,
+        "look": "fan2",
+        "pose": "idle",
+        "expr": "happy",
+        "h": 0.36,
+        "base": 0.86
+       }
+      ],
+      "labels": [
+       {
+        "text": "FRANCHISEE: CREW, GRILLS, MENU PRICES",
+        "x": 0.5,
+        "y": 0.1,
+        "style": "tag",
+        "size": 28,
+        "at": 0
+       },
+       {
+        "text": "THE LAND & BUILDING: USUALLY McDONALD'S",
+        "x": 0.5,
+        "y": 0.74,
+        "style": "sign",
+        "size": 28,
+        "at": 1
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
       "at": [
        "crew",
        "land"
       ],
+      "zoom": 1.0,
       "_t": [
        1.3000000000000003,
        5.619999999999999
@@ -209,32 +380,50 @@
   },
   {
    "id": "s03",
-   "t0": 39.309,
+   "t0": 38.959,
    "dur": 8.438,
-   "voice_at": 39.409,
-   "callouts": [
-    {
-     "t": 3.88,
-     "text": ""
-    },
-    {
-     "t": 5.84,
-     "text": ""
-    }
-   ],
+   "voice_at": 39.059,
+   "callouts": [],
    "voice_dur": 7.988,
-   "chapter": "PART 1 \u00b7 THE REAL BUSINESS",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "paysplit",
+      "type": "illo",
+      "set": "boardroom",
+      "people": [
+       {
+        "x": 0.16,
+        "look": "fan2",
+        "pose": "point",
+        "expr": "worried",
+        "h": 0.62,
+        "base": 0.95
+       }
+      ],
+      "board": {
+       "kind": "list",
+       "title": "EVERY MONTH THE FRANCHISEE PAYS\u2026",
+       "items": [
+        "Rent (often a % of sales)",
+        "+ a royalty on every dollar sold"
+       ],
+       "at": [
+        null,
+        1
+       ]
+      },
       "at": [
        null,
        "royalty"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        null,
        5.819999999999999
@@ -246,48 +435,52 @@
   },
   {
    "id": "s04",
-   "t0": 47.747,
+   "t0": 47.397,
    "dur": 12.942,
-   "voice_at": 47.847,
-   "callouts": [
-    {
-     "t": 4.84,
-     "text": ""
-    },
-    {
-     "t": 8.06,
-     "text": ""
-    },
-    {
-     "t": 10.84,
-     "text": "18%"
-    }
-   ],
+   "voice_at": 47.497,
+   "callouts": [],
    "voice_dur": 12.492,
-   "chapter": "PART 1 \u00b7 THE REAL BUSINESS",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "cards",
-      "items": [
-       [
-        "ROYALTY",
-        "5%",
-        "NEW RESTAURANTS \u00b7 SINCE 2024"
-       ],
-       [
-        "RENT",
-        "8\u201318%",
-        "OF SALES \u00b7 UK, NEW FRANCHISES"
-       ]
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "host",
+        "pose": "present",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
       ],
+      "board": {
+       "kind": "list",
+       "title": "THE CUT",
+       "items": [
+        "Royalty: 5% (new restaurants)",
+        "Rent: depends on location",
+        "UK: most new franchises 8\u201318% of sales"
+       ],
+       "at": [
+        0,
+        1,
+        1
+       ]
+      },
       "at": [
        "royalty",
        "Rent"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        1.3000000000000003,
        3.4799999999999995
@@ -299,38 +492,70 @@
   },
   {
    "id": "s05",
-   "t0": 60.689,
+   "t0": 60.339,
    "dur": 4.676,
-   "voice_at": 60.789,
+   "voice_at": 60.439,
    "callouts": [],
    "voice_dur": 4.226,
-   "chapter": "PART 1 \u00b7 THE REAL BUSINESS",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "bars",
-      "items": [
-       [
-        "RENT",
-        10.4,
-        "g"
-       ],
-       [
-        "COMPANY-RUN SALES",
-        9.7,
-        "w"
-       ],
-       [
-        "ROYALTIES",
-        6.0,
-        "w"
-       ]
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "host",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
       ],
-      "fmt": "${:.1f}B",
-      "title": "McDONALD'S REVENUE \u00b7 2025"
+      "board": {
+       "kind": "bars",
+       "title": "McDONALD'S REVENUE \u00b7 2025",
+       "items": [
+        [
+         "RENT",
+         10442,
+         [
+          100,
+          190,
+          110
+         ],
+         "$10.4B"
+        ],
+        [
+         "OWN RESTAURANTS",
+         9690,
+         [
+          196,
+          196,
+          204
+         ],
+         "$9.7B"
+        ],
+        [
+         "ROYALTIES",
+         6018,
+         [
+          70,
+          120,
+          200
+         ],
+         "$6.0B"
+        ]
+       ]
+      },
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
      },
      "end": 4.676041666666666
     }
@@ -338,31 +563,52 @@
   },
   {
    "id": "s06",
-   "t0": 65.365,
+   "t0": 65.015,
    "dur": 7.044,
-   "voice_at": 65.465,
+   "voice_at": 65.115,
    "callouts": [],
    "voice_dur": 6.594,
-   "chapter": "PART 1 \u00b7 THE REAL BUSINESS",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "statement",
-      "lines": [
-       "RENT",
-       "BEATS",
-       "BURGERS."
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "host",
+        "pose": "point",
+        "expr": "smirk",
+        "h": 0.6,
+        "base": 0.98
+       }
       ],
-      "accent": 0,
+      "board": {
+       "kind": "big",
+       "value": "RENT > BURGERS",
+       "sub": "RENT BEAT EVERY MEAL SOLD IN THE RESTAURANTS IT RUNS ITSELF",
+       "color": [
+        100,
+        190,
+        110
+       ],
+       "at": [
+        1
+       ]
+      },
       "at": [
        null,
        "Bigger",
        "meal"
       ],
-      "tag": "point",
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        null,
        2.76,
@@ -375,40 +621,73 @@
   },
   {
    "id": "s07",
-   "t0": 72.41,
+   "t0": 72.06,
    "dur": 11.317,
-   "voice_at": 72.51,
-   "callouts": [
-    {
-     "t": 1.12,
-     "text": ""
-    },
-    {
-     "t": 4.96,
-     "text": ""
-    },
-    {
-     "t": 7.26,
-     "text": ""
-    },
-    {
-     "t": 10.2,
-     "text": ""
-    }
-   ],
+   "voice_at": 72.16,
+   "callouts": [],
    "voice_dur": 10.867,
-   "chapter": "PART 1 \u00b7 THE REAL BUSINESS",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "pressure",
+      "type": "illo",
+      "set": "burgerbar",
+      "people": [
+       {
+        "x": 0.86,
+        "look": "host",
+        "pose": "pointl",
+        "expr": "talk",
+        "h": 0.54,
+        "base": 0.99
+       },
+       {
+        "x": 0.5,
+        "look": "fan2",
+        "pose": "shrug",
+        "expr": "worried",
+        "h": 0.42,
+        "base": 0.66,
+        "behind": true
+       }
+      ],
+      "labels": [
+       {
+        "text": "BEEF \u00b7 WAGES \u00b7 PACKAGING \u2191",
+        "x": 0.36,
+        "y": 0.76,
+        "style": "red",
+        "size": 28,
+        "at": 0
+       },
+       {
+        "text": "THE RENT KEEPS FLOWING",
+        "x": 0.36,
+        "y": 0.88,
+        "style": "tag",
+        "size": 28,
+        "at": 1
+       }
+      ],
+      "props": [
+       {
+        "kind": "burger",
+        "x": 0.32,
+        "y": 0.52,
+        "s": 1.4
+       }
+      ],
       "at": [
        "beef",
        "rent"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        4.02,
        9.66
@@ -420,76 +699,113 @@
   },
   {
    "id": "s08",
-   "t0": 83.727,
-   "dur": 8.695,
-   "voice_at": 84.077,
-   "callouts": [
-    {
-     "t": 4.67,
-     "text": "40%"
-    },
-    {
-     "t": 6.95,
-     "text": "2024"
-    }
-   ],
+   "t0": 83.377,
+   "dur": 8.345,
+   "voice_at": 83.477,
+   "callouts": [],
    "voice_dur": 7.895,
-   "chapter": "PART 2 \u00b7 WHY YOUR MEAL COSTS MORE",
-   "chapter_new": true,
-   "cut": false,
-   "beats": [
-    {
-     "start": 0.0,
-     "visual": {
-      "type": "bignum",
-      "value": 40,
-      "fmt": "+{:.0f}%",
-      "label": "McDONALD'S AVERAGE US MENU PRICE \u00b7 2019 \u2192 2024",
-      "sub": "McDONALD'S PRICING FACT SHEET, 2024",
-      "color": "r",
-      "count": 1.0,
-      "chapter": "PART 2 \u00b7 WHY YOUR MEAL COSTS MORE"
-     },
-     "end": 8.694791666666665
-    }
-   ]
-  },
-  {
-   "id": "s09",
-   "t0": 92.421,
-   "dur": 6.766,
-   "voice_at": 92.521,
-   "callouts": [
-    {
-     "t": 2.16,
-     "text": ""
-    }
-   ],
-   "voice_dur": 6.316,
-   "chapter": "PART 2 \u00b7 WHY YOUR MEAL COSTS MORE",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "cards",
-      "items": [
-       [
-        "2019",
-        "$4.39",
-        "BIG MAC \u00b7 US AVERAGE"
-       ],
-       [
-        "2024",
-        "$5.29",
-        "+21%"
-       ]
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "host",
+        "pose": "point",
+        "expr": "surprised",
+        "h": 0.6,
+        "base": 0.98
+       }
       ],
+      "board": {
+       "kind": "big",
+       "value": "+40%",
+       "sub": "AVERAGE US MENU PRICE, 2019 \u2192 2024 \u00b7 McDONALD'S OWN FIGURE",
+       "color": [
+        230,
+        80,
+        80
+       ]
+      },
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
+     },
+     "end": 8.344791666666666
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "t0": 91.721,
+   "dur": 6.766,
+   "voice_at": 91.821,
+   "callouts": [],
+   "voice_dur": 6.316,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "host",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "bars",
+       "title": "NATIONAL AVERAGE BIG MAC (McDONALD'S EXAMPLE)",
+       "items": [
+        [
+         "2019",
+         4.39,
+         [
+          196,
+          196,
+          204
+         ],
+         "$4.39"
+        ],
+        [
+         "2024",
+         5.29,
+         [
+          230,
+          80,
+          80
+         ],
+         "$5.29"
+        ]
+       ],
+       "at": [
+        null,
+        1
+       ]
+      },
       "at": [
        null,
        "to"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        null,
        4.68
@@ -501,35 +817,53 @@
   },
   {
    "id": "s10",
-   "t0": 99.187,
+   "t0": 98.487,
    "dur": 8.949,
-   "voice_at": 99.287,
-   "callouts": [
-    {
-     "t": 2.42,
-     "text": ""
-    }
-   ],
+   "voice_at": 98.587,
+   "callouts": [],
    "voice_dur": 8.499,
-   "chapter": "PART 2 \u00b7 WHY YOUR MEAL COSTS MORE",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "list",
-      "title": "WHAT GOT PRICIER",
-      "items": [
-       "LABOR",
-       "PACKAGING",
-       "FOOD"
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "host",
+        "pose": "present",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
       ],
+      "board": {
+       "kind": "list",
+       "title": "THE COMPANY'S REASON: COSTS UP ~40%",
+       "items": [
+        "Labor",
+        "Packaging",
+        "Food"
+       ],
+       "at": [
+        null,
+        1,
+        2
+       ]
+      },
       "at": [
        null,
        "packaging",
        "food"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        null,
        4.8999999999999995,
@@ -542,46 +876,68 @@
   },
   {
    "id": "s11",
-   "t0": 108.136,
+   "t0": 107.436,
    "dur": 12.339,
-   "voice_at": 108.236,
-   "callouts": [
-    {
-     "t": 3.5,
-     "text": "2019"
-    },
-    {
-     "t": 6.9,
-     "text": "43%"
-    }
-   ],
+   "voice_at": 107.536,
+   "callouts": [],
    "voice_dur": 11.889,
-   "chapter": "PART 2 \u00b7 WHY YOUR MEAL COSTS MORE",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "bars",
-      "items": [
-       [
-        "EATING OUT",
-        43,
-        "r"
-       ],
-       [
-        "ALL PRICES",
-        34,
-        "w"
-       ]
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "host",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
       ],
-      "fmt": "+{:.0f}%",
-      "title": "US PRICE CHANGE \u00b7 JAN 2019 \u2192 OCT 2026",
+      "board": {
+       "kind": "bars",
+       "title": "US PRICES SINCE JANUARY 2019",
+       "items": [
+        [
+         "RESTAURANTS",
+         43,
+         [
+          230,
+          80,
+          80
+         ],
+         "+43%"
+        ],
+        [
+         "EVERYTHING",
+         34,
+         [
+          196,
+          196,
+          204
+         ],
+         "+34%"
+        ]
+       ],
+       "at": [
+        null,
+        1
+       ]
+      },
       "at": [
        null,
        "overall"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        null,
        9.700000000000001
@@ -593,38 +949,72 @@
   },
   {
    "id": "s12",
-   "t0": 120.474,
+   "t0": 119.774,
    "dur": 8.949,
-   "voice_at": 120.574,
-   "callouts": [
-    {
-     "t": 2.7,
-     "text": ""
-    },
-    {
-     "t": 5.64,
-     "text": "$20"
-    },
-    {
-     "t": 7.38,
-     "text": "2024"
-    }
-   ],
+   "voice_at": 119.874,
+   "callouts": [],
    "voice_dur": 8.499,
-   "chapter": "PART 2 \u00b7 WHY YOUR MEAL COSTS MORE",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "badge",
-      "mode": "wage",
-      "value": 20.0,
-      "label": "CALIFORNIA FAST-FOOD MINIMUM WAGE \u00b7 SINCE APRIL 2024",
+      "type": "illo",
+      "set": "burgerbar",
+      "people": [
+       {
+        "x": 0.5,
+        "look": "worker",
+        "pose": "present",
+        "expr": "happy",
+        "h": 0.42,
+        "base": 0.66,
+        "behind": true
+       },
+       {
+        "x": 0.86,
+        "look": "host",
+        "pose": "pointl",
+        "expr": "talk",
+        "h": 0.54,
+        "base": 0.99
+       }
+      ],
+      "labels": [
+       {
+        "text": "CALIFORNIA, SINCE APRIL 2024",
+        "x": 0.36,
+        "y": 0.76,
+        "style": "dark",
+        "size": 28,
+        "at": 0
+       },
+       {
+        "text": "FAST-FOOD MINIMUM WAGE: $20/HR",
+        "x": 0.36,
+        "y": 0.88,
+        "style": "tag",
+        "size": 28,
+        "at": 0
+       }
+      ],
+      "props": [
+       {
+        "kind": "burger",
+        "x": 0.32,
+        "y": 0.52,
+        "s": 1.4
+       }
+      ],
       "at": [
        "California"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        2.68
       ]
@@ -635,39 +1025,60 @@
   },
   {
    "id": "s13",
-   "t0": 129.423,
+   "t0": 128.723,
    "dur": 9.738,
-   "voice_at": 129.523,
-   "callouts": [
-    {
-     "t": 2.32,
-     "text": ""
-    },
-    {
-     "t": 5.88,
-     "text": ""
-    }
-   ],
+   "voice_at": 128.823,
+   "callouts": [],
    "voice_dur": 9.288,
-   "chapter": "PART 2 \u00b7 WHY YOUR MEAL COSTS MORE",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "pctrent",
-      "sales": [
-       100000,
-       140000
+      "type": "illo",
+      "set": "boardroom",
+      "people": [
+       {
+        "x": 0.16,
+        "look": "exec",
+        "pose": "cheer",
+        "expr": "laugh",
+        "h": 0.62,
+        "base": 0.95
+       }
       ],
-      "pct": 10,
-      "chip": "EXAMPLE",
+      "board": {
+       "kind": "list",
+       "title": "THE LANDLORD TWIST",
+       "items": [
+        "Rent = a % of sales",
+        "Menu prices rise \u2192 rent rises too"
+       ],
+       "at": [
+        null,
+        1
+       ]
+      },
+      "labels": [
+       {
+        "text": "WITHOUT FLIPPING A BURGER",
+        "x": 0.65,
+        "y": 0.66,
+        "style": "burst",
+        "size": 28,
+        "at": 1
+       }
+      ],
       "at": [
        null,
        "rise"
       ],
-      "tag": "surprised",
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        null,
        4.819999999999999
@@ -679,74 +1090,114 @@
   },
   {
    "id": "s14",
-   "t0": 139.161,
-   "dur": 5.351,
-   "voice_at": 139.511,
-   "callouts": [
-    {
-     "t": 1.55,
-     "text": ""
-    }
-   ],
-   "voice_dur": 4.551,
-   "chapter": "PART 3 \u00b7 SAME BURGER, DIFFERENT PRICE",
-   "chapter_new": true,
-   "cut": false,
-   "beats": [
-    {
-     "start": 0.0,
-     "visual": {
-      "type": "lot",
-      "mode": "compare",
-      "prices": [
-       "$5.29",
-       "$6.49"
-      ],
-      "labels": [
-       "ONE TOWN",
-       "THE NEXT TOWN"
-      ],
-      "chip": "EXAMPLE",
-      "at": [
-       "same",
-       "next"
-      ],
-      "chapter": "PART 3 \u00b7 SAME BURGER, DIFFERENT PRICE",
-      "_t": [
-       1.0299999999999998,
-       3.03
-      ]
-     },
-     "end": 5.351125
-    }
-   ]
-  },
-  {
-   "id": "s15",
-   "t0": 144.512,
-   "dur": 7.509,
-   "voice_at": 144.612,
+   "t0": 138.461,
+   "dur": 5.001,
+   "voice_at": 138.561,
    "callouts": [],
-   "voice_dur": 7.059,
-   "chapter": "PART 3 \u00b7 SAME BURGER, DIFFERENT PRICE",
+   "voice_dur": 4.551,
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "list",
-      "title": "WHAT A LOCAL OWNER PRICES IN",
-      "items": [
-       "RENT",
-       "WAGES",
-       "CUSTOMERS"
+      "type": "illo",
+      "set": "burgerlot",
+      "people": [
+       {
+        "x": 0.12,
+        "look": "host",
+        "pose": "shrug",
+        "expr": "surprised",
+        "h": 0.5,
+        "base": 0.99
+       }
       ],
+      "labels": [
+       {
+        "text": "SAME BURGER\u2026",
+        "x": 0.5,
+        "y": 0.1,
+        "style": "tag",
+        "size": 34,
+        "at": 0
+       },
+       {
+        "text": "\u2026DIFFERENT PRICE NEXT TOWN",
+        "x": 0.5,
+        "y": 0.74,
+        "style": "red",
+        "size": 30,
+        "at": 1
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "at": [
+       "same",
+       "next"
+      ],
+      "zoom": 1.0,
+      "_t": [
+       0.78,
+       2.78
+      ]
+     },
+     "end": 5.001125
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "t0": 143.462,
+   "dur": 7.509,
+   "voice_at": 143.562,
+   "callouts": [],
+   "voice_dur": 7.059,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "host",
+        "pose": "present",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "list",
+       "title": "EACH FRANCHISEE SETS ITS OWN PRICES, BASED ON\u2026",
+       "items": [
+        "Its rent",
+        "Its wages",
+        "How many customers walk in"
+       ],
+       "at": [
+        0,
+        1,
+        2
+       ]
+      },
       "at": [
        "rent",
        "wages",
        "customers"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        3.04,
        3.7399999999999998,
@@ -759,40 +1210,56 @@
   },
   {
    "id": "s16",
-   "t0": 152.021,
+   "t0": 150.971,
    "dur": 8.577,
-   "voice_at": 152.121,
-   "callouts": [
-    {
-     "t": 2.82,
-     "text": ""
-    }
-   ],
+   "voice_at": 151.071,
+   "callouts": [],
    "voice_dur": 8.127,
-   "chapter": "PART 3 \u00b7 SAME BURGER, DIFFERENT PRICE",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "cards",
-      "items": [
-       [
-        "BIG CITY",
-        "$$$",
-        "PRICIER SPACE & CREW"
-       ],
-       [
-        "HIGHWAY",
-        "$$$",
-        "FEW RIVALS NEARBY"
-       ]
+      "type": "illo",
+      "set": "street",
+      "people": [
+       {
+        "x": 0.16,
+        "look": "host",
+        "pose": "point",
+        "expr": "talk",
+        "h": 0.52,
+        "base": 0.98
+       }
+      ],
+      "labels": [
+       {
+        "text": "BIG CITY: PRICIER SPACE & CREW",
+        "x": 0.6,
+        "y": 0.16,
+        "style": "tag",
+        "size": 30,
+        "at": 0
+       },
+       {
+        "text": "HIGHWAY STOP, NO RIVALS: PRICIER TOO",
+        "x": 0.6,
+        "y": 0.3,
+        "style": "tag",
+        "size": 28,
+        "at": 1
+       }
       ],
       "at": [
        "big",
        "highway"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        0.26,
        4.9799999999999995
@@ -804,73 +1271,124 @@
   },
   {
    "id": "s17",
-   "t0": 160.598,
-   "dur": 6.326,
-   "voice_at": 160.948,
+   "t0": 159.548,
+   "dur": 5.976,
+   "voice_at": 159.648,
    "callouts": [],
    "voice_dur": 5.526,
-   "chapter": "PART 4 \u00b7 THE VALUE WAR",
-   "chapter_new": true,
-   "cut": false,
-   "beats": [
-    {
-     "start": 0.0,
-     "visual": {
-      "type": "statement",
-      "lines": [
-       "PRICES HIT",
-       "A WALL:",
-       "CUSTOMERS"
-      ],
-      "accent": 2,
-      "at": [
-       null,
-       "skipping",
-       "fight"
-      ],
-      "chapter": "PART 4 \u00b7 THE VALUE WAR",
-      "tag": "worried",
-      "_t": [
-       null,
-       3.31,
-       4.989999999999999
-      ]
-     },
-     "end": 6.3263541666666665
-    }
-   ]
-  },
-  {
-   "id": "s18",
-   "t0": 166.924,
-   "dur": 8.902,
-   "voice_at": 167.024,
-   "callouts": [
-    {
-     "t": 2.56,
-     "text": ""
-    },
-    {
-     "t": 5.02,
-     "text": "15%"
-    }
-   ],
-   "voice_dur": 8.452,
-   "chapter": "PART 4 \u00b7 THE VALUE WAR",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "bignum",
-      "value": 15,
-      "fmt": "\u2212{:.0f}%",
-      "label": "EXTRA VALUE MEALS VS BUYING ITEMS SEPARATELY",
-      "sub": "REPORTED \u00b7 FORTUNE, SEPT 2025",
-      "color": "g",
-      "count": 1.0,
-      "tag": "happy"
+      "type": "illo",
+      "set": "burgerbar",
+      "people": [
+       {
+        "x": 0.5,
+        "look": "worker",
+        "pose": "present",
+        "expr": "happy",
+        "h": 0.42,
+        "base": 0.66,
+        "behind": true
+       },
+       {
+        "x": 0.86,
+        "look": "host",
+        "pose": "pointl",
+        "expr": "worried",
+        "h": 0.54,
+        "base": 0.99
+       }
+      ],
+      "labels": [
+       {
+        "text": "CUSTOMERS SKIP MEALS",
+        "x": 0.36,
+        "y": 0.76,
+        "style": "red",
+        "size": 30,
+        "at": 1
+       },
+       {
+        "text": "CHAINS FIGHT BACK",
+        "x": 0.36,
+        "y": 0.88,
+        "style": "sign",
+        "size": 30,
+        "at": 2
+       }
+      ],
+      "props": [
+       {
+        "kind": "burger",
+        "x": 0.32,
+        "y": 0.52,
+        "s": 1.4
+       }
+      ],
+      "at": [
+       null,
+       "skipping",
+       "fight"
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
+      "_t": [
+       null,
+       3.06,
+       4.739999999999999
+      ]
+     },
+     "end": 5.976354166666667
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "t0": 165.524,
+   "dur": 8.902,
+   "voice_at": 165.624,
+   "callouts": [],
+   "voice_dur": 8.452,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "host",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "big",
+       "value": "~15% CHEAPER",
+       "sub": "EXTRA VALUE MEALS (2025) VS. BUYING EACH ITEM ON ITS OWN",
+       "color": [
+        100,
+        190,
+        110
+       ]
+      },
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
      },
      "end": 8.902083333333332
     }
@@ -878,35 +1396,67 @@
   },
   {
    "id": "s19",
-   "t0": 175.826,
+   "t0": 174.426,
    "dur": 11.456,
-   "voice_at": 175.926,
-   "callouts": [
-    {
-     "t": 5.82,
-     "text": ""
-    }
-   ],
+   "voice_at": 174.526,
+   "callouts": [],
    "voice_dur": 11.006,
-   "chapter": "PART 4 \u00b7 THE VALUE WAR",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "list",
-      "title": "PAY LESS",
-      "items": [
-       "APP DEALS",
-       "COMPARE LOCATIONS",
-       "PRICES ARE LOCAL"
+      "type": "illo",
+      "set": "burgerbar",
+      "people": [
+       {
+        "x": 0.86,
+        "look": "host",
+        "pose": "hold",
+        "expr": "happy",
+        "h": 0.54,
+        "base": 0.99,
+        "hold": "phone"
+       }
       ],
+      "labels": [
+       {
+        "text": "1. CHECK THE APP DEALS",
+        "x": 0.36,
+        "y": 0.56,
+        "style": "sign",
+        "size": 26,
+        "at": 0
+       },
+       {
+        "text": "2. COMPARE NEARBY LOCATIONS",
+        "x": 0.36,
+        "y": 0.66,
+        "style": "sign",
+        "size": 26,
+        "at": 1
+       },
+       {
+        "text": "3. A LOCAL OWNER SET THAT PRICE",
+        "x": 0.36,
+        "y": 0.76,
+        "style": "sign",
+        "size": 26,
+        "at": 2
+       }
+      ],
+      "props": [],
       "at": [
        "app",
        "Compare",
        "local"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        2.08,
        4.3999999999999995,
@@ -919,25 +1469,44 @@
   },
   {
    "id": "s20",
-   "t0": 187.283,
+   "t0": 185.883,
    "dur": 5.466,
-   "voice_at": 187.383,
+   "voice_at": 185.983,
    "callouts": [],
    "voice_dur": 5.016,
-   "chapter": "PART 4 \u00b7 THE VALUE WAR",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "kinetic",
-      "words": [
-       "BURGERS",
-       "ON TOP.",
-       "RENT",
-       "UNDERNEATH."
-      ]
+      "type": "illo",
+      "set": "burgerlot",
+      "people": [
+       {
+        "x": 0.12,
+        "look": "host",
+        "pose": "point",
+        "expr": "smirk",
+        "h": 0.5,
+        "base": 0.99
+       }
+      ],
+      "labels": [
+       {
+        "text": "SELLS BURGERS. OWNS THE GROUND.",
+        "x": 0.5,
+        "y": 0.1,
+        "style": "burst",
+        "size": 32,
+        "at": null
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0
      },
      "end": 5.465520833333334
     }
@@ -945,31 +1514,44 @@
   },
   {
    "id": "s21",
-   "t0": 192.748,
+   "t0": 191.348,
    "dur": 6.766,
-   "voice_at": 192.848,
-   "callouts": [
-    {
-     "t": 3.28,
-     "text": ""
-    }
-   ],
+   "voice_at": 191.448,
+   "callouts": [],
    "voice_dur": 6.316,
-   "chapter": "PART 4 \u00b7 THE VALUE WAR",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "title",
-      "lines": [
-       "BEHIND",
-       "THE PRICE"
+      "type": "illo",
+      "set": "burgerlot",
+      "people": [
+       {
+        "x": 0.12,
+        "look": "host",
+        "pose": "wave",
+        "expr": "happy",
+        "h": 0.5,
+        "base": 0.99
+       }
       ],
-      "accent": 1,
-      "sub": "SUBSCRIBE FOR THE NEXT ONE",
-      "subscribe": true
+      "labels": [
+       {
+        "text": "SUBSCRIBE\nBEHIND THE PRICE",
+        "x": 0.5,
+        "y": 0.12,
+        "style": "red",
+        "size": 36,
+        "at": null
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0
      },
      "end": 6.765833333333333
     }
