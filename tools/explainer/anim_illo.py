@@ -1,0 +1,918 @@
+"""Illustrated scenes ("illo"): every shot is a full cartoon illustration with thick dark outlines, a detailed set
+(store, office, street...), blocky box-head people and labelled props, like an editorial comic panel.
+Motion = slow camera push/pan + elements that pop in on narration anchors. Static layers are drawn once per scene
+at 2x and cached, so frames are cheap.
+
+visual = {"type": "illo", "set": "lobby", "tint": None,
+          "people": [{"x": 0.3, "h": 0.55, "base": 0.93, "look": "host", "pose": "point", "expr": "happy", "hold": "popcorn",
+                      "at": None}],             # at: anchor index -> person pops in then
+          "props": [{"kind": "money", "x": 0.7, "y": 0.8, "s": 1.0, "at": None, ...}],
+          "labels": [{"text": "NO STUDIO CUT", "x": 0.7, "y": 0.2, "at": 1, "arrow": [0.6, 0.5], "style": "tag|sign|note|burst"}],
+          "board": {"kind": "bars|line|big|split|list", ...},   # chart drawn on the set's screen/board (office/boardroom sets)
+          "headline": [["THE MOVIE", "w"], ["ISN'T THE PRODUCT", "y"]],
+          "cam": {"zoom": 1.08, "x": 0.5, "y": 0.5, "move": "push|pull|pan|still", "x0": 0.4}}
+"""
+import math
+import random
+from functools import lru_cache
+
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
+
+from tools.explainer.anim import F, clamp, ease, appear, ET
+from tools.shorts.style import FONTS
+
+SS = 2  # supersampling for the static layers
+INK = (28, 26, 34)
+WHITE = (255, 255, 255)
+PAPER = (250, 246, 236)
+RED = (226, 54, 54)
+GREEN = (60, 168, 84)
+MONEY = (118, 186, 110)
+MONEY_D = (78, 140, 74)
+YELLOW = (255, 206, 54)
+BLUE = (52, 120, 210)
+NAVY = (36, 48, 84)
+WOOD = (150, 98, 58)
+WOOD_L = (190, 132, 82)
+GREY = (150, 150, 158)
+SKINS = {"1": (255, 224, 196), "2": (241, 194, 150), "3": (214, 160, 112), "4": (176, 118, 76), "5": (126, 82, 52), "w": (246, 246, 246)}
+COLS = {"w": WHITE, "y": YELLOW, "r": RED, "g": (110, 220, 120), "b": (120, 190, 255), "k": INK}
+
+
+@lru_cache(None)
+def FH(size):  # condensed comic headline font
+    return ImageFont.truetype(str(FONTS / "BigShoulders-Bold.ttf"), int(size))
+
+
+# ------------------------------------------------------------------ primitives (k = pixels per 1080p pixel)
+class Pen:
+    def __init__(self, img, k):
+        self.img, self.k = img, k
+        self.d = ImageDraw.Draw(img, "RGBA")
+        self.W, self.H = img.size
+        self.ow = max(2, int(5.5 * k))
+
+    def X(self, x):
+        return x * self.W
+
+    def Y(self, y):
+        return y * self.H
+
+    def box(self, x0, y0, x1, y1, fill, r=0, ow=None, outline=INK):
+        ow = self.ow if ow is None else ow
+        b = (self.X(x0), self.Y(y0), self.X(x1), self.Y(y1))
+        if b[2] - b[0] < 1 or b[3] - b[1] < 1:
+            return
+        if r:
+            self.d.rounded_rectangle(b, radius=min(r * self.k, (b[2] - b[0]) / 2, (b[3] - b[1]) / 2), fill=fill, outline=outline, width=ow)
+        else:
+            self.d.rectangle(b, fill=fill, outline=outline, width=ow)
+
+    def pbox(self, x0, y0, x1, y1, fill, r=0, ow=None):  # pixel coords
+        ow = self.ow if ow is None else ow
+        if x1 - x0 < 1 or y1 - y0 < 1:
+            return
+        if r:
+            self.d.rounded_rectangle((x0, y0, x1, y1), radius=min(r, (x1 - x0) / 2, (y1 - y0) / 2), fill=fill, outline=INK, width=ow)
+        else:
+            self.d.rectangle((x0, y0, x1, y1), fill=fill, outline=INK, width=ow)
+
+    def oval(self, x0, y0, x1, y1, fill, ow=None):
+        self.d.ellipse((self.X(x0), self.Y(y0), self.X(x1), self.Y(y1)), fill=fill, outline=INK, width=self.ow if ow is None else ow)
+
+    def poly(self, pts, fill, ow=None):
+        P = [(self.X(x), self.Y(y)) for x, y in pts]
+        self.d.polygon(P, fill=fill)
+        self.d.line(P + [P[0]], fill=INK, width=self.ow if ow is None else ow, joint="curve")
+
+    def line(self, pts, w=1.0, fill=INK):
+        self.d.line([(self.X(x), self.Y(y)) for x, y in pts], fill=fill, width=max(1, int(self.ow * w)), joint="curve")
+
+    def text(self, x, y, s, size, fill=INK, font=None, anchor="mm", stroke=0, sfill=INK):
+        f = font or F(size * self.k, "Black")
+        self.d.text((self.X(x), self.Y(y)), s, font=f, fill=fill, anchor=anchor, stroke_width=int(stroke * self.k), stroke_fill=sfill)
+
+    def fit(self, s, maxw, size, weight="Black", head=False):
+        size *= self.k
+        f = FH(size) if head else F(size, weight)
+        while f.getlength(s) > maxw * self.W and size > 8:
+            size -= 2
+            f = FH(size) if head else F(size, weight)
+        return f
+
+
+def shade(c, k=0.8):
+    return tuple(int(v * k) for v in c[:3])
+
+
+def tint(c, k=1.2):
+    return tuple(min(255, int(v * k)) for v in c[:3])
+
+
+# ------------------------------------------------------------------ people (original box-head cast)
+LOOKS = {
+    # BTP host "Max": tan head, orange beanie, round glasses, teal hoodie
+    "host": {"skin": "2", "hat": "beanie", "hatc": (240, 128, 48), "glasses": True, "top": "hoodie", "topc": (40, 160, 160), "pants": (60, 70, 96)},
+    "suit": {"skin": "1", "hair": "side", "hairc": (70, 50, 40), "top": "suit", "topc": NAVY, "tie": RED, "pants": NAVY},
+    "suit2": {"skin": "4", "hair": "short", "hairc": (30, 26, 24), "top": "suit", "topc": (64, 64, 72), "tie": BLUE, "pants": (64, 64, 72)},
+    "exec": {"skin": "1", "hair": "bald", "top": "suit", "topc": (30, 30, 36), "tie": (200, 160, 40), "pants": (30, 30, 36), "mustache": True},
+    "worker": {"skin": "3", "hat": "visor", "hatc": RED, "top": "polo", "topc": RED, "apron": True, "pants": (40, 40, 48)},
+    "worker2": {"skin": "1", "hair": "pony", "hairc": (150, 80, 40), "hat": "visor", "hatc": RED, "top": "polo", "topc": RED, "apron": True, "pants": (40, 40, 48)},
+    "fan": {"skin": "2", "hair": "curly", "hairc": (40, 30, 26), "top": "tee", "topc": (230, 90, 120), "pants": (70, 90, 150)},
+    "fan2": {"skin": "5", "hair": "short", "hairc": (20, 18, 18), "top": "jacket", "topc": (90, 120, 60), "pants": (50, 50, 60)},
+    "fan3": {"skin": "1", "hair": "long", "hairc": (220, 180, 90), "top": "tee", "topc": (110, 90, 200), "pants": (60, 60, 80)},
+    "kid": {"skin": "3", "hair": "short", "hairc": (40, 30, 26), "top": "tee", "topc": (250, 190, 40), "pants": (60, 90, 150), "small": True},
+    "old": {"skin": "1", "hat": "fedora", "hatc": (90, 70, 50), "top": "suit", "topc": (110, 90, 70), "tie": (120, 30, 30), "pants": (90, 75, 60)},
+    "oldlady": {"skin": "1", "hat": "cloche", "hatc": (150, 60, 70), "top": "coat", "topc": (170, 120, 90), "pants": (120, 90, 70)},
+    "seller": {"skin": "2", "hat": "paper", "hatc": WHITE, "top": "shirt", "topc": WHITE, "apron": True, "pants": (70, 60, 50), "mustache": True},
+}
+
+
+def person(p, x, base, h, look="host", pose="idle", expr="happy", hold=None, face=1):
+    """Box-head person standing on `base` (fractions of the canvas), total height h (fraction of canvas height)."""
+    L = LOOKS[look] if isinstance(look, str) else look
+    if L.get("small"):
+        h *= 0.78
+    H = p.H * h; cx = p.X(x); by = p.Y(base)
+    u = H / 100.0  # body unit
+    ow = max(2, int(p.ow * min(1.0, h / 0.45)))
+    skin = SKINS[L.get("skin", "1")]
+    topc = L.get("topc", BLUE); pants = L.get("pants", NAVY)
+    # proportions: head 34, torso 32, legs 30
+    hw, hh = 36 * u, 34 * u
+    hy0 = by - H; hy1 = hy0 + hh
+    ty0 = hy1 + 1 * u; ty1 = ty0 + 33 * u
+    tw = 34 * u
+    ly1 = by
+    # legs + shoes
+    lw = 13 * u
+    for s in (-1, 1):
+        lx = cx + s * 8.5 * u
+        p.pbox(lx - lw / 2, ty1 - 4 * u, lx + lw / 2, ly1 - 4 * u, pants, ow=ow)
+        p.pbox(lx - lw / 2 - 1.5 * u + (2 * u if s > 0 else -2 * u) * 0, ly1 - 6 * u, lx + lw / 2 + 2 * u * s, ly1, (46, 40, 40), r=3 * u, ow=ow)
+    # arms (behind torso for idle); pose decides angles
+    def arm(side, kind):
+        sx = cx + side * (tw / 2 - 1 * u); sy = ty0 + 4 * u
+        aw = 10 * u
+        if kind == "down":
+            p.pbox(sx - aw / 2 + side * 3 * u, sy, sx + aw / 2 + side * 3 * u, sy + 26 * u, topc, r=4 * u, ow=ow)
+            p.pbox(sx - aw / 2 + side * 3 * u, sy + 24 * u, sx + aw / 2 + side * 3 * u, sy + 31 * u, skin, r=3 * u, ow=ow)
+            return (sx + side * 3 * u, sy + 28 * u)
+        if kind == "up":  # raised to the side (point / wave)
+            ex, ey = sx + side * 22 * u, sy - 14 * u
+            p.d.line((sx, sy + 3 * u, ex, ey), fill=INK, width=int(aw + 2 * ow))
+            p.d.line((sx, sy + 3 * u, ex, ey), fill=topc, width=int(aw))
+            p.d.ellipse((ex - 6 * u, ey - 6 * u, ex + 6 * u, ey + 6 * u), fill=skin, outline=INK, width=ow)
+            return (ex, ey)
+        if kind == "out":  # pointing sideways
+            ex, ey = sx + side * 28 * u, sy + 2 * u
+            p.d.line((sx, sy + 3 * u, ex, ey), fill=INK, width=int(aw + 2 * ow))
+            p.d.line((sx, sy + 3 * u, ex, ey), fill=topc, width=int(aw))
+            p.d.ellipse((ex - 5.5 * u, ey - 5.5 * u, ex + 5.5 * u, ey + 5.5 * u), fill=skin, outline=INK, width=ow)
+            p.d.line((ex + side * 3 * u, ey, ex + side * 10 * u, ey - 1 * u), fill=INK, width=int(4.5 * u) + ow)
+            p.d.line((ex + side * 3 * u, ey, ex + side * 10 * u, ey - 1 * u), fill=skin, width=int(4.5 * u))
+            return (ex, ey)
+        if kind == "front":  # holding something in front of the belly
+            ex, ey = cx + side * 6 * u, ty0 + 20 * u
+            p.d.line((sx, sy + 3 * u, ex, ey), fill=INK, width=int(aw + 2 * ow))
+            p.d.line((sx, sy + 3 * u, ex, ey), fill=topc, width=int(aw))
+            p.d.ellipse((ex - 5.5 * u, ey - 5.5 * u, ex + 5.5 * u, ey + 5.5 * u), fill=skin, outline=INK, width=ow)
+            return (ex, ey)
+        if kind == "chin":
+            ex, ey = cx + side * 9 * u, hy1 - 3 * u
+            p.d.line((sx, sy + 3 * u, sx + side * 4 * u, ty0 + 18 * u), fill=INK, width=int(aw + 2 * ow))
+            p.d.line((sx, sy + 3 * u, sx + side * 4 * u, ty0 + 18 * u), fill=topc, width=int(aw))
+            p.d.line((sx + side * 4 * u, ty0 + 18 * u, ex, ey + 3 * u), fill=INK, width=int(aw + 2 * ow))
+            p.d.line((sx + side * 4 * u, ty0 + 18 * u, ex, ey + 3 * u), fill=topc, width=int(aw))
+            return (ex, ey)
+        if kind == "shrug":
+            ex, ey = sx + side * 20 * u, sy - 6 * u
+            p.d.line((sx, sy + 3 * u, sx + side * 12 * u, sy + 14 * u), fill=INK, width=int(aw + 2 * ow))
+            p.d.line((sx, sy + 3 * u, sx + side * 12 * u, sy + 14 * u), fill=topc, width=int(aw))
+            p.d.line((sx + side * 12 * u, sy + 14 * u, ex, ey), fill=INK, width=int(aw + 2 * ow))
+            p.d.line((sx + side * 12 * u, sy + 14 * u, ex, ey), fill=topc, width=int(aw))
+            p.d.ellipse((ex - 5.5 * u, ey - 5.5 * u, ex + 5.5 * u, ey + 5.5 * u), fill=skin, outline=INK, width=ow)
+            return (ex, ey)
+        return None
+
+    poses = {"idle": ("down", "down"), "point": ("down", "out"), "pointl": ("out", "down"), "wave": ("down", "up"),
+             "hold": ("front", "front"), "think": ("down", "chin"), "shrug": ("shrug", "shrug"), "cheer": ("up", "up"),
+             "present": ("down", "up"), "holdpoint": ("front", "out")}
+    left, right = poses.get(pose, ("down", "down"))
+    if face < 0:
+        left, right = right, left
+    # back arms first if they go "down" (drawn after torso otherwise)
+    torso = lambda: _torso(p, L, cx, ty0, ty1, tw, u, topc, skin, ow)
+    torso()
+    hands = {-1: arm(-1, left), 1: arm(1, right)}
+    # head
+    p.pbox(cx - hw / 2, hy0, cx + hw / 2, hy1, skin, r=7 * u, ow=ow)
+    _hair_hat(p, L, cx, hy0, hy1, hw, u, ow, skin)
+    _face(p, L, cx, hy0, hy1, hw, u, ow, expr, face)
+    if hold:
+        hx = (hands[-1][0] + hands[1][0]) / 2 if left == "front" and right == "front" else (hands[1] or hands[-1])[0]
+        hy = (hands[1] or hands[-1])[1]
+        prop(p, hold, hx / p.W, hy / p.H, h / 0.5 * 0.9)
+    return {"head": (cx, hy0, hw), "hand": hands[1] or hands[-1]}
+
+
+def _torso(p, L, cx, ty0, ty1, tw, u, topc, skin, ow):
+    t = L.get("top", "tee")
+    p.pbox(cx - tw / 2, ty0, cx + tw / 2, ty1, topc, r=6 * u, ow=ow)
+    if t == "suit":
+        p.d.polygon([(cx - 7 * u, ty0 + ow), (cx + 7 * u, ty0 + ow), (cx, ty0 + 16 * u)], fill=WHITE)
+        p.d.line([(cx - 7 * u, ty0), (cx, ty0 + 16 * u), (cx + 7 * u, ty0)], fill=INK, width=ow)
+        tie = L.get("tie", RED)
+        p.d.polygon([(cx - 2.5 * u, ty0 + 3 * u), (cx + 2.5 * u, ty0 + 3 * u), (cx + 3.5 * u, ty0 + 17 * u), (cx, ty0 + 21 * u), (cx - 3.5 * u, ty0 + 17 * u)], fill=tie, outline=INK)
+        p.d.line([(cx - 7 * u, ty0), (cx - 3 * u, ty1 - 2 * u)], fill=shade(topc, 0.6), width=max(1, ow // 2))
+        p.d.line([(cx + 7 * u, ty0), (cx + 3 * u, ty1 - 2 * u)], fill=shade(topc, 0.6), width=max(1, ow // 2))
+    elif t == "hoodie":
+        p.d.rounded_rectangle((cx - 9 * u, ty0 + 18 * u, cx + 9 * u, ty0 + 27 * u), radius=3 * u, outline=shade(topc, 0.6), width=max(1, ow // 2))
+        p.d.line((cx - 3 * u, ty0 + 2 * u, cx - 3 * u, ty0 + 10 * u), fill=WHITE, width=max(2, int(1.6 * u)))
+        p.d.line((cx + 3 * u, ty0 + 2 * u, cx + 3 * u, ty0 + 10 * u), fill=WHITE, width=max(2, int(1.6 * u)))
+    elif t == "polo":
+        p.d.polygon([(cx - 6 * u, ty0 + ow), (cx + 6 * u, ty0 + ow), (cx, ty0 + 8 * u)], fill=tint(topc, 1.25), outline=INK)
+    elif t == "jacket":
+        p.d.rectangle((cx - 5 * u, ty0 + ow, cx + 5 * u, ty1 - ow), fill=(235, 235, 235))
+        p.d.line((cx - 5 * u, ty0, cx - 5 * u, ty1), fill=INK, width=ow); p.d.line((cx + 5 * u, ty0, cx + 5 * u, ty1), fill=INK, width=ow)
+    elif t == "coat":
+        for yy in (10, 18, 26):
+            p.d.ellipse((cx - 1.6 * u, ty0 + yy * u, cx + 1.6 * u, ty0 + (yy + 3.2) * u), fill=INK)
+    elif t == "shirt":
+        p.d.line((cx, ty0 + 3 * u, cx, ty1 - 2 * u), fill=shade(topc, 0.7), width=max(1, ow // 2))
+    if L.get("apron"):
+        p.pbox(cx - tw / 2 + 4 * u, ty0 + 12 * u, cx + tw / 2 - 4 * u, ty1 + 6 * u, (250, 250, 250) if topc != WHITE else (70, 60, 50), r=3 * u, ow=ow)
+
+
+def _hair_hat(p, L, cx, hy0, hy1, hw, u, ow, skin):
+    hair, hc = L.get("hair"), L.get("hairc", (40, 30, 26))
+    if hair == "side":
+        p.pbox(cx - hw / 2, hy0, cx + hw / 2, hy0 + 8 * u, hc, r=6 * u, ow=ow)
+        p.pbox(cx - hw / 2, hy0 + 2 * u, cx - hw / 2 + 6 * u, hy0 + 15 * u, hc, r=3 * u, ow=ow)
+    elif hair == "short":
+        p.pbox(cx - hw / 2 - 1 * u, hy0 - 2 * u, cx + hw / 2 + 1 * u, hy0 + 7 * u, hc, r=5 * u, ow=ow)
+    elif hair == "curly":
+        for i in range(6):
+            xx = cx - hw / 2 + i * hw / 5
+            p.d.ellipse((xx - 5 * u, hy0 - 6 * u, xx + 5 * u, hy0 + 4 * u), fill=hc, outline=INK, width=ow)
+        p.d.rectangle((cx - hw / 2 + ow, hy0 + 0 * u, cx + hw / 2 - ow, hy0 + 4 * u), fill=hc)
+    elif hair == "long":
+        p.pbox(cx - hw / 2 - 3 * u, hy0 - 2 * u, cx - hw / 2 + 6 * u, hy1 + 12 * u, hc, r=4 * u, ow=ow)
+        p.pbox(cx + hw / 2 - 6 * u, hy0 - 2 * u, cx + hw / 2 + 3 * u, hy1 + 12 * u, hc, r=4 * u, ow=ow)
+        p.pbox(cx - hw / 2 - 2 * u, hy0 - 3 * u, cx + hw / 2 + 2 * u, hy0 + 8 * u, hc, r=6 * u, ow=ow)
+    elif hair == "pony":
+        p.pbox(cx + hw / 2 - 2 * u, hy0 + 4 * u, cx + hw / 2 + 7 * u, hy0 + 22 * u, hc, r=4 * u, ow=ow)
+        p.pbox(cx - hw / 2 - 1 * u, hy0 - 2 * u, cx + hw / 2 + 1 * u, hy0 + 7 * u, hc, r=5 * u, ow=ow)
+    hat, hatc = L.get("hat"), L.get("hatc", (200, 60, 60))
+    if hat == "beanie":
+        p.pbox(cx - hw / 2 - 1 * u, hy0 - 9 * u, cx + hw / 2 + 1 * u, hy0 + 6 * u, hatc, r=9 * u, ow=ow)
+        p.pbox(cx - hw / 2 - 2 * u, hy0 + 2 * u, cx + hw / 2 + 2 * u, hy0 + 9 * u, shade(hatc, 0.85), r=3 * u, ow=ow)
+        p.d.ellipse((cx - 4 * u, hy0 - 15 * u, cx + 4 * u, hy0 - 7 * u), fill=tint(hatc, 1.15), outline=INK, width=ow)
+    elif hat == "visor":
+        p.pbox(cx - hw / 2, hy0 - 1 * u, cx + hw / 2, hy0 + 6 * u, hatc, r=3 * u, ow=ow)
+        p.pbox(cx - hw / 2 - 1 * u, hy0 + 4 * u, cx + hw / 2 + 9 * u, hy0 + 9 * u, shade(hatc, 0.85), r=3 * u, ow=ow)
+    elif hat == "fedora":
+        p.pbox(cx - hw / 2 - 8 * u, hy0 + 1 * u, cx + hw / 2 + 8 * u, hy0 + 6 * u, shade(hatc, 0.9), r=3 * u, ow=ow)
+        p.pbox(cx - hw / 2 + 3 * u, hy0 - 12 * u, cx + hw / 2 - 3 * u, hy0 + 3 * u, hatc, r=4 * u, ow=ow)
+        p.d.rectangle((cx - hw / 2 + 3 * u + ow, hy0 - 3 * u, cx + hw / 2 - 3 * u - ow, hy0 + 0.5 * u), fill=INK)
+    elif hat == "cloche":
+        p.pbox(cx - hw / 2 - 3 * u, hy0 - 8 * u, cx + hw / 2 + 3 * u, hy0 + 9 * u, hatc, r=10 * u, ow=ow)
+    elif hat == "paper":
+        p.d.polygon([(cx - hw / 2, hy0 + 3 * u), (cx + hw / 2, hy0 + 3 * u), (cx + hw / 2 - 5 * u, hy0 - 9 * u), (cx - hw / 2 + 5 * u, hy0 - 9 * u)], fill=hatc, outline=INK, width=ow)
+        p.d.rectangle((cx - hw / 2 + ow, hy0 - 1 * u, cx + hw / 2 - ow, hy0 + 1.5 * u), fill=RED)
+
+
+def _face(p, L, cx, hy0, hy1, hw, u, ow, expr, face):
+    ey = hy0 + 17 * u; ex = 7.5 * u; fx = cx + face * 1.5 * u
+    big = expr in ("shock", "surprised")
+    for s in (-1, 1):
+        x = fx + s * ex
+        if expr in ("happy", "laugh") and False:
+            pass
+        rw, rh = (3.2 * u, 4.6 * u) if big else (2.4 * u, 3.6 * u)
+        if expr == "laugh":
+            p.d.arc((x - 3 * u, ey - 2 * u, x + 3 * u, ey + 4 * u), 200, 340, fill=INK, width=max(2, int(1.6 * u)))
+        else:
+            p.d.ellipse((x - rw, ey - rh, x + rw, ey + rh), fill=INK)
+            p.d.ellipse((x - rw * 0.2, ey - rh * 0.75, x + rw * 0.5, ey - rh * 0.15), fill=WHITE)
+        # brows
+        by = ey - 7 * u
+        if expr == "angry":
+            p.d.line((x - s * 3.5 * u, by - 1.5 * u, x + s * 3.5 * u, by + 1.5 * u), fill=INK, width=max(2, int(1.6 * u)))
+        elif expr in ("worried", "sad"):
+            p.d.line((x - s * 3.5 * u, by + 1.2 * u, x + s * 3.5 * u, by - 1.2 * u), fill=INK, width=max(2, int(1.4 * u)))
+        elif expr in ("shock", "surprised"):
+            p.d.arc((x - 3.5 * u, by - 3.5 * u, x + 3.5 * u, by + 1 * u), 200, 340, fill=INK, width=max(2, int(1.4 * u)))
+    if L.get("glasses"):
+        for s in (-1, 1):
+            x = fx + s * ex
+            p.d.ellipse((x - 5.2 * u, ey - 5.2 * u, x + 5.2 * u, ey + 5.2 * u), outline=INK, width=max(2, int(1.3 * u)))
+        p.d.line((fx - ex + 5.2 * u, ey, fx + ex - 5.2 * u, ey), fill=INK, width=max(2, int(1.3 * u)))
+    my = hy0 + 26 * u
+    lw = max(2, int(1.6 * u))
+    if L.get("mustache"):
+        p.d.rounded_rectangle((fx - 6 * u, my - 3.5 * u, fx + 6 * u, my - 0.5 * u), radius=1.5 * u, fill=(60, 44, 36))
+    if expr in ("happy", "proud"):
+        p.d.arc((fx - 4.5 * u, my - 4 * u, fx + 4.5 * u, my + 2.5 * u), 20, 160, fill=INK, width=lw)
+    elif expr in ("laugh", "talk"):
+        p.d.chord((fx - 4.5 * u, my - 3.5 * u, fx + 4.5 * u, my + 4 * u), 0, 180, fill=(120, 30, 40), outline=INK, width=lw)
+    elif expr in ("shock", "surprised"):
+        p.d.ellipse((fx - 2.6 * u, my - 2.5 * u, fx + 2.6 * u, my + 3.5 * u), fill=(120, 30, 40), outline=INK, width=lw)
+    elif expr in ("sad", "worried"):
+        p.d.arc((fx - 4 * u, my - 0.5 * u, fx + 4 * u, my + 5 * u), 200, 340, fill=INK, width=lw)
+    elif expr == "angry":
+        p.d.line((fx - 4 * u, my + 1 * u, fx + 4 * u, my + 0 * u), fill=INK, width=lw)
+    elif expr == "smirk":
+        p.d.arc((fx - 1 * u, my - 4 * u, fx + 6 * u, my + 1.5 * u), 20, 140, fill=INK, width=lw)
+    else:
+        p.d.line((fx - 3.5 * u, my, fx + 3.5 * u, my), fill=INK, width=lw)
+
+
+# ------------------------------------------------------------------ props
+def money_stack(p, x, y, s, n=4):
+    """Stack of banded green bills, bottom centre at (x, y)."""
+    W, Hh = p.W * 0.13 * s, p.H * 0.035 * s
+    cx, by = p.X(x), p.Y(y)
+    for i in range(n):
+        y1 = by - i * Hh * 0.82
+        p.pbox(cx - W / 2, y1 - Hh, cx + W / 2, y1, MONEY, r=4 * p.k * s)
+        p.d.line((cx - W / 2 + 6 * p.k, y1 - Hh * 0.5, cx + W / 2 - 6 * p.k, y1 - Hh * 0.5), fill=MONEY_D, width=max(1, int(2 * p.k)))
+    top = by - (n - 1) * Hh * 0.82 - Hh
+    p.pbox(cx - W * 0.12, top - 2 * p.k, cx + W * 0.12, by, (236, 220, 170), ow=max(2, p.ow // 2))
+    return top
+
+
+def coin(p, x, y, r, label="", fill=(240, 190, 60)):
+    R = r * p.H
+    cx, cy = p.X(x), p.Y(y)
+    p.d.ellipse((cx - R, cy - R + R * 0.12, cx + R, cy + R + R * 0.12), fill=shade(fill, 0.75), outline=INK, width=p.ow)
+    p.d.ellipse((cx - R, cy - R, cx + R, cy + R), fill=fill, outline=INK, width=p.ow)
+    p.d.ellipse((cx - R * 0.78, cy - R * 0.78, cx + R * 0.78, cy + R * 0.78), outline=shade(fill, 0.8), width=max(2, p.ow // 2))
+    if label:
+        f = F(R * 0.9, "Black")
+        while f.getlength(label) > R * 1.5 and f.size > 8:
+            f = F(f.size - 2, "Black")
+        p.d.text((cx, cy), label, font=f, fill=shade(fill, 0.45), anchor="mm")
+
+
+def prop(p, kind, x, y, s=1.0, **kw):
+    """Draw a prop centred horizontally at x with its bottom at y (fractions)."""
+    k = p.k * s
+    cx, by = p.X(x), p.Y(y)
+    if kind == "popcorn":
+        w, h = 70 * k, 90 * k
+        for i in range(9):  # kernels heap
+            a = i / 8 * math.pi
+            r = 16 * k
+            px, py = cx + math.cos(a) * w * 0.42, by - h + 4 * k - math.sin(a) * 22 * k
+            p.d.ellipse((px - r, py - r, px + r, py + r), fill=(255, 244, 200), outline=INK, width=p.ow)
+        p.d.ellipse((cx - 18 * k, by - h - 34 * k, cx + 14 * k, by - h - 4 * k), fill=(255, 240, 190), outline=INK, width=p.ow)
+        pts = [(cx - w / 2, by - h), (cx + w / 2, by - h), (cx + w * 0.36, by), (cx - w * 0.36, by)]
+        p.d.polygon(pts, fill=WHITE, outline=INK, width=p.ow)
+        for j in (-1, 0, 1):  # red stripes
+            x0 = cx + j * w * 0.26
+            p.d.polygon([(x0 - 8 * k, by - h + p.ow), (x0 + 8 * k, by - h + p.ow), (x0 + 6 * k, by - p.ow), (x0 - 6 * k, by - p.ow)], fill=RED)
+        p.d.polygon(pts, outline=INK, width=p.ow)
+        p.d.text((cx, by - h * 0.45), kw.get("label", ""), font=F(18 * k, "Black"), fill=INK, anchor="mm")
+    elif kind == "soda":
+        w, h = 44 * k, 80 * k
+        p.d.line((cx + 6 * k, by - h - 34 * k, cx + 12 * k, by - h + 4 * k), fill=INK, width=int(9 * k))
+        p.d.line((cx + 6 * k, by - h - 34 * k, cx + 12 * k, by - h + 4 * k), fill=RED, width=int(5 * k))
+        p.pbox(cx - w / 2 - 4 * k, by - h - 8 * k, cx + w / 2 + 4 * k, by - h + 4 * k, WHITE, r=4 * k)
+        p.d.polygon([(cx - w / 2, by - h), (cx + w / 2, by - h), (cx + w * 0.38, by), (cx - w * 0.38, by)], fill=BLUE, outline=INK, width=p.ow)
+        p.d.ellipse((cx - 11 * k, by - h * 0.62, cx + 11 * k, by - h * 0.34), fill=WHITE, outline=INK, width=max(2, p.ow // 2))
+    elif kind == "ticket":
+        w, h = 120 * k, 56 * k
+        rot = kw.get("rot", -8)
+        t = Image.new("RGBA", (int(w + 20 * k), int(h + 20 * k)), (0, 0, 0, 0)); tp = Pen(t, k / s * s)
+        tp.ow = p.ow
+        tp.pbox(10 * k, 10 * k, 10 * k + w, 10 * k + h, kw.get("color", (255, 214, 90)), r=6 * k)
+        tp.d.line((10 * k + w * 0.72, 14 * k, 10 * k + w * 0.72, 6 * k + h), fill=INK, width=max(2, p.ow // 2))
+        tp.d.text((10 * k + w * 0.36, 10 * k + h / 2), kw.get("label", "ADMIT ONE"), font=F(15 * k, "Black"), fill=INK, anchor="mm")
+        t = t.rotate(rot, expand=True, resample=Image.BICUBIC)
+        p.img.alpha_composite(t, (int(cx - t.width / 2), int(by - t.height)))
+    elif kind == "money":
+        money_stack(p, x, y, s, kw.get("n", 4))
+    elif kind == "coins":
+        for i in range(kw.get("n", 3)):
+            coin(p, x + (i - 1) * 0.022 * s, y - 0.02 * s - i * 0.006, 0.026 * s)
+    elif kind == "laptop":
+        w = 150 * k
+        p.pbox(cx - w / 2, by - 95 * k, cx + w / 2, by - 8 * k, (70, 74, 86), r=6 * k)
+        p.pbox(cx - w / 2 + 8 * k, by - 87 * k, cx + w / 2 - 8 * k, by - 16 * k, kw.get("screen", (150, 200, 240)), r=2 * k, ow=max(2, p.ow // 2))
+        p.pbox(cx - w * 0.62, by - 10 * k, cx + w * 0.62, by, (180, 184, 196), r=3 * k)
+    elif kind == "clipboard":
+        w, h = 80 * k, 105 * k
+        p.pbox(cx - w / 2, by - h, cx + w / 2, by, WOOD_L, r=6 * k)
+        p.pbox(cx - w / 2 + 8 * k, by - h + 12 * k, cx + w / 2 - 8 * k, by - 8 * k, WHITE, r=2 * k, ow=max(2, p.ow // 2))
+        p.pbox(cx - 18 * k, by - h - 6 * k, cx + 18 * k, by - h + 10 * k, GREY, r=3 * k)
+        for i in range(4):
+            yy = by - h + 30 * k + i * 16 * k
+            p.d.line((cx - w / 2 + 16 * k, yy, cx + w / 2 - 16 * k, yy), fill=GREY, width=max(1, int(3 * k)))
+        if kw.get("label"):
+            p.d.text((cx, by - h + 30 * k), kw["label"], font=F(13 * k, "Black"), fill=INK, anchor="mm")
+    elif kind == "plant":
+        p.pbox(cx - 34 * k, by - 60 * k, cx + 34 * k, by, (200, 110, 70), r=6 * k)
+        for a, l in [(-60, 110), (-25, 140), (10, 150), (45, 120), (80, 100)]:
+            r = math.radians(a - 90)
+            ex, ey = cx + math.cos(r) * l * k * 0.6, by - 60 * k + math.sin(r) * l * k
+            p.d.polygon([(cx, by - 58 * k), (ex - 16 * k, ey + 30 * k), (ex, ey), (ex + 16 * k, ey + 30 * k)], fill=GREEN, outline=INK, width=p.ow)
+    elif kind == "candy":
+        p.pbox(cx - 40 * k, by - 26 * k, cx + 40 * k, by, (240, 90, 140), r=8 * k)
+        p.d.text((cx, by - 13 * k), "CANDY", font=F(14 * k, "Black"), fill=WHITE, anchor="mm")
+    elif kind == "corn":  # bag of raw kernels
+        p.pbox(cx - 50 * k, by - 110 * k, cx + 50 * k, by, (214, 180, 120), r=14 * k)
+        p.d.text((cx, by - 55 * k), kw.get("label", "CORN"), font=F(20 * k, "Black"), fill=(110, 70, 30), anchor="mm")
+    elif kind == "gavel":
+        p.pbox(cx - 50 * k, by - 16 * k, cx + 50 * k, by, WOOD, r=4 * k)
+        p.pbox(cx - 30 * k, by - 70 * k, cx + 30 * k, by - 44 * k, WOOD_L, r=6 * k)
+    elif kind == "film":  # film reel
+        R = 60 * k
+        p.d.ellipse((cx - R, by - 2 * R, cx + R, by), fill=(60, 60, 70), outline=INK, width=p.ow)
+        for i in range(5):
+            a = i / 5 * 2 * math.pi
+            px, py = cx + math.cos(a) * R * 0.55, by - R + math.sin(a) * R * 0.55
+            p.d.ellipse((px - R * 0.2, py - R * 0.2, px + R * 0.2, py + R * 0.2), fill=(30, 30, 36), outline=INK, width=max(2, p.ow // 2))
+        p.d.ellipse((cx - R * 0.15, by - R * 1.15, cx + R * 0.15, by - R * 0.85), fill=GREY, outline=INK, width=max(2, p.ow // 2))
+
+
+# ------------------------------------------------------------------ labels (pop-ins)
+def label(p, text, x, y, style="tag", size=40, color=None, arrow=None, rot=0):
+    """Sign / tag / note / burst with optional hand-drawn arrow towards `arrow` (x, y)."""
+    k = p.k
+    if arrow:
+        ax, ay = p.X(arrow[0]), p.Y(arrow[1]); sx, sy = p.X(x), p.Y(y)
+        mx, my = (sx + ax) / 2 + (ay - sy) * 0.18, (sy + ay) / 2 - (ax - sx) * 0.18
+        pts = [((1 - t) ** 2 * sx + 2 * (1 - t) * t * mx + t * t * ax, (1 - t) ** 2 * sy + 2 * (1 - t) * t * my + t * t * ay) for t in [i / 16 for i in range(17)]]
+        pts = pts[3:]
+        p.d.line(pts, fill=INK, width=int(7 * k), joint="curve")
+        a = math.atan2(pts[-1][1] - pts[-3][1], pts[-1][0] - pts[-3][0])
+        for da in (2.6, -2.6):
+            p.d.line((ax, ay, ax + math.cos(a + da) * 26 * k, ay + math.sin(a + da) * 26 * k), fill=INK, width=int(7 * k))
+    lines = text.split("\n")
+    f = F(size * k, "Black")
+    tw = max(f.getlength(l) for l in lines); lh = size * k * 1.12; th = lh * len(lines)
+    padx, pady = 22 * k, 14 * k
+    cx, cy = p.X(x), p.Y(y)
+    lay = Image.new("RGBA", (int(tw + padx * 2 + 30 * k), int(th + pady * 2 + 30 * k)), (0, 0, 0, 0))
+    lp = Pen(lay, k); lp.ow = p.ow
+    x0, y0, x1, y1 = 15 * k, 15 * k, 15 * k + tw + padx * 2, 15 * k + th + pady * 2
+    ink = INK
+    if style == "burst":
+        bc = color or YELLOW
+        cxl, cyl = (x0 + x1) / 2, (y0 + y1) / 2
+        rx, ry = (x1 - x0) / 2 * 1.3 + 8 * k, (y1 - y0) / 2 * 1.5 + 8 * k
+        pts = []
+        for i in range(28):
+            a = i / 28 * 2 * math.pi
+            rr = 1.0 if i % 2 == 0 else 0.8
+            pts.append((cxl + math.cos(a) * rx * rr * 1.05, cyl + math.sin(a) * ry * rr * 1.25))
+        lay = Image.new("RGBA", (int(rx * 2.6 + 30 * k), int(ry * 3 + 30 * k)), (0, 0, 0, 0)); lp = Pen(lay, k); lp.ow = p.ow
+        ox, oy = lay.width / 2 - cxl, lay.height / 2 - cyl
+        pts = [(a + ox, b + oy) for a, b in pts]; x0 += ox; x1 += ox; y0 += oy; y1 += oy
+        lp.d.polygon(pts, fill=bc); lp.d.line(pts + [pts[0]], fill=INK, width=p.ow)
+    elif style == "sign":  # white board with a red top bar
+        lp.pbox(x0, y0, x1, y1, color or WHITE, r=6 * k)
+    elif style == "note":  # sticky note
+        lp.pbox(x0, y0, x1, y1, color or (255, 236, 130), r=2 * k)
+    elif style == "red":
+        lp.pbox(x0, y0, x1, y1, color or RED, r=8 * k); ink = WHITE
+    elif style == "dark":
+        lp.pbox(x0, y0, x1, y1, color or (40, 40, 52), r=8 * k); ink = WHITE
+    else:  # tag: price tag with a hole
+        lp.pbox(x0, y0, x1, y1, color or WHITE, r=10 * k)
+    yy = (y0 + y1) / 2 - th / 2 + lh / 2
+    for l in lines:
+        lp.d.text(((x0 + x1) / 2, yy), l, font=f, fill=ink, anchor="mm")
+        yy += lh
+    if rot:
+        lay = lay.rotate(rot, expand=True, resample=Image.BICUBIC)
+    p.img.alpha_composite(lay, (int(cx - lay.width / 2), int(cy - lay.height / 2)))
+
+
+def headline(p, lines):
+    """Big comic headline at the top (hook / chapter shots), white or yellow with a thick dark stroke."""
+    y = 0.035
+    for s, c in lines:
+        f = p.fit(s, 0.9, 150, head=True)
+        p.d.text((p.W / 2, p.Y(y)), s, font=f, fill=COLS.get(c, WHITE), anchor="mt", stroke_width=int(10 * p.k), stroke_fill=INK)
+        y += f.size / p.H * 0.98
+
+
+# ------------------------------------------------------------------ boards (charts drawn inside the scene)
+def board(p, spec, box, t=99.0, times=None):
+    """Chart drawn inside `box` (fractions) of a screen/whiteboard. spec kinds: bars, line, big, split, list."""
+    x0, y0, x1, y1 = box
+    kind = spec["kind"]; k = p.k
+    title = spec.get("title")
+    if title:
+        f = p.fit(title, (x1 - x0) * 0.9, 34)
+        p.d.text((p.X((x0 + x1) / 2), p.Y(y0) + 26 * k), title, font=f, fill=INK, anchor="mm")
+        y0 += 0.065
+    T = lambda i: (times[i] if times and i < len(times) and times[i] is not None else 0.0)
+    if kind == "bars":
+        items = spec["items"]; n = len(items); mx = max(v for _, v, *_ in items) or 1
+        bw = (x1 - x0) / n
+        for i, it in enumerate(items):
+            lab, v = it[0], it[1]; col = it[2] if len(it) > 2 else (BLUE if i else RED)
+            g = ease(clamp((t - T(i)) / 0.6))
+            bx0 = x0 + bw * (i + 0.2); bx1 = x0 + bw * (i + 0.8)
+            top = y1 - 0.07 - (y1 - y0 - 0.16) * v / mx * g
+            p.box(bx0, top, bx1, y1 - 0.07, tuple(col))
+            p.text((bx0 + bx1) / 2, top - 0.03, spec.get("fmt", "{}").format(v) if g > 0.95 else "", 34, INK)
+            fl = p.fit(lab, bw * 0.95, 24, "ExtraBold")
+            p.d.text((p.X((bx0 + bx1) / 2), p.Y(y1 - 0.035)), lab, font=fl, fill=INK, anchor="mm")
+        p.line([(x0 + 0.01, y1 - 0.07), (x1 - 0.01, y1 - 0.07)], 0.8)
+    elif kind == "line":
+        pts = spec["points"]; xs = [a for a, _ in pts]; ys = [b for _, b in pts]
+        lo, hi = spec.get("lo", min(ys) * 0.8), spec.get("hi", max(ys) * 1.1)
+        px = lambda a: x0 + 0.04 + (x1 - x0 - 0.08) * (a - xs[0]) / (xs[-1] - xs[0] or 1)
+        py = lambda b: y1 - 0.08 - (y1 - y0 - 0.16) * (b - lo) / (hi - lo or 1)
+        g = ease(clamp((t - T(0)) / 1.6))
+        m = max(2, int(len(pts) * g + 0.999)) if g > 0 else 0
+        p.line([(x0 + 0.02, y1 - 0.08), (x1 - 0.02, y1 - 0.08)], 0.6)
+        if m:
+            P = [(px(a), py(b)) for a, b in pts[:m]]
+            p.line(P, 1.4, spec.get("color", RED))
+            for (a, b), (X, Y) in zip(pts[:m], P):
+                p.oval(X - 0.008, Y - 0.014, X + 0.008, Y + 0.014, WHITE, ow=max(2, p.ow // 2))
+                p.text(X, Y - 0.045, spec.get("fmt", "{}").format(b), 26, INK)
+                p.text(X, y1 - 0.04, str(a), 24, INK)
+    elif kind == "big":
+        g = ease(clamp((t - T(0)) / 0.5))
+        f = p.fit(spec["value"], (x1 - x0) * 0.9, 150)
+        p.d.text((p.X((x0 + x1) / 2), p.Y((y0 + y1) / 2 - 0.02)), spec["value"], font=f, fill=spec.get("color", RED) if g > 0 else (0, 0, 0, 0), anchor="mm")
+        if spec.get("sub"):
+            f2 = p.fit(spec["sub"], (x1 - x0) * 0.9, 34, "ExtraBold")
+            p.d.text((p.X((x0 + x1) / 2), p.Y(y1 - 0.06)), spec["sub"], font=f2, fill=INK, anchor="mm")
+    elif kind == "split":  # one dollar coin split into parts
+        parts = spec["parts"]  # [(label, cents, color)]
+        cx, cy = (x0 + x1) / 2, (y0 + y1) / 2 + 0.01
+        R = min(x1 - x0, (y1 - y0) * p.H / p.W) * 0.4
+        RR = R * p.W
+        a0 = -90
+        for i, (lab, c, col) in enumerate(parts):
+            g = ease(clamp((t - T(i)) / 0.5))
+            a1 = a0 + 360 * c / 100 * g
+            if g > 0:
+                p.d.pieslice((p.X(cx) - RR, p.Y(cy) - RR, p.X(cx) + RR, p.Y(cy) + RR), a0, a1, fill=tuple(col), outline=INK, width=p.ow)
+            a0 += 360 * c / 100
+        a0 = -90
+        for i, (lab, c, col) in enumerate(parts):
+            am = math.radians(a0 + 180 * c / 100); a0 += 360 * c / 100
+            if t >= T(i) + 0.4:
+                side = 1 if math.cos(am) >= 0 else -1
+                lx = p.X(cx) + side * RR * 1.25; ly = p.Y(cy) + math.sin(am) * RR * 0.5
+                p.d.line((p.X(cx) + math.cos(am) * RR * 0.75, p.Y(cy) + math.sin(am) * RR * 0.75, lx - side * 12 * k, ly), fill=INK, width=max(2, int(3 * k)))
+                anc = "lm" if side > 0 else "rm"
+                p.d.text((lx, ly - 22 * k), f"{c}¢", font=F(64 * k, "Black"), fill=tuple(col) if False else INK, anchor=anc)
+                p.d.text((lx, ly + 30 * k), lab, font=F(28 * k, "ExtraBold"), fill=INK, anchor=anc)
+    elif kind == "list":
+        items = spec["items"]; yy = y0 + 0.03
+        for i, s in enumerate(items):
+            if t < T(i):
+                continue
+            p.oval(x0 + 0.03, yy - 0.012, x0 + 0.045, yy + 0.014, spec.get("bullet", RED))
+            f = p.fit(s, (x1 - x0) - 0.1, 34, "ExtraBold")
+            p.d.text((p.X(x0 + 0.06), p.Y(yy)), s, font=f, fill=INK, anchor="lm")
+            yy += (y1 - y0 - 0.06) / max(len(items), 3)
+
+
+# ------------------------------------------------------------------ sets
+def _floor(p, y, c1, c2, kind="planks"):
+    p.d.rectangle((0, p.Y(y), p.W, p.H), fill=c1)
+    p.d.line((0, p.Y(y), p.W, p.Y(y)), fill=INK, width=p.ow)
+    if kind == "planks":
+        n = 7
+        for i in range(1, n):
+            yy = y + (1 - y) * (i / n) ** 1.4
+            p.d.line((0, p.Y(yy), p.W, p.Y(yy)), fill=c2, width=max(2, p.ow // 2))
+        for i in range(-8, 9):
+            p.d.line((p.X(0.5 + i * 0.05), p.Y(y), p.X(0.5 + i * 0.16), p.H), fill=c2, width=max(2, p.ow // 2))
+    elif kind == "tiles":
+        for i in range(-10, 11):
+            p.d.line((p.X(0.5 + i * 0.06), p.Y(y), p.X(0.5 + i * 0.2), p.H), fill=c2, width=max(2, p.ow // 2))
+        for i in range(1, 6):
+            yy = y + (1 - y) * (i / 6) ** 1.5
+            p.d.line((0, p.Y(yy), p.W, p.Y(yy)), fill=c2, width=max(2, p.ow // 2))
+    elif kind == "carpet":
+        rnd = random.Random(3)
+        for i in range(160):
+            xx, yy = rnd.random(), y + 0.02 + rnd.random() * (0.98 - y)
+            r = 6 * p.k * (0.6 + (yy - y) * 2)
+            p.d.ellipse((p.X(xx) - r, p.Y(yy) - r * 0.5, p.X(xx) + r, p.Y(yy) + r * 0.5), fill=c2)
+
+
+def _window(p, x0, y0, x1, y1, night=False):
+    p.box(x0, y0, x1, y1, (180, 220, 245) if not night else (40, 50, 90), ow=int(p.ow * 1.4))
+    # skyline
+    rnd = random.Random(int(x0 * 100))
+    x = x0
+    while x < x1 - 0.005:
+        w = 0.02 + rnd.random() * 0.03; h = 0.25 + rnd.random() * 0.5
+        top = y1 - (y1 - y0) * h
+        p.d.rectangle((p.X(x), p.Y(top), p.X(min(x + w, x1)), p.Y(y1)), fill=(150, 172, 196) if not night else (30, 36, 64))
+        x += w + 0.004
+    p.d.line((p.X((x0 + x1) / 2), p.Y(y0), p.X((x0 + x1) / 2), p.Y(y1)), fill=INK, width=p.ow)
+    p.box(x0, y0, x1, y1, None, ow=int(p.ow * 1.4))
+    p.box(x0 - 0.008, y1, x1 + 0.008, y1 + 0.02, (236, 230, 220))
+
+
+def _poster(p, x0, y0, x1, y1, col, title, seed=1):
+    rnd = random.Random(seed)
+    p.box(x0 - 0.008, y0 - 0.012, x1 + 0.008, y1 + 0.012, (200, 160, 60))
+    p.box(x0, y0, x1, y1, col)
+    cx = (x0 + x1) / 2
+    shape = seed % 3
+    if shape == 0:
+        p.oval(cx - 0.03, y0 + 0.06, cx + 0.03, y0 + 0.17, tint(col, 1.5))
+    elif shape == 1:
+        p.poly([(cx, y0 + 0.05), (cx + 0.04, y0 + 0.18), (cx - 0.04, y0 + 0.18)], tint(col, 1.5))
+    else:
+        p.box(cx - 0.035, y0 + 0.06, cx + 0.035, y0 + 0.17, tint(col, 1.5), r=8)
+    f = p.fit(title, (x1 - x0) * 0.85, 30, head=True)
+    p.d.text((p.X(cx), p.Y(y1 - 0.05)), title, font=f, fill=WHITE, anchor="mm", stroke_width=int(3 * p.k), stroke_fill=INK)
+
+
+def _sky(p, y1, top=(130, 196, 240), bot=(196, 230, 250)):
+    for i in range(40):
+        a = i / 39
+        c = tuple(int(top[j] + (bot[j] - top[j]) * a) for j in range(3))
+        p.d.rectangle((0, p.Y(y1 * i / 40), p.W, p.Y(y1 * (i + 1) / 40) + 1), fill=c)
+    rnd = random.Random(7)
+    for i in range(4):
+        cx, cy = 0.1 + i * 0.27 + rnd.random() * 0.05, 0.08 + rnd.random() * 0.1
+        for dx, dy, r in [(-0.03, 0.01, 0.025), (0, -0.005, 0.035), (0.035, 0.01, 0.025)]:
+            R = r * p.H
+            p.d.ellipse((p.X(cx + dx) - R * 1.4, p.Y(cy + dy) - R, p.X(cx + dx) + R * 1.4, p.Y(cy + dy) + R), fill=WHITE)
+
+
+def _building(p, x0, x1, top, ground, col, sign=None, signc=RED, awning=None, door=True, windows=True):
+    p.box(x0, top, x1, ground, col)
+    if windows:
+        n = max(2, int((x1 - x0) / 0.05))
+        for r in range(2):
+            for i in range(n):
+                wx = x0 + (x1 - x0) * (i + 0.25) / n; ww = (x1 - x0) / n * 0.5
+                wy = top + 0.05 + r * 0.11
+                if wy + 0.07 < ground - 0.2:
+                    p.box(wx, wy, wx + ww, wy + 0.07, (190, 220, 240), ow=max(2, p.ow // 2))
+    if awning:
+        n = 8
+        for i in range(n):
+            ax0 = x0 + (x1 - x0) * i / n; ax1 = x0 + (x1 - x0) * (i + 1) / n
+            p.poly([(ax0, ground - 0.2), (ax1, ground - 0.2), (ax1 + 0.004, ground - 0.15), (ax0 + 0.004, ground - 0.15)], awning if i % 2 == 0 else WHITE, ow=max(2, p.ow // 2))
+    if door:
+        dx = (x0 + x1) / 2
+        p.box(dx - 0.035, ground - 0.14, dx + 0.035, ground, (120, 170, 200))
+        p.line([(dx, ground - 0.14), (dx, ground)], 0.5)
+    if sign:
+        f = p.fit(sign, (x1 - x0) * 0.8, 46)
+        tw = f.getlength(sign) / p.W
+        sy = ground - 0.27
+        p.box((x0 + x1) / 2 - tw / 2 - 0.015, sy - 0.035, (x0 + x1) / 2 + tw / 2 + 0.015, sy + 0.035, signc, r=6)
+        p.d.text((p.X((x0 + x1) / 2), p.Y(sy)), sign, font=f, fill=WHITE, anchor="mm")
+
+
+def build_set(name, W, H, k):
+    img = Image.new("RGBA", (W, H), (255, 255, 255, 255))
+    p = Pen(img, k)
+    if name in ("office", "boardroom"):
+        p.d.rectangle((0, 0, W, H), fill=(238, 228, 210))
+        p.box(-0.01, 0.6, 1.01, 0.63, (220, 210, 190))
+        _window(p, 0.06, 0.1, 0.3, 0.52)
+        if name == "boardroom":  # wall screen for charts
+            p.box(0.36, 0.06, 0.94, 0.56, (40, 40, 48), r=10)
+            p.box(0.375, 0.08, 0.925, 0.54, PAPER, r=4)
+            _floor(p, 0.7, (170, 150, 130), (150, 130, 112), "tiles")
+        else:
+            p.box(0.35, 0.12, 0.62, 0.42, WHITE, r=4)  # whiteboard on the wall
+            p.box(0.72, 0.18, 0.84, 0.62, (120, 124, 136))  # filing cabinet
+            for i in range(3):
+                p.box(0.73, 0.2 + i * 0.14, 0.83, 0.32 + i * 0.14, (150, 154, 166))
+                p.box(0.765, 0.25 + i * 0.14, 0.795, 0.27 + i * 0.14, (90, 90, 96))
+            prop(p, "plant", 0.92, 0.66, 1.3)
+            _floor(p, 0.66, (176, 140, 104), (150, 116, 84))
+    elif name == "whiteboard":  # office with a big standing whiteboard for charts
+        p.d.rectangle((0, 0, W, H), fill=(238, 228, 210))
+        _window(p, 0.04, 0.1, 0.2, 0.5)
+        prop(p, "plant", 0.93, 0.7, 1.3)
+        _floor(p, 0.7, (176, 140, 104), (150, 116, 84))
+        for lx in (0.32, 0.86):
+            p.line([(lx, 0.6), (lx - 0.02, 0.95)], 1.6, (120, 120, 128)); p.line([(lx, 0.6), (lx + 0.02, 0.95)], 1.6, (120, 120, 128))
+        p.box(0.28, 0.07, 0.9, 0.66, (200, 200, 206), r=8)
+        p.box(0.295, 0.09, 0.885, 0.64, WHITE, r=4)
+        p.box(0.3, 0.64, 0.88, 0.665, (170, 170, 178), r=4)
+    elif name in ("lobby", "concession"):
+        p.d.rectangle((0, 0, W, H), fill=(120, 30, 44))
+        for i in range(10):  # wall panels
+            p.d.line((p.X(i * 0.11), 0, p.X(i * 0.11), p.Y(0.62)), fill=(96, 22, 34), width=p.ow)
+        p.d.rectangle((0, 0, W, p.Y(0.06)), fill=(70, 16, 26)); p.d.line((0, p.Y(0.06), W, p.Y(0.06)), fill=INK, width=p.ow)
+        for i in range(12):  # marquee bulbs
+            p.oval(0.04 + i * 0.083, 0.02, 0.055 + i * 0.083, 0.045, (255, 230, 140), ow=max(2, p.ow // 2))
+        # menu boards
+        for j, (tt, items) in enumerate([("POPCORN", [("SMALL", "$8.79"), ("MEDIUM", "$9.79"), ("LARGE", "$10.29")]),
+                                          ("DRINKS", [("SMALL", "$6.49"), ("MEDIUM", "$7.29"), ("LARGE", "$7.79")])]):
+            bx = 0.3 + j * 0.22
+            p.box(bx, 0.1, bx + 0.2, 0.36, (30, 30, 36), r=6)
+            p.text(bx + 0.1, 0.135, tt, 30, YELLOW)
+            for i, (a, b) in enumerate(items):
+                p.text(bx + 0.02, 0.19 + i * 0.055, a, 22, WHITE, anchor="lm"); p.text(bx + 0.18, 0.19 + i * 0.055, b, 24, YELLOW, anchor="rm")
+        _poster(p, 0.04, 0.12, 0.17, 0.46, (60, 90, 170), "GALAXY RUN", 1)
+        _poster(p, 0.83, 0.12, 0.96, 0.46, (40, 130, 90), "DINO PARK", 2)
+        _floor(p, 0.62, (80, 30, 50), (110, 50, 70), "carpet")
+        if name == "concession":
+            # popcorn machine + counter
+            p.box(0.72, 0.18, 0.8, 0.46, (220, 60, 50), r=8)
+            p.box(0.73, 0.21, 0.79, 0.4, (255, 240, 200), r=4)
+            for i in range(14):
+                rr = random.Random(i)
+                xx, yy = 0.735 + rr.random() * 0.05, 0.3 + rr.random() * 0.09
+                p.oval(xx - 0.006, yy - 0.01, xx + 0.006, yy + 0.01, (255, 250, 220), ow=2)
+            p.text(0.76, 0.195, "POPCORN", 18, WHITE)
+    elif name == "auditorium":
+        p.d.rectangle((0, 0, W, H), fill=(40, 22, 40))
+        p.box(0.1, 0.06, 0.9, 0.5, (210, 220, 236), r=4)
+        for s in (-1, 1):  # curtains
+            x0 = 0.0 if s < 0 else 0.9
+            p.box(x0, 0.0, x0 + 0.1, 0.6, (170, 30, 40))
+            for i in range(4):
+                p.d.line((p.X(x0 + 0.02 + i * 0.022), 0, p.X(x0 + 0.02 + i * 0.022), p.Y(0.6)), fill=(130, 20, 30), width=p.ow)
+        for r in range(3):  # seat rows from behind
+            y = 0.62 + r * 0.14; n = 9 + r
+            for i in range(n):
+                cx = (i + 0.5) / n
+                p.box(cx - 0.045, y, cx + 0.045, y + 0.16, (180, 36, 48), r=14)
+                p.box(cx - 0.035, y + 0.02, cx + 0.035, y + 0.08, (150, 26, 38), r=8)
+    elif name == "boxoffice":
+        _sky(p, 0.62)
+        _building(p, -0.02, 0.24, 0.2, 0.75, (200, 190, 170))
+        _building(p, 0.76, 1.02, 0.25, 0.75, (170, 180, 200))
+        p.box(0.22, 0.12, 0.78, 0.75, (150, 40, 50))
+        p.box(0.25, 0.2, 0.75, 0.34, (250, 240, 220), r=6)  # marquee
+        for i in range(16):
+            p.oval(0.255 + i * 0.03, 0.205, 0.265 + i * 0.03, 0.222, (255, 220, 100), ow=2)
+        p.text(0.5, 0.275, "NOW SHOWING", 52, INK)
+        p.box(0.4, 0.07, 0.6, 0.15, (240, 200, 70), r=6); p.text(0.5, 0.11, "CINEMA", 46, INK)
+        p.box(0.32, 0.42, 0.48, 0.64, (60, 50, 60), r=6)  # ticket window (the frame is redrawn in front)
+        p.box(0.335, 0.44, 0.465, 0.56, (190, 220, 240), r=4)
+        p.box(0.55, 0.45, 0.7, 0.75, (90, 30, 40))
+        p.line([(0.625, 0.45), (0.625, 0.75)], 0.6)
+        _floor(p, 0.75, (190, 190, 196), (160, 160, 168), "tiles")
+    elif name == "street":
+        _sky(p, 0.62)
+        cols = [(214, 120, 90), (120, 160, 200), (230, 200, 120), (150, 190, 140), (200, 150, 190)]
+        for i in range(5):
+            _building(p, i * 0.2 + 0.005, i * 0.2 + 0.195, 0.18 + (i % 2) * 0.08, 0.72, cols[i])
+        _floor(p, 0.72, (190, 190, 196), (160, 160, 168), "tiles")
+    elif name == "oldstreet":
+        _sky(p, 0.62, (220, 200, 160), (240, 226, 196))
+        _building(p, -0.02, 0.26, 0.22, 0.74, (170, 140, 110), sign="SODA", signc=(120, 80, 50))
+        _building(p, 0.74, 1.02, 0.26, 0.74, (150, 130, 120), sign="BANK", signc=(80, 70, 60))
+        p.box(0.26, 0.08, 0.74, 0.74, (190, 150, 110))
+        p.box(0.3, 0.16, 0.7, 0.3, (250, 236, 200), r=4)
+        p.text(0.5, 0.23, "THE PALACE", 66, (130, 40, 40), font=FH(66 * p.k))
+        p.box(0.4, 0.4, 0.6, 0.74, (110, 60, 50))
+        p.line([(0.5, 0.4), (0.5, 0.74)], 0.6)
+        _floor(p, 0.74, (196, 180, 150), (170, 154, 126), "tiles")
+    else:  # plain studio wall
+        p.d.rectangle((0, 0, W, H), fill=(236, 230, 218))
+        _floor(p, 0.7, (176, 140, 104), (150, 116, 84))
+    return img
+
+
+def set_fg(p, name):
+    """Foreground pieces of a set (counters, tables, window frames): drawn over people marked "behind": true."""
+    if name in ("lobby", "concession"):
+        p.box(0.02, 0.52, 0.98, 0.72, (60, 60, 70), r=8)
+        p.box(0.02, 0.5, 0.98, 0.54, (170, 170, 180), r=6)
+        p.box(0.05, 0.57, 0.95, 0.69, (90, 90, 104), r=6)
+        p.text(0.5, 0.63, "CONCESSIONS", 34, (255, 220, 120))
+    elif name == "boardroom":
+        p.box(0.02, 0.74, 0.98, 0.84, WOOD, r=12)
+        p.d.rectangle((0, p.Y(0.84), p.W, p.H), fill=WOOD)
+        p.d.line((0, p.Y(0.84), p.W, p.Y(0.84)), fill=INK, width=p.ow)
+    elif name == "boxoffice":
+        c = (60, 50, 60)
+        p.box(0.32, 0.42, 0.48, 0.445, c); p.box(0.32, 0.555, 0.48, 0.64, c)
+        p.box(0.32, 0.42, 0.338, 0.64, c); p.box(0.462, 0.42, 0.48, 0.64, c)
+        p.box(0.325, 0.55, 0.475, 0.57, (170, 170, 180), r=4)
+        p.text(0.4, 0.605, "TICKETS", 26, (255, 220, 120))
+
+
+def _apply_tint(img, kind):
+    if kind == "sepia":
+        g = img.convert("L").convert("RGBA")
+        sep = Image.new("RGBA", img.size, (190, 150, 100, 255))
+        out = Image.blend(img, Image.composite(sep, g, g.convert("L").point(lambda v: 110)), 0.55)
+        return out
+    if kind == "night":
+        return Image.alpha_composite(img, Image.new("RGBA", img.size, (20, 20, 70, 110)))
+    return img
+
+
+# ------------------------------------------------------------------ the shot
+_CACHE = {}
+BOARD_BOX = {"boardroom": (0.385, 0.09, 0.915, 0.53), "whiteboard": (0.305, 0.1, 0.875, 0.63), "office": (0.355, 0.13, 0.615, 0.41)}
+
+
+def _static(v, W, H):
+    key = repr({k_: v.get(k_) for k_ in ("set", "tint", "people", "props", "fgprops", "headline")}) + f"{W}x{H}"
+    if key in _CACHE:
+        return _CACHE[key]
+    k = H / 1080 * SS
+    img = build_set(v.get("set", "studio"), W * SS, H * SS, k)
+    p = Pen(img, k)
+    for pr in v.get("props", []):
+        if pr.get("at") is None:
+            prop(p, pr["kind"], pr["x"], pr["y"], pr.get("s", 1.0), **{a: b for a, b in pr.items() if a not in ("kind", "x", "y", "s", "at")})
+    draw = lambda pe: person(p, pe["x"], pe.get("base", 0.93), pe.get("h", 0.5), pe.get("look", "host"), pe.get("pose", "idle"),
+                             pe.get("expr", "happy"), pe.get("hold"), pe.get("face", 1))
+    for pe in v.get("people", []):
+        if pe.get("at") is None and pe.get("behind"):
+            draw(pe)
+    set_fg(p, v.get("set", "studio"))
+    for pr in v.get("fgprops", []):
+        prop(p, pr["kind"], pr["x"], pr["y"], pr.get("s", 1.0), **{a: b for a, b in pr.items() if a not in ("kind", "x", "y", "s", "at")})
+    for pe in v.get("people", []):
+        if pe.get("at") is None and not pe.get("behind"):
+            draw(pe)
+    img = _apply_tint(img, v.get("tint"))
+    if v.get("headline"):
+        headline(Pen(img, k), v["headline"])
+    img = img.resize((W, H), Image.LANCZOS)
+    if len(_CACHE) > 6:
+        _CACHE.clear()
+    _CACHE[key] = img
+    return img
+
+
+def _pop_layer(kind, spec, W, H):
+    """Layer (full frame, transparent) for one pop-in element, drawn at 2x and cached."""
+    key = (kind, repr(spec), W, H)
+    if key in _CACHE:
+        return _CACHE[key]
+    k = H / 1080 * SS
+    lay = Image.new("RGBA", (W * SS, H * SS), (0, 0, 0, 0))
+    p = Pen(lay, k)
+    if kind == "label":
+        label(p, spec["text"], spec["x"], spec["y"], spec.get("style", "tag"), spec.get("size", 40), tuple(spec["color"]) if spec.get("color") else None, spec.get("arrow"), spec.get("rot", 0))
+    elif kind == "prop":
+        prop(p, spec["kind"], spec["x"], spec["y"], spec.get("s", 1.0), **{a: b for a, b in spec.items() if a not in ("kind", "x", "y", "s", "at")})
+    elif kind == "person":
+        person(p, spec["x"], spec.get("base", 0.93), spec.get("h", 0.5), spec.get("look", "host"), spec.get("pose", "idle"), spec.get("expr", "happy"), spec.get("hold"), spec.get("face", 1))
+    lay = lay.resize((W, H), Image.LANCZOS)
+    bb = lay.getbbox() or (0, 0, 1, 1)
+    out = (lay.crop(bb), bb)
+    _CACHE[key] = out
+    return out
+
+
+def _paste_pop(frame, layer, bb, k):
+    """Pop-in: scale from 0.6 with a small overshoot, around the element's centre."""
+    if k <= 0:
+        return
+    s = 0.6 + 0.4 * ease(min(1, k * 1.4)) + 0.08 * math.sin(min(1, k) * math.pi)
+    a = min(1.0, k * 2.5)
+    w, h = max(1, int(layer.width * s)), max(1, int(layer.height * s))
+    L = layer if (w, h) == layer.size else layer.resize((w, h), Image.BILINEAR)
+    if a < 1:
+        L = L.copy(); L.putalpha(L.getchannel("A").point(lambda v: int(v * a)))
+    cx, cy = (bb[0] + bb[2]) / 2, (bb[1] + bb[3]) / 2
+    frame.alpha_composite(L, (int(cx - w / 2), int(cy - h / 2)))
+
+
+def v_illo(img, d, T, W, H, t, dur, v):
+    canvas = _static(v, W, H).copy()
+    if v.get("board"):
+        bx = BOARD_BOX.get(v.get("set"), (0.3, 0.1, 0.9, 0.6))
+        k = H / 1080
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        times = [ET(v, i, 0.3 + 0.5 * i) if isinstance(i, int) else None for i in range(len(v["board"].get("items", v["board"].get("parts", [0])))) ]
+        board(Pen(lay, k), v["board"], bx, t, times)
+        canvas.alpha_composite(lay)
+    pops = [("person", pe) for pe in v.get("people", []) if pe.get("at") is not None] + \
+           [("prop", pr) for pr in v.get("props", []) if pr.get("at") is not None] + \
+           [("label", lb) for lb in v.get("labels", [])]
+    for kind, spec in pops:
+        st = ET(v, spec["at"], 0.25) if spec.get("at") is not None else 0.25
+        kk = clamp((t - st) / 0.35)
+        if kk > 0:
+            layer, bb = _pop_layer(kind, spec, W, H)
+            _paste_pop(canvas, layer, bb, kk)
+    cam = v.get("cam", {})
+    z0, z1 = 1.0, cam.get("zoom", 1.07)
+    mv = cam.get("move", "push")
+    u = ease(clamp(t / max(dur, 0.1)))
+    z = {"pull": z1 + (z0 - z1) * u, "still": z1}.get(mv, z0 + (z1 - z0) * u)
+    fx, fy = W * cam.get("x", 0.5), H * cam.get("y", 0.5)
+    if mv == "pan":
+        fx = W * (cam.get("x0", 0.4) + (cam.get("x", 0.6) - cam.get("x0", 0.4)) * u); z = max(z1, 1.12)
+    if z > 1.001:
+        cw, ch = W / z, H / z
+        x0 = clamp(fx - cw / 2, 0, W - cw); y0 = clamp(fy - ch / 2, 0, H - ch)
+        canvas = canvas.resize((W, H), Image.BILINEAR, box=(x0, y0, x0 + cw, y0 + ch))
+    img.alpha_composite(canvas)
+
+
+VISUALS = {"illo": v_illo}
