@@ -476,7 +476,7 @@ talk to each other.
 
 120
 00:05:14,833 --> 00:05:18,053
-A system called TSAS watches the planes nearby.
+A system called TCAS watches the planes nearby.
 
 121
 00:05:18,973 --> 00:05:21,293
