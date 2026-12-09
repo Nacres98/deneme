@@ -141,7 +141,7 @@ for s in spec["scenes"]:
     for b, nv in zip(s.get("beats", []), BEATS.get(s["id"], [])):
         nv = dict(nv, zoom=1.0); nv.setdefault("cam", {"zoom": 1.06})
         b["visual"] = nv
-spec.setdefault("sub_fix", {})["re prices"] = "re-prices"
+spec.setdefault("sub_fix", {})["re prices"] = "reprices"
 spec["mascot"] = {"on": False}
 spec["callouts"] = False
 spec["callouts_numeric"] = False

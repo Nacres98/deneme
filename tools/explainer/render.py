@@ -783,7 +783,7 @@ def _fix_words(words):
         toks, i = key.split(), 0
         while i + len(toks) <= len(words):
             if [re.sub(r"[^\w]", "", w["w"]).lower() for w in words[i:i + len(toks)]] == toks:
-                tail = re.sub(r"^[\w]+", "", words[i + len(toks) - 1]["w"].lstrip())
+                tail = re.sub(r"^\W*\w+", "", words[i + len(toks) - 1]["w"].lstrip())
                 words[i:i + len(toks)] = [dict(words[i], w=" " * words[i]["w"].startswith(" ") + SUB_FIX[key] + tail,
                                                e=words[i + len(toks) - 1]["e"])]
             i += 1

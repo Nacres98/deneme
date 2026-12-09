@@ -1,21 +1,12 @@
 {
- "total": 207.39760416666667,
+ "total": 205.9976041666667,
  "scenes": [
   {
    "id": "h1",
    "t0": 0.0,
    "dur": 7.445,
    "voice_at": 0.0,
-   "callouts": [
-    {
-     "t": 2.34,
-     "text": ""
-    },
-    {
-     "t": 3.94,
-     "text": "$8"
-    }
-   ],
+   "callouts": [],
    "voice_dur": 7.245,
    "chapter": null,
    "chapter_new": false,
@@ -24,21 +15,70 @@
     {
      "start": 0.0,
      "visual": {
-      "type": "checkpoint",
-      "prices": [
-       "$8",
-       "$14"
+      "type": "illo",
+      "set": "security",
+      "people": [
+       {
+        "x": 0.55,
+        "look": "fan",
+        "pose": "hold",
+        "expr": "surprised",
+        "h": 0.44,
+        "base": 0.97
+       }
       ],
       "labels": [
-       "BEFORE SECURITY",
-       "AFTER SECURITY"
+       {
+        "text": "BEFORE SECURITY: $8",
+        "x": 0.2,
+        "y": 0.26,
+        "style": "tag",
+        "size": 34,
+        "at": 0,
+        "color": [
+         200,
+         245,
+         200
+        ]
+       },
+       {
+        "text": "AFTER: $14",
+        "x": 0.8,
+        "y": 0.4,
+        "style": "tag",
+        "size": 40,
+        "at": 1,
+        "color": [
+         255,
+         210,
+         200
+        ]
+       },
+       {
+        "text": "EXAMPLE",
+        "x": 0.2,
+        "y": 0.36,
+        "style": "dark",
+        "size": 22,
+        "at": 0
+       }
       ],
-      "chip": "EXAMPLE",
+      "props": [
+       {
+        "kind": "sandwich",
+        "x": 0.2,
+        "y": 0.5,
+        "s": 1.1
+       }
+      ],
       "at": [
        "Before",
        "After"
       ],
-      "tag": "surprised",
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        2.32,
        4.38
@@ -62,19 +102,46 @@
     {
      "start": 0.0,
      "visual": {
-      "type": "checkpoint",
-      "prices": [
-       "$8",
-       "$14"
+      "type": "illo",
+      "set": "security",
+      "people": [
+       {
+        "x": 0.55,
+        "look": "fan",
+        "pose": "idle",
+        "expr": "happy",
+        "h": 0.44,
+        "base": 0.97
+       },
+       {
+        "x": 0.86,
+        "look": "juno",
+        "pose": "pointl",
+        "expr": "smirk",
+        "h": 0.56,
+        "base": 0.99
+       }
       ],
-      "mode": "walk",
-      "diff": "A 2-MINUTE WALK",
-      "chip": "EXAMPLE",
+      "labels": [
+       {
+        "text": "ONE SHORT WALK",
+        "x": 0.55,
+        "y": 0.32,
+        "style": "burst",
+        "size": 40,
+        "at": 2
+       }
+      ],
+      "props": [],
       "at": [
        null,
        null,
        "walk"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        null,
        null,
@@ -99,16 +166,53 @@
     {
      "start": 0.0,
      "visual": {
-      "type": "statement",
-      "lines": [
-       "NOT AN ACCIDENT.",
-       "A SYSTEM."
+      "type": "illo",
+      "set": "airfood",
+      "people": [
+       {
+        "x": 0.5,
+        "look": "worker2",
+        "pose": "present",
+        "expr": "happy",
+        "h": 0.42,
+        "base": 0.66,
+        "behind": true
+       },
+       {
+        "x": 0.86,
+        "look": "juno",
+        "pose": "pointl",
+        "expr": "talk",
+        "h": 0.56,
+        "base": 0.99
+       }
       ],
-      "accent": 1,
+      "labels": [
+       {
+        "text": "NOT AN ACCIDENT:\nIT'S HOW AIRPORTS WORK",
+        "x": 0.36,
+        "y": 0.78,
+        "style": "sign",
+        "size": 32,
+        "at": 1
+       }
+      ],
+      "props": [
+       {
+        "kind": "sandwich",
+        "x": 0.3,
+        "y": 0.52,
+        "s": 1.8
+       }
+      ],
       "at": [
        null,
        "built"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        null,
        3.1399999999999997
@@ -132,12 +236,49 @@
     {
      "start": 0.0,
      "visual": {
-      "type": "title",
-      "lines": [
-       "FOLLOW",
-       "THE SANDWICH"
+      "type": "illo",
+      "set": "airfood",
+      "people": [
+       {
+        "x": 0.5,
+        "look": "worker2",
+        "pose": "present",
+        "expr": "happy",
+        "h": 0.42,
+        "base": 0.66,
+        "behind": true
+       },
+       {
+        "x": 0.86,
+        "look": "juno",
+        "pose": "wave",
+        "expr": "happy",
+        "h": 0.56,
+        "base": 0.99
+       }
       ],
-      "accent": 1
+      "labels": [
+       {
+        "text": "FOLLOW YOUR SANDWICH",
+        "x": 0.36,
+        "y": 0.78,
+        "style": "dark",
+        "size": 34,
+        "at": null
+       }
+      ],
+      "props": [
+       {
+        "kind": "sandwich",
+        "x": 0.3,
+        "y": 0.52,
+        "s": 1.8
+       }
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
      },
      "end": 2.0789583333333335
     }
@@ -146,79 +287,119 @@
   {
    "id": "s01",
    "t0": 18.665,
-   "dur": 6.884,
-   "voice_at": 19.015,
-   "callouts": [
-    {
-     "t": 2.63,
-     "text": ""
-    },
-    {
-     "t": 5.53,
-     "text": ""
-    }
-   ],
+   "dur": 6.534,
+   "voice_at": 18.765,
+   "callouts": [],
    "voice_dur": 6.084,
-   "chapter": "PART 1 \u00b7 A RESTAURANT INSIDE A FORTRESS",
-   "chapter_new": true,
-   "cut": false,
-   "beats": [
-    {
-     "start": 0.0,
-     "visual": {
-      "type": "checkpoint",
-      "prices": [
-       "",
-       ""
-      ],
-      "labels": [
-       "LANDSIDE",
-       "AIRSIDE"
-      ],
-      "item": "sandwich",
-      "at": [
-       null,
-       "everything"
-      ],
-      "chapter": "PART 1 \u00b7 A RESTAURANT INSIDE A FORTRESS",
-      "_t": [
-       null,
-       4.81
-      ]
-     },
-     "end": 6.8836458333333335
-    }
-   ]
-  },
-  {
-   "id": "s02",
-   "t0": 25.549,
-   "dur": 7.23,
-   "voice_at": 25.649,
-   "callouts": [
-    {
-     "t": 2.5,
-     "text": ""
-    },
-    {
-     "t": 5.48,
-     "text": ""
-    }
-   ],
-   "voice_dur": 6.78,
-   "chapter": "PART 1 \u00b7 A RESTAURANT INSIDE A FORTRESS",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "delivery",
-      "mode": "screen",
+      "type": "illo",
+      "set": "security",
+      "people": [
+       {
+        "x": 0.86,
+        "look": "juno",
+        "pose": "pointl",
+        "expr": "talk",
+        "h": 0.56,
+        "base": 0.99
+       }
+      ],
+      "labels": [
+       {
+        "text": "EVERYTHING IT SELLS LIVES\nBEHIND THE CHECKPOINT TOO",
+        "x": 0.5,
+        "y": 0.82,
+        "style": "sign",
+        "size": 30,
+        "at": 1
+       }
+      ],
+      "props": [],
+      "at": [
+       null,
+       "everything"
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
+      "_t": [
+       null,
+       4.56
+      ]
+     },
+     "end": 6.533645833333334
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "t0": 25.199,
+   "dur": 7.23,
+   "voice_at": 25.299,
+   "callouts": [],
+   "voice_dur": 6.78,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "security",
+      "people": [
+       {
+        "x": 0.86,
+        "look": "worker",
+        "pose": "hold",
+        "expr": "normal",
+        "h": 0.5,
+        "base": 0.99,
+        "hold": "box"
+       }
+      ],
+      "labels": [
+       {
+        "text": "EVERY DELIVERY GETS SCREENED",
+        "x": 0.42,
+        "y": 0.82,
+        "style": "sign",
+        "size": 32,
+        "at": 0
+       },
+       {
+        "text": "OFTEN AT NIGHT",
+        "x": 0.8,
+        "y": 0.4,
+        "style": "dark",
+        "size": 30,
+        "at": 1
+       }
+      ],
+      "props": [
+       {
+        "kind": "box",
+        "x": 0.2,
+        "y": 0.5,
+        "s": 1.0,
+        "label": ""
+       }
+      ],
       "at": [
        "delivery",
        "night"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        0.54,
        4.34
@@ -230,33 +411,81 @@
   },
   {
    "id": "s03",
-   "t0": 32.779,
+   "t0": 32.429,
    "dur": 8.02,
-   "voice_at": 32.879,
-   "callouts": [
-    {
-     "t": 3.88,
-     "text": ""
-    },
-    {
-     "t": 5.18,
-     "text": ""
-    }
-   ],
+   "voice_at": 32.529,
+   "callouts": [],
    "voice_dur": 7.57,
-   "chapter": "PART 1 \u00b7 A RESTAURANT INSIDE A FORTRESS",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "delivery",
-      "mode": "small",
+      "type": "illo",
+      "set": "airfood",
+      "people": [
+       {
+        "x": 0.5,
+        "look": "worker2",
+        "pose": "present",
+        "expr": "happy",
+        "h": 0.42,
+        "base": 0.66,
+        "behind": true
+       },
+       {
+        "x": 0.86,
+        "look": "juno",
+        "pose": "pointl",
+        "expr": "talk",
+        "h": 0.56,
+        "base": 0.99
+       }
+      ],
+      "labels": [
+       {
+        "text": "LITTLE STORAGE BEHIND SECURITY",
+        "x": 0.36,
+        "y": 0.78,
+        "style": "sign",
+        "size": 30,
+        "at": 0
+       },
+       {
+        "text": "SMALL, FREQUENT DELIVERIES",
+        "x": 0.36,
+        "y": 0.9,
+        "style": "tag",
+        "size": 28,
+        "at": 1
+       }
+      ],
+      "props": [
+       {
+        "kind": "box",
+        "x": 0.22,
+        "y": 0.52,
+        "s": 1.3,
+        "label": ""
+       },
+       {
+        "kind": "box",
+        "x": 0.36,
+        "y": 0.52,
+        "s": 1.3,
+        "label": ""
+       }
+      ],
       "at": [
        "storage",
        "small"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        0.82,
        3.86
@@ -268,28 +497,73 @@
   },
   {
    "id": "s04",
-   "t0": 40.799,
+   "t0": 40.449,
    "dur": 5.326,
-   "voice_at": 40.899,
-   "callouts": [
-    {
-     "t": 3.26,
-     "text": ""
-    }
-   ],
+   "voice_at": 40.549,
+   "callouts": [],
    "voice_dur": 4.876,
-   "chapter": "PART 1 \u00b7 A RESTAURANT INSIDE A FORTRESS",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "badge",
+      "type": "illo",
+      "set": "airfood",
+      "people": [
+       {
+        "x": 0.5,
+        "look": "worker2",
+        "pose": "present",
+        "expr": "happy",
+        "h": 0.42,
+        "base": 0.66,
+        "behind": true
+       },
+       {
+        "x": 0.86,
+        "look": "juno",
+        "pose": "pointl",
+        "expr": "talk",
+        "h": 0.56,
+        "base": 0.99
+       }
+      ],
+      "labels": [
+       {
+        "text": "SPECIAL BADGE",
+        "x": 0.36,
+        "y": 0.78,
+        "style": "tag",
+        "size": 34,
+        "at": 0
+       },
+       {
+        "text": "FINGERPRINT BACKGROUND CHECK",
+        "x": 0.36,
+        "y": 0.9,
+        "style": "red",
+        "size": 28,
+        "at": 1
+       }
+      ],
+      "props": [
+       {
+        "kind": "sandwich",
+        "x": 0.3,
+        "y": 0.52,
+        "s": 1.8
+       }
+      ],
       "at": [
        "badge",
        "fingerprint"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        1.12,
        3.2399999999999998
@@ -301,33 +575,72 @@
   },
   {
    "id": "s05",
-   "t0": 46.125,
+   "t0": 45.775,
    "dur": 10.11,
-   "voice_at": 46.225,
-   "callouts": [
-    {
-     "t": 3.84,
-     "text": ""
-    },
-    {
-     "t": 7.68,
-     "text": "21.25"
-    }
-   ],
+   "voice_at": 45.875,
+   "callouts": [],
    "voice_dur": 9.66,
-   "chapter": "PART 1 \u00b7 A RESTAURANT INSIDE A FORTRESS",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "badge",
-      "mode": "wage",
-      "value": 21.25,
+      "type": "illo",
+      "set": "airfood",
+      "people": [
+       {
+        "x": 0.5,
+        "look": "worker2",
+        "pose": "present",
+        "expr": "happy",
+        "h": 0.42,
+        "base": 0.66,
+        "behind": true
+       },
+       {
+        "x": 0.86,
+        "look": "juno",
+        "pose": "pointl",
+        "expr": "talk",
+        "h": 0.56,
+        "base": 0.99
+       }
+      ],
+      "labels": [
+       {
+        "text": "JFK \u00b7 LGA \u00b7 EWR, 2026",
+        "x": 0.36,
+        "y": 0.78,
+        "style": "dark",
+        "size": 28,
+        "at": null
+       },
+       {
+        "text": "AIRPORT MINIMUM WAGE: $21.25/HR",
+        "x": 0.36,
+        "y": 0.9,
+        "style": "tag",
+        "size": 28,
+        "at": 0
+       }
+      ],
+      "props": [
+       {
+        "kind": "sandwich",
+        "x": 0.3,
+        "y": 0.52,
+        "s": 1.8
+       }
+      ],
       "at": [
        "minimum"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        4.9399999999999995
       ]
@@ -338,30 +651,58 @@
   },
   {
    "id": "s05b",
-   "t0": 56.234,
+   "t0": 55.884,
    "dur": 8.623,
-   "voice_at": 56.334,
+   "voice_at": 55.984,
    "callouts": [],
    "voice_dur": 8.173,
-   "chapter": "PART 1 \u00b7 A RESTAURANT INSIDE A FORTRESS",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "statement",
-      "lines": [
-       "NO \"NEXT BLOCK\"",
-       "BEHIND SECURITY:",
-       "A CAPTIVE MARKET"
+      "type": "illo",
+      "set": "security",
+      "people": [
+       {
+        "x": 0.86,
+        "look": "juno",
+        "pose": "shrug",
+        "expr": "smirk",
+        "h": 0.56,
+        "base": 0.99
+       }
       ],
-      "accent": 2,
+      "labels": [
+       {
+        "text": "CAN'T WALK TO THE NEXT BLOCK",
+        "x": 0.42,
+        "y": 0.82,
+        "style": "sign",
+        "size": 30,
+        "at": 1
+       },
+       {
+        "text": "A CAPTIVE MARKET",
+        "x": 0.3,
+        "y": 0.26,
+        "style": "red",
+        "size": 32,
+        "at": 2
+       }
+      ],
+      "props": [],
       "at": [
        null,
        "block",
        "captive"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        null,
        3.02,
@@ -374,84 +715,140 @@
   },
   {
    "id": "s06",
-   "t0": 64.858,
-   "dur": 9.902,
-   "voice_at": 65.208,
-   "callouts": [
-    {
-     "t": 2.31,
-     "text": ""
-    },
-    {
-     "t": 4.61,
-     "text": ""
-    },
-    {
-     "t": 6.65,
-     "text": ""
-    },
-    {
-     "t": 8.11,
-     "text": "18%"
-    }
-   ],
+   "t0": 64.508,
+   "dur": 9.552,
+   "voice_at": 64.608,
+   "callouts": [],
    "voice_dur": 9.102,
-   "chapter": "PART 2 \u00b7 THE AIRPORT TAKES A CUT",
-   "chapter_new": true,
-   "cut": false,
-   "beats": [
-    {
-     "start": 0.0,
-     "visual": {
-      "type": "salesplit",
-      "pct": "\u2248 10\u201318% OF EVERY SALE",
-      "sub": "TYPICAL FOOD & DRINK CONCESSION FEE",
-      "at": [
-       "slice"
-      ],
-      "chapter": "PART 2 \u00b7 THE AIRPORT TAKES A CUT",
-      "_t": [
-       4.59
-      ]
-     },
-     "end": 9.902229166666666
-    }
-   ]
-  },
-  {
-   "id": "s07",
-   "t0": 74.76,
-   "dur": 6.301,
-   "voice_at": 74.86,
-   "callouts": [
-    {
-     "t": 1.6,
-     "text": ""
-    },
-    {
-     "t": 4.52,
-     "text": ""
-    }
-   ],
-   "voice_dur": 5.851,
-   "chapter": "PART 2 \u00b7 THE AIRPORT TAKES A CUT",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "salesplit",
-      "mode": "mag",
-      "values": [
-       0.72,
-       1.0
+      "type": "illo",
+      "set": "boardroom",
+      "people": [
+       {
+        "x": 0.16,
+        "look": "juno",
+        "pose": "point",
+        "expr": "talk",
+        "h": 0.62,
+        "base": 0.95
+       }
+      ],
+      "board": {
+       "kind": "split",
+       "title": "EVERY $1 OF SALES \u00b7 EXAMPLE",
+       "parts": [
+        [
+         "TO THE AIRPORT",
+         14,
+         [
+          70,
+          120,
+          200
+         ]
+        ],
+        [
+         "TO THE RESTAURANT",
+         86,
+         [
+          240,
+          180,
+          60
+         ]
+        ]
+       ],
+       "at": [
+        0,
+        0
+       ]
+      },
+      "labels": [
+       {
+        "text": "OFTEN ~10\u201318%",
+        "x": 0.65,
+        "y": 0.66,
+        "style": "burst",
+        "size": 32,
+        "at": 0
+       }
+      ],
+      "at": [
+       "slice"
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
+      "_t": [
+       4.34
+      ]
+     },
+     "end": 9.552229166666667
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "t0": 74.06,
+   "dur": 6.301,
+   "voice_at": 74.16,
+   "callouts": [],
+   "voice_dur": 5.851,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "list",
+       "title": "THE AIRPORT COLLECTS WHICHEVER IS BIGGER",
+       "items": [
+        "A slice of every sale",
+        "A minimum yearly payment"
+       ],
+       "at": [
+        null,
+        1
+       ]
+      },
+      "labels": [
+       {
+        "text": "WHICHEVER IS BIGGER",
+        "x": 0.6,
+        "y": 0.76,
+        "style": "burst",
+        "size": 30,
+        "at": 2
+       }
       ],
       "at": [
        null,
        "minimum",
        "bigger"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        null,
        1.3400000000000003,
@@ -464,35 +861,50 @@
   },
   {
    "id": "s07b",
-   "t0": 81.061,
+   "t0": 80.361,
    "dur": 6.023,
-   "voice_at": 81.161,
+   "voice_at": 80.461,
    "callouts": [],
    "voice_dur": 5.573,
-   "chapter": "PART 2 \u00b7 THE AIRPORT TAKES A CUT",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "cards",
-      "items": [
-       [
-        "THE SPOT",
-        "BID",
-        "WON IN A COMPETITION"
-       ],
-       [
-        "THE CONTRACT",
-        "YEARS",
-        "LONG-TERM DEAL"
-       ]
+      "type": "illo",
+      "set": "boardroom",
+      "people": [
+       {
+        "x": 0.16,
+        "look": "suit",
+        "pose": "point",
+        "expr": "talk",
+        "h": 0.62,
+        "base": 0.95
+       }
       ],
+      "board": {
+       "kind": "list",
+       "title": "WINNING A SPOT",
+       "items": [
+        "Competitive bids",
+        "Contracts that run for years"
+       ],
+       "at": [
+        null,
+        1
+       ]
+      },
       "at": [
        null,
        "contracts"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        null,
        3.44
@@ -504,26 +916,69 @@
   },
   {
    "id": "s08",
-   "t0": 87.084,
+   "t0": 86.384,
    "dur": 5.105,
-   "voice_at": 87.084,
+   "voice_at": 86.384,
    "callouts": [],
    "voice_dur": 4.505,
-   "chapter": "PART 2 \u00b7 THE AIRPORT TAKES A CUT",
+   "chapter": null,
    "chapter_new": false,
    "cut": true,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "statement",
-      "lines": [
-       "IS YOUR SANDWICH",
-       "PAYING FOR",
-       "THE AIRPORT?"
+      "type": "illo",
+      "set": "airfood",
+      "people": [
+       {
+        "x": 0.5,
+        "look": "worker2",
+        "pose": "present",
+        "expr": "happy",
+        "h": 0.42,
+        "base": 0.66,
+        "behind": true
+       },
+       {
+        "x": 0.86,
+        "look": "juno",
+        "pose": "shrug",
+        "expr": "smirk",
+        "h": 0.56,
+        "base": 0.99
+       }
       ],
-      "accent": 2,
-      "tag": "think"
+      "labels": [
+       {
+        "text": "IS YOUR SANDWICH PAYING\nFOR THE WHOLE AIRPORT?",
+        "x": 0.36,
+        "y": 0.78,
+        "style": "sign",
+        "size": 30,
+        "at": null
+       },
+       {
+        "text": "NOT REALLY",
+        "x": 0.36,
+        "y": 0.62,
+        "style": "red",
+        "size": 36,
+        "at": null
+       }
+      ],
+      "props": [
+       {
+        "kind": "sandwich",
+        "x": 0.3,
+        "y": 0.52,
+        "s": 1.8
+       }
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
      },
      "end": 5.1046875
     }
@@ -531,30 +986,44 @@
   },
   {
    "id": "s09",
-   "t0": 92.189,
+   "t0": 91.489,
    "dur": 6.441,
-   "voice_at": 92.289,
-   "callouts": [
-    {
-     "t": 2.58,
-     "text": "$13B"
-    }
-   ],
+   "voice_at": 91.589,
+   "callouts": [],
    "voice_dur": 5.991,
-   "chapter": "PART 2 \u00b7 THE AIRPORT TAKES A CUT",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "bignum",
-      "value": 13.2,
-      "fmt": "${:.1f}B",
-      "label": "US AIRPORTS' NON-AIRLINE REVENUE \u00b7 2023",
-      "sub": "FAA CATS DATA VIA ACI-NA",
-      "color": "y",
-      "count": 1.3
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "big",
+       "value": "$13 BILLION",
+       "sub": "US AIRPORTS' NON-AIRLINE REVENUE \u00b7 2023",
+       "color": [
+        70,
+        120,
+        200
+       ]
+      },
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
      },
      "end": 6.44075
     }
@@ -562,48 +1031,69 @@
   },
   {
    "id": "s10",
-   "t0": 98.63,
+   "t0": 97.93,
    "dur": 8.484,
-   "voice_at": 98.73,
-   "callouts": [
-    {
-     "t": 6.52,
-     "text": "46%"
-    }
-   ],
+   "voice_at": 98.03,
+   "callouts": [],
    "voice_dur": 8.034,
-   "chapter": "PART 2 \u00b7 THE AIRPORT TAKES A CUT",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "bars",
-      "items": [
-       [
-        "PARKING & RIDES",
-        46,
-        "y"
-       ],
-       [
-        "RENTAL CARS",
-        18,
-        "w"
-       ],
-       [
-        "FOOD & DRINKS",
-        7,
-        "g"
-       ]
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
       ],
-      "fmt": "{:.0f}%",
-      "title": "SHARE OF NON-AIRLINE REVENUE \u00b7 US AIRPORTS 2023",
+      "board": {
+       "kind": "bars",
+       "title": "WHERE THAT $13B CAME FROM (2023)",
+       "items": [
+        [
+         "PARKING & GROUND",
+         46,
+         [
+          70,
+          120,
+          200
+         ],
+         "~46%"
+        ],
+        [
+         "FOOD & DRINK",
+         7,
+         [
+          240,
+          180,
+          60
+         ],
+         "~7%"
+        ]
+       ],
+       "at": [
+        null,
+        2
+       ]
+      },
       "at": [
        null,
        null,
        "Food"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        null,
        null,
@@ -616,30 +1106,51 @@
   },
   {
    "id": "s11",
-   "t0": 107.114,
+   "t0": 106.414,
    "dur": 8.902,
-   "voice_at": 107.214,
+   "voice_at": 106.514,
    "callouts": [],
    "voice_dur": 8.452,
-   "chapter": "PART 2 \u00b7 THE AIRPORT TAKES A CUT",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "list",
-      "title": "WHY THE SANDWICH COSTS MORE",
-      "items": [
-       "SCREENED DELIVERIES",
-       "BADGES & HIGHER WAGES",
-       "A CUT OF EVERY SALE"
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "present",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
       ],
+      "board": {
+       "kind": "list",
+       "title": "WHY YOUR SANDWICH COSTS MORE",
+       "items": [
+        "The restaurant is expensive to run",
+        "The building takes a cut of every sale"
+       ],
+       "at": [
+        1,
+        2
+       ]
+      },
       "at": [
        null,
        "restaurant",
        "building"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        null,
        2.94,
@@ -652,72 +1163,139 @@
   },
   {
    "id": "s12",
-   "t0": 116.016,
-   "dur": 5.633,
-   "voice_at": 116.366,
+   "t0": 115.316,
+   "dur": 5.283,
+   "voice_at": 115.316,
    "callouts": [],
    "voice_dur": 4.783,
-   "chapter": "PART 3 \u00b7 THE RULE YOU CAN CHECK",
-   "chapter_new": true,
+   "chapter": null,
+   "chapter_new": false,
    "cut": true,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "kinetic",
-      "words": [
-       "THE RULE",
-       "NOBODY",
-       "TELLS YOU:",
-       "STREET",
-       "PRICING"
+      "type": "illo",
+      "set": "airfood",
+      "people": [
+       {
+        "x": 0.5,
+        "look": "worker2",
+        "pose": "present",
+        "expr": "happy",
+        "h": 0.42,
+        "base": 0.66,
+        "behind": true
+       },
+       {
+        "x": 0.86,
+        "look": "juno",
+        "pose": "pointl",
+        "expr": "talk",
+        "h": 0.56,
+        "base": 0.99
+       }
       ],
-      "chapter": "PART 3 \u00b7 THE RULE YOU CAN CHECK"
+      "labels": [
+       {
+        "text": "A RULE MOST TRAVELERS\nNEVER HEAR ABOUT",
+        "x": 0.36,
+        "y": 0.78,
+        "style": "sign",
+        "size": 30,
+        "at": null
+       },
+       {
+        "text": "STREET PRICING",
+        "x": 0.36,
+        "y": 0.62,
+        "style": "burst",
+        "size": 36,
+        "at": null
+       }
+      ],
+      "props": [
+       {
+        "kind": "sandwich",
+        "x": 0.3,
+        "y": 0.52,
+        "s": 1.8
+       }
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
      },
-     "end": 5.6333125
+     "end": 5.2833125
     }
    ]
   },
   {
    "id": "s13",
-   "t0": 121.649,
+   "t0": 120.599,
    "dur": 12.664,
-   "voice_at": 121.749,
-   "callouts": [
-    {
-     "t": 2.96,
-     "text": ""
-    },
-    {
-     "t": 6.66,
-     "text": "$10"
-    },
-    {
-     "t": 8.08,
-     "text": "15%"
-    },
-    {
-     "t": 11.06,
-     "text": "$11.50"
-    }
-   ],
+   "voice_at": 120.699,
+   "callouts": [],
    "voice_dur": 12.214,
-   "chapter": "PART 3 \u00b7 THE RULE YOU CAN CHECK",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "streetcap",
-      "street": 10.0,
-      "markup": 15,
-      "chip": "EXAMPLE",
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "bars",
+       "title": "STREET PRICING \u00b7 EXAMPLE",
+       "items": [
+        [
+         "IN TOWN",
+         10,
+         [
+          196,
+          196,
+          204
+         ],
+         "$10.00"
+        ],
+        [
+         "+15% MARKUP CAP",
+         11.5,
+         [
+          100,
+          190,
+          110
+         ],
+         "$11.50 MAX"
+        ]
+       ],
+       "at": [
+        null,
+        2
+       ]
+      },
       "at": [
        null,
        "markup",
        "Say"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        null,
        5.18,
@@ -730,34 +1308,44 @@
   },
   {
    "id": "s14",
-   "t0": 134.313,
+   "t0": 133.263,
    "dur": 7.834,
-   "voice_at": 134.413,
-   "callouts": [
-    {
-     "t": 2.86,
-     "text": ""
-    },
-    {
-     "t": 5.42,
-     "text": ""
-    }
-   ],
+   "voice_at": 133.363,
+   "callouts": [],
    "voice_dur": 7.384,
-   "chapter": "PART 3 \u00b7 THE RULE YOU CAN CHECK",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "bignum",
-      "value": 77,
-      "fmt": "{:.0f}%",
-      "label": "OF RESPONDING AIRPORTS USE STREET PRICING + A MARKUP",
-      "sub": "ACI-NA CONCESSIONS SURVEY 2025",
-      "color": "g",
-      "count": 1.2
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "big",
+       "value": "3 IN 4",
+       "sub": "AIRPORTS USE STREET PRICING + A MARKUP \u00b7 2025 INDUSTRY SURVEY",
+       "color": [
+        100,
+        190,
+        110
+       ]
+      },
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
      },
      "end": 7.833958333333333
     }
@@ -765,41 +1353,102 @@
   },
   {
    "id": "s15",
-   "t0": 142.147,
+   "t0": 141.097,
    "dur": 9.134,
-   "voice_at": 142.247,
+   "voice_at": 141.197,
    "callouts": [],
    "voice_dur": 8.684,
-   "chapter": "PART 3 \u00b7 THE RULE YOU CAN CHECK",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "cards",
-      "items": [
-       [
-        "ATL \u00b7 DTW",
-        "+15%",
-        "ABOVE STREET PRICE"
-       ],
-       [
-        "SFO",
-        "+10%",
-        "PLUS A 2% HEALTH FEE"
-       ],
-       [
-        "PDX \u00b7 PIT",
-        "+0%",
-        "PURE STREET PRICING"
-       ]
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
       ],
+      "board": {
+       "kind": "bars",
+       "title": "ALLOWED MARKUP OVER STREET PRICE",
+       "items": [
+        [
+         "ATLANTA",
+         15,
+         [
+          70,
+          120,
+          200
+         ],
+         "+15%"
+        ],
+        [
+         "DETROIT",
+         15,
+         [
+          70,
+          120,
+          200
+         ],
+         "+15%"
+        ],
+        [
+         "SAN FRANCISCO",
+         10,
+         [
+          240,
+          180,
+          60
+         ],
+         "+10%"
+        ],
+        [
+         "PORTLAND",
+         0.4,
+         [
+          100,
+          190,
+          110
+         ],
+         "0%"
+        ],
+        [
+         "PITTSBURGH",
+         0.4,
+         [
+          100,
+          190,
+          110
+         ],
+         "0%"
+        ]
+       ],
+       "at": [
+        0,
+        0,
+        1,
+        2,
+        2
+       ]
+      },
       "at": [
        "Atlanta",
        "San",
        "Portland"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        0.0,
        3.38,
@@ -812,35 +1461,53 @@
   },
   {
    "id": "s16",
-   "t0": 151.281,
+   "t0": 150.231,
    "dur": 10.435,
-   "voice_at": 151.381,
-   "callouts": [
-    {
-     "t": 3.32,
-     "text": "$27"
-    },
-    {
-     "t": 6.96,
-     "text": ""
-    }
-   ],
+   "voice_at": 150.331,
+   "callouts": [],
    "voice_dur": 9.985,
-   "chapter": "PART 3 \u00b7 THE RULE YOU CAN CHECK",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "bignum",
-      "value": 27,
-      "fmt": "${:.0f}",
-      "label": "ONE BEER \u00b7 LAGUARDIA \u00b7 2021",
-      "sub": "BROKE THE AIRPORT'S STREET PRICING RULE",
-      "color": "r",
-      "count": 1.0,
-      "tag": "surprised"
+      "type": "illo",
+      "set": "airfood",
+      "people": [
+       {
+        "x": 0.86,
+        "look": "juno",
+        "pose": "pointl",
+        "expr": "shock",
+        "h": 0.56,
+        "base": 0.99
+       }
+      ],
+      "labels": [
+       {
+        "text": "LAGUARDIA, 2021",
+        "x": 0.36,
+        "y": 0.78,
+        "style": "dark",
+        "size": 28,
+        "at": null
+       },
+       {
+        "text": "$27 FOR ONE BEER",
+        "x": 0.36,
+        "y": 0.62,
+        "style": "burst",
+        "size": 38,
+        "at": null
+       }
+      ],
+      "props": [],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
      },
      "end": 10.434583333333332
     }
@@ -848,30 +1515,51 @@
   },
   {
    "id": "s17",
-   "t0": 161.716,
+   "t0": 160.666,
    "dur": 7.184,
-   "voice_at": 161.816,
+   "voice_at": 160.766,
    "callouts": [],
    "voice_dur": 6.734,
-   "chapter": "PART 3 \u00b7 THE RULE YOU CAN CHECK",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "statement",
-      "lines": [
-       "25 REFUNDS",
-       "+ REPORT PRICES",
-       "THAT LOOK WRONG"
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
       ],
-      "accent": 0,
+      "board": {
+       "kind": "list",
+       "title": "WHAT HAPPENED NEXT",
+       "items": [
+        "25 customers got refunds",
+        "Port Authority: report prices that look wrong"
+       ],
+       "at": [
+        null,
+        2
+       ]
+      },
       "at": [
        null,
        "Port",
        "asked"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        null,
        3.2399999999999998,
@@ -884,66 +1572,143 @@
   },
   {
    "id": "s18",
-   "t0": 168.899,
-   "dur": 9.252,
-   "voice_at": 169.249,
+   "t0": 167.85,
+   "dur": 8.902,
+   "voice_at": 167.95,
    "callouts": [],
    "voice_dur": 8.452,
-   "chapter": "PART 4 \u00b7 HOW TO PAY LESS",
-   "chapter_new": true,
-   "cut": false,
-   "beats": [
-    {
-     "start": 0.0,
-     "visual": {
-      "type": "list",
-      "title": "BEAT THE AIRPORT MARKUP",
-      "items": [
-       "ASK ABOUT STREET PRICING",
-       "REPORT PRICES THAT LOOK WRONG"
-      ],
-      "at": [
-       "ask",
-       "publish"
-      ],
-      "chapter": "PART 4 \u00b7 HOW TO PAY LESS",
-      "_t": [
-       3.07,
-       5.31
-      ]
-     },
-     "end": 9.252083333333331
-    }
-   ]
-  },
-  {
-   "id": "s19",
-   "t0": 178.152,
-   "dur": 6.766,
-   "voice_at": 178.252,
-   "callouts": [
-    {
-     "t": 1.86,
-     "text": ""
-    },
-    {
-     "t": 4.04,
-     "text": ""
-    }
-   ],
-   "voice_dur": 6.316,
-   "chapter": "PART 4 \u00b7 HOW TO PAY LESS",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "bottle",
+      "type": "illo",
+      "set": "airfood",
+      "people": [
+       {
+        "x": 0.5,
+        "look": "worker2",
+        "pose": "present",
+        "expr": "happy",
+        "h": 0.42,
+        "base": 0.66,
+        "behind": true
+       },
+       {
+        "x": 0.86,
+        "look": "juno",
+        "pose": "pointl",
+        "expr": "happy",
+        "h": 0.56,
+        "base": 0.99
+       }
+      ],
+      "labels": [
+       {
+        "text": "PRICE LOOKS WILD? ASK.",
+        "x": 0.36,
+        "y": 0.78,
+        "style": "sign",
+        "size": 32,
+        "at": 0
+       },
+       {
+        "text": "MOST BIG AIRPORTS PUBLISH\nA RULE + A WAY TO COMPLAIN",
+        "x": 0.36,
+        "y": 0.62,
+        "style": "tag",
+        "size": 26,
+        "at": 1
+       }
+      ],
+      "props": [
+       {
+        "kind": "sandwich",
+        "x": 0.3,
+        "y": 0.52,
+        "s": 1.8
+       }
+      ],
+      "at": [
+       "ask",
+       "publish"
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
+      "_t": [
+       2.82,
+       5.06
+      ]
+     },
+     "end": 8.902083333333332
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "t0": 176.752,
+   "dur": 6.766,
+   "voice_at": 176.852,
+   "callouts": [],
+   "voice_dur": 6.316,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "security",
+      "people": [
+       {
+        "x": 0.86,
+        "look": "juno",
+        "pose": "hold",
+        "expr": "happy",
+        "h": 0.56,
+        "base": 0.99,
+        "hold": "phone"
+       }
+      ],
+      "labels": [
+       {
+        "text": "EMPTY BOTTLE: ALLOWED",
+        "x": 0.24,
+        "y": 0.26,
+        "style": "tag",
+        "size": 32,
+        "at": 0
+       },
+       {
+        "text": "FOUNTAIN ON THE OTHER SIDE: FREE",
+        "x": 0.5,
+        "y": 0.82,
+        "style": "sign",
+        "size": 30,
+        "at": 1
+       }
+      ],
+      "props": [
+       {
+        "kind": "bottle",
+        "x": 0.24,
+        "y": 0.5,
+        "s": 1.2
+       }
+      ],
       "at": [
        "empty",
        "fountain"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        0.33999999999999997,
        4.02
@@ -955,41 +1720,64 @@
   },
   {
    "id": "s20",
-   "t0": 184.917,
+   "t0": 183.517,
    "dur": 8.252,
-   "voice_at": 185.017,
-   "callouts": [
-    {
-     "t": 2.0,
-     "text": ""
-    },
-    {
-     "t": 5.58,
-     "text": "3"
-    }
-   ],
+   "voice_at": 183.617,
+   "callouts": [],
    "voice_dur": 7.802,
-   "chapter": "PART 4 \u00b7 HOW TO PAY LESS",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "checkpoint",
-      "prices": [
-       "$0",
-       "$0"
+      "type": "illo",
+      "set": "security",
+      "people": [
+       {
+        "x": 0.86,
+        "look": "juno",
+        "pose": "pointl",
+        "expr": "talk",
+        "h": 0.56,
+        "base": 0.99
+       }
       ],
       "labels": [
-       "PACKED AT HOME",
-       "STILL YOURS AFTER SECURITY"
+       {
+        "text": "SOLID FOOD: ALLOWED",
+        "x": 0.24,
+        "y": 0.26,
+        "style": "tag",
+        "size": 32,
+        "at": 0
+       },
+       {
+        "text": "LIQUIDS: 3-1-1 RULE",
+        "x": 0.5,
+        "y": 0.82,
+        "style": "red",
+        "size": 32,
+        "at": 1
+       }
       ],
-      "item": "sandwich",
+      "props": [
+       {
+        "kind": "sandwich",
+        "x": 0.24,
+        "y": 0.5,
+        "s": 1.1
+       }
+      ],
       "at": [
        "solid",
        "liquids"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        0.16000000000000003,
        4.579999999999999
@@ -1001,26 +1789,43 @@
   },
   {
    "id": "s21",
-   "t0": 193.169,
+   "t0": 191.769,
    "dur": 7.23,
-   "voice_at": 193.269,
+   "voice_at": 191.869,
    "callouts": [],
    "voice_dur": 6.78,
-   "chapter": "PART 4 \u00b7 HOW TO PAY LESS",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "kinetic",
-      "words": [
-       "SECURITY.",
-       "RENT.",
-       "RULES",
-       "YOU CAN",
-       "CHECK."
-      ]
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "list",
+       "title": "NOT RANDOM: A SYSTEM",
+       "items": [
+        "Security",
+        "Rent",
+        "Rules you can check"
+       ]
+      },
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
      },
      "end": 7.230229166666667
     }
@@ -1028,31 +1833,44 @@
   },
   {
    "id": "s22",
-   "t0": 200.4,
+   "t0": 199.0,
    "dur": 6.998,
-   "voice_at": 200.5,
-   "callouts": [
-    {
-     "t": 3.28,
-     "text": ""
-    }
-   ],
+   "voice_at": 199.1,
+   "callouts": [],
    "voice_dur": 6.548,
-   "chapter": "PART 4 \u00b7 HOW TO PAY LESS",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "title",
-      "lines": [
-       "RUNWAY",
-       "LOGIC"
+      "type": "illo",
+      "set": "apron",
+      "people": [
+       {
+        "x": 0.16,
+        "look": "juno",
+        "pose": "wave",
+        "expr": "happy",
+        "h": 0.5,
+        "base": 0.99
+       }
       ],
-      "accent": 1,
-      "sub": "SUBSCRIBE FOR THE NEXT ONE",
-      "subscribe": true
+      "labels": [
+       {
+        "text": "SUBSCRIBE\nRUNWAY LOGIC",
+        "x": 0.6,
+        "y": 0.16,
+        "style": "red",
+        "size": 40,
+        "at": null
+       }
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
      },
      "end": 6.9980416666666665
     }
