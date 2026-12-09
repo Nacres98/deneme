@@ -11,7 +11,7 @@ Test & Compare: A vs B ("WHY BAGS GET LOST", and what you're owed) vs C ("THE HI
 
 ## Description
 ```
-You hand over your bag at the counter. About 45 minutes later it's in the belly of the right plane. Usually. We follow one checked bag through the hidden system under the airport: the bag tag and its 10-digit number, the four tracking scans, the TSA scanners, the sorter, the carts and the belt loader. Then where it goes wrong (tight connections, unreadable tags, bags never loaded), how often US airlines really mishandle bags, and the US rule that gets you your bag fee back when a bag is badly delayed.
+Where does your checked bag go, and why does luggage get lost? You hand over your bag at the counter. About 45 minutes later it's in the belly of the right plane. Usually. We follow one checked bag through the hidden system under the airport: the bag tag and its 10-digit number, the four tracking scans, the TSA scanners, the sorter, the carts and the belt loader. Then where it goes wrong (tight connections, unreadable tags, bags never loaded), how often US airlines really mishandle bags, and the US rule that gets you your bag fee back when a bag is badly delayed.
 
 Chapters
 0:00 Where does your bag go?
@@ -19,6 +19,8 @@ Chapters
 0:58 The Maze Under Your Feet
 1:44 Where It Goes Wrong
 2:59 What You're Owed
+
+Runway Logic explains how airlines, airports and air travel really work. Subscribe for new videos every Thursday and Sunday.
 
 Sources
 - US DOT Air Travel Consumer Report (mishandled bags, Sept 2026 data): https://www.transportation.gov/airconsumer/air-travel-consumer-reports
@@ -38,7 +40,7 @@ lost luggage, checked bag, where does my luggage go, baggage handling system, ho
 
 ## Settings
 - Category: Education · Language: English (US) · Captions: upload `build/captions.srt` (English)
-- Altered or synthetic content: **No** (drawn animations, a cartoon mascot and a designed narrator voice; no realistic people or events).
+- Altered or synthetic content: **No** (drawn animations, drawn cartoon characters and a designed narrator voice; no realistic people or events).
 - Audience: not made for kids · Comments: on
 - End screen: subscribe + RL04 (airport food). Pinned comment idea: "Has an airline ever lost your bag? How long did it take to come back?"
 - Schedule: see the panel "Yükleme takvimi"

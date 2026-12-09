@@ -12,6 +12,8 @@ Cover frame: `build/cover.jpg` (Shorts: pick it in the YouTube app when uploadin
 ```
 Want an almost empty airport? Fly on Christmas Day. A NerdWallet analysis of TSA checkpoint numbers from 2021 to 2025 found Dec 25 was the least crowded day of the holiday stretch, with Christmas Eve second, and New Year's Eve and New Year's Day among the quietest return days (reported). The rush home starts the day after Christmas and peaks around the Sunday after.
 
+Runway Logic explains how airlines, airports and air travel really work. Subscribe for new videos every week.
+
 Sources
 - NerdWallet, best days to fly for Christmas (analysis of TSA data, reported): https://www.nerdwallet.com/travel/learn/flying-for-christmas-best-days
 - TSA holiday forecast, Dec 2025: https://www.tsa.gov/news/press/releases/2025/12/22/tsa-prepares-for-holiday-travel-season-cap-record-year
@@ -22,12 +24,12 @@ Not travel advice. Not affiliated with the TSA, NerdWallet or any airline.
 ```
 
 ## Tags
-best day to fly for christmas, quietest travel day, christmas day flights, holiday travel tips, TSA, airport crowds, shorts
+best day to fly for christmas, quietest travel day, christmas day flights, holiday travel tips, TSA, airport crowds, shorts, runway logic
 
 ## Settings
 - Format: Short (vertical 1080x1920, under 60 s) · Category: Education · Language: English (US)
 - Captions: upload build/captions.srt (English)
-- Altered or synthetic content: No (drawn graphics, a cartoon mascot and a designed narrator voice; no realistic people or events)
+- Altered or synthetic content: No (drawn graphics, drawn cartoon characters and a designed narrator voice; no realistic people or events)
 - Audience: not made for kids · Comments: on
 - Schedule: time-critical, publish before Dec 20 (see the panel "Yükleme takvimi")
 

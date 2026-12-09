@@ -12,6 +12,8 @@ Cover frame: `build/cover.jpg` (Shorts: pick it in the YouTube app when uploadin
 ```
 Costco's hot dog and soda combo has been reported at $1.50 since the 1980s. Adjusted for inflation (US CPI), $1.50 in 1985 is about $4.37 in 2024 money (our math). In 2024, Costco's CFO said on an earnings call that the price stays (reported). Does Costco make money on it? The company doesn't break it out.
 
+Behind The Price explains the real economics behind what you pay. Subscribe for new videos every week.
+
 Sources
 - US Consumer Price Index (CPI-U), Bureau of Labor Statistics: https://www.bls.gov/cpi/
 - Hot dog price and 2024 CFO comment (reported): https://ca.news.yahoo.com/costco-raising-membership-fee-first-191136748.html
@@ -22,7 +24,7 @@ Not affiliated with Costco Wholesale Corporation.
 ```
 
 ## Tags
-costco hot dog, costco 1.50 hot dog, inflation, costco food court, economics, shorts
+costco hot dog, costco 1.50 hot dog, inflation, costco food court, economics, shorts, behind the price
 
 ## Settings
 - Format: Short (vertical 1080x1920, under 60 s) · Category: Education · Language: English (US)

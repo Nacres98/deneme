@@ -10,7 +10,7 @@
 
 ## Description
 ```
-US airfares were about 22% higher in September 2026 than a year earlier. The cause starts in the wings: jet fuel more than doubled this spring. But here's the strange part: when fuel got cheaper, fares didn't. We follow the fuel, from a 4,000-gallon coast-to-coast trip to the price on your boarding pass: why fares rose more than the fuel bill, how airlines cutting flights closes the cheapest fare boxes, why fares fall slowly, whether airlines are actually getting rich, and how to pay less right now.
+Why are flights so expensive right now? US airfares were about 22% higher in September 2026 than a year earlier. The cause starts in the wings: jet fuel more than doubled this spring. But here's the strange part: when fuel got cheaper, fares didn't. We follow the fuel, from a 4,000-gallon coast-to-coast trip to the price on your boarding pass: why fares rose more than the fuel bill, how airlines cutting flights closes the cheapest fare boxes, why fares fall slowly, whether airlines are actually getting rich, and how to pay less right now.
 
 Chapters
 0:00 Why fares jumped 22%
@@ -20,6 +20,8 @@ Chapters
 2:20 Rockets and Feathers, Airline Edition
 2:54 So Airlines Must Be Rich?
 3:13 How to Pay Less Right Now
+
+Runway Logic explains how airlines, airports and air travel really work. Subscribe for new videos every Thursday and Sunday.
 
 Sources
 - BLS Consumer Price Index, September 2026 (airline fares): https://www.bls.gov/news.release/pdf/cpi.pdf
@@ -38,11 +40,11 @@ This video explains how prices work. It takes no political side. Educational con
 ```
 
 ## Tags
-airfare, why are flights so expensive, airfare 2026, jet fuel prices, airline ticket prices, fare classes, how airlines price tickets, holiday flights, aviation explained
+airfare, why are flights so expensive, airfare 2026, jet fuel prices, airline ticket prices, fare classes, how airlines price tickets, holiday flights, aviation explained, runway logic
 
 ## Settings
 - Category: Education · Language: English (US) · Captions: upload `build/captions.srt` (English)
-- Altered or synthetic content: **No** (drawn animations, a cartoon mascot and a designed narrator voice; no realistic people or events).
+- Altered or synthetic content: **No** (drawn animations, drawn cartoon characters and a designed narrator voice; no realistic people or events).
 - Audience: not made for kids · Comments: on
 - End screen: subscribe + Video 01 (ticket prices / fare boxes). Cross-link idea: Behind The Price "Why Gas Got 50% More Expensive".
 - Schedule: see the panel "Yükleme takvimi"

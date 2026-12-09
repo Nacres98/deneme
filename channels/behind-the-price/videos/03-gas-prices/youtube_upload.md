@@ -10,7 +10,7 @@
 
 ## Description
 ```
-Gas went from about $2.98 a gallon in February to $4.56 in May. That's more than 50% in three months, in a country that pumps more crude oil than any nation in history. So how did a war on the other side of the world empty American wallets? We follow the gallon: the four bills hidden inside every gallon, the 21-mile-wide Strait of Hormuz, why America's own oil doesn't protect you from world prices, why gas falls like a feather after rising like a rocket, and where prices stand now.
+Why are gas prices so high? Gas went from about $2.98 a gallon in February to $4.56 in May. That's more than 50% in three months, in a country that pumps more crude oil than any nation in history. So how did a war on the other side of the world empty American wallets? We follow the gallon: the four bills hidden inside every gallon, the 21-mile-wide Strait of Hormuz, why America's own oil doesn't protect you from world prices, why gas falls like a feather after rising like a rocket, and where prices stand now.
 
 Chapters
 0:00 $2.98 to $4.56 in three months
@@ -20,6 +20,8 @@ Chapters
 2:11 Rockets and Feathers
 2:56 The Price That Spreads
 3:22 Where It Stands Now
+
+Behind The Price explains the real economics behind what you pay. Subscribe for new videos every Tuesday and Friday.
 
 Sources
 - AAA national average gas prices and newsroom: https://gasprices.aaa.com/ · https://newsroom.aaa.com/2026/04/for-the-first-time-in-four-years-national-average-exceeds-4-gallon/
@@ -43,11 +45,11 @@ This video explains how prices work. It takes no political side. Educational con
 ```
 
 ## Tags
-gas prices, why are gas prices so high, gas prices 2026, strait of hormuz, oil prices explained, rockets and feathers, how gas prices work, inflation 2026, economics explained
+gas prices, why are gas prices so high, gas prices 2026, strait of hormuz, oil prices explained, rockets and feathers, how gas prices work, inflation 2026, economics explained, behind the price
 
 ## Settings
 - Category: Education · Language: English (US) · Captions: upload `build/captions.srt` (English)
-- Altered or synthetic content: **No** (drawn animations, a cartoon mascot and a designed narrator voice; no realistic people or events).
+- Altered or synthetic content: **No** (drawn animations, drawn cartoon characters and a designed narrator voice; no realistic people or events).
 - Audience: not made for kids · Comments: on
 - End screen: subscribe + Video 02 (movie popcorn). Cross-link idea: Runway Logic "Why Your Flight Got 22% More Expensive".
 - Schedule: see the panel "Yükleme takvimi"

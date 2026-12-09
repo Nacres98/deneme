@@ -11,7 +11,7 @@ Test & Compare: A vs B ("THE AIRPORT MARKUP", street pricing) vs C ("WHY SO PRIC
 
 ## Description
 ```
-Same sandwich, same brand. Before security it's cheap; after security it can cost almost twice as much. Why? We follow your sandwich through the hidden system behind airport food: deliveries screened behind security, badges and higher wages, the cut of every sale the airport collects, the surprising truth about where airports really make their money (hint: parking), and "street pricing", the rule many airports use to cap prices, and how you can use it.
+Why is airport food so expensive? Same sandwich, same brand. Before security it's cheap; after security it can cost almost twice as much. Why? We follow your sandwich through the hidden system behind airport food: deliveries screened behind security, badges and higher wages, the cut of every sale the airport collects, the surprising truth about where airports really make their money (hint: parking), and "street pricing", the rule many airports use to cap prices, and how you can use it.
 
 Chapters
 0:00 Same sandwich, double the price
@@ -19,6 +19,8 @@ Chapters
 1:04 The Airport Takes a Cut
 1:56 The Rule You Can Check
 2:48 How to Pay Less
+
+Runway Logic explains how airlines, airports and air travel really work. Subscribe for new videos every Thursday and Sunday.
 
 Sources
 - Port Authority of NY & NJ, airport minimum wage 2026 ($21.25): https://www.panynj.gov/content/dam/airports/index/amended-airport-minimum-wage-2025.pdf
@@ -42,7 +44,7 @@ airport food prices, why is airport food so expensive, street pricing, airport m
 
 ## Settings
 - Category: Education · Language: English (US) · Captions: upload `build/captions.srt` (English)
-- Altered or synthetic content: **No** (drawn animations, a cartoon mascot and a designed narrator voice; no realistic people or events).
+- Altered or synthetic content: **No** (drawn animations, drawn cartoon characters and a designed narrator voice; no realistic people or events).
 - Audience: not made for kids · Comments: on
 - End screen: subscribe + RL03 (airfares and jet fuel). Cross-link: Behind The Price "Prices Never Come Back Down".
 - Schedule: see the panel "Yükleme takvimi"

@@ -10,7 +10,9 @@ Cover frame: `build/cover.jpg` (Shorts: pick it in the YouTube app when uploadin
 
 ## Description
 ```
-Costco sold $297.2 billion of goods in fiscal 2026 and kept about 3 cents of every dollar as net income. The real money is the membership card: $5.9 billion in fees, about half of operating income (our math).
+How does Costco make money? Costco sold $297.2 billion of goods in fiscal 2026 and kept about 3 cents of every dollar as net income. The real money is the membership card: $5.9 billion in fees, about half of operating income (our math).
+
+Behind The Price explains the real economics behind what you pay. Subscribe for new videos every week.
 
 Sources
 - Costco Q4 and fiscal 2026 results (Sep 24, 2026): https://investor.costco.com
@@ -21,7 +23,7 @@ Not affiliated with Costco Wholesale Corporation. Not financial advice.
 ```
 
 ## Tags
-costco, costco profit, costco membership, how costco makes money, economics, business explained, shorts
+costco, costco profit, costco membership, how costco makes money, economics, business explained, shorts, behind the price
 
 ## Settings
 - Format: Short (vertical 1080x1920, under 60 s) · Category: Education · Language: English (US)

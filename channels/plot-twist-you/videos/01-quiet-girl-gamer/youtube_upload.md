@@ -11,7 +11,7 @@ Test & Compare: A vs B ("THE QUIET GIRL IS A LEGEND", WORLD RANK #1 badge) vs C 
 
 ## Description
 ```
-What if the quietest girl in your class was secretly the most famous gamer in the whole world... and you were the only one who found out?
+Animated story time: what if the quietest girl in your class was secretly the most famous gamer in the whole world... and you were the only one who found out?
 
 You're Kai, the worst gamer at Maple Grove Middle. Then the school announces a Sky Rush tournament, Brick is spreading lies, Zara is posting rumours, and you made a pinky promise you can't break. Stay until the very end for the twist.
 
@@ -30,11 +30,13 @@ Chapters
 
 All characters, games and events in this story are fictional. Sky Rush is a made-up game.
 
+Plot Twist You: animated stories where YOU are in the story. New story every Wednesday and Saturday. Subscribe so you don't miss the next plot twist!
+
 #animation #whatif #story
 ```
 
 ## Tags
-what if, animated story, what if story, pov story, school story, gamer girl story, secret identity story, plot twist, funny animated stories, story animation
+what if, animated story, what if story, pov story, school story, gamer girl story, secret identity story, plot twist, funny animated stories, story animation, plot twist you
 
 ## Settings
 - Category: Film & Animation · Language: English (US) · Captions: upload `build/captions.srt` (English)

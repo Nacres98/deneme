@@ -10,7 +10,7 @@
 
 ## Description
 ```
-A bucket of popcorn costs the theater about 19 cents for every dollar you pay. So why is it so expensive? We follow your movie money: where the ticket goes (hint: a big share goes to the studio), 45 years of ticket prices vs inflation, how popcorn saved theaters in the Great Depression, the "decoy" size on the menu, and the twist: why a theater full of popcorn buyers can still lose money.
+Why is movie theater popcorn so expensive? A bucket of popcorn costs the theater about 19 cents for every dollar you pay. So why is it so expensive? We follow your movie money: where the ticket goes (hint: a big share goes to the studio), 45 years of ticket prices vs inflation, how popcorn saved theaters in the Great Depression, the "decoy" size on the menu, and the twist: why a theater full of popcorn buyers can still lose money.
 
 Chapters
 0:00 The movie isn't what they're selling
@@ -20,6 +20,8 @@ Chapters
 3:07 How Popcorn Saved the Movies
 3:50 Why It Costs So Much
 4:29 The Twist
+
+Behind The Price explains the real economics behind what you pay. Subscribe for new videos every Tuesday and Friday.
 
 Sources
 - AMC Entertainment Form 10-Q, Q3 2024 (food & beverage and admissions revenue/costs): https://investor.amctheatres.com/sec-filings
@@ -38,11 +40,11 @@ Educational content only, not financial advice. Not affiliated with AMC, Cinemar
 ```
 
 ## Tags
-movie theater popcorn, why is movie popcorn so expensive, movie ticket prices, how movie theaters make money, AMC theatres, box office split, decoy pricing, economics explained, business explained
+movie theater popcorn, why is movie popcorn so expensive, movie ticket prices, how movie theaters make money, AMC theatres, box office split, decoy pricing, economics explained, business explained, behind the price
 
 ## Settings
 - Category: Education · Language: English (US) · Captions: upload `build/captions.srt` (English)
-- Altered or synthetic content: **No** (drawn animations, a cartoon mascot and a designed narrator voice; no realistic people or events).
+- Altered or synthetic content: **No** (drawn animations, drawn cartoon characters and a designed narrator voice; no realistic people or events).
 - Audience: not made for kids · Comments: on
 - End screen: subscribe + Video 01 (Costco)
 - Schedule: see the panel "Yükleme takvimi" (long videos 15:00 US Eastern = 23:00 Turkey time in winter, 22:00 in US summer time)

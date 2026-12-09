@@ -11,7 +11,7 @@ Test & Compare: A vs B ("INFLATION IS DOWN. SO WHY?" +31% since 2020) vs C ("DOW
 
 ## Description
 ```
-Inflation is "down" from its 2022 peak. So why does a grocery run still cost more than ever? Because inflation is a speed, not a price. Since January 2020, US consumer prices are up about 31%: a $100 cart now costs about $131. We climb the price staircase: why slower inflation never means lower prices, why it feels worse than 31% (the things you buy every week rose fastest), the prices that DID fall (eggs, used cars, gas for a while), why the overall level almost never drops, and the twist about paychecks.
+Why don't prices go back down after inflation? Inflation is "down" from its 2022 peak. So why does a grocery run still cost more than ever? Because inflation is a speed, not a price. Since January 2020, US consumer prices are up about 31%: a $100 cart now costs about $131. We climb the price staircase: why slower inflation never means lower prices, why it feels worse than 31% (the things you buy every week rose fastest), the prices that DID fall (eggs, used cars, gas for a while), why the overall level almost never drops, and the twist about paychecks.
 
 Chapters
 0:00 Inflation is down. So why is everything still expensive?
@@ -20,6 +20,8 @@ Chapters
 1:33 The Prices That Did Fall
 2:18 Why the Staircase Never Drops
 3:09 The Twist
+
+Behind The Price explains the real economics behind what you pay. Subscribe for new videos every Tuesday and Friday.
 
 Sources (all BLS series are the official Consumer Price Index / average prices; FRED pages mirror the BLS data)
 - BLS Consumer Price Index home: https://www.bls.gov/cpi/
@@ -47,7 +49,7 @@ inflation explained, why are prices still high, will prices go down, inflation 2
 
 ## Settings
 - Category: Education · Language: English (US) · Captions: upload `build/captions.srt` (English)
-- Altered or synthetic content: **No** (drawn animations, a cartoon mascot and a designed narrator voice; no realistic people or events).
+- Altered or synthetic content: **No** (drawn animations, drawn cartoon characters and a designed narrator voice; no realistic people or events).
 - Audience: not made for kids · Comments: on
 - End screen: subscribe + Video 03 (gas prices: the oil shock behind the 2026 gas line). Pinned comment idea: "Which price shocked you most since 2020?"
 - Schedule: see the panel "Yükleme takvimi"

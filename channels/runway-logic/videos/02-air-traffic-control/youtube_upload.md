@@ -10,7 +10,7 @@
 
 ## Description
 ```
-More than 44,000 flights a day in US skies, no painted lanes, no traffic lights, and they almost never touch. Here's the invisible system: floors of altitude, a "bubble" around every plane, a relay race between control rooms, the 1956 disaster that created the FAA, holding patterns, the busiest day ever, why there aren't enough controllers, how planes cross the ocean without radar, and the last line of defense.
+How does air traffic control work? More than 44,000 flights a day in US skies, no painted lanes, no traffic lights, and they almost never touch. Here's the invisible system: floors of altitude, a "bubble" around every plane, a relay race between control rooms, the 1956 disaster that created the FAA, holding patterns, the busiest day ever, why there aren't enough controllers, how planes cross the ocean without radar, and the last line of defense.
 
 Chapters
 0:00 44,000 flights, no lanes
@@ -22,6 +22,8 @@ Chapters
 3:47 Why There Aren't Enough Controllers
 4:45 No Radar Over the Ocean
 5:13 The Last Line of Defense
+
+Runway Logic explains how airlines, airports and air travel really work. Subscribe for new videos every Thursday and Sunday.
 
 Sources
 - FAA, Air Traffic By the Numbers (daily flights, aircraft at peak, towers, controllers): https://www.faa.gov/airtraffic/air-traffic-numbers
@@ -45,11 +47,11 @@ Educational content only, not flight training. Not affiliated with the FAA or an
 ```
 
 ## Tags
-air traffic control, how air traffic control works, why planes don't crash, FAA, air traffic controller shortage, holding pattern, TCAS, Grand Canyon 1956, aviation explained, how flying works
+air traffic control, how air traffic control works, why planes don't crash, FAA, air traffic controller shortage, holding pattern, TCAS, Grand Canyon 1956, aviation explained, how flying works, runway logic
 
 ## Settings
 - Category: Education · Language: English (US) · Captions: upload `build/captions.srt` (English)
-- Altered or synthetic content: **No** (drawn animations, a cartoon mascot and a designed narrator voice; no realistic people or events).
+- Altered or synthetic content: **No** (drawn animations, drawn cartoon characters and a designed narrator voice; no realistic people or events).
 - Audience: not made for kids · Comments: on
 - End screen: subscribe + Video 01 (ticket prices)
 - Schedule: see the panel "Yükleme takvimi" (long videos 15:00 US Eastern = 23:00 Turkey time in winter, 22:00 in US summer time)

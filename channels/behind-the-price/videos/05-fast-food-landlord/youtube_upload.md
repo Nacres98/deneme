@@ -12,7 +12,7 @@ No logos or trademarks are drawn; the restaurant is a generic "BURGERS" building
 
 ## Description
 ```
-When you buy a Big Mac, McDonald's barely cares about the burger. It cares about the ground under it. In 2025, McDonald's collected about $10.4 billion in rent from its franchisees, more than from any other line. We follow your burger money: who really runs the restaurant (about 95% are franchised), what the franchisee pays (rent + royalty), why rent is the better business, why fast food got so expensive (McDonald's says average menu prices rose 40% from 2019 to 2024), why the same burger costs more in the next town, and the value-meal war.
+How does McDonald's really make money? When you buy a Big Mac, McDonald's barely cares about the burger. It cares about the ground under it. In 2025, McDonald's collected about $10.4 billion in rent from its franchisees, more than from any other line. We follow your burger money: who really runs the restaurant (about 95% are franchised), what the franchisee pays (rent + royalty), why rent is the better business, why fast food got so expensive (McDonald's says average menu prices rose 40% from 2019 to 2024), why the same burger costs more in the next town, and the value-meal war.
 
 Chapters
 0:00 McDonald's barely cares about the burger
@@ -20,6 +20,8 @@ Chapters
 1:23 Why Your Meal Costs More
 2:19 Same Burger, Different Price
 2:40 The Value War
+
+Behind The Price explains the real economics behind what you pay. Subscribe for new videos every Tuesday and Friday.
 
 Sources
 - McDonald's Q4 and full year 2025 results (revenue lines): https://www.prnewswire.com/news-releases/mcdonalds-reports-fourth-quarter-and-full-year-2025-results-302685288.html
@@ -42,7 +44,7 @@ mcdonalds real estate, mcdonalds landlord, why is fast food so expensive, fast f
 
 ## Settings
 - Category: Education · Language: English (US) · Captions: upload `build/captions.srt` (English)
-- Altered or synthetic content: **No** (drawn animations, a cartoon mascot and a designed narrator voice; no realistic people or events).
+- Altered or synthetic content: **No** (drawn animations, drawn cartoon characters and a designed narrator voice; no realistic people or events).
 - Audience: not made for kids · Comments: on
 - End screen: subscribe + Video 04 (prices never come back down). Pinned comment idea: "What's the most you've paid for a fast-food meal lately?"
 - Schedule: see the panel "Yükleme takvimi"

@@ -10,7 +10,7 @@
 
 ## Description
 ```
-Two people, same flight, same seat. One paid $89, the other $412 (an illustrative example). That gap isn't a mistake, it's designed. We open up the system behind your plane ticket: fare "boxes", forecasting, the company that handles millions of fare changes a day, why airlines sell more seats than the plane has, and what actually saves you money.
+Why do flight prices change, and why did the person next to you pay less? Two people, same flight, same seat. One paid $89, the other $412 (an illustrative example). That gap isn't a mistake, it's designed. We open up the system behind your plane ticket: fare "boxes", forecasting, the company that handles millions of fare changes a day, why airlines sell more seats than the plane has, and what actually saves you money.
 
 Chapters
 0:00 Same seat, $89 vs $412
@@ -20,6 +20,8 @@ Chapters
 3:24 Millions of Changes a Day
 4:07 Seats That Don't Exist
 5:07 Buy Like the System
+
+Runway Logic explains how airlines, airports and air travel really work. Subscribe for new videos every Thursday and Sunday.
 
 Sources
 - Smith, Leimkuhler & Darrow, "Yield Management at American Airlines", Interfaces 22(1), 1992: https://pubsonline.informs.org/doi/10.1287/inte.22.1.8
@@ -38,11 +40,11 @@ Educational content only, not travel or financial advice. Not affiliated with an
 ```
 
 ## Tags
-airline ticket prices, why flight prices change, fare classes explained, airline revenue management, overbooking explained, bumped from flight compensation, best time to book a flight, aviation explained, how airlines work
+airline ticket prices, why flight prices change, fare classes explained, airline revenue management, overbooking explained, bumped from flight compensation, best time to book a flight, aviation explained, how airlines work, runway logic
 
 ## Settings
 - Category: Education · Language: English (US) · Captions: upload `build/captions.srt` (English)
-- Altered or synthetic content: **No** (drawn graphics, a cartoon mascot and a designed narrator voice; no realistic people or events).
+- Altered or synthetic content: **No** (drawn graphics, drawn cartoon characters and a designed narrator voice; no realistic people or events).
 - Audience: not made for kids · Comments: on
 - End screen: subscribe (+ best-for-viewer video once the channel has more)
 - Schedule: see the panel "Yükleme takvimi" (long videos 15:00 US Eastern = 23:00 Turkey time in winter, 22:00 in US summer time)

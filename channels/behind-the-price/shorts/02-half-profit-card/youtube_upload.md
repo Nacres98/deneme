@@ -10,7 +10,9 @@ Cover frame: `build/cover.jpg` (Shorts: pick it in the YouTube app when uploadin
 
 ## Description
 ```
-Costco has 84.1 million paid members who paid about $5.9 billion in fees in fiscal 2026. That equals about half of Costco's $11.7 billion operating income (our math), and 92.3% of US & Canada members renew.
+Is the Costco membership the real business? Costco has 84.1 million paid members who paid about $5.9 billion in fees in fiscal 2026. That equals about half of Costco's $11.7 billion operating income (our math), and 92.3% of US & Canada members renew.
+
+Behind The Price explains the real economics behind what you pay. Subscribe for new videos every week.
 
 Sources
 - Costco Q4 and fiscal 2026 results (Sep 24, 2026): https://investor.costco.com
@@ -22,7 +24,7 @@ Not affiliated with Costco Wholesale Corporation. Not financial advice.
 ```
 
 ## Tags
-costco membership, costco executive membership, costco business model, membership fees, economics, shorts
+costco membership, costco executive membership, costco business model, membership fees, economics, shorts, behind the price
 
 ## Settings
 - Format: Short (vertical 1080x1920, under 60 s) · Category: Education · Language: English (US)
