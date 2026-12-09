@@ -63,7 +63,7 @@
      "title": "EVERY $1 OF POPCORN & SODA AT AMC",
      "parts": [
       [
-       "FOOD COST ≈ 19¢",
+       "FOOD",
        19,
        [
         240,
@@ -72,7 +72,7 @@
        ]
       ],
       [
-       "EVERYTHING ELSE",
+       "THE REST",
        81,
        [
         100,
@@ -301,11 +301,11 @@
     ],
     "labels": [
      {
-      "text": "FOLLOW\nBEHIND THE PRICE",
-      "x": 0.5,
-      "y": 0.76,
+      "text": "FOLLOW BEHIND THE PRICE",
+      "x": 0.56,
+      "y": 0.9,
       "style": "red",
-      "size": 40,
+      "size": 38,
       "at": null
      }
     ],

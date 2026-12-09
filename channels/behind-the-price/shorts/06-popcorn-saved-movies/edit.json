@@ -235,18 +235,18 @@
     "labels": [
      {
       "text": "POPCORN MOVES INSIDE",
-      "x": 0.5,
-      "y": 0.74,
+      "x": 0.56,
+      "y": 0.84,
       "style": "sign",
-      "size": 40,
+      "size": 38,
       "at": 0
      },
      {
       "text": "NEW MONEY",
       "x": 0.56,
-      "y": 0.56,
+      "y": 0.95,
       "style": "burst",
-      "size": 38,
+      "size": 32,
       "at": 0
      }
     ],
