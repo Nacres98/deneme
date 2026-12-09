@@ -1,0 +1,421 @@
+{
+ "total": 42.66008333333333,
+ "scenes": [
+  {
+   "id": "c1",
+   "t0": 0.0,
+   "dur": 6.655,
+   "voice_at": 0.0,
+   "callouts": [],
+   "voice_dur": 6.455,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "street",
+      "people": [
+       {
+        "x": 0.2,
+        "look": "juno",
+        "pose": "think",
+        "expr": "surprised",
+        "h": 0.56,
+        "base": 0.98
+       }
+      ],
+      "labels": [
+       {
+        "text": "TUESDAY?",
+        "x": 0.62,
+        "y": 0.22,
+        "style": "sign",
+        "size": 50,
+        "at": null
+       },
+       {
+        "text": "2025 DATA:\nNOT TUESDAY.",
+        "x": 0.62,
+        "y": 0.46,
+        "style": "burst",
+        "size": 40,
+        "at": 0
+       }
+      ],
+      "props": [
+       {
+        "kind": "calendar",
+        "x": 0.66,
+        "y": 0.88,
+        "s": 1.4,
+        "month": "WEEK",
+        "label": "TUE?"
+       }
+      ],
+      "at": [
+       "report"
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0,
+      "_t": [
+       4.02
+      ]
+     },
+     "end": 6.655166666666667
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "t0": 6.655,
+   "dur": 11.028,
+   "voice_at": 6.755,
+   "callouts": [],
+   "voice_dur": 10.728,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.17,
+        "look": "juno",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.56,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "big",
+       "value": "SUNDAY: \u22126%",
+       "sub": "DOMESTIC \u00b7 VS. MONDAY OR FRIDAY \u00b7 EXPEDIA 2025",
+       "color": [
+        240,
+        180,
+        60
+       ]
+      },
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0
+     },
+     "end": 11.027625
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "t0": 17.683,
+   "dur": 8.566,
+   "voice_at": 17.783,
+   "callouts": [],
+   "voice_dur": 8.266,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.17,
+        "look": "juno",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.56,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "bars",
+       "title": "WHEN YOU BOOK (DOMESTIC)",
+       "items": [
+        [
+         "LAST MINUTE",
+         100,
+         [
+          230,
+          80,
+          80
+         ],
+         "BASE"
+        ],
+        [
+         "1\u20133 MONTHS AHEAD",
+         75,
+         [
+          100,
+          190,
+          110
+         ],
+         "\u2248 \u221225%"
+        ]
+       ],
+       "at": [
+        null,
+        0
+       ]
+      },
+      "at": [
+       "ahead"
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0,
+      "_t": [
+       4.199999999999999
+      ]
+     },
+     "end": 8.5663125
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "t0": 26.249,
+   "dur": 6.43,
+   "voice_at": 26.349,
+   "callouts": [],
+   "voice_dur": 6.13,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.17,
+        "look": "juno",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.56,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "boxes",
+       "title": "EARLY: CHEAP BOXES STILL OPEN",
+       "items": [
+        [
+         "Q",
+         "$89",
+         "",
+         "next"
+        ],
+        [
+         "M",
+         "$149",
+         "",
+         "open"
+        ],
+        [
+         "H",
+         "$219",
+         "",
+         "open"
+        ],
+        [
+         "B",
+         "$309",
+         "",
+         "open"
+        ],
+        [
+         "Y",
+         "$412",
+         "",
+         "open"
+        ]
+       ]
+      },
+      "labels": [
+       {
+        "text": "EXAMPLE PRICES",
+        "x": 0.6,
+        "y": 0.72,
+        "style": "dark",
+        "size": 30,
+        "at": null
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0
+     },
+     "end": 6.430083333333333
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "t0": 32.679,
+   "dur": 3.969,
+   "voice_at": 32.779,
+   "callouts": [],
+   "voice_dur": 3.669,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.17,
+        "look": "juno",
+        "pose": "point",
+        "expr": "worried",
+        "h": 0.56,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "boxes",
+       "title": "LATE: ONLY THE TOP BOX LEFT",
+       "items": [
+        [
+         "Q",
+         "$89",
+         "",
+         "closed"
+        ],
+        [
+         "M",
+         "$149",
+         "",
+         "closed"
+        ],
+        [
+         "H",
+         "$219",
+         "",
+         "closed"
+        ],
+        [
+         "B",
+         "$309",
+         "",
+         "closed"
+        ],
+        [
+         "Y",
+         "$412",
+         "",
+         "next"
+        ]
+       ]
+      },
+      "labels": [
+       {
+        "text": "EXAMPLE PRICES",
+        "x": 0.6,
+        "y": 0.72,
+        "style": "dark",
+        "size": 30,
+        "at": null
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0
+     },
+     "end": 3.968770833333333
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "t0": 36.648,
+   "dur": 6.012,
+   "voice_at": 36.748,
+   "callouts": [],
+   "voice_dur": 5.712,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "gate",
+      "people": [
+       {
+        "x": 0.5,
+        "look": "juno",
+        "pose": "hold",
+        "expr": "happy",
+        "h": 0.52,
+        "base": 0.97,
+        "hold": "phone"
+       }
+      ],
+      "labels": [
+       {
+        "text": "PRICE ALERT ON",
+        "x": 0.24,
+        "y": 0.3,
+        "style": "tag",
+        "size": 42,
+        "at": null
+       },
+       {
+        "text": "1\u20133 MONTHS OUT",
+        "x": 0.76,
+        "y": 0.3,
+        "style": "burst",
+        "size": 42,
+        "at": null
+       },
+       {
+        "text": "FULL BREAKDOWN ON THE CHANNEL",
+        "x": 0.5,
+        "y": 0.9,
+        "style": "dark",
+        "size": 30,
+        "at": 0
+       }
+      ],
+      "props": [],
+      "at": [
+       "Full"
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0,
+      "_t": [
+       3.9799999999999995
+      ]
+     },
+     "end": 6.012125
+    }
+   ]
+  }
+ ]
+}

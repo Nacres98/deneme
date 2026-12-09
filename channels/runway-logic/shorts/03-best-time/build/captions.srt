@@ -19,12 +19,12 @@ Expedia's report, built on airline sales data, found
 Sunday was the cheapest day to book, about
 
 6
-00:00:13,814 --> 00:00:16,394
-6% less on domestic trips than Monday
+00:00:13,814 --> 00:00:16,695
+6% less on domestic trips than Monday or
 
 7
-00:00:16,394 --> 00:00:17,015
-or Friday.
+00:00:16,695 --> 00:00:17,015
+Friday.
 
 8
 00:00:17,783 --> 00:00:19,303

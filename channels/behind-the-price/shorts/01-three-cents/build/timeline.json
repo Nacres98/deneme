@@ -1,0 +1,514 @@
+{
+ "total": 32.8255,
+ "scenes": [
+  {
+   "id": "a1",
+   "t0": 0.0,
+   "dur": 4.144,
+   "voice_at": 0.0,
+   "callouts": [],
+   "voice_dur": 3.994,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "warehouse",
+      "people": [
+       {
+        "x": 0.2,
+        "look": "host",
+        "pose": "point",
+        "expr": "talk",
+        "h": 0.52,
+        "base": 0.99
+       }
+      ],
+      "labels": [
+       {
+        "text": "$297.2B",
+        "x": 0.62,
+        "y": 0.14,
+        "style": "burst",
+        "size": 70,
+        "at": null
+       },
+       {
+        "text": "SOLD IN ONE YEAR",
+        "x": 0.62,
+        "y": 0.32,
+        "style": "sign",
+        "size": 40,
+        "at": null
+       }
+      ],
+      "props": [
+       {
+        "kind": "cart",
+        "x": 0.66,
+        "y": 0.95,
+        "s": 1.5
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0
+     },
+     "end": 4.143833333333333
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "t0": 4.144,
+   "dur": 3.869,
+   "voice_at": 4.144,
+   "callouts": [],
+   "voice_dur": 3.669,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.17,
+        "look": "host",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.56,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "split",
+       "title": "FROM EVERY $1 YOU SPEND THERE",
+       "parts": [
+        [
+         "EVERYTHING ELSE",
+         97,
+         [
+          196,
+          196,
+          204
+         ]
+        ],
+        [
+         "KEPT \u2248 3\u00a2",
+         3,
+         [
+          100,
+          190,
+          110
+         ]
+        ]
+       ],
+       "at": [
+        0,
+        0
+       ]
+      },
+      "at": [
+       "kept"
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0,
+      "_t": [
+       2.12
+      ]
+     },
+     "end": 3.8687708333333335
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "t0": 8.013,
+   "dur": 5.966,
+   "voice_at": 8.113,
+   "callouts": [],
+   "voice_dur": 5.666,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.17,
+        "look": "host",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.56,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "bars",
+       "title": "FISCAL 2026",
+       "items": [
+        [
+         "NET SALES",
+         297.2,
+         [
+          196,
+          196,
+          204
+         ],
+         "$297.2B"
+        ],
+        [
+         "NET INCOME",
+         9.226,
+         [
+          100,
+          190,
+          110
+         ],
+         "$9.2B"
+        ]
+       ],
+       "at": [
+        null,
+        0
+       ]
+      },
+      "at": [
+       "Net"
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0,
+      "_t": [
+       0.0
+      ]
+     },
+     "end": 5.9656875
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "t0": 13.978,
+   "dur": 2.761,
+   "voice_at": 14.078,
+   "callouts": [],
+   "voice_dur": 2.461,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "warehouse",
+      "people": [
+       {
+        "x": 0.2,
+        "look": "host",
+        "pose": "shrug",
+        "expr": "surprised",
+        "h": 0.52,
+        "base": 0.99
+       }
+      ],
+      "labels": [
+       {
+        "text": "SO WHERE DOES\nTHE PROFIT COME FROM?",
+        "x": 0.62,
+        "y": 0.3,
+        "style": "burst",
+        "size": 42,
+        "at": 0
+       }
+      ],
+      "props": [
+       {
+        "kind": "cart",
+        "x": 0.66,
+        "y": 0.95,
+        "s": 1.5
+       }
+      ],
+      "at": [
+       "profit"
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0,
+      "_t": [
+       1.12
+      ]
+     },
+     "end": 2.761333333333333
+    }
+   ]
+  },
+  {
+   "id": "a5",
+   "t0": 16.74,
+   "dur": 5.78,
+   "voice_at": 16.84,
+   "callouts": [],
+   "voice_dur": 5.48,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "warehouse",
+      "people": [
+       {
+        "x": 0.2,
+        "look": "host",
+        "pose": "point",
+        "expr": "smirk",
+        "h": 0.52,
+        "base": 0.99
+       }
+      ],
+      "labels": [
+       {
+        "text": "THE REAL PRODUCT",
+        "x": 0.64,
+        "y": 0.24,
+        "style": "sign",
+        "size": 45,
+        "at": null
+       }
+      ],
+      "props": [
+       {
+        "kind": "card",
+        "x": 0.64,
+        "y": 0.66,
+        "s": 1.6,
+        "big": "MEMBER",
+        "label": "MEMBERSHIP"
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0
+     },
+     "end": 0.95
+    },
+    {
+     "start": 0.95,
+     "visual": {
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.17,
+        "look": "host",
+        "pose": "point",
+        "expr": "surprised",
+        "h": 0.56,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "big",
+       "value": "$5.9B",
+       "sub": "MEMBERSHIP FEES \u00b7 ONE YEAR",
+       "color": [
+        100,
+        190,
+        110
+       ]
+      },
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.04
+      }
+     },
+     "end": 5.779916666666667
+    }
+   ]
+  },
+  {
+   "id": "a6",
+   "t0": 22.52,
+   "dur": 6.894,
+   "voice_at": 22.62,
+   "callouts": [],
+   "voice_dur": 6.594,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.17,
+        "look": "host",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.56,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "big",
+       "value": "~51%",
+       "sub": "OF OPERATING INCOME \u00b7 FEES $5.9B \u00f7 $11.7B (OUR MATH)",
+       "color": [
+        100,
+        190,
+        110
+       ]
+      },
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0
+     },
+     "end": 4.61
+    },
+    {
+     "start": 4.61,
+     "visual": {
+      "type": "illo",
+      "set": "warehouse",
+      "people": [
+       {
+        "x": 0.2,
+        "look": "host",
+        "pose": "point",
+        "expr": "smirk",
+        "h": 0.52,
+        "base": 0.99
+       }
+      ],
+      "labels": [
+       {
+        "text": "THE GROCERIES\nGET YOU IN",
+        "x": 0.62,
+        "y": 0.26,
+        "style": "burst",
+        "size": 48,
+        "at": 0
+       }
+      ],
+      "props": [
+       {
+        "kind": "cart",
+        "x": 0.66,
+        "y": 0.95,
+        "s": 1.5
+       }
+      ],
+      "at": [
+       "door"
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.04
+      },
+      "_t": [
+       1.3899999999999997
+      ]
+     },
+     "end": 6.894479166666667
+    }
+   ]
+  },
+  {
+   "id": "a7",
+   "t0": 29.414,
+   "dur": 3.411,
+   "voice_at": 29.514,
+   "callouts": [],
+   "voice_dur": 3.111,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "warehouse",
+      "people": [
+       {
+        "x": 0.2,
+        "look": "host",
+        "pose": "wave",
+        "expr": "happy",
+        "h": 0.52,
+        "base": 0.99
+       }
+      ],
+      "labels": [
+       {
+        "text": "THE CARD IS\nTHE PRODUCT.",
+        "x": 0.64,
+        "y": 0.22,
+        "style": "burst",
+        "size": 48,
+        "at": 0
+       },
+       {
+        "text": "FULL BREAKDOWN ON THE CHANNEL",
+        "x": 0.62,
+        "y": 0.86,
+        "style": "dark",
+        "size": 32,
+        "at": 1
+       }
+      ],
+      "props": [
+       {
+        "kind": "card",
+        "x": 0.64,
+        "y": 0.7,
+        "s": 1.3,
+        "big": "MEMBER",
+        "label": "MEMBERSHIP"
+       }
+      ],
+      "at": [
+       "product",
+       "full"
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0,
+      "_t": [
+       0.72,
+       1.48
+      ]
+     },
+     "end": 3.4114791666666666
+    }
+   ]
+  }
+ ]
+}

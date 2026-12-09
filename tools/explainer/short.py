@@ -127,6 +127,7 @@ def main():
     vdir = make_voice(proj, spec, a.draft)
     tl, total = build_timeline(proj, spec, vdir)
     print(f"[timeline] {len(tl)} scenes, {total:.1f}s")
+    (proj / "build" / "timeline.json").write_text(json.dumps({"total": total, "scenes": [{k: v for k, v in x.items() if k != "words"} for x in tl]}, indent=1))  # for tools.explainer.qa
     for seg in tl:  # Shorts: keyword pills only for numbers (words like "MONEY" read as noise); the punch zoom stays
         for c in seg["callouts"]:
             if not re.match(r"^[$\d]", c["text"]):

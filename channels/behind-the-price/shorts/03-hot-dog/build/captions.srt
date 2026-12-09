@@ -11,12 +11,12 @@ reported at $1.50 since the 1980s.
 Run that through inflation.
 
 4
-00:00:07,932 --> 00:00:10,792
-$1.50 in 1985 had the buying power
+00:00:07,932 --> 00:00:11,032
+$1.50 in 1985 had the buying power of
 
 5
-00:00:10,792 --> 00:00:13,532
-of about $4.37 in 2024.
+00:00:11,032 --> 00:00:13,532
+about $4.37 in 2024.
 
 6
 00:00:14,393 --> 00:00:18,133
@@ -52,7 +52,7 @@ That's advertising money can't buy.
 
 14
 00:00:30,896 --> 00:00:33,057
-and it sells the real product, the membership.
+And it sells the real product, the membership.
 
 15
 00:00:34,097 --> 00:00:35,236

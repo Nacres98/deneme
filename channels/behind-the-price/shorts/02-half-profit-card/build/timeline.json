@@ -1,0 +1,499 @@
+{
+ "total": 36.365604166666664,
+ "scenes": [
+  {
+   "id": "b1",
+   "t0": 0.0,
+   "dur": 2.847,
+   "voice_at": 0.0,
+   "callouts": [],
+   "voice_dur": 2.647,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "warehouse",
+      "people": [
+       {
+        "x": 0.2,
+        "look": "host",
+        "pose": "point",
+        "expr": "surprised",
+        "h": 0.52,
+        "base": 0.99
+       }
+      ],
+      "labels": [
+       {
+        "text": "\u2248 HALF THE PROFIT",
+        "x": 0.64,
+        "y": 0.22,
+        "style": "burst",
+        "size": 50,
+        "at": null
+       }
+      ],
+      "props": [
+       {
+        "kind": "card",
+        "x": 0.64,
+        "y": 0.66,
+        "s": 1.6,
+        "big": "MEMBER",
+        "label": "MEMBERSHIP"
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0
+     },
+     "end": 2.8470833333333334
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "t0": 2.847,
+   "dur": 6.662,
+   "voice_at": 2.947,
+   "callouts": [],
+   "voice_dur": 6.362,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "studio",
+      "people": [
+       {
+        "x": 0.17,
+        "look": "host",
+        "pose": "present",
+        "expr": "talk",
+        "h": 0.56,
+        "base": 0.98
+       }
+      ],
+      "props": [
+       {
+        "kind": "card",
+        "x": 0.48,
+        "y": 0.5,
+        "s": 1.15,
+        "big": "$65",
+        "label": "GOLD STAR",
+        "at": 0
+       },
+       {
+        "kind": "card",
+        "x": 0.8,
+        "y": 0.5,
+        "s": 1.15,
+        "big": "$130",
+        "label": "EXECUTIVE",
+        "color": [
+         170,
+         176,
+         190
+        ],
+        "at": 1
+       }
+      ],
+      "labels": [
+       {
+        "text": "PER YEAR",
+        "x": 0.48,
+        "y": 0.6,
+        "style": "tag",
+        "size": 35,
+        "at": 0
+       },
+       {
+        "text": "PER YEAR \u00b7 2% BACK",
+        "x": 0.8,
+        "y": 0.6,
+        "style": "tag",
+        "size": 32,
+        "at": 1
+       },
+       {
+        "text": "US & CANADA \u00b7 SINCE SEP 1, 2024",
+        "x": 0.64,
+        "y": 0.86,
+        "style": "dark",
+        "size": 30,
+        "at": null
+       }
+      ],
+      "at": [
+       "Gold",
+       "Executive"
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0,
+      "_t": [
+       0.24,
+       4.22
+      ]
+     },
+     "end": 6.662270833333333
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "t0": 9.509,
+   "dur": 3.179,
+   "voice_at": 9.609,
+   "callouts": [],
+   "voice_dur": 2.879,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.17,
+        "look": "host",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.56,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "big",
+       "value": "84.1M",
+       "sub": "PAID MEMBERS",
+       "color": [
+        70,
+        120,
+        200
+       ]
+      },
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0
+     },
+     "end": 3.1792916666666664
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "t0": 12.689,
+   "dur": 5.408,
+   "voice_at": 12.789,
+   "callouts": [],
+   "voice_dur": 5.108,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.17,
+        "look": "host",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.56,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "big",
+       "value": "$5.9B",
+       "sub": "MEMBERSHIP FEES \u00b7 FISCAL 2026",
+       "color": [
+        100,
+        190,
+        110
+       ]
+      },
+      "labels": [
+       {
+        "text": "JUST TO GET IN THE DOOR",
+        "x": 0.6,
+        "y": 0.74,
+        "style": "burst",
+        "size": 38,
+        "at": 0
+       }
+      ],
+      "at": [
+       "right"
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0,
+      "_t": [
+       3.92
+      ]
+     },
+     "end": 5.4083958333333335
+    }
+   ]
+  },
+  {
+   "id": "b5",
+   "t0": 18.097,
+   "dur": 7.312,
+   "voice_at": 18.197,
+   "callouts": [],
+   "voice_dur": 7.012,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.17,
+        "look": "host",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.56,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "big",
+       "value": "$11.7B",
+       "sub": "OPERATING INCOME \u00b7 FISCAL 2026",
+       "color": [
+        70,
+        120,
+        200
+       ]
+      },
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0
+     },
+     "end": 3.73
+    },
+    {
+     "start": 3.73,
+     "visual": {
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.17,
+        "look": "host",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.56,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "bars",
+       "title": "OPERATING INCOME \u00b7 $11.7B",
+       "items": [
+        [
+         "FEES",
+         5.907,
+         [
+          100,
+          190,
+          110
+         ],
+         "$5.9B"
+        ],
+        [
+         "EVERYTHING ELSE",
+         5.778,
+         [
+          196,
+          196,
+          204
+         ],
+         "$5.8B"
+        ]
+       ],
+       "at": [
+        null,
+        0
+       ]
+      },
+      "labels": [
+       {
+        "text": "\u2248 HALF",
+        "x": 0.6,
+        "y": 0.74,
+        "style": "burst",
+        "size": 42,
+        "at": 0
+       }
+      ],
+      "at": [
+       "half"
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.04
+      },
+      "_t": [
+       2.4299999999999993
+      ]
+     },
+     "end": 7.3124375
+    }
+   ]
+  },
+  {
+   "id": "b6",
+   "t0": 25.409,
+   "dur": 6.198,
+   "voice_at": 25.509,
+   "callouts": [],
+   "voice_dur": 5.898,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.17,
+        "look": "host",
+        "pose": "point",
+        "expr": "surprised",
+        "h": 0.56,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "big",
+       "value": "92.3%",
+       "sub": "RENEW EVERY YEAR \u00b7 US & CANADA",
+       "color": [
+        100,
+        190,
+        110
+       ]
+      },
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0
+     },
+     "end": 6.197875
+    }
+   ]
+  },
+  {
+   "id": "b7",
+   "t0": 31.607,
+   "dur": 4.758,
+   "voice_at": 31.707,
+   "callouts": [],
+   "voice_dur": 4.458,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "warehouse",
+      "people": [
+       {
+        "x": 0.2,
+        "look": "host",
+        "pose": "wave",
+        "expr": "happy",
+        "h": 0.52,
+        "base": 0.99
+       }
+      ],
+      "labels": [
+       {
+        "text": "THE GROCERIES BRING YOU IN.",
+        "x": 0.62,
+        "y": 0.14,
+        "style": "sign",
+        "size": 38,
+        "at": 0
+       },
+       {
+        "text": "THE CARD PAYS THE BILLS.",
+        "x": 0.62,
+        "y": 0.3,
+        "style": "burst",
+        "size": 40,
+        "at": 1
+       },
+       {
+        "text": "FULL BREAKDOWN ON THE CHANNEL",
+        "x": 0.62,
+        "y": 0.86,
+        "style": "dark",
+        "size": 32,
+        "at": 2
+       }
+      ],
+      "props": [
+       {
+        "kind": "card",
+        "x": 0.64,
+        "y": 0.7,
+        "s": 1.2,
+        "big": "MEMBER",
+        "label": "MEMBERSHIP"
+       }
+      ],
+      "at": [
+       "groceries",
+       "card",
+       "Full"
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0,
+      "_t": [
+       0.21999999999999997,
+       1.7000000000000002,
+       2.96
+      ]
+     },
+     "end": 4.758249999999999
+    }
+   ]
+  }
+ ]
+}

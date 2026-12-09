@@ -1,0 +1,370 @@
+{
+ "total": 33.57933333333333,
+ "scenes": [
+  {
+   "id": "a1",
+   "t0": 0.0,
+   "dur": 5.351,
+   "voice_at": 0.0,
+   "callouts": [],
+   "voice_dur": 5.201,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "concession",
+      "people": [
+       {
+        "x": 0.2,
+        "look": "host",
+        "pose": "think",
+        "expr": "surprised",
+        "h": 0.5,
+        "base": 0.97
+       },
+       {
+        "x": 0.84,
+        "look": "worker",
+        "pose": "present",
+        "expr": "smirk",
+        "h": 0.44,
+        "base": 0.66,
+        "behind": true
+       }
+      ],
+      "labels": [
+       {
+        "text": "MEDIUM \u2248 LARGE?",
+        "x": 0.56,
+        "y": 0.84,
+        "style": "sign",
+        "size": 40,
+        "at": null
+       },
+       {
+        "text": "NOT AN ACCIDENT.",
+        "x": 0.56,
+        "y": 0.95,
+        "style": "burst",
+        "size": 35,
+        "at": 0
+       }
+      ],
+      "at": [
+       "accident"
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0,
+      "_t": [
+       4.32
+      ]
+     },
+     "end": 5.351270833333333
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "t0": 5.351,
+   "dur": 8.706,
+   "voice_at": 5.451,
+   "callouts": [],
+   "voice_dur": 8.406,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.17,
+        "look": "host",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.56,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "bars",
+       "title": "EXAMPLE PRICES (NOT REAL)",
+       "items": [
+        [
+         "SMALL",
+         7.5,
+         [
+          196,
+          196,
+          204
+         ],
+         "$7.50"
+        ],
+        [
+         "MEDIUM",
+         8.75,
+         [
+          240,
+          180,
+          60
+         ],
+         "$8.75"
+        ],
+        [
+         "LARGE",
+         9.25,
+         [
+          100,
+          190,
+          110
+         ],
+         "$9.25"
+        ]
+       ],
+       "at": [
+        0,
+        1,
+        2
+       ]
+      },
+      "at": [
+       "small",
+       "medium",
+       "large"
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0,
+      "_t": [
+       0.30000000000000004,
+       1.98,
+       4.119999999999999
+      ]
+     },
+     "end": 8.705625000000001
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "t0": 14.057,
+   "dur": 7.127,
+   "voice_at": 14.157,
+   "callouts": [],
+   "voice_dur": 6.827,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.17,
+        "look": "host",
+        "pose": "point",
+        "expr": "smirk",
+        "h": 0.56,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "bars",
+       "title": "EXAMPLE PRICES (NOT REAL)",
+       "items": [
+        [
+         "SMALL",
+         7.5,
+         [
+          196,
+          196,
+          204
+         ],
+         "$7.50"
+        ],
+        [
+         "MEDIUM",
+         8.75,
+         [
+          240,
+          180,
+          60
+         ],
+         "$8.75"
+        ],
+        [
+         "LARGE",
+         9.25,
+         [
+          100,
+          190,
+          110
+         ],
+         "$9.25"
+        ]
+       ]
+      },
+      "labels": [
+       {
+        "text": "JUST 50\u00a2 MORE!",
+        "x": 0.62,
+        "y": 0.74,
+        "style": "burst",
+        "size": 40,
+        "at": 0
+       }
+      ],
+      "at": [
+       "bargain"
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0,
+      "_t": [
+       2.52
+      ]
+     },
+     "end": 7.126666666666667
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "t0": 21.184,
+   "dur": 6.384,
+   "voice_at": 21.284,
+   "callouts": [],
+   "voice_dur": 6.084,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.17,
+        "look": "host",
+        "pose": "present",
+        "expr": "happy",
+        "h": 0.56,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "big",
+       "value": "THE DECOY\nEFFECT",
+       "sub": "HUBER, PAYNE & PUTO (1982)",
+       "color": [
+        230,
+        80,
+        80
+       ],
+       "at": [
+        0
+       ]
+      },
+      "at": [
+       "decoy"
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0,
+      "_t": [
+       1.92
+      ]
+     },
+     "end": 6.3836458333333335
+    }
+   ]
+  },
+  {
+   "id": "a5",
+   "t0": 27.567,
+   "dur": 6.012,
+   "voice_at": 27.667,
+   "callouts": [],
+   "voice_dur": 5.712,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "concession",
+      "people": [
+       {
+        "x": 0.2,
+        "look": "host",
+        "pose": "wave",
+        "expr": "happy",
+        "h": 0.5,
+        "base": 0.97
+       },
+       {
+        "x": 0.84,
+        "look": "worker",
+        "pose": "present",
+        "expr": "laugh",
+        "h": 0.44,
+        "base": 0.66,
+        "behind": true
+       }
+      ],
+      "props": [
+       {
+        "kind": "popcorn",
+        "x": 0.53,
+        "y": 0.51,
+        "s": 0.8
+       }
+      ],
+      "labels": [
+       {
+        "text": "MOST PROFITABLE THING IN THE BUILDING",
+        "x": 0.56,
+        "y": 0.84,
+        "style": "sign",
+        "size": 30,
+        "at": null
+       },
+       {
+        "text": "FOLLOW BEHIND THE PRICE",
+        "x": 0.56,
+        "y": 0.95,
+        "style": "dark",
+        "size": 28,
+        "at": null
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0
+     },
+     "end": 6.012125
+    }
+   ]
+  }
+ ]
+}

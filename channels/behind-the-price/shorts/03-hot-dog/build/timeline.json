@@ -1,0 +1,456 @@
+{
+ "total": 35.7869375,
+ "scenes": [
+  {
+   "id": "c1",
+   "t0": 0.0,
+   "dur": 5.633,
+   "voice_at": 0.0,
+   "callouts": [],
+   "voice_dur": 5.433,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "warehouse",
+      "people": [
+       {
+        "x": 0.2,
+        "look": "host",
+        "pose": "point",
+        "expr": "talk",
+        "h": 0.52,
+        "base": 0.99
+       }
+      ],
+      "labels": [
+       {
+        "text": "$1.50",
+        "x": 0.64,
+        "y": 0.14,
+        "style": "burst",
+        "size": 75,
+        "at": null
+       },
+       {
+        "text": "HOT DOG + SODA",
+        "x": 0.64,
+        "y": 0.32,
+        "style": "sign",
+        "size": 40,
+        "at": null
+       },
+       {
+        "text": "REPORTED PRICE SINCE THE 1980s",
+        "x": 0.62,
+        "y": 0.86,
+        "style": "dark",
+        "size": 30,
+        "at": 0
+       }
+      ],
+      "props": [
+       {
+        "kind": "hotdog",
+        "x": 0.58,
+        "y": 0.66,
+        "s": 1.5
+       },
+       {
+        "kind": "soda",
+        "x": 0.76,
+        "y": 0.66,
+        "s": 1.4
+       }
+      ],
+      "at": [
+       "since"
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0,
+      "_t": [
+       3.56
+      ]
+     },
+     "end": 5.633479166666667
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "t0": 5.633,
+   "dur": 8.659,
+   "voice_at": 5.733,
+   "callouts": [],
+   "voice_dur": 8.359,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.17,
+        "look": "host",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.56,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "bars",
+       "title": "THE COMBO VS. INFLATION",
+       "items": [
+        [
+         "1985 PRICE",
+         1.5,
+         [
+          196,
+          196,
+          204
+         ],
+         "$1.50"
+        ],
+        [
+         "2024 PRICE",
+         1.5,
+         [
+          100,
+          190,
+          110
+         ],
+         "$1.50"
+        ],
+        [
+         "1985 + INFLATION",
+         4.37,
+         [
+          230,
+          80,
+          80
+         ],
+         "$4.37"
+        ]
+       ],
+       "at": [
+        null,
+        0,
+        1
+       ]
+      },
+      "at": [
+       "1985",
+       "buying"
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0,
+      "_t": [
+       3.16,
+       4.4399999999999995
+      ]
+     },
+     "end": 8.659187500000002
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "t0": 14.293,
+   "dur": 6.43,
+   "voice_at": 14.393,
+   "callouts": [],
+   "voice_dur": 6.13,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "boardroom",
+      "people": [
+       {
+        "x": 0.17,
+        "look": "exec",
+        "pose": "point",
+        "expr": "talk",
+        "h": 0.6,
+        "base": 0.95
+       }
+      ],
+      "board": {
+       "kind": "big",
+       "value": "THE PRICE STAYS",
+       "sub": "CFO \u00b7 2024 EARNINGS CALL",
+       "color": [
+        100,
+        190,
+        110
+       ],
+       "at": [
+        0
+       ]
+      },
+      "at": [
+       "price"
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0,
+      "_t": [
+       5.06
+      ]
+     },
+     "end": 6.430083333333333
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "t0": 20.723,
+   "dur": 4.572,
+   "voice_at": 20.823,
+   "callouts": [],
+   "voice_dur": 4.272,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "warehouse",
+      "people": [
+       {
+        "x": 0.2,
+        "look": "host",
+        "pose": "shrug",
+        "expr": "worried",
+        "h": 0.52,
+        "base": 0.99
+       }
+      ],
+      "labels": [
+       {
+        "text": "DOES IT MAKE MONEY?",
+        "x": 0.62,
+        "y": 0.14,
+        "style": "sign",
+        "size": 40,
+        "at": null
+       },
+       {
+        "text": "WE DON'T KNOW.",
+        "x": 0.62,
+        "y": 0.3,
+        "style": "burst",
+        "size": 45,
+        "at": 0
+       },
+       {
+        "text": "NOT REPORTED SEPARATELY",
+        "x": 0.62,
+        "y": 0.86,
+        "style": "dark",
+        "size": 32,
+        "at": 1
+       }
+      ],
+      "props": [
+       {
+        "kind": "hotdog",
+        "x": 0.62,
+        "y": 0.66,
+        "s": 1.5
+       }
+      ],
+      "at": [
+       "know",
+       "break"
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0,
+      "_t": [
+       2.14,
+       3.4
+      ]
+     },
+     "end": 4.572479166666667
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "t0": 25.295,
+   "dur": 5.501,
+   "voice_at": 25.395,
+   "callouts": [],
+   "voice_dur": 5.201,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "warehouse",
+      "people": [
+       {
+        "x": 0.2,
+        "look": "host",
+        "pose": "idle",
+        "expr": "smirk",
+        "h": 0.52,
+        "base": 0.99
+       },
+       {
+        "x": 0.56,
+        "look": "fan",
+        "pose": "point",
+        "expr": "talk",
+        "h": 0.46,
+        "base": 0.99
+       },
+       {
+        "x": 0.82,
+        "look": "fan2",
+        "pose": "idle",
+        "expr": "laugh",
+        "h": 0.46,
+        "base": 0.99
+       }
+      ],
+      "labels": [
+       {
+        "text": "A PRICE THAT NEVER MOVES\nIS A STORY PEOPLE REPEAT",
+        "x": 0.6,
+        "y": 0.16,
+        "style": "sign",
+        "size": 35,
+        "at": 0
+       },
+       {
+        "text": "FREE ADVERTISING",
+        "x": 0.6,
+        "y": 0.36,
+        "style": "burst",
+        "size": 45,
+        "at": 1
+       }
+      ],
+      "props": [],
+      "at": [
+       "story",
+       "advertising"
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0,
+      "_t": [
+       1.8200000000000003,
+       3.44
+      ]
+     },
+     "end": 5.501270833333333
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "t0": 30.797,
+   "dur": 4.99,
+   "voice_at": 30.897,
+   "callouts": [],
+   "voice_dur": 4.69,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "warehouse",
+      "people": [
+       {
+        "x": 0.2,
+        "look": "host",
+        "pose": "point",
+        "expr": "smirk",
+        "h": 0.52,
+        "base": 0.99
+       }
+      ],
+      "labels": [
+       {
+        "text": "THE REAL PRODUCT",
+        "x": 0.64,
+        "y": 0.24,
+        "style": "sign",
+        "size": 45,
+        "at": null
+       },
+       {
+        "text": "THE HOT DOG\nSELLS THE CARD.",
+        "x": 0.62,
+        "y": 0.44,
+        "style": "burst",
+        "size": 40,
+        "at": 0
+       },
+       {
+        "text": "FULL BREAKDOWN ON THE CHANNEL",
+        "x": 0.62,
+        "y": 0.9,
+        "style": "dark",
+        "size": 30,
+        "at": 0
+       }
+      ],
+      "props": [
+       {
+        "kind": "card",
+        "x": 0.64,
+        "y": 0.74,
+        "s": 1.3,
+        "big": "MEMBER",
+        "label": "MEMBERSHIP"
+       }
+      ],
+      "at": [
+       "Full"
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0,
+      "_t": [
+       3.18
+      ]
+     },
+     "end": 4.9904375
+    }
+   ]
+  }
+ ]
+}

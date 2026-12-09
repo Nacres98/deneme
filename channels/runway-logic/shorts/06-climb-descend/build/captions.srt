@@ -1,0 +1,55 @@
+1
+00:00:00,000 --> 00:00:02,040
+What happens if two planes get too close
+
+2
+00:00:02,040 --> 00:00:03,040
+and nobody notices?
+
+3
+00:00:03,826 --> 00:00:07,145
+First, there's a controller watching both on radar,
+
+4
+00:00:08,006 --> 00:00:09,146
+but there's one more layer.
+
+5
+00:00:09,666 --> 00:00:11,346
+The planes can talk to each other.
+
+6
+00:00:11,974 --> 00:00:15,094
+A system called TCS tracks the planes around
+
+7
+00:00:15,094 --> 00:00:15,594
+you.
+
+8
+00:00:16,054 --> 00:00:18,474
+If two get too close, it tells one
+
+9
+00:00:18,474 --> 00:00:20,614
+pilot to climb and the other to descend.
+
+10
+00:00:21,422 --> 00:00:23,522
+The two instructions are coordinated, so both planes
+
+11
+00:00:23,522 --> 00:00:24,642
+never move the same way.
+
+12
+00:00:25,251 --> 00:00:27,731
+In the U.S., it's been required on airliners
+
+13
+00:00:27,731 --> 00:00:29,811
+since the early 1990s.
+
+14
+00:00:30,851 --> 00:00:32,371
+Follow runway logic for more.

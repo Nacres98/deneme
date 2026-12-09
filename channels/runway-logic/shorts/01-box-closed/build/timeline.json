@@ -1,0 +1,450 @@
+{
+ "total": 39.7343125,
+ "scenes": [
+  {
+   "id": "a1",
+   "t0": 0.0,
+   "dur": 7.027,
+   "voice_at": 0.0,
+   "callouts": [],
+   "voice_dur": 6.827,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "gate",
+      "people": [
+       {
+        "x": 0.5,
+        "look": "fan",
+        "pose": "hold",
+        "expr": "shock",
+        "h": 0.52,
+        "base": 0.97,
+        "hold": "phone"
+       }
+      ],
+      "labels": [
+       {
+        "text": "MONDAY $89",
+        "x": 0.24,
+        "y": 0.3,
+        "style": "tag",
+        "size": 45,
+        "at": null
+       },
+       {
+        "text": "TUESDAY $149",
+        "x": 0.76,
+        "y": 0.3,
+        "style": "red",
+        "size": 48,
+        "at": 0
+       },
+       {
+        "text": "EXAMPLE PRICES",
+        "x": 0.5,
+        "y": 0.9,
+        "style": "dark",
+        "size": 30,
+        "at": null
+       }
+      ],
+      "props": [],
+      "at": [
+       "Tuesday"
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0,
+      "_t": [
+       3.46
+      ]
+     },
+     "end": 7.026666666666667
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "t0": 7.027,
+   "dur": 4.294,
+   "voice_at": 7.127,
+   "callouts": [],
+   "voice_dur": 3.994,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "checkin",
+      "people": [
+       {
+        "x": 0.2,
+        "look": "juno",
+        "pose": "shrug",
+        "expr": "surprised",
+        "h": 0.56,
+        "base": 0.98
+       }
+      ],
+      "labels": [
+       {
+        "text": "DID THE AIRLINE\nRAISE THE PRICE?",
+        "x": 0.62,
+        "y": 0.62,
+        "style": "sign",
+        "size": 40,
+        "at": null
+       },
+       {
+        "text": "USUALLY, NO.",
+        "x": 0.62,
+        "y": 0.84,
+        "style": "burst",
+        "size": 45,
+        "at": 0
+       }
+      ],
+      "props": [],
+      "at": [
+       "Usually"
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0,
+      "_t": [
+       2.62
+      ]
+     },
+     "end": 4.293833333333334
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "t0": 11.321,
+   "dur": 7.22,
+   "voice_at": 11.421,
+   "callouts": [],
+   "voice_dur": 6.92,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.17,
+        "look": "juno",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.56,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "boxes",
+       "title": "EVERY FLIGHT, SPLIT INTO FARE BOXES",
+       "items": [
+        [
+         "Q",
+         "$89",
+         "",
+         "open"
+        ],
+        [
+         "M",
+         "$149",
+         "",
+         "open"
+        ],
+        [
+         "H",
+         "$219",
+         "",
+         "open"
+        ],
+        [
+         "B",
+         "$309",
+         "",
+         "open"
+        ],
+        [
+         "Y",
+         "$412",
+         "",
+         "open"
+        ]
+       ],
+       "at": [
+        null,
+        0,
+        0,
+        1,
+        1
+       ]
+      },
+      "labels": [
+       {
+        "text": "EXAMPLE PRICES",
+        "x": 0.6,
+        "y": 0.72,
+        "style": "dark",
+        "size": 30,
+        "at": null
+       }
+      ],
+      "at": [
+       "price",
+       "letter"
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0,
+      "_t": [
+       4.8999999999999995,
+       5.9399999999999995
+      ]
+     },
+     "end": 7.219562499999999
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "t0": 18.54,
+   "dur": 7.916,
+   "voice_at": 18.64,
+   "callouts": [],
+   "voice_dur": 7.616,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.17,
+        "look": "juno",
+        "pose": "point",
+        "expr": "surprised",
+        "h": 0.56,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "boxes",
+       "title": "THE CHEAPEST BOX SELLS OUT",
+       "items": [
+        [
+         "Q",
+         "$89",
+         "",
+         "closed"
+        ],
+        [
+         "M",
+         "$149",
+         "",
+         "next"
+        ],
+        [
+         "H",
+         "$219",
+         "",
+         "open"
+        ],
+        [
+         "B",
+         "$309",
+         "",
+         "open"
+        ],
+        [
+         "Y",
+         "$412",
+         "",
+         "open"
+        ]
+       ]
+      },
+      "labels": [
+       {
+        "text": "EXAMPLE PRICES",
+        "x": 0.6,
+        "y": 0.72,
+        "style": "dark",
+        "size": 30,
+        "at": null
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0
+     },
+     "end": 7.916145833333333
+    }
+   ]
+  },
+  {
+   "id": "a5",
+   "t0": 26.456,
+   "dur": 5.362,
+   "voice_at": 26.556,
+   "callouts": [],
+   "voice_dur": 5.062,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.17,
+        "look": "juno",
+        "pose": "point",
+        "expr": "smirk",
+        "h": 0.56,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "big",
+       "value": "NOT A PRICE HIKE.\nA BOX CLOSED.",
+       "color": [
+        230,
+        80,
+        80
+       ]
+      },
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0
+     },
+     "end": 5.361958333333333
+    }
+   ]
+  },
+  {
+   "id": "a6",
+   "t0": 31.818,
+   "dur": 7.916,
+   "voice_at": 31.918,
+   "callouts": [],
+   "voice_dur": 7.616,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.17,
+        "look": "juno",
+        "pose": "wave",
+        "expr": "happy",
+        "h": 0.56,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "boxes",
+       "title": "BOOK BEFORE THE BOX CLOSES",
+       "items": [
+        [
+         "Q",
+         "$89",
+         "",
+         "next"
+        ],
+        [
+         "M",
+         "$149",
+         "",
+         "open"
+        ],
+        [
+         "H",
+         "$219",
+         "",
+         "open"
+        ],
+        [
+         "B",
+         "$309",
+         "",
+         "open"
+        ],
+        [
+         "Y",
+         "$412",
+         "",
+         "open"
+        ]
+       ]
+      },
+      "labels": [
+       {
+        "text": "EXAMPLE PRICES",
+        "x": 0.6,
+        "y": 0.72,
+        "style": "dark",
+        "size": 30,
+        "at": null
+       },
+       {
+        "text": "FULL BREAKDOWN ON THE CHANNEL",
+        "x": 0.6,
+        "y": 0.86,
+        "style": "dark",
+        "size": 30,
+        "at": 0
+       }
+      ],
+      "at": [
+       "Full"
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0,
+      "_t": [
+       5.859999999999999
+      ]
+     },
+     "end": 7.916145833333333
+    }
+   ]
+  }
+ ]
+}

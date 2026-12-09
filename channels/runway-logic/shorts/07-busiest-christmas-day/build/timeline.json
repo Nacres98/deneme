@@ -1,0 +1,679 @@
+{
+ "total": 46.800333333333334,
+ "scenes": [
+  {
+   "id": "a1",
+   "t0": 0.0,
+   "dur": 6.662,
+   "voice_at": 0.1,
+   "callouts": [],
+   "voice_dur": 6.362,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "studio",
+      "props": [
+       {
+        "kind": "calendar",
+        "x": 0.14,
+        "y": 0.5,
+        "s": 1.25,
+        "month": "WED",
+        "label": "23"
+       },
+       {
+        "kind": "calendar",
+        "x": 0.32,
+        "y": 0.5,
+        "s": 1.25,
+        "month": "THU",
+        "label": "24"
+       },
+       {
+        "kind": "calendar",
+        "x": 0.5,
+        "y": 0.5,
+        "s": 1.25,
+        "month": "FRI",
+        "label": "25"
+       },
+       {
+        "kind": "calendar",
+        "x": 0.68,
+        "y": 0.5,
+        "s": 1.25,
+        "month": "SAT",
+        "label": "26"
+       },
+       {
+        "kind": "calendar",
+        "x": 0.86,
+        "y": 0.5,
+        "s": 1.25,
+        "month": "SUN",
+        "label": "27"
+       }
+      ],
+      "people": [
+       {
+        "x": 0.3,
+        "look": "fan",
+        "pose": "hold",
+        "expr": "happy",
+        "h": 0.28,
+        "base": 0.98,
+        "hold": "suitcase"
+       },
+       {
+        "x": 0.5,
+        "look": "juno",
+        "pose": "point",
+        "expr": "talk",
+        "h": 0.3,
+        "base": 0.98
+       },
+       {
+        "x": 0.72,
+        "look": "fan3",
+        "pose": "idle",
+        "expr": "happy",
+        "h": 0.28,
+        "base": 0.98
+       }
+      ],
+      "labels": [
+       {
+        "text": "CHRISTMAS 2026",
+        "x": 0.5,
+        "y": 0.1,
+        "style": "sign",
+        "size": 38,
+        "at": null
+       },
+       {
+        "text": "CHRISTMAS",
+        "x": 0.5,
+        "y": 0.565,
+        "style": "tag",
+        "size": 28,
+        "at": 0,
+        "color": [
+         200,
+         245,
+         200
+        ]
+       },
+       {
+        "text": "SUNDAY AFTER",
+        "x": 0.86,
+        "y": 0.565,
+        "style": "red",
+        "size": 28,
+        "at": 1
+       }
+      ],
+      "at": [
+       "Christmas",
+       "Sunday"
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0,
+      "_t": [
+       1.4,
+       5.18
+      ]
+     },
+     "end": 6.662270833333333
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "t0": 6.662,
+   "dur": 9.681,
+   "voice_at": 6.762,
+   "callouts": [],
+   "voice_dur": 9.381,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "gate",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "fan",
+        "pose": "idle",
+        "expr": "worried",
+        "h": 0.36,
+        "base": 0.97
+       },
+       {
+        "x": 0.28500000000000003,
+        "look": "fan2",
+        "pose": "idle",
+        "expr": "normal",
+        "h": 0.36,
+        "base": 0.97
+       },
+       {
+        "x": 0.43,
+        "look": "fan3",
+        "pose": "idle",
+        "expr": "surprised",
+        "h": 0.36,
+        "base": 0.97
+       },
+       {
+        "x": 0.575,
+        "look": "juno",
+        "pose": "idle",
+        "expr": "talk",
+        "h": 0.36,
+        "base": 0.97
+       },
+       {
+        "x": 0.72,
+        "look": "suit",
+        "pose": "idle",
+        "expr": "worried",
+        "h": 0.36,
+        "base": 0.97
+       },
+       {
+        "x": 0.865,
+        "look": "kid",
+        "pose": "idle",
+        "expr": "happy",
+        "h": 0.36,
+        "base": 0.97
+       }
+      ],
+      "labels": [
+       {
+        "text": "SUN, DEC 28",
+        "x": 0.5,
+        "y": 0.1,
+        "style": "sign",
+        "size": 42,
+        "at": 0
+       },
+       {
+        "text": "2.86M TRAVELERS",
+        "x": 0.5,
+        "y": 0.26,
+        "style": "burst",
+        "size": 45,
+        "at": 1
+       },
+       {
+        "text": "TSA FORECAST \u00b7 2025 HOLIDAY SEASON",
+        "x": 0.5,
+        "y": 0.42,
+        "style": "dark",
+        "size": 28,
+        "at": null
+       }
+      ],
+      "props": [],
+      "at": [
+       "Sunday",
+       "million"
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0,
+      "_t": [
+       4.199999999999999,
+       8.16
+      ]
+     },
+     "end": 9.680875
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "t0": 16.343,
+   "dur": 6.384,
+   "voice_at": 16.443,
+   "callouts": [],
+   "voice_dur": 6.084,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "gate",
+      "people": [
+       {
+        "x": 0.1,
+        "look": "fan",
+        "pose": "idle",
+        "expr": "normal",
+        "h": 0.32,
+        "base": 0.97
+       },
+       {
+        "x": 0.2,
+        "look": "fan2",
+        "pose": "idle",
+        "expr": "worried",
+        "h": 0.32,
+        "base": 0.97
+       },
+       {
+        "x": 0.30000000000000004,
+        "look": "fan3",
+        "pose": "idle",
+        "expr": "normal",
+        "h": 0.32,
+        "base": 0.97
+       },
+       {
+        "x": 0.4,
+        "look": "suit",
+        "pose": "idle",
+        "expr": "worried",
+        "h": 0.32,
+        "base": 0.97
+       },
+       {
+        "x": 0.5,
+        "look": "kid",
+        "pose": "idle",
+        "expr": "normal",
+        "h": 0.32,
+        "base": 0.97
+       },
+       {
+        "x": 0.6,
+        "look": "fan",
+        "pose": "idle",
+        "expr": "worried",
+        "h": 0.32,
+        "base": 0.97
+       },
+       {
+        "x": 0.7000000000000001,
+        "look": "fan3",
+        "pose": "idle",
+        "expr": "normal",
+        "h": 0.32,
+        "base": 0.97
+       },
+       {
+        "x": 0.8,
+        "look": "suit2",
+        "pose": "idle",
+        "expr": "worried",
+        "h": 0.32,
+        "base": 0.97
+       },
+       {
+        "x": 0.9,
+        "look": "fan2",
+        "pose": "idle",
+        "expr": "normal",
+        "h": 0.32,
+        "base": 0.97
+       }
+      ],
+      "labels": [
+       {
+        "text": "EVERYONE HEADS HOME\nTHE SAME WEEKEND",
+        "x": 0.5,
+        "y": 0.18,
+        "style": "burst",
+        "size": 38,
+        "at": 0
+       }
+      ],
+      "props": [],
+      "at": [
+       "Millions"
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0,
+      "_t": [
+       1.6800000000000002
+      ]
+     },
+     "end": 6.3836458333333335
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "t0": 22.727,
+   "dur": 10.981,
+   "voice_at": 22.827,
+   "callouts": [],
+   "voice_dur": 10.681,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "studio",
+      "props": [
+       {
+        "kind": "calendar",
+        "x": 0.14,
+        "y": 0.5,
+        "s": 1.25,
+        "month": "WED",
+        "label": "23"
+       },
+       {
+        "kind": "calendar",
+        "x": 0.32,
+        "y": 0.5,
+        "s": 1.25,
+        "month": "THU",
+        "label": "24"
+       },
+       {
+        "kind": "calendar",
+        "x": 0.5,
+        "y": 0.5,
+        "s": 1.25,
+        "month": "FRI",
+        "label": "25"
+       },
+       {
+        "kind": "calendar",
+        "x": 0.68,
+        "y": 0.5,
+        "s": 1.25,
+        "month": "SAT",
+        "label": "26"
+       },
+       {
+        "kind": "calendar",
+        "x": 0.86,
+        "y": 0.5,
+        "s": 1.25,
+        "month": "SUN",
+        "label": "27"
+       }
+      ],
+      "people": [
+       {
+        "x": 0.3,
+        "look": "fan",
+        "pose": "hold",
+        "expr": "happy",
+        "h": 0.28,
+        "base": 0.98,
+        "hold": "suitcase"
+       },
+       {
+        "x": 0.5,
+        "look": "juno",
+        "pose": "point",
+        "expr": "talk",
+        "h": 0.3,
+        "base": 0.98
+       },
+       {
+        "x": 0.72,
+        "look": "fan3",
+        "pose": "idle",
+        "expr": "happy",
+        "h": 0.28,
+        "base": 0.98
+       }
+      ],
+      "labels": [
+       {
+        "text": "CHRISTMAS 2026 \u00b7 OUR ESTIMATE",
+        "x": 0.5,
+        "y": 0.1,
+        "style": "sign",
+        "size": 38,
+        "at": null
+       },
+       {
+        "text": "CHRISTMAS",
+        "x": 0.5,
+        "y": 0.565,
+        "style": "tag",
+        "size": 28,
+        "at": 0,
+        "color": [
+         200,
+         245,
+         200
+        ]
+       },
+       {
+        "text": "LIKELY BUSIEST",
+        "x": 0.86,
+        "y": 0.565,
+        "style": "red",
+        "size": 28,
+        "at": 1
+       }
+      ],
+      "at": [
+       "Friday",
+       "wave"
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0,
+      "_t": [
+       1.6600000000000001,
+       3.3
+      ]
+     },
+     "end": 10.9811875
+    }
+   ]
+  },
+  {
+   "id": "a5",
+   "t0": 33.708,
+   "dur": 7.638,
+   "voice_at": 33.808,
+   "callouts": [],
+   "voice_dur": 7.338,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "studio",
+      "props": [
+       {
+        "kind": "calendar",
+        "x": 0.14,
+        "y": 0.5,
+        "s": 1.25,
+        "month": "FRI",
+        "label": "18"
+       },
+       {
+        "kind": "calendar",
+        "x": 0.32,
+        "y": 0.5,
+        "s": 1.25,
+        "month": "SAT",
+        "label": "19"
+       },
+       {
+        "kind": "calendar",
+        "x": 0.5,
+        "y": 0.5,
+        "s": 1.25,
+        "month": "SUN",
+        "label": "20"
+       },
+       {
+        "kind": "calendar",
+        "x": 0.68,
+        "y": 0.5,
+        "s": 1.25,
+        "month": "MON",
+        "label": "21"
+       },
+       {
+        "kind": "calendar",
+        "x": 0.86,
+        "y": 0.5,
+        "s": 1.25,
+        "month": "TUE",
+        "label": "22"
+       }
+      ],
+      "people": [
+       {
+        "x": 0.3,
+        "look": "fan",
+        "pose": "hold",
+        "expr": "happy",
+        "h": 0.28,
+        "base": 0.98,
+        "hold": "suitcase"
+       },
+       {
+        "x": 0.5,
+        "look": "juno",
+        "pose": "point",
+        "expr": "talk",
+        "h": 0.3,
+        "base": 0.98
+       },
+       {
+        "x": 0.72,
+        "look": "fan3",
+        "pose": "idle",
+        "expr": "happy",
+        "h": 0.28,
+        "base": 0.98
+       }
+      ],
+      "labels": [
+       {
+        "text": "THE WEEKEND BEFORE",
+        "x": 0.5,
+        "y": 0.1,
+        "style": "sign",
+        "size": 38,
+        "at": null
+       },
+       {
+        "text": "BUSY",
+        "x": 0.14,
+        "y": 0.565,
+        "style": "red",
+        "size": 28,
+        "at": 1
+       },
+       {
+        "text": "BUSY",
+        "x": 0.5,
+        "y": 0.565,
+        "style": "red",
+        "size": 28,
+        "at": 1
+       }
+      ],
+      "at": [
+       "weekend",
+       "busiest"
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0,
+      "_t": [
+       3.7399999999999998,
+       5.84
+      ]
+     },
+     "end": 7.637520833333333
+    }
+   ]
+  },
+  {
+   "id": "a6",
+   "t0": 41.346,
+   "dur": 5.455,
+   "voice_at": 41.446,
+   "callouts": [],
+   "voice_dur": 5.155,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "gate",
+      "people": [
+       {
+        "x": 0.5,
+        "look": "juno",
+        "pose": "wave",
+        "expr": "happy",
+        "h": 0.52,
+        "base": 0.97
+       }
+      ],
+      "labels": [
+       {
+        "text": "QUIETEST DAY?\nNEXT SHORT",
+        "x": 0.24,
+        "y": 0.3,
+        "style": "sign",
+        "size": 38,
+        "at": null
+       },
+       {
+        "text": "FOLLOW RUNWAY LOGIC",
+        "x": 0.76,
+        "y": 0.3,
+        "style": "burst",
+        "size": 38,
+        "at": null
+       }
+      ],
+      "props": [],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0
+     },
+     "end": 5.454833333333333
+    }
+   ]
+  }
+ ]
+}

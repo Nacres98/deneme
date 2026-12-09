@@ -1,0 +1,321 @@
+{
+ "total": 35.2511875,
+ "scenes": [
+  {
+   "id": "a1",
+   "t0": 0.0,
+   "dur": 5.63,
+   "voice_at": 0.0,
+   "callouts": [],
+   "voice_dur": 5.48,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "sky",
+      "props": [
+       {
+        "kind": "jet",
+        "x": 0.3,
+        "y": 0.4,
+        "s": 0.7
+       },
+       {
+        "kind": "jet",
+        "x": 0.7,
+        "y": 0.62,
+        "s": 0.7,
+        "flip": true
+       }
+      ],
+      "labels": [
+       {
+        "text": "1956",
+        "x": 0.5,
+        "y": 0.12,
+        "style": "burst",
+        "size": 55,
+        "at": null
+       },
+       {
+        "text": "MUCH OF THE SKY:\nNO AIR TRAFFIC CONTROL",
+        "x": 0.5,
+        "y": 0.84,
+        "style": "sign",
+        "size": 35,
+        "at": null
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "tint": "sepia",
+      "zoom": 1.0
+     },
+     "end": 5.629916666666667
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "t0": 5.63,
+   "dur": 4.619,
+   "voice_at": 5.73,
+   "callouts": [],
+   "voice_dur": 4.319,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "apron",
+      "people": [
+       {
+        "x": 0.82,
+        "look": "pilot",
+        "pose": "wave",
+        "expr": "happy",
+        "h": 0.4,
+        "base": 0.99
+       }
+      ],
+      "labels": [
+       {
+        "text": "JUNE 30, 1956 \u00b7 LOS ANGELES",
+        "x": 0.5,
+        "y": 0.1,
+        "style": "sign",
+        "size": 38,
+        "at": null
+       },
+       {
+        "text": "TWO AIRLINERS,\nMINUTES APART",
+        "x": 0.3,
+        "y": 0.48,
+        "style": "tag",
+        "size": 38,
+        "at": null
+       }
+      ],
+      "props": [
+       {
+        "kind": "jet",
+        "x": 0.36,
+        "y": 0.72,
+        "s": 0.8
+       }
+      ],
+      "tint": "sepia",
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0
+     },
+     "end": 4.618916666666666
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "t0": 10.249,
+   "dur": 4.433,
+   "voice_at": 10.349,
+   "callouts": [],
+   "voice_dur": 4.133,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "sky",
+      "props": [
+       {
+        "kind": "jet",
+        "x": 0.28,
+        "y": 0.36,
+        "s": 0.7
+       },
+       {
+        "kind": "jet",
+        "x": 0.62,
+        "y": 0.58,
+        "s": 0.7
+       }
+      ],
+      "labels": [
+       {
+        "text": "OFF THE AIRWAYS",
+        "x": 0.5,
+        "y": 0.12,
+        "style": "sign",
+        "size": 42,
+        "at": 0
+       },
+       {
+        "text": "PILOTS: LOOK OUT\nFOR EACH OTHER",
+        "x": 0.5,
+        "y": 0.84,
+        "style": "tag",
+        "size": 38,
+        "at": null
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "tint": "sepia",
+      "at": [
+       "airways"
+      ],
+      "zoom": 1.0,
+      "_t": [
+       1.3400000000000003
+      ]
+     },
+     "end": 4.433166666666667
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "t0": 14.682,
+   "dur": 7.173,
+   "voice_at": 14.782,
+   "callouts": [],
+   "voice_dur": 6.873,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "sky",
+      "props": [
+       {
+        "kind": "jet",
+        "x": 0.42,
+        "y": 0.48,
+        "s": 0.7
+       },
+       {
+        "kind": "jet",
+        "x": 0.6,
+        "y": 0.56,
+        "s": 0.7,
+        "flip": true
+       }
+      ],
+      "labels": [
+       {
+        "text": "OVER THE GRAND CANYON",
+        "x": 0.5,
+        "y": 0.12,
+        "style": "sign",
+        "size": 40,
+        "at": 0
+       },
+       {
+        "text": "128 PEOPLE KILLED",
+        "x": 0.5,
+        "y": 0.84,
+        "style": "red",
+        "size": 42,
+        "at": 1
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "tint": "sepia",
+      "at": [
+       "collided",
+       "All"
+      ],
+      "zoom": 1.0,
+      "_t": [
+       2.2,
+       3.7
+      ]
+     },
+     "end": 7.173125
+    }
+   ]
+  },
+  {
+   "id": "a5",
+   "t0": 21.855,
+   "dur": 13.396,
+   "voice_at": 21.955,
+   "callouts": [],
+   "voice_dur": 13.096,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "boardroom",
+      "people": [
+       {
+        "x": 0.17,
+        "look": "juno",
+        "pose": "point",
+        "expr": "talk",
+        "h": 0.6,
+        "base": 0.95
+       }
+      ],
+      "board": {
+       "kind": "big",
+       "value": "1958: THE FAA",
+       "sub": "FEDERAL AVIATION AGENCY \u00b7 CREATED BY CONGRESS",
+       "color": [
+        70,
+        120,
+        200
+       ],
+       "at": [
+        0
+       ]
+      },
+      "labels": [
+       {
+        "text": "FOLLOW RUNWAY LOGIC",
+        "x": 0.6,
+        "y": 0.88,
+        "style": "dark",
+        "size": 30,
+        "at": null
+       }
+      ],
+      "at": [
+       "Congress"
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0,
+      "_t": [
+       1.52
+      ]
+     },
+     "end": 13.396062500000001
+    }
+   ]
+  }
+ ]
+}

@@ -82,10 +82,11 @@
       "y": 0.95,
       "style": "burst",
       "size": 35,
-      "at": 0
+      "at": 1
      }
     ],
     "at": [
+     null,
      "accident"
     ],
     "cam": {
@@ -331,5 +332,8 @@
   }
  ],
  "callouts": false,
- "brand_mark": false
+ "brand_mark": false,
+ "sub_fix": {
+  "notice": "noticed"
+ }
 }

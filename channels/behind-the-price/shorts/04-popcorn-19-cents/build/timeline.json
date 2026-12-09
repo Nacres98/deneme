@@ -1,0 +1,352 @@
+{
+ "total": 33.81154166666667,
+ "scenes": [
+  {
+   "id": "a1",
+   "t0": 0.0,
+   "dur": 7.441,
+   "voice_at": 0.0,
+   "callouts": [],
+   "voice_dur": 7.291,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "boardroom",
+      "people": [
+       {
+        "x": 0.17,
+        "look": "host",
+        "pose": "point",
+        "expr": "talk",
+        "h": 0.6,
+        "base": 0.95
+       }
+      ],
+      "board": {
+       "kind": "split",
+       "title": "EVERY $1 OF POPCORN & SODA AT AMC",
+       "parts": [
+        [
+         "FOOD",
+         19,
+         [
+          240,
+          180,
+          60
+         ]
+        ],
+        [
+         "THE REST",
+         81,
+         [
+          100,
+          190,
+          110
+         ]
+        ]
+       ],
+       "at": [
+        0,
+        0
+       ]
+      },
+      "at": [
+       "food"
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0,
+      "_t": [
+       4.26
+      ]
+     },
+     "end": 7.441083333333333
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "t0": 7.441,
+   "dur": 5.733,
+   "voice_at": 7.541,
+   "callouts": [],
+   "voice_dur": 5.433,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "boxoffice",
+      "people": [
+       {
+        "x": 0.4,
+        "look": "worker2",
+        "pose": "idle",
+        "expr": "happy",
+        "h": 0.17,
+        "base": 0.635,
+        "behind": true
+       },
+       {
+        "x": 0.2,
+        "look": "fan",
+        "pose": "hold",
+        "expr": "worried",
+        "h": 0.46,
+        "base": 0.97,
+        "hold": "ticket"
+       },
+       {
+        "x": 0.84,
+        "look": "suit2",
+        "pose": "hold",
+        "expr": "smirk",
+        "h": 0.5,
+        "base": 0.97,
+        "hold": "money",
+        "at": 0
+       }
+      ],
+      "labels": [
+       {
+        "text": "~51\u00a2 STAYS",
+        "x": 0.38,
+        "y": 0.86,
+        "style": "tag",
+        "size": 38,
+        "at": null
+       },
+       {
+        "text": "~49\u00a2 TO THE STUDIO",
+        "x": 0.7,
+        "y": 0.42,
+        "style": "red",
+        "size": 38,
+        "at": 0
+       }
+      ],
+      "at": [
+       "half"
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0,
+      "_t": [
+       1.6400000000000001
+      ]
+     },
+     "end": 5.733479166666666
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "t0": 13.175,
+   "dur": 7.08,
+   "voice_at": 13.275,
+   "callouts": [],
+   "voice_dur": 6.78,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "auditorium",
+      "people": [
+       {
+        "x": 0.17,
+        "look": "host",
+        "pose": "hold",
+        "expr": "happy",
+        "h": 0.56,
+        "base": 1.02,
+        "hold": "popcorn"
+       }
+      ],
+      "labels": [
+       {
+        "text": "THE MOVIE BRINGS YOU IN",
+        "x": 0.56,
+        "y": 0.2,
+        "style": "dark",
+        "size": 40,
+        "at": null
+       },
+       {
+        "text": "THE POPCORN\nPAYS THE BILLS",
+        "x": 0.6,
+        "y": 0.62,
+        "style": "burst",
+        "size": 40,
+        "at": 0
+       }
+      ],
+      "at": [
+       "popcorn"
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0,
+      "_t": [
+       5.239999999999999
+      ]
+     },
+     "end": 7.080229166666666
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "t0": 20.255,
+   "dur": 6.662,
+   "voice_at": 20.355,
+   "callouts": [],
+   "voice_dur": 6.362,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "oldstreet",
+      "tint": "sepia",
+      "people": [
+       {
+        "x": 0.5,
+        "look": "seller",
+        "pose": "hold",
+        "expr": "happy",
+        "h": 0.48,
+        "base": 0.97,
+        "hold": "popcorn"
+       },
+       {
+        "x": 0.24,
+        "look": "old",
+        "pose": "idle",
+        "expr": "sad",
+        "h": 0.5,
+        "base": 0.97
+       },
+       {
+        "x": 0.76,
+        "look": "oldlady",
+        "pose": "idle",
+        "expr": "happy",
+        "h": 0.48,
+        "base": 0.97
+       }
+      ],
+      "labels": [
+       {
+        "text": "THE GREAT DEPRESSION",
+        "x": 0.5,
+        "y": 0.1,
+        "style": "dark",
+        "size": 38,
+        "at": 0
+       },
+       {
+        "text": "5\u201310\u00a2 A BAG",
+        "x": 0.5,
+        "y": 0.36,
+        "style": "sign",
+        "size": 40,
+        "at": null
+       }
+      ],
+      "at": [
+       "Depression"
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0,
+      "_t": [
+       1.7200000000000002
+      ]
+     },
+     "end": 6.662270833333333
+    }
+   ]
+  },
+  {
+   "id": "a5",
+   "t0": 26.917,
+   "dur": 6.894,
+   "voice_at": 27.017,
+   "callouts": [],
+   "voice_dur": 6.594,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "concession",
+      "people": [
+       {
+        "x": 0.2,
+        "look": "host",
+        "pose": "wave",
+        "expr": "happy",
+        "h": 0.5,
+        "base": 0.97
+       },
+       {
+        "x": 0.84,
+        "look": "worker",
+        "pose": "present",
+        "expr": "smirk",
+        "h": 0.44,
+        "base": 0.66,
+        "behind": true
+       }
+      ],
+      "props": [
+       {
+        "kind": "popcorn",
+        "x": 0.53,
+        "y": 0.51,
+        "s": 0.8
+       }
+      ],
+      "labels": [
+       {
+        "text": "FOLLOW BEHIND THE PRICE",
+        "x": 0.56,
+        "y": 0.9,
+        "style": "red",
+        "size": 38,
+        "at": null
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0
+     },
+     "end": 6.894479166666667
+    }
+   ]
+  }
+ ]
+}

@@ -120,7 +120,7 @@ V = {
     },
     "05-medium-trap": {
         "a1": dict(type="illo", set="concession", people=[guy(0.2, M, "think", "surprised", 0.5), counter_worker(0.84)],
-                   labels=[lab("MEDIUM ≈ LARGE?", 0.56, 0.84, "sign", 32), lab("NOT AN ACCIDENT.", 0.56, 0.95, "burst", 28, 0)], at=["accident"]),
+                   labels=[lab("MEDIUM ≈ LARGE?", 0.56, 0.84, "sign", 32), lab("NOT AN ACCIDENT.", 0.56, 0.95, "burst", 28, 1)], at=[None, "accident"]),
         "a2": wb(dict(kind="bars", title="EXAMPLE PRICES (NOT REAL)", items=[["SMALL", 7.50, GREY, "$7.50"], ["MEDIUM", 8.75, GOLD, "$8.75"], ["LARGE", 9.25, GREEN, "$9.25"]],
                       at=[0, 1, 2]), at=["small", "medium", "large"]),
         "a3": wb(dict(kind="bars", title="EXAMPLE PRICES (NOT REAL)", items=[["SMALL", 7.50, GREY, "$7.50"], ["MEDIUM", 8.75, GOLD, "$8.75"], ["LARGE", 9.25, GREEN, "$9.25"]]),
