@@ -1987,20 +1987,12 @@
     ],
     "labels": [
      {
-      "text": "RECORD: 3.13M\nSCREENED IN ONE DAY",
+      "text": "RECORD: 3.13M SCREENED\nSUNDAY AFTER THANKSGIVING 2025",
       "x": 0.5,
-      "y": 0.48,
+      "y": 0.47,
       "style": "burst",
-      "size": 34,
+      "size": 30,
       "at": 0
-     },
-     {
-      "text": "SUNDAY AFTER THANKSGIVING 2025",
-      "x": 0.5,
-      "y": 0.9,
-      "style": "dark",
-      "size": 26,
-      "at": null
      }
     ],
     "at": [

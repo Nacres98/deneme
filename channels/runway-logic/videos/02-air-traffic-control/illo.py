@@ -126,7 +126,7 @@ V = {
               [lab("SUMMER THUNDERSTORMS\nCLOSE CHUNKS OF SKY", 0.5, 0.86, "red", 32, 0)]),
     "b5": dict(type="illo", set="checkin", people=[guy(0.12 + i * 0.13, lk, "idle", ex, 0.38, 0.95) for i, (lk, ex) in enumerate(
         [("fan", "happy"), ("fan2", "normal"), ("suit", "worried"), ("fan3", "surprised"), ("old", "normal"), ("kid", "happy")])] + [guy(0.9, J, "pointl", "surprised", 0.5, 0.99)],
-                labels=[lab("RECORD: 3.13M\nSCREENED IN ONE DAY", 0.5, 0.48, "burst", 34, 0), lab("SUNDAY AFTER THANKSGIVING 2025", 0.5, 0.9, "dark", 26)]),
+                labels=[lab("RECORD: 3.13M SCREENED\nSUNDAY AFTER THANKSGIVING 2025", 0.5, 0.47, "burst", 30, 0)]),
     "c1": dict(type="illo", set="radar", props=blips(14), people=CONSOLE + [guy(0.14, J, "think", "happy", 0.6, 0.98)],
                labels=[lab("WHO'S WATCHING?", 0.62, 0.72, "sign", 38)]),
     "c2": wb(dict(kind="bars", title="FAA CERTIFIED CONTROLLERS · SPRING 2026", items=[["ON THE JOB", 11000, BLUE_, "~11,000"], ["FAA'S OWN TARGET", 12500, GREEN, "12,500+"]], at=[0, 1])),

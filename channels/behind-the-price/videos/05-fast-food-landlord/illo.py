@@ -73,7 +73,7 @@ V = {
                 labels=[lab("BIG CITY: PRICIER SPACE & CREW", 0.6, 0.16, "tag", 30, 0), lab("HIGHWAY STOP, NO RIVALS: PRICIER TOO", 0.6, 0.3, "tag", 28, 1)]),
     "s17": bar([lab("CUSTOMERS SKIP MEALS", 0.36, 0.76, "red", 30, 1), lab("CHAINS FIGHT BACK", 0.36, 0.88, "sign", 30, 2)], expr="worried"),
     "s18": wb(dict(kind="big", value="~15% CHEAPER", sub="EXTRA VALUE MEALS (2025) VS. BUYING EACH ITEM ON ITS OWN", color=GREEN)),
-    "s19": bar([lab("1. CHECK THE APP DEALS", 0.36, 0.7, "sign", 26, 0), lab("2. COMPARE NEARBY LOCATIONS", 0.36, 0.8, "sign", 26, 1), lab("3. A LOCAL OWNER SET THAT PRICE", 0.36, 0.9, "sign", 26, 2)],
+    "s19": bar([lab("1. CHECK THE APP DEALS", 0.36, 0.56, "sign", 26, 0), lab("2. COMPARE NEARBY LOCATIONS", 0.36, 0.66, "sign", 26, 1), lab("3. A LOCAL OWNER SET THAT PRICE", 0.36, 0.76, "sign", 26, 2)],
                pose="hold", expr="happy", worker=False, props=[], hold="phone"),
     "s20": lot([lab("SELLS BURGERS. OWNS THE GROUND.", 0.5, 0.1, "burst", 32)], pose="point", expr="smirk"),
     "s21": lot([lab("SUBSCRIBE\nBEHIND THE PRICE", 0.5, 0.12, "red", 36)], pose="wave", expr="happy"),

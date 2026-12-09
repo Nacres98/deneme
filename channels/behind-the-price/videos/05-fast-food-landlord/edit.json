@@ -1177,7 +1177,7 @@
      {
       "text": "1. CHECK THE APP DEALS",
       "x": 0.36,
-      "y": 0.7,
+      "y": 0.56,
       "style": "sign",
       "size": 26,
       "at": 0
@@ -1185,7 +1185,7 @@
      {
       "text": "2. COMPARE NEARBY LOCATIONS",
       "x": 0.36,
-      "y": 0.8,
+      "y": 0.66,
       "style": "sign",
       "size": 26,
       "at": 1
@@ -1193,7 +1193,7 @@
      {
       "text": "3. A LOCAL OWNER SET THAT PRICE",
       "x": 0.36,
-      "y": 0.9,
+      "y": 0.76,
       "style": "sign",
       "size": 26,
       "at": 2

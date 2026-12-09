@@ -546,7 +546,7 @@ def prop(p, kind, x, y, s=1.0, **kw):
     elif kind == "box":  # cardboard box with a letter
         w, h = 90 * k, 80 * k
         p.pbox(cx - w / 2, by - h, cx + w / 2, by, kw.get("color", (214, 170, 110)), r=4 * k)
-        p.d.text((cx, by - h / 2), kw.get("label", "Y"), font=F(40 * k, "Black"), fill=INK, anchor="mm")
+        p.d.text((cx, by - h / 2), kw.get("label", ""), font=F(40 * k, "Black"), fill=INK, anchor="mm")
     elif kind == "film":  # film reel
         R = 60 * k
         p.d.ellipse((cx - R, by - 2 * R, cx + R, by), fill=(60, 60, 70), outline=INK, width=p.ow)
@@ -1481,17 +1481,45 @@ def _static(v, W, H):
 WARNED = set()
 
 
+SUB_BAND = (0.2, 0.82, 0.8, 0.95)  # where captions are drawn
+
+
+def _label_box(lb, W, H):
+    f = F(lb.get("size", 40), "Black"); lines = lb["text"].split("\n")
+    tw = max(f.getlength(l) for l in lines) / W + 0.03; th = len(lines) * lb.get("size", 40) * 1.12 / H + 0.03
+    return lb["x"] - tw / 2, lb["y"] - th / 2, lb["x"] + tw / 2, lb["y"] + th / 2
+
+
+def lift_labels(v, W=1920, H=1080):
+    """Labels that would sit in the caption band move up just above it (captions always win)."""
+    out = []
+    moved = []
+    for lb in v.get("labels", []):
+        x0, y0, x1, y1 = _label_box(lb, W, H)
+        if min(x1, SUB_BAND[2]) > max(x0, SUB_BAND[0]) and y1 > SUB_BAND[1]:
+            lb = dict(lb, y=round(SUB_BAND[1] - 0.008 - (y1 - y0) / 2, 4)); moved.append(len(out))
+        out.append(lb)
+    for _ in range(4):  # a label pushed up can land on one above it: push that one up as well
+        for i in list(moved):
+            a = _label_box(out[i], W, H)
+            for j, lb in enumerate(out):
+                if j == i:
+                    continue
+                b = _label_box(lb, W, H)
+                if min(a[2], b[2]) > max(a[0], b[0]) + 0.004 and min(a[3], b[3]) > max(a[1], b[1]) + 0.004 and b[1] <= a[1]:
+                    out[j] = dict(lb, y=round(a[1] - 0.012 - (b[3] - b[1]) / 2, 4))
+                    if j not in moved:
+                        moved.append(j)
+    return out
+
+
 def check_overlaps(v, base, W, H, sid=""):
     """Warn when a pop-in label/board covers text that is part of the set, or a face. Returns the list of problems."""
     probs = []
     keep = base.info.get("rects", [])
     boxes = []
-    for lb in v.get("labels", []):
-        layer, bb = _pop_layer("label", lb, W, H)
-        # label body only (arrows excluded): approximate by the text box around (x, y)
-        f = F(lb.get("size", 40), "Black"); lines = lb["text"].split("\n")
-        tw = max(f.getlength(l) for l in lines) / W + 0.03; th = len(lines) * lb.get("size", 40) * 1.12 / H + 0.03
-        boxes.append((lb["x"] - tw / 2, lb["y"] - th / 2, lb["x"] + tw / 2, lb["y"] + th / 2, "label " + lb["text"][:16].replace("\n", " ")))
+    for lb in lift_labels(v, W, H):
+        boxes.append((*_label_box(lb, W, H), "label " + lb["text"][:16].replace("\n", " ")))
     if v.get("board"):
         b = BOARD_BOX.get(v.get("set"), (0.3, 0.1, 0.9, 0.6)); boxes.append((*b, "board"))
     for a in boxes:
@@ -1503,6 +1531,9 @@ def check_overlaps(v, base, W, H, sid=""):
                 if a[4] == "board" and BOARD_BOX.get(v.get("set")) and r[1] >= a[1] - 0.01 and r[3] <= a[3] + 0.01 and r[0] >= a[0] - 0.01 and r[2] <= a[2] + 0.01:
                     continue  # text that is part of the screen itself
                 probs.append(f"{a[4]} covers '{r[4]}'")
+    for a in boxes:  # the subtitle band at the bottom centre must stay free
+        if a[4] != "board" and min(a[2], SUB_BAND[2]) > max(a[0], SUB_BAND[0]) and min(a[3], SUB_BAND[3]) > max(a[1], SUB_BAND[1]):
+            probs.append(f"{a[4]} sits in the subtitle band")
     for h in base.info.get("heads", []):  # a face in front of the set's own writing (menus, boards, signs)
         for r in base.info.get("settext", []):
             ix = min(h[2], r[2]) - max(h[0], r[0]); iy = min(h[3], r[3]) - max(h[1], r[1])
@@ -1568,7 +1599,7 @@ def v_illo(img, d, T, W, H, t, dur, v):
         canvas.alpha_composite(lay)
     pops = [("person", pe) for pe in v.get("people", []) if pe.get("at") is not None] + \
            [("prop", pr) for pr in v.get("props", []) if pr.get("at") is not None] + \
-           [("label", lb) for lb in v.get("labels", [])]
+           [("label", lb) for lb in lift_labels(v, W, H)]
     for kind, spec in pops:
         st = ET(v, spec["at"], 0.25) if spec.get("at") is not None else 0.25
         kk = clamp((t - st) / 0.35)
