@@ -653,6 +653,13 @@ def prop(p, kind, x, y, s=1.0, **kw):
         p.pbox(cx - w * 0.15, by - h - 12 * k, cx + w * 0.15, by - h + 2 * k, (60, 60, 66), r=4 * k, ow=max(2, p.ow // 2))
         if kw.get("tagged", True):
             p.pbox(cx + w * 0.2, by - h - 6 * k, cx + w * 0.34, by - h + 22 * k, WHITE, r=2 * k, ow=max(2, p.ow // 2))
+    elif kind == "burger":
+        w = 110 * k
+        p.d.chord((cx - w / 2, by - 90 * k, cx + w / 2, by - 30 * k), 180, 360, fill=(230, 160, 70), outline=INK, width=p.ow)
+        p.d.rectangle((cx - w / 2, by - 60 * k, cx + w / 2, by - 54 * k), fill=(110, 190, 90))
+        p.d.rounded_rectangle((cx - w / 2 - 4 * k, by - 54 * k, cx + w / 2 + 4 * k, by - 34 * k), radius=8 * k, fill=(120, 70, 40), outline=INK, width=p.ow)
+        p.d.rectangle((cx - w / 2, by - 34 * k, cx + w / 2, by - 28 * k), fill=(250, 200, 60))
+        p.d.rounded_rectangle((cx - w / 2, by - 28 * k, cx + w / 2, by), radius=10 * k, fill=(230, 160, 70), outline=INK, width=p.ow)
     elif kind == "jet":  # airliner seen from the side; s=1 is ~0.15 of the frame wide; flip=True faces left
         sz = 0.6 * s
         if kw.get("flip"):
@@ -1272,6 +1279,35 @@ def build_set(name, W, H, k, rects=None):
         for i, (bx, by_) in enumerate([(0.08, 0.3), (0.26, 0.3), (0.62, 0.48), (0.8, 0.48), (0.94, 0.48), (0.14, 0.66), (0.36, 0.66), (0.56, 0.66)]):
             prop(p, "bag", bx, by_, 1.6, color=cols[i % len(cols)])
         _floor(p, 0.8, (60, 64, 76), (74, 78, 92), "tiles")
+    elif name == "burgerlot":  # a generic burger restaurant on its own lot (the land is the point)
+        _sky(p, 0.6)
+        p.d.rectangle((0, p.Y(0.6), W, H), fill=(120, 124, 132))
+        p.d.line((0, p.Y(0.6), W, p.Y(0.6)), fill=INK, width=p.ow)
+        p.poly([(0.05, 0.62), (0.95, 0.62), (1.0, 0.98), (0.0, 0.98)], (150, 190, 120))  # the lot
+        p.poly([(0.12, 0.66), (0.88, 0.66), (0.92, 0.95), (0.08, 0.95)], (128, 132, 140))  # parking
+        for i in range(7):
+            xx = 0.18 + i * 0.1
+            p.d.line((p.X(xx), p.Y(0.8), p.X(xx + 0.01), p.Y(0.93)), fill=WHITE, width=int(5 * p.k))
+        p.box(0.28, 0.32, 0.72, 0.64, (240, 220, 190))
+        p.poly([(0.25, 0.34), (0.75, 0.34), (0.7, 0.26), (0.3, 0.26)], (210, 60, 50))
+        p.box(0.36, 0.28, 0.64, 0.33, (250, 200, 60), r=6); p.text(0.5, 0.305, "BURGERS", 34, INK)
+        for i in range(3):
+            p.box(0.31 + i * 0.12, 0.4, 0.41 + i * 0.12, 0.54, (170, 210, 240), ow=max(2, p.ow // 2))
+        p.box(0.65, 0.48, 0.7, 0.64, (120, 80, 50))
+        p.box(0.85, 0.2, 0.86, 0.62, (150, 150, 158))  # pole sign
+        p.box(0.8, 0.12, 0.91, 0.22, (210, 60, 50), r=8); p.text(0.855, 0.17, "BURGERS", 22, WHITE)
+    elif name == "burgerbar":  # inside a generic burger restaurant
+        p.d.rectangle((0, 0, W, H), fill=(250, 236, 210))
+        p.box(0.0, 0.0, 1.0, 0.07, (210, 60, 50))
+        for j, items in enumerate([["BURGER", "CHEESEBURGER", "CHICKEN"], ["FRIES", "SHAKE", "SODA"]]):
+            bx = 0.26 + j * 0.25
+            p.box(bx, 0.12, bx + 0.22, 0.38, (40, 36, 40), r=6)
+            p.text(bx + 0.11, 0.16, ["MAINS", "SIDES"][j], 26, YELLOW)
+            for i, a in enumerate(items):
+                p.text(bx + 0.11, 0.22 + i * 0.05, a, 20, WHITE)
+        p.box(0.03, 0.12, 0.18, 0.46, (170, 210, 240), ow=int(p.ow * 1.2))
+        p.box(0.82, 0.14, 0.96, 0.44, (220, 60, 50), r=6); p.text(0.89, 0.29, "ORDER\nHERE" if False else "ORDER", 26, WHITE)
+        _floor(p, 0.62, (200, 70, 60), (230, 230, 230), "tiles")
     elif name == "sky":  # open sky, a hint of ground far below
         _sky(p, 1.0, (90, 160, 230), (190, 226, 250))
         p.d.rectangle((0, p.Y(0.93), W, H), fill=(150, 190, 130)); p.d.line((0, p.Y(0.93), W, p.Y(0.93)), fill=INK, width=p.ow)
@@ -1361,7 +1397,7 @@ def plane_side(p, x, y, s):
 
 def set_fg(p, name):
     """Foreground pieces of a set (counters, tables, window frames): drawn over people marked "behind": true."""
-    if name == "airfood":
+    if name in ("airfood", "burgerbar"):
         p.box(0.02, 0.52, 0.98, 0.72, (150, 98, 58), r=8)
         p.box(0.02, 0.5, 0.98, 0.54, (200, 200, 206), r=6)
     if name == "concession":

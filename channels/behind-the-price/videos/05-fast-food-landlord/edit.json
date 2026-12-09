@@ -16,11 +16,10 @@
  "pad": 0.45,
  "subtitles": true,
  "ambient": true,
- "callouts_numeric": true,
+ "callouts_numeric": false,
  "max_still": 4.0,
  "mascot": {
-  "on": true,
-  "height": 235
+  "on": false
  },
  "title": "McDonald's Is a Landlord That Sells Burgers",
  "pad_overrides": {
@@ -110,26 +109,76 @@
    "id": "h1",
    "text": "When you buy a Big Mac, McDonald's barely cares about the burger. It cares about the ground under it.",
    "visual": {
-    "type": "lot",
+    "type": "illo",
+    "set": "burgerlot",
+    "people": [
+     {
+      "x": 0.12,
+      "look": "host",
+      "pose": "point",
+      "expr": "talk",
+      "h": 0.5,
+      "base": 0.99
+     }
+    ],
+    "labels": [
+     {
+      "text": "IT'S NOT ABOUT THE BURGER…",
+      "x": 0.5,
+      "y": 0.1,
+      "style": "sign",
+      "size": 34,
+      "at": null
+     },
+     {
+      "text": "IT'S THE GROUND UNDER IT",
+      "x": 0.5,
+      "y": 0.74,
+      "style": "burst",
+      "size": 34,
+      "at": 1
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
     "at": [
      null,
      "ground"
     ],
-    "tag": "talk"
+    "zoom": 1.0
    }
   },
   {
    "id": "h2",
    "text": "Last year, McDonald's collected ten point four billion dollars in rent. More than from any other line.",
    "visual": {
-    "type": "bignum",
-    "value": 10.4,
-    "fmt": "${:.1f}B",
-    "label": "McDONALD'S RENT FROM FRANCHISEES · 2025",
-    "sub": "McDONALD'S FY2025 RESULTS",
-    "color": "g",
-    "count": 1.2,
-    "tag": "surprised"
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "point",
+      "expr": "surprised",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "big",
+     "value": "$10.4 BILLION",
+     "sub": "RENT McDONALD'S COLLECTED LAST YEAR (2025) · ITS BIGGEST LINE",
+     "color": [
+      100,
+      190,
+      110
+     ]
+    },
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "McDonald's FY2025 10-K"
   },
@@ -137,42 +186,154 @@
    "id": "h3",
    "text": "So who really gets your burger money? And why does fast food cost so much now?",
    "visual": {
-    "type": "statement",
-    "lines": [
-     "WHO GETS",
-     "YOUR BURGER",
-     "MONEY?"
+    "type": "illo",
+    "set": "burgerbar",
+    "people": [
+     {
+      "x": 0.5,
+      "look": "worker",
+      "pose": "present",
+      "expr": "happy",
+      "h": 0.42,
+      "base": 0.66,
+      "behind": true
+     },
+     {
+      "x": 0.86,
+      "look": "host",
+      "pose": "pointl",
+      "expr": "talk",
+      "h": 0.54,
+      "base": 0.99
+     }
     ],
-    "accent": 1,
+    "labels": [
+     {
+      "text": "WHO GETS YOUR BURGER MONEY?",
+      "x": 0.36,
+      "y": 0.76,
+      "style": "sign",
+      "size": 30,
+      "at": 1
+     },
+     {
+      "text": "WHY SO PRICEY NOW?",
+      "x": 0.36,
+      "y": 0.88,
+      "style": "red",
+      "size": 28,
+      "at": 2
+     }
+    ],
+    "props": [
+     {
+      "kind": "burger",
+      "x": 0.32,
+      "y": 0.52,
+      "s": 1.4
+     }
+    ],
     "at": [
      null,
      "burger",
      "money"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "h4",
    "text": "Let's follow the money, from the counter to the landlord.",
    "visual": {
-    "type": "title",
-    "lines": [
-     "FOLLOW",
-     "THE RENT"
+    "type": "illo",
+    "set": "burgerlot",
+    "people": [
+     {
+      "x": 0.12,
+      "look": "host",
+      "pose": "wave",
+      "expr": "happy",
+      "h": 0.5,
+      "base": 0.99
+     }
     ],
-    "accent": 1
+    "labels": [
+     {
+      "text": "FROM THE COUNTER…",
+      "x": 0.5,
+      "y": 0.1,
+      "style": "sign",
+      "size": 34,
+      "at": null
+     },
+     {
+      "text": "…TO THE LANDLORD",
+      "x": 0.5,
+      "y": 0.74,
+      "style": "tag",
+      "size": 32,
+      "at": null
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    }
   },
   {
    "id": "s01",
    "text": "Here's the first surprise. About ninety-five percent of McDonald's restaurants aren't run by McDonald's. They're run by franchisees, local business owners.",
    "visual": {
-    "type": "storegrid",
+    "type": "illo",
+    "set": "burgerlot",
+    "people": [
+     {
+      "x": 0.12,
+      "look": "host",
+      "pose": "point",
+      "expr": "talk",
+      "h": 0.5,
+      "base": 0.99
+     },
+     {
+      "x": 0.62,
+      "look": "fan2",
+      "pose": "wave",
+      "expr": "happy",
+      "h": 0.36,
+      "base": 0.86
+     }
+    ],
+    "labels": [
+     {
+      "text": "~95% RUN BY FRANCHISEES",
+      "x": 0.5,
+      "y": 0.1,
+      "style": "burst",
+      "size": 34,
+      "at": 0
+     },
+     {
+      "text": "LOCAL BUSINESS OWNERS",
+      "x": 0.5,
+      "y": 0.74,
+      "style": "tag",
+      "size": 30,
+      "at": 1
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
     "at": [
      "surprise",
      "franchisees"
     ],
-    "chapter": "PART 1 · THE REAL BUSINESS"
+    "zoom": 1.0
    },
    "source": "McDonald's 10-K"
   },
@@ -180,11 +341,52 @@
    "id": "s02",
    "text": "The franchisee hires the crew, runs the grills, and sets the menu prices. But the land and the building? McDonald's usually owns them, or holds the lease.",
    "visual": {
-    "type": "lot",
+    "type": "illo",
+    "set": "burgerlot",
+    "people": [
+     {
+      "x": 0.12,
+      "look": "host",
+      "pose": "point",
+      "expr": "talk",
+      "h": 0.5,
+      "base": 0.99
+     },
+     {
+      "x": 0.62,
+      "look": "fan2",
+      "pose": "idle",
+      "expr": "happy",
+      "h": 0.36,
+      "base": 0.86
+     }
+    ],
+    "labels": [
+     {
+      "text": "FRANCHISEE: CREW, GRILLS, MENU PRICES",
+      "x": 0.5,
+      "y": 0.1,
+      "style": "tag",
+      "size": 28,
+      "at": 0
+     },
+     {
+      "text": "THE LAND & BUILDING: USUALLY McDONALD'S",
+      "x": 0.5,
+      "y": 0.74,
+      "style": "sign",
+      "size": 28,
+      "at": 1
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
     "at": [
      "crew",
      "land"
-    ]
+    ],
+    "zoom": 1.0
    },
    "source": "McDonald's 10-K"
   },
@@ -192,11 +394,38 @@
    "id": "s03",
    "text": "So every month, the franchisee pays McDonald's rent, often a percentage of sales, plus a royalty on every dollar sold.",
    "visual": {
-    "type": "paysplit",
+    "type": "illo",
+    "set": "boardroom",
+    "people": [
+     {
+      "x": 0.16,
+      "look": "fan2",
+      "pose": "point",
+      "expr": "worried",
+      "h": 0.62,
+      "base": 0.95
+     }
+    ],
+    "board": {
+     "kind": "list",
+     "title": "EVERY MONTH THE FRANCHISEE PAYS…",
+     "items": [
+      "Rent (often a % of sales)",
+      "+ a royalty on every dollar sold"
+     ],
+     "at": [
+      null,
+      1
+     ]
+    },
     "at": [
      null,
      "royalty"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "McDonald's 10-K"
   },
@@ -204,23 +433,40 @@
    "id": "s04",
    "text": "For new restaurants, the royalty is five percent. Rent depends on the location. In the UK, McDonald's says most new franchises paid between eight and eighteen percent of sales.",
    "visual": {
-    "type": "cards",
-    "items": [
-     [
-      "ROYALTY",
-      "5%",
-      "NEW RESTAURANTS · SINCE 2024"
-     ],
-     [
-      "RENT",
-      "8–18%",
-      "OF SALES · UK, NEW FRANCHISES"
-     ]
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "present",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
     ],
+    "board": {
+     "kind": "list",
+     "title": "THE CUT",
+     "items": [
+      "Royalty: 5% (new restaurants)",
+      "Rent: depends on location",
+      "UK: most new franchises 8–18% of sales"
+     ],
+     "at": [
+      0,
+      1,
+      1
+     ]
+    },
     "at": [
      "royalty",
      "Rent"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "McDonald's franchisor update; McDonald's UK"
   },
@@ -228,26 +474,58 @@
    "id": "s05",
    "text": "Add it all up, and McDonald's twenty twenty-five revenue looks like this.",
    "visual": {
-    "type": "bars",
-    "items": [
-     [
-      "RENT",
-      10.4,
-      "g"
-     ],
-     [
-      "COMPANY-RUN SALES",
-      9.7,
-      "w"
-     ],
-     [
-      "ROYALTIES",
-      6.0,
-      "w"
-     ]
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
     ],
-    "fmt": "${:.1f}B",
-    "title": "McDONALD'S REVENUE · 2025"
+    "board": {
+     "kind": "bars",
+     "title": "McDONALD'S REVENUE · 2025",
+     "items": [
+      [
+       "RENT",
+       10442,
+       [
+        100,
+        190,
+        110
+       ],
+       "$10.4B"
+      ],
+      [
+       "OWN RESTAURANTS",
+       9690,
+       [
+        196,
+        196,
+        204
+       ],
+       "$9.7B"
+      ],
+      [
+       "ROYALTIES",
+       6018,
+       [
+        70,
+        120,
+        200
+       ],
+       "$6.0B"
+      ]
+     ]
+    },
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "McDonald's FY2025 10-K"
   },
@@ -255,19 +533,40 @@
    "id": "s06",
    "text": "Rent is the biggest line. Bigger than every meal sold in the restaurants McDonald's runs itself.",
    "visual": {
-    "type": "statement",
-    "lines": [
-     "RENT",
-     "BEATS",
-     "BURGERS."
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "point",
+      "expr": "smirk",
+      "h": 0.6,
+      "base": 0.98
+     }
     ],
-    "accent": 0,
+    "board": {
+     "kind": "big",
+     "value": "RENT > BURGERS",
+     "sub": "RENT BEAT EVERY MEAL SOLD IN THE RESTAURANTS IT RUNS ITSELF",
+     "color": [
+      100,
+      190,
+      110
+     ],
+     "at": [
+      1
+     ]
+    },
     "at": [
      null,
      "Bigger",
      "meal"
     ],
-    "tag": "point"
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "our math from the 10-K"
   },
@@ -275,25 +574,93 @@
    "id": "s07",
    "text": "And rent is a calmer business than burgers. When beef, wages, or packaging get pricier, the franchisee feels it first. The rent keeps flowing.",
    "visual": {
-    "type": "pressure",
+    "type": "illo",
+    "set": "burgerbar",
+    "people": [
+     {
+      "x": 0.86,
+      "look": "host",
+      "pose": "pointl",
+      "expr": "talk",
+      "h": 0.54,
+      "base": 0.99
+     },
+     {
+      "x": 0.5,
+      "look": "fan2",
+      "pose": "shrug",
+      "expr": "worried",
+      "h": 0.42,
+      "base": 0.66,
+      "behind": true
+     }
+    ],
+    "labels": [
+     {
+      "text": "BEEF · WAGES · PACKAGING ↑",
+      "x": 0.36,
+      "y": 0.76,
+      "style": "red",
+      "size": 28,
+      "at": 0
+     },
+     {
+      "text": "THE RENT KEEPS FLOWING",
+      "x": 0.36,
+      "y": 0.88,
+      "style": "tag",
+      "size": 28,
+      "at": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "burger",
+      "x": 0.32,
+      "y": 0.52,
+      "s": 1.4
+     }
+    ],
     "at": [
      "beef",
      "rent"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s08",
    "text": "Now, the prices. McDonald's itself says its average US menu price rose forty percent from twenty nineteen to twenty twenty-four.",
    "visual": {
-    "type": "bignum",
-    "value": 40,
-    "fmt": "+{:.0f}%",
-    "label": "McDONALD'S AVERAGE US MENU PRICE · 2019 → 2024",
-    "sub": "McDONALD'S PRICING FACT SHEET, 2024",
-    "color": "r",
-    "count": 1.0,
-    "chapter": "PART 2 · WHY YOUR MEAL COSTS MORE"
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "point",
+      "expr": "surprised",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "big",
+     "value": "+40%",
+     "sub": "AVERAGE US MENU PRICE, 2019 → 2024 · McDONALD'S OWN FIGURE",
+     "color": [
+      230,
+      80,
+      80
+     ]
+    },
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "McDonald's fact sheet 2024"
   },
@@ -301,23 +668,56 @@
    "id": "s09",
    "text": "Its own example: the national average Big Mac went from four thirty-nine to five twenty-nine.",
    "visual": {
-    "type": "cards",
-    "items": [
-     [
-      "2019",
-      "$4.39",
-      "BIG MAC · US AVERAGE"
-     ],
-     [
-      "2024",
-      "$5.29",
-      "+21%"
-     ]
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
     ],
+    "board": {
+     "kind": "bars",
+     "title": "NATIONAL AVERAGE BIG MAC (McDONALD'S EXAMPLE)",
+     "items": [
+      [
+       "2019",
+       4.39,
+       [
+        196,
+        196,
+        204
+       ],
+       "$4.39"
+      ],
+      [
+       "2024",
+       5.29,
+       [
+        230,
+        80,
+        80
+       ],
+       "$5.29"
+      ]
+     ],
+     "at": [
+      null,
+      1
+     ]
+    },
     "at": [
      null,
      "to"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "McDonald's fact sheet 2024"
   },
@@ -325,18 +725,41 @@
    "id": "s10",
    "text": "The company's reason? Its costs rose too. Labor, packaging, and food, up about forty percent over the same years.",
    "visual": {
-    "type": "list",
-    "title": "WHAT GOT PRICIER",
-    "items": [
-     "LABOR",
-     "PACKAGING",
-     "FOOD"
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "present",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
     ],
+    "board": {
+     "kind": "list",
+     "title": "THE COMPANY'S REASON: COSTS UP ~40%",
+     "items": [
+      "Labor",
+      "Packaging",
+      "Food"
+     ],
+     "at": [
+      null,
+      1,
+      2
+     ]
+    },
     "at": [
      null,
      "packaging",
      "food"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "McDonald's fact sheet 2024"
   },
@@ -344,25 +767,56 @@
    "id": "s11",
    "text": "And it's not just one chain. Since January twenty nineteen, restaurant prices across America are up forty-three percent. Prices overall, thirty-four.",
    "visual": {
-    "type": "bars",
-    "items": [
-     [
-      "EATING OUT",
-      43,
-      "r"
-     ],
-     [
-      "ALL PRICES",
-      34,
-      "w"
-     ]
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
     ],
-    "fmt": "+{:.0f}%",
-    "title": "US PRICE CHANGE · JAN 2019 → OCT 2026",
+    "board": {
+     "kind": "bars",
+     "title": "US PRICES SINCE JANUARY 2019",
+     "items": [
+      [
+       "RESTAURANTS",
+       43,
+       [
+        230,
+        80,
+        80
+       ],
+       "+43%"
+      ],
+      [
+       "EVERYTHING",
+       34,
+       [
+        196,
+        196,
+        204
+       ],
+       "+34%"
+      ]
+     ],
+     "at": [
+      null,
+      1
+     ]
+    },
     "at": [
      null,
      "overall"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "BLS CPI via FRED; our math"
   },
@@ -370,13 +824,60 @@
    "id": "s12",
    "text": "Wages are a big piece. In California, most big fast-food chains must pay at least twenty dollars an hour, since April twenty twenty-four.",
    "visual": {
-    "type": "badge",
-    "mode": "wage",
-    "value": 20.0,
-    "label": "CALIFORNIA FAST-FOOD MINIMUM WAGE · SINCE APRIL 2024",
+    "type": "illo",
+    "set": "burgerbar",
+    "people": [
+     {
+      "x": 0.5,
+      "look": "worker",
+      "pose": "present",
+      "expr": "happy",
+      "h": 0.42,
+      "base": 0.66,
+      "behind": true
+     },
+     {
+      "x": 0.86,
+      "look": "host",
+      "pose": "pointl",
+      "expr": "talk",
+      "h": 0.54,
+      "base": 0.99
+     }
+    ],
+    "labels": [
+     {
+      "text": "CALIFORNIA, SINCE APRIL 2024",
+      "x": 0.36,
+      "y": 0.76,
+      "style": "dark",
+      "size": 28,
+      "at": 0
+     },
+     {
+      "text": "FAST-FOOD MINIMUM WAGE: $20/HR",
+      "x": 0.36,
+      "y": 0.88,
+      "style": "tag",
+      "size": 28,
+      "at": 0
+     }
+    ],
+    "props": [
+     {
+      "kind": "burger",
+      "x": 0.32,
+      "y": 0.52,
+      "s": 1.4
+     }
+    ],
     "at": [
      "California"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "California DIR"
   },
@@ -384,18 +885,48 @@
    "id": "s13",
    "text": "Now the landlord twist. Rent is a percentage of sales. So when menu prices rise, the rent check rises too, without the landlord flipping a single burger.",
    "visual": {
-    "type": "pctrent",
-    "sales": [
-     100000,
-     140000
+    "type": "illo",
+    "set": "boardroom",
+    "people": [
+     {
+      "x": 0.16,
+      "look": "exec",
+      "pose": "cheer",
+      "expr": "laugh",
+      "h": 0.62,
+      "base": 0.95
+     }
     ],
-    "pct": 10,
-    "chip": "EXAMPLE",
+    "board": {
+     "kind": "list",
+     "title": "THE LANDLORD TWIST",
+     "items": [
+      "Rent = a % of sales",
+      "Menu prices rise → rent rises too"
+     ],
+     "at": [
+      null,
+      1
+     ]
+    },
+    "labels": [
+     {
+      "text": "WITHOUT FLIPPING A BURGER",
+      "x": 0.65,
+      "y": 0.66,
+      "style": "burst",
+      "size": 28,
+      "at": 1
+     }
+    ],
     "at": [
      null,
      "rise"
     ],
-    "tag": "surprised"
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "illustrative example"
   },
@@ -403,22 +934,44 @@
    "id": "s14",
    "text": "Ever noticed the same burger costs more in one town than the next? That's not a glitch.",
    "visual": {
-    "type": "lot",
-    "mode": "compare",
-    "prices": [
-     "$5.29",
-     "$6.49"
+    "type": "illo",
+    "set": "burgerlot",
+    "people": [
+     {
+      "x": 0.12,
+      "look": "host",
+      "pose": "shrug",
+      "expr": "surprised",
+      "h": 0.5,
+      "base": 0.99
+     }
     ],
     "labels": [
-     "ONE TOWN",
-     "THE NEXT TOWN"
+     {
+      "text": "SAME BURGER…",
+      "x": 0.5,
+      "y": 0.1,
+      "style": "tag",
+      "size": 34,
+      "at": 0
+     },
+     {
+      "text": "…DIFFERENT PRICE NEXT TOWN",
+      "x": 0.5,
+      "y": 0.74,
+      "style": "red",
+      "size": 30,
+      "at": 1
+     }
     ],
-    "chip": "EXAMPLE",
+    "cam": {
+     "zoom": 1.04
+    },
     "at": [
      "same",
      "next"
     ],
-    "chapter": "PART 3 · SAME BURGER, DIFFERENT PRICE"
+    "zoom": 1.0
    },
    "source": "illustrative example"
   },
@@ -426,18 +979,41 @@
    "id": "s15",
    "text": "Each franchisee sets its own prices, based on its rent, its wages, and how many customers walk through the door.",
    "visual": {
-    "type": "list",
-    "title": "WHAT A LOCAL OWNER PRICES IN",
-    "items": [
-     "RENT",
-     "WAGES",
-     "CUSTOMERS"
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "present",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
     ],
+    "board": {
+     "kind": "list",
+     "title": "EACH FRANCHISEE SETS ITS OWN PRICES, BASED ON…",
+     "items": [
+      "Its rent",
+      "Its wages",
+      "How many customers walk in"
+     ],
+     "at": [
+      0,
+      1,
+      2
+     ]
+    },
     "at": [
      "rent",
      "wages",
      "customers"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "McDonald's fact sheet 2024"
   },
@@ -445,57 +1021,138 @@
    "id": "s16",
    "text": "A big-city spot pays more for space and crew, so it charges more. A highway stop with no rivals nearby can charge more, too.",
    "visual": {
-    "type": "cards",
-    "items": [
-     [
-      "BIG CITY",
-      "$$$",
-      "PRICIER SPACE & CREW"
-     ],
-     [
-      "HIGHWAY",
-      "$$$",
-      "FEW RIVALS NEARBY"
-     ]
+    "type": "illo",
+    "set": "street",
+    "people": [
+     {
+      "x": 0.16,
+      "look": "host",
+      "pose": "point",
+      "expr": "talk",
+      "h": 0.52,
+      "base": 0.98
+     }
+    ],
+    "labels": [
+     {
+      "text": "BIG CITY: PRICIER SPACE & CREW",
+      "x": 0.6,
+      "y": 0.16,
+      "style": "tag",
+      "size": 30,
+      "at": 0
+     },
+     {
+      "text": "HIGHWAY STOP, NO RIVALS: PRICIER TOO",
+      "x": 0.6,
+      "y": 0.3,
+      "style": "tag",
+      "size": 28,
+      "at": 1
+     }
     ],
     "at": [
      "big",
      "highway"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s17",
    "text": "But prices can only climb so far. When customers started skipping meals, chains had to fight back.",
    "visual": {
-    "type": "statement",
-    "lines": [
-     "PRICES HIT",
-     "A WALL:",
-     "CUSTOMERS"
+    "type": "illo",
+    "set": "burgerbar",
+    "people": [
+     {
+      "x": 0.5,
+      "look": "worker",
+      "pose": "present",
+      "expr": "happy",
+      "h": 0.42,
+      "base": 0.66,
+      "behind": true
+     },
+     {
+      "x": 0.86,
+      "look": "host",
+      "pose": "pointl",
+      "expr": "worried",
+      "h": 0.54,
+      "base": 0.99
+     }
     ],
-    "accent": 2,
+    "labels": [
+     {
+      "text": "CUSTOMERS SKIP MEALS",
+      "x": 0.36,
+      "y": 0.76,
+      "style": "red",
+      "size": 30,
+      "at": 1
+     },
+     {
+      "text": "CHAINS FIGHT BACK",
+      "x": 0.36,
+      "y": 0.88,
+      "style": "sign",
+      "size": 30,
+      "at": 2
+     }
+    ],
+    "props": [
+     {
+      "kind": "burger",
+      "x": 0.32,
+      "y": 0.52,
+      "s": 1.4
+     }
+    ],
     "at": [
      null,
      "skipping",
      "fight"
     ],
-    "chapter": "PART 4 · THE VALUE WAR",
-    "tag": "worried"
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s18",
    "text": "In twenty twenty-five, McDonald's brought back Extra Value Meals, about fifteen percent cheaper than buying each item on its own.",
    "visual": {
-    "type": "bignum",
-    "value": 15,
-    "fmt": "−{:.0f}%",
-    "label": "EXTRA VALUE MEALS VS BUYING ITEMS SEPARATELY",
-    "sub": "REPORTED · FORTUNE, SEPT 2025",
-    "color": "g",
-    "count": 1.0,
-    "tag": "happy"
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "big",
+     "value": "~15% CHEAPER",
+     "sub": "EXTRA VALUE MEALS (2025) VS. BUYING EACH ITEM ON ITS OWN",
+     "color": [
+      100,
+      190,
+      110
+     ]
+    },
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "Fortune 2025"
   },
@@ -503,46 +1160,122 @@
    "id": "s19",
    "text": "So, how do you pay less? Check the app deals. Compare nearby locations. And remember: the price on the board was set by a local owner, not by headquarters.",
    "visual": {
-    "type": "list",
-    "title": "PAY LESS",
-    "items": [
-     "APP DEALS",
-     "COMPARE LOCATIONS",
-     "PRICES ARE LOCAL"
+    "type": "illo",
+    "set": "burgerbar",
+    "people": [
+     {
+      "x": 0.86,
+      "look": "host",
+      "pose": "hold",
+      "expr": "happy",
+      "h": 0.54,
+      "base": 0.99,
+      "hold": "phone"
+     }
     ],
+    "labels": [
+     {
+      "text": "1. CHECK THE APP DEALS",
+      "x": 0.36,
+      "y": 0.7,
+      "style": "sign",
+      "size": 26,
+      "at": 0
+     },
+     {
+      "text": "2. COMPARE NEARBY LOCATIONS",
+      "x": 0.36,
+      "y": 0.8,
+      "style": "sign",
+      "size": 26,
+      "at": 1
+     },
+     {
+      "text": "3. A LOCAL OWNER SET THAT PRICE",
+      "x": 0.36,
+      "y": 0.9,
+      "style": "sign",
+      "size": 26,
+      "at": 2
+     }
+    ],
+    "props": [],
     "at": [
      "app",
      "Compare",
      "local"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s20",
    "text": "McDonald's sells burgers. But it owns the ground. That's the business behind the price.",
    "visual": {
-    "type": "kinetic",
-    "words": [
-     "BURGERS",
-     "ON TOP.",
-     "RENT",
-     "UNDERNEATH."
-    ]
+    "type": "illo",
+    "set": "burgerlot",
+    "people": [
+     {
+      "x": 0.12,
+      "look": "host",
+      "pose": "point",
+      "expr": "smirk",
+      "h": 0.5,
+      "base": 0.99
+     }
+    ],
+    "labels": [
+     {
+      "text": "SELLS BURGERS. OWNS THE GROUND.",
+      "x": 0.5,
+      "y": 0.1,
+      "style": "burst",
+      "size": 32,
+      "at": null
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    }
   },
   {
    "id": "s21",
    "text": "Every price has a story behind it. Subscribe to Behind The Price, and we'll show you the next one.",
    "visual": {
-    "type": "title",
-    "lines": [
-     "BEHIND",
-     "THE PRICE"
+    "type": "illo",
+    "set": "burgerlot",
+    "people": [
+     {
+      "x": 0.12,
+      "look": "host",
+      "pose": "wave",
+      "expr": "happy",
+      "h": 0.5,
+      "base": 0.99
+     }
     ],
-    "accent": 1,
-    "sub": "SUBSCRIBE FOR THE NEXT ONE",
-    "subscribe": true
+    "labels": [
+     {
+      "text": "SUBSCRIBE\nBEHIND THE PRICE",
+      "x": 0.5,
+      "y": 0.12,
+      "style": "red",
+      "size": 36,
+      "at": null
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    }
   }
- ]
+ ],
+ "callouts": false,
+ "brand_mark": false
 }
