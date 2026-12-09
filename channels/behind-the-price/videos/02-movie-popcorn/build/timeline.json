@@ -1,21 +1,12 @@
 {
- "total": 316.25170833333334,
+ "total": 314.1517083333333,
  "scenes": [
   {
    "id": "h1",
    "t0": 0.0,
    "dur": 5.583,
    "voice_at": 0.0,
-   "callouts": [
-    {
-     "t": 1.26,
-     "text": ""
-    },
-    {
-     "t": 3.54,
-     "text": ""
-    }
-   ],
+   "callouts": [],
    "voice_dur": 5.433,
    "chapter": null,
    "chapter_new": false,
@@ -24,13 +15,60 @@
     {
      "start": 0.0,
      "visual": {
-      "type": "cinema",
-      "glow_at": 2.0,
+      "type": "illo",
+      "set": "concession",
+      "people": [
+       {
+        "x": 0.2,
+        "look": "host",
+        "pose": "hold",
+        "expr": "smirk",
+        "h": 0.5,
+        "base": 0.97,
+        "hold": "popcorn"
+       },
+       {
+        "x": 0.86,
+        "look": "worker",
+        "pose": "present",
+        "expr": "smirk",
+        "h": 0.44,
+        "base": 0.66,
+        "behind": true
+       }
+      ],
+      "props": [
+       {
+        "kind": "soda",
+        "x": 0.45,
+        "y": 0.51,
+        "s": 1.0
+       },
+       {
+        "kind": "popcorn",
+        "x": 0.53,
+        "y": 0.51,
+        "s": 0.8
+       }
+      ],
+      "labels": [
+       {
+        "text": "THE MOVIE ISN'T\nTHE PRODUCT",
+        "x": 0.42,
+        "y": 0.74,
+        "style": "burst",
+        "size": 40,
+        "at": 1
+       }
+      ],
       "at": [
        null,
        "selling"
       ],
-      "tag": "talk",
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        null,
        4.7
@@ -45,16 +83,7 @@
    "t0": 5.583,
    "dur": 9.577,
    "voice_at": 5.583,
-   "callouts": [
-    {
-     "t": 3.56,
-     "text": ""
-    },
-    {
-     "t": 7.02,
-     "text": ""
-    }
-   ],
+   "callouts": [],
    "voice_dur": 9.427,
    "chapter": null,
    "chapter_new": false,
@@ -63,12 +92,54 @@
     {
      "start": 0.0,
      "visual": {
-      "type": "coinsplit",
+      "type": "illo",
+      "set": "boardroom",
+      "people": [
+       {
+        "x": 0.16,
+        "look": "host",
+        "pose": "point",
+        "expr": "talk",
+        "h": 0.62,
+        "base": 0.95
+       }
+      ],
+      "board": {
+       "kind": "split",
+       "title": "EVERY $1 OF POPCORN & SODA AT AMC",
+       "parts": [
+        [
+         "FOOD & DRINK COST",
+         19,
+         [
+          240,
+          180,
+          60
+         ]
+        ],
+        [
+         "EVERYTHING ELSE",
+         81,
+         [
+          100,
+          190,
+          110
+         ]
+        ]
+       ],
+       "at": [
+        1,
+        1
+       ]
+      },
       "at": [
        null,
        "food"
       ],
-      "caption": "PER $1 OF POPCORN & SODA AT AMC",
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        null,
        6.3999999999999995
@@ -92,15 +163,53 @@
     {
      "start": 0.0,
      "visual": {
-      "type": "tickettear",
-      "price": "$11.56",
+      "type": "illo",
+      "set": "boxoffice",
+      "people": [
+       {
+        "x": 0.4,
+        "look": "worker2",
+        "pose": "idle",
+        "expr": "happy",
+        "h": 0.17,
+        "base": 0.635,
+        "behind": true
+       },
+       {
+        "x": 0.17,
+        "look": "fan",
+        "pose": "hold",
+        "expr": "happy",
+        "h": 0.46,
+        "base": 0.97,
+        "hold": "ticket"
+       },
+       {
+        "x": 0.86,
+        "look": "host",
+        "pose": "pointl",
+        "expr": "surprised",
+        "h": 0.5,
+        "base": 0.97
+       }
+      ],
+      "labels": [
+       {
+        "text": "~HALF LEAVES\nTHE BUILDING",
+        "x": 0.18,
+        "y": 0.4,
+        "style": "red",
+        "size": 36,
+        "at": 0
+       }
+      ],
       "at": [
        "half"
       ],
-      "labels": [
-       "~51\u00a2 STAYS",
-       "~49\u00a2 TO THE STUDIO"
-      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        1.2200000000000002
       ]
@@ -114,16 +223,7 @@
    "t0": 18.662,
    "dur": 6.191,
    "voice_at": 18.662,
-   "callouts": [
-    {
-     "t": 1.78,
-     "text": ""
-    },
-    {
-     "t": 3.9,
-     "text": ""
-    }
-   ],
+   "callouts": [],
    "voice_dur": 5.991,
    "chapter": null,
    "chapter_new": false,
@@ -132,15 +232,62 @@
     {
      "start": 0.0,
      "visual": {
-      "type": "lobby",
-      "qmarks": 2,
+      "type": "illo",
+      "set": "lobby",
+      "people": [
+       {
+        "x": 0.2,
+        "look": "fan2",
+        "pose": "shrug",
+        "expr": "worried",
+        "h": 0.46,
+        "base": 0.97
+       },
+       {
+        "x": 0.5,
+        "look": "host",
+        "pose": "think",
+        "expr": "worried",
+        "h": 0.44,
+        "base": 0.97
+       },
+       {
+        "x": 0.8,
+        "look": "fan3",
+        "pose": "idle",
+        "expr": "surprised",
+        "h": 0.46,
+        "base": 0.97
+       }
+      ],
+      "labels": [
+       {
+        "text": "WHO GETS\nYOUR MONEY?",
+        "x": 0.3,
+        "y": 0.72,
+        "style": "sign",
+        "size": 36,
+        "at": 2
+       },
+       {
+        "text": "PACKED SNACK BAR\u2026\nSTILL LOSING MONEY?",
+        "x": 0.7,
+        "y": 0.72,
+        "style": "red",
+        "size": 32,
+        "at": 3
+       }
+      ],
       "at": [
        null,
        null,
        "who",
        "why"
       ],
-      "tag": "shrug",
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        null,
        null,
@@ -157,12 +304,7 @@
    "t0": 24.852,
    "dur": 4.68,
    "voice_at": 24.852,
-   "callouts": [
-    {
-     "t": 2.48,
-     "text": ""
-    }
-   ],
+   "callouts": [],
    "voice_dur": 4.18,
    "chapter": null,
    "chapter_new": false,
@@ -171,12 +313,55 @@
     {
      "start": 0.0,
      "visual": {
-      "type": "title",
-      "lines": [
-       "WHERE YOUR",
-       "MOVIE MONEY GOES"
+      "type": "illo",
+      "set": "boxoffice",
+      "people": [
+       {
+        "x": 0.4,
+        "look": "worker2",
+        "pose": "idle",
+        "expr": "happy",
+        "h": 0.17,
+        "base": 0.635,
+        "behind": true
+       },
+       {
+        "x": 0.17,
+        "look": "host",
+        "pose": "wave",
+        "expr": "happy",
+        "h": 0.5,
+        "base": 0.97
+       }
       ],
-      "accent": 1
+      "props": [
+       {
+        "kind": "ticket",
+        "x": 0.83,
+        "y": 0.62,
+        "s": 1.4
+       },
+       {
+        "kind": "popcorn",
+        "x": 0.92,
+        "y": 0.66,
+        "s": 1.2
+       }
+      ],
+      "labels": [
+       {
+        "text": "FOLLOW THE MONEY",
+        "x": 0.84,
+        "y": 0.4,
+        "style": "dark",
+        "size": 34,
+        "at": null
+       }
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
      },
      "end": 4.679604166666667
     }
@@ -185,56 +370,123 @@
   {
    "id": "s02",
    "t0": 29.532,
-   "dur": 4.237,
-   "voice_at": 29.882,
-   "callouts": [
-    {
-     "t": 1.33,
-     "text": ""
-    }
-   ],
+   "dur": 3.887,
+   "voice_at": 29.632,
+   "callouts": [],
    "voice_dur": 3.437,
-   "chapter": "PART 1 \u00b7 THE TICKET",
-   "chapter_new": true,
-   "cut": false,
-   "beats": [
-    {
-     "start": 0.0,
-     "visual": {
-      "type": "booth",
-      "marquee": "NOW SHOWING",
-      "chapter": "PART 1 \u00b7 THE TICKET"
-     },
-     "end": 4.2365625
-    }
-   ]
-  },
-  {
-   "id": "s03",
-   "t0": 33.769,
-   "dur": 7.277,
-   "voice_at": 33.869,
-   "callouts": [
-    {
-     "t": 3.9,
-     "text": "$11.56"
-    }
-   ],
-   "voice_dur": 6.827,
-   "chapter": "PART 1 \u00b7 THE TICKET",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "bignum",
-      "value": 11.56,
-      "fmt": "${:.2f}",
-      "label": "ADMISSION PER PERSON",
-      "sub": "AMC \u00b7 Q4 2024",
-      "color": "y",
-      "count": 1.2
+      "type": "illo",
+      "set": "boxoffice",
+      "people": [
+       {
+        "x": 0.4,
+        "look": "worker2",
+        "pose": "idle",
+        "expr": "happy",
+        "h": 0.17,
+        "base": 0.635,
+        "behind": true
+       },
+       {
+        "x": 0.17,
+        "look": "host",
+        "pose": "wave",
+        "expr": "happy",
+        "h": 0.5,
+        "base": 0.97
+       }
+      ],
+      "labels": [
+       {
+        "text": "STOP 1:\nTHE BOX OFFICE",
+        "x": 0.83,
+        "y": 0.42,
+        "style": "sign",
+        "size": 36,
+        "at": null
+       }
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
+     },
+     "end": 3.8865625
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "t0": 33.419,
+   "dur": 7.277,
+   "voice_at": 33.519,
+   "callouts": [],
+   "voice_dur": 6.827,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "boxoffice",
+      "people": [
+       {
+        "x": 0.4,
+        "look": "worker2",
+        "pose": "idle",
+        "expr": "happy",
+        "h": 0.17,
+        "base": 0.635,
+        "behind": true
+       },
+       {
+        "x": 0.17,
+        "look": "fan",
+        "pose": "hold",
+        "expr": "happy",
+        "h": 0.46,
+        "base": 0.97,
+        "hold": "ticket"
+       },
+       {
+        "x": 0.86,
+        "look": "host",
+        "pose": "pointl",
+        "expr": "talk",
+        "h": 0.5,
+        "base": 0.97
+       }
+      ],
+      "labels": [
+       {
+        "text": "AVERAGE TICKET\n$11.56",
+        "x": 0.18,
+        "y": 0.4,
+        "style": "tag",
+        "size": 38,
+        "at": null
+       },
+       {
+        "text": "AMC \u00b7 LATE 2024",
+        "x": 0.62,
+        "y": 0.86,
+        "style": "dark",
+        "size": 26,
+        "at": null
+       }
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
      },
      "end": 7.276666666666667
     }
@@ -242,32 +494,75 @@
   },
   {
    "id": "s04",
-   "t0": 41.045,
+   "t0": 40.695,
    "dur": 7.137,
-   "voice_at": 41.145,
-   "callouts": [
-    {
-     "t": 3.36,
-     "text": ""
-    }
-   ],
+   "voice_at": 40.795,
+   "callouts": [],
    "voice_dur": 6.687,
-   "chapter": "PART 1 \u00b7 THE TICKET",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "tickettear",
-      "price": "$11.56",
+      "type": "illo",
+      "set": "boxoffice",
+      "people": [
+       {
+        "x": 0.4,
+        "look": "worker2",
+        "pose": "idle",
+        "expr": "happy",
+        "h": 0.17,
+        "base": 0.635,
+        "behind": true
+       },
+       {
+        "x": 0.17,
+        "look": "fan",
+        "pose": "hold",
+        "expr": "worried",
+        "h": 0.46,
+        "base": 0.97,
+        "hold": "ticket"
+       },
+       {
+        "x": 0.86,
+        "look": "suit2",
+        "pose": "hold",
+        "expr": "smirk",
+        "h": 0.5,
+        "base": 0.97,
+        "hold": "money",
+        "at": 0
+       }
+      ],
+      "labels": [
+       {
+        "text": "FILM RENT",
+        "x": 0.83,
+        "y": 0.42,
+        "style": "red",
+        "size": 40,
+        "at": 0
+       },
+       {
+        "text": "THE STUDIO'S CUT",
+        "x": 0.18,
+        "y": 0.4,
+        "style": "tag",
+        "size": 32,
+        "at": 0
+       }
+      ],
       "at": [
        "cut"
       ],
-      "labels": [
-       "THE THEATER",
-       "FILM RENT"
-      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        5.039999999999999
       ]
@@ -278,50 +573,68 @@
   },
   {
    "id": "s05",
-   "t0": 48.183,
+   "t0": 47.833,
    "dur": 14.893,
-   "voice_at": 48.283,
-   "callouts": [
-    {
-     "t": 4.66,
-     "text": "$0.49"
-    },
-    {
-     "t": 6.28,
-     "text": ""
-    },
-    {
-     "t": 12.16,
-     "text": "58%"
-    }
-   ],
+   "voice_at": 47.933,
+   "callouts": [],
    "voice_dur": 14.443,
-   "chapter": "PART 1 \u00b7 THE TICKET",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "bars",
-      "items": [
-       [
-        "AMC \u00b7 2024 (9 MONTHS)",
-        48.6,
-        "g"
-       ],
-       [
-        "CINEMARK \u00b7 US 2025",
-        58.0,
-        "r"
-       ]
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "host",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
       ],
-      "fmt": "{:.0f}%",
-      "title": "SHARE OF TICKET MONEY PAID TO STUDIOS",
+      "board": {
+       "kind": "bars",
+       "title": "STUDIO'S SHARE OF TICKET MONEY",
+       "items": [
+        [
+         "AMC \u00b7 JAN\u2013SEP 2024",
+         49,
+         [
+          70,
+          120,
+          200
+         ],
+         "49%"
+        ],
+        [
+         "CINEMARK US \u00b7 2025",
+         58,
+         [
+          230,
+          80,
+          80
+         ],
+         "58%"
+        ]
+       ],
+       "at": [
+        null,
+        1
+       ]
+      },
       "at": [
        null,
        "Cinemark"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        null,
        8.42
@@ -333,44 +646,90 @@
   },
   {
    "id": "s06",
-   "t0": 63.075,
+   "t0": 62.725,
    "dur": 10.202,
-   "voice_at": 63.175,
+   "voice_at": 62.825,
    "callouts": [],
    "voice_dur": 9.752,
-   "chapter": "PART 1 \u00b7 THE TICKET",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "bars",
-      "items": [
-       [
-        "WEEK 1",
-        60,
-        "r"
-       ],
-       [
-        "WEEK 2",
-        55,
-        "r"
-       ],
-       [
-        "WEEK 3",
-        50,
-        "w"
-       ],
-       [
-        "WEEK 4",
-        45,
-        "w"
-       ]
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "host",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
       ],
-      "fmt": "{:.0f}%",
-      "title": "STUDIO SHARE BY WEEK",
-      "chip": "ILLUSTRATIVE \u00b7 TERMS VARY BY FILM"
+      "board": {
+       "kind": "bars",
+       "title": "STUDIO'S SHARE OVER A FILM'S RUN",
+       "items": [
+        [
+         "OPENING",
+         100,
+         [
+          230,
+          80,
+          80
+         ],
+         "HIGHEST"
+        ],
+        [
+         "WEEK 2",
+         82,
+         [
+          240,
+          180,
+          60
+         ],
+         ""
+        ],
+        [
+         "WEEK 3",
+         68,
+         [
+          240,
+          180,
+          60
+         ],
+         ""
+        ],
+        [
+         "LATER",
+         55,
+         [
+          100,
+          190,
+          110
+         ],
+         "LOWER"
+        ]
+       ]
+      },
+      "labels": [
+       {
+        "text": "ILLUSTRATIVE \u00b7 TERMS VARY",
+        "x": 0.6,
+        "y": 0.76,
+        "style": "dark",
+        "size": 24,
+        "at": null
+       }
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
      },
      "end": 10.202395833333332
     }
@@ -378,37 +737,57 @@
   },
   {
    "id": "s07",
-   "t0": 73.278,
+   "t0": 72.928,
    "dur": 6.719,
-   "voice_at": 73.378,
-   "callouts": [
-    {
-     "t": 2.08,
-     "text": ""
-    },
-    {
-     "t": 5.58,
-     "text": ""
-    }
-   ],
+   "voice_at": 73.028,
+   "callouts": [],
    "voice_dur": 6.269,
-   "chapter": "PART 1 \u00b7 THE TICKET",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "cinema",
-      "full": true,
-      "coins": true,
-      "buckets": false,
+      "type": "illo",
+      "set": "auditorium",
+      "people": [
+       {
+        "x": 0.13,
+        "look": "host",
+        "pose": "point",
+        "expr": "smirk",
+        "h": 0.56,
+        "base": 1.02
+       }
+      ],
+      "labels": [
+       {
+        "text": "SOLD OUT!",
+        "x": 0.5,
+        "y": 0.28,
+        "style": "burst",
+        "size": 50,
+        "at": null
+       },
+       {
+        "text": "A BIG CUT \u2192 HOLLYWOOD",
+        "x": 0.62,
+        "y": 0.64,
+        "style": "red",
+        "size": 36,
+        "at": 2
+       }
+      ],
       "at": [
        null,
        null,
        "ticket"
       ],
-      "coins_label": "TO HOLLYWOOD \u2192",
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        null,
        null,
@@ -421,106 +800,109 @@
   },
   {
    "id": "t1",
-   "t0": 79.997,
-   "dur": 11.853,
-   "voice_at": 80.347,
-   "callouts": [
-    {
-     "t": 3.41,
-     "text": ""
-    },
-    {
-     "t": 5.07,
-     "text": "1979"
-    },
-    {
-     "t": 8.87,
-     "text": "$2.47"
-    }
-   ],
+   "t0": 79.647,
+   "dur": 11.503,
+   "voice_at": 79.747,
+   "callouts": [],
    "voice_dur": 11.053,
-   "chapter": "PART 2 \u00b7 45 YEARS OF TICKET PRICES",
-   "chapter_new": true,
-   "cut": false,
-   "beats": [
-    {
-     "start": 0.0,
-     "visual": {
-      "type": "linechart",
-      "points": [
-       [
-        1979,
-        2.47
-       ],
-       [
-        2001,
-        5.66
-       ],
-       [
-        2010,
-        7.89
-       ],
-       [
-        2023,
-        10.78
-       ]
-      ],
-      "show": 1,
-      "title": "AVERAGE US MOVIE TICKET",
-      "chapter": "PART 2 \u00b7 45 YEARS OF TICKET PRICES"
-     },
-     "end": 11.852708333333332
-    }
-   ]
-  },
-  {
-   "id": "t2",
-   "t0": 91.85,
-   "dur": 11.781,
-   "voice_at": 91.95,
-   "callouts": [
-    {
-     "t": 1.74,
-     "text": "566"
-    },
-    {
-     "t": 4.54,
-     "text": "2010"
-    },
-    {
-     "t": 7.98,
-     "text": "2023"
-    }
-   ],
-   "voice_dur": 11.331,
-   "chapter": "PART 2 \u00b7 45 YEARS OF TICKET PRICES",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "linechart",
-      "points": [
-       [
-        1979,
-        2.47
-       ],
-       [
-        2001,
-        5.66
-       ],
-       [
-        2010,
-        7.89
-       ],
-       [
-        2023,
-        10.78
-       ]
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "host",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
       ],
-      "from": 1,
-      "title": "AVERAGE US MOVIE TICKET"
+      "board": {
+       "kind": "big",
+       "value": "$2.47",
+       "sub": "AVERAGE US MOVIE TICKET \u00b7 1979",
+       "color": [
+        70,
+        120,
+        200
+       ]
+      },
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
+     },
+     "end": 11.502708333333333
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "t0": 91.15,
+   "dur": 11.781,
+   "voice_at": 91.25,
+   "callouts": [],
+   "voice_dur": 11.331,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "host",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "line",
+       "title": "AVERAGE US MOVIE TICKET",
+       "points": [
+        [
+         1979,
+         2.47
+        ],
+        [
+         2001,
+         5.66
+        ],
+        [
+         2010,
+         7.89
+        ],
+        [
+         2023,
+         10.78
+        ]
+       ],
+       "fmt": "${:.2f}",
+       "lo": 0,
+       "hi": 12.5,
+       "color": [
+        230,
+        80,
+        80
+       ]
+      },
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
      },
      "end": 11.781354166666667
     }
@@ -528,59 +910,71 @@
   },
   {
    "id": "t3",
-   "t0": 103.631,
+   "t0": 102.931,
    "dur": 9.366,
-   "voice_at": 103.731,
-   "callouts": [
-    {
-     "t": 2.9,
-     "text": "1979'S"
-    },
-    {
-     "t": 6.2,
-     "text": "$10.37"
-    }
-   ],
+   "voice_at": 103.031,
+   "callouts": [],
    "voice_dur": 8.916,
-   "chapter": "PART 2 \u00b7 45 YEARS OF TICKET PRICES",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "linechart",
-      "points": [
-       [
-        1979,
-        2.47
-       ],
-       [
-        2001,
-        5.66
-       ],
-       [
-        2010,
-        7.89
-       ],
-       [
-        2023,
-        10.78
-       ]
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "host",
+        "pose": "point",
+        "expr": "surprised",
+        "h": 0.6,
+        "base": 0.98
+       }
       ],
-      "from": 4,
-      "ghost": [
-       [
-        1979,
-        2.47
+      "board": {
+       "kind": "bars",
+       "title": "ADJUSTED FOR INFLATION (2023 DOLLARS)",
+       "items": [
+        [
+         "1979 PRICE",
+         2.47,
+         [
+          196,
+          196,
+          204
+         ],
+         "$2.47"
+        ],
+        [
+         "1979 IN 2023 $",
+         10.37,
+         [
+          70,
+          120,
+          200
+         ],
+         "$10.37"
+        ],
+        [
+         "2023 PRICE",
+         10.78,
+         [
+          230,
+          80,
+          80
+         ],
+         "$10.78"
+        ]
        ],
-       [
-        2023,
-        10.37
+       "at": [
+        null,
+        4,
+        4
        ]
-      ],
-      "ghost_label": "1979 PRICE + INFLATION ($10.37)",
-      "title": "AVERAGE US MOVIE TICKET",
+      },
       "at": [
        null,
        null,
@@ -588,6 +982,10 @@
        null,
        "inflation"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        null,
        null,
@@ -602,37 +1000,65 @@
   },
   {
    "id": "t4",
-   "t0": 112.998,
+   "t0": 112.298,
    "dur": 9.552,
-   "voice_at": 113.098,
-   "callouts": [
-    {
-     "t": 5.22,
-     "text": ""
-    },
-    {
-     "t": 6.42,
-     "text": ""
-    }
-   ],
+   "voice_at": 112.398,
+   "callouts": [],
    "voice_dur": 9.102,
-   "chapter": "PART 2 \u00b7 45 YEARS OF TICKET PRICES",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "statement",
-      "lines": [
-       "AFTER INFLATION:",
-       "ALMOST THE SAME PRICE"
+      "type": "illo",
+      "set": "concession",
+      "people": [
+       {
+        "x": 0.2,
+        "look": "host",
+        "pose": "point",
+        "expr": "smirk",
+        "h": 0.5,
+        "base": 0.97
+       },
+       {
+        "x": 0.86,
+        "look": "worker",
+        "pose": "present",
+        "expr": "smirk",
+        "h": 0.44,
+        "base": 0.66,
+        "behind": true
+       }
       ],
-      "accent": 1,
+      "labels": [
+       {
+        "text": "TICKETS: ONLY A LITTLE MORE",
+        "x": 0.42,
+        "y": 0.74,
+        "style": "dark",
+        "size": 30,
+        "at": null
+       },
+       {
+        "text": "THE REAL MONEY\nIS HERE",
+        "x": 0.6,
+        "y": 0.55,
+        "style": "burst",
+        "size": 36,
+        "at": 1
+       }
+      ],
       "at": [
        null,
        "little"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        null,
        2.2
@@ -644,58 +1070,142 @@
   },
   {
    "id": "s08",
-   "t0": 122.55,
-   "dur": 5.583,
-   "voice_at": 122.9,
-   "callouts": [
-    {
-     "t": 1.59,
-     "text": ""
-    }
-   ],
-   "voice_dur": 4.783,
-   "chapter": "PART 3 \u00b7 THE POPCORN",
-   "chapter_new": true,
-   "cut": false,
-   "beats": [
-    {
-     "start": 0.0,
-     "visual": {
-      "type": "lobby",
-      "focus": "counter",
-      "at": [
-       null,
-       "concession"
-      ],
-      "chapter": "PART 3 \u00b7 THE POPCORN",
-      "_t": [
-       null,
-       1.5699999999999998
-      ]
-     },
-     "end": 5.5833125
-    }
-   ]
-  },
-  {
-   "id": "s09",
-   "t0": 128.133,
-   "dur": 3.747,
-   "voice_at": 128.233,
+   "t0": 121.85,
+   "dur": 5.233,
+   "voice_at": 121.95,
    "callouts": [],
-   "voice_dur": 3.297,
-   "chapter": "PART 3 \u00b7 THE POPCORN",
+   "voice_dur": 4.783,
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "nocut",
-      "caption": "FOOD & DRINKS BELONG TO THE THEATER",
+      "type": "illo",
+      "set": "concession",
+      "people": [
+       {
+        "x": 0.2,
+        "look": "host",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.5,
+        "base": 0.97
+       },
+       {
+        "x": 0.86,
+        "look": "worker",
+        "pose": "present",
+        "expr": "smirk",
+        "h": 0.44,
+        "base": 0.66,
+        "behind": true
+       }
+      ],
+      "labels": [
+       {
+        "text": "STOP 2:\nTHE SNACK BAR",
+        "x": 0.42,
+        "y": 0.74,
+        "style": "sign",
+        "size": 36,
+        "at": null
+       },
+       {
+        "text": "THE MATH FLIPS",
+        "x": 0.6,
+        "y": 0.55,
+        "style": "burst",
+        "size": 34,
+        "at": 1
+       }
+      ],
+      "at": [
+       null,
+       "concession"
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
+      "_t": [
+       null,
+       1.3200000000000003
+      ]
+     },
+     "end": 5.2333125
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "t0": 127.083,
+   "dur": 3.747,
+   "voice_at": 127.183,
+   "callouts": [],
+   "voice_dur": 3.297,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "concession",
+      "people": [
+       {
+        "x": 0.2,
+        "look": "suit2",
+        "pose": "shrug",
+        "expr": "sad",
+        "h": 0.5,
+        "base": 0.97
+       },
+       {
+        "x": 0.86,
+        "look": "worker",
+        "pose": "present",
+        "expr": "laugh",
+        "h": 0.44,
+        "base": 0.66,
+        "behind": true
+       }
+      ],
+      "props": [
+       {
+        "kind": "popcorn",
+        "x": 0.53,
+        "y": 0.51,
+        "s": 0.8
+       }
+      ],
+      "labels": [
+       {
+        "text": "NO STUDIO CUT",
+        "x": 0.42,
+        "y": 0.74,
+        "style": "red",
+        "size": 40,
+        "at": 0
+       },
+       {
+        "text": "100% THE THEATER'S",
+        "x": 0.62,
+        "y": 0.56,
+        "style": "tag",
+        "size": 30,
+        "at": 0
+       }
+      ],
       "at": [
        "studio"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        2.06
       ]
@@ -706,50 +1216,68 @@
   },
   {
    "id": "s10",
-   "t0": 131.88,
+   "t0": 130.83,
    "dur": 14.428,
-   "voice_at": 131.98,
-   "callouts": [
-    {
-     "t": 5.06,
-     "text": ""
-    },
-    {
-     "t": 6.74,
-     "text": ""
-    },
-    {
-     "t": 13.18,
-     "text": ""
-    }
-   ],
+   "voice_at": 130.93,
+   "callouts": [],
    "voice_dur": 13.978,
-   "chapter": "PART 3 \u00b7 THE POPCORN",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "bars",
-      "items": [
-       [
-        "FOOD & DRINK SALES",
-        1178.7,
-        "g"
-       ],
-       [
-        "FOOD & DRINK COSTS",
-        222.6,
-        "r"
-       ]
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "host",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
       ],
-      "fmt": "${:,.0f}M",
-      "title": "AMC \u00b7 FIRST 9 MONTHS OF 2024",
+      "board": {
+       "kind": "bars",
+       "title": "AMC FOOD & DRINK \u00b7 JAN\u2013SEP 2024",
+       "items": [
+        [
+         "SALES",
+         1179,
+         [
+          100,
+          190,
+          110
+         ],
+         "$1.18B"
+        ],
+        [
+         "INGREDIENT COSTS",
+         223,
+         [
+          240,
+          180,
+          60
+         ],
+         "$223M"
+        ]
+       ],
+       "at": [
+        null,
+        1
+       ]
+      },
       "at": [
        null,
        "against"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        null,
        9.5
@@ -761,29 +1289,66 @@
   },
   {
    "id": "s11",
-   "t0": 146.309,
+   "t0": 145.259,
    "dur": 4.722,
-   "voice_at": 146.409,
-   "callouts": [
-    {
-     "t": 2.14,
-     "text": ""
-    }
-   ],
+   "voice_at": 145.359,
+   "callouts": [],
    "voice_dur": 4.272,
-   "chapter": "PART 3 \u00b7 THE POPCORN",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "coinsplit",
-      "caption": "PER $1 OF POPCORN, SODA & CANDY",
+      "type": "illo",
+      "set": "boardroom",
+      "people": [
+       {
+        "x": 0.16,
+        "look": "host",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.62,
+        "base": 0.95
+       }
+      ],
+      "board": {
+       "kind": "split",
+       "title": "EVERY $1 OF POPCORN, SODA & CANDY",
+       "parts": [
+        [
+         "INGREDIENTS",
+         19,
+         [
+          240,
+          180,
+          60
+         ]
+        ],
+        [
+         "THE OTHER 81\u00a2",
+         81,
+         [
+          100,
+          190,
+          110
+         ]
+        ]
+       ],
+       "at": [
+        1,
+        1
+       ]
+      },
       "at": [
        null,
        "19"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        null,
        0.5
@@ -795,39 +1360,53 @@
   },
   {
    "id": "s12",
-   "t0": 151.031,
+   "t0": 149.981,
    "dur": 11.085,
-   "voice_at": 151.131,
-   "callouts": [
-    {
-     "t": 2.3,
-     "text": "-PROFIT"
-    },
-    {
-     "t": 9.56,
-     "text": ""
-    }
-   ],
+   "voice_at": 150.081,
+   "callouts": [],
    "voice_dur": 10.635,
-   "chapter": "PART 3 \u00b7 THE POPCORN",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "list",
-      "title": "THE 81\u00a2 ISN'T ALL PROFIT",
-      "items": [
-       "STAFF",
-       "RENT",
-       "ELECTRICITY"
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "host",
+        "pose": "present",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
       ],
+      "board": {
+       "kind": "list",
+       "title": "THE OTHER 81\u00a2 STILL PAYS FOR\u2026",
+       "items": [
+        "Staff",
+        "Rent",
+        "Electricity"
+       ],
+       "at": [
+        0,
+        1,
+        2
+       ]
+      },
       "at": [
        "staff",
        "rent",
        "electricity"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        4.619999999999999,
        5.3,
@@ -840,34 +1419,78 @@
   },
   {
    "id": "s13",
-   "t0": 162.116,
+   "t0": 161.066,
    "dur": 8.949,
-   "voice_at": 162.216,
-   "callouts": [
-    {
-     "t": 4.24,
-     "text": ""
-    },
-    {
-     "t": 5.48,
-     "text": "$7.15"
-    }
-   ],
+   "voice_at": 161.166,
+   "callouts": [],
    "voice_dur": 8.499,
-   "chapter": "PART 3 \u00b7 THE POPCORN",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "bignum",
-      "value": 7.15,
-      "fmt": "${:.2f}",
-      "label": "FOOD & DRINK PER PERSON",
-      "sub": "AMC \u00b7 Q4 2024",
-      "color": "g",
-      "count": 1.2
+      "type": "illo",
+      "set": "concession",
+      "people": [
+       {
+        "x": 0.2,
+        "look": "fan",
+        "pose": "hold",
+        "expr": "happy",
+        "h": 0.48,
+        "base": 0.97,
+        "hold": "popcorn"
+       },
+       {
+        "x": 0.86,
+        "look": "worker",
+        "pose": "present",
+        "expr": "smirk",
+        "h": 0.44,
+        "base": 0.66,
+        "behind": true
+       },
+       {
+        "x": 0.68,
+        "look": "host",
+        "pose": "pointl",
+        "expr": "talk",
+        "h": 0.5,
+        "base": 0.97
+       }
+      ],
+      "props": [
+       {
+        "kind": "soda",
+        "x": 0.45,
+        "y": 0.51,
+        "s": 1.0
+       }
+      ],
+      "labels": [
+       {
+        "text": "$7.15 ON SNACKS",
+        "x": 0.36,
+        "y": 0.74,
+        "style": "tag",
+        "size": 36,
+        "at": null
+       },
+       {
+        "text": "PER CUSTOMER \u00b7 AMC \u00b7 LATE 2024",
+        "x": 0.6,
+        "y": 0.9,
+        "style": "dark",
+        "size": 24,
+        "at": null
+       }
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
      },
      "end": 8.948520833333333
     }
@@ -875,46 +1498,68 @@
   },
   {
    "id": "s14",
-   "t0": 171.065,
+   "t0": 170.015,
    "dur": 8.67,
-   "voice_at": 171.165,
-   "callouts": [
-    {
-     "t": 2.8,
-     "text": "$11.56"
-    },
-    {
-     "t": 6.54,
-     "text": "$7.15"
-    }
-   ],
+   "voice_at": 170.115,
+   "callouts": [],
    "voice_dur": 8.22,
-   "chapter": "PART 3 \u00b7 THE POPCORN",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "coinstacks",
-      "items": [
-       [
-        "TICKET, AFTER FILM RENT",
-        5.94,
-        "w"
-       ],
-       [
-        "SNACKS, AFTER INGREDIENTS",
-        5.8,
-        "g"
-       ]
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "host",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
       ],
-      "title": "WHAT THE THEATER KEEPS PER PERSON",
-      "chip": "ROUGH MATH",
+      "board": {
+       "kind": "bars",
+       "title": "WHAT THE THEATER KEEPS, PER CUSTOMER (ROUGH)",
+       "items": [
+        [
+         "$11.56 TICKET \u2212 FILM RENT",
+         5.94,
+         [
+          70,
+          120,
+          200
+         ],
+         "\u2248$5.94"
+        ],
+        [
+         "$7.15 SNACKS \u2212 INGREDIENTS",
+         5.8,
+         [
+          100,
+          190,
+          110
+         ],
+         "\u2248$5.80"
+        ]
+       ],
+       "at": [
+        0,
+        1
+       ]
+      },
       "at": [
        "film",
        "ingredients"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        0.38,
        4.8
@@ -926,37 +1571,74 @@
   },
   {
    "id": "s15",
-   "t0": 179.735,
+   "t0": 178.685,
    "dur": 7.973,
-   "voice_at": 179.835,
-   "callouts": [
-    {
-     "t": 3.74,
-     "text": ""
-    },
-    {
-     "t": 5.86,
-     "text": ""
-    }
-   ],
+   "voice_at": 178.785,
+   "callouts": [],
    "voice_dur": 7.523,
-   "chapter": "PART 3 \u00b7 THE POPCORN",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "twopaths",
-      "values": [
-       "\u2248 $5.94",
-       "\u2248 $11.74"
+      "type": "illo",
+      "set": "lobby",
+      "people": [
+       {
+        "x": 0.25,
+        "look": "fan2",
+        "pose": "hold",
+        "expr": "normal",
+        "h": 0.48,
+        "base": 0.97,
+        "hold": "ticket"
+       },
+       {
+        "x": 0.68,
+        "look": "fan",
+        "pose": "hold",
+        "expr": "happy",
+        "h": 0.48,
+        "base": 0.97,
+        "hold": "popcorn"
+       },
+       {
+        "x": 0.9,
+        "look": "host",
+        "pose": "pointl",
+        "expr": "smirk",
+        "h": 0.44,
+        "base": 0.97
+       }
       ],
-      "chip": "ROUGH MATH",
+      "labels": [
+       {
+        "text": "TICKET ONLY",
+        "x": 0.25,
+        "y": 0.72,
+        "style": "tag",
+        "size": 34,
+        "at": null
+       },
+       {
+        "text": "TICKET + SNACKS\n\u2248 2\u00d7 THE VALUE",
+        "x": 0.6,
+        "y": 0.72,
+        "style": "burst",
+        "size": 32,
+        "at": 1
+       }
+      ],
       "at": [
        null,
        "popcorn"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        null,
        1.06
@@ -968,61 +1650,133 @@
   },
   {
    "id": "s16",
-   "t0": 187.708,
-   "dur": 6.698,
-   "voice_at": 188.058,
-   "callouts": [
-    {
-     "t": 3.31,
-     "text": ""
-    }
-   ],
+   "t0": 186.658,
+   "dur": 6.348,
+   "voice_at": 186.758,
+   "callouts": [],
    "voice_dur": 5.898,
-   "chapter": "PART 4 \u00b7 HOW POPCORN SAVED THE MOVIES",
-   "chapter_new": true,
-   "cut": false,
-   "beats": [
-    {
-     "start": 0.0,
-     "visual": {
-      "type": "oldtheater",
-      "mode": "vendor",
-      "chapter": "PART 4 \u00b7 HOW POPCORN SAVED THE MOVIES"
-     },
-     "end": 6.697875
-    }
-   ]
-  },
-  {
-   "id": "s17",
-   "t0": 194.406,
-   "dur": 9.366,
-   "voice_at": 194.506,
-   "callouts": [
-    {
-     "t": 0.9,
-     "text": ""
-    },
-    {
-     "t": 4.38,
-     "text": ""
-    },
-    {
-     "t": 7.14,
-     "text": ""
-    }
-   ],
-   "voice_dur": 8.916,
-   "chapter": "PART 4 \u00b7 HOW POPCORN SAVED THE MOVIES",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "oldtheater",
-      "mode": "vendor",
-      "caption": "POPCORN WAS SOLD OUTSIDE"
+      "type": "illo",
+      "set": "oldstreet",
+      "tint": "sepia",
+      "people": [
+       {
+        "x": 0.25,
+        "look": "old",
+        "pose": "idle",
+        "expr": "angry",
+        "h": 0.5,
+        "base": 0.97
+       },
+       {
+        "x": 0.75,
+        "look": "oldlady",
+        "pose": "idle",
+        "expr": "worried",
+        "h": 0.48,
+        "base": 0.97
+       }
+      ],
+      "labels": [
+       {
+        "text": "THE EARLY DAYS",
+        "x": 0.12,
+        "y": 0.1,
+        "style": "note",
+        "size": 40,
+        "at": null,
+        "rot": 6
+       },
+       {
+        "text": "NO POPCORN!",
+        "x": 0.5,
+        "y": 0.4,
+        "style": "sign",
+        "size": 40,
+        "at": null
+       }
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
+     },
+     "end": 6.347875
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "t0": 193.006,
+   "dur": 9.366,
+   "voice_at": 193.106,
+   "callouts": [],
+   "voice_dur": 8.916,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "oldstreet",
+      "tint": "sepia",
+      "people": [
+       {
+        "x": 0.5,
+        "look": "seller",
+        "pose": "hold",
+        "expr": "happy",
+        "h": 0.48,
+        "base": 0.97,
+        "hold": "popcorn"
+       },
+       {
+        "x": 0.22,
+        "look": "old",
+        "pose": "idle",
+        "expr": "angry",
+        "h": 0.5,
+        "base": 0.97
+       },
+       {
+        "x": 0.7,
+        "look": "oldlady",
+        "pose": "idle",
+        "expr": "happy",
+        "h": 0.48,
+        "base": 0.97
+       }
+      ],
+      "labels": [
+       {
+        "text": "CRUMBS ON\nTHE CARPET?",
+        "x": 0.15,
+        "y": 0.33,
+        "style": "red",
+        "size": 32,
+        "at": null
+       },
+       {
+        "text": "SOLD OUTSIDE",
+        "x": 0.5,
+        "y": 0.36,
+        "style": "sign",
+        "size": 34,
+        "at": null
+       }
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
      },
      "end": 9.366479166666666
     }
@@ -1030,40 +1784,83 @@
   },
   {
    "id": "s18",
-   "t0": 203.772,
+   "t0": 202.372,
    "dur": 9.32,
-   "voice_at": 203.872,
-   "callouts": [
-    {
-     "t": 1.64,
-     "text": ""
-    },
-    {
-     "t": 4.92,
-     "text": ""
-    },
-    {
-     "t": 7.04,
-     "text": ""
-    }
-   ],
+   "voice_at": 202.472,
+   "callouts": [],
    "voice_dur": 8.87,
-   "chapter": "PART 4 \u00b7 HOW POPCORN SAVED THE MOVIES",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "oldtheater",
-      "mode": "row",
-      "survivor": 1,
+      "type": "illo",
+      "set": "oldstreet",
+      "tint": "sepia",
+      "people": [
+       {
+        "x": 0.5,
+        "look": "seller",
+        "pose": "hold",
+        "expr": "happy",
+        "h": 0.48,
+        "base": 0.97,
+        "hold": "popcorn"
+       },
+       {
+        "x": 0.22,
+        "look": "old",
+        "pose": "idle",
+        "expr": "sad",
+        "h": 0.5,
+        "base": 0.97
+       },
+       {
+        "x": 0.7,
+        "look": "oldlady",
+        "pose": "idle",
+        "expr": "worried",
+        "h": 0.48,
+        "base": 0.97
+       }
+      ],
+      "labels": [
+       {
+        "text": "THE GREAT DEPRESSION",
+        "x": 0.5,
+        "y": 0.1,
+        "style": "dark",
+        "size": 32,
+        "at": 0
+       },
+       {
+        "text": "THOUSANDS OF\nTHEATERS CLOSE",
+        "x": 0.15,
+        "y": 0.33,
+        "style": "red",
+        "size": 30,
+        "at": 2
+       },
+       {
+        "text": "5\u201310\u00a2 A BAG",
+        "x": 0.5,
+        "y": 0.36,
+        "style": "sign",
+        "size": 34,
+        "at": null
+       }
+      ],
       "at": [
        "Depression",
        "thousands",
        "closed"
       ],
-      "caption": "THE GREAT DEPRESSION",
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        0.52,
        1.62,
@@ -1076,42 +1873,69 @@
   },
   {
    "id": "s19",
-   "t0": 213.092,
+   "t0": 211.692,
    "dur": 10.481,
-   "voice_at": 213.192,
-   "callouts": [
-    {
-     "t": 2.36,
-     "text": ""
-    },
-    {
-     "t": 5.84,
-     "text": ""
-    },
-    {
-     "t": 9.12,
-     "text": ""
-    }
-   ],
+   "voice_at": 211.792,
+   "callouts": [],
    "voice_dur": 10.031,
-   "chapter": "PART 4 \u00b7 HOW POPCORN SAVED THE MOVIES",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "oldtheater",
-      "mode": "row",
-      "survivor": 1,
+      "type": "illo",
+      "set": "concession",
+      "tint": "sepia",
+      "people": [
+       {
+        "x": 0.86,
+        "look": "seller",
+        "pose": "present",
+        "expr": "happy",
+        "h": 0.44,
+        "base": 0.66,
+        "behind": true
+       },
+       {
+        "x": 0.22,
+        "look": "old",
+        "pose": "hold",
+        "expr": "happy",
+        "h": 0.46,
+        "base": 0.97,
+        "hold": "popcorn"
+       }
+      ],
+      "labels": [
+       {
+        "text": "POPCORN MOVES INSIDE",
+        "x": 0.45,
+        "y": 0.74,
+        "style": "sign",
+        "size": 34,
+        "at": 3
+       },
+       {
+        "text": "FOOD HISTORIAN ANDREW F. SMITH",
+        "x": 0.5,
+        "y": 0.92,
+        "style": "dark",
+        "size": 24,
+        "at": null
+       }
+      ],
       "at": [
        null,
        null,
        null,
        "popcorn"
       ],
-      "caption": "POPCORN MOVED INSIDE",
-      "instant": true,
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        null,
        null,
@@ -1125,37 +1949,57 @@
   },
   {
    "id": "s20",
-   "t0": 223.573,
+   "t0": 222.173,
    "dur": 7.37,
-   "voice_at": 223.673,
-   "callouts": [
-    {
-     "t": 1.4,
-     "text": ""
-    },
-    {
-     "t": 4.14,
-     "text": ""
-    }
-   ],
+   "voice_at": 222.273,
+   "callouts": [],
    "voice_dur": 6.92,
-   "chapter": "PART 4 \u00b7 HOW POPCORN SAVED THE MOVIES",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "statement",
-      "lines": [
-       "THE MOVIE BRINGS YOU IN.",
-       "THE POPCORN PAYS THE BILLS."
+      "type": "illo",
+      "set": "auditorium",
+      "people": [
+       {
+        "x": 0.13,
+        "look": "host",
+        "pose": "hold",
+        "expr": "happy",
+        "h": 0.56,
+        "base": 1.02,
+        "hold": "popcorn"
+       }
       ],
-      "accent": 1,
+      "labels": [
+       {
+        "text": "THE MOVIE BRINGS YOU IN",
+        "x": 0.5,
+        "y": 0.2,
+        "style": "dark",
+        "size": 36,
+        "at": null
+       },
+       {
+        "text": "THE POPCORN PAYS THE BILLS",
+        "x": 0.6,
+        "y": 0.64,
+        "style": "burst",
+        "size": 32,
+        "at": 1
+       }
+      ],
       "at": [
        null,
        "popcorn"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        null,
        5.42
@@ -1167,60 +2011,109 @@
   },
   {
    "id": "s21",
-   "t0": 230.943,
-   "dur": 3.168,
-   "voice_at": 231.293,
+   "t0": 229.543,
+   "dur": 2.818,
+   "voice_at": 229.643,
    "callouts": [],
    "voice_dur": 2.368,
-   "chapter": "PART 5 \u00b7 WHY IT COSTS SO MUCH",
-   "chapter_new": true,
-   "cut": false,
-   "beats": [
-    {
-     "start": 0.0,
-     "visual": {
-      "type": "title",
-      "lines": [
-       "WHY SO",
-       "EXPENSIVE?"
-      ],
-      "accent": 1,
-      "chapter": "PART 5 \u00b7 WHY IT COSTS SO MUCH"
-     },
-     "end": 3.1684375000000005
-    }
-   ]
-  },
-  {
-   "id": "s22",
-   "t0": 234.111,
-   "dur": 9.366,
-   "voice_at": 234.211,
-   "callouts": [
-    {
-     "t": 3.46,
-     "text": ""
-    },
-    {
-     "t": 6.28,
-     "text": ""
-    }
-   ],
-   "voice_dur": 8.916,
-   "chapter": "PART 5 \u00b7 WHY IT COSTS SO MUCH",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "lobby",
-      "doors_close": true,
-      "focus": "counter",
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "host",
+        "pose": "present",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "list",
+       "title": "WHY IS IT SO EXPENSIVE?",
+       "items": [
+        "1. You're a captive customer",
+        "2. Sizes built to upsell",
+        "3. Two prices, two kinds of fans"
+       ]
+      },
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
+     },
+     "end": 2.8184375000000004
+    }
+   ]
+  },
+  {
+   "id": "s22",
+   "t0": 232.361,
+   "dur": 9.366,
+   "voice_at": 232.461,
+   "callouts": [],
+   "voice_dur": 8.916,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "concession",
+      "people": [
+       {
+        "x": 0.2,
+        "look": "fan3",
+        "pose": "shrug",
+        "expr": "worried",
+        "h": 0.48,
+        "base": 0.97
+       },
+       {
+        "x": 0.86,
+        "look": "worker",
+        "pose": "present",
+        "expr": "smirk",
+        "h": 0.44,
+        "base": 0.66,
+        "behind": true
+       }
+      ],
+      "labels": [
+       {
+        "text": "PLEASE: NO OUTSIDE FOOD",
+        "x": 0.42,
+        "y": 0.74,
+        "style": "sign",
+        "size": 30,
+        "at": null
+       },
+       {
+        "text": "CAPTIVE\nCUSTOMER",
+        "x": 0.6,
+        "y": 0.55,
+        "style": "red",
+        "size": 34,
+        "at": 1
+       }
+      ],
       "at": [
        null,
        "captive"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        null,
        7.8
@@ -1232,43 +2125,91 @@
   },
   {
    "id": "s23",
-   "t0": 243.478,
+   "t0": 241.728,
    "dur": 13.918,
-   "voice_at": 243.578,
-   "callouts": [
-    {
-     "t": 1.98,
-     "text": ""
-    },
-    {
-     "t": 4.72,
-     "text": ""
-    },
-    {
-     "t": 7.46,
-     "text": ""
-    },
-    {
-     "t": 10.64,
-     "text": ""
-    }
-   ],
+   "voice_at": 241.828,
+   "callouts": [],
    "voice_dur": 13.468,
-   "chapter": "PART 5 \u00b7 WHY IT COSTS SO MUCH",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "decoy",
-      "chip": "EXAMPLE PRICES",
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "host",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "bars",
+       "title": "EXAMPLE PRICES (NOT REAL)",
+       "items": [
+        [
+         "SMALL",
+         7.5,
+         [
+          196,
+          196,
+          204
+         ],
+         "$7.50"
+        ],
+        [
+         "MEDIUM",
+         8.75,
+         [
+          240,
+          180,
+          60
+         ],
+         "$8.75"
+        ],
+        [
+         "LARGE",
+         9.25,
+         [
+          100,
+          190,
+          110
+         ],
+         "$9.25"
+        ]
+       ],
+       "at": [
+        null,
+        1,
+        2
+       ]
+      },
+      "labels": [
+       {
+        "text": "THE DECOY",
+        "x": 0.6,
+        "y": 0.76,
+        "style": "burst",
+        "size": 34,
+        "at": 3
+       }
+      ],
       "at": [
        null,
        "medium",
        "large",
        "decoy"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        null,
        4.699999999999999,
@@ -1282,33 +2223,61 @@
   },
   {
    "id": "s24",
-   "t0": 257.395,
+   "t0": 255.645,
    "dur": 12.014,
-   "voice_at": 257.495,
-   "callouts": [
-    {
-     "t": 5.48,
-     "text": ""
-    },
-    {
-     "t": 8.48,
-     "text": ""
-    }
-   ],
+   "voice_at": 255.745,
+   "callouts": [],
    "voice_dur": 11.564,
-   "chapter": "PART 5 \u00b7 WHY IT COSTS SO MUCH",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "statement",
-      "lines": [
-       "TWO KINDS OF CUSTOMERS,",
-       "TWO PRICES"
+      "type": "illo",
+      "set": "lobby",
+      "people": [
+       {
+        "x": 0.28,
+        "look": "fan2",
+        "pose": "idle",
+        "expr": "normal",
+        "h": 0.5,
+        "base": 0.97
+       },
+       {
+        "x": 0.64,
+        "look": "fan",
+        "pose": "hold",
+        "expr": "happy",
+        "h": 0.5,
+        "base": 0.97,
+        "hold": "popcorn"
+       }
       ],
-      "accent": 1
+      "labels": [
+       {
+        "text": "SKIPS\nSNACKS",
+        "x": 0.43,
+        "y": 0.7,
+        "style": "tag",
+        "size": 30,
+        "at": null
+       },
+       {
+        "text": "PAYS FOR\nCONVENIENCE",
+        "x": 0.81,
+        "y": 0.7,
+        "style": "tag",
+        "size": 30,
+        "at": null
+       }
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
      },
      "end": 12.013541666666667
     }
@@ -1316,68 +2285,108 @@
   },
   {
    "id": "s25",
-   "t0": 269.409,
-   "dur": 5.026,
-   "voice_at": 269.759,
-   "callouts": [
-    {
-     "t": 3.31,
-     "text": ""
-    }
-   ],
+   "t0": 267.659,
+   "dur": 4.676,
+   "voice_at": 267.759,
+   "callouts": [],
    "voice_dur": 4.226,
-   "chapter": "PART 6 \u00b7 THE TWIST",
-   "chapter_new": true,
-   "cut": false,
-   "beats": [
-    {
-     "start": 0.0,
-     "visual": {
-      "type": "statement",
-      "lines": [
-       "MAKING A FORTUNE?"
-      ],
-      "accent": 0,
-      "chapter": "PART 6 \u00b7 THE TWIST"
-     },
-     "end": 5.026041666666666
-    }
-   ]
-  },
-  {
-   "id": "s26",
-   "t0": 274.435,
-   "dur": 14.196,
-   "voice_at": 274.535,
-   "callouts": [
-    {
-     "t": 4.3,
-     "text": "$4.6B"
-    },
-    {
-     "t": 7.88,
-     "text": ""
-    },
-    {
-     "t": 11.58,
-     "text": "$353M"
-    }
-   ],
-   "voice_dur": 13.746,
-   "chapter": "PART 6 \u00b7 THE TWIST",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "bignum",
-      "value": 352.6,
-      "fmt": "\u2212${:.0f}M",
-      "label": "AMC NET LOSS \u00b7 2024",
-      "sub": "ON $4.6B REVENUE \u00b7 ~224M MOVIEGOERS",
-      "color": "r",
-      "count": 1.4
+      "type": "illo",
+      "set": "boardroom",
+      "people": [
+       {
+        "x": 0.16,
+        "look": "exec",
+        "pose": "cheer",
+        "expr": "laugh",
+        "h": 0.62,
+        "base": 0.95
+       }
+      ],
+      "board": {
+       "kind": "big",
+       "value": "A FORTUNE?",
+       "color": [
+        100,
+        190,
+        110
+       ]
+      },
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
+     },
+     "end": 4.676041666666666
+    }
+   ]
+  },
+  {
+   "id": "s26",
+   "t0": 272.335,
+   "dur": 14.196,
+   "voice_at": 272.435,
+   "callouts": [],
+   "voice_dur": 13.746,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "host",
+        "pose": "point",
+        "expr": "shock",
+        "h": 0.6,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "bars",
+       "title": "AMC 2024 \u00b7 ~224 MILLION MOVIEGOERS",
+       "items": [
+        [
+         "REVENUE",
+         4637,
+         [
+          70,
+          120,
+          200
+         ],
+         "$4.64B"
+        ],
+        [
+         "NET RESULT",
+         353,
+         [
+          230,
+          80,
+          80
+         ],
+         "\u2212$353M LOSS"
+        ]
+       ],
+       "at": [
+        null,
+        null
+       ]
+      },
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
      },
      "end": 14.196229166666665
     }
@@ -1385,30 +2394,53 @@
   },
   {
    "id": "s27",
-   "t0": 288.631,
+   "t0": 286.531,
    "dur": 6.209,
-   "voice_at": 288.731,
+   "voice_at": 286.631,
    "callouts": [],
    "voice_dur": 5.759,
-   "chapter": "PART 6 \u00b7 THE TWIST",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "list",
-      "title": "WHERE IT GOES",
-      "items": [
-       "RENT FOR GIANT BUILDINGS",
-       "THOUSANDS OF STAFF",
-       "RUNNING THE SCREENS"
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "host",
+        "pose": "present",
+        "expr": "worried",
+        "h": 0.6,
+        "base": 0.98
+       }
       ],
+      "board": {
+       "kind": "list",
+       "title": "WHERE THE MONEY GOES",
+       "items": [
+        "Rent for giant buildings",
+        "Thousands of staff",
+        "Running all those screens"
+       ],
+       "at": [
+        0,
+        1,
+        2
+       ]
+      },
       "at": [
        "rent",
        "staff",
        "running"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        0.0,
        2.22,
@@ -1421,26 +2453,45 @@
   },
   {
    "id": "s28",
-   "t0": 294.84,
+   "t0": 292.74,
    "dur": 7.044,
-   "voice_at": 294.94,
-   "callouts": [
-    {
-     "t": 3.8,
-     "text": ""
-    }
-   ],
+   "voice_at": 292.84,
+   "callouts": [],
    "voice_dur": 6.594,
-   "chapter": "PART 6 \u00b7 THE TWIST",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "cinema",
-      "glow_at": 0.5,
-      "lights": 0.3
+      "type": "illo",
+      "set": "auditorium",
+      "people": [
+       {
+        "x": 0.13,
+        "look": "host",
+        "pose": "hold",
+        "expr": "smirk",
+        "h": 0.56,
+        "base": 1.02,
+        "hold": "popcorn"
+       }
+      ],
+      "labels": [
+       {
+        "text": "KEEPING THE\nLIGHTS ON",
+        "x": 0.6,
+        "y": 0.64,
+        "style": "sign",
+        "size": 36,
+        "at": null
+       }
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
      },
      "end": 7.044479166666667
     }
@@ -1448,25 +2499,53 @@
   },
   {
    "id": "s29",
-   "t0": 301.884,
+   "t0": 299.784,
    "dur": 8.345,
-   "voice_at": 301.984,
+   "voice_at": 299.884,
    "callouts": [],
    "voice_dur": 7.895,
-   "chapter": "PART 6 \u00b7 THE TWIST",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "list",
-      "title": "WHERE YOUR MOVIE MONEY GOES",
-      "items": [
-       "TICKET \u2192 ~HALF TO THE STUDIO",
-       "POPCORN \u2192 ~81\u00a2 STAYS",
-       "IT KEEPS THE LIGHTS ON"
-      ]
+      "type": "illo",
+      "set": "auditorium",
+      "people": [
+       {
+        "x": 0.13,
+        "look": "host",
+        "pose": "hold",
+        "expr": "happy",
+        "h": 0.56,
+        "base": 1.02,
+        "hold": "popcorn"
+       }
+      ],
+      "labels": [
+       {
+        "text": "NOT THE CORN",
+        "x": 0.5,
+        "y": 0.22,
+        "style": "red",
+        "size": 44,
+        "at": null
+       },
+       {
+        "text": "THE SCREEN \u00b7 THE SEATS \u00b7 THE LIGHTS",
+        "x": 0.6,
+        "y": 0.64,
+        "style": "dark",
+        "size": 30,
+        "at": null
+       }
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
      },
      "end": 8.344791666666666
     }
@@ -1474,31 +2553,53 @@
   },
   {
    "id": "s30",
-   "t0": 310.229,
+   "t0": 308.129,
    "dur": 6.023,
-   "voice_at": 310.329,
-   "callouts": [
-    {
-     "t": 2.54,
-     "text": ""
-    }
-   ],
+   "voice_at": 308.229,
+   "callouts": [],
    "voice_dur": 5.573,
-   "chapter": "PART 6 \u00b7 THE TWIST",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "title",
-      "lines": [
-       "BEHIND",
-       "THE PRICE"
+      "type": "illo",
+      "set": "boxoffice",
+      "people": [
+       {
+        "x": 0.4,
+        "look": "worker2",
+        "pose": "idle",
+        "expr": "happy",
+        "h": 0.17,
+        "base": 0.635,
+        "behind": true
+       },
+       {
+        "x": 0.17,
+        "look": "host",
+        "pose": "wave",
+        "expr": "happy",
+        "h": 0.5,
+        "base": 0.97
+       }
       ],
-      "accent": 1,
-      "sub": "SUBSCRIBE FOR THE NEXT ONE",
-      "subscribe": true
+      "labels": [
+       {
+        "text": "SUBSCRIBE\nBEHIND THE PRICE",
+        "x": 0.83,
+        "y": 0.42,
+        "style": "red",
+        "size": 36,
+        "at": null
+       }
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
      },
      "end": 6.0227916666666665
     }

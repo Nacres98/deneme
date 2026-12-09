@@ -1,17 +1,12 @@
 {
- "total": 358.6998958333333,
+ "total": 355.89989583333335,
  "scenes": [
   {
    "id": "h1",
    "t0": 0.0,
    "dur": 4.89,
    "voice_at": 0.0,
-   "callouts": [
-    {
-     "t": 3.5,
-     "text": ""
-    }
-   ],
+   "callouts": [],
    "voice_dur": 4.69,
    "chapter": null,
    "chapter_new": false,
@@ -20,11 +15,130 @@
     {
      "start": 0.0,
      "visual": {
-      "type": "radar",
-      "counter": 5500,
-      "label": "PLANES IN THE SKY",
-      "sub": "US \u00b7 PEAK TIMES",
-      "count": 2.2
+      "type": "illo",
+      "set": "radar",
+      "props": [
+       {
+        "kind": "blip",
+        "x": 0.623,
+        "y": 0.412,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.588,
+        "y": 0.395,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.682,
+        "y": 0.401,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.718,
+        "y": 0.253,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.625,
+        "y": 0.268,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.568,
+        "y": 0.33,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.636,
+        "y": 0.406,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.648,
+        "y": 0.572,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.674,
+        "y": 0.175,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.634,
+        "y": 0.277,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.586,
+        "y": 0.506,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.607,
+        "y": 0.142,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.644,
+        "y": 0.313,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.543,
+        "y": 0.244,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.578,
+        "y": 0.349,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.588,
+        "y": 0.362,
+        "s": 0.9
+       }
+      ],
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
+      ],
+      "labels": [
+       {
+        "text": "~5,500 PLANES\nOVER THE US RIGHT NOW",
+        "x": 0.62,
+        "y": 0.72,
+        "style": "sign",
+        "size": 34,
+        "at": null
+       }
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
      },
      "end": 4.8904375
     }
@@ -35,12 +149,7 @@
    "t0": 4.89,
    "dur": 5.123,
    "voice_at": 4.89,
-   "callouts": [
-    {
-     "t": 2.4,
-     "text": ""
-    }
-   ],
+   "callouts": [],
    "voice_dur": 4.923,
    "chapter": null,
    "chapter_new": false,
@@ -49,12 +158,58 @@
     {
      "start": 0.0,
      "visual": {
-      "type": "skyroad",
+      "type": "illo",
+      "set": "sky",
+      "props": [
+       {
+        "kind": "jet",
+        "x": 0.3,
+        "y": 0.45,
+        "s": 1.1
+       },
+       {
+        "kind": "jet",
+        "x": 0.72,
+        "y": 0.7,
+        "s": 1.0,
+        "flip": true
+       }
+      ],
+      "labels": [
+       {
+        "text": "NO LANES",
+        "x": 0.2,
+        "y": 0.2,
+        "style": "red",
+        "size": 40,
+        "at": 0
+       },
+       {
+        "text": "NO TRAFFIC LIGHTS",
+        "x": 0.5,
+        "y": 0.2,
+        "style": "red",
+        "size": 40,
+        "at": 1
+       },
+       {
+        "text": "NO BRAKES",
+        "x": 0.8,
+        "y": 0.2,
+        "style": "red",
+        "size": 40,
+        "at": 2
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
       "at": [
        "lanes",
        "lights",
        "brakes"
       ],
+      "zoom": 1.0,
       "_t": [
        0.84,
        2.7199999999999998,
@@ -70,16 +225,7 @@
    "t0": 10.013,
    "dur": 7.588,
    "voice_at": 10.013,
-   "callouts": [
-    {
-     "t": 3.34,
-     "text": "44,000"
-    },
-    {
-     "t": 5.72,
-     "text": ""
-    }
-   ],
+   "callouts": [],
    "voice_dur": 7.338,
    "chapter": null,
    "chapter_new": false,
@@ -88,13 +234,32 @@
     {
      "start": 0.0,
      "visual": {
-      "type": "bignum",
-      "value": 44360,
-      "fmt": "{:,.0f}",
-      "label": "FLIGHTS ON AN AVERAGE DAY",
-      "sub": "FAA \u00b7 AIR TRAFFIC BY THE NUMBERS",
-      "color": "g",
-      "count": 1.8
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "point",
+        "expr": "surprised",
+        "h": 0.6,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "big",
+       "value": "44,000+",
+       "sub": "FLIGHTS ON AN AVERAGE DAY \u00b7 FAA",
+       "color": [
+        70,
+        120,
+        200
+       ]
+      },
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
      },
      "end": 7.5875208333333335
     }
@@ -105,16 +270,7 @@
    "t0": 17.601,
    "dur": 8.47,
    "voice_at": 17.601,
-   "callouts": [
-    {
-     "t": 3.84,
-     "text": ""
-    },
-    {
-     "t": 6.54,
-     "text": ""
-    }
-   ],
+   "callouts": [],
    "voice_dur": 8.22,
    "chapter": null,
    "chapter_new": false,
@@ -123,12 +279,41 @@
     {
      "start": 0.0,
      "visual": {
-      "type": "threeideas",
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "list",
+       "title": "THE INVISIBLE SYSTEM",
+       "items": [
+        "Lanes you can't see",
+        "A bubble around every plane",
+        "A relay between control rooms"
+       ],
+       "at": [
+        0,
+        1,
+        2
+       ]
+      },
       "at": [
        "lanes",
        "bubbles",
        "relay"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        2.44,
        3.82,
@@ -153,12 +338,41 @@
     {
      "start": 0.0,
      "visual": {
-      "type": "title",
-      "lines": [
-       "HOW THE SKY",
-       "STAYS SAFE"
+      "type": "illo",
+      "set": "tower",
+      "people": [
+       {
+        "x": 0.16,
+        "look": "juno",
+        "pose": "wave",
+        "expr": "happy",
+        "h": 0.56,
+        "base": 0.99
+       },
+       {
+        "x": 0.62,
+        "look": "atc",
+        "pose": "idle",
+        "expr": "happy",
+        "h": 0.36,
+        "base": 0.82,
+        "behind": true
+       }
       ],
-      "accent": 1
+      "labels": [
+       {
+        "text": "HOW IT ACTUALLY WORKS",
+        "x": 0.6,
+        "y": 0.18,
+        "style": "dark",
+        "size": 36,
+        "at": null
+       }
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
      },
      "end": 1.8932083333333334
     }
@@ -167,53 +381,148 @@
   {
    "id": "s02",
    "t0": 27.964,
-   "dur": 5.676,
-   "voice_at": 28.314,
-   "callouts": [
-    {
-     "t": 3.33,
-     "text": ""
-    }
-   ],
+   "dur": 5.326,
+   "voice_at": 28.064,
+   "callouts": [],
    "voice_dur": 4.876,
-   "chapter": "PART 1 \u00b7 THE INVISIBLE HIGHWAYS",
-   "chapter_new": true,
-   "cut": false,
-   "beats": [
-    {
-     "start": 0.0,
-     "visual": {
-      "type": "layers",
-      "chapter": "PART 1 \u00b7 THE INVISIBLE HIGHWAYS"
-     },
-     "end": 5.676208333333333
-    }
-   ]
-  },
-  {
-   "id": "s03",
-   "t0": 33.64,
-   "dur": 7.509,
-   "voice_at": 33.74,
-   "callouts": [
-    {
-     "t": 3.84,
-     "text": ""
-    }
-   ],
-   "voice_dur": 7.059,
-   "chapter": "PART 1 \u00b7 THE INVISIBLE HIGHWAYS",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "layers",
+      "type": "illo",
+      "set": "sky",
+      "props": [
+       {
+        "kind": "dash",
+        "x": 0.5,
+        "y": 0.22,
+        "w": 1.0,
+        "text": "FLOOR 4"
+       },
+       {
+        "kind": "dash",
+        "x": 0.5,
+        "y": 0.4,
+        "w": 1.0,
+        "text": "FLOOR 3"
+       },
+       {
+        "kind": "dash",
+        "x": 0.5,
+        "y": 0.58,
+        "w": 1.0,
+        "text": "FLOOR 2"
+       },
+       {
+        "kind": "dash",
+        "x": 0.5,
+        "y": 0.76,
+        "w": 1.0,
+        "text": "FLOOR 1"
+       },
+       {
+        "kind": "jet",
+        "x": 0.6,
+        "y": 0.4,
+        "s": 0.8
+       },
+       {
+        "kind": "jet",
+        "x": 0.3,
+        "y": 0.76,
+        "s": 0.8
+       }
+      ],
+      "labels": [
+       {
+        "text": "THE SKY = A STACK OF FLOORS",
+        "x": 0.5,
+        "y": 0.1,
+        "style": "sign",
+        "size": 38,
+        "at": null
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0
+     },
+     "end": 5.326208333333334
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "t0": 33.29,
+   "dur": 7.509,
+   "voice_at": 33.39,
+   "callouts": [],
+   "voice_dur": 7.059,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "sky",
+      "props": [
+       {
+        "kind": "dash",
+        "x": 0.5,
+        "y": 0.28,
+        "w": 1.0,
+        "text": "36,000 FT"
+       },
+       {
+        "kind": "dash",
+        "x": 0.5,
+        "y": 0.5,
+        "w": 1.0,
+        "text": "35,000 FT"
+       },
+       {
+        "kind": "dash",
+        "x": 0.5,
+        "y": 0.72,
+        "w": 1.0,
+        "text": "34,000 FT"
+       },
+       {
+        "kind": "jet",
+        "x": 0.35,
+        "y": 0.28,
+        "s": 0.9
+       },
+       {
+        "kind": "jet",
+        "x": 0.7,
+        "y": 0.5,
+        "s": 0.9
+       }
+      ],
+      "labels": [
+       {
+        "text": "\u2265 1,000 FT APART",
+        "x": 0.5,
+        "y": 0.88,
+        "style": "burst",
+        "size": 40,
+        "at": 0
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
       "at": [
        "thousand"
       ],
-      "chip": "SIMPLIFIED",
+      "zoom": 1.0,
       "_t": [
        3.82
       ]
@@ -224,32 +533,74 @@
   },
   {
    "id": "s04",
-   "t0": 41.149,
+   "t0": 40.799,
    "dur": 7.323,
-   "voice_at": 41.249,
-   "callouts": [
-    {
-     "t": 2.18,
-     "text": ""
-    },
-    {
-     "t": 3.94,
-     "text": ""
-    }
-   ],
+   "voice_at": 40.899,
+   "callouts": [],
    "voice_dur": 6.873,
-   "chapter": "PART 1 \u00b7 THE INVISIBLE HIGHWAYS",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "layers",
+      "type": "illo",
+      "set": "sky",
+      "props": [
+       {
+        "kind": "dash",
+        "x": 0.5,
+        "y": 0.28,
+        "w": 1.0,
+        "text": "36,000 FT"
+       },
+       {
+        "kind": "dash",
+        "x": 0.5,
+        "y": 0.5,
+        "w": 1.0,
+        "text": "35,000 FT"
+       },
+       {
+        "kind": "dash",
+        "x": 0.5,
+        "y": 0.72,
+        "w": 1.0,
+        "text": "34,000 FT"
+       },
+       {
+        "kind": "jet",
+        "x": 0.35,
+        "y": 0.28,
+        "s": 0.9
+       },
+       {
+        "kind": "jet",
+        "x": 0.65,
+        "y": 0.5,
+        "s": 0.9,
+        "flip": true
+       }
+      ],
+      "labels": [
+       {
+        "text": "OPPOSITE DIRECTION = DIFFERENT FLOOR",
+        "x": 0.5,
+        "y": 0.88,
+        "style": "sign",
+        "size": 34,
+        "at": 1
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
       "at": [
        null,
        "opposite"
       ],
+      "zoom": 1.0,
       "_t": [
        null,
        1.04
@@ -261,27 +612,52 @@
   },
   {
    "id": "s05",
-   "t0": 48.472,
+   "t0": 48.122,
    "dur": 4.862,
-   "voice_at": 48.572,
-   "callouts": [
-    {
-     "t": 3.22,
-     "text": ""
-    }
-   ],
+   "voice_at": 48.222,
+   "callouts": [],
    "voice_dur": 4.412,
-   "chapter": "PART 1 \u00b7 THE INVISIBLE HIGHWAYS",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "bubble",
+      "type": "illo",
+      "set": "sky",
+      "props": [
+       {
+        "kind": "jet",
+        "x": 0.5,
+        "y": 0.6,
+        "s": 1.2
+       },
+       {
+        "kind": "bubble",
+        "x": 0.5,
+        "y": 0.52,
+        "r": 0.3,
+        "at": 0
+       }
+      ],
+      "labels": [
+       {
+        "text": "AN INVISIBLE BUBBLE",
+        "x": 0.5,
+        "y": 0.12,
+        "style": "sign",
+        "size": 40,
+        "at": 0
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
       "at": [
        "bubble"
       ],
+      "zoom": 1.0,
       "_t": [
        3.58
       ]
@@ -292,28 +668,79 @@
   },
   {
    "id": "s06",
-   "t0": 53.334,
+   "t0": 52.984,
    "dur": 6.255,
-   "voice_at": 53.434,
-   "callouts": [
-    {
-     "t": 3.58,
-     "text": ""
-    }
-   ],
+   "voice_at": 53.084,
+   "callouts": [],
    "voice_dur": 5.805,
-   "chapter": "PART 1 \u00b7 THE INVISIBLE HIGHWAYS",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "bubble",
+      "type": "illo",
+      "set": "sky",
+      "props": [
+       {
+        "kind": "bubble",
+        "x": 0.27,
+        "y": 0.56,
+        "r": 0.2
+       },
+       {
+        "kind": "jet",
+        "x": 0.27,
+        "y": 0.62,
+        "s": 0.8
+       },
+       {
+        "kind": "jet",
+        "x": 0.73,
+        "y": 0.62,
+        "s": 0.8,
+        "flip": true
+       },
+       {
+        "kind": "bubble",
+        "x": 0.73,
+        "y": 0.56,
+        "r": 0.3,
+        "at": 1,
+        "color": [
+         60,
+         110,
+         220
+        ]
+       }
+      ],
+      "labels": [
+       {
+        "text": "NEAR AIRPORTS \u2248 3 MILES",
+        "x": 0.27,
+        "y": 0.16,
+        "style": "tag",
+        "size": 34,
+        "at": null
+       },
+       {
+        "text": "AT CRUISE \u2248 5 MILES",
+        "x": 0.73,
+        "y": 0.16,
+        "style": "tag",
+        "size": 34,
+        "at": 1
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
       "at": [
        null,
        "cruising"
       ],
+      "zoom": 1.0,
       "_t": [
        null,
        3.56
@@ -325,28 +752,64 @@
   },
   {
    "id": "s07",
-   "t0": 59.589,
+   "t0": 59.239,
    "dur": 5.233,
-   "voice_at": 59.689,
-   "callouts": [
-    {
-     "t": 1.72,
-     "text": ""
-    }
-   ],
+   "voice_at": 59.339,
+   "callouts": [],
    "voice_dur": 4.783,
-   "chapter": "PART 1 \u00b7 THE INVISIBLE HIGHWAYS",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "bubble",
-      "mode": "nudge",
+      "type": "illo",
+      "set": "sky",
+      "props": [
+       {
+        "kind": "bubble",
+        "x": 0.28,
+        "y": 0.54,
+        "r": 0.2
+       },
+       {
+        "kind": "bubble",
+        "x": 0.72,
+        "y": 0.54,
+        "r": 0.2
+       },
+       {
+        "kind": "jet",
+        "x": 0.28,
+        "y": 0.6,
+        "s": 0.8
+       },
+       {
+        "kind": "jet",
+        "x": 0.72,
+        "y": 0.6,
+        "s": 0.8,
+        "flip": true
+       }
+      ],
+      "labels": [
+       {
+        "text": "NEVER LET TWO\nBUBBLES TOUCH",
+        "x": 0.5,
+        "y": 0.18,
+        "style": "burst",
+        "size": 40,
+        "at": 0
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
       "at": [
        "never"
       ],
+      "zoom": 1.0,
       "_t": [
        2.64
       ]
@@ -357,59 +820,182 @@
   },
   {
    "id": "s08",
-   "t0": 64.822,
-   "dur": 6.884,
-   "voice_at": 65.172,
-   "callouts": [
-    {
-     "t": 3.11,
-     "text": ""
-    }
-   ],
+   "t0": 64.472,
+   "dur": 6.534,
+   "voice_at": 64.572,
+   "callouts": [],
    "voice_dur": 6.084,
-   "chapter": "PART 2 \u00b7 THE RELAY RACE",
-   "chapter_new": true,
-   "cut": false,
-   "beats": [
-    {
-     "start": 0.0,
-     "visual": {
-      "type": "relay",
-      "chapter": "PART 2 \u00b7 THE RELAY RACE"
-     },
-     "end": 6.8836458333333335
-    }
-   ]
-  },
-  {
-   "id": "s09",
-   "t0": 71.706,
-   "dur": 7.23,
-   "voice_at": 71.806,
-   "callouts": [
-    {
-     "t": 2.08,
-     "text": ""
-    },
-    {
-     "t": 4.04,
-     "text": "527"
-    }
-   ],
-   "voice_dur": 6.78,
-   "chapter": "PART 2 \u00b7 THE RELAY RACE",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "tower",
-      "counter": 527,
-      "label": "FAA CONTROL TOWERS",
+      "type": "illo",
+      "set": "radar",
+      "props": [
+       {
+        "kind": "blip",
+        "x": 0.623,
+        "y": 0.412,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.588,
+        "y": 0.395,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.682,
+        "y": 0.401,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.718,
+        "y": 0.253,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.625,
+        "y": 0.268,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.568,
+        "y": 0.33,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.636,
+        "y": 0.406,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.648,
+        "y": 0.572,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.674,
+        "y": 0.175,
+        "s": 0.9
+       }
+      ],
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       },
+       {
+        "x": 0.42,
+        "look": "atc",
+        "pose": "idle",
+        "expr": "talk",
+        "h": 0.36,
+        "base": 0.86,
+        "behind": true
+       },
+       {
+        "x": 0.82,
+        "look": "atc2",
+        "pose": "idle",
+        "expr": "normal",
+        "h": 0.36,
+        "base": 0.86,
+        "behind": true
+       }
+      ],
+      "labels": [
+       {
+        "text": "PASSED ALONG\nLIKE A BATON",
+        "x": 0.62,
+        "y": 0.72,
+        "style": "sign",
+        "size": 34,
+        "at": null
+       }
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
+     },
+     "end": 6.533645833333334
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "t0": 71.006,
+   "dur": 7.23,
+   "voice_at": 71.106,
+   "callouts": [],
+   "voice_dur": 6.78,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "apron",
+      "props": [
+       {
+        "kind": "tower",
+        "x": 0.84,
+        "y": 0.6,
+        "s": 1.2
+       }
+      ],
+      "people": [
+       {
+        "x": 0.16,
+        "look": "juno",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.5,
+        "base": 0.99
+       }
+      ],
+      "labels": [
+       {
+        "text": "1. THE TOWER",
+        "x": 0.42,
+        "y": 0.1,
+        "style": "dark",
+        "size": 38,
+        "at": null
+       },
+       {
+        "text": "527 FAA TOWERS",
+        "x": 0.8,
+        "y": 0.1,
+        "style": "burst",
+        "size": 36,
+        "at": 0
+       }
+      ],
       "at": [
        "There"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        3.7399999999999998
       ]
@@ -420,28 +1006,136 @@
   },
   {
    "id": "s10",
-   "t0": 78.936,
+   "t0": 78.236,
    "dur": 7.648,
-   "voice_at": 79.036,
-   "callouts": [
-    {
-     "t": 3.4,
-     "text": ""
-    },
-    {
-     "t": 6.44,
-     "text": ""
-    }
-   ],
+   "voice_at": 78.336,
+   "callouts": [],
    "voice_dur": 7.198,
-   "chapter": "PART 2 \u00b7 THE RELAY RACE",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "terminal"
+      "type": "illo",
+      "set": "radar",
+      "props": [
+       {
+        "kind": "blip",
+        "x": 0.602,
+        "y": 0.415,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.602,
+        "y": 0.308,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.558,
+        "y": 0.327,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.694,
+        "y": 0.402,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.689,
+        "y": 0.382,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.65,
+        "y": 0.377,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.517,
+        "y": 0.446,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.654,
+        "y": 0.411,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.53,
+        "y": 0.187,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.561,
+        "y": 0.296,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.647,
+        "y": 0.345,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.655,
+        "y": 0.276,
+        "s": 0.9
+       }
+      ],
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "point",
+        "expr": "talk",
+        "h": 0.6,
+        "base": 0.98
+       },
+       {
+        "x": 0.42,
+        "look": "atc",
+        "pose": "idle",
+        "expr": "talk",
+        "h": 0.36,
+        "base": 0.86,
+        "behind": true
+       },
+       {
+        "x": 0.82,
+        "look": "atc2",
+        "pose": "idle",
+        "expr": "normal",
+        "h": 0.36,
+        "base": 0.86,
+        "behind": true
+       }
+      ],
+      "labels": [
+       {
+        "text": "2. APPROACH & DEPARTURE",
+        "x": 0.62,
+        "y": 0.72,
+        "style": "sign",
+        "size": 32,
+        "at": null
+       }
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
      },
      "end": 7.648187500000001
     }
@@ -449,28 +1143,44 @@
   },
   {
    "id": "s11",
-   "t0": 86.584,
+   "t0": 85.884,
    "dur": 6.952,
-   "voice_at": 86.684,
-   "callouts": [
-    {
-     "t": 2.64,
-     "text": ""
-    },
-    {
-     "t": 5.72,
-     "text": ""
-    }
-   ],
+   "voice_at": 85.984,
+   "callouts": [],
    "voice_dur": 6.502,
-   "chapter": "PART 2 \u00b7 THE RELAY RACE",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "usmap"
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "big",
+       "value": "21 CENTERS",
+       "sub": "3. AT CRUISE: BIG REGIONAL CENTERS, EACH SLICED INTO SECTORS",
+       "color": [
+        70,
+        120,
+        200
+       ]
+      },
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
      },
      "end": 6.951604166666667
     }
@@ -478,32 +1188,124 @@
   },
   {
    "id": "s12",
-   "t0": 93.536,
+   "t0": 92.836,
    "dur": 9.088,
-   "voice_at": 93.636,
-   "callouts": [
-    {
-     "t": 2.5,
-     "text": ""
-    },
-    {
-     "t": 5.68,
-     "text": ""
-    }
-   ],
+   "voice_at": 92.936,
+   "callouts": [],
    "voice_dur": 8.638,
-   "chapter": "PART 2 \u00b7 THE RELAY RACE",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "readback",
+      "type": "illo",
+      "set": "radar",
+      "props": [
+       {
+        "kind": "blip",
+        "x": 0.623,
+        "y": 0.412,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.588,
+        "y": 0.395,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.682,
+        "y": 0.401,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.718,
+        "y": 0.253,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.625,
+        "y": 0.268,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.568,
+        "y": 0.33,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.636,
+        "y": 0.406,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.648,
+        "y": 0.572,
+        "s": 0.9
+       }
+      ],
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       },
+       {
+        "x": 0.42,
+        "look": "atc",
+        "pose": "idle",
+        "expr": "talk",
+        "h": 0.36,
+        "base": 0.86,
+        "behind": true
+       },
+       {
+        "x": 0.82,
+        "look": "atc2",
+        "pose": "idle",
+        "expr": "normal",
+        "h": 0.36,
+        "base": 0.86,
+        "behind": true
+       }
+      ],
+      "labels": [
+       {
+        "text": "\"CONTACT THE NEXT CONTROLLER\nON THIS FREQUENCY\"",
+        "x": 0.62,
+        "y": 0.72,
+        "style": "note",
+        "size": 28,
+        "at": 0
+       },
+       {
+        "text": "PILOT READS IT BACK",
+        "x": 0.62,
+        "y": 0.9,
+        "style": "tag",
+        "size": 28,
+        "at": 1
+       }
+      ],
       "at": [
        "contact",
        "reads"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        2.48,
        5.88
@@ -515,29 +1317,130 @@
   },
   {
    "id": "s13",
-   "t0": 102.624,
+   "t0": 101.924,
    "dur": 6.952,
-   "voice_at": 102.724,
-   "callouts": [
-    {
-     "t": 2.16,
-     "text": ""
-    },
-    {
-     "t": 5.64,
-     "text": ""
-    }
-   ],
+   "voice_at": 102.024,
+   "callouts": [],
    "voice_dur": 6.502,
-   "chapter": "PART 2 \u00b7 THE RELAY RACE",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "relay",
-      "plus": true
+      "type": "illo",
+      "set": "radar",
+      "props": [
+       {
+        "kind": "blip",
+        "x": 0.623,
+        "y": 0.412,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.588,
+        "y": 0.395,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.682,
+        "y": 0.401,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.718,
+        "y": 0.253,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.625,
+        "y": 0.268,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.568,
+        "y": 0.33,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.636,
+        "y": 0.406,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.648,
+        "y": 0.572,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.674,
+        "y": 0.175,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.634,
+        "y": 0.277,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.586,
+        "y": 0.506,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.607,
+        "y": 0.142,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.644,
+        "y": 0.313,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.543,
+        "y": 0.244,
+        "s": 0.9
+       }
+      ],
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
+      ],
+      "labels": [
+       {
+        "text": "A DOZEN+ HANDOFFS\nON ONE FLIGHT",
+        "x": 0.62,
+        "y": 0.72,
+        "style": "sign",
+        "size": 34,
+        "at": null
+       }
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
      },
      "end": 6.951604166666667
     }
@@ -545,47 +1448,89 @@
   },
   {
    "id": "s14",
-   "t0": 109.575,
-   "dur": 2.947,
-   "voice_at": 109.925,
+   "t0": 108.875,
+   "dur": 2.597,
+   "voice_at": 108.875,
    "callouts": [],
    "voice_dur": 1.997,
-   "chapter": "PART 3 \u00b7 RULES WRITTEN IN THE SKY",
-   "chapter_new": true,
+   "chapter": null,
+   "chapter_new": false,
    "cut": true,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "history",
-      "mode": "intro",
-      "chapter": "PART 3 \u00b7 RULES WRITTEN IN THE SKY"
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "think",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "big",
+       "value": "1956",
+       "sub": "IT WASN'T ALWAYS LIKE THIS",
+       "color": [
+        130,
+        90,
+        60
+       ]
+      },
+      "tint": "sepia",
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
      },
-     "end": 2.9469166666666666
+     "end": 2.5969166666666665
     }
    ]
   },
   {
    "id": "s15",
-   "t0": 112.522,
+   "t0": 111.472,
    "dur": 5.744,
-   "voice_at": 112.622,
-   "callouts": [
-    {
-     "t": 3.64,
-     "text": ""
-    }
-   ],
+   "voice_at": 111.572,
+   "callouts": [],
    "voice_dur": 5.294,
-   "chapter": "PART 3 \u00b7 RULES WRITTEN IN THE SKY",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "history",
-      "mode": "takeoff"
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "list",
+       "title": "JUNE 30, 1956",
+       "items": [
+        "Two airliners leave Los Angeles",
+        "Minutes apart"
+       ]
+      },
+      "tint": "sepia",
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
      },
      "end": 5.744166666666667
     }
@@ -593,28 +1538,52 @@
   },
   {
    "id": "s16",
-   "t0": 118.266,
+   "t0": 117.216,
    "dur": 6.719,
-   "voice_at": 118.366,
-   "callouts": [
-    {
-     "t": 2.96,
-     "text": ""
-    }
-   ],
+   "voice_at": 117.316,
+   "callouts": [],
    "voice_dur": 6.269,
-   "chapter": "PART 3 \u00b7 RULES WRITTEN IN THE SKY",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "history",
-      "mode": "open",
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "present",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "list",
+       "title": "THE SKY IN 1956",
+       "items": [
+        "Much of it uncontrolled",
+        "Pilots could fly \"off airways\"",
+        "\"See and be seen\""
+       ],
+       "at": [
+        null,
+        0,
+        0
+       ]
+      },
+      "tint": "sepia",
       "at": [
        "airways"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        3.96
       ]
@@ -625,33 +1594,52 @@
   },
   {
    "id": "s17",
-   "t0": 124.986,
+   "t0": 123.936,
    "dur": 8.516,
-   "voice_at": 124.986,
-   "callouts": [
-    {
-     "t": 3.62,
-     "text": "128"
-    },
-    {
-     "t": 6.16,
-     "text": ""
-    }
-   ],
+   "voice_at": 123.936,
+   "callouts": [],
    "voice_dur": 7.616,
-   "chapter": "PART 3 \u00b7 RULES WRITTEN IN THE SKY",
+   "chapter": null,
    "chapter_new": false,
    "cut": true,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "history",
-      "mode": "collide",
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "idle",
+        "expr": "sad",
+        "h": 0.6,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "big",
+       "value": "128 LIVES LOST",
+       "sub": "GRAND CANYON MID-AIR COLLISION \u00b7 1956",
+       "color": [
+        150,
+        50,
+        40
+       ],
+       "at": [
+        1
+       ]
+      },
+      "tint": "sepia",
       "at": [
        "collided",
        "All"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        1.9,
        3.44
@@ -663,32 +1651,50 @@
   },
   {
    "id": "s18",
-   "t0": 133.502,
+   "t0": 132.452,
    "dur": 8.17,
-   "voice_at": 133.502,
-   "callouts": [
-    {
-     "t": 3.34,
-     "text": ""
-    },
-    {
-     "t": 4.54,
-     "text": ""
-    }
-   ],
+   "voice_at": 132.452,
+   "callouts": [],
    "voice_dur": 7.57,
-   "chapter": "PART 3 \u00b7 RULES WRITTEN IN THE SKY",
+   "chapter": null,
    "chapter_new": false,
    "cut": true,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "history",
-      "mode": "law",
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "present",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "list",
+       "title": "WHAT CHANGED",
+       "items": [
+        "1958: Congress creates the Federal Aviation Agency",
+        "Today's FAA"
+       ],
+       "at": [
+        0,
+        0
+       ]
+      },
+      "tint": "sepia",
       "at": [
        "Congress"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        3.32
       ]
@@ -699,20 +1705,43 @@
   },
   {
    "id": "s19",
-   "t0": 141.671,
+   "t0": 140.621,
    "dur": 3.747,
-   "voice_at": 141.771,
+   "voice_at": 140.721,
    "callouts": [],
    "voice_dur": 3.297,
-   "chapter": "PART 3 \u00b7 RULES WRITTEN IN THE SKY",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "history",
-      "mode": "legacy"
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "idle",
+        "expr": "normal",
+        "h": 0.6,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "big",
+       "value": "RULES FROM\nTHAT DAY",
+       "color": [
+        130,
+        90,
+        60
+       ]
+      },
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
      },
      "end": 3.74725
     }
@@ -720,55 +1749,133 @@
   },
   {
    "id": "s20",
-   "t0": 145.419,
-   "dur": 4.469,
-   "voice_at": 145.769,
-   "callouts": [
-    {
-     "t": 1.11,
-     "text": ""
-    }
-   ],
+   "t0": 144.369,
+   "dur": 4.119,
+   "voice_at": 144.469,
+   "callouts": [],
    "voice_dur": 3.669,
-   "chapter": "PART 4 \u00b7 THE TRAFFIC JAM IN THE SKY",
-   "chapter_new": true,
-   "cut": false,
-   "beats": [
-    {
-     "start": 0.0,
-     "visual": {
-      "type": "holding",
-      "mode": "funnel",
-      "chapter": "PART 4 \u00b7 THE TRAFFIC JAM IN THE SKY"
-     },
-     "end": 4.468770833333333
-    }
-   ]
-  },
-  {
-   "id": "s21",
-   "t0": 149.887,
-   "dur": 7.23,
-   "voice_at": 149.987,
-   "callouts": [
-    {
-     "t": 3.86,
-     "text": ""
-    }
-   ],
-   "voice_dur": 6.78,
-   "chapter": "PART 4 \u00b7 THE TRAFFIC JAM IN THE SKY",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "holding",
-      "mode": "race",
+      "type": "illo",
+      "set": "sky",
+      "props": [
+       {
+        "kind": "jet",
+        "x": 0.2,
+        "y": 0.3,
+        "s": 0.6
+       },
+       {
+        "kind": "jet",
+        "x": 0.45,
+        "y": 0.42,
+        "s": 0.6
+       },
+       {
+        "kind": "jet",
+        "x": 0.7,
+        "y": 0.32,
+        "s": 0.6
+       },
+       {
+        "kind": "jet",
+        "x": 0.35,
+        "y": 0.6,
+        "s": 0.6
+       },
+       {
+        "kind": "jet",
+        "x": 0.62,
+        "y": 0.66,
+        "s": 0.6
+       },
+       {
+        "kind": "jet",
+        "x": 0.85,
+        "y": 0.55,
+        "s": 0.6
+       }
+      ],
+      "labels": [
+       {
+        "text": "TOO MANY PLANES AT ONCE?",
+        "x": 0.5,
+        "y": 0.86,
+        "style": "red",
+        "size": 38,
+        "at": null
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0
+     },
+     "end": 4.1187708333333335
+    }
+   ]
+  },
+  {
+   "id": "s21",
+   "t0": 148.487,
+   "dur": 7.23,
+   "voice_at": 148.587,
+   "callouts": [],
+   "voice_dur": 6.78,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "sky",
+      "props": [
+       {
+        "kind": "track",
+        "x": 0.5,
+        "y": 0.5,
+        "w": 0.6,
+        "h": 0.32
+       },
+       {
+        "kind": "jet",
+        "x": 0.45,
+        "y": 0.37,
+        "s": 0.7
+       }
+      ],
+      "labels": [
+       {
+        "text": "A HOLDING PATTERN",
+        "x": 0.5,
+        "y": 0.12,
+        "style": "sign",
+        "size": 40,
+        "at": 0
+       },
+       {
+        "text": "RACETRACK IN THE SKY",
+        "x": 0.5,
+        "y": 0.86,
+        "style": "tag",
+        "size": 34,
+        "at": null
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
       "at": [
        "holding"
       ],
+      "zoom": 1.0,
       "_t": [
        3.84
       ]
@@ -779,28 +1886,60 @@
   },
   {
    "id": "s22",
-   "t0": 157.118,
+   "t0": 155.718,
    "dur": 4.119,
-   "voice_at": 157.218,
-   "callouts": [
-    {
-     "t": 1.54,
-     "text": ""
-    }
-   ],
+   "voice_at": 155.818,
+   "callouts": [],
    "voice_dur": 3.669,
-   "chapter": "PART 4 \u00b7 THE TRAFFIC JAM IN THE SKY",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "holding",
-      "mode": "timer",
+      "type": "illo",
+      "set": "sky",
+      "props": [
+       {
+        "kind": "track",
+        "x": 0.5,
+        "y": 0.5,
+        "w": 0.6,
+        "h": 0.32
+       },
+       {
+        "kind": "jet",
+        "x": 0.45,
+        "y": 0.37,
+        "s": 0.7
+       }
+      ],
+      "labels": [
+       {
+        "text": "EACH STRAIGHT LEG \u2248 1 MIN",
+        "x": 0.5,
+        "y": 0.86,
+        "style": "burst",
+        "size": 36,
+        "at": 0
+       },
+       {
+        "text": "LOWER DOWN",
+        "x": 0.5,
+        "y": 0.12,
+        "style": "dark",
+        "size": 32,
+        "at": null
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
       "at": [
        "minute"
       ],
+      "zoom": 1.0,
       "_t": [
        3.0
       ]
@@ -811,33 +1950,96 @@
   },
   {
    "id": "s23",
-   "t0": 161.236,
+   "t0": 159.836,
    "dur": 8.856,
-   "voice_at": 161.336,
-   "callouts": [
-    {
-     "t": 3.68,
-     "text": "1,000"
-    },
-    {
-     "t": 6.0,
-     "text": ""
-    }
-   ],
+   "voice_at": 159.936,
+   "callouts": [],
    "voice_dur": 8.406,
-   "chapter": "PART 4 \u00b7 THE TRAFFIC JAM IN THE SKY",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "holding",
-      "mode": "stack",
+      "type": "illo",
+      "set": "sky",
+      "props": [
+       {
+        "kind": "track",
+        "x": 0.5,
+        "y": 0.22,
+        "w": 0.5,
+        "h": 0.14
+       },
+       {
+        "kind": "track",
+        "x": 0.5,
+        "y": 0.44,
+        "w": 0.5,
+        "h": 0.14
+       },
+       {
+        "kind": "track",
+        "x": 0.5,
+        "y": 0.66,
+        "w": 0.5,
+        "h": 0.14
+       },
+       {
+        "kind": "jet",
+        "x": 0.45,
+        "y": 0.17,
+        "s": 0.5
+       },
+       {
+        "kind": "jet",
+        "x": 0.55,
+        "y": 0.39,
+        "s": 0.5,
+        "flip": true
+       },
+       {
+        "kind": "jet",
+        "x": 0.45,
+        "y": 0.61,
+        "s": 0.5
+       }
+      ],
+      "labels": [
+       {
+        "text": "+1,000 FT",
+        "x": 0.88,
+        "y": 0.33,
+        "style": "tag",
+        "size": 30,
+        "at": 0
+       },
+       {
+        "text": "+1,000 FT",
+        "x": 0.88,
+        "y": 0.55,
+        "style": "tag",
+        "size": 30,
+        "at": 0
+       },
+       {
+        "text": "FIRST OUT: THE BOTTOM ONE",
+        "x": 0.5,
+        "y": 0.87,
+        "style": "sign",
+        "size": 32,
+        "at": 1
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
       "at": [
        "stacked",
        "peeled"
       ],
+      "zoom": 1.0,
       "_t": [
        2.06,
        5.9799999999999995
@@ -849,29 +2051,44 @@
   },
   {
    "id": "s24",
-   "t0": 170.092,
+   "t0": 168.692,
    "dur": 8.205,
-   "voice_at": 170.192,
-   "callouts": [
-    {
-     "t": 1.18,
-     "text": ""
-    },
-    {
-     "t": 5.0,
-     "text": ""
-    }
-   ],
+   "voice_at": 168.792,
+   "callouts": [],
    "voice_dur": 7.755,
-   "chapter": "PART 4 \u00b7 THE TRAFFIC JAM IN THE SKY",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "holding",
-      "mode": "gate"
+      "type": "illo",
+      "set": "gate",
+      "people": [
+       {
+        "x": 0.86,
+        "look": "juno",
+        "pose": "pointl",
+        "expr": "smirk",
+        "h": 0.56,
+        "base": 0.99
+       }
+      ],
+      "labels": [
+       {
+        "text": "WAIT AT THE GATE\n= NO FUEL BURNED IN THE AIR",
+        "x": 0.36,
+        "y": 0.68,
+        "style": "sign",
+        "size": 30,
+        "at": null
+       }
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
      },
      "end": 8.205479166666667
     }
@@ -879,91 +2096,107 @@
   },
   {
    "id": "b1",
-   "t0": 178.298,
-   "dur": 11.203,
-   "voice_at": 178.648,
-   "callouts": [
-    {
-     "t": 2.69,
-     "text": "2025"
-    },
-    {
-     "t": 5.83,
-     "text": "17M"
-    },
-    {
-     "t": 9.47,
-     "text": "15"
-    }
-   ],
+   "t0": 176.898,
+   "dur": 10.853,
+   "voice_at": 176.998,
+   "callouts": [],
    "voice_dur": 10.403,
-   "chapter": "PART 5 \u00b7 THE BUSIEST DAY",
-   "chapter_new": true,
-   "cut": false,
-   "beats": [
-    {
-     "start": 0.0,
-     "visual": {
-      "type": "calendar",
-      "chapter": "PART 5 \u00b7 THE BUSIEST DAY",
-      "cal": [
-       "2025",
-       "17M+",
-       "FLIGHTS"
-      ],
-      "value": 17.2,
-      "fmt": "{:.1f}M",
-      "label": "FLIGHTS IN 2025",
-      "sub": "BUSIEST YEAR IN 15+ YEARS",
-      "at": [
-       "busy",
-       "handled"
-      ],
-      "_t": [
-       0.63,
-       4.7299999999999995
-      ]
-     },
-     "end": 11.202541666666665
-    }
-   ]
-  },
-  {
-   "id": "b2",
-   "t0": 189.5,
-   "dur": 8.113,
-   "voice_at": 189.6,
-   "callouts": [
-    {
-     "t": 3.7,
-     "text": "56,676"
-    },
-    {
-     "t": 5.91,
-     "text": ""
-    }
-   ],
-   "voice_dur": 7.663,
-   "chapter": "PART 5 \u00b7 THE BUSIEST DAY",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "calendar",
-      "cal": [
-       "JULY",
-       "17",
-       "THURSDAY, 2025"
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
       ],
-      "value": 56676,
-      "label": "FLIGHTS IN ONE DAY",
-      "sub": "BUSIEST DAY OF 2025",
+      "board": {
+       "kind": "big",
+       "value": "17 MILLION+",
+       "sub": "FLIGHTS IN 2025 \u00b7 FAA'S BUSIEST YEAR IN 15+ YEARS",
+       "color": [
+        70,
+        120,
+        200
+       ],
+       "at": [
+        1
+       ]
+      },
+      "at": [
+       "busy",
+       "handled"
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
+      "_t": [
+       0.38,
+       4.4799999999999995
+      ]
+     },
+     "end": 10.852541666666665
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "t0": 187.75,
+   "dur": 8.113,
+   "voice_at": 187.85,
+   "callouts": [],
+   "voice_dur": 7.663,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "point",
+        "expr": "surprised",
+        "h": 0.6,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "big",
+       "value": "56,676",
+       "sub": "FLIGHTS ON THURSDAY, JULY 17, 2025 \u00b7 BUSIEST DAY",
+       "color": [
+        230,
+        80,
+        80
+       ],
+       "at": [
+        1
+       ]
+      },
       "at": [
        "busiest",
        "Thursday"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        0.42000000000000004,
        1.48
@@ -975,39 +2208,74 @@
   },
   {
    "id": "b3",
-   "t0": 197.613,
+   "t0": 195.863,
    "dur": 9.088,
-   "voice_at": 197.713,
-   "callouts": [
-    {
-     "t": 5.6,
-     "text": ""
-    }
-   ],
+   "voice_at": 195.963,
+   "callouts": [],
    "voice_dur": 8.638,
-   "chapter": "PART 5 \u00b7 THE BUSIEST DAY",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "bars",
-      "items": [
-       [
-        "AVERAGE DAY",
-        44360,
-        "w"
-       ],
-       [
-        "JULY 17, 2025",
-        56676,
-        "g"
-       ]
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
       ],
-      "fmt": "{:,.0f}",
-      "title": "FLIGHTS HANDLED IN A DAY",
-      "chip": "+28% \u00b7 OUR MATH"
+      "board": {
+       "kind": "bars",
+       "title": "FLIGHTS IN ONE DAY",
+       "items": [
+        [
+         "AVERAGE DAY",
+         44000,
+         [
+          196,
+          196,
+          204
+         ],
+         "~44,000"
+        ],
+        [
+         "JULY 17, 2025",
+         56676,
+         [
+          230,
+          80,
+          80
+         ],
+         "56,676"
+        ]
+       ],
+       "at": [
+        null,
+        null
+       ]
+      },
+      "labels": [
+       {
+        "text": "~30% MORE",
+        "x": 0.62,
+        "y": 0.76,
+        "style": "burst",
+        "size": 34,
+        "at": null
+       }
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
      },
      "end": 9.087833333333332
     }
@@ -1015,35 +2283,58 @@
   },
   {
    "id": "b4",
-   "t0": 206.701,
+   "t0": 204.951,
    "dur": 9.831,
-   "voice_at": 206.801,
-   "callouts": [
-    {
-     "t": 3.64,
-     "text": ""
-    },
-    {
-     "t": 5.72,
-     "text": ""
-    },
-    {
-     "t": 7.42,
-     "text": ""
-    }
-   ],
+   "voice_at": 205.051,
+   "callouts": [],
    "voice_dur": 9.381,
-   "chapter": "PART 5 \u00b7 THE BUSIEST DAY",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "storm",
+      "type": "illo",
+      "set": "sky",
+      "props": [
+       {
+        "kind": "storm",
+        "x": 0.5,
+        "y": 0.55,
+        "s": 1.6
+       },
+       {
+        "kind": "jet",
+        "x": 0.18,
+        "y": 0.4,
+        "s": 0.6
+       },
+       {
+        "kind": "jet",
+        "x": 0.84,
+        "y": 0.72,
+        "s": 0.6,
+        "flip": true
+       }
+      ],
+      "labels": [
+       {
+        "text": "SUMMER THUNDERSTORMS\nCLOSE CHUNKS OF SKY",
+        "x": 0.5,
+        "y": 0.86,
+        "style": "red",
+        "size": 32,
+        "at": 0
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
       "at": [
        "thunderstorms"
       ],
+      "zoom": 1.0,
       "_t": [
        3.62
       ]
@@ -1054,37 +2345,95 @@
   },
   {
    "id": "b5",
-   "t0": 216.531,
+   "t0": 214.781,
    "dur": 10.574,
-   "voice_at": 216.631,
-   "callouts": [
-    {
-     "t": 1.8,
-     "text": ""
-    },
-    {
-     "t": 5.16,
-     "text": "3.13M"
-    },
-    {
-     "t": 8.66,
-     "text": "2025"
-    }
-   ],
+   "voice_at": 214.881,
+   "callouts": [],
    "voice_dur": 10.124,
-   "chapter": "PART 5 \u00b7 THE BUSIEST DAY",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "crowd",
-      "value": 3.13,
-      "sub": "SUNDAY AFTER THANKSGIVING 2025 \u00b7 TSA",
+      "type": "illo",
+      "set": "checkin",
+      "people": [
+       {
+        "x": 0.12,
+        "look": "fan",
+        "pose": "idle",
+        "expr": "happy",
+        "h": 0.38,
+        "base": 0.95
+       },
+       {
+        "x": 0.25,
+        "look": "fan2",
+        "pose": "idle",
+        "expr": "normal",
+        "h": 0.38,
+        "base": 0.95
+       },
+       {
+        "x": 0.38,
+        "look": "suit",
+        "pose": "idle",
+        "expr": "worried",
+        "h": 0.38,
+        "base": 0.95
+       },
+       {
+        "x": 0.51,
+        "look": "fan3",
+        "pose": "idle",
+        "expr": "surprised",
+        "h": 0.38,
+        "base": 0.95
+       },
+       {
+        "x": 0.64,
+        "look": "old",
+        "pose": "idle",
+        "expr": "normal",
+        "h": 0.38,
+        "base": 0.95
+       },
+       {
+        "x": 0.77,
+        "look": "kid",
+        "pose": "idle",
+        "expr": "happy",
+        "h": 0.38,
+        "base": 0.95
+       },
+       {
+        "x": 0.9,
+        "look": "juno",
+        "pose": "pointl",
+        "expr": "surprised",
+        "h": 0.5,
+        "base": 0.99
+       }
+      ],
+      "labels": [
+       {
+        "text": "RECORD: 3.13M SCREENED\nSUNDAY AFTER THANKSGIVING 2025",
+        "x": 0.5,
+        "y": 0.47,
+        "style": "burst",
+        "size": 30,
+        "at": 0
+       }
+      ],
       "at": [
        "record"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        1.2600000000000002
       ]
@@ -1095,58 +2444,217 @@
   },
   {
    "id": "c1",
-   "t0": 227.105,
-   "dur": 4.84,
-   "voice_at": 227.455,
-   "callouts": [
-    {
-     "t": 2.35,
-     "text": ""
-    }
-   ],
+   "t0": 225.355,
+   "dur": 4.49,
+   "voice_at": 225.455,
+   "callouts": [],
    "voice_dur": 4.04,
-   "chapter": "PART 6 \u00b7 WHY THERE AREN'T ENOUGH CONTROLLERS",
-   "chapter_new": true,
-   "cut": false,
-   "beats": [
-    {
-     "start": 0.0,
-     "visual": {
-      "type": "controller",
-      "chapter": "PART 6 \u00b7 WHY THERE AREN'T ENOUGH CONTROLLERS"
-     },
-     "end": 4.840291666666666
-    }
-   ]
-  },
-  {
-   "id": "c2",
-   "t0": 231.946,
-   "dur": 10.156,
-   "voice_at": 232.046,
-   "callouts": [
-    {
-     "t": 3.56,
-     "text": "11,000"
-    },
-    {
-     "t": 7.12,
-     "text": ""
-    }
-   ],
-   "voice_dur": 9.706,
-   "chapter": "PART 6 \u00b7 WHY THERE AREN'T ENOUGH CONTROLLERS",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "headcount",
+      "type": "illo",
+      "set": "radar",
+      "props": [
+       {
+        "kind": "blip",
+        "x": 0.623,
+        "y": 0.412,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.588,
+        "y": 0.395,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.682,
+        "y": 0.401,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.718,
+        "y": 0.253,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.625,
+        "y": 0.268,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.568,
+        "y": 0.33,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.636,
+        "y": 0.406,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.648,
+        "y": 0.572,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.674,
+        "y": 0.175,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.634,
+        "y": 0.277,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.586,
+        "y": 0.506,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.607,
+        "y": 0.142,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.644,
+        "y": 0.313,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.543,
+        "y": 0.244,
+        "s": 0.9
+       }
+      ],
+      "people": [
+       {
+        "x": 0.42,
+        "look": "atc",
+        "pose": "idle",
+        "expr": "talk",
+        "h": 0.36,
+        "base": 0.86,
+        "behind": true
+       },
+       {
+        "x": 0.82,
+        "look": "atc2",
+        "pose": "idle",
+        "expr": "normal",
+        "h": 0.36,
+        "base": 0.86,
+        "behind": true
+       },
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "think",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
+      ],
+      "labels": [
+       {
+        "text": "WHO'S WATCHING?",
+        "x": 0.62,
+        "y": 0.72,
+        "style": "sign",
+        "size": 38,
+        "at": null
+       }
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
+     },
+     "end": 4.490291666666667
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "t0": 229.846,
+   "dur": 10.156,
+   "voice_at": 229.946,
+   "callouts": [],
+   "voice_dur": 9.706,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "bars",
+       "title": "FAA CERTIFIED CONTROLLERS \u00b7 SPRING 2026",
+       "items": [
+        [
+         "ON THE JOB",
+         11000,
+         [
+          70,
+          120,
+          200
+         ],
+         "~11,000"
+        ],
+        [
+         "FAA'S OWN TARGET",
+         12500,
+         [
+          100,
+          190,
+          110
+         ],
+         "12,500+"
+        ]
+       ],
+       "at": [
+        0,
+        1
+       ]
+      },
       "at": [
        "FAA",
        "target"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        2.56,
        7.1
@@ -1158,37 +2666,53 @@
   },
   {
    "id": "c3",
-   "t0": 242.102,
+   "t0": 240.002,
    "dur": 10.481,
-   "voice_at": 242.202,
-   "callouts": [
-    {
-     "t": 2.28,
-     "text": ""
-    },
-    {
-     "t": 5.08,
-     "text": ""
-    },
-    {
-     "t": 6.78,
-     "text": ""
-    }
-   ],
+   "voice_at": 240.102,
+   "callouts": [],
    "voice_dur": 10.031,
-   "chapter": "PART 6 \u00b7 WHY THERE AREN'T ENOUGH CONTROLLERS",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "pipeline",
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "present",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "list",
+       "title": "YEARS TO TRAIN ONE CONTROLLER",
+       "items": [
+        "Classes",
+        "Simulators",
+        "Supervised work on live traffic"
+       ],
+       "at": [
+        0,
+        1,
+        2
+       ]
+      },
       "at": [
        "classes",
        "simulators",
        "supervised"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        5.8,
        6.76,
@@ -1201,36 +2725,52 @@
   },
   {
    "id": "c4",
-   "t0": 252.583,
+   "t0": 250.483,
    "dur": 7.695,
-   "voice_at": 252.683,
-   "callouts": [
-    {
-     "t": 3.04,
-     "text": ""
-    },
-    {
-     "t": 6.18,
-     "text": "56"
-    }
-   ],
+   "voice_at": 250.583,
+   "callouts": [],
    "voice_dur": 7.245,
-   "chapter": "PART 6 \u00b7 WHY THERE AREN'T ENOUGH CONTROLLERS",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "pipeline",
-      "drops": true,
-      "retire": true,
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "point",
+        "expr": "worried",
+        "h": 0.6,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "list",
+       "title": "WHY THE GAP IS HARD TO CLOSE",
+       "items": [
+        "Many trainees never finish",
+        "By law, controllers retire at 56"
+       ],
+       "at": [
+        null,
+        3
+       ]
+      },
       "at": [
        null,
        null,
        null,
        "law"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        null,
        null,
@@ -1244,34 +2784,44 @@
   },
   {
    "id": "c5",
-   "t0": 260.277,
+   "t0": 258.177,
    "dur": 11.549,
-   "voice_at": 260.377,
-   "callouts": [
-    {
-     "t": 5.04,
-     "text": "2008"
-    },
-    {
-     "t": 8.9,
-     "text": ""
-    }
-   ],
+   "voice_at": 258.277,
+   "callouts": [],
    "voice_dur": 11.099,
-   "chapter": "PART 6 \u00b7 WHY THERE AREN'T ENOUGH CONTROLLERS",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "bignum",
-      "value": 2028,
-      "fmt": "{:,.0f}",
-      "label": "CONTROLLER TRAINEES HIRED \u00b7 FY2025",
-      "sub": "MOST SINCE 2008 \u00b7 FAA",
-      "color": "g",
-      "count": 1.6
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "big",
+       "value": "2,000+",
+       "sub": "TRAINEES HIRED IN 2025 \u00b7 MOST SINCE 2008",
+       "color": [
+        100,
+        190,
+        110
+       ]
+      },
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
      },
      "end": 11.549145833333332
     }
@@ -1279,36 +2829,60 @@
   },
   {
    "id": "c6",
-   "t0": 271.826,
+   "t0": 269.726,
    "dur": 13.918,
-   "voice_at": 271.926,
-   "callouts": [
-    {
-     "t": 3.76,
-     "text": ""
-    },
-    {
-     "t": 6.66,
-     "text": ""
-    },
-    {
-     "t": 8.84,
-     "text": ""
-    },
-    {
-     "t": 11.48,
-     "text": ""
-    }
-   ],
+   "voice_at": 269.826,
+   "callouts": [],
    "voice_dur": 13.468,
-   "chapter": "PART 6 \u00b7 WHY THERE AREN'T ENOUGH CONTROLLERS",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "delayboard"
+      "type": "illo",
+      "set": "gate",
+      "people": [
+       {
+        "x": 0.86,
+        "look": "juno",
+        "pose": "shrug",
+        "expr": "worried",
+        "h": 0.56,
+        "base": 0.99
+       },
+       {
+        "x": 0.14,
+        "look": "fan2",
+        "pose": "idle",
+        "expr": "sad",
+        "h": 0.44,
+        "base": 0.93
+       }
+      ],
+      "labels": [
+       {
+        "text": "SHORT-STAFFED\n= FEWER PLANES LET THROUGH",
+        "x": 0.4,
+        "y": 0.68,
+        "style": "red",
+        "size": 30,
+        "at": null
+       },
+       {
+        "text": "DELAYED \u00b7 SUNNY DAY",
+        "x": 0.4,
+        "y": 0.86,
+        "style": "dark",
+        "size": 28,
+        "at": null
+       }
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
      },
      "end": 13.917583333333333
     }
@@ -1316,52 +2890,85 @@
   },
   {
    "id": "s25",
-   "t0": 285.744,
-   "dur": 4.562,
-   "voice_at": 286.094,
-   "callouts": [
-    {
-     "t": 1.41,
-     "text": ""
-    }
-   ],
+   "t0": 283.644,
+   "dur": 4.212,
+   "voice_at": 283.744,
+   "callouts": [],
    "voice_dur": 3.762,
-   "chapter": "PART 7 \u00b7 NO RADAR OVER THE OCEAN",
-   "chapter_new": true,
-   "cut": false,
-   "beats": [
-    {
-     "start": 0.0,
-     "visual": {
-      "type": "ocean",
-      "mode": "coast",
-      "chapter": "PART 7 \u00b7 NO RADAR OVER THE OCEAN"
-     },
-     "end": 4.5616458333333325
-    }
-   ]
-  },
-  {
-   "id": "s26",
-   "t0": 290.306,
-   "dur": 7.416,
-   "voice_at": 290.406,
-   "callouts": [
-    {
-     "t": 3.54,
-     "text": ""
-    }
-   ],
-   "voice_dur": 6.966,
-   "chapter": "PART 7 \u00b7 NO RADAR OVER THE OCEAN",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "ocean",
-      "mode": "reports"
+      "type": "illo",
+      "set": "ocean",
+      "props": [
+       {
+        "kind": "jet",
+        "x": 0.5,
+        "y": 0.42,
+        "s": 1.0
+       }
+      ],
+      "labels": [
+       {
+        "text": "OVER THE ATLANTIC: NO RADAR",
+        "x": 0.5,
+        "y": 0.12,
+        "style": "red",
+        "size": 38,
+        "at": null
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0
+     },
+     "end": 4.211645833333333
+    }
+   ]
+  },
+  {
+   "id": "s26",
+   "t0": 287.856,
+   "dur": 7.416,
+   "voice_at": 287.956,
+   "callouts": [],
+   "voice_dur": 6.966,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "ocean",
+      "props": [
+       {
+        "kind": "jet",
+        "x": 0.5,
+        "y": 0.42,
+        "s": 1.0
+       }
+      ],
+      "labels": [
+       {
+        "text": "POSITION REPORT\n\u2248 EVERY 14 MIN",
+        "x": 0.5,
+        "y": 0.82,
+        "style": "sign",
+        "size": 36,
+        "at": null
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0
      },
      "end": 7.416
     }
@@ -1369,29 +2976,69 @@
   },
   {
    "id": "s27",
-   "t0": 297.722,
+   "t0": 295.272,
    "dur": 7.788,
-   "voice_at": 297.822,
-   "callouts": [
-    {
-     "t": 3.72,
-     "text": ""
-    },
-    {
-     "t": 6.06,
-     "text": ""
-    }
-   ],
+   "voice_at": 295.372,
+   "callouts": [],
    "voice_dur": 7.338,
-   "chapter": "PART 7 \u00b7 NO RADAR OVER THE OCEAN",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "ocean",
-      "mode": "tracks"
+      "type": "illo",
+      "set": "ocean",
+      "props": [
+       {
+        "kind": "dash",
+        "x": 0.5,
+        "y": 0.2,
+        "w": 1.0,
+        "text": "TRACK A"
+       },
+       {
+        "kind": "dash",
+        "x": 0.5,
+        "y": 0.32,
+        "w": 1.0,
+        "text": "TRACK B"
+       },
+       {
+        "kind": "dash",
+        "x": 0.5,
+        "y": 0.44,
+        "w": 1.0,
+        "text": "TRACK C"
+       },
+       {
+        "kind": "jet",
+        "x": 0.3,
+        "y": 0.32,
+        "s": 0.6
+       },
+       {
+        "kind": "jet",
+        "x": 0.7,
+        "y": 0.44,
+        "s": 0.6
+       }
+      ],
+      "labels": [
+       {
+        "text": "NEW TRACKS DRAWN EVERY DAY\nAROUND THE WINDS",
+        "x": 0.5,
+        "y": 0.82,
+        "style": "sign",
+        "size": 32,
+        "at": null
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0
      },
      "end": 7.787520833333334
     }
@@ -1399,32 +3046,51 @@
   },
   {
    "id": "s28",
-   "t0": 305.509,
+   "t0": 303.059,
    "dur": 7.509,
-   "voice_at": 305.609,
-   "callouts": [
-    {
-     "t": 2.5,
-     "text": ""
-    },
-    {
-     "t": 4.88,
-     "text": ""
-    }
-   ],
+   "voice_at": 303.159,
+   "callouts": [],
    "voice_dur": 7.059,
-   "chapter": "PART 7 \u00b7 NO RADAR OVER THE OCEAN",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "ocean",
-      "mode": "sat",
+      "type": "illo",
+      "set": "ocean",
+      "props": [
+       {
+        "kind": "satellite",
+        "x": 0.78,
+        "y": 0.2,
+        "s": 1.4
+       },
+       {
+        "kind": "jet",
+        "x": 0.4,
+        "y": 0.46,
+        "s": 0.9
+       }
+      ],
+      "labels": [
+       {
+        "text": "SINCE 2019: POSITION\n\u2248 EVERY 8 SECONDS",
+        "x": 0.5,
+        "y": 0.82,
+        "style": "burst",
+        "size": 34,
+        "at": 0
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
       "at": [
        "satellites"
       ],
+      "zoom": 1.0,
       "_t": [
        1.8200000000000003
       ]
@@ -1435,67 +3101,128 @@
   },
   {
    "id": "s29",
-   "t0": 313.018,
-   "dur": 4.515,
-   "voice_at": 313.368,
-   "callouts": [
-    {
-     "t": 3.37,
-     "text": ""
-    }
-   ],
+   "t0": 310.568,
+   "dur": 4.165,
+   "voice_at": 310.668,
+   "callouts": [],
    "voice_dur": 3.715,
-   "chapter": "PART 8 \u00b7 THE LAST LINE OF DEFENSE",
-   "chapter_new": true,
-   "cut": false,
-   "beats": [
-    {
-     "start": 0.0,
-     "visual": {
-      "type": "tcas",
-      "mode": "talk",
-      "chapter": "PART 8 \u00b7 THE LAST LINE OF DEFENSE"
-     },
-     "end": 4.515208333333333
-    }
-   ]
-  },
-  {
-   "id": "s30",
-   "t0": 317.533,
-   "dur": 10.481,
-   "voice_at": 317.633,
-   "callouts": [
-    {
-     "t": 1.48,
-     "text": ""
-    },
-    {
-     "t": 4.94,
-     "text": ""
-    },
-    {
-     "t": 6.46,
-     "text": ""
-    },
-    {
-     "t": 9.3,
-     "text": ""
-    }
-   ],
-   "voice_dur": 10.031,
-   "chapter": "PART 8 \u00b7 THE LAST LINE OF DEFENSE",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "tcas",
-      "mode": "ra",
+      "type": "illo",
+      "set": "sky",
+      "props": [
+       {
+        "kind": "jet",
+        "x": 0.28,
+        "y": 0.45,
+        "s": 0.8
+       },
+       {
+        "kind": "jet",
+        "x": 0.72,
+        "y": 0.55,
+        "s": 0.8,
+        "flip": true
+       }
+      ],
+      "labels": [
+       {
+        "text": "PLANES TALK\nTO EACH OTHER",
+        "x": 0.5,
+        "y": 0.82,
+        "style": "sign",
+        "size": 36,
+        "at": null
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0
+     },
+     "end": 4.165208333333333
+    }
+   ]
+  },
+  {
+   "id": "s30",
+   "t0": 314.733,
+   "dur": 10.481,
+   "voice_at": 314.833,
+   "callouts": [],
+   "voice_dur": 10.031,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "sky",
+      "props": [
+       {
+        "kind": "jet",
+        "x": 0.28,
+        "y": 0.45,
+        "s": 0.8
+       },
+       {
+        "kind": "jet",
+        "x": 0.72,
+        "y": 0.55,
+        "s": 0.8,
+        "flip": true
+       }
+      ],
+      "labels": [
+       {
+        "text": "TCAS",
+        "x": 0.5,
+        "y": 0.12,
+        "style": "dark",
+        "size": 40,
+        "at": null
+       },
+       {
+        "text": "CLIMB! \u2191",
+        "x": 0.28,
+        "y": 0.24,
+        "style": "tag",
+        "size": 40,
+        "at": 0,
+        "color": [
+         200,
+         245,
+         200
+        ]
+       },
+       {
+        "text": "DESCEND! \u2193",
+        "x": 0.72,
+        "y": 0.8,
+        "style": "tag",
+        "size": 40,
+        "at": 0,
+        "color": [
+         255,
+         210,
+         200
+        ]
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
       "at": [
        "climb"
       ],
+      "zoom": 1.0,
       "_t": [
        7.46
       ]
@@ -1506,28 +3233,52 @@
   },
   {
    "id": "s31",
-   "t0": 328.014,
+   "t0": 325.214,
    "dur": 4.862,
-   "voice_at": 328.114,
-   "callouts": [
-    {
-     "t": 3.14,
-     "text": "1990S"
-    }
-   ],
+   "voice_at": 325.314,
+   "callouts": [],
    "voice_dur": 4.412,
-   "chapter": "PART 8 \u00b7 THE LAST LINE OF DEFENSE",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "tcas",
-      "mode": "stamp",
+      "type": "illo",
+      "set": "sky",
+      "props": [
+       {
+        "kind": "jet",
+        "x": 0.3,
+        "y": 0.45,
+        "s": 0.8
+       },
+       {
+        "kind": "jet",
+        "x": 0.72,
+        "y": 0.62,
+        "s": 0.8,
+        "flip": true
+       }
+      ],
+      "labels": [
+       {
+        "text": "TCAS: REQUIRED ON US AIRLINERS\nSINCE THE EARLY 1990s",
+        "x": 0.5,
+        "y": 0.86,
+        "style": "sign",
+        "size": 32,
+        "at": 0
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
       "at": [
        "required"
       ],
+      "zoom": 1.0,
       "_t": [
        0.9600000000000001
       ]
@@ -1538,44 +3289,56 @@
   },
   {
    "id": "s32",
-   "t0": 332.876,
+   "t0": 330.076,
    "dur": 10.388,
-   "voice_at": 332.976,
-   "callouts": [
-    {
-     "t": 3.8,
-     "text": ""
-    },
-    {
-     "t": 4.9,
-     "text": ""
-    },
-    {
-     "t": 8.48,
-     "text": ""
-    }
-   ],
+   "voice_at": 330.176,
+   "callouts": [],
    "voice_dur": 9.938,
-   "chapter": "PART 8 \u00b7 THE LAST LINE OF DEFENSE",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "threeideas",
-      "labels": [
-       "FLOORS",
-       "BUBBLES",
-       "THE RELAY",
-       "TCAS"
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
       ],
+      "board": {
+       "kind": "list",
+       "title": "WHY A BUSY SKY STAYS SAFE",
+       "items": [
+        "Floors",
+        "Bubbles",
+        "A relay of controllers",
+        "A computer safety net"
+       ],
+       "at": [
+        0,
+        1,
+        2,
+        3
+       ]
+      },
       "at": [
        "Floors",
        "bubbles",
        "relay",
        "computer"
       ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
       "_t": [
        0.0,
        1.1800000000000002,
@@ -1589,36 +3352,60 @@
   },
   {
    "id": "s33",
-   "t0": 343.264,
+   "t0": 340.464,
    "dur": 10.342,
-   "voice_at": 343.364,
-   "callouts": [
-    {
-     "t": 2.2,
-     "text": ""
-    },
-    {
-     "t": 6.1,
-     "text": ""
-    },
-    {
-     "t": 7.84,
-     "text": ""
-    }
-   ],
+   "voice_at": 340.564,
+   "callouts": [],
    "voice_dur": 9.892,
-   "chapter": "PART 8 \u00b7 THE LAST LINE OF DEFENSE",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "tcas",
-      "mode": "cross",
+      "type": "illo",
+      "set": "sky",
+      "props": [
+       {
+        "kind": "jet",
+        "x": 0.3,
+        "y": 0.35,
+        "s": 0.7
+       },
+       {
+        "kind": "jet",
+        "x": 0.7,
+        "y": 0.55,
+        "s": 0.7,
+        "flip": true
+       }
+      ],
+      "labels": [
+       {
+        "text": "~1,000 FT APART",
+        "x": 0.3,
+        "y": 0.5,
+        "style": "burst",
+        "size": 36,
+        "at": 0
+       },
+       {
+        "text": "SOMEONE'S WATCHING BOTH",
+        "x": 0.5,
+        "y": 0.86,
+        "style": "dark",
+        "size": 32,
+        "at": null
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
       "at": [
        "probably"
       ],
+      "zoom": 1.0,
       "_t": [
        5.52
       ]
@@ -1629,29 +3416,52 @@
   },
   {
    "id": "s34",
-   "t0": 353.606,
+   "t0": 350.806,
    "dur": 5.094,
-   "voice_at": 353.706,
-   "callouts": [
-    {
-     "t": 2.84,
-     "text": ""
-    }
-   ],
+   "voice_at": 350.906,
+   "callouts": [],
    "voice_dur": 4.644,
-   "chapter": "PART 8 \u00b7 THE LAST LINE OF DEFENSE",
+   "chapter": null,
    "chapter_new": false,
    "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
-      "type": "title",
-      "lines": [
-       "RUNWAY LOGIC"
+      "type": "illo",
+      "set": "apron",
+      "props": [
+       {
+        "kind": "tower",
+        "x": 0.84,
+        "y": 0.6,
+        "s": 1.2
+       }
       ],
-      "accent": 0,
-      "sub": "THE HIDDEN SYSTEMS BEHIND FLYING"
+      "people": [
+       {
+        "x": 0.16,
+        "look": "juno",
+        "pose": "wave",
+        "expr": "happy",
+        "h": 0.5,
+        "base": 0.99
+       }
+      ],
+      "labels": [
+       {
+        "text": "FOLLOW\nRUNWAY LOGIC",
+        "x": 0.5,
+        "y": 0.16,
+        "style": "red",
+        "size": 40,
+        "at": null
+       }
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
      },
      "end": 5.094
     }
