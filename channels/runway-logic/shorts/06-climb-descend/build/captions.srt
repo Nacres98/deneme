@@ -20,7 +20,7 @@ The planes can talk to each other.
 
 6
 00:00:11,974 --> 00:00:15,094
-A system called TCS tracks the planes around
+A system called TCAS tracks the planes around
 
 7
 00:00:15,094 --> 00:00:15,594

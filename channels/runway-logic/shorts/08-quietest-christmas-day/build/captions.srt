@@ -7,12 +7,12 @@ Want a nearly empty airport this Christmas?
 Fly on Christmas Day!
 
 3
-00:00:04,487 --> 00:00:07,786
-NERD Wallet looked at TSA checkpoint numbers from
+00:00:04,487 --> 00:00:08,426
+NerdWallet looked at TSA checkpoint numbers from 2021
 
 4
-00:00:07,786 --> 00:00:10,027
-2021 to 2025.
+00:00:08,426 --> 00:00:10,027
+to 2025.
 
 5
 00:00:11,307 --> 00:00:14,526
