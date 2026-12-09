@@ -2518,7 +2518,7 @@
  },
  "sfx_pack": "aviation",
  "sub_fix": {
-  "re -prices": "re-prices"
+  "re prices": "re-prices"
  },
  "callouts": false,
  "brand_mark": false
