@@ -164,5 +164,6 @@ spec["mascot"] = {"on": False}
 spec["callouts"] = False
 spec["callouts_numeric"] = False
 spec["brand_mark"] = False
+spec.setdefault("sub_fix", {})["tsas"] = "TCAS"
 P.write_text(json.dumps(spec, indent=1, ensure_ascii=False))
 print("ok", len(spec["scenes"]))
