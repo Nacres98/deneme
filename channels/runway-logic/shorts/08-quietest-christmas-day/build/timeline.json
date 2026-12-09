@@ -1,0 +1,598 @@
+{
+ "total": 36.283562499999995,
+ "scenes": [
+  {
+   "id": "a1",
+   "t0": 0.0,
+   "dur": 4.387,
+   "voice_at": 0.1,
+   "callouts": [],
+   "voice_dur": 4.087,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "studio",
+      "props": [
+       {
+        "kind": "calendar",
+        "x": 0.14,
+        "y": 0.5,
+        "s": 1.25,
+        "month": "WED",
+        "label": "23"
+       },
+       {
+        "kind": "calendar",
+        "x": 0.32,
+        "y": 0.5,
+        "s": 1.25,
+        "month": "THU",
+        "label": "24"
+       },
+       {
+        "kind": "calendar",
+        "x": 0.5,
+        "y": 0.5,
+        "s": 1.25,
+        "month": "FRI",
+        "label": "25"
+       },
+       {
+        "kind": "calendar",
+        "x": 0.68,
+        "y": 0.5,
+        "s": 1.25,
+        "month": "SAT",
+        "label": "26"
+       },
+       {
+        "kind": "calendar",
+        "x": 0.86,
+        "y": 0.5,
+        "s": 1.25,
+        "month": "SUN",
+        "label": "27"
+       }
+      ],
+      "people": [
+       {
+        "x": 0.5,
+        "look": "juno",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.3,
+        "base": 0.98
+       }
+      ],
+      "labels": [
+       {
+        "text": "CHRISTMAS 2026",
+        "x": 0.5,
+        "y": 0.1,
+        "style": "sign",
+        "size": 38,
+        "at": null
+       },
+       {
+        "text": "CHRISTMAS DAY",
+        "x": 0.5,
+        "y": 0.565,
+        "style": "tag",
+        "size": 28,
+        "at": 0,
+        "color": [
+         200,
+         245,
+         200
+        ]
+       }
+      ],
+      "at": [
+       "Christmas"
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0,
+      "_t": [
+       1.3599999999999999
+      ]
+     },
+     "end": 4.386729166666666
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "t0": 4.387,
+   "dur": 12.049,
+   "voice_at": 4.487,
+   "callouts": [],
+   "voice_dur": 11.749,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "studio",
+      "props": [
+       {
+        "kind": "calendar",
+        "x": 0.14,
+        "y": 0.5,
+        "s": 1.25,
+        "month": "WED",
+        "label": "23"
+       },
+       {
+        "kind": "calendar",
+        "x": 0.32,
+        "y": 0.5,
+        "s": 1.25,
+        "month": "THU",
+        "label": "24"
+       },
+       {
+        "kind": "calendar",
+        "x": 0.5,
+        "y": 0.5,
+        "s": 1.25,
+        "month": "FRI",
+        "label": "25"
+       },
+       {
+        "kind": "calendar",
+        "x": 0.68,
+        "y": 0.5,
+        "s": 1.25,
+        "month": "SAT",
+        "label": "26"
+       },
+       {
+        "kind": "calendar",
+        "x": 0.86,
+        "y": 0.5,
+        "s": 1.25,
+        "month": "SUN",
+        "label": "27"
+       }
+      ],
+      "people": [
+       {
+        "x": 0.5,
+        "look": "juno",
+        "pose": "point",
+        "expr": "talk",
+        "h": 0.3,
+        "base": 0.98
+       }
+      ],
+      "labels": [
+       {
+        "text": "TSA DATA 2021\u20132025 (NERDWALLET)",
+        "x": 0.5,
+        "y": 0.1,
+        "style": "sign",
+        "size": 38,
+        "at": null
+       },
+       {
+        "text": "LEAST CROWDED",
+        "x": 0.5,
+        "y": 0.565,
+        "style": "tag",
+        "size": 28,
+        "at": 0,
+        "color": [
+         200,
+         245,
+         200
+        ]
+       }
+      ],
+      "at": [
+       "least"
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0,
+      "_t": [
+       8.82
+      ]
+     },
+     "end": 12.049312500000001
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "t0": 16.436,
+   "dur": 4.898,
+   "voice_at": 16.536,
+   "callouts": [],
+   "voice_dur": 4.598,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "studio",
+      "props": [
+       {
+        "kind": "calendar",
+        "x": 0.14,
+        "y": 0.5,
+        "s": 1.25,
+        "month": "WED",
+        "label": "23"
+       },
+       {
+        "kind": "calendar",
+        "x": 0.32,
+        "y": 0.5,
+        "s": 1.25,
+        "month": "THU",
+        "label": "24"
+       },
+       {
+        "kind": "calendar",
+        "x": 0.5,
+        "y": 0.5,
+        "s": 1.25,
+        "month": "FRI",
+        "label": "25"
+       },
+       {
+        "kind": "calendar",
+        "x": 0.68,
+        "y": 0.5,
+        "s": 1.25,
+        "month": "SAT",
+        "label": "26"
+       },
+       {
+        "kind": "calendar",
+        "x": 0.86,
+        "y": 0.5,
+        "s": 1.25,
+        "month": "SUN",
+        "label": "27"
+       }
+      ],
+      "people": [
+       {
+        "x": 0.5,
+        "look": "juno",
+        "pose": "idle",
+        "expr": "happy",
+        "h": 0.3,
+        "base": 0.98
+       }
+      ],
+      "labels": [
+       {
+        "text": "TSA DATA 2021\u20132025 (NERDWALLET)",
+        "x": 0.5,
+        "y": 0.1,
+        "style": "sign",
+        "size": 38,
+        "at": null
+       },
+       {
+        "text": "2ND QUIETEST",
+        "x": 0.32,
+        "y": 0.635,
+        "style": "tag",
+        "size": 28,
+        "at": 0,
+        "color": [
+         200,
+         245,
+         200
+        ]
+       },
+       {
+        "text": "QUIETEST",
+        "x": 0.5,
+        "y": 0.565,
+        "style": "tag",
+        "size": 28,
+        "at": null,
+        "color": [
+         200,
+         245,
+         200
+        ]
+       }
+      ],
+      "at": [
+       "Eve"
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0,
+      "_t": [
+       0.32000000000000006
+      ]
+     },
+     "end": 4.8975625
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "t0": 21.334,
+   "dur": 7.359,
+   "voice_at": 21.434,
+   "callouts": [],
+   "voice_dur": 7.059,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "studio",
+      "props": [
+       {
+        "kind": "calendar",
+        "x": 0.14,
+        "y": 0.5,
+        "s": 1.25,
+        "month": "WED",
+        "label": "23"
+       },
+       {
+        "kind": "calendar",
+        "x": 0.32,
+        "y": 0.5,
+        "s": 1.25,
+        "month": "THU",
+        "label": "24"
+       },
+       {
+        "kind": "calendar",
+        "x": 0.5,
+        "y": 0.5,
+        "s": 1.25,
+        "month": "FRI",
+        "label": "25"
+       },
+       {
+        "kind": "calendar",
+        "x": 0.68,
+        "y": 0.5,
+        "s": 1.25,
+        "month": "SAT",
+        "label": "26"
+       },
+       {
+        "kind": "calendar",
+        "x": 0.86,
+        "y": 0.5,
+        "s": 1.25,
+        "month": "SUN",
+        "label": "27"
+       }
+      ],
+      "people": [
+       {
+        "x": 0.3,
+        "look": "fan",
+        "pose": "hold",
+        "expr": "happy",
+        "h": 0.28,
+        "base": 0.98,
+        "hold": "suitcase"
+       },
+       {
+        "x": 0.5,
+        "look": "juno",
+        "pose": "point",
+        "expr": "talk",
+        "h": 0.3,
+        "base": 0.98
+       },
+       {
+        "x": 0.72,
+        "look": "fan3",
+        "pose": "idle",
+        "expr": "happy",
+        "h": 0.28,
+        "base": 0.98
+       }
+      ],
+      "labels": [
+       {
+        "text": "THE RUSH HOME",
+        "x": 0.5,
+        "y": 0.1,
+        "style": "sign",
+        "size": 38,
+        "at": null
+       },
+       {
+        "text": "QUIET",
+        "x": 0.5,
+        "y": 0.565,
+        "style": "tag",
+        "size": 28,
+        "at": null,
+        "color": [
+         200,
+         245,
+         200
+        ]
+       },
+       {
+        "text": "BUSY",
+        "x": 0.68,
+        "y": 0.635,
+        "style": "red",
+        "size": 28,
+        "at": 0
+       },
+       {
+        "text": "BUSIEST",
+        "x": 0.86,
+        "y": 0.565,
+        "style": "red",
+        "size": 28,
+        "at": 1
+       }
+      ],
+      "at": [
+       "after",
+       "Sunday"
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0,
+      "_t": [
+       0.30000000000000004,
+       5.539999999999999
+      ]
+     },
+     "end": 7.358874999999999
+    }
+   ]
+  },
+  {
+   "id": "a5",
+   "t0": 28.692,
+   "dur": 7.591,
+   "voice_at": 28.792,
+   "callouts": [],
+   "voice_dur": 7.291,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "studio",
+      "props": [
+       {
+        "kind": "calendar",
+        "x": 0.14,
+        "y": 0.5,
+        "s": 1.25,
+        "month": "MON",
+        "label": "28"
+       },
+       {
+        "kind": "calendar",
+        "x": 0.32,
+        "y": 0.5,
+        "s": 1.25,
+        "month": "TUE",
+        "label": "29"
+       },
+       {
+        "kind": "calendar",
+        "x": 0.5,
+        "y": 0.5,
+        "s": 1.25,
+        "month": "WED",
+        "label": "30"
+       },
+       {
+        "kind": "calendar",
+        "x": 0.68,
+        "y": 0.5,
+        "s": 1.25,
+        "month": "THU",
+        "label": "31"
+       },
+       {
+        "kind": "calendar",
+        "x": 0.86,
+        "y": 0.5,
+        "s": 1.25,
+        "month": "FRI",
+        "label": "1"
+       }
+      ],
+      "people": [
+       {
+        "x": 0.5,
+        "look": "juno",
+        "pose": "wave",
+        "expr": "happy",
+        "h": 0.3,
+        "base": 0.98
+       }
+      ],
+      "labels": [
+       {
+        "text": "THE WAY BACK",
+        "x": 0.5,
+        "y": 0.1,
+        "style": "sign",
+        "size": 38,
+        "at": null
+       },
+       {
+        "text": "NEW YEAR'S EVE",
+        "x": 0.68,
+        "y": 0.635,
+        "style": "tag",
+        "size": 28,
+        "at": 0,
+        "color": [
+         200,
+         245,
+         200
+        ]
+       },
+       {
+        "text": "NEW YEAR'S DAY",
+        "x": 0.86,
+        "y": 0.565,
+        "style": "tag",
+        "size": 28,
+        "at": 1,
+        "color": [
+         200,
+         245,
+         200
+        ]
+       }
+      ],
+      "at": [
+       "Eve",
+       "Day"
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0,
+      "_t": [
+       2.2399999999999998,
+       2.98
+      ]
+     },
+     "end": 7.591083333333333
+    }
+   ]
+  }
+ ]
+}

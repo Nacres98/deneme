@@ -1,0 +1,340 @@
+{
+ "total": 34.090187500000006,
+ "scenes": [
+  {
+   "id": "a1",
+   "t0": 0.0,
+   "dur": 2.658,
+   "voice_at": 0.0,
+   "callouts": [],
+   "voice_dur": 2.508,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "oldstreet",
+      "tint": "sepia",
+      "people": [
+       {
+        "x": 0.28,
+        "look": "old",
+        "pose": "idle",
+        "expr": "angry",
+        "h": 0.5,
+        "base": 0.97
+       },
+       {
+        "x": 0.72,
+        "look": "oldlady",
+        "pose": "idle",
+        "expr": "worried",
+        "h": 0.48,
+        "base": 0.97
+       }
+      ],
+      "labels": [
+       {
+        "text": "NO POPCORN INSIDE",
+        "x": 0.5,
+        "y": 0.36,
+        "style": "sign",
+        "size": 42,
+        "at": null
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0
+     },
+     "end": 2.657770833333333
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "t0": 2.658,
+   "dur": 8.659,
+   "voice_at": 2.758,
+   "callouts": [],
+   "voice_dur": 8.359,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "oldstreet",
+      "tint": "sepia",
+      "people": [
+       {
+        "x": 0.5,
+        "look": "seller",
+        "pose": "hold",
+        "expr": "happy",
+        "h": 0.48,
+        "base": 0.97,
+        "hold": "popcorn"
+       },
+       {
+        "x": 0.24,
+        "look": "old",
+        "pose": "idle",
+        "expr": "angry",
+        "h": 0.5,
+        "base": 0.97
+       },
+       {
+        "x": 0.76,
+        "look": "oldlady",
+        "pose": "idle",
+        "expr": "happy",
+        "h": 0.48,
+        "base": 0.97
+       }
+      ],
+      "labels": [
+       {
+        "text": "CRUMBS ON\nTHE CARPET?",
+        "x": 0.24,
+        "y": 0.33,
+        "style": "red",
+        "size": 38,
+        "at": null
+       },
+       {
+        "text": "SOLD OUTSIDE",
+        "x": 0.5,
+        "y": 0.36,
+        "style": "sign",
+        "size": 40,
+        "at": null
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0
+     },
+     "end": 8.659187500000002
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "t0": 11.317,
+   "dur": 7.684,
+   "voice_at": 11.417,
+   "callouts": [],
+   "voice_dur": 7.384,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "oldstreet",
+      "tint": "sepia",
+      "people": [
+       {
+        "x": 0.5,
+        "look": "seller",
+        "pose": "hold",
+        "expr": "happy",
+        "h": 0.48,
+        "base": 0.97,
+        "hold": "popcorn"
+       },
+       {
+        "x": 0.24,
+        "look": "old",
+        "pose": "idle",
+        "expr": "sad",
+        "h": 0.5,
+        "base": 0.97
+       },
+       {
+        "x": 0.76,
+        "look": "oldlady",
+        "pose": "hold",
+        "expr": "happy",
+        "h": 0.48,
+        "base": 0.97,
+        "hold": "popcorn"
+       }
+      ],
+      "labels": [
+       {
+        "text": "THE GREAT DEPRESSION",
+        "x": 0.5,
+        "y": 0.1,
+        "style": "dark",
+        "size": 38,
+        "at": 0
+       },
+       {
+        "text": "5\u201310\u00a2 A BAG",
+        "x": 0.5,
+        "y": 0.36,
+        "style": "sign",
+        "size": 40,
+        "at": null
+       }
+      ],
+      "at": [
+       "Depression"
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0,
+      "_t": [
+       0.5599999999999999
+      ]
+     },
+     "end": 7.683958333333333
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "t0": 19.001,
+   "dur": 7.312,
+   "voice_at": 19.101,
+   "callouts": [],
+   "voice_dur": 7.012,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "concession",
+      "tint": "sepia",
+      "people": [
+       {
+        "x": 0.84,
+        "look": "seller",
+        "pose": "present",
+        "expr": "happy",
+        "h": 0.44,
+        "base": 0.66,
+        "behind": true
+       },
+       {
+        "x": 0.22,
+        "look": "old",
+        "pose": "hold",
+        "expr": "happy",
+        "h": 0.46,
+        "base": 0.97,
+        "hold": "popcorn"
+       }
+      ],
+      "labels": [
+       {
+        "text": "POPCORN MOVES INSIDE",
+        "x": 0.56,
+        "y": 0.84,
+        "style": "sign",
+        "size": 38,
+        "at": 0
+       },
+       {
+        "text": "NEW MONEY",
+        "x": 0.56,
+        "y": 0.95,
+        "style": "burst",
+        "size": 32,
+        "at": 0
+       }
+      ],
+      "at": [
+       "popcorn"
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0,
+      "_t": [
+       0.76
+      ]
+     },
+     "end": 7.3124375
+    }
+   ]
+  },
+  {
+   "id": "a5",
+   "t0": 26.313,
+   "dur": 7.777,
+   "voice_at": 26.413,
+   "callouts": [],
+   "voice_dur": 7.477,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "auditorium",
+      "people": [
+       {
+        "x": 0.17,
+        "look": "host",
+        "pose": "hold",
+        "expr": "happy",
+        "h": 0.56,
+        "base": 1.02,
+        "hold": "popcorn"
+       }
+      ],
+      "labels": [
+       {
+        "text": "~100 YEARS LATER\u2026",
+        "x": 0.56,
+        "y": 0.2,
+        "style": "dark",
+        "size": 40,
+        "at": null
+       },
+       {
+        "text": "THE POPCORN STILL\nPAYS THE BILLS",
+        "x": 0.6,
+        "y": 0.62,
+        "style": "burst",
+        "size": 38,
+        "at": null
+       },
+       {
+        "text": "FOLLOW BEHIND THE PRICE",
+        "x": 0.6,
+        "y": 0.86,
+        "style": "dark",
+        "size": 30,
+        "at": null
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0
+     },
+     "end": 7.776833333333333
+    }
+   ]
+  }
+ ]
+}

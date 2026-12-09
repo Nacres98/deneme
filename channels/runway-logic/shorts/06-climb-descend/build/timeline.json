@@ -1,0 +1,407 @@
+{
+ "total": 32.97560416666667,
+ "scenes": [
+  {
+   "id": "a1",
+   "t0": 0.0,
+   "dur": 3.726,
+   "voice_at": 0.0,
+   "callouts": [],
+   "voice_dur": 3.576,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "sky",
+      "props": [
+       {
+        "kind": "bubble",
+        "x": 0.36,
+        "y": 0.54,
+        "r": 0.18
+       },
+       {
+        "kind": "bubble",
+        "x": 0.62,
+        "y": 0.54,
+        "r": 0.18
+       },
+       {
+        "kind": "jet",
+        "x": 0.36,
+        "y": 0.6,
+        "s": 0.7
+       },
+       {
+        "kind": "jet",
+        "x": 0.62,
+        "y": 0.6,
+        "s": 0.7,
+        "flip": true
+       }
+      ],
+      "labels": [
+       {
+        "text": "TOO CLOSE?",
+        "x": 0.5,
+        "y": 0.16,
+        "style": "burst",
+        "size": 50,
+        "at": null
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0
+     },
+     "end": 3.725875
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "t0": 3.726,
+   "dur": 8.148,
+   "voice_at": 3.826,
+   "callouts": [],
+   "voice_dur": 7.848,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "radar",
+      "people": [
+       {
+        "x": 0.17,
+        "look": "juno",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.56,
+        "base": 0.98
+       },
+       {
+        "x": 0.5,
+        "look": "atc",
+        "pose": "idle",
+        "expr": "talk",
+        "h": 0.34,
+        "base": 0.86,
+        "behind": true
+       }
+      ],
+      "labels": [
+       {
+        "text": "LAYER 1: A CONTROLLER",
+        "x": 0.6,
+        "y": 0.84,
+        "style": "sign",
+        "size": 32,
+        "at": null
+       },
+       {
+        "text": "LAYER 2: PLANES TALK TO EACH OTHER",
+        "x": 0.6,
+        "y": 0.95,
+        "style": "burst",
+        "size": 28,
+        "at": 0
+       }
+      ],
+      "props": [
+       {
+        "kind": "blip",
+        "x": 0.624,
+        "y": 0.412,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.572,
+        "y": 0.395,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.713,
+        "y": 0.401,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.767,
+        "y": 0.253,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.627,
+        "y": 0.268,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.542,
+        "y": 0.33,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.644,
+        "y": 0.406,
+        "s": 0.9
+       },
+       {
+        "kind": "blip",
+        "x": 0.662,
+        "y": 0.572,
+        "s": 0.9
+       }
+      ],
+      "at": [
+       "layer"
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0,
+      "_t": [
+       4.96
+      ]
+     },
+     "end": 8.148354166666667
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "t0": 11.874,
+   "dur": 9.449,
+   "voice_at": 11.974,
+   "callouts": [],
+   "voice_dur": 9.149,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "sky",
+      "props": [
+       {
+        "kind": "jet",
+        "x": 0.28,
+        "y": 0.42,
+        "s": 0.7
+       },
+       {
+        "kind": "jet",
+        "x": 0.72,
+        "y": 0.6,
+        "s": 0.7,
+        "flip": true
+       }
+      ],
+      "labels": [
+       {
+        "text": "TCAS",
+        "x": 0.5,
+        "y": 0.12,
+        "style": "dark",
+        "size": 48,
+        "at": null
+       },
+       {
+        "text": "CLIMB! \u2191",
+        "x": 0.28,
+        "y": 0.24,
+        "style": "tag",
+        "size": 48,
+        "at": 0,
+        "color": [
+         200,
+         245,
+         200
+        ]
+       },
+       {
+        "text": "DESCEND! \u2193",
+        "x": 0.72,
+        "y": 0.82,
+        "style": "tag",
+        "size": 48,
+        "at": 0,
+        "color": [
+         255,
+         210,
+         200
+        ]
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "at": [
+       "climb"
+      ],
+      "zoom": 1.0,
+      "_t": [
+       7.039999999999999
+      ]
+     },
+     "end": 9.448666666666668
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "t0": 21.323,
+   "dur": 3.829,
+   "voice_at": 21.423,
+   "callouts": [],
+   "voice_dur": 3.529,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "sky",
+      "props": [
+       {
+        "kind": "jet",
+        "x": 0.28,
+        "y": 0.36,
+        "s": 0.7
+       },
+       {
+        "kind": "jet",
+        "x": 0.72,
+        "y": 0.66,
+        "s": 0.7,
+        "flip": true
+       }
+      ],
+      "labels": [
+       {
+        "text": "COORDINATED:\nNEVER THE SAME WAY",
+        "x": 0.5,
+        "y": 0.14,
+        "style": "sign",
+        "size": 38,
+        "at": null
+       },
+       {
+        "text": "CLIMB \u2191",
+        "x": 0.28,
+        "y": 0.24,
+        "style": "tag",
+        "size": 45,
+        "at": null,
+        "color": [
+         200,
+         245,
+         200
+        ]
+       },
+       {
+        "text": "DESCEND \u2193",
+        "x": 0.72,
+        "y": 0.84,
+        "style": "tag",
+        "size": 45,
+        "at": null,
+        "color": [
+         255,
+         210,
+         200
+        ]
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "zoom": 1.0
+     },
+     "end": 3.8294374999999996
+    }
+   ]
+  },
+  {
+   "id": "a5",
+   "t0": 25.152,
+   "dur": 7.823,
+   "voice_at": 25.252,
+   "callouts": [],
+   "voice_dur": 7.523,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "sky",
+      "props": [
+       {
+        "kind": "jet",
+        "x": 0.3,
+        "y": 0.45,
+        "s": 0.7
+       },
+       {
+        "kind": "jet",
+        "x": 0.72,
+        "y": 0.62,
+        "s": 0.7,
+        "flip": true
+       }
+      ],
+      "labels": [
+       {
+        "text": "REQUIRED ON US AIRLINERS\nSINCE THE EARLY 1990s",
+        "x": 0.5,
+        "y": 0.16,
+        "style": "burst",
+        "size": 35,
+        "at": 0
+       },
+       {
+        "text": "FOLLOW RUNWAY LOGIC",
+        "x": 0.5,
+        "y": 0.88,
+        "style": "dark",
+        "size": 30,
+        "at": null
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "at": [
+       "required"
+      ],
+      "zoom": 1.0,
+      "_t": [
+       1.2600000000000002
+      ]
+     },
+     "end": 7.823270833333333
+    }
+   ]
+  }
+ ]
+}
