@@ -740,6 +740,8 @@ from tools.explainer import anim_burger  # noqa: E402
 VISUALS.update(anim_burger.VISUALS)
 from tools.explainer import anim_story  # noqa: E402
 VISUALS.update(anim_story.VISUALS)
+from tools.explainer import anim_illo  # noqa: E402
+VISUALS.update(anim_illo.VISUALS)
 
 
 # ------------------------------------------------------------------ voice + timeline

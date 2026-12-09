@@ -40,67 +40,167 @@
  ],
  "max_still": 4.0,
  "mascot": {
-  "on": true,
-  "height": 290,
-  "character": "pip"
+  "on": false
  },
  "scenes": [
   {
    "id": "h1",
    "text": "Two people. Same flight. Same row. Same seat. One paid eighty-nine dollars. The other paid four hundred and twelve.",
    "visual": {
-    "type": "seats",
-    "prices": [
-     "$89",
-     "$412"
+    "type": "illo",
+    "set": "cabin",
+    "people": [
+     {
+      "x": 0.36,
+      "look": "fan",
+      "pose": "idle",
+      "expr": "happy",
+      "h": 0.5,
+      "base": 0.95,
+      "behind": true
+     },
+     {
+      "x": 0.52,
+      "look": "fan3",
+      "pose": "idle",
+      "expr": "worried",
+      "h": 0.5,
+      "base": 0.95,
+      "behind": true
+     }
     ],
-    "colors": [
-     "y",
-     "g"
+    "labels": [
+     {
+      "text": "$89",
+      "x": 0.3,
+      "y": 0.3,
+      "style": "tag",
+      "size": 50,
+      "at": 0,
+      "color": [
+       200,
+       245,
+       200
+      ]
+     },
+     {
+      "text": "$412",
+      "x": 0.58,
+      "y": 0.3,
+      "style": "tag",
+      "size": 50,
+      "at": 1,
+      "color": [
+       255,
+       210,
+       200
+      ]
+     },
+     {
+      "text": "SAME FLIGHT · SAME ROW",
+      "x": 0.5,
+      "y": 0.2,
+      "style": "dark",
+      "size": 34,
+      "at": null
+     }
     ],
-    "chip": "ILLUSTRATIVE EXAMPLE",
     "at": [
      "One",
      "other"
     ],
-    "zoom": 1.05
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "h2",
    "text": "Nobody made a mistake. That gap was designed.",
    "visual": {
-    "type": "seats",
-    "prices": [
-     "$89",
-     "$412"
+    "type": "illo",
+    "set": "cabin",
+    "people": [
+     {
+      "x": 0.36,
+      "look": "fan",
+      "pose": "idle",
+      "expr": "happy",
+      "h": 0.5,
+      "base": 0.95,
+      "behind": true
+     },
+     {
+      "x": 0.52,
+      "look": "fan3",
+      "pose": "idle",
+      "expr": "worried",
+      "h": 0.5,
+      "base": 0.95,
+      "behind": true
+     },
+     {
+      "x": 0.86,
+      "look": "juno",
+      "pose": "pointl",
+      "expr": "smirk",
+      "h": 0.62,
+      "base": 1.0
+     }
     ],
-    "colors": [
-     "y",
-     "g"
+    "labels": [
+     {
+      "text": "NOT A MISTAKE.\nDESIGNED.",
+      "x": 0.2,
+      "y": 0.25,
+      "style": "burst",
+      "size": 40,
+      "at": 3
+     }
     ],
-    "chip": "ILLUSTRATIVE EXAMPLE",
-    "stamp": "BY DESIGN",
     "at": [
      null,
      null,
      null,
      "designed"
     ],
-    "instant": true
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "h3",
    "text": "By a system that reprices airline seats millions of times a day.",
    "visual": {
-    "type": "bignum",
-    "value": 17.6,
-    "fmt": "{:.1f}M",
-    "label": "FARE & RULE CHANGES · EVERY DAY",
-    "sub": "ATPCO, COMPANY FIGURE",
-    "count": 2.0,
-    "zoom": 1.06
+    "type": "illo",
+    "set": "servers",
+    "people": [
+     {
+      "x": 0.5,
+      "look": "juno",
+      "pose": "present",
+      "expr": "surprised",
+      "h": 0.56,
+      "base": 0.98
+     }
+    ],
+    "labels": [
+     {
+      "text": "PRICES CHANGE\nMILLIONS OF TIMES\nA DAY",
+      "x": 0.5,
+      "y": 0.2,
+      "style": "red",
+      "size": 40,
+      "at": null
+     }
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "ATPCO (company figure, reported)"
   },
@@ -108,46 +208,126 @@
    "id": "h4",
    "text": "And the strangest part? Sometimes the airline sells more seats than the plane actually has. On purpose.",
    "visual": {
-    "type": "statement",
-    "lines": [
-     "181 TICKETS.",
-     "180 SEATS."
+    "type": "illo",
+    "set": "gate",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "fan2",
+      "pose": "shrug",
+      "expr": "worried",
+      "h": 0.44,
+      "base": 0.93
+     },
+     {
+      "x": 0.3,
+      "look": "fan3",
+      "pose": "idle",
+      "expr": "surprised",
+      "h": 0.44,
+      "base": 0.93
+     },
+     {
+      "x": 0.6,
+      "look": "juno",
+      "pose": "shrug",
+      "expr": "surprised",
+      "h": 0.58,
+      "base": 0.99
+     }
     ],
-    "accent": 1,
-    "chip": "EXAMPLE",
+    "labels": [
+     {
+      "text": "OVERSOLD!",
+      "x": 0.85,
+      "y": 0.63,
+      "style": "burst",
+      "size": 44,
+      "at": 1
+     }
+    ],
     "at": [
      null,
      "more"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "h5",
    "text": "By the end of this video, you'll know exactly how that system thinks, and when it's on your side.",
    "visual": {
-    "type": "title",
-    "lines": [
-     "HOW THE SYSTEM THINKS",
-     "AND WHEN IT'S ON YOUR SIDE"
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "juno",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
     ],
-    "accent": 1,
+    "board": {
+     "kind": "list",
+     "title": "HOW THE SYSTEM THINKS",
+     "items": [
+      "Fare boxes",
+      "Forecasts",
+      "Overbooking",
+      "When to buy"
+     ],
+     "at": [
+      null,
+      null,
+      null,
+      1
+     ]
+    },
     "at": [
      null,
      "side"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s02",
    "text": "Welcome to Runway Logic. Today, we're taking apart the machine behind your plane ticket. Let's start with a strange question. What's the worst thing a business can sell?",
    "visual": {
-    "type": "title",
-    "lines": [
-     "RUNWAY LOGIC"
+    "type": "illo",
+    "set": "apron",
+    "people": [
+     {
+      "x": 0.18,
+      "look": "juno",
+      "pose": "wave",
+      "expr": "happy",
+      "h": 0.5,
+      "base": 0.99
+     }
     ],
-    "accent": 0,
-    "sub": "THE MACHINE BEHIND YOUR PLANE TICKET",
-    "chapter": "PART 1 · THE WORST PRODUCT"
+    "labels": [
+     {
+      "text": "THE WORST THING\nTO SELL?",
+      "x": 0.78,
+      "y": 0.18,
+      "style": "sign",
+      "size": 40,
+      "at": null
+     }
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "beats": [
     {
@@ -171,11 +351,40 @@
    "id": "s03",
    "text": "An airline seat might be the answer. A sweater that doesn't sell today can still sell next week. But the moment the cabin door closes, an empty seat is worth exactly zero. Forever.",
    "visual": {
-    "type": "statement",
-    "lines": [
-     "AN AIRLINE SEAT?"
+    "type": "illo",
+    "set": "cabin",
+    "people": [
+     {
+      "x": 0.86,
+      "look": "juno",
+      "pose": "pointl",
+      "expr": "talk",
+      "h": 0.62,
+      "base": 1.0
+     }
     ],
-    "accent": 0
+    "labels": [
+     {
+      "text": "EMPTY SEAT\n= $0",
+      "x": 0.44,
+      "y": 0.3,
+      "style": "red",
+      "size": 46,
+      "at": null
+     },
+     {
+      "text": "DOORS CLOSED",
+      "x": 0.44,
+      "y": 0.13,
+      "style": "dark",
+      "size": 32,
+      "at": null
+     }
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "beats": [
     {
@@ -205,11 +414,68 @@
    "id": "s04",
    "text": "And airlines are very good at not wasting them. In twenty twenty-four, US domestic flights were roughly eighty-three to eighty-five percent full, month after month, according to federal data.",
    "visual": {
-    "type": "planefill",
-    "value": 84,
-    "label": "US DOMESTIC FLIGHTS · 2024",
-    "sub": "MONTHLY LOAD FACTOR: 83–85% FULL",
-    "count": 2.6
+    "type": "illo",
+    "set": "cabin",
+    "people": [
+     {
+      "x": 0.2,
+      "look": "fan2",
+      "pose": "idle",
+      "expr": "happy",
+      "h": 0.48,
+      "base": 0.95,
+      "behind": true
+     },
+     {
+      "x": 0.36,
+      "look": "fan",
+      "pose": "idle",
+      "expr": "happy",
+      "h": 0.48,
+      "base": 0.95,
+      "behind": true
+     },
+     {
+      "x": 0.52,
+      "look": "fan3",
+      "pose": "idle",
+      "expr": "happy",
+      "h": 0.48,
+      "base": 0.95,
+      "behind": true
+     },
+     {
+      "x": 0.68,
+      "look": "suit",
+      "pose": "idle",
+      "expr": "normal",
+      "h": 0.48,
+      "base": 0.95,
+      "behind": true
+     }
+    ],
+    "labels": [
+     {
+      "text": "83–85% FULL",
+      "x": 0.84,
+      "y": 0.32,
+      "style": "burst",
+      "size": 40,
+      "at": null
+     },
+     {
+      "text": "US DOMESTIC · 2024",
+      "x": 0.84,
+      "y": 0.5,
+      "style": "dark",
+      "size": 26,
+      "at": null
+     }
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "BTS T-100 via FRED, Jan–Oct 2024"
   },
@@ -217,49 +483,138 @@
    "id": "s05",
    "text": "So the real puzzle isn't filling the plane. It's this: how do you fill it, without giving every seat away at the lowest price?",
    "visual": {
-    "type": "statement",
-    "lines": [
-     "FILL THE PLANE",
-     "WITHOUT SELLING EVERY SEAT CHEAP?"
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "juno",
+      "pose": "think",
+      "expr": "worried",
+      "h": 0.6,
+      "base": 0.98
+     }
     ],
-    "accent": 1,
+    "board": {
+     "kind": "big",
+     "value": "FULL ≠ CHEAP",
+     "sub": "Fill the plane without selling every seat at the lowest price",
+     "color": [
+      40,
+      90,
+      170
+     ]
+    },
     "at": [
      null,
      "without"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s06",
    "text": "The answer goes back to the nineteen eighties, when American Airlines built software to decide, flight by flight, how many seats to sell at each price.",
    "visual": {
-    "type": "statement",
-    "lines": [
-     "THE 1980s:",
-     "AMERICAN AIRLINES",
-     "BUILDS A PRICING MACHINE"
+    "type": "illo",
+    "set": "office",
+    "tint": "sepia",
+    "people": [
+     {
+      "x": 0.25,
+      "look": "suit",
+      "pose": "point",
+      "expr": "talk",
+      "h": 0.55,
+      "base": 0.96
+     },
+     {
+      "x": 0.86,
+      "look": "exec",
+      "pose": "hold",
+      "expr": "happy",
+      "h": 0.5,
+      "base": 0.96,
+      "hold": "clipboard"
+     }
     ],
-    "accent": 2,
+    "props": [
+     {
+      "kind": "laptop",
+      "x": 0.5,
+      "y": 0.75,
+      "s": 1.2,
+      "screen": [
+       60,
+       90,
+       60
+      ]
+     }
+    ],
+    "labels": [
+     {
+      "text": "1980s",
+      "x": 0.1,
+      "y": 0.1,
+      "style": "note",
+      "size": 44,
+      "at": null,
+      "rot": 6
+     },
+     {
+      "text": "SEATS PER PRICE",
+      "x": 0.49,
+      "y": 0.27,
+      "style": "tag",
+      "size": 30,
+      "at": 2
+     }
+    ],
     "at": [
      null,
      "American",
      "software"
     ],
-    "chapter": "PART 2 · ONE SEAT, MANY PRICES"
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s07",
    "text": "In a paper published in nineteen ninety-two, American's own team estimated the system had been worth one point four billion dollars over three years. Today the idea is called revenue management, and it's standard across the airline industry.",
    "visual": {
-    "type": "bignum",
-    "value": 1.4,
-    "fmt": "${:.1f}B",
-    "label": "OVER 3 YEARS · AMERICAN'S OWN ESTIMATE",
-    "sub": "PUBLISHED IN INTERFACES, 1992",
-    "sub_at": "paper",
-    "color": "g",
-    "count": 1.2
+    "type": "illo",
+    "set": "boardroom",
+    "people": [
+     {
+      "x": 0.17,
+      "look": "juno",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.66,
+      "base": 0.95,
+      "behind": true
+     }
+    ],
+    "board": {
+     "kind": "big",
+     "value": "$1.4 BILLION",
+     "sub": "in 3 years (American Airlines, 1992 paper)",
+     "color": [
+      50,
+      150,
+      80
+     ]
+    },
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "Smith, Leimkuhler & Darrow, Interfaces (1992)",
    "beats": [
@@ -284,220 +639,488 @@
    "id": "s08",
    "text": "Here's how it works. Picture the seats on one flight, split into boxes. Each box has its own price, and its own letter code.",
    "visual": {
-    "type": "buckets",
-    "boxes": [
-     [
-      "Q",
-      "$89"
-     ],
-     [
-      "M",
-      "$149"
-     ],
-     [
-      "H",
-      "$219"
-     ],
-     [
-      "B",
-      "$309"
-     ],
-     [
-      "Y",
-      "$412"
-     ]
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "juno",
+      "pose": "point",
+      "expr": "talk",
+      "h": 0.6,
+      "base": 0.98
+     }
     ],
-    "stagger": true,
-    "chip": "EXAMPLE PRICES",
+    "board": {
+     "kind": "boxes",
+     "title": "ONE FLIGHT, SPLIT INTO FARE BOXES",
+     "items": [
+      [
+       "N",
+       "$89",
+       "6 SEATS",
+       "open"
+      ],
+      [
+       "L",
+       "$139",
+       "10 SEATS",
+       "open"
+      ],
+      [
+       "K",
+       "$219",
+       "14 SEATS",
+       "open"
+      ],
+      [
+       "Y",
+       "$412",
+       "20 SEATS",
+       "open"
+      ]
+     ],
+     "at": [
+      1,
+      2,
+      2,
+      2
+     ]
+    },
     "at": [
      "seats",
      "split",
      "boxes",
      "price",
      "letter"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s09",
    "text": "The cheapest box is small. When it sells out, it closes. The next ticket comes from the next box up.",
    "visual": {
-    "type": "buckets",
-    "boxes": [
-     [
-      "Q",
-      "$89"
-     ],
-     [
-      "M",
-      "$149"
-     ],
-     [
-      "H",
-      "$219"
-     ],
-     [
-      "B",
-      "$309"
-     ],
-     [
-      "Y",
-      "$412"
-     ]
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "juno",
+      "pose": "point",
+      "expr": "surprised",
+      "h": 0.6,
+      "base": 0.98
+     }
     ],
-    "close": 1,
-    "chip": "EXAMPLE PRICES",
+    "board": {
+     "kind": "boxes",
+     "title": "CHEAPEST BOX SELLS OUT",
+     "items": [
+      [
+       "N",
+       "$89",
+       "6 SEATS",
+       "closed"
+      ],
+      [
+       "L",
+       "$139",
+       "10 SEATS",
+       "next"
+      ],
+      [
+       "K",
+       "$219",
+       "14 SEATS",
+       "open"
+      ],
+      [
+       "Y",
+       "$412",
+       "20 SEATS",
+       "open"
+      ]
+     ]
+    },
     "at": [
      "closes"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s10",
    "text": "So when a price jumps overnight, the price of that box often didn't change at all. The cheap box just ran out.",
    "visual": {
-    "type": "buckets",
-    "boxes": [
-     [
-      "Q",
-      "$89"
-     ],
-     [
-      "M",
-      "$149"
-     ],
-     [
-      "H",
-      "$219"
-     ],
-     [
-      "B",
-      "$309"
-     ],
-     [
-      "Y",
-      "$412"
-     ]
+    "type": "illo",
+    "set": "gate",
+    "people": [
+     {
+      "x": 0.5,
+      "look": "fan",
+      "pose": "hold",
+      "expr": "shock",
+      "h": 0.52,
+      "base": 0.97,
+      "hold": "phone"
+     }
     ],
-    "closed": 1,
-    "caption": "NOT A PRICE HIKE. A BOX CLOSED.",
-    "sub_at": "ran",
-    "chip": "EXAMPLE PRICES"
+    "labels": [
+     {
+      "text": "YESTERDAY $89",
+      "x": 0.2,
+      "y": 0.3,
+      "style": "tag",
+      "size": 36,
+      "at": null
+     },
+     {
+      "text": "TODAY $139",
+      "x": 0.83,
+      "y": 0.62,
+      "style": "red",
+      "size": 40,
+      "at": null
+     },
+     {
+      "text": "THE CHEAP BOX\nRAN OUT",
+      "x": 0.25,
+      "y": 0.65,
+      "style": "note",
+      "size": 32,
+      "at": null,
+      "rot": -4
+     }
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s11",
    "text": "And that's how two people in the same row pay wildly different prices. They didn't buy different seats. They bought from different boxes.",
    "visual": {
-    "type": "seats",
-    "prices": [
-     "$89",
-     "$412"
+    "type": "illo",
+    "set": "cabin",
+    "people": [
+     {
+      "x": 0.36,
+      "look": "fan",
+      "pose": "idle",
+      "expr": "happy",
+      "h": 0.5,
+      "base": 0.95,
+      "behind": true
+     },
+     {
+      "x": 0.52,
+      "look": "fan3",
+      "pose": "idle",
+      "expr": "worried",
+      "h": 0.5,
+      "base": 0.95,
+      "behind": true
+     },
+     {
+      "x": 0.88,
+      "look": "juno",
+      "pose": "pointl",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 1.0
+     }
     ],
-    "colors": [
-     "y",
-     "g"
+    "labels": [
+     {
+      "text": "BOX N",
+      "x": 0.3,
+      "y": 0.3,
+      "style": "tag",
+      "size": 50,
+      "at": null,
+      "color": [
+       200,
+       245,
+       200
+      ]
+     },
+     {
+      "text": "BOX Y",
+      "x": 0.58,
+      "y": 0.3,
+      "style": "tag",
+      "size": 50,
+      "at": 2,
+      "color": [
+       255,
+       210,
+       200
+      ]
+     }
     ],
-    "letters": [
-     "Q",
-     "Y"
-    ],
-    "chip": "ILLUSTRATIVE EXAMPLE",
     "at": [
      null,
      null,
      "boxes"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s12",
    "text": "But that raises a bigger question. Who decides how big each box is? That's where it gets clever.",
    "visual": {
-    "type": "statement",
-    "lines": [
-     "WHO DECIDES",
-     "HOW BIG EACH BOX IS?"
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "juno",
+      "pose": "think",
+      "expr": "smirk",
+      "h": 0.6,
+      "base": 0.98
+     }
     ],
-    "accent": 1,
+    "board": {
+     "kind": "big",
+     "value": "WHO SETS\nTHE BOX SIZE?",
+     "color": [
+      40,
+      90,
+      170
+     ]
+    },
     "at": [
      null,
      "decides"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s13",
    "text": "The system is constantly forecasting. How many people will want this flight? When will they book? And how much will they pay?",
    "visual": {
-    "type": "list",
-    "title": "THE SYSTEM KEEPS FORECASTING",
-    "items": [
-     "HOW MANY WANT THIS FLIGHT?",
-     "WHEN WILL THEY BOOK?",
-     "HOW MUCH WILL THEY PAY?"
+    "type": "illo",
+    "set": "servers",
+    "people": [
+     {
+      "x": 0.15,
+      "look": "juno",
+      "pose": "think",
+      "expr": "happy",
+      "h": 0.56,
+      "base": 0.98
+     }
+    ],
+    "labels": [
+     {
+      "text": "HOW MANY?",
+      "x": 0.55,
+      "y": 0.2,
+      "style": "sign",
+      "size": 44,
+      "at": 0
+     },
+     {
+      "text": "WHEN?",
+      "x": 0.55,
+      "y": 0.38,
+      "style": "sign",
+      "size": 44,
+      "at": 1
+     },
+     {
+      "text": "HOW MUCH?",
+      "x": 0.55,
+      "y": 0.56,
+      "style": "sign",
+      "size": 44,
+      "at": 2
+     }
     ],
     "at": [
      "many",
      "When",
      "much"
     ],
-    "chapter": "PART 3 · THE GUESSING GAME"
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s14",
    "text": "Some travelers plan months ahead and shop hard for a deal. Others book a few days out, because a meeting moved or a family emergency came up. They need that exact flight, and they'll pay more for it.",
    "visual": {
-    "type": "split",
-    "left": [
-     "BOOKS EARLY",
-     "MONTHS OUT",
-     "SHOPS FOR A DEAL"
+    "type": "illo",
+    "set": "street",
+    "people": [
+     {
+      "x": 0.25,
+      "look": "fan3",
+      "pose": "hold",
+      "expr": "happy",
+      "h": 0.5,
+      "base": 0.97,
+      "hold": "calendar"
+     },
+     {
+      "x": 0.75,
+      "look": "suit",
+      "pose": "hold",
+      "expr": "worried",
+      "h": 0.5,
+      "base": 0.97,
+      "hold": "phone"
+     }
     ],
-    "right": [
-     "BOOKS LATE",
-     "DAYS OUT",
-     "NEEDS THAT FLIGHT"
+    "labels": [
+     {
+      "text": "BOOKS MONTHS AHEAD\nHUNTS DEALS",
+      "x": 0.25,
+      "y": 0.3,
+      "style": "tag",
+      "size": 30,
+      "at": 0
+     },
+     {
+      "text": "NEEDS THIS FLIGHT\nPAYS MORE",
+      "x": 0.75,
+      "y": 0.3,
+      "style": "red",
+      "size": 30,
+      "at": 1
+     }
     ],
     "at": [
      "plan",
      "Others"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s15",
    "text": "So the airline limits how many cheap seats exist for early planners, and protects seats for late bookers. Rules like no changes, no refunds, or fewer perks on basic fares help separate the two groups.",
    "visual": {
-    "type": "list",
-    "title": "FARE RULES THAT SEPARATE THEM",
-    "items": [
-     "NO CHANGES",
-     "NO REFUNDS",
-     "FEWER PERKS ON BASIC FARES"
+    "type": "illo",
+    "set": "checkin",
+    "people": [
+     {
+      "x": 0.35,
+      "look": "worker2",
+      "pose": "present",
+      "expr": "happy",
+      "h": 0.42,
+      "base": 0.62,
+      "behind": true
+     },
+     {
+      "x": 0.15,
+      "look": "juno",
+      "pose": "point",
+      "expr": "talk",
+      "h": 0.58,
+      "base": 0.98
+     }
+    ],
+    "labels": [
+     {
+      "text": "NO CHANGES",
+      "x": 0.78,
+      "y": 0.6,
+      "style": "red",
+      "size": 32,
+      "at": 0
+     },
+     {
+      "text": "NO REFUNDS",
+      "x": 0.78,
+      "y": 0.72,
+      "style": "red",
+      "size": 32,
+      "at": 1
+     },
+     {
+      "text": "FEWER PERKS",
+      "x": 0.78,
+      "y": 0.84,
+      "style": "red",
+      "size": 32,
+      "at": 2
+     }
     ],
     "at": [
      "changes",
      "refunds",
      "perks"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s16",
    "text": "Airlines don't publish their models, so nobody outside can show you the exact math. But the logic is simple: sell cheap early only when it's needed, and keep room for the people who'll pay more later.",
    "visual": {
-    "type": "statement",
-    "lines": [
-     "AIRLINES DON'T PUBLISH",
-     "THEIR MODELS"
+    "type": "illo",
+    "set": "boardroom",
+    "people": [
+     {
+      "x": 0.17,
+      "look": "juno",
+      "pose": "point",
+      "expr": "talk",
+      "h": 0.66,
+      "base": 0.95,
+      "behind": true
+     }
     ],
-    "accent": 1,
+    "board": {
+     "kind": "list",
+     "title": "THE LOGIC",
+     "items": [
+      "Sell cheap early only when needed",
+      "Keep seats for late bookers",
+      "Exact models are secret"
+     ],
+     "at": [
+      1,
+      1,
+      1
+     ]
+    },
     "at": [
      null,
      "models"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "beats": [
     {
@@ -521,43 +1144,110 @@
    "id": "s17",
    "text": "And this guessing game never stops.",
    "visual": {
-    "type": "statement",
-    "lines": [
-     "THE GUESSING GAME",
-     "NEVER STOPS"
+    "type": "illo",
+    "set": "servers",
+    "people": [
+     {
+      "x": 0.5,
+      "look": "juno",
+      "pose": "shrug",
+      "expr": "happy",
+      "h": 0.56,
+      "base": 0.98
+     }
     ],
-    "accent": 1
+    "labels": [
+     {
+      "text": "NEVER STOPS",
+      "x": 0.5,
+      "y": 0.2,
+      "style": "burst",
+      "size": 44,
+      "at": null
+     }
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s18",
    "text": "A huge share of the world's airline fares flows through one company you've probably never heard of. It's called ATPCO.",
    "visual": {
-    "type": "statement",
-    "lines": [
-     "ONE COMPANY",
-     "YOU'VE NEVER HEARD OF:",
-     "ATPCO"
+    "type": "illo",
+    "set": "servers",
+    "people": [
+     {
+      "x": 0.15,
+      "look": "juno",
+      "pose": "point",
+      "expr": "surprised",
+      "h": 0.56,
+      "base": 0.98
+     }
     ],
-    "accent": 2,
+    "labels": [
+     {
+      "text": "ATPCO",
+      "x": 0.56,
+      "y": 0.3,
+      "style": "sign",
+      "size": 70,
+      "at": 2
+     },
+     {
+      "text": "FARE DATA HUB",
+      "x": 0.56,
+      "y": 0.47,
+      "style": "dark",
+      "size": 30,
+      "at": 2
+     }
+    ],
     "at": [
      null,
      "heard",
      "ATPCO"
     ],
-    "chapter": "PART 4 · MILLIONS OF CHANGES A DAY"
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s19",
    "text": "ATPCO says it handles about seventeen point six million fare and rule changes every single day. In the US, airlines send new domestic fares in batches, several times each weekday.",
    "visual": {
-    "type": "bignum",
-    "value": 17.6,
-    "fmt": "{:.1f}M",
-    "label": "FARE & RULE CHANGES · EVERY DAY",
-    "sub": "ATPCO, COMPANY FIGURE",
-    "count": 2.0
+    "type": "illo",
+    "set": "boardroom",
+    "people": [
+     {
+      "x": 0.17,
+      "look": "juno",
+      "pose": "point",
+      "expr": "surprised",
+      "h": 0.66,
+      "base": 0.95,
+      "behind": true
+     }
+    ],
+    "board": {
+     "kind": "big",
+     "value": "17.6 MILLION",
+     "sub": "fare & rule changes per day (ATPCO)",
+     "color": [
+      200,
+      60,
+      60
+     ]
+    },
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "ATPCO (company figure, reported); US filing schedule (reported)",
    "beats": [
@@ -582,52 +1272,97 @@
    "id": "s20",
    "text": "And remember the boxes? An airline doesn't even need a new fare to change your price. Closing one cheap box is enough.",
    "visual": {
-    "type": "buckets",
-    "boxes": [
-     [
-      "Q",
-      "$89"
-     ],
-     [
-      "M",
-      "$149"
-     ],
-     [
-      "H",
-      "$219"
-     ],
-     [
-      "B",
-      "$309"
-     ],
-     [
-      "Y",
-      "$412"
-     ]
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "juno",
+      "pose": "point",
+      "expr": "smirk",
+      "h": 0.6,
+      "base": 0.98
+     }
     ],
-    "close": 1,
-    "caption": "NO NEW FARE NEEDED",
-    "sub_at": "enough",
-    "chip": "EXAMPLE PRICES",
+    "board": {
+     "kind": "boxes",
+     "title": "CLOSE ONE BOX = NEW PRICE",
+     "items": [
+      [
+       "N",
+       "$89",
+       "6 SEATS",
+       "closed"
+      ],
+      [
+       "L",
+       "$139",
+       "10 SEATS",
+       "closed"
+      ],
+      [
+       "K",
+       "$219",
+       "14 SEATS",
+       "next"
+      ],
+      [
+       "Y",
+       "$412",
+       "20 SEATS",
+       "open"
+      ]
+     ],
+     "at": [
+      null,
+      0,
+      0,
+      0
+     ]
+    },
     "at": [
      "Closing"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s21",
    "text": "Which raises the question you actually care about. If prices move this much, is there a best time to buy? Hold that thought. First, the strangest part.",
    "visual": {
-    "type": "statement",
-    "lines": [
-     "IS THERE A BEST",
-     "TIME TO BUY?"
+    "type": "illo",
+    "set": "gate",
+    "people": [
+     {
+      "x": 0.6,
+      "look": "juno",
+      "pose": "think",
+      "expr": "smirk",
+      "h": 0.58,
+      "base": 0.99
+     }
     ],
-    "accent": 1,
+    "labels": [
+     {
+      "text": "BEST TIME\nTO BUY?",
+      "x": 0.2,
+      "y": 0.3,
+      "style": "burst",
+      "size": 44,
+      "at": 1
+     }
+    ],
     "at": [
      null,
      "best"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "beats": [
     {
@@ -651,49 +1386,156 @@
    "id": "s22",
    "text": "Airlines sometimes sell more tickets than there are seats. Why would anyone do that?",
    "visual": {
-    "type": "statement",
-    "lines": [
-     "181 TICKETS.",
-     "180 SEATS."
+    "type": "illo",
+    "set": "gate",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "fan2",
+      "pose": "idle",
+      "expr": "surprised",
+      "h": 0.44,
+      "base": 0.93
+     },
+     {
+      "x": 0.3,
+      "look": "fan",
+      "pose": "idle",
+      "expr": "surprised",
+      "h": 0.44,
+      "base": 0.93
+     },
+     {
+      "x": 0.6,
+      "look": "juno",
+      "pose": "shrug",
+      "expr": "surprised",
+      "h": 0.58,
+      "base": 0.99
+     }
     ],
-    "accent": 1,
-    "chip": "EXAMPLE",
+    "labels": [
+     {
+      "text": "TICKETS 180\nSEATS 176",
+      "x": 0.84,
+      "y": 0.66,
+      "style": "red",
+      "size": 36,
+      "at": 1
+     }
+    ],
     "at": [
      null,
      "seats"
     ],
-    "chapter": "PART 5 · SEATS THAT DON'T EXIST"
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s23",
    "text": "Because some passengers never show up. If a flight usually has a few no-shows, selling a few extra tickets keeps those seats from flying empty. And remember: an empty seat is worth zero.",
    "visual": {
-    "type": "list",
-    "title": "WHY SELL EXTRA TICKETS?",
-    "items": [
-     "SOME PASSENGERS NEVER SHOW UP",
-     "EXTRA TICKETS FILL THOSE SEATS",
-     "AN EMPTY SEAT EARNS $0"
+    "type": "illo",
+    "set": "cabin",
+    "people": [
+     {
+      "x": 0.2,
+      "look": "fan2",
+      "pose": "idle",
+      "expr": "happy",
+      "h": 0.48,
+      "base": 0.95,
+      "behind": true
+     },
+     {
+      "x": 0.68,
+      "look": "fan",
+      "pose": "idle",
+      "expr": "happy",
+      "h": 0.48,
+      "base": 0.95,
+      "behind": true
+     },
+     {
+      "x": 0.9,
+      "look": "juno",
+      "pose": "pointl",
+      "expr": "talk",
+      "h": 0.6,
+      "base": 1.0
+     }
+    ],
+    "labels": [
+     {
+      "text": "NO-SHOW",
+      "x": 0.36,
+      "y": 0.4,
+      "style": "dark",
+      "size": 34,
+      "at": 0
+     },
+     {
+      "text": "NO-SHOW",
+      "x": 0.52,
+      "y": 0.4,
+      "style": "dark",
+      "size": 34,
+      "at": 0
+     },
+     {
+      "text": "EXTRA TICKETS\nFILL THEM",
+      "x": 0.44,
+      "y": 0.17,
+      "style": "tag",
+      "size": 32,
+      "at": 1
+     }
     ],
     "at": [
      "never",
      "extra",
      "empty"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s24",
    "text": "It sounds risky, but it rarely goes wrong. In the last three months of twenty twenty-four, US airlines bumped about zero point two five passengers per ten thousand against their will. That's roughly one in forty thousand.",
    "visual": {
-    "type": "bignum",
-    "value": 0.25,
-    "fmt": "{:.2f}",
-    "label": "BUMPED PER 10,000 PASSENGERS",
-    "sub": "Q4 2024 · US AIRLINES · INVOLUNTARY",
-    "color": "g",
-    "count": 1.2
+    "type": "illo",
+    "set": "boardroom",
+    "people": [
+     {
+      "x": 0.17,
+      "look": "juno",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.66,
+      "base": 0.95,
+      "behind": true
+     }
+    ],
+    "board": {
+     "kind": "big",
+     "value": "1 in 40,000",
+     "sub": "passengers bumped involuntarily (US, Q4 2024)",
+     "color": [
+      50,
+      150,
+      80
+     ]
+    },
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "DOT Air Travel Consumer Report, Q4 2024",
    "beats": [
@@ -711,16 +1553,53 @@
    "id": "s25",
    "text": "When a flight is oversold, US rules say the airline has to ask for volunteers first, usually with a voucher or cash.",
    "visual": {
-    "type": "statement",
-    "lines": [
-     "OVERSOLD?",
-     "VOLUNTEERS FIRST."
+    "type": "illo",
+    "set": "gate",
+    "people": [
+     {
+      "x": 0.3,
+      "look": "worker2",
+      "pose": "present",
+      "expr": "happy",
+      "h": 0.5,
+      "base": 0.95
+     },
+     {
+      "x": 0.6,
+      "look": "fan3",
+      "pose": "cheer",
+      "expr": "happy",
+      "h": 0.46,
+      "base": 0.95
+     }
     ],
-    "accent": 1,
+    "props": [
+     {
+      "kind": "voucher",
+      "x": 0.45,
+      "y": 0.68,
+      "at": 1,
+      "label": "VOUCHER"
+     }
+    ],
+    "labels": [
+     {
+      "text": "ANY VOLUNTEERS?",
+      "x": 0.84,
+      "y": 0.66,
+      "style": "sign",
+      "size": 34,
+      "at": 1
+     }
+    ],
     "at": [
      null,
      "volunteers"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "14 CFR Part 250 (DOT oversales rule)"
   },
@@ -728,24 +1607,53 @@
    "id": "s26",
    "text": "And if you're bumped against your will on a domestic flight and arrive more than two hours late, you can be owed four times your one-way fare, up to two thousand one hundred fifty dollars.",
    "visual": {
-    "type": "cards",
-    "items": [
-     [
-      "1–2 HOURS LATE",
-      "200%",
-      "OF ONE-WAY FARE · MAX $1,075"
-     ],
-     [
-      "2+ HOURS LATE",
-      "400%",
-      "OF ONE-WAY FARE · MAX $2,150"
-     ]
+    "type": "illo",
+    "set": "checkin",
+    "people": [
+     {
+      "x": 0.63,
+      "look": "worker",
+      "pose": "idle",
+      "expr": "worried",
+      "h": 0.42,
+      "base": 0.62,
+      "behind": true
+     },
+     {
+      "x": 0.18,
+      "look": "fan",
+      "pose": "shrug",
+      "expr": "angry",
+      "h": 0.55,
+      "base": 0.98
+     }
     ],
-    "note": "DOMESTIC, BUMPED INVOLUNTARILY · INTERNATIONAL: 1–4 H / 4+ H",
+    "labels": [
+     {
+      "text": "BUMPED, 2+ HOURS LATE",
+      "x": 0.42,
+      "y": 0.88,
+      "style": "dark",
+      "size": 30,
+      "at": 0
+     },
+     {
+      "text": "4× FARE\nUP TO $2,150",
+      "x": 0.84,
+      "y": 0.66,
+      "style": "burst",
+      "size": 34,
+      "at": 1
+     }
+    ],
     "at": [
      "bumped",
      "four"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "DOT bumping & oversales rules (14 CFR 250.5)"
   },
@@ -753,46 +1661,157 @@
    "id": "s27",
    "text": "So every oversold flight is a bet. Most of the time, the airline wins it quietly.",
    "visual": {
-    "type": "statement",
-    "lines": [
-     "EVERY OVERSOLD FLIGHT",
-     "IS A BET"
+    "type": "illo",
+    "set": "apron",
+    "people": [
+     {
+      "x": 0.18,
+      "look": "juno",
+      "pose": "shrug",
+      "expr": "smirk",
+      "h": 0.5,
+      "base": 0.99
+     }
     ],
-    "accent": 1,
+    "labels": [
+     {
+      "text": "EVERY OVERSOLD\nFLIGHT = A BET",
+      "x": 0.78,
+      "y": 0.18,
+      "style": "sign",
+      "size": 38,
+      "at": 1
+     }
+    ],
     "at": [
      null,
      "bet"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s28",
    "text": "Now, the question you've been waiting for. Is there a magic day to buy? You've probably heard it's Tuesday.",
    "visual": {
-    "type": "statement",
-    "lines": [
-     "IS TUESDAY",
-     "THE MAGIC DAY?"
+    "type": "illo",
+    "set": "office",
+    "people": [
+     {
+      "x": 0.2,
+      "look": "juno",
+      "pose": "think",
+      "expr": "smirk",
+      "h": 0.56,
+      "base": 0.96
+     }
     ],
-    "accent": 1,
+    "props": [
+     {
+      "kind": "calendar",
+      "x": 0.5,
+      "y": 0.4,
+      "s": 1.6,
+      "month": "WEEK",
+      "label": "TUE?"
+     }
+    ],
+    "labels": [
+     {
+      "text": "MAGIC DAY?",
+      "x": 0.83,
+      "y": 0.1,
+      "style": "burst",
+      "size": 34,
+      "at": 1
+     }
+    ],
     "at": [
      null,
      "Tuesday"
     ],
-    "chapter": "PART 6 · BUY LIKE THE SYSTEM"
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s29",
    "text": "Expedia's twenty twenty-five travel report, built on airline sales data, found Sunday was the cheapest day to book: about six percent less on domestic trips than booking on a Monday or a Friday.",
    "visual": {
-    "type": "bignum",
-    "value": -6,
-    "fmt": "{:.0f}%",
-    "label": "BOOKING ON A SUNDAY · DOMESTIC",
-    "sub": "VS. MONDAY OR FRIDAY · EXPEDIA 2025 (ARC DATA)",
-    "color": "y",
-    "count": 1.2
+    "type": "illo",
+    "set": "boardroom",
+    "people": [
+     {
+      "x": 0.17,
+      "look": "juno",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.66,
+      "base": 0.95,
+      "behind": true
+     }
+    ],
+    "board": {
+     "kind": "bars",
+     "title": "BOOKING DAY (DOMESTIC, EXPEDIA 2025)",
+     "fmt": "{}",
+     "items": [
+      [
+       "MONDAY",
+       100,
+       [
+        200,
+        200,
+        206
+       ],
+       "BASE"
+      ],
+      [
+       "FRIDAY",
+       100,
+       [
+        200,
+        200,
+        206
+       ],
+       "BASE"
+      ],
+      [
+       "SUNDAY",
+       94,
+       [
+        100,
+        190,
+        110
+       ],
+       "−6%"
+      ]
+     ],
+     "at": [
+      null,
+      null,
+      null
+     ]
+    },
+    "labels": [
+     {
+      "text": "~6% LESS",
+      "x": 0.8,
+      "y": 0.66,
+      "style": "burst",
+      "size": 34,
+      "at": null
+     }
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "Expedia 2025 Air Hacks report, ARC data (reported)"
   },
@@ -800,13 +1819,64 @@
    "id": "s30",
    "text": "But the bigger saving came from timing. Booking domestic flights one to three months ahead saved about twenty-five percent compared with booking at the last minute.",
    "visual": {
-    "type": "bignum",
-    "value": -25,
-    "fmt": "{:.0f}%",
-    "label": "BOOK DOMESTIC 1–3 MONTHS AHEAD",
-    "sub": "VS. LAST MINUTE · EXPEDIA 2025 (ARC DATA)",
-    "color": "g",
-    "count": 1.2
+    "type": "illo",
+    "set": "boardroom",
+    "people": [
+     {
+      "x": 0.17,
+      "look": "juno",
+      "pose": "point",
+      "expr": "surprised",
+      "h": 0.66,
+      "base": 0.95,
+      "behind": true
+     }
+    ],
+    "board": {
+     "kind": "bars",
+     "title": "WHEN YOU BOOK (DOMESTIC)",
+     "fmt": "{}",
+     "items": [
+      [
+       "LAST MINUTE",
+       100,
+       [
+        230,
+        80,
+        80
+       ],
+       "BASE"
+      ],
+      [
+       "1–3 MONTHS AHEAD",
+       75,
+       [
+        100,
+        190,
+        110
+       ],
+       "−25%"
+      ]
+     ],
+     "at": [
+      null,
+      null
+     ]
+    },
+    "labels": [
+     {
+      "text": "~25% LESS",
+      "x": 0.8,
+      "y": 0.66,
+      "style": "burst",
+      "size": 34,
+      "at": null
+     }
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "Expedia 2025 Air Hacks report, ARC data (reported)"
   },
@@ -814,32 +1884,52 @@
    "id": "s31",
    "text": "And now you know why that works. Early on, the cheap boxes are still open. Wait too long, and you're shopping in the boxes saved for people who'll pay almost anything.",
    "visual": {
-    "type": "buckets",
-    "boxes": [
-     [
-      "Q",
-      "$89"
-     ],
-     [
-      "M",
-      "$149"
-     ],
-     [
-      "H",
-      "$219"
-     ],
-     [
-      "B",
-      "$309"
-     ],
-     [
-      "Y",
-      "$412"
-     ]
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "juno",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
     ],
-    "chip": "EXAMPLE PRICES",
-    "caption": "EARLY: THE CHEAP BOXES ARE OPEN",
-    "sub_at": "open"
+    "board": {
+     "kind": "boxes",
+     "title": "BOOK EARLY: CHEAP BOXES STILL OPEN",
+     "items": [
+      [
+       "N",
+       "$89",
+       "6 SEATS",
+       "next"
+      ],
+      [
+       "L",
+       "$139",
+       "10 SEATS",
+       "open"
+      ],
+      [
+       "K",
+       "$219",
+       "14 SEATS",
+       "open"
+      ],
+      [
+       "Y",
+       "$412",
+       "20 SEATS",
+       "open"
+      ]
+     ]
+    },
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "beats": [
     {
@@ -880,68 +1970,167 @@
    "id": "s32",
    "text": "So three moves. Set a price alert instead of guessing. Book in that one to three month window when you can. And if the price jumps, remember: a box just closed. It might reopen, or it might not.",
    "visual": {
-    "type": "list",
-    "title": "THREE MOVES",
-    "items": [
-     "SET A PRICE ALERT",
-     "BOOK 1–3 MONTHS AHEAD",
-     "PRICE JUMPED? A BOX CLOSED"
+    "type": "illo",
+    "set": "office",
+    "people": [
+     {
+      "x": 0.18,
+      "look": "juno",
+      "pose": "hold",
+      "expr": "happy",
+      "h": 0.56,
+      "base": 0.96,
+      "hold": "phone"
+     }
+    ],
+    "labels": [
+     {
+      "text": "1. SET A PRICE ALERT",
+      "x": 0.62,
+      "y": 0.2,
+      "style": "sign",
+      "size": 34,
+      "at": 0
+     },
+     {
+      "text": "2. BOOK 1–3 MONTHS AHEAD",
+      "x": 0.62,
+      "y": 0.36,
+      "style": "sign",
+      "size": 34,
+      "at": 1
+     },
+     {
+      "text": "3. A JUMP = A BOX CLOSED",
+      "x": 0.62,
+      "y": 0.52,
+      "style": "sign",
+      "size": 34,
+      "at": 2
+     }
     ],
     "at": [
      "alert",
      "window",
      "jumps"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s33",
    "text": "So the person next to you didn't get lucky. They just bought before their box closed.",
    "visual": {
-    "type": "seats",
-    "prices": [
-     "$89",
-     "$412"
+    "type": "illo",
+    "set": "cabin",
+    "people": [
+     {
+      "x": 0.36,
+      "look": "fan",
+      "pose": "idle",
+      "expr": "happy",
+      "h": 0.5,
+      "base": 0.95,
+      "behind": true
+     },
+     {
+      "x": 0.52,
+      "look": "fan3",
+      "pose": "idle",
+      "expr": "worried",
+      "h": 0.5,
+      "base": 0.95,
+      "behind": true
+     },
+     {
+      "x": 0.88,
+      "look": "juno",
+      "pose": "pointl",
+      "expr": "smirk",
+      "h": 0.6,
+      "base": 1.0
+     }
     ],
-    "colors": [
-     "y",
-     "g"
+    "labels": [
+     {
+      "text": "BOUGHT EARLY",
+      "x": 0.3,
+      "y": 0.3,
+      "style": "tag",
+      "size": 34,
+      "at": null,
+      "color": [
+       200,
+       245,
+       200
+      ]
+     },
+     {
+      "text": "BOUGHT LATE",
+      "x": 0.58,
+      "y": 0.3,
+      "style": "tag",
+      "size": 34,
+      "at": 2,
+      "color": [
+       255,
+       210,
+       200
+      ]
+     }
     ],
-    "letters": [
-     "Q",
-     "Y"
-    ],
-    "glow": 0,
-    "chip": "ILLUSTRATIVE EXAMPLE",
-    "caption": "THEY BOUGHT BEFORE THEIR BOX CLOSED",
     "at": [
      null,
      null,
      "box"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s34",
    "text": "There's a system like this behind almost everything that moves people: airlines, airports, trains. On Runway Logic, we open those systems up. Subscribe, and next time you'll know what you're looking at.",
    "visual": {
-    "type": "title",
-    "lines": [
-     "THE SYSTEMS THAT MOVE PEOPLE,",
-     "OPENED UP."
+    "type": "illo",
+    "set": "apron",
+    "people": [
+     {
+      "x": 0.18,
+      "look": "juno",
+      "pose": "wave",
+      "expr": "happy",
+      "h": 0.5,
+      "base": 0.99
+     }
     ],
-    "accent": 1,
-    "sub": "SUBSCRIBE TO RUNWAY LOGIC",
-    "subscribe": true,
+    "labels": [
+     {
+      "text": "SUBSCRIBE\nRUNWAY LOGIC",
+      "x": 0.78,
+      "y": 0.18,
+      "style": "red",
+      "size": 40,
+      "at": 1
+     }
+    ],
     "at": [
      "system",
      "open"
     ],
-    "sub_at": "Subscribe"
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   }
  ],
- "callouts_numeric": true,
+ "callouts_numeric": false,
  "thumbnail": {
   "variants": [
    {
@@ -995,5 +2184,7 @@
    }
   ]
  },
- "sfx_pack": "aviation"
+ "sfx_pack": "aviation",
+ "callouts": false,
+ "brand_mark": false
 }

@@ -76,6 +76,7 @@ class Pen:
         return y * self.H
 
     def box(self, x0, y0, x1, y1, fill, r=0, ow=None, outline=INK):
+        fill = tuple(fill) if isinstance(fill, list) else fill
         ow = self.ow if ow is None else ow
         b = (self.X(x0), self.Y(y0), self.X(x1), self.Y(y1))
         if b[2] - b[0] < 1 or b[3] - b[1] < 1:
@@ -86,6 +87,7 @@ class Pen:
             self.d.rectangle(b, fill=fill, outline=outline, width=ow)
 
     def pbox(self, x0, y0, x1, y1, fill, r=0, ow=None):  # pixel coords
+        fill = tuple(fill) if isinstance(fill, list) else fill
         ow = self.ow if ow is None else ow
         if x1 - x0 < 1 or y1 - y0 < 1:
             return
@@ -95,14 +97,17 @@ class Pen:
             self.d.rectangle((x0, y0, x1, y1), fill=fill, outline=INK, width=ow)
 
     def oval(self, x0, y0, x1, y1, fill, ow=None):
+        fill = tuple(fill) if isinstance(fill, list) else fill
         self.d.ellipse((self.X(x0), self.Y(y0), self.X(x1), self.Y(y1)), fill=fill, outline=INK, width=self.ow if ow is None else ow)
 
     def poly(self, pts, fill, ow=None):
+        fill = tuple(fill) if isinstance(fill, list) else fill
         P = [(self.X(x), self.Y(y)) for x, y in pts]
         self.d.polygon(P, fill=fill)
         self.d.line(P + [P[0]], fill=INK, width=self.ow if ow is None else ow, joint="curve")
 
     def line(self, pts, w=1.0, fill=INK):
+        fill = tuple(fill) if isinstance(fill, list) else fill
         self.d.line([(self.X(x), self.Y(y)) for x, y in pts], fill=fill, width=max(1, int(self.ow * w)), joint="curve")
 
     def text(self, x, y, s, size, fill=INK, font=None, anchor="mm", stroke=0, sfill=INK):
@@ -503,6 +508,42 @@ def prop(p, kind, x, y, s=1.0, **kw):
     elif kind == "gavel":
         p.pbox(cx - 50 * k, by - 16 * k, cx + 50 * k, by, WOOD, r=4 * k)
         p.pbox(cx - 30 * k, by - 70 * k, cx + 30 * k, by - 44 * k, WOOD_L, r=6 * k)
+    elif kind == "phone":
+        w, h = 70 * k, 130 * k
+        p.pbox(cx - w / 2, by - h, cx + w / 2, by, (40, 40, 48), r=12 * k)
+        p.pbox(cx - w / 2 + 7 * k, by - h + 12 * k, cx + w / 2 - 7 * k, by - 12 * k, kw.get("screen", (240, 246, 255)), r=4 * k, ow=max(2, p.ow // 2))
+        if kw.get("label"):
+            for i, l in enumerate(kw["label"].split("\n")):
+                p.d.text((cx, by - h + 40 * k + i * 26 * k), l, font=F(17 * k, "Black"), fill=kw.get("ink", INK), anchor="mm")
+    elif kind == "suitcase":
+        w, h = 90 * k, 120 * k; c = kw.get("color", (220, 80, 70))
+        p.pbox(cx - 22 * k, by - h - 28 * k, cx + 22 * k, by - h + 6 * k, (60, 60, 66), r=6 * k)
+        p.pbox(cx - w / 2, by - h, cx + w / 2, by - 8 * k, c, r=12 * k)
+        for i in (-1, 1):
+            p.d.line((cx + i * w * 0.22, by - h + 10 * k, cx + i * w * 0.22, by - 18 * k), fill=shade(c, 0.7), width=int(6 * k))
+        for i in (-1, 1):
+            p.d.ellipse((cx + i * w * 0.32 - 7 * k, by - 14 * k, cx + i * w * 0.32 + 7 * k, by), fill=INK)
+    elif kind == "pass":  # boarding pass
+        w, h = 170 * k, 76 * k
+        p.pbox(cx - w / 2, by - h, cx + w / 2, by, WHITE, r=8 * k)
+        p.pbox(cx - w / 2, by - h, cx + w / 2, by - h + 20 * k, BLUE, r=8 * k)
+        p.d.text((cx, by - h + 10 * k), "BOARDING PASS", font=F(13 * k, "Black"), fill=WHITE, anchor="mm")
+        p.d.text((cx, by - 26 * k), kw.get("label", "SEAT 14C"), font=F(22 * k, "Black"), fill=INK, anchor="mm")
+    elif kind == "calendar":
+        w, h = 130 * k, 130 * k
+        p.pbox(cx - w / 2, by - h, cx + w / 2, by, WHITE, r=8 * k)
+        p.pbox(cx - w / 2, by - h, cx + w / 2, by - h + 34 * k, RED, r=8 * k)
+        p.d.text((cx, by - h + 17 * k), kw.get("month", "MONTH"), font=F(18 * k, "Black"), fill=WHITE, anchor="mm")
+        p.d.text((cx, by - h * 0.4), kw.get("label", "SUN"), font=F(40 * k, "Black"), fill=INK, anchor="mm")
+    elif kind == "voucher":
+        w, h = 180 * k, 90 * k
+        p.pbox(cx - w / 2, by - h, cx + w / 2, by, (255, 236, 160), r=8 * k)
+        p.d.rectangle((cx - w / 2 + 10 * k, by - h + 10 * k, cx + w / 2 - 10 * k, by - 10 * k), outline=(200, 150, 40), width=int(3 * k))
+        p.d.text((cx, by - h / 2), kw.get("label", "VOUCHER"), font=F(26 * k, "Black"), fill=INK, anchor="mm")
+    elif kind == "box":  # cardboard box with a letter
+        w, h = 90 * k, 80 * k
+        p.pbox(cx - w / 2, by - h, cx + w / 2, by, kw.get("color", (214, 170, 110)), r=4 * k)
+        p.d.text((cx, by - h / 2), kw.get("label", "Y"), font=F(40 * k, "Black"), fill=INK, anchor="mm")
     elif kind == "film":  # film reel
         R = 60 * k
         p.d.ellipse((cx - R, by - 2 * R, cx + R, by), fill=(60, 60, 70), outline=INK, width=p.ow)
@@ -596,7 +637,8 @@ def board(p, spec, box, t=99.0, times=None):
             bx0 = x0 + bw * (i + 0.2); bx1 = x0 + bw * (i + 0.8)
             top = y1 - 0.07 - (y1 - y0 - 0.16) * v / mx * g
             p.box(bx0, top, bx1, y1 - 0.07, tuple(col))
-            p.text((bx0 + bx1) / 2, top - 0.03, spec.get("fmt", "{}").format(v) if g > 0.95 else "", 34, INK)
+            disp = it[3] if len(it) > 3 else spec.get("fmt", "{}").format(v)
+            p.text((bx0 + bx1) / 2, top - 0.03, disp if g > 0.95 else "", 34, INK)
             fl = p.fit(lab, bw * 0.95, 24, "ExtraBold")
             p.d.text((p.X((bx0 + bx1) / 2), p.Y(y1 - 0.035)), lab, font=fl, fill=INK, anchor="mm")
         p.line([(x0 + 0.01, y1 - 0.07), (x1 - 0.01, y1 - 0.07)], 0.8)
@@ -610,15 +652,21 @@ def board(p, spec, box, t=99.0, times=None):
         p.line([(x0 + 0.02, y1 - 0.08), (x1 - 0.02, y1 - 0.08)], 0.6)
         if m:
             P = [(px(a), py(b)) for a, b in pts[:m]]
-            p.line(P, 1.4, spec.get("color", RED))
+            p.line(P, 1.4, tuple(spec.get("color", RED)))
             for (a, b), (X, Y) in zip(pts[:m], P):
                 p.oval(X - 0.008, Y - 0.014, X + 0.008, Y + 0.014, WHITE, ow=max(2, p.ow // 2))
                 p.text(X, Y - 0.045, spec.get("fmt", "{}").format(b), 26, INK)
                 p.text(X, y1 - 0.04, str(a), 24, INK)
     elif kind == "big":
         g = ease(clamp((t - T(0)) / 0.5))
-        f = p.fit(spec["value"], (x1 - x0) * 0.9, 150)
-        p.d.text((p.X((x0 + x1) / 2), p.Y((y0 + y1) / 2 - 0.02)), spec["value"], font=f, fill=spec.get("color", RED) if g > 0 else (0, 0, 0, 0), anchor="mm")
+        lines = spec["value"].split("\n")
+        f = min((p.fit(l, (x1 - x0) * 0.9, 150 if len(lines) == 1 else 110) for l in lines), key=lambda q: q.size)
+        lh = f.size * 1.05 / p.H
+        yy = (y0 + y1) / 2 - 0.02 - lh * (len(lines) - 1) / 2
+        if g > 0:
+            for l in lines:
+                p.d.text((p.X((x0 + x1) / 2), p.Y(yy)), l, font=f, fill=tuple(spec.get("color", RED)), anchor="mm")
+                yy += lh
         if spec.get("sub"):
             f2 = p.fit(spec["sub"], (x1 - x0) * 0.9, 34, "ExtraBold")
             p.d.text((p.X((x0 + x1) / 2), p.Y(y1 - 0.06)), spec["sub"], font=f2, fill=INK, anchor="mm")
@@ -644,6 +692,32 @@ def board(p, spec, box, t=99.0, times=None):
                 anc = "lm" if side > 0 else "rm"
                 p.d.text((lx, ly - 22 * k), f"{c}¢", font=F(64 * k, "Black"), fill=tuple(col) if False else INK, anchor=anc)
                 p.d.text((lx, ly + 30 * k), lab, font=F(28 * k, "ExtraBold"), fill=INK, anchor=anc)
+    elif kind == "boxes":  # fare buckets: boxes with letter, price, seats; closed ones crossed out
+        items = spec["items"]  # [letter, price, seats, state] state: open|closed|next
+        n = len(items); bw = (x1 - x0 - 0.04) / n
+        for i, it in enumerate(items):
+            letter, price, seats = it[0], it[1], it[2]; state = it[3] if len(it) > 3 else "open"
+            if t < T(i):
+                continue
+            bx0 = x0 + 0.02 + bw * i + 0.008; bx1 = bx0 + bw - 0.016
+            hgt = (y1 - y0 - 0.14) * (0.6 + 0.4 * (i + 1) / n)
+            top = y1 - 0.06 - hgt
+            col = {"open": (214, 170, 110), "closed": (190, 190, 196), "next": (255, 210, 90)}[state]
+            p.box(bx0, top, bx1, y1 - 0.06, col, r=6)
+            p.line([(bx0 + 0.01, top + 0.05), ((bx0 + bx1) / 2, top + 0.025), (bx1 - 0.01, top + 0.05)], 0.5, shade(col, 0.7))
+            fl = p.fit(letter, bw * 0.6, 60)
+            p.d.text((p.X((bx0 + bx1) / 2), p.Y(top + hgt * 0.3)), letter, font=fl, fill=INK, anchor="mm")
+            fp = p.fit(price, bw * 0.8, 40)
+            p.d.text((p.X((bx0 + bx1) / 2), p.Y(top + hgt * 0.58)), price, font=fp, fill=INK, anchor="mm")
+            if seats:
+                fs = p.fit(seats, bw * 0.8, 24, "ExtraBold")
+                p.d.text((p.X((bx0 + bx1) / 2), p.Y(top + hgt * 0.82)), seats, font=fs, fill=INK, anchor="mm")
+            if state == "closed":
+                p.line([(bx0 + 0.008, top + 0.01), (bx1 - 0.008, y1 - 0.07)], 1.4, RED)
+                p.line([(bx1 - 0.008, top + 0.01), (bx0 + 0.008, y1 - 0.07)], 1.4, RED)
+                fc = F(24 * k, "Black")
+                p.d.text((p.X((bx0 + bx1) / 2), p.Y(top - 0.025)), "SOLD OUT", font=fc, fill=RED, anchor="mm")
+        p.line([(x0 + 0.01, y1 - 0.06), (x1 - 0.01, y1 - 0.06)], 0.8)
     elif kind == "list":
         items = spec["items"]; yy = y0 + 0.03
         for i, s in enumerate(items):
@@ -885,10 +959,54 @@ def build_set(name, W, H, k, rects=None):
         p.line([(0.095, 0.142), (0.095, 0.11)], 0.6); p.line([(0.095, 0.142), (0.115, 0.15)], 0.6)
         p.box(0.03, 0.26, 0.17, 0.46, (230, 120, 90), r=4); p.text(0.1, 0.36, "READ!", 26, WHITE)
         _floor(p, 0.62, (196, 150, 104), (170, 126, 84))
+    elif name == "cabin":  # airliner cabin seen from the front: windows, bins, one row of seats (people sit "behind": true)
+        p.d.rectangle((0, 0, W, H), fill=(232, 228, 220))
+        p.box(-0.01, 0.0, 1.01, 0.16, (210, 206, 198))  # overhead bins
+        for i in range(5):
+            p.box(0.02 + i * 0.2, 0.02, 0.18 + i * 0.2, 0.14, (226, 222, 214), r=8)
+            p.box(0.08 + i * 0.2, 0.11, 0.12 + i * 0.2, 0.125, (150, 150, 156), r=3)
+        for sx in (0.04, 0.92):
+            for j in range(2):
+                p.box(sx, 0.24 + j * 0.2, sx + 0.04, 0.36 + j * 0.2, (170, 210, 240), r=14)
+        _floor(p, 0.86, (90, 96, 120), (110, 116, 140), "carpet")
+        for x in SEAT_X:  # seat backs behind the passengers
+            p.box(x - 0.065, 0.36, x + 0.065, 0.86, (52, 80, 140), r=22)
+            p.box(x - 0.05, 0.37, x + 0.05, 0.45, (236, 236, 240), r=10)
+    elif name == "checkin":
+        p.d.rectangle((0, 0, W, H), fill=(220, 226, 234))
+        p.box(0.0, 0.06, 1.0, 0.2, (40, 70, 140)); p.text(0.5, 0.13, "CHECK-IN", 60, WHITE)
+        for i in range(3):
+            p.box(0.12 + i * 0.28, 0.26, 0.3 + i * 0.28, 0.42, (24, 26, 34), r=6)
+            p.text(0.21 + i * 0.28, 0.3, "FLIGHT 2" + str(41 + i), 22, YELLOW); p.text(0.21 + i * 0.28, 0.36, ["DENVER", "BOSTON", "MIAMI"][i], 26, WHITE)
+        _floor(p, 0.66, (200, 196, 188), (176, 170, 160), "tiles")
+    elif name == "servers":  # data centre: racks of blinking servers
+        p.d.rectangle((0, 0, W, H), fill=(30, 36, 54))
+        for i in range(8):
+            x0 = 0.02 + i * 0.125
+            p.box(x0, 0.08, x0 + 0.105, 0.72, (54, 60, 80), r=6)
+            rnd = random.Random(i)
+            for j in range(12):
+                yy = 0.11 + j * 0.05
+                p.box(x0 + 0.01, yy, x0 + 0.095, yy + 0.035, (70, 78, 100), r=3, ow=max(2, p.ow // 2))
+                for q in range(3):
+                    c = [(110, 230, 140), (255, 200, 80), (100, 180, 255)][(q + j + i) % 3] if rnd.random() > 0.3 else (60, 66, 84)
+                    p.d.ellipse((p.X(x0 + 0.02 + q * 0.015) - 4 * p.k, p.Y(yy + 0.0175) - 4 * p.k, p.X(x0 + 0.02 + q * 0.015) + 4 * p.k, p.Y(yy + 0.0175) + 4 * p.k), fill=c)
+        _floor(p, 0.72, (60, 66, 84), (80, 86, 106), "tiles")
+    elif name == "apron":  # outside: terminal, a big plane on the tarmac
+        _sky(p, 0.6)
+        p.box(-0.01, 0.3, 1.01, 0.6, (200, 204, 212))
+        for i in range(12):
+            p.box(0.02 + i * 0.083, 0.36, 0.09 + i * 0.083, 0.5, (150, 200, 236), ow=max(2, p.ow // 2))
+        p.box(0.35, 0.22, 0.65, 0.3, (40, 70, 140), r=6); p.text(0.5, 0.26, "TERMINAL 2", 40, WHITE)
+        _floor(p, 0.6, (120, 124, 132), (140, 144, 152), "tiles")
+        plane_side(p, 0.5, 0.86, 1.4)
     else:  # plain studio wall
         p.d.rectangle((0, 0, W, H), fill=(236, 230, 218))
         _floor(p, 0.7, (176, 140, 104), (150, 116, 84))
     return img
+
+
+SEAT_X = (0.2, 0.36, 0.52, 0.68, 0.84)
 
 
 def plane_side(p, x, y, s):
@@ -918,6 +1036,17 @@ def set_fg(p, name):
         p.box(0.02, 0.74, 0.98, 0.84, WOOD, r=12)
         p.d.rectangle((0, p.Y(0.84), p.W, p.H), fill=WOOD)
         p.d.line((0, p.Y(0.84), p.W, p.Y(0.84)), fill=INK, width=p.ow)
+    elif name == "cabin":  # the row of seats in front hides the passengers' laps
+        for x in SEAT_X:
+            p.box(x - 0.068, 0.74, x + 0.068, 1.02, (44, 68, 120), r=18)
+            p.box(x - 0.03, 0.78, x + 0.03, 0.84, (200, 200, 206), r=4)  # tray table latch strip
+        for x in (0.28, 0.6, 0.76):
+            p.box(x - 0.006, 0.76, x + 0.006, 0.96, (70, 70, 80), r=3)
+    elif name == "checkin":
+        p.box(0.05, 0.52, 0.95, 0.75, (70, 90, 140), r=8)
+        p.box(0.05, 0.5, 0.95, 0.54, (200, 204, 212), r=6)
+        for i in range(3):
+            p.box(0.17 + i * 0.28, 0.58, 0.25 + i * 0.28, 0.7, (50, 64, 104), r=6)
     elif name == "boxoffice":
         c = (60, 50, 60)
         p.box(0.32, 0.42, 0.48, 0.445, c); p.box(0.32, 0.555, 0.48, 0.64, c)
@@ -1061,7 +1190,7 @@ def v_illo(img, d, T, W, H, t, dur, v):
         bx = BOARD_BOX.get(v.get("set"), (0.3, 0.1, 0.9, 0.6))
         k = H / 1080
         lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-        times = [ET(v, i, 0.3 + 0.5 * i) if isinstance(i, int) else None for i in range(len(v["board"].get("items", v["board"].get("parts", [0])))) ]
+        times = [(ET(v, a, 0.3) if a is not None else 0.0) for a in v["board"].get("at", [])]  # anchor index per item
         board(Pen(lay, k), v["board"], bx, t, times)
         canvas.alpha_composite(lay)
     pops = [("person", pe) for pe in v.get("people", []) if pe.get("at") is not None] + \
