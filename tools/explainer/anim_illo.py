@@ -608,6 +608,32 @@ def prop(p, kind, x, y, s=1.0, **kw):
         w, h = 40 * k, 110 * k
         p.pbox(cx - w / 2, by - h, cx + w / 2, by, (170, 220, 245), r=10 * k)
         p.pbox(cx - w * 0.3, by - h - 18 * k, cx + w * 0.3, by - h + 2 * k, (60, 120, 200), r=4 * k)
+    elif kind == "stairs":  # price staircase: x = left edge, y = floor; w/h fractions; steps = list of [label, rel height]
+        steps = kw.get("steps", [["2020", 1], ["2021", 2], ["2022", 3], ["2023", 4]])
+        w, h = kw.get("w", 0.6), kw.get("h", 0.45)
+        n = len(steps); sw = w / n; mx = max(b for _, b in steps)
+        for i, (lb, hh) in enumerate(steps):
+            x0 = x + i * sw; top = y - h * hh / mx
+            col = tuple(kw.get("color", (240, 200, 120))) if i < n - 1 or not kw.get("hi") else tuple(kw["hi"])
+            p.box(x0, top, x0 + sw, y, col)
+            if lb:
+                f = p.fit(lb, sw * 0.85, 26, "Black")
+                p.d.text((p.X(x0 + sw / 2), p.Y(top) + 26 * p.k), lb, font=f, fill=INK, anchor="mm")
+    elif kind == "cart":  # shopping cart with groceries
+        w, h = 150 * k, 90 * k
+        top = by - 40 * k - h
+        for i in range(5):
+            gx = cx - w * 0.38 + i * w * 0.18
+            col = [(230, 80, 70), (110, 190, 90), (250, 200, 60), (240, 150, 60), (120, 160, 230)][i]
+            p.pbox(gx - 12 * k, top - 30 * k - (i % 2) * 14 * k, gx + 12 * k, top + 10 * k, col, r=4 * k, ow=max(2, p.ow // 2))
+        p.d.polygon([(cx - w / 2, top), (cx + w / 2, top), (cx + w * 0.4, top + h), (cx - w * 0.4, top + h)], fill=(220, 224, 232), outline=INK)
+        p.d.line([(cx - w / 2, top), (cx + w / 2, top), (cx + w * 0.4, top + h), (cx - w * 0.4, top + h), (cx - w / 2, top)], fill=INK, width=p.ow)
+        for i in range(1, 5):
+            xx = cx - w / 2 + i * w / 5
+            p.d.line((xx, top, xx - (xx - cx) * 0.2, top + h), fill=GREY, width=max(2, p.ow // 2))
+        p.d.line((cx + w / 2, top, cx + w * 0.62, top - 30 * k), fill=INK, width=p.ow)
+        for wx in (cx - w * 0.3, cx + w * 0.3):
+            p.d.ellipse((wx - 14 * k, by - 28 * k, wx + 14 * k, by), fill=(40, 40, 44), outline=INK, width=p.ow)
     elif kind == "jet":  # airliner seen from the side; s=1 is ~0.15 of the frame wide; flip=True faces left
         sz = 0.6 * s
         if kw.get("flip"):
@@ -1193,6 +1219,22 @@ def build_set(name, W, H, k, rects=None):
         p.box(0.03, 0.12, 0.17, 0.46, (180, 210, 230), ow=int(p.ow * 1.2))  # window onto the apron
         plane_side(p, 0.1, 0.4, 0.2)
         _floor(p, 0.62, (180, 170, 156), (160, 150, 136), "tiles")
+    elif name == "grocery":  # supermarket aisle
+        p.d.rectangle((0, 0, W, H), fill=(236, 240, 232))
+        p.box(0.0, 0.0, 1.0, 0.08, (50, 130, 80)); p.text(0.5, 0.04, "FRESH MARKET", 36, WHITE)
+        for j, x0 in enumerate((0.02, 0.52)):
+            p.box(x0, 0.14, x0 + 0.46, 0.64, (200, 190, 176))
+            for r in range(4):
+                yy = 0.24 + r * 0.11
+                p.box(x0, yy, x0 + 0.46, yy + 0.02, (150, 140, 126), ow=max(2, p.ow // 2))
+                rnd = random.Random(r * 7 + j)
+                xx = x0 + 0.01
+                while xx < x0 + 0.44:
+                    ww = 0.02 + rnd.random() * 0.02; hh = 0.05 + rnd.random() * 0.04
+                    col = [(230, 80, 70), (110, 190, 90), (250, 200, 60), (240, 150, 60), (120, 160, 230), (240, 240, 240)][rnd.randrange(6)]
+                    p.box(xx, yy - hh, min(xx + ww, x0 + 0.45), yy, col, ow=max(2, p.ow // 2))
+                    xx += ww + 0.004
+        _floor(p, 0.64, (220, 222, 226), (200, 202, 208), "tiles")
     elif name == "sky":  # open sky, a hint of ground far below
         _sky(p, 1.0, (90, 160, 230), (190, 226, 250))
         p.d.rectangle((0, p.Y(0.93), W, H), fill=(150, 190, 130)); p.d.line((0, p.Y(0.93), W, p.Y(0.93)), fill=INK, width=p.ow)

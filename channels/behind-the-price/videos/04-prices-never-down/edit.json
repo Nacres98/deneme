@@ -35,11 +35,10 @@
   "step",
   "steps"
  ],
- "callouts_numeric": true,
+ "callouts_numeric": false,
  "max_still": 4.0,
  "mascot": {
-  "on": true,
-  "height": 235
+  "on": false
  },
  "sub_fix": {
   "alofa": "a loaf of"
@@ -49,60 +48,92 @@
    "id": "h1",
    "text": "Inflation is down from its peak. So why does a grocery run still cost more than ever?",
    "visual": {
-    "type": "staircase",
-    "mode": "climb",
-    "steps": [
-     [
-      "2020",
-      100.0
-     ],
-     [
-      "2021",
-      101.4
-     ],
-     [
-      "2022",
-      109.0
-     ],
-     [
-      "2023",
-      116.0
-     ],
-     [
-      "2024",
-      119.6
-     ],
-     [
-      "2025",
-      123.1
-     ],
-     [
-      "2026",
-      126.1
-     ],
-     [
-      "NOW",
-      130.8
-     ]
+    "type": "illo",
+    "set": "grocery",
+    "people": [
+     {
+      "x": 0.84,
+      "look": "host",
+      "pose": "pointl",
+      "expr": "talk",
+      "h": 0.52,
+      "base": 0.98
+     },
+     {
+      "x": 0.3,
+      "look": "fan3",
+      "pose": "idle",
+      "expr": "worried",
+      "h": 0.46,
+      "base": 0.97
+     }
+    ],
+    "props": [
+     {
+      "kind": "cart",
+      "x": 0.5,
+      "y": 0.97,
+      "s": 1.6
+     }
+    ],
+    "labels": [
+     {
+      "text": "INFLATION: DOWN FROM ITS PEAK",
+      "x": 0.36,
+      "y": 0.2,
+      "style": "dark",
+      "size": 30,
+      "at": null
+     },
+     {
+      "text": "GROCERIES: MORE THAN EVER?",
+      "x": 0.4,
+      "y": 0.34,
+      "style": "red",
+      "size": 32,
+      "at": 1
+     }
     ],
     "at": [
      null,
      "ever"
     ],
-    "tag": "shrug"
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "h2",
    "text": "Since January 2020, prices in America are up about thirty-one percent.",
    "visual": {
-    "type": "bignum",
-    "value": 30.8,
-    "fmt": "+{:.0f}%",
-    "label": "US CONSUMER PRICES SINCE JAN 2020",
-    "sub": "BLS CPI-U · OCT 2026",
-    "color": "r",
-    "count": 1.3
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "point",
+      "expr": "surprised",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "big",
+     "value": "+31%",
+     "sub": "US PRICES SINCE JANUARY 2020 · CPI",
+     "color": [
+      230,
+      80,
+      80
+     ]
+    },
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "BLS CPI-U"
   },
@@ -110,17 +141,57 @@
    "id": "h3",
    "text": "A cart that cost a hundred dollars back then costs about a hundred and thirty-one today.",
    "visual": {
-    "type": "calc",
-    "rows": [
-     "$100 CART (2020)",
-     "× 1.31",
-     "= $131 (2026)"
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
     ],
+    "board": {
+     "kind": "bars",
+     "title": "THE SAME CART",
+     "items": [
+      [
+       "JAN 2020",
+       100,
+       [
+        196,
+        196,
+        204
+       ],
+       "$100"
+      ],
+      [
+       "TODAY",
+       131,
+       [
+        230,
+        80,
+        80
+       ],
+       "~$131"
+      ]
+     ],
+     "at": [
+      null,
+      1
+     ]
+    },
     "at": [
      null,
      "costs",
      "today"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "BLS CPI-U, our math"
   },
@@ -128,45 +199,140 @@
    "id": "h4",
    "text": "And here's what nobody says out loud: inflation going down never meant prices going back.",
    "visual": {
-    "type": "statement",
-    "lines": [
-     "“INFLATION IS DOWN”",
-     "≠",
-     "PRICES GO BACK"
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "point",
+      "expr": "smirk",
+      "h": 0.6,
+      "base": 0.98
+     }
     ],
-    "accent": 2,
+    "board": {
+     "kind": "list",
+     "title": "WHAT NOBODY SAYS OUT LOUD",
+     "items": [
+      "Inflation going down…",
+      "…never meant prices going back"
+     ],
+     "at": [
+      null,
+      1
+     ]
+    },
     "at": [
      null,
      "never",
      "back"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "h5",
    "text": "Let's climb the price staircase.",
    "visual": {
-    "type": "title",
-    "lines": [
-     "THE PRICE",
-     "STAIRCASE"
+    "type": "illo",
+    "set": "studio",
+    "props": [
+     {
+      "kind": "stairs",
+      "x": 0.3,
+      "y": 0.93,
+      "w": 0.62,
+      "h": 0.5,
+      "steps": [
+       [
+        "2020",
+        3
+       ],
+       [
+        "2021",
+        4
+       ],
+       [
+        "2022",
+        6
+       ],
+       [
+        "2023",
+        7.2
+       ],
+       [
+        "2024",
+        8
+       ],
+       [
+        "2025",
+        8.8
+       ],
+       [
+        "2026",
+        9.6
+       ]
+      ]
+     }
     ],
-    "accent": 1
+    "people": [
+     {
+      "x": 0.34428571428571425,
+      "look": "host",
+      "pose": "wave",
+      "expr": "happy",
+      "h": 0.3,
+      "base": 0.77875
+     }
+    ],
+    "labels": [
+     {
+      "text": "CLIMB THE PRICE STAIRCASE",
+      "x": 0.32,
+      "y": 0.16,
+      "style": "sign",
+      "size": 36,
+      "at": null
+     }
+    ],
+    "cam": {
+     "zoom": 1.03
+    },
+    "zoom": 1.0
    }
   },
   {
    "id": "s01",
    "text": "First, the trick in the word. Inflation is a speed, not a price. It tells you how fast prices are climbing.",
    "visual": {
-    "type": "kinetic",
-    "words": [
-     "INFLATION",
-     "IS A",
-     "SPEED.",
-     "NOT A",
-     "PRICE."
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "present",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
     ],
-    "chapter": "PART 1 · DOWN DOESN'T MEAN BACK"
+    "board": {
+     "kind": "list",
+     "title": "THE TRICK IN THE WORD",
+     "items": [
+      "Inflation is a SPEED, not a price",
+      "How fast prices are climbing"
+     ]
+    },
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "concept"
   },
@@ -174,22 +340,39 @@
    "id": "s02",
    "text": "In June 2022, that speed hit about nine percent a year. The fastest in four decades.",
    "visual": {
-    "type": "speedo",
-    "vals": [
-     2.0,
-     9.1
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "point",
+      "expr": "shock",
+      "h": 0.6,
+      "base": 0.98
+     }
     ],
-    "labels": [
-     "",
-     "FASTEST SINCE 1981"
-    ],
+    "board": {
+     "kind": "big",
+     "value": "~9% A YEAR",
+     "sub": "JUNE 2022 · FASTEST IN FOUR DECADES",
+     "color": [
+      230,
+      80,
+      80
+     ],
+     "at": [
+      1
+     ]
+    },
     "at": [
      null,
      "speed"
     ],
-    "big": "JUNE 2022",
-    "sub": "12-MONTH CPI CHANGE",
-    "tag": "surprised"
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "BLS CPI"
   },
@@ -197,21 +380,56 @@
    "id": "s03",
    "text": "Then it slowed. In September 2026, prices were still rising about three point seven percent a year.",
    "visual": {
-    "type": "speedo",
-    "vals": [
-     9.1,
-     3.7
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
     ],
-    "labels": [
-     "",
-     "SLOWER. STILL MOVING."
-    ],
+    "board": {
+     "kind": "bars",
+     "title": "INFLATION: HOW FAST PRICES CLIMB (PER YEAR)",
+     "items": [
+      [
+       "JUNE 2022",
+       9.0,
+       [
+        230,
+        80,
+        80
+       ],
+       "~9%"
+      ],
+      [
+       "SEPT 2026",
+       3.7,
+       [
+        240,
+        180,
+        60
+       ],
+       "~3.7%"
+      ]
+     ],
+     "at": [
+      null,
+      1
+     ]
+    },
     "at": [
      null,
      "September"
     ],
-    "big": "SEPT 2026",
-    "sub": "12-MONTH CPI CHANGE"
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "BLS CPI"
   },
@@ -219,149 +437,276 @@
    "id": "s04",
    "text": "Slowing down still means moving forward. Picture a staircase. Every year adds a step.",
    "visual": {
-    "type": "staircase",
-    "mode": "slow",
-    "steps": [
-     [
-      "2020",
-      100.0
-     ],
-     [
-      "2021",
-      101.4
-     ],
-     [
-      "2022",
-      109.0
-     ],
-     [
-      "2023",
-      116.0
-     ],
-     [
-      "2024",
-      119.6
-     ],
-     [
-      "2025",
-      123.1
-     ],
-     [
-      "2026",
-      126.1
-     ],
-     [
-      "NOW",
-      130.8
-     ]
+    "type": "illo",
+    "set": "studio",
+    "props": [
+     {
+      "kind": "stairs",
+      "x": 0.3,
+      "y": 0.93,
+      "w": 0.62,
+      "h": 0.5,
+      "steps": [
+       [
+        "2020",
+        3
+       ],
+       [
+        "2021",
+        4
+       ],
+       [
+        "2022",
+        6
+       ],
+       [
+        "2023",
+        7.2
+       ],
+       [
+        "2024",
+        8
+       ],
+       [
+        "2025",
+        8.8
+       ],
+       [
+        "2026",
+        9.6
+       ]
+      ]
+     }
     ],
-    "note": "SMALLER STEPS. STILL UP.",
+    "people": [
+     {
+      "x": 0.61,
+      "look": "host",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.3,
+      "base": 0.56
+     }
+    ],
+    "labels": [
+     {
+      "text": "EVERY YEAR ADDS A STEP",
+      "x": 0.32,
+      "y": 0.16,
+      "style": "sign",
+      "size": 36,
+      "at": 2
+     }
+    ],
+    "cam": {
+     "zoom": 1.03
+    },
     "at": [
      null,
      "staircase",
      "step"
     ],
-    "cart_label": false
+    "zoom": 1.0
    }
   },
   {
    "id": "s05",
    "text": "Lower inflation makes the next step shorter. It never takes a step away.",
    "visual": {
-    "type": "staircase",
-    "mode": "ghost",
-    "steps": [
-     [
-      "2020",
-      100.0
-     ],
-     [
-      "2021",
-      101.4
-     ],
-     [
-      "2022",
-      109.0
-     ],
-     [
-      "2023",
-      116.0
-     ],
-     [
-      "2024",
-      119.6
-     ],
-     [
-      "2025",
-      123.1
-     ],
-     [
-      "2026",
-      126.1
-     ],
-     [
-      "NOW",
-      130.8
-     ]
+    "type": "illo",
+    "set": "studio",
+    "props": [
+     {
+      "kind": "stairs",
+      "x": 0.3,
+      "y": 0.93,
+      "w": 0.62,
+      "h": 0.5,
+      "steps": [
+       [
+        "2020",
+        3
+       ],
+       [
+        "2021",
+        4
+       ],
+       [
+        "2022",
+        6
+       ],
+       [
+        "2023",
+        7.2
+       ],
+       [
+        "2024",
+        8
+       ],
+       [
+        "2025",
+        8.8
+       ],
+       [
+        "2026",
+        9.6
+       ]
+      ]
+     }
     ],
-    "ghost_label": "BACK TO 2020 PRICES?",
-    "stamp": "NOT HOW IT WORKS",
+    "people": [
+     {
+      "x": 0.7871428571428571,
+      "look": "host",
+      "pose": "idle",
+      "expr": "smirk",
+      "h": 0.3,
+      "base": 0.4766666666666667
+     }
+    ],
+    "labels": [
+     {
+      "text": "LOWER INFLATION = A SHORTER STEP",
+      "x": 0.32,
+      "y": 0.12,
+      "style": "tag",
+      "size": 30,
+      "at": 1
+     },
+     {
+      "text": "NEVER A STEP DOWN",
+      "x": 0.32,
+      "y": 0.24,
+      "style": "red",
+      "size": 34,
+      "at": 2
+     }
+    ],
+    "cam": {
+     "zoom": 1.03
+    },
     "at": [
      null,
      "shorter",
      "never"
     ],
-    "cart_label": false,
-    "tag": "shrug"
+    "zoom": 1.0
    }
   },
   {
    "id": "s06",
    "text": "Thirty-one percent is an average across everything. But you don't buy everything every week.",
    "visual": {
-    "type": "frequency",
-    "rows": [
-     [
-      "EGGS · BREAD · GROCERIES",
-      "EVERY WEEK",
-      52
-     ],
-     [
-      "A NEW LAPTOP",
-      "EVERY FEW YEARS",
-      1
-     ]
+    "type": "illo",
+    "set": "grocery",
+    "people": [
+     {
+      "x": 0.84,
+      "look": "host",
+      "pose": "pointl",
+      "expr": "talk",
+      "h": 0.52,
+      "base": 0.98
+     },
+     {
+      "x": 0.3,
+      "look": "fan3",
+      "pose": "idle",
+      "expr": "normal",
+      "h": 0.46,
+      "base": 0.97
+     }
+    ],
+    "props": [
+     {
+      "kind": "cart",
+      "x": 0.5,
+      "y": 0.97,
+      "s": 1.6
+     }
+    ],
+    "labels": [
+     {
+      "text": "+31% IS AN AVERAGE",
+      "x": 0.36,
+      "y": 0.2,
+      "style": "dark",
+      "size": 30,
+      "at": null
+     },
+     {
+      "text": "YOU DON'T BUY EVERYTHING\nEVERY WEEK",
+      "x": 0.4,
+      "y": 0.36,
+      "style": "sign",
+      "size": 28,
+      "at": 1
+     }
     ],
     "at": [
      null,
      "buy"
     ],
-    "chapter": "PART 2 · WHY IT FEELS WORSE"
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s07",
    "text": "And the things you pay for most often climbed the fastest. Electricity: up forty-five percent. Restaurant meals: thirty-nine.",
    "visual": {
-    "type": "bars",
-    "items": [
-     [
-      "ELECTRICITY",
-      45.1,
-      "r"
-     ],
-     [
-      "RESTAURANT MEALS",
-      38.6,
-      "r"
-     ]
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
     ],
-    "fmt": "+{:.0f}%",
-    "title": "PRICE CHANGE · JAN 2020 → OCT 2026",
+    "board": {
+     "kind": "bars",
+     "title": "THINGS YOU BUY OFTEN · SINCE JAN 2020",
+     "items": [
+      [
+       "ELECTRICITY",
+       45,
+       [
+        230,
+        80,
+        80
+       ],
+       "+45%"
+      ],
+      [
+       "RESTAURANTS",
+       39,
+       [
+        230,
+        80,
+        80
+       ],
+       "+39%"
+      ]
+     ],
+     "at": [
+      null,
+      1
+     ]
+    },
     "at": [
      null,
      "Restaurant"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "BLS CPI"
   },
@@ -369,31 +714,90 @@
    "id": "s08",
    "text": "A loaf of bread: thirty-eight. Rent: thirty-four. Groceries overall: thirty-three.",
    "visual": {
-    "type": "bars",
-    "items": [
-     [
-      "WHITE BREAD (LB)",
-      37.8,
-      "y"
-     ],
-     [
-      "RENT",
-      33.6,
-      "y"
-     ],
-     [
-      "GROCERIES",
-      32.8,
-      "y"
-     ]
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
     ],
-    "fmt": "+{:.0f}%",
-    "title": "PRICE CHANGE · JAN 2020 → OCT 2026",
+    "board": {
+     "kind": "bars",
+     "title": "THINGS YOU BUY OFTEN · SINCE JAN 2020",
+     "items": [
+      [
+       "ELECTRICITY",
+       45,
+       [
+        230,
+        80,
+        80
+       ],
+       "+45%"
+      ],
+      [
+       "RESTAURANTS",
+       39,
+       [
+        230,
+        80,
+        80
+       ],
+       "+39%"
+      ],
+      [
+       "BREAD",
+       38,
+       [
+        240,
+        180,
+        60
+       ],
+       "+38%"
+      ],
+      [
+       "RENT",
+       34,
+       [
+        240,
+        180,
+        60
+       ],
+       "+34%"
+      ],
+      [
+       "GROCERIES",
+       33,
+       [
+        240,
+        180,
+        60
+       ],
+       "+33%"
+      ]
+     ],
+     "at": [
+      null,
+      null,
+      0,
+      1,
+      2
+     ]
+    },
     "at": [
      "bread",
      "Rent",
      "Groceries"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "BLS CPI / average price"
   },
@@ -401,30 +805,68 @@
    "id": "s09",
    "text": "Now the things you buy rarely. Clothes: up fifteen percent. New cars: twenty-two. Computers: barely three.",
    "visual": {
-    "type": "cards",
-    "items": [
-     [
-      "CLOTHES",
-      "+15%",
-      "BOUGHT A FEW TIMES A YEAR"
-     ],
-     [
-      "NEW CARS",
-      "+22%",
-      "EVERY FEW YEARS"
-     ],
-     [
-      "COMPUTERS",
-      "+3%",
-      "EVERY FEW YEARS"
-     ]
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
     ],
-    "note": "BOUGHT RARELY · JAN 2020 → OCT 2026",
+    "board": {
+     "kind": "bars",
+     "title": "THINGS YOU BUY RARELY · SINCE JAN 2020",
+     "items": [
+      [
+       "CLOTHES",
+       15,
+       [
+        70,
+        120,
+        200
+       ],
+       "+15%"
+      ],
+      [
+       "NEW CARS",
+       22,
+       [
+        70,
+        120,
+        200
+       ],
+       "+22%"
+      ],
+      [
+       "COMPUTERS",
+       3,
+       [
+        100,
+        190,
+        110
+       ],
+       "~+3%"
+      ]
+     ],
+     "at": [
+      null,
+      1,
+      2
+     ]
+    },
     "at": [
      null,
      "cars",
      "Computers"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "BLS CPI"
   },
@@ -432,65 +874,176 @@
    "id": "s10",
    "text": "You see the price of bread every week, and a laptop every few years. So your gut counts the fast risers most.",
    "visual": {
-    "type": "statement",
-    "lines": [
-     "YOU FEEL",
-     "WHAT YOU BUY",
-     "MOST OFTEN"
+    "type": "illo",
+    "set": "grocery",
+    "people": [
+     {
+      "x": 0.84,
+      "look": "host",
+      "pose": "pointl",
+      "expr": "talk",
+      "h": 0.52,
+      "base": 0.98
+     },
+     {
+      "x": 0.3,
+      "look": "fan3",
+      "pose": "idle",
+      "expr": "normal",
+      "h": 0.46,
+      "base": 0.97
+     }
     ],
-    "accent": 2,
+    "props": [
+     {
+      "kind": "cart",
+      "x": 0.5,
+      "y": 0.97,
+      "s": 1.6
+     }
+    ],
+    "labels": [
+     {
+      "text": "BREAD: EVERY WEEK",
+      "x": 0.36,
+      "y": 0.2,
+      "style": "tag",
+      "size": 32,
+      "at": null
+     },
+     {
+      "text": "LAPTOP: EVERY FEW YEARS",
+      "x": 0.4,
+      "y": 0.34,
+      "style": "tag",
+      "size": 30,
+      "at": 1
+     }
+    ],
     "at": [
      null,
      "laptop",
      "gut"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s11",
    "text": "But here's a surprise. Some prices did come back down.",
    "visual": {
-    "type": "kinetic",
-    "words": [
-     "SOME",
-     "PRICES",
-     "DID",
-     "FALL"
+    "type": "illo",
+    "set": "grocery",
+    "people": [
+     {
+      "x": 0.84,
+      "look": "host",
+      "pose": "pointl",
+      "expr": "talk",
+      "h": 0.52,
+      "base": 0.98
+     },
+     {
+      "x": 0.3,
+      "look": "fan3",
+      "pose": "idle",
+      "expr": "surprised",
+      "h": 0.46,
+      "base": 0.97
+     }
     ],
-    "chapter": "PART 3 · THE PRICES THAT DID FALL"
+    "props": [
+     {
+      "kind": "cart",
+      "x": 0.5,
+      "y": 0.97,
+      "s": 1.6
+     }
+    ],
+    "labels": [
+     {
+      "text": "SURPRISE: SOME PRICES\nDID COME BACK DOWN",
+      "x": 0.4,
+      "y": 0.28,
+      "style": "burst",
+      "size": 32,
+      "at": null
+     }
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s12",
    "text": "Eggs. After bird flu hit egg farms, a dozen reached a record six dollars and twenty-three cents in March 2025. By October 2026: two thirty-two.",
    "visual": {
-    "type": "peakdrop",
-    "icon": "egg",
-    "points": [
-     [
-      "JAN 2020",
-      1.461,
-      ""
-     ],
-     [
-      "MAR 2025",
-      6.227,
-      "RECORD"
-     ],
-     [
-      "OCT 2026",
-      2.32,
-      ""
-     ]
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
     ],
-    "stamp": "−63%",
-    "why": "BIRD FLU FADED",
-    "title": "EGGS · GRADE A LARGE · PER DOZEN",
+    "board": {
+     "kind": "bars",
+     "title": "A DOZEN EGGS (US AVERAGE)",
+     "items": [
+      [
+       "MARCH 2025 RECORD",
+       6.23,
+       [
+        230,
+        80,
+        80
+       ],
+       "$6.23"
+      ],
+      [
+       "OCTOBER 2026",
+       2.32,
+       [
+        100,
+        190,
+        110
+       ],
+       "$2.32"
+      ]
+     ],
+     "at": [
+      1,
+      2
+     ]
+    },
+    "labels": [
+     {
+      "text": "BIRD FLU",
+      "x": 0.6,
+      "y": 0.76,
+      "style": "dark",
+      "size": 28,
+      "at": null
+     }
+    ],
     "at": [
      null,
      "record",
      "October"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "BLS average price; USDA (bird flu)"
   },
@@ -498,34 +1051,67 @@
    "id": "s13",
    "text": "Used cars jumped when the chip shortage slowed new car factories. Since their 2022 peak, they're down about fifteen percent.",
    "visual": {
-    "type": "peakdrop",
-    "icon": "car",
-    "fmt": "{:.0f}",
-    "points": [
-     [
-      "JAN 2020",
-      136.1,
-      ""
-     ],
-     [
-      "JUL 2022",
-      213.7,
-      "PEAK"
-     ],
-     [
-      "OCT 2026",
-      180.8,
-      ""
-     ]
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
     ],
-    "stamp": "−15%",
-    "why": "CHIPS CAME BACK",
-    "title": "USED CARS & TRUCKS · PRICE INDEX",
+    "board": {
+     "kind": "bars",
+     "title": "USED CARS · CPI",
+     "items": [
+      [
+       "2022 PEAK",
+       100,
+       [
+        230,
+        80,
+        80
+       ],
+       "PEAK"
+      ],
+      [
+       "NOW",
+       85,
+       [
+        100,
+        190,
+        110
+       ],
+       "~−15%"
+      ]
+     ],
+     "at": [
+      1,
+      2
+     ]
+    },
+    "labels": [
+     {
+      "text": "CHIP SHORTAGE",
+      "x": 0.6,
+      "y": 0.76,
+      "style": "dark",
+      "size": 28,
+      "at": null
+     }
+    ],
     "at": [
      null,
      "peak",
      "down"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "BLS CPI; BLS Beyond the Numbers"
   },
@@ -533,45 +1119,68 @@
    "id": "s14",
    "text": "Gas fell from about five dollars in June 2022 to three twenty-four by October 2025, before this year's oil shock pushed it back up.",
    "visual": {
-    "type": "linechart",
-    "points": [
-     [
-      2020,
-      2.57,
-      "$2.57"
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "bars",
+     "title": "GAS, $ PER GALLON",
+     "items": [
+      [
+       "JUNE 2022",
+       5.0,
+       [
+        230,
+        80,
+        80
+       ],
+       "~$5"
+      ],
+      [
+       "OCT 2025",
+       3.24,
+       [
+        100,
+        190,
+        110
+       ],
+       "$3.24"
+      ]
      ],
-     [
-      2022.5,
-      5.06,
-      "$5.06"
-     ],
-     [
-      2025.8,
-      3.24,
-      "$3.24"
-     ],
-     [
-      2026.8,
-      4.45,
-      "$4.45"
+     "at": [
+      1,
+      2
      ]
+    },
+    "labels": [
+     {
+      "text": "THEN 2026'S OIL SHOCK PUSHED IT BACK UP",
+      "x": 0.6,
+      "y": 0.76,
+      "style": "red",
+      "size": 24,
+      "at": 3
+     }
     ],
-    "xlabels": [
-     "2020",
-     "2022",
-     "2025",
-     "2026"
-    ],
-    "tip": false,
-    "ymax": 6,
-    "fmt": "${:.2f}",
-    "title": "REGULAR GAS · US AVERAGE $ PER GALLON",
     "at": [
      "Gas",
      "June",
      "October",
      "oil"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "BLS average price"
   },
@@ -579,56 +1188,139 @@
    "id": "s15",
    "text": "See the pattern? One price falls when the one shock behind it goes away. Bird flu fades. Chips come back.",
    "visual": {
-    "type": "split",
-    "left": [
-     "ONE PRICE",
-     "ONE SHOCK",
-     "CAN FALL"
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "present",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
     ],
-    "right": [
-     "ALL PRICES",
-     "WAGES & RENT",
-     "DON'T"
-    ],
+    "board": {
+     "kind": "list",
+     "title": "THE PATTERN",
+     "items": [
+      "One shock → one price jumps",
+      "Shock fades → that price falls",
+      "Bird flu fades. Chips come back."
+     ],
+     "at": [
+      null,
+      1,
+      1
+     ]
+    },
     "at": [
      null,
      "shock"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s16",
    "text": "The overall price level is different. It's built on costs that almost never go down: wages and rent.",
    "visual": {
-    "type": "ratchet",
-    "labels": [
-     "WAGES",
-     "RENT"
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "present",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
     ],
+    "board": {
+     "kind": "list",
+     "title": "THE OVERALL PRICE LEVEL SITS ON…",
+     "items": [
+      "Wages",
+      "Rent"
+     ],
+     "at": [
+      null,
+      1
+     ]
+    },
     "at": [
      null,
      "rent"
     ],
-    "stamp": "LOCKED",
-    "chapter": "PART 4 · WHY THE STAIRCASE NEVER DROPS"
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s17",
    "text": "Companies rarely cut pay, and landlords rarely cut rent. Once those costs click up, they stay up, like a ratchet.",
    "visual": {
-    "type": "ratchet",
+    "type": "illo",
+    "set": "office",
+    "people": [
+     {
+      "x": 0.25,
+      "look": "suit",
+      "pose": "shrug",
+      "expr": "smirk",
+      "h": 0.55,
+      "base": 0.96
+     },
+     {
+      "x": 0.82,
+      "look": "exec",
+      "pose": "idle",
+      "expr": "smirk",
+      "h": 0.5,
+      "base": 0.96
+     }
+    ],
     "labels": [
-     "PAY CUTS: RARE",
-     "RENT CUTS: RARE"
+     {
+      "text": "PAY RARELY GETS CUT",
+      "x": 0.25,
+      "y": 0.2,
+      "style": "tag",
+      "size": 30,
+      "at": null
+     },
+     {
+      "text": "RENT RARELY GETS CUT",
+      "x": 0.62,
+      "y": 0.52,
+      "style": "tag",
+      "size": 30,
+      "at": 1
+     },
+     {
+      "text": "LIKE A RATCHET",
+      "x": 0.48,
+      "y": 0.72,
+      "style": "burst",
+      "size": 36,
+      "at": 2
+     }
     ],
     "at": [
      null,
      "landlords",
      "ratchet"
     ],
-    "down": "GO BACK DOWN?",
-    "stamp": "STAYS UP"
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "SF Fed (wage rigidity)"
   },
@@ -636,24 +1328,38 @@
    "id": "s18",
    "text": "Has the whole staircase ever gone down? Since 1950, yearly average prices fell only twice: in 1955 and 2009. Both times, barely.",
    "visual": {
-    "type": "cards",
-    "items": [
-     [
-      "1955",
-      "−0.3%",
-      "YEARLY AVERAGE PRICES"
-     ],
-     [
-      "2009",
-      "−0.4%",
-      "YEARLY AVERAGE PRICES"
-     ]
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
     ],
-    "note": "THE ONLY TWO YEARS PRICES FELL SINCE 1950 · BLS CPI",
+    "board": {
+     "kind": "list",
+     "title": "YEARLY PRICES FELL SINCE 1950 ONLY…",
+     "items": [
+      "1955 (barely)",
+      "2009 (barely)"
+     ],
+     "at": [
+      null,
+      1
+     ]
+    },
     "at": [
      null,
      "2009"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "BLS CPI annual averages, our math"
   },
@@ -661,39 +1367,77 @@
    "id": "s19",
    "text": "The big drop came in the Great Depression. From 1929 to 1933, prices fell about twenty-seven percent.",
    "visual": {
-    "type": "staircase",
-    "mode": "fall",
-    "steps": [
-     [
-      "1929",
-      100
-     ],
-     [
-      "1930",
-      97
-     ],
-     [
-      "1931",
-      88
-     ],
-     [
-      "1932",
-      79
-     ],
-     [
-      "1933",
-      73
-     ]
+    "type": "illo",
+    "set": "studio",
+    "props": [
+     {
+      "kind": "stairs",
+      "x": 0.3,
+      "y": 0.93,
+      "w": 0.62,
+      "h": 0.5,
+      "steps": [
+       [
+        "1929",
+        9
+       ],
+       [
+        "1930",
+        8.5
+       ],
+       [
+        "1931",
+        7
+       ],
+       [
+        "1932",
+        5.5
+       ],
+       [
+        "1933",
+        5
+       ]
+      ]
+     }
     ],
-    "ymin": 60,
-    "ymax": 104,
-    "note": "−27%",
+    "people": [
+     {
+      "x": 0.8580000000000001,
+      "look": "host",
+      "pose": "shrug",
+      "expr": "worried",
+      "h": 0.3,
+      "base": 0.6572222222222223
+     }
+    ],
+    "labels": [
+     {
+      "text": "1929–1933",
+      "x": 0.32,
+      "y": 0.12,
+      "style": "dark",
+      "size": 30,
+      "at": null
+     },
+     {
+      "text": "PRICES FELL ~27%",
+      "x": 0.32,
+      "y": 0.24,
+      "style": "red",
+      "size": 34,
+      "at": 2
+     }
+    ],
+    "cam": {
+     "zoom": 1.03
+    },
+    "tint": "sepia",
     "at": [
      null,
      "Depression",
      "fell"
     ],
-    "cart": false
+    "zoom": 1.0
    },
    "source": "BLS CPI"
   },
@@ -701,15 +1445,52 @@
    "id": "s20",
    "text": "And about one in four workers had no job. Falling prices came with falling paychecks and shuttered businesses.",
    "visual": {
-    "type": "people",
-    "count": 24,
-    "every": 4,
-    "big": "1 IN 4",
-    "label": "WORKERS JOBLESS",
-    "sub": "US · 1933 · BLS ESTIMATE",
+    "type": "illo",
+    "set": "oldstreet",
+    "tint": "sepia",
+    "people": [
+     {
+      "x": 0.22,
+      "look": "old",
+      "pose": "idle",
+      "expr": "sad",
+      "h": 0.5,
+      "base": 0.97
+     },
+     {
+      "x": 0.5,
+      "look": "seller",
+      "pose": "idle",
+      "expr": "sad",
+      "h": 0.48,
+      "base": 0.97
+     },
+     {
+      "x": 0.78,
+      "look": "oldlady",
+      "pose": "idle",
+      "expr": "worried",
+      "h": 0.48,
+      "base": 0.97
+     }
+    ],
+    "labels": [
+     {
+      "text": "~1 IN 4 WORKERS HAD NO JOB",
+      "x": 0.5,
+      "y": 0.36,
+      "style": "sign",
+      "size": 32,
+      "at": null
+     }
+    ],
     "at": [
      null
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "BLS estimate"
   },
@@ -717,14 +1498,39 @@
    "id": "s21",
    "text": "That's why the Federal Reserve doesn't aim for zero. It aims for about two percent a year. Small, steady steps, on purpose.",
    "visual": {
-    "type": "target",
-    "bull": "2%",
-    "not": "0%",
-    "note": "SMALL, STEADY STEPS",
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "big",
+     "value": "~2% A YEAR",
+     "sub": "THE FEDERAL RESERVE'S TARGET · SMALL, STEADY STEPS",
+     "color": [
+      70,
+      120,
+      200
+     ],
+     "at": [
+      1
+     ]
+    },
     "at": [
      null,
      "aim"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "Federal Reserve"
   },
@@ -732,37 +1538,104 @@
    "id": "s22",
    "text": "So are we all just poorer? Here's the twist.",
    "visual": {
-    "type": "statement",
-    "lines": [
-     "SO ARE WE",
-     "ALL POORER?"
+    "type": "illo",
+    "set": "grocery",
+    "people": [
+     {
+      "x": 0.84,
+      "look": "host",
+      "pose": "pointl",
+      "expr": "talk",
+      "h": 0.52,
+      "base": 0.98
+     },
+     {
+      "x": 0.3,
+      "look": "fan3",
+      "pose": "idle",
+      "expr": "worried",
+      "h": 0.46,
+      "base": 0.97
+     }
     ],
-    "accent": 1,
-    "tag": "think",
-    "chapter": "PART 5 · THE TWIST"
+    "props": [
+     {
+      "kind": "cart",
+      "x": 0.5,
+      "y": 0.97,
+      "s": 1.6
+     }
+    ],
+    "labels": [
+     {
+      "text": "SO ARE WE ALL\nJUST POORER?",
+      "x": 0.4,
+      "y": 0.28,
+      "style": "burst",
+      "size": 34,
+      "at": null
+     }
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s23",
    "text": "Average hourly pay rose about thirty-four percent over the same stretch. A little faster than prices.",
    "visual": {
-    "type": "race",
-    "racers": [
-     [
-      "AVG HOURLY PAY",
-      33.7,
-      "g"
-     ],
-     [
-      "PRICES",
-      30.8,
-      "r"
-     ]
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
     ],
+    "board": {
+     "kind": "bars",
+     "title": "SINCE JANUARY 2020",
+     "items": [
+      [
+       "PRICES",
+       31,
+       [
+        230,
+        80,
+        80
+       ],
+       "+31%"
+      ],
+      [
+       "AVERAGE HOURLY PAY",
+       34,
+       [
+        100,
+        190,
+        110
+       ],
+       "+34%"
+      ]
+     ],
+     "at": [
+      null,
+      1
+     ]
+    },
     "at": [
      null,
      "prices"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "BLS CES, our math"
   },
@@ -770,31 +1643,40 @@
    "id": "s24",
    "text": "But that's an average. If your raise was smaller, you fell behind. And the costs that jumped most are the ones you can't skip.",
    "visual": {
-    "type": "race",
-    "racers": [
-     [
-      "AVG HOURLY PAY",
-      33.7,
-      "g"
-     ],
-     [
-      "PRICES",
-      30.8,
-      "r"
-     ],
-     [
-      "SMALLER RAISE?",
-      18,
-      "y"
-     ]
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "point",
+      "expr": "worried",
+      "h": 0.6,
+      "base": 0.98
+     }
     ],
-    "note": "AN AVERAGE HIDES PEOPLE",
+    "board": {
+     "kind": "list",
+     "title": "BUT THAT'S AN AVERAGE",
+     "items": [
+      "Smaller raise? You fell behind.",
+      "The biggest jumps: costs you can't skip"
+     ],
+     "at": [
+      2,
+      3
+     ]
+    },
     "at": [
      null,
      null,
      "raise",
      "skip"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "illustrative third climber"
   },
@@ -802,74 +1684,179 @@
    "id": "s25",
    "text": "So prices won't go back to 2019. The real question is whether your pay keeps climbing the staircase too.",
    "visual": {
-    "type": "staircase",
-    "mode": "climb",
-    "steps": [
-     [
-      "2020",
-      100.0
-     ],
-     [
-      "2021",
-      101.4
-     ],
-     [
-      "2022",
-      109.0
-     ],
-     [
-      "2023",
-      116.0
-     ],
-     [
-      "2024",
-      119.6
-     ],
-     [
-      "2025",
-      123.1
-     ],
-     [
-      "2026",
-      126.1
-     ],
-     [
-      "NOW",
-      130.8
-     ]
+    "type": "illo",
+    "set": "studio",
+    "props": [
+     {
+      "kind": "stairs",
+      "x": 0.3,
+      "y": 0.93,
+      "w": 0.62,
+      "h": 0.5,
+      "steps": [
+       [
+        "2020",
+        3
+       ],
+       [
+        "2021",
+        4
+       ],
+       [
+        "2022",
+        6
+       ],
+       [
+        "2023",
+        7.2
+       ],
+       [
+        "2024",
+        8
+       ],
+       [
+        "2025",
+        8.8
+       ],
+       [
+        "2026",
+        9.6
+       ]
+      ]
+     }
     ],
+    "people": [
+     {
+      "x": 0.8757142857142857,
+      "look": "host",
+      "pose": "think",
+      "expr": "happy",
+      "h": 0.3,
+      "base": 0.43500000000000005
+     }
+    ],
+    "labels": [
+     {
+      "text": "WILL YOUR PAY KEEP CLIMBING TOO?",
+      "x": 0.32,
+      "y": 0.16,
+      "style": "sign",
+      "size": 32,
+      "at": 1
+     }
+    ],
+    "cam": {
+     "zoom": 1.03
+    },
     "at": [
      null,
      "pay"
     ],
-    "cart_label": true
+    "zoom": 1.0
    }
   },
   {
    "id": "s26",
    "text": "Next time you hear inflation is down, you'll know what it means: smaller steps, still going up.",
    "visual": {
-    "type": "kinetic",
-    "words": [
-     "SMALLER",
-     "STEPS.",
-     "STILL",
-     "UP."
-    ]
+    "type": "illo",
+    "set": "studio",
+    "props": [
+     {
+      "kind": "stairs",
+      "x": 0.3,
+      "y": 0.93,
+      "w": 0.62,
+      "h": 0.5,
+      "steps": [
+       [
+        "2020",
+        3
+       ],
+       [
+        "2021",
+        4
+       ],
+       [
+        "2022",
+        6
+       ],
+       [
+        "2023",
+        7.2
+       ],
+       [
+        "2024",
+        8
+       ],
+       [
+        "2025",
+        8.8
+       ],
+       [
+        "2026",
+        9.6
+       ]
+      ]
+     }
+    ],
+    "people": [
+     {
+      "x": 0.8757142857142857,
+      "look": "host",
+      "pose": "point",
+      "expr": "smirk",
+      "h": 0.3,
+      "base": 0.43500000000000005
+     }
+    ],
+    "labels": [
+     {
+      "text": "INFLATION DOWN =\nSMALLER STEPS, STILL UP",
+      "x": 0.32,
+      "y": 0.18,
+      "style": "burst",
+      "size": 30,
+      "at": null
+     }
+    ],
+    "cam": {
+     "zoom": 1.03
+    },
+    "zoom": 1.0
    }
   },
   {
    "id": "s27",
    "text": "Every price has a story behind it. Subscribe to Behind The Price, and we'll open up the next one.",
    "visual": {
-    "type": "title",
-    "lines": [
-     "BEHIND",
-     "THE PRICE"
+    "type": "illo",
+    "set": "grocery",
+    "people": [
+     {
+      "x": 0.84,
+      "look": "host",
+      "pose": "wave",
+      "expr": "happy",
+      "h": 0.52,
+      "base": 0.98
+     }
     ],
-    "accent": 1,
-    "sub": "SUBSCRIBE FOR THE NEXT ONE",
-    "subscribe": true
+    "props": [],
+    "labels": [
+     {
+      "text": "SUBSCRIBE\nBEHIND THE PRICE",
+      "x": 0.4,
+      "y": 0.3,
+      "style": "red",
+      "size": 36,
+      "at": null
+     }
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   }
  ],
@@ -938,5 +1925,7 @@
     "pill": "y"
    }
   ]
- }
+ },
+ "callouts": false,
+ "brand_mark": false
 }
