@@ -571,6 +571,32 @@ def prop(p, kind, x, y, s=1.0, **kw):
         p.pbox(cx + w * 0.3, by - h * 0.85 - 14 * k, cx + w * 0.46, by - h * 0.45 - 14 * k, (170, 210, 240), r=4 * k)
         for wx in (cx - w * 0.32, cx + w * 0.05, cx + w * 0.38):
             p.d.ellipse((wx - 20 * k, by - 40 * k, wx + 20 * k, by), fill=(40, 40, 44), outline=INK, width=p.ow)
+    elif kind == "tanker":  # oil tanker seen from the side, bow to the right
+        w, h = 300 * k, 60 * k
+        p.d.polygon([(cx - w / 2, by - h), (cx + w / 2, by - h), (cx + w / 2 - 30 * k, by), (cx - w / 2 + 10 * k, by)], fill=(180, 50, 50), outline=INK)
+        p.d.line([(cx - w / 2, by - h), (cx + w / 2, by - h), (cx + w / 2 - 30 * k, by), (cx - w / 2 + 10 * k, by), (cx - w / 2, by - h)], fill=INK, width=p.ow)
+        p.d.rectangle((cx - w / 2 + 4 * k, by - h, cx + w / 2 - 4 * k, by - h + 14 * k), fill=(60, 60, 70))
+        p.pbox(cx - w / 2 + 10 * k, by - h - 50 * k, cx - w / 2 + 70 * k, by - h, WHITE)
+        for i in range(2):
+            p.pbox(cx - w / 2 + 18 * k + i * 26 * k, by - h - 40 * k, cx - w / 2 + 34 * k + i * 26 * k, by - h - 28 * k, (170, 210, 240), ow=max(2, p.ow // 2))
+        for i in range(4):
+            p.d.line((cx - w / 2 + 90 * k + i * 50 * k, by - h, cx - w / 2 + 90 * k + i * 50 * k, by - h - 10 * k), fill=INK, width=max(2, p.ow // 2))
+        if kw.get("label"):
+            p.d.text((cx + 30 * k, by - h / 2 + 4 * k), kw["label"], font=F(22 * k, "Black"), fill=WHITE, anchor="mm")
+    elif kind == "tankertop":  # tanker seen from above (map), pointing right
+        w, h = 90 * k, 26 * k; cy = by - h / 2
+        p.d.polygon([(cx - w / 2, cy - h / 2), (cx + w / 3, cy - h / 2), (cx + w / 2, cy), (cx + w / 3, cy + h / 2), (cx - w / 2, cy + h / 2)], fill=(180, 50, 50), outline=INK)
+        p.d.line([(cx - w / 2, cy - h / 2), (cx + w / 3, cy - h / 2), (cx + w / 2, cy), (cx + w / 3, cy + h / 2), (cx - w / 2, cy + h / 2), (cx - w / 2, cy - h / 2)], fill=INK, width=max(2, p.ow // 2))
+        p.d.rectangle((cx - w / 2 + 4 * k, cy - h / 3, cx - w / 2 + 18 * k, cy + h / 3), fill=WHITE)
+    elif kind == "truck":  # box truck, cab on the right
+        w, h = 280 * k, 120 * k
+        p.pbox(cx - w / 2, by - h - 16 * k, cx + w * 0.22, by - 16 * k, kw.get("color", (240, 240, 236)), r=6 * k)
+        if kw.get("label"):
+            p.d.text((cx - w * 0.14, by - h / 2 - 16 * k), kw["label"], font=F(28 * k, "Black"), fill=kw.get("textc", GREEN), anchor="mm")
+        p.pbox(cx + w * 0.24, by - h * 0.75 - 16 * k, cx + w / 2, by - 16 * k, (60, 110, 190), r=10 * k)
+        p.pbox(cx + w * 0.3, by - h * 0.68 - 16 * k, cx + w * 0.46, by - h * 0.38 - 16 * k, (170, 210, 240), r=4 * k)
+        for wx in (cx - w * 0.32, cx + w * 0.02, cx + w * 0.38):
+            p.d.ellipse((wx - 22 * k, by - 44 * k, wx + 22 * k, by), fill=(40, 40, 44), outline=INK, width=p.ow)
     elif kind == "jet":  # airliner seen from the side; s=1 is ~0.15 of the frame wide; flip=True faces left
         sz = 0.6 * s
         if kw.get("flip"):
@@ -1106,6 +1132,32 @@ def build_set(name, W, H, k, rects=None):
         p.box(0.35, 0.22, 0.65, 0.3, (40, 70, 140), r=6); p.text(0.5, 0.26, "TERMINAL 2", 40, WHITE)
         _floor(p, 0.6, (120, 124, 132), (140, 144, 152), "tiles")
         plane_side(p, 0.5, 0.86, 1.4)
+    elif name == "station":  # gas station: canopy over two pumps, a shop behind
+        _sky(p, 0.62)
+        _building(p, 0.62, 0.98, 0.3, 0.62, (220, 214, 200), sign="MART", signc=(40, 120, 70), door=True)
+        _floor(p, 0.62, (150, 152, 158), (130, 132, 138), "tiles")
+        for px in (0.1, 0.5):
+            p.box(px - 0.006, 0.18, px + 0.006, 0.62, (220, 220, 226))
+        p.box(0.02, 0.1, 0.58, 0.19, (220, 50, 50), r=6)
+        p.d.rectangle((p.X(0.02), p.Y(0.165), p.X(0.58), p.Y(0.19)), fill=WHITE); p.box(0.02, 0.1, 0.58, 0.19, None, r=6)
+        p.text(0.3, 0.135, "GAS", 46, WHITE)
+        for px in (0.2, 0.4):  # pumps
+            p.box(px - 0.04, 0.4, px + 0.04, 0.66, (230, 230, 236), r=8)
+            p.box(px - 0.03, 0.43, px + 0.03, 0.5, (30, 40, 34), r=4)
+            p.box(px - 0.05, 0.64, px + 0.05, 0.68, (120, 120, 128), r=4)
+            p.line([(px + 0.04, 0.52), (px + 0.065, 0.55), (px + 0.065, 0.6)], 0.7)
+    elif name == "strait":  # stylised top-down map of a narrow strait between two coasts (not to scale)
+        p.d.rectangle((0, 0, W, H), fill=(70, 140, 200))
+        land = (226, 206, 160)
+        p.poly([(-0.02, -0.02), (1.02, -0.02), (1.02, 0.3), (0.8, 0.34), (0.62, 0.3), (0.55, 0.4), (0.48, 0.42), (0.4, 0.36), (0.25, 0.3), (0.1, 0.32), (-0.02, 0.3)], land)
+        p.poly([(-0.02, 1.02), (1.02, 1.02), (1.02, 0.62), (0.85, 0.66), (0.7, 0.7), (0.6, 0.58), (0.53, 0.55), (0.47, 0.6), (0.35, 0.72), (0.2, 0.75), (-0.02, 0.78)], land)
+        rnd = random.Random(2)
+        for i in range(18):
+            xx, yy = rnd.random(), 0.42 + rnd.random() * 0.14
+            p.d.arc((p.X(xx) - 20 * p.k, p.Y(yy) - 6 * p.k, p.X(xx) + 20 * p.k, p.Y(yy) + 6 * p.k), 200, 340, fill=(120, 180, 230), width=max(2, int(3 * p.k)))
+        p.text(0.3, 0.14, "IRAN", 44, (120, 96, 60))
+        p.text(0.88, 0.78, "OMAN", 44, (120, 96, 60))
+        p.text(0.1, 0.96, "MAP NOT TO SCALE", 18, (120, 96, 60))
     elif name == "sky":  # open sky, a hint of ground far below
         _sky(p, 1.0, (90, 160, 230), (190, 226, 250))
         p.d.rectangle((0, p.Y(0.93), W, H), fill=(150, 190, 130)); p.d.line((0, p.Y(0.93), W, p.Y(0.93)), fill=INK, width=p.ow)

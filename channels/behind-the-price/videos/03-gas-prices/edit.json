@@ -40,28 +40,66 @@
   "texas",
   "iran"
  ],
- "callouts_numeric": true,
+ "callouts_numeric": false,
  "max_still": 4.0,
  "mascot": {
-  "on": true,
-  "height": 235
+  "on": false
  },
  "scenes": [
   {
    "id": "h1",
    "text": "In February, a gallon of regular gas in America cost about two dollars and ninety-eight cents.",
    "visual": {
-    "type": "pump",
-    "values": [
-     2.98
+    "type": "illo",
+    "set": "station",
+    "people": [
+     {
+      "x": 0.84,
+      "look": "host",
+      "pose": "pointl",
+      "expr": "talk",
+      "h": 0.52,
+      "base": 0.98
+     },
+     {
+      "x": 0.56,
+      "look": "fan2",
+      "pose": "idle",
+      "expr": "happy",
+      "h": 0.46,
+      "base": 0.97
+     }
     ],
     "labels": [
-     "FEB 26, 2026"
+     {
+      "text": "REGULAR · FEBRUARY",
+      "x": 0.3,
+      "y": 0.3,
+      "style": "dark",
+      "size": 30,
+      "at": null
+     },
+     {
+      "text": "$2.98",
+      "x": 0.3,
+      "y": 0.44,
+      "style": "tag",
+      "size": 56,
+      "at": 0,
+      "color": [
+       200,
+       245,
+       200
+      ]
+     }
     ],
     "at": [
      "cost"
     ],
-    "tag": "talk"
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "AAA"
   },
@@ -69,25 +107,65 @@
    "id": "h2",
    "text": "By May, it hit four fifty-six. That's more than fifty percent higher in about three months.",
    "visual": {
-    "type": "pump",
-    "start": 2.98,
-    "values": [
-     2.98,
-     4.56
+    "type": "illo",
+    "set": "station",
+    "people": [
+     {
+      "x": 0.84,
+      "look": "host",
+      "pose": "pointl",
+      "expr": "talk",
+      "h": 0.52,
+      "base": 0.98
+     },
+     {
+      "x": 0.56,
+      "look": "fan2",
+      "pose": "idle",
+      "expr": "shock",
+      "h": 0.46,
+      "base": 0.97
+     }
     ],
     "labels": [
-     "FEB 26, 2026",
-     "MAY 21, 2026 · 2026 HIGH"
-    ],
-    "chips": [
-     null,
-     "+53%"
+     {
+      "text": "REGULAR · MAY",
+      "x": 0.3,
+      "y": 0.3,
+      "style": "dark",
+      "size": 30,
+      "at": null
+     },
+     {
+      "text": "$4.56",
+      "x": 0.3,
+      "y": 0.44,
+      "style": "tag",
+      "size": 56,
+      "at": 1,
+      "color": [
+       255,
+       210,
+       200
+      ]
+     },
+     {
+      "text": "+50% IN ~3 MONTHS",
+      "x": 0.62,
+      "y": 0.24,
+      "style": "burst",
+      "size": 34,
+      "at": 1
+     }
     ],
     "at": [
      null,
      "hit"
     ],
-    "tag": "surprised"
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "AAA; +53% our math"
   },
@@ -95,14 +173,40 @@
    "id": "h3",
    "text": "And here's the strange part. America now pumps more crude oil than any country in history.",
    "visual": {
-    "type": "barrels",
-    "mode": "derricks",
-    "value": 13.6,
-    "label": "MILLION BARRELS OF CRUDE A DAY",
-    "sub": "US · 2025 · ALL-TIME RECORD",
+    "type": "illo",
+    "set": "ocean",
+    "props": [
+     {
+      "kind": "tanker",
+      "x": 0.3,
+      "y": 0.76,
+      "s": 2.4,
+      "label": "CRUDE"
+     },
+     {
+      "kind": "tanker",
+      "x": 0.78,
+      "y": 0.9,
+      "s": 1.8
+     }
+    ],
+    "labels": [
+     {
+      "text": "THE US PUMPS MORE CRUDE\nTHAN ANY COUNTRY IN HISTORY",
+      "x": 0.5,
+      "y": 0.22,
+      "style": "sign",
+      "size": 34,
+      "at": 0
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
     "at": [
      "pumps"
-    ]
+    ],
+    "zoom": 1.0
    },
    "source": "EIA"
   },
@@ -110,60 +214,122 @@
    "id": "h4",
    "text": "So how did a war on the other side of the world empty your wallet? And when oil fell, why did gas take so long to follow?",
    "visual": {
-    "type": "rocket",
+    "type": "illo",
+    "set": "station",
+    "people": [
+     {
+      "x": 0.84,
+      "look": "host",
+      "pose": "think",
+      "expr": "worried",
+      "h": 0.52,
+      "base": 0.98
+     },
+     {
+      "x": 0.56,
+      "look": "fan2",
+      "pose": "idle",
+      "expr": "angry",
+      "h": 0.46,
+      "base": 0.97
+     }
+    ],
+    "labels": [
+     {
+      "text": "A WAR FAR AWAY…",
+      "x": 0.3,
+      "y": 0.3,
+      "style": "red",
+      "size": 34,
+      "at": null
+     },
+     {
+      "text": "OIL FELL. WHY DID\nGAS TAKE SO LONG?",
+      "x": 0.62,
+      "y": 0.24,
+      "style": "sign",
+      "size": 30,
+      "at": 1
+     }
+    ],
     "at": [
      null,
      "fell"
     ],
-    "tag": "shrug"
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "h5",
    "text": "Let's follow the gallon.",
    "visual": {
-    "type": "title",
-    "lines": [
-     "FOLLOW",
-     "THE GALLON"
+    "type": "illo",
+    "set": "station",
+    "people": [
+     {
+      "x": 0.84,
+      "look": "host",
+      "pose": "wave",
+      "expr": "happy",
+      "h": 0.52,
+      "base": 0.98
+     }
     ],
-    "accent": 1
+    "labels": [
+     {
+      "text": "FOLLOW THE GALLON",
+      "x": 0.3,
+      "y": 0.3,
+      "style": "dark",
+      "size": 36,
+      "at": null
+     }
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s02",
    "text": "Welcome to Behind The Price. Every gallon you buy is really four bills stacked together.",
    "visual": {
-    "type": "gallon",
-    "slices": [
-     [
-      "CRUDE OIL",
-      51,
-      "o"
-     ],
-     [
-      "REFINING",
-      14,
-      "b"
-     ],
-     [
-      "STATION & SHIPPING",
-      18,
-      "g"
-     ],
-     [
-      "TAXES",
-      17,
-      "y"
-     ]
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "present",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
     ],
+    "board": {
+     "kind": "list",
+     "title": "ONE GALLON = FOUR BILLS",
+     "items": [
+      "Crude oil",
+      "Refining",
+      "Shipping & the station",
+      "Taxes"
+     ]
+    },
     "at": [
      "four",
      null,
      null,
      null
     ],
-    "chapter": "PART 1 · WHAT'S INSIDE A GALLON"
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "EIA, 2025 shares"
   },
@@ -171,9 +337,46 @@
    "id": "s03",
    "text": "The biggest one is the oil itself. In twenty twenty-five, crude oil was about fifty-one cents of every dollar at the pump.",
    "visual": {
-    "type": "donut",
-    "value": 51,
-    "label": "CRUDE OIL · SHARE OF EVERY PUMP DOLLAR (2025)"
+    "type": "illo",
+    "set": "boardroom",
+    "people": [
+     {
+      "x": 0.16,
+      "look": "host",
+      "pose": "point",
+      "expr": "talk",
+      "h": 0.62,
+      "base": 0.95
+     }
+    ],
+    "board": {
+     "kind": "split",
+     "title": "EVERY $1 AT THE PUMP · 2025",
+     "parts": [
+      [
+       "CRUDE OIL",
+       51,
+       [
+        60,
+        60,
+        70
+       ]
+      ],
+      [
+       "EVERYTHING ELSE",
+       49,
+       [
+        240,
+        180,
+        60
+       ]
+      ]
+     ]
+    },
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "EIA"
   },
@@ -181,29 +384,68 @@
    "id": "s04",
    "text": "Refining it into gasoline was about fourteen cents. Shipping it and selling it at the station, about eighteen.",
    "visual": {
-    "type": "gallon",
-    "slices": [
-     [
-      "CRUDE OIL",
-      51,
-      "o"
-     ],
-     [
-      "REFINING",
-      14,
-      "b"
-     ],
-     [
-      "STATION & SHIPPING",
-      18,
-      "g"
-     ]
+    "type": "illo",
+    "set": "boardroom",
+    "people": [
+     {
+      "x": 0.16,
+      "look": "host",
+      "pose": "point",
+      "expr": "talk",
+      "h": 0.62,
+      "base": 0.95
+     }
     ],
+    "board": {
+     "kind": "bars",
+     "title": "EVERY $1 AT THE PUMP · 2025",
+     "items": [
+      [
+       "CRUDE",
+       51,
+       [
+        60,
+        60,
+        70
+       ],
+       "51¢"
+      ],
+      [
+       "REFINING",
+       14,
+       [
+        70,
+        120,
+        200
+       ],
+       "14¢"
+      ],
+      [
+       "SHIP & SELL",
+       18,
+       [
+        240,
+        180,
+        60
+       ],
+       "18¢"
+      ]
+     ],
+     "at": [
+      null,
+      1,
+      2
+     ]
+    },
     "at": [
      null,
      "Refining",
      "Shipping"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "EIA"
   },
@@ -211,28 +453,79 @@
    "id": "s05",
    "text": "And taxes, about seventeen cents. The federal gas tax is eighteen point four cents a gallon, and it hasn't changed since nineteen ninety-three.",
    "visual": {
-    "type": "gallon",
-    "slices": [
-     [
-      "CRUDE OIL",
-      51,
-      "o"
+    "type": "illo",
+    "set": "boardroom",
+    "people": [
+     {
+      "x": 0.16,
+      "look": "host",
+      "pose": "point",
+      "expr": "talk",
+      "h": 0.62,
+      "base": 0.95
+     }
+    ],
+    "board": {
+     "kind": "bars",
+     "title": "EVERY $1 AT THE PUMP · 2025",
+     "items": [
+      [
+       "CRUDE",
+       51,
+       [
+        60,
+        60,
+        70
+       ],
+       "51¢"
+      ],
+      [
+       "REFINING",
+       14,
+       [
+        70,
+        120,
+        200
+       ],
+       "14¢"
+      ],
+      [
+       "SHIP & SELL",
+       18,
+       [
+        240,
+        180,
+        60
+       ],
+       "18¢"
+      ],
+      [
+       "TAXES",
+       17,
+       [
+        230,
+        80,
+        80
+       ],
+       "17¢"
+      ]
      ],
-     [
-      "REFINING",
-      14,
-      "b"
-     ],
-     [
-      "STATION & SHIPPING",
-      18,
-      "g"
-     ],
-     [
-      "TAXES",
-      17,
-      "y"
+     "at": [
+      null,
+      null,
+      null,
+      3
      ]
+    },
+    "labels": [
+     {
+      "text": "FEDERAL TAX: 18.4¢/GAL\nUNCHANGED SINCE 1993",
+      "x": 0.65,
+      "y": 0.66,
+      "style": "sign",
+      "size": 28,
+      "at": 4
+     }
     ],
     "at": [
      null,
@@ -241,10 +534,10 @@
      "taxes",
      "changed"
     ],
-    "stamp": [
-     "18.4¢",
-     "FEDERAL TAX · SINCE 1993"
-    ]
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "EIA"
   },
@@ -252,30 +545,52 @@
    "id": "s06",
    "text": "So when gas suddenly jumps, look at the biggest slice first: the oil.",
    "visual": {
-    "type": "gallon",
-    "slices": [
-     [
-      "CRUDE OIL",
-      51,
-      "o"
-     ],
-     [
-      "REFINING",
-      14,
-      "b"
-     ],
-     [
-      "STATION & SHIPPING",
-      18,
-      "g"
-     ],
-     [
-      "TAXES",
-      17,
-      "y"
-     ]
+    "type": "illo",
+    "set": "boardroom",
+    "people": [
+     {
+      "x": 0.16,
+      "look": "host",
+      "pose": "point",
+      "expr": "smirk",
+      "h": 0.62,
+      "base": 0.95
+     }
     ],
-    "highlight": 0,
+    "board": {
+     "kind": "split",
+     "title": "WHEN GAS JUMPS, LOOK HERE FIRST",
+     "parts": [
+      [
+       "THE OIL",
+       51,
+       [
+        60,
+        60,
+        70
+       ]
+      ],
+      [
+       "THE REST",
+       49,
+       [
+        196,
+        196,
+        204
+       ]
+      ]
+     ]
+    },
+    "labels": [
+     {
+      "text": "THE BIGGEST SLICE",
+      "x": 0.65,
+      "y": 0.66,
+      "style": "burst",
+      "size": 32,
+      "at": 4
+     }
+    ],
     "at": [
      null,
      null,
@@ -283,31 +598,121 @@
      null,
      "biggest"
     ],
-    "tag": "point"
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s07",
    "text": "Which brings us to a strip of water most Americans had never heard of.",
    "visual": {
-    "type": "strait",
-    "mode": "zoom",
+    "type": "illo",
+    "set": "strait",
+    "props": [
+     {
+      "kind": "tankertop",
+      "x": 0.12,
+      "y": 0.5,
+      "s": 2.2
+     },
+     {
+      "kind": "tankertop",
+      "x": 0.3,
+      "y": 0.54,
+      "s": 2.2
+     },
+     {
+      "kind": "tankertop",
+      "x": 0.72,
+      "y": 0.48,
+      "s": 2.2
+     },
+     {
+      "kind": "tankertop",
+      "x": 0.9,
+      "y": 0.53,
+      "s": 2.2
+     }
+    ],
+    "labels": [
+     {
+      "text": "A STRIP OF WATER\nMOST AMERICANS NEVER HEARD OF",
+      "x": 0.5,
+      "y": 0.86,
+      "style": "sign",
+      "size": 30,
+      "at": 0
+     }
+    ],
+    "cam": {
+     "zoom": 1.03
+    },
     "at": [
      "water",
      "heard"
     ],
-    "chapter": "PART 2 · THE WORLD'S MOST DANGEROUS SHORTCUT"
+    "zoom": 1.0
    }
   },
   {
    "id": "s08",
    "text": "The Strait of Hormuz. At its narrowest point, it's only about twenty-one miles wide.",
    "visual": {
-    "type": "strait",
-    "mode": "ruler",
+    "type": "illo",
+    "set": "strait",
+    "props": [
+     {
+      "kind": "tankertop",
+      "x": 0.12,
+      "y": 0.5,
+      "s": 2.2
+     },
+     {
+      "kind": "tankertop",
+      "x": 0.3,
+      "y": 0.54,
+      "s": 2.2
+     },
+     {
+      "kind": "tankertop",
+      "x": 0.72,
+      "y": 0.48,
+      "s": 2.2
+     },
+     {
+      "kind": "tankertop",
+      "x": 0.9,
+      "y": 0.53,
+      "s": 2.2
+     }
+    ],
+    "labels": [
+     {
+      "text": "THE STRAIT OF HORMUZ",
+      "x": 0.5,
+      "y": 0.08,
+      "style": "dark",
+      "size": 36,
+      "at": null
+     },
+     {
+      "text": "~21 MILES WIDE",
+      "x": 0.5,
+      "y": 0.68,
+      "style": "burst",
+      "size": 34,
+      "at": 0
+     }
+    ],
+    "cam": {
+     "zoom": 1.03
+    },
     "at": [
      "narrowest"
-    ]
+    ],
+    "zoom": 1.0
    },
    "source": "EIA"
   },
@@ -315,12 +720,60 @@
    "id": "s09",
    "text": "In twenty twenty-four, about twenty million barrels of oil passed through it every day. That's about one in every five barrels the world uses.",
    "visual": {
-    "type": "strait",
-    "mode": "flow",
+    "type": "illo",
+    "set": "strait",
+    "props": [
+     {
+      "kind": "tankertop",
+      "x": 0.12,
+      "y": 0.5,
+      "s": 2.2
+     },
+     {
+      "kind": "tankertop",
+      "x": 0.3,
+      "y": 0.54,
+      "s": 2.2
+     },
+     {
+      "kind": "tankertop",
+      "x": 0.72,
+      "y": 0.48,
+      "s": 2.2
+     },
+     {
+      "kind": "tankertop",
+      "x": 0.9,
+      "y": 0.53,
+      "s": 2.2
+     }
+    ],
+    "labels": [
+     {
+      "text": "~20 MILLION BARRELS A DAY (2024)",
+      "x": 0.5,
+      "y": 0.86,
+      "style": "sign",
+      "size": 32,
+      "at": 0
+     },
+     {
+      "text": "≈ 1 IN 5 OF THE WORLD'S BARRELS",
+      "x": 0.5,
+      "y": 0.94,
+      "style": "tag",
+      "size": 26,
+      "at": 1
+     }
+    ],
+    "cam": {
+     "zoom": 1.03
+    },
     "at": [
      "passed",
      "uses"
-    ]
+    ],
+    "zoom": 1.0
    },
    "source": "EIA"
   },
@@ -328,29 +781,81 @@
    "id": "s10",
    "text": "In twenty twenty-six, the conflict between the United States and Iran turned that shortcut into a danger zone, and tanker traffic collapsed.",
    "visual": {
-    "type": "strait",
-    "mode": "danger",
+    "type": "illo",
+    "set": "strait",
+    "props": [
+     {
+      "kind": "tankertop",
+      "x": 0.1,
+      "y": 0.5,
+      "s": 2.2
+     }
+    ],
+    "labels": [
+     {
+      "text": "2026: A DANGER ZONE",
+      "x": 0.5,
+      "y": 0.86,
+      "style": "red",
+      "size": 36,
+      "at": 0
+     },
+     {
+      "text": "TANKER TRAFFIC COLLAPSES",
+      "x": 0.66,
+      "y": 0.48,
+      "style": "dark",
+      "size": 28,
+      "at": 0
+     }
+    ],
+    "cam": {
+     "zoom": 1.03
+    },
     "at": [
      "danger"
-    ]
+    ],
+    "zoom": 1.0
    }
   },
   {
    "id": "s11",
    "text": "The International Energy Agency called it the largest supply disruption in the history of oil markets.",
    "visual": {
-    "type": "statement",
-    "lines": [
-     "“THE LARGEST SUPPLY DISRUPTION",
-     "IN THE HISTORY OF",
-     "OIL MARKETS”"
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "point",
+      "expr": "shock",
+      "h": 0.6,
+      "base": 0.98
+     }
     ],
-    "accent": 0,
+    "board": {
+     "kind": "big",
+     "value": "LARGEST SUPPLY\nDISRUPTION",
+     "sub": "IN THE HISTORY OF OIL MARKETS · INTERNATIONAL ENERGY AGENCY",
+     "color": [
+      230,
+      80,
+      80
+     ],
+     "at": [
+      1
+     ]
+    },
     "at": [
      null,
      "supply",
      "history"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "IEA via AP (reported)"
   },
@@ -358,37 +863,57 @@
    "id": "s12",
    "text": "Crude oil went from about sixty dollars a barrel in January to more than a hundred by spring.",
    "visual": {
-    "type": "linechart",
-    "points": [
-     [
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "bars",
+     "title": "CRUDE OIL, $ PER BARREL · 2026",
+     "items": [
+      [
+       "JANUARY",
+       60,
+       [
+        196,
+        196,
+        204
+       ],
+       "~$60"
+      ],
+      [
+       "SPRING",
+       100,
+       [
+        230,
+        80,
+        80
+       ],
+       "$100+"
+      ]
+     ],
+     "at": [
       1,
-      60,
-      "≈ $60"
-     ],
-     [
-      4,
-      112,
-      "≈ $112"
-     ],
-     [
-      5,
-      102,
-      "≈ $102"
+      2
      ]
-    ],
-    "xlabels": [
-     "JAN",
-     "APR",
-     "MAY"
-    ],
-    "tip": false,
-    "ymax": 135,
-    "title": "CRUDE OIL · $ PER BARREL · 2026",
+    },
     "at": [
      "went",
      "January",
      "more"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "AP / Fortune (reported)"
   },
@@ -396,23 +921,49 @@
    "id": "s13",
    "text": "But wait. If America is the world's top producer, why does a strait near Iran matter?",
    "visual": {
-    "type": "split",
-    "left": [
-     "UNITED STATES",
-     "13.6M",
-     "BARRELS A DAY"
+    "type": "illo",
+    "set": "ocean",
+    "props": [
+     {
+      "kind": "tanker",
+      "x": 0.3,
+      "y": 0.76,
+      "s": 2.4,
+      "label": "CRUDE"
+     },
+     {
+      "kind": "tanker",
+      "x": 0.78,
+      "y": 0.9,
+      "s": 1.8
+     }
     ],
-    "right": [
-     "HORMUZ",
-     "FAR AWAY",
-     "SO WHY CARE?"
+    "labels": [
+     {
+      "text": "TOP PRODUCER…",
+      "x": 0.3,
+      "y": 0.22,
+      "style": "tag",
+      "size": 38,
+      "at": null
+     },
+     {
+      "text": "SO WHY DOES A STRAIT\nNEAR IRAN MATTER?",
+      "x": 0.7,
+      "y": 0.22,
+      "style": "red",
+      "size": 32,
+      "at": 1
+     }
     ],
+    "cam": {
+     "zoom": 1.04
+    },
     "at": [
      null,
      "strait"
     ],
-    "chapter": "PART 3 · WHY AMERICA'S OIL DOESN'T PROTECT YOU",
-    "tag": "shrug"
+    "zoom": 1.0
    },
    "source": "EIA"
   },
@@ -420,11 +971,48 @@
    "id": "s14",
    "text": "Because oil is sold on one giant world market. A barrel pumped in Texas can be sold to a buyer anywhere on Earth.",
    "visual": {
-    "type": "barrels",
-    "mode": "market",
+    "type": "illo",
+    "set": "ocean",
+    "props": [
+     {
+      "kind": "tanker",
+      "x": 0.3,
+      "y": 0.76,
+      "s": 2.4,
+      "label": "CRUDE"
+     },
+     {
+      "kind": "tanker",
+      "x": 0.78,
+      "y": 0.9,
+      "s": 1.8
+     }
+    ],
+    "labels": [
+     {
+      "text": "ONE GIANT WORLD MARKET",
+      "x": 0.5,
+      "y": 0.18,
+      "style": "sign",
+      "size": 38,
+      "at": 0
+     },
+     {
+      "text": "A TEXAS BARREL CAN SELL ANYWHERE",
+      "x": 0.5,
+      "y": 0.32,
+      "style": "tag",
+      "size": 30,
+      "at": null
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
     "at": [
      "giant"
-    ]
+    ],
+    "zoom": 1.0
    },
    "source": "EIA"
   },
@@ -432,59 +1020,215 @@
    "id": "s15",
    "text": "So when one in five of the world's barrels is suddenly at risk, buyers everywhere bid up every barrel, including the ones from Texas.",
    "visual": {
-    "type": "barrels",
-    "mode": "tags",
-    "prices": [
-     60,
-     100
+    "type": "illo",
+    "set": "office",
+    "people": [
+     {
+      "x": 0.25,
+      "look": "suit",
+      "pose": "point",
+      "expr": "talk",
+      "h": 0.55,
+      "base": 0.96
+     },
+     {
+      "x": 0.5,
+      "look": "suit2",
+      "pose": "cheer",
+      "expr": "laugh",
+      "h": 0.55,
+      "base": 0.96
+     },
+     {
+      "x": 0.82,
+      "look": "exec",
+      "pose": "hold",
+      "expr": "smirk",
+      "h": 0.5,
+      "base": 0.96,
+      "hold": "money"
+     }
+    ],
+    "props": [
+     {
+      "kind": "barrel",
+      "x": 0.66,
+      "y": 0.97,
+      "s": 1.6,
+      "label": "TEXAS"
+     }
+    ],
+    "labels": [
+     {
+      "text": "BUYERS BID UP\nEVERY BARREL",
+      "x": 0.48,
+      "y": 0.2,
+      "style": "burst",
+      "size": 36,
+      "at": 0
+     }
     ],
     "at": [
      "bid"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s16",
    "text": "A producer won't sell at home for less than a buyer overseas will pay. So Americans pay the world price.",
    "visual": {
-    "type": "barrels",
-    "mode": "equal",
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "present",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "list",
+     "title": "WHY AMERICANS PAY THE WORLD PRICE",
+     "items": [
+      "A producer won't sell at home for less…",
+      "…than a buyer overseas will pay"
+     ],
+     "at": [
+      0,
+      1
+     ]
+    },
     "at": [
      "less",
      "pay"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s17",
    "text": "By the fall, more ships were moving again, and oil prices came down.",
    "visual": {
-    "type": "strait",
-    "mode": "calm",
-    "warn": "MORE SHIPS MOVING · STILL TENSE",
+    "type": "illo",
+    "set": "strait",
+    "props": [
+     {
+      "kind": "tankertop",
+      "x": 0.12,
+      "y": 0.5,
+      "s": 2.2
+     },
+     {
+      "kind": "tankertop",
+      "x": 0.3,
+      "y": 0.54,
+      "s": 2.2
+     },
+     {
+      "kind": "tankertop",
+      "x": 0.72,
+      "y": 0.48,
+      "s": 2.2
+     },
+     {
+      "kind": "tankertop",
+      "x": 0.9,
+      "y": 0.53,
+      "s": 2.2
+     }
+    ],
+    "labels": [
+     {
+      "text": "BY FALL: SHIPS MOVING AGAIN",
+      "x": 0.5,
+      "y": 0.86,
+      "style": "sign",
+      "size": 34,
+      "at": 0
+     }
+    ],
+    "cam": {
+     "zoom": 1.03
+    },
     "at": [
      "moving"
     ],
-    "chapter": "PART 4 · ROCKETS AND FEATHERS"
+    "zoom": 1.0
    }
   },
   {
    "id": "s18",
    "text": "Gas came down too, but slowly. On October first, the national average was still four forty-one.",
    "visual": {
-    "type": "pump",
-    "start": 4.56,
-    "values": [
-     4.41
+    "type": "illo",
+    "set": "station",
+    "people": [
+     {
+      "x": 0.84,
+      "look": "host",
+      "pose": "pointl",
+      "expr": "talk",
+      "h": 0.52,
+      "base": 0.98
+     },
+     {
+      "x": 0.56,
+      "look": "fan2",
+      "pose": "idle",
+      "expr": "angry",
+      "h": 0.46,
+      "base": 0.97
+     }
     ],
     "labels": [
-     "OCT 1, 2026"
+     {
+      "text": "OCTOBER 1",
+      "x": 0.3,
+      "y": 0.3,
+      "style": "dark",
+      "size": 30,
+      "at": null
+     },
+     {
+      "text": "$4.41",
+      "x": 0.3,
+      "y": 0.44,
+      "style": "tag",
+      "size": 56,
+      "at": 1,
+      "color": [
+       255,
+       230,
+       180
+      ]
+     },
+     {
+      "text": "DOWN… SLOWLY",
+      "x": 0.62,
+      "y": 0.24,
+      "style": "sign",
+      "size": 34,
+      "at": 0
+     }
     ],
-    "ghost": "MAY HIGH: $4.56",
     "at": [
      "slowly",
      "still"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "AAA (reported)"
   },
@@ -492,12 +1236,38 @@
    "id": "s19",
    "text": "Economists have a name for this: rockets and feathers. Prices shoot up like a rocket, and drift down like a feather.",
    "visual": {
-    "type": "rocket",
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "list",
+     "title": "ROCKETS AND FEATHERS",
+     "items": [
+      "Up like a rocket",
+      "Down like a feather"
+     ],
+     "at": [
+      null,
+      1
+     ]
+    },
     "at": [
      null,
      "drift"
     ],
-    "tag": "point"
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "St. Louis Fed"
   },
@@ -505,12 +1275,39 @@
    "id": "s20",
    "text": "A Federal Trade Commission study found that, on average, pump prices rise more than four times as fast as they fall.",
    "visual": {
-    "type": "rocket",
-    "mode": "bars",
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "big",
+     "value": "4× FASTER",
+     "sub": "PUMP PRICES RISE MORE THAN 4× AS FAST AS THEY FALL · FTC STUDY",
+     "color": [
+      230,
+      80,
+      80
+     ],
+     "at": [
+      1
+     ]
+    },
     "at": [
      "rise",
      "times"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "FTC working paper 302"
   },
@@ -518,10 +1315,51 @@
    "id": "s21",
    "text": "One reason: when prices spike, drivers hunt for the cheapest station. When prices drop, they stop shopping around, and stations can keep a bigger margin for longer.",
    "visual": {
-    "type": "stations",
+    "type": "illo",
+    "set": "station",
+    "people": [
+     {
+      "x": 0.84,
+      "look": "host",
+      "pose": "pointl",
+      "expr": "talk",
+      "h": 0.52,
+      "base": 0.98
+     },
+     {
+      "x": 0.56,
+      "look": "fan2",
+      "pose": "idle",
+      "expr": "normal",
+      "h": 0.46,
+      "base": 0.97
+     }
+    ],
+    "labels": [
+     {
+      "text": "PRICES UP: DRIVERS HUNT\nFOR THE CHEAPEST STATION",
+      "x": 0.3,
+      "y": 0.3,
+      "style": "tag",
+      "size": 26,
+      "at": null
+     },
+     {
+      "text": "PRICES DOWN: THEY STOP\nSHOPPING AROUND",
+      "x": 0.62,
+      "y": 0.24,
+      "style": "red",
+      "size": 26,
+      "at": 0
+     }
+    ],
     "at": [
      "stop"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "St. Louis Fed"
   },
@@ -529,20 +1367,39 @@
    "id": "s22",
    "text": "A St. Louis Fed model suggests it can take about six months for gas to settle back after an oil price drop.",
    "visual": {
-    "type": "calendar",
-    "cal": [
-     "OIL DROPS",
-     "6",
-     "MONTHS"
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
     ],
-    "value": 6,
-    "fmt": "≈ {:.0f} MONTHS",
-    "label": "FOR GAS TO SETTLE BACK",
-    "sub": "ST. LOUIS FED MODEL · 2026",
+    "board": {
+     "kind": "big",
+     "value": "~6 MONTHS",
+     "sub": "TO SETTLE BACK AFTER AN OIL PRICE DROP · ST. LOUIS FED MODEL",
+     "color": [
+      70,
+      120,
+      200
+     ],
+     "at": [
+      1
+     ]
+    },
     "at": [
      "Fed",
      "take"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "St. Louis Fed (2026)"
   },
@@ -550,73 +1407,147 @@
    "id": "s23",
    "text": "And gas is only the beginning.",
    "visual": {
-    "type": "domino",
+    "type": "illo",
+    "set": "street",
+    "people": [
+     {
+      "x": 0.18,
+      "look": "host",
+      "pose": "point",
+      "expr": "smirk",
+      "h": 0.52,
+      "base": 0.98
+     }
+    ],
     "labels": [
-     "OIL",
-     "GAS",
-     "DIESEL",
-     "FOOD",
-     "FLIGHTS"
+     {
+      "text": "GAS IS ONLY\nTHE BEGINNING",
+      "x": 0.62,
+      "y": 0.3,
+      "style": "burst",
+      "size": 40,
+      "at": 0
+     }
     ],
     "at": [
      "beginning"
     ],
-    "chapter": "PART 5 · THE PRICE THAT SPREADS"
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s24",
    "text": "Almost everything in your grocery store rode on a diesel truck. When fuel jumps, so does the cost of getting food to the shelf.",
    "visual": {
-    "type": "truck",
-    "items": [
-     [
-      "FOOD",
-      0
-     ],
-     [
-      "DRINKS",
-      0
-     ],
-     [
-      "GOODS",
-      0
-     ]
+    "type": "illo",
+    "set": "street",
+    "props": [
+     {
+      "kind": "truck",
+      "x": 0.6,
+      "y": 0.95,
+      "s": 2.0,
+      "label": "GROCERIES"
+     }
+    ],
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "point",
+      "expr": "talk",
+      "h": 0.52,
+      "base": 0.98
+     }
+    ],
+    "labels": [
+     {
+      "text": "FUEL JUMPS → SO DOES THE\nCOST OF GETTING FOOD TO THE SHELF",
+      "x": 0.6,
+      "y": 0.18,
+      "style": "sign",
+      "size": 28,
+      "at": 0
+     }
     ],
     "at": [
      "jumps"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s25",
    "text": "In September, gasoline was up about thirty-four percent from a year earlier. Airline fares, about twenty-two. Heating oil, about seventy-four.",
    "visual": {
-    "type": "bars",
-    "items": [
-     [
-      "GASOLINE",
-      34.2,
-      "r"
-     ],
-     [
-      "AIRLINE FARES",
-      22.4,
-      "y"
-     ],
-     [
-      "HEATING OIL",
-      74.2,
-      "r"
-     ]
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "point",
+      "expr": "surprised",
+      "h": 0.6,
+      "base": 0.98
+     }
     ],
-    "fmt": "+{:.0f}%",
-    "title": "PRICE CHANGE VS. A YEAR EARLIER · SEPT 2026",
+    "board": {
+     "kind": "bars",
+     "title": "SEPTEMBER VS. A YEAR EARLIER",
+     "items": [
+      [
+       "GASOLINE",
+       34,
+       [
+        230,
+        80,
+        80
+       ],
+       "+34%"
+      ],
+      [
+       "AIRFARES",
+       22,
+       [
+        240,
+        180,
+        60
+       ],
+       "+22%"
+      ],
+      [
+       "HEATING OIL",
+       74,
+       [
+        150,
+        60,
+        60
+       ],
+       "+74%"
+      ]
+     ],
+     "at": [
+      0,
+      1,
+      2
+     ]
+    },
     "at": [
      "gasoline",
      "Airline",
      "Heating"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "BLS CPI"
   },
@@ -624,30 +1555,103 @@
    "id": "s26",
    "text": "That's a big part of why inflation picked up again this fall.",
    "visual": {
-    "type": "thermo",
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "point",
+      "expr": "worried",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "big",
+     "value": "INFLATION\nPICKED UP",
+     "sub": "THIS FALL",
+     "color": [
+      230,
+      80,
+      80
+     ],
+     "at": [
+      0
+     ]
+    },
     "at": [
      "inflation"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s27",
    "text": "In early December, the national average is about three fifty. Better than May, but still higher than last December, when it was under three dollars.",
    "visual": {
-    "type": "pump",
-    "start": 4.41,
-    "values": [
-     3.5
+    "type": "illo",
+    "set": "station",
+    "people": [
+     {
+      "x": 0.84,
+      "look": "host",
+      "pose": "pointl",
+      "expr": "talk",
+      "h": 0.52,
+      "base": 0.98
+     },
+     {
+      "x": 0.56,
+      "look": "fan2",
+      "pose": "idle",
+      "expr": "normal",
+      "h": 0.46,
+      "base": 0.97
+     }
     ],
     "labels": [
-     "EARLY DEC 2026"
+     {
+      "text": "EARLY DECEMBER",
+      "x": 0.3,
+      "y": 0.3,
+      "style": "dark",
+      "size": 30,
+      "at": null
+     },
+     {
+      "text": "~$3.50",
+      "x": 0.3,
+      "y": 0.44,
+      "style": "tag",
+      "size": 56,
+      "at": 0,
+      "color": [
+       255,
+       230,
+       180
+      ]
+     },
+     {
+      "text": "LAST DECEMBER: UNDER $3",
+      "x": 0.62,
+      "y": 0.24,
+      "style": "tag",
+      "size": 28,
+      "at": 1
+     }
     ],
-    "ghost": "DEC 2025: UNDER $3.00",
     "at": [
      "average",
      "last"
     ],
-    "chapter": "PART 6 · WHERE IT STANDS NOW"
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "AAA"
   },
@@ -655,12 +1659,47 @@
    "id": "s28",
    "text": "And the strait still isn't calm. Attacks on ships keep making headlines, so prices can jump again.",
    "visual": {
-    "type": "strait",
-    "mode": "calm",
-    "warn": "ATTACKS ON SHIPS STILL REPORTED",
+    "type": "illo",
+    "set": "strait",
+    "props": [
+     {
+      "kind": "tankertop",
+      "x": 0.2,
+      "y": 0.5,
+      "s": 2.2
+     },
+     {
+      "kind": "tankertop",
+      "x": 0.8,
+      "y": 0.52,
+      "s": 2.2
+     }
+    ],
+    "labels": [
+     {
+      "text": "STILL NOT CALM",
+      "x": 0.5,
+      "y": 0.86,
+      "style": "red",
+      "size": 38,
+      "at": 0
+     },
+     {
+      "text": "PRICES CAN JUMP AGAIN",
+      "x": 0.66,
+      "y": 0.48,
+      "style": "dark",
+      "size": 28,
+      "at": null
+     }
+    ],
+    "cam": {
+     "zoom": 1.03
+    },
     "at": [
      "calm"
-    ]
+    ],
+    "zoom": 1.0
    },
    "source": "IMO via BNN Bloomberg (reported)"
   },
@@ -668,33 +1707,35 @@
    "id": "s29",
    "text": "So the next time the pump surprises you, remember: you're not just paying for gasoline. You're paying for a shortcut twenty-one miles wide.",
    "visual": {
-    "type": "gallon",
-    "slices": [
-     [
-      "CRUDE OIL",
-      51,
-      "o"
-     ],
-     [
-      "REFINING",
-      14,
-      "b"
-     ],
-     [
-      "STATION & SHIPPING",
-      18,
-      "g"
-     ],
-     [
-      "TAXES",
-      17,
-      "y"
-     ]
+    "type": "illo",
+    "set": "station",
+    "people": [
+     {
+      "x": 0.84,
+      "look": "host",
+      "pose": "pointl",
+      "expr": "smirk",
+      "h": 0.52,
+      "base": 0.98
+     },
+     {
+      "x": 0.56,
+      "look": "fan2",
+      "pose": "idle",
+      "expr": "happy",
+      "h": 0.46,
+      "base": 0.97
+     }
     ],
-    "highlight": 0,
-    "stamp": [
-     "≈ 21 MILES",
-     "IN EVERY GALLON"
+    "labels": [
+     {
+      "text": "YOU'RE PAYING FOR A\nSHORTCUT 21 MILES WIDE",
+      "x": 0.36,
+      "y": 0.3,
+      "style": "burst",
+      "size": 30,
+      "at": 5
+     }
     ],
     "at": [
      null,
@@ -703,21 +1744,43 @@
      null,
      "gasoline",
      "shortcut"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s30",
    "text": "Every price has a story behind it. Subscribe to Behind The Price, and we'll open up the next one.",
    "visual": {
-    "type": "title",
-    "lines": [
-     "BEHIND",
-     "THE PRICE"
+    "type": "illo",
+    "set": "station",
+    "people": [
+     {
+      "x": 0.84,
+      "look": "host",
+      "pose": "wave",
+      "expr": "happy",
+      "h": 0.52,
+      "base": 0.98
+     }
     ],
-    "accent": 1,
-    "sub": "SUBSCRIBE FOR THE NEXT ONE",
-    "subscribe": true
+    "labels": [
+     {
+      "text": "SUBSCRIBE\nBEHIND THE PRICE",
+      "x": 0.3,
+      "y": 0.32,
+      "style": "red",
+      "size": 36,
+      "at": null
+     }
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   }
  ],
@@ -782,5 +1845,7 @@
  "sub_fix": {
   "straight": "strait",
   "pass": "passed"
- }
+ },
+ "callouts": false,
+ "brand_mark": false
 }
