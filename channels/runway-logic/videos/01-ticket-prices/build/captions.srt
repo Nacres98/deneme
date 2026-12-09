@@ -20,7 +20,7 @@ That gap was designed.
 
 6
 00:00:12,189 --> 00:00:14,689
-By a system that re-prices-prices airline seats millions
+By a system that reprices airline seats millions
 
 7
 00:00:14,689 --> 00:00:15,609
