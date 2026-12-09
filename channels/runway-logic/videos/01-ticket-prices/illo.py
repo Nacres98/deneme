@@ -49,9 +49,9 @@ V = {
     "h5": dict(type="illo", set="whiteboard", people=[guy(0.14, J, "point", "happy", 0.6, 0.98)],
                board=dict(kind="list", title="HOW THE SYSTEM THINKS", items=["Fare boxes", "Forecasts", "Overbooking", "When to buy"], at=[None, None, None, 1])),
     "s02": dict(type="illo", set="apron", people=[guy(0.18, J, "wave", "happy", 0.5, 0.99)],
-                labels=[lab("THE WORST THING\nTO SELL?", 0.78, 0.18, "sign", 40)]),
+                labels=[lab("THE MACHINE BEHIND\nYOUR PLANE TICKET", 0.7, 0.18, "sign", 38)]),
     "s03": dict(type="illo", set="cabin", people=[guy(0.86, J, "pointl", "talk", 0.62, 1.0)],
-                labels=[lab("EMPTY SEAT\n= $0", 0.44, 0.3, "red", 46), lab("DOORS CLOSED", 0.44, 0.13, "dark", 32)]),
+                labels=[lab("AN AIRLINE SEAT?", 0.44, 0.3, "burst", 44)]),
     "s04": dict(type="illo", set="cabin", people=[guy(0.2, "fan2", expr="happy", h=0.48, base=0.95, behind=True), guy(0.36, "fan", expr="happy", h=0.48, base=0.95, behind=True),
                                                   guy(0.52, "fan3", expr="happy", h=0.48, base=0.95, behind=True), guy(0.68, "suit", expr="normal", h=0.48, base=0.95, behind=True)],
                 labels=[lab("83–85% FULL", 0.84, 0.32, "burst", 40), lab("US DOMESTIC · 2024", 0.84, 0.5, "dark", 26)]),
@@ -79,7 +79,7 @@ V = {
     "s15": dict(type="illo", set="checkin", people=[guy(0.35, "worker2", "present", "happy", 0.42, 0.62, behind=True), guy(0.15, J, "point", "talk", 0.58, 0.98)],
                 labels=[lab("NO CHANGES", 0.78, 0.6, "red", 32, 0), lab("NO REFUNDS", 0.78, 0.72, "red", 32, 1), lab("FEWER PERKS", 0.78, 0.84, "red", 32, 2)]),
     "s16": dict(type="illo", set="boardroom", people=[guy(0.17, J, "point", "talk", 0.66, 0.95, behind=True)],
-                board=dict(kind="list", title="THE LOGIC", items=["Sell cheap early only when needed", "Keep seats for late bookers", "Exact models are secret"], at=[1, 1, 1])),
+                board=dict(kind="list", title="THE LOGIC", items=["Airlines don't publish their models", "Nobody outside can show the exact math"])),
     "s17": dict(type="illo", set="servers", people=[guy(0.5, J, "shrug", "happy", 0.56, 0.98)], labels=[lab("NEVER STOPS", 0.5, 0.2, "burst", 44)]),
     "s18": dict(type="illo", set="servers", people=[guy(0.15, J, "point", "surprised", 0.56, 0.98)],
                 labels=[lab("ATPCO", 0.56, 0.3, "sign", 70, 2), lab("FARE DATA HUB", 0.56, 0.47, "dark", 30, 2)]),
@@ -94,7 +94,7 @@ V = {
                                                    guy(0.9, J, "pointl", "talk", 0.6, 1.0)],
                 labels=[lab("NO-SHOW", 0.36, 0.4, "dark", 34, 0), lab("NO-SHOW", 0.52, 0.4, "dark", 34, 0), lab("EXTRA TICKETS\nFILL THEM", 0.44, 0.17, "tag", 32, 1)]),
     "s24": dict(type="illo", set="boardroom", people=[guy(0.17, J, "point", "happy", 0.66, 0.95, behind=True)],
-                board=dict(kind="big", value="1 in 40,000", sub="passengers bumped involuntarily (US, Q4 2024)", color=[50, 150, 80])),
+                board=dict(kind="big", value="0.25 per 10,000", sub="passengers bumped involuntarily (US, Q4 2024)", color=[50, 150, 80])),
     "s25": dict(type="illo", set="gate", people=[guy(0.3, "worker2", "present", "happy", 0.5, 0.95), guy(0.6, "fan3", "cheer", "happy", 0.46, 0.95)],
                 props=[dict(kind="voucher", x=0.45, y=0.68, at=1, label="VOUCHER")], labels=[lab("ANY VOLUNTEERS?", 0.84, 0.66, "sign", 34, 1)]),
     "s26": dict(type="illo", set="checkin", people=[guy(0.63, "worker", "idle", "worried", 0.42, 0.62, behind=True), guy(0.18, "fan", "shrug", "angry", 0.55, 0.98)],
@@ -116,6 +116,19 @@ V = {
     "s34": dict(type="illo", set="apron", people=[guy(0.18, J, "wave", "happy", 0.5, 0.99)], labels=[lab("SUBSCRIBE\nRUNWAY LOGIC", 0.78, 0.18, "red", 40, 1)]),
 }
 
+WB = lambda board, pose="point", expr="happy", **kw: dict(type="illo", set="whiteboard", people=[guy(0.14, J, pose, expr, 0.6, 0.98)], board=board, **kw)
+BEATS = {  # scenes with a second beat: new illustrated visual for each beat (same anchor word)
+    "s02": [WB(dict(kind="big", value="WHAT'S THE WORST THING\nA BUSINESS CAN SELL?", color=[200, 60, 60]), "think", "smirk")],
+    "s03": [WB(dict(kind="list", title="EXAMPLE", items=["Sweater: still sells next week", "Empty seat: $0 once the doors close"], at=[0, 1]), at=["sweater", "moment"])],
+    "s07": [WB(dict(kind="big", value="REVENUE\nMANAGEMENT", sub="NOW STANDARD ACROSS AIRLINES", color=[40, 90, 170]))],
+    "s16": [WB(dict(kind="list", title="THE LOGIC", items=["Sell cheap early, only as needed", "Keep room for late bookers"], at=[0, 1]), at=["cheap", "room"])],
+    "s19": [dict(type="illo", set="servers", people=[guy(0.5, J, "present", "happy", 0.56, 0.98)], labels=[lab("NEW US FARES ARRIVE IN BATCHES", 0.5, 0.14, "sign", 36), lab("SEVERAL TIMES EACH WEEKDAY", 0.5, 0.28, "red", 34, 0)], at=["several"])],
+    "s21": [dict(type="illo", set="gate", people=[guy(0.6, J, "think", "smirk", 0.58, 0.99)], labels=[lab("HOLD THAT\nTHOUGHT", 0.2, 0.3, "burst", 44), lab("FIRST: THE STRANGEST PART", 0.36, 0.68, "dark", 30, 0)], at=["strangest"])],
+    "s24": [dict(type="illo", set="cabin", people=[guy(x, lk, expr="happy", h=0.48, base=0.95, behind=True) for x, lk in zip((0.2, 0.36, 0.52, 0.68, 0.84), ("fan2", "fan", "fan3", "suit", "kid"))],
+                 labels=[lab("≈ 1 IN 40,000", 0.5, 0.24, "burst", 46), lab("OUR MATH · DOT, US Q4 2024", 0.5, 0.1, "dark", 26)])],
+    "s31": [WB(dict(kind="boxes", title="WAIT TOO LONG: ONLY PRICEY BOXES LEFT", items=fares(["closed", "closed", "closed", "next"])), expr="worried")],
+}
+
 for s in spec["scenes"]:
     v = V[s["id"]]
     old = s["visual"]
@@ -125,6 +138,10 @@ for s in spec["scenes"]:
     v["zoom"] = 1.0
     v.setdefault("cam", {"zoom": 1.06})
     s["visual"] = v
+    for b, nv in zip(s.get("beats", []), BEATS.get(s["id"], [])):
+        nv = dict(nv, zoom=1.0); nv.setdefault("cam", {"zoom": 1.06})
+        b["visual"] = nv
+spec.setdefault("sub_fix", {})["re -prices"] = "re-prices"
 spec["mascot"] = {"on": False}
 spec["callouts"] = False
 spec["callouts_numeric"] = False

@@ -316,11 +316,11 @@
     ],
     "labels": [
      {
-      "text": "THE WORST THING\nTO SELL?",
-      "x": 0.78,
+      "text": "THE MACHINE BEHIND\nYOUR PLANE TICKET",
+      "x": 0.7,
       "y": 0.18,
       "style": "sign",
-      "size": 40,
+      "size": 38,
       "at": null
      }
     ],
@@ -333,16 +333,31 @@
     {
      "at": "strange",
      "visual": {
-      "type": "statement",
-      "lines": [
-       "WHAT'S THE WORST THING",
-       "A BUSINESS CAN SELL?"
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "think",
+        "expr": "smirk",
+        "h": 0.6,
+        "base": 0.98
+       }
       ],
-      "accent": 1,
-      "at": [
-       null,
-       "worst"
-      ]
+      "board": {
+       "kind": "big",
+       "value": "WHAT'S THE WORST THING\nA BUSINESS CAN SELL?",
+       "color": [
+        200,
+        60,
+        60
+       ]
+      },
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
      }
     }
    ]
@@ -365,19 +380,11 @@
     ],
     "labels": [
      {
-      "text": "EMPTY SEAT\n= $0",
+      "text": "AN AIRLINE SEAT?",
       "x": 0.44,
       "y": 0.3,
-      "style": "red",
-      "size": 46,
-      "at": null
-     },
-     {
-      "text": "DOORS CLOSED",
-      "x": 0.44,
-      "y": 0.13,
-      "style": "dark",
-      "size": 32,
+      "style": "burst",
+      "size": 44,
       "at": null
      }
     ],
@@ -390,22 +397,38 @@
     {
      "at": "sweater",
      "visual": {
-      "type": "split",
-      "left": [
-       "SWEATER",
-       "$40",
-       "STILL SELLS NEXT WEEK"
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
       ],
-      "right": [
-       "EMPTY SEAT",
-       "$0",
-       "ONCE THE DOORS CLOSE"
-      ],
-      "chip": "EXAMPLE",
+      "board": {
+       "kind": "list",
+       "title": "EXAMPLE",
+       "items": [
+        "Sweater: still sells next week",
+        "Empty seat: $0 once the doors close"
+       ],
+       "at": [
+        0,
+        1
+       ]
+      },
       "at": [
        "sweater",
        "moment"
-      ]
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
      }
     }
    ]
@@ -621,16 +644,32 @@
     {
      "at": "Today",
      "visual": {
-      "type": "statement",
-      "lines": [
-       "\"REVENUE MANAGEMENT\"",
-       "NOW STANDARD ACROSS AIRLINES"
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
       ],
-      "accent": 1,
-      "at": [
-       null,
-       "standard"
-      ]
+      "board": {
+       "kind": "big",
+       "value": "REVENUE\nMANAGEMENT",
+       "sub": "NOW STANDARD ACROSS AIRLINES",
+       "color": [
+        40,
+        90,
+        170
+       ]
+      },
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
      }
     }
    ]
@@ -1103,14 +1142,8 @@
      "kind": "list",
      "title": "THE LOGIC",
      "items": [
-      "Sell cheap early only when needed",
-      "Keep seats for late bookers",
-      "Exact models are secret"
-     ],
-     "at": [
-      1,
-      1,
-      1
+      "Airlines don't publish their models",
+      "Nobody outside can show the exact math"
      ]
     },
     "at": [
@@ -1126,16 +1159,38 @@
     {
      "at": "logic",
      "visual": {
-      "type": "list",
-      "title": "THE LOGIC",
-      "items": [
-       "SELL CHEAP EARLY, ONLY AS NEEDED",
-       "KEEP ROOM FOR LATE BOOKERS"
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
       ],
+      "board": {
+       "kind": "list",
+       "title": "THE LOGIC",
+       "items": [
+        "Sell cheap early, only as needed",
+        "Keep room for late bookers"
+       ],
+       "at": [
+        0,
+        1
+       ]
+      },
       "at": [
        "cheap",
        "room"
-      ]
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
      }
     }
    ]
@@ -1254,16 +1309,43 @@
     {
      "at": "batches",
      "visual": {
-      "type": "statement",
-      "lines": [
-       "NEW US FARES ARRIVE IN BATCHES",
-       "SEVERAL TIMES EACH WEEKDAY"
+      "type": "illo",
+      "set": "servers",
+      "people": [
+       {
+        "x": 0.5,
+        "look": "juno",
+        "pose": "present",
+        "expr": "happy",
+        "h": 0.56,
+        "base": 0.98
+       }
       ],
-      "accent": 1,
+      "labels": [
+       {
+        "text": "NEW US FARES ARRIVE IN BATCHES",
+        "x": 0.5,
+        "y": 0.14,
+        "style": "sign",
+        "size": 36,
+        "at": null
+       },
+       {
+        "text": "SEVERAL TIMES EACH WEEKDAY",
+        "x": 0.5,
+        "y": 0.28,
+        "style": "red",
+        "size": 34,
+        "at": 0
+       }
+      ],
       "at": [
-       null,
        "several"
-      ]
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
      }
     }
    ]
@@ -1368,16 +1450,43 @@
     {
      "at": "Hold",
      "visual": {
-      "type": "statement",
-      "lines": [
-       "HOLD THAT THOUGHT.",
-       "FIRST: THE STRANGEST PART"
+      "type": "illo",
+      "set": "gate",
+      "people": [
+       {
+        "x": 0.6,
+        "look": "juno",
+        "pose": "think",
+        "expr": "smirk",
+        "h": 0.58,
+        "base": 0.99
+       }
       ],
-      "accent": 1,
+      "labels": [
+       {
+        "text": "HOLD THAT\nTHOUGHT",
+        "x": 0.2,
+        "y": 0.3,
+        "style": "burst",
+        "size": 44,
+        "at": null
+       },
+       {
+        "text": "FIRST: THE STRANGEST PART",
+        "x": 0.36,
+        "y": 0.68,
+        "style": "dark",
+        "size": 30,
+        "at": 0
+       }
+      ],
       "at": [
-       null,
        "strangest"
-      ]
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
      }
     }
    ]
@@ -1524,7 +1633,7 @@
     ],
     "board": {
      "kind": "big",
-     "value": "1 in 40,000",
+     "value": "0.25 per 10,000",
      "sub": "passengers bumped involuntarily (US, Q4 2024)",
      "color": [
       50,
@@ -1542,9 +1651,77 @@
     {
      "at": "roughly",
      "visual": {
-      "type": "dots",
-      "label": "≈ 1 IN 40,000",
-      "sub": "EACH DOT = 10 PASSENGERS · OUR MATH"
+      "type": "illo",
+      "set": "cabin",
+      "people": [
+       {
+        "x": 0.2,
+        "look": "fan2",
+        "pose": "idle",
+        "expr": "happy",
+        "h": 0.48,
+        "base": 0.95,
+        "behind": true
+       },
+       {
+        "x": 0.36,
+        "look": "fan",
+        "pose": "idle",
+        "expr": "happy",
+        "h": 0.48,
+        "base": 0.95,
+        "behind": true
+       },
+       {
+        "x": 0.52,
+        "look": "fan3",
+        "pose": "idle",
+        "expr": "happy",
+        "h": 0.48,
+        "base": 0.95,
+        "behind": true
+       },
+       {
+        "x": 0.68,
+        "look": "suit",
+        "pose": "idle",
+        "expr": "happy",
+        "h": 0.48,
+        "base": 0.95,
+        "behind": true
+       },
+       {
+        "x": 0.84,
+        "look": "kid",
+        "pose": "idle",
+        "expr": "happy",
+        "h": 0.48,
+        "base": 0.95,
+        "behind": true
+       }
+      ],
+      "labels": [
+       {
+        "text": "≈ 1 IN 40,000",
+        "x": 0.5,
+        "y": 0.24,
+        "style": "burst",
+        "size": 46,
+        "at": null
+       },
+       {
+        "text": "OUR MATH · DOT, US Q4 2024",
+        "x": 0.5,
+        "y": 0.1,
+        "style": "dark",
+        "size": 26,
+        "at": null
+       }
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
      }
     }
    ]
@@ -1935,33 +2112,52 @@
     {
      "at": "Wait",
      "visual": {
-      "type": "buckets",
-      "boxes": [
-       [
-        "Q",
-        "$89"
-       ],
-       [
-        "M",
-        "$149"
-       ],
-       [
-        "H",
-        "$219"
-       ],
-       [
-        "B",
-        "$309"
-       ],
-       [
-        "Y",
-        "$412"
-       ]
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "point",
+        "expr": "worried",
+        "h": 0.6,
+        "base": 0.98
+       }
       ],
-      "closed": 4,
-      "chip": "EXAMPLE PRICES",
-      "caption": "LATE: ONLY THE EXPENSIVE BOX IS LEFT",
-      "sub_at": "anything"
+      "board": {
+       "kind": "boxes",
+       "title": "WAIT TOO LONG: ONLY PRICEY BOXES LEFT",
+       "items": [
+        [
+         "N",
+         "$89",
+         "6 SEATS",
+         "closed"
+        ],
+        [
+         "L",
+         "$139",
+         "10 SEATS",
+         "closed"
+        ],
+        [
+         "K",
+         "$219",
+         "14 SEATS",
+         "closed"
+        ],
+        [
+         "Y",
+         "$412",
+         "20 SEATS",
+         "next"
+        ]
+       ]
+      },
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      }
      }
     }
    ]
@@ -2185,6 +2381,9 @@
   ]
  },
  "sfx_pack": "aviation",
+ "sub_fix": {
+  "re -prices": "re-prices"
+ },
  "callouts": false,
  "brand_mark": false
 }

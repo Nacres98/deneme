@@ -18,11 +18,9 @@
  "ambient": true,
  "max_still": 4.0,
  "mascot": {
-  "on": true,
-  "height": 290,
-  "character": "pip"
+  "on": false
  },
- "callouts_numeric": true,
+ "callouts_numeric": false,
  "sfx_pack": "aviation",
  "title": "How 44,000 Flights a Day Don't Crash Into Each Other",
  "pad_overrides": {
@@ -50,11 +48,130 @@
    "id": "h1",
    "text": "Right now, about five thousand five hundred planes are flying over the United States.",
    "visual": {
-    "type": "radar",
-    "counter": 5500,
-    "label": "PLANES IN THE SKY",
-    "sub": "US · PEAK TIMES",
-    "count": 2.2
+    "type": "illo",
+    "set": "radar",
+    "props": [
+     {
+      "kind": "blip",
+      "x": 0.623,
+      "y": 0.412,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.588,
+      "y": 0.395,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.682,
+      "y": 0.401,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.718,
+      "y": 0.253,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.625,
+      "y": 0.268,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.568,
+      "y": 0.33,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.636,
+      "y": 0.406,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.648,
+      "y": 0.572,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.674,
+      "y": 0.175,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.634,
+      "y": 0.277,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.586,
+      "y": 0.506,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.607,
+      "y": 0.142,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.644,
+      "y": 0.313,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.543,
+      "y": 0.244,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.578,
+      "y": 0.349,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.588,
+      "y": 0.362,
+      "s": 0.9
+     }
+    ],
+    "people": [
+     {
+      "x": 0.14,
+      "look": "juno",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "labels": [
+     {
+      "text": "~5,500 PLANES\nOVER THE US RIGHT NOW",
+      "x": 0.62,
+      "y": 0.72,
+      "style": "sign",
+      "size": 34,
+      "at": null
+     }
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "FAA Air Traffic By the Numbers"
   },
@@ -62,25 +179,90 @@
    "id": "h2",
    "text": "There are no painted lanes up there. No traffic lights. No brakes.",
    "visual": {
-    "type": "skyroad",
+    "type": "illo",
+    "set": "sky",
+    "props": [
+     {
+      "kind": "jet",
+      "x": 0.3,
+      "y": 0.45,
+      "s": 1.1
+     },
+     {
+      "kind": "jet",
+      "x": 0.72,
+      "y": 0.7,
+      "s": 1.0,
+      "flip": true
+     }
+    ],
+    "labels": [
+     {
+      "text": "NO LANES",
+      "x": 0.2,
+      "y": 0.2,
+      "style": "red",
+      "size": 40,
+      "at": 0
+     },
+     {
+      "text": "NO TRAFFIC LIGHTS",
+      "x": 0.5,
+      "y": 0.2,
+      "style": "red",
+      "size": 40,
+      "at": 1
+     },
+     {
+      "text": "NO BRAKES",
+      "x": 0.8,
+      "y": 0.2,
+      "style": "red",
+      "size": 40,
+      "at": 2
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
     "at": [
      "lanes",
      "lights",
      "brakes"
-    ]
+    ],
+    "zoom": 1.0
    }
   },
   {
    "id": "h3",
    "text": "And yet, on an average day, the FAA handles more than forty-four thousand flights, and they almost never touch.",
    "visual": {
-    "type": "bignum",
-    "value": 44360,
-    "fmt": "{:,.0f}",
-    "label": "FLIGHTS ON AN AVERAGE DAY",
-    "sub": "FAA · AIR TRAFFIC BY THE NUMBERS",
-    "color": "g",
-    "count": 1.8
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "juno",
+      "pose": "point",
+      "expr": "surprised",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "big",
+     "value": "44,000+",
+     "sub": "FLIGHTS ON AN AVERAGE DAY · FAA",
+     "color": [
+      70,
+      120,
+      200
+     ]
+    },
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "FAA Air Traffic By the Numbers"
   },
@@ -88,43 +270,206 @@
    "id": "h4",
    "text": "The secret is an invisible system: lanes you can't see, bubbles around every plane, and a relay race between control rooms.",
    "visual": {
-    "type": "threeideas",
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "juno",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "list",
+     "title": "THE INVISIBLE SYSTEM",
+     "items": [
+      "Lanes you can't see",
+      "A bubble around every plane",
+      "A relay between control rooms"
+     ],
+     "at": [
+      0,
+      1,
+      2
+     ]
+    },
     "at": [
      "lanes",
      "bubbles",
      "relay"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "h5",
    "text": "Here's how it actually works.",
    "visual": {
-    "type": "title",
-    "lines": [
-     "HOW THE SKY",
-     "STAYS SAFE"
+    "type": "illo",
+    "set": "tower",
+    "people": [
+     {
+      "x": 0.16,
+      "look": "juno",
+      "pose": "wave",
+      "expr": "happy",
+      "h": 0.56,
+      "base": 0.99
+     },
+     {
+      "x": 0.62,
+      "look": "atc",
+      "pose": "idle",
+      "expr": "happy",
+      "h": 0.36,
+      "base": 0.82,
+      "behind": true
+     }
     ],
-    "accent": 1
+    "labels": [
+     {
+      "text": "HOW IT ACTUALLY WORKS",
+      "x": 0.6,
+      "y": 0.18,
+      "style": "dark",
+      "size": 36,
+      "at": null
+     }
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s02",
    "text": "Welcome to Runway Logic. Think of the sky as a giant stack of floors.",
    "visual": {
-    "type": "layers",
-    "chapter": "PART 1 · THE INVISIBLE HIGHWAYS"
+    "type": "illo",
+    "set": "sky",
+    "props": [
+     {
+      "kind": "dash",
+      "x": 0.5,
+      "y": 0.22,
+      "w": 1.0,
+      "text": "FLOOR 4"
+     },
+     {
+      "kind": "dash",
+      "x": 0.5,
+      "y": 0.4,
+      "w": 1.0,
+      "text": "FLOOR 3"
+     },
+     {
+      "kind": "dash",
+      "x": 0.5,
+      "y": 0.58,
+      "w": 1.0,
+      "text": "FLOOR 2"
+     },
+     {
+      "kind": "dash",
+      "x": 0.5,
+      "y": 0.76,
+      "w": 1.0,
+      "text": "FLOOR 1"
+     },
+     {
+      "kind": "jet",
+      "x": 0.6,
+      "y": 0.4,
+      "s": 0.8
+     },
+     {
+      "kind": "jet",
+      "x": 0.3,
+      "y": 0.76,
+      "s": 0.8
+     }
+    ],
+    "labels": [
+     {
+      "text": "THE SKY = A STACK OF FLOORS",
+      "x": 0.5,
+      "y": 0.1,
+      "style": "sign",
+      "size": 38,
+      "at": null
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    }
   },
   {
    "id": "s03",
    "text": "Planes are given a floor, an altitude, and usually at least a thousand feet separates one floor from the next.",
    "visual": {
-    "type": "layers",
+    "type": "illo",
+    "set": "sky",
+    "props": [
+     {
+      "kind": "dash",
+      "x": 0.5,
+      "y": 0.28,
+      "w": 1.0,
+      "text": "36,000 FT"
+     },
+     {
+      "kind": "dash",
+      "x": 0.5,
+      "y": 0.5,
+      "w": 1.0,
+      "text": "35,000 FT"
+     },
+     {
+      "kind": "dash",
+      "x": 0.5,
+      "y": 0.72,
+      "w": 1.0,
+      "text": "34,000 FT"
+     },
+     {
+      "kind": "jet",
+      "x": 0.35,
+      "y": 0.28,
+      "s": 0.9
+     },
+     {
+      "kind": "jet",
+      "x": 0.7,
+      "y": 0.5,
+      "s": 0.9
+     }
+    ],
+    "labels": [
+     {
+      "text": "≥ 1,000 FT APART",
+      "x": 0.5,
+      "y": 0.88,
+      "style": "burst",
+      "size": 40,
+      "at": 0
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
     "at": [
      "thousand"
     ],
-    "chip": "SIMPLIFIED"
+    "zoom": 1.0
    },
    "source": "FAA JO 7110.65"
   },
@@ -132,32 +477,169 @@
    "id": "s04",
    "text": "Even planes going in opposite directions get different floors, like a highway with the two sides stacked on top of each other.",
    "visual": {
-    "type": "layers",
+    "type": "illo",
+    "set": "sky",
+    "props": [
+     {
+      "kind": "dash",
+      "x": 0.5,
+      "y": 0.28,
+      "w": 1.0,
+      "text": "36,000 FT"
+     },
+     {
+      "kind": "dash",
+      "x": 0.5,
+      "y": 0.5,
+      "w": 1.0,
+      "text": "35,000 FT"
+     },
+     {
+      "kind": "dash",
+      "x": 0.5,
+      "y": 0.72,
+      "w": 1.0,
+      "text": "34,000 FT"
+     },
+     {
+      "kind": "jet",
+      "x": 0.35,
+      "y": 0.28,
+      "s": 0.9
+     },
+     {
+      "kind": "jet",
+      "x": 0.65,
+      "y": 0.5,
+      "s": 0.9,
+      "flip": true
+     }
+    ],
+    "labels": [
+     {
+      "text": "OPPOSITE DIRECTION = DIFFERENT FLOOR",
+      "x": 0.5,
+      "y": 0.88,
+      "style": "sign",
+      "size": 34,
+      "at": 1
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
     "at": [
      null,
      "opposite"
-    ]
+    ],
+    "zoom": 1.0
    }
   },
   {
    "id": "s05",
    "text": "Then, on the same floor, every plane carries an invisible bubble.",
    "visual": {
-    "type": "bubble",
+    "type": "illo",
+    "set": "sky",
+    "props": [
+     {
+      "kind": "jet",
+      "x": 0.5,
+      "y": 0.6,
+      "s": 1.2
+     },
+     {
+      "kind": "bubble",
+      "x": 0.5,
+      "y": 0.52,
+      "r": 0.3,
+      "at": 0
+     }
+    ],
+    "labels": [
+     {
+      "text": "AN INVISIBLE BUBBLE",
+      "x": 0.5,
+      "y": 0.12,
+      "style": "sign",
+      "size": 40,
+      "at": 0
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
     "at": [
      "bubble"
-    ]
+    ],
+    "zoom": 1.0
    }
   },
   {
    "id": "s06",
    "text": "Near airports, it's about three miles wide. Up at cruising altitude, about five.",
    "visual": {
-    "type": "bubble",
+    "type": "illo",
+    "set": "sky",
+    "props": [
+     {
+      "kind": "bubble",
+      "x": 0.27,
+      "y": 0.56,
+      "r": 0.2
+     },
+     {
+      "kind": "jet",
+      "x": 0.27,
+      "y": 0.62,
+      "s": 0.8
+     },
+     {
+      "kind": "jet",
+      "x": 0.73,
+      "y": 0.62,
+      "s": 0.8,
+      "flip": true
+     },
+     {
+      "kind": "bubble",
+      "x": 0.73,
+      "y": 0.56,
+      "r": 0.3,
+      "at": 1,
+      "color": [
+       60,
+       110,
+       220
+      ]
+     }
+    ],
+    "labels": [
+     {
+      "text": "NEAR AIRPORTS ≈ 3 MILES",
+      "x": 0.27,
+      "y": 0.16,
+      "style": "tag",
+      "size": 34,
+      "at": null
+     },
+     {
+      "text": "AT CRUISE ≈ 5 MILES",
+      "x": 0.73,
+      "y": 0.16,
+      "style": "tag",
+      "size": 34,
+      "at": 1
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
     "at": [
      null,
      "cruising"
-    ]
+    ],
+    "zoom": 1.0
    },
    "source": "FAA JO 7110.65 §5-5"
   },
@@ -165,31 +647,209 @@
    "id": "s07",
    "text": "A controller's whole job, in one sentence: never let two bubbles touch.",
    "visual": {
-    "type": "bubble",
-    "mode": "nudge",
+    "type": "illo",
+    "set": "sky",
+    "props": [
+     {
+      "kind": "bubble",
+      "x": 0.28,
+      "y": 0.54,
+      "r": 0.2
+     },
+     {
+      "kind": "bubble",
+      "x": 0.72,
+      "y": 0.54,
+      "r": 0.2
+     },
+     {
+      "kind": "jet",
+      "x": 0.28,
+      "y": 0.6,
+      "s": 0.8
+     },
+     {
+      "kind": "jet",
+      "x": 0.72,
+      "y": 0.6,
+      "s": 0.8,
+      "flip": true
+     }
+    ],
+    "labels": [
+     {
+      "text": "NEVER LET TWO\nBUBBLES TOUCH",
+      "x": 0.5,
+      "y": 0.18,
+      "style": "burst",
+      "size": 40,
+      "at": 0
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
     "at": [
      "never"
-    ]
+    ],
+    "zoom": 1.0
    }
   },
   {
    "id": "s08",
    "text": "No single person watches your flight from start to finish. It's passed along like a baton.",
    "visual": {
-    "type": "relay",
-    "chapter": "PART 2 · THE RELAY RACE"
+    "type": "illo",
+    "set": "radar",
+    "props": [
+     {
+      "kind": "blip",
+      "x": 0.623,
+      "y": 0.412,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.588,
+      "y": 0.395,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.682,
+      "y": 0.401,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.718,
+      "y": 0.253,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.625,
+      "y": 0.268,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.568,
+      "y": 0.33,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.636,
+      "y": 0.406,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.648,
+      "y": 0.572,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.674,
+      "y": 0.175,
+      "s": 0.9
+     }
+    ],
+    "people": [
+     {
+      "x": 0.14,
+      "look": "juno",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     },
+     {
+      "x": 0.42,
+      "look": "atc",
+      "pose": "idle",
+      "expr": "talk",
+      "h": 0.36,
+      "base": 0.86,
+      "behind": true
+     },
+     {
+      "x": 0.82,
+      "look": "atc2",
+      "pose": "idle",
+      "expr": "normal",
+      "h": 0.36,
+      "base": 0.86,
+      "behind": true
+     }
+    ],
+    "labels": [
+     {
+      "text": "PASSED ALONG\nLIKE A BATON",
+      "x": 0.62,
+      "y": 0.72,
+      "style": "sign",
+      "size": 34,
+      "at": null
+     }
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s09",
    "text": "At the gate and on the runway, you belong to the tower. There are five hundred twenty-seven FAA towers.",
    "visual": {
-    "type": "tower",
-    "counter": 527,
-    "label": "FAA CONTROL TOWERS",
+    "type": "illo",
+    "set": "apron",
+    "props": [
+     {
+      "kind": "tower",
+      "x": 0.84,
+      "y": 0.6,
+      "s": 1.2
+     }
+    ],
+    "people": [
+     {
+      "x": 0.16,
+      "look": "juno",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.5,
+      "base": 0.99
+     }
+    ],
+    "labels": [
+     {
+      "text": "1. THE TOWER",
+      "x": 0.42,
+      "y": 0.1,
+      "style": "dark",
+      "size": 38,
+      "at": null
+     },
+     {
+      "text": "527 FAA TOWERS",
+      "x": 0.8,
+      "y": 0.1,
+      "style": "burst",
+      "size": 36,
+      "at": 0
+     }
+    ],
     "at": [
      "There"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "FAA Air Traffic By the Numbers"
   },
@@ -197,14 +857,156 @@
    "id": "s10",
    "text": "A few minutes after takeoff, you're handed to the approach and departure controllers, who juggle everything near the airport.",
    "visual": {
-    "type": "terminal"
+    "type": "illo",
+    "set": "radar",
+    "props": [
+     {
+      "kind": "blip",
+      "x": 0.602,
+      "y": 0.415,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.602,
+      "y": 0.308,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.558,
+      "y": 0.327,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.694,
+      "y": 0.402,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.689,
+      "y": 0.382,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.65,
+      "y": 0.377,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.517,
+      "y": 0.446,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.654,
+      "y": 0.411,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.53,
+      "y": 0.187,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.561,
+      "y": 0.296,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.647,
+      "y": 0.345,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.655,
+      "y": 0.276,
+      "s": 0.9
+     }
+    ],
+    "people": [
+     {
+      "x": 0.14,
+      "look": "juno",
+      "pose": "point",
+      "expr": "talk",
+      "h": 0.6,
+      "base": 0.98
+     },
+     {
+      "x": 0.42,
+      "look": "atc",
+      "pose": "idle",
+      "expr": "talk",
+      "h": 0.36,
+      "base": 0.86,
+      "behind": true
+     },
+     {
+      "x": 0.82,
+      "look": "atc2",
+      "pose": "idle",
+      "expr": "normal",
+      "h": 0.36,
+      "base": 0.86,
+      "behind": true
+     }
+    ],
+    "labels": [
+     {
+      "text": "2. APPROACH & DEPARTURE",
+      "x": 0.62,
+      "y": 0.72,
+      "style": "sign",
+      "size": 32,
+      "at": null
+     }
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s11",
    "text": "Then, at cruise, one of twenty-one big regional centers takes over, each one sliced into sectors.",
    "visual": {
-    "type": "usmap"
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "juno",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "big",
+     "value": "21 CENTERS",
+     "sub": "3. AT CRUISE: BIG REGIONAL CENTERS, EACH SLICED INTO SECTORS",
+     "color": [
+      70,
+      120,
+      200
+     ]
+    },
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "FAA ATC facilities"
   },
@@ -212,11 +1014,112 @@
    "id": "s12",
    "text": "Every border is a handoff: \"contact the next controller on this frequency.\" The pilot reads it back, word for word.",
    "visual": {
-    "type": "readback",
+    "type": "illo",
+    "set": "radar",
+    "props": [
+     {
+      "kind": "blip",
+      "x": 0.623,
+      "y": 0.412,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.588,
+      "y": 0.395,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.682,
+      "y": 0.401,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.718,
+      "y": 0.253,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.625,
+      "y": 0.268,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.568,
+      "y": 0.33,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.636,
+      "y": 0.406,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.648,
+      "y": 0.572,
+      "s": 0.9
+     }
+    ],
+    "people": [
+     {
+      "x": 0.14,
+      "look": "juno",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     },
+     {
+      "x": 0.42,
+      "look": "atc",
+      "pose": "idle",
+      "expr": "talk",
+      "h": 0.36,
+      "base": 0.86,
+      "behind": true
+     },
+     {
+      "x": 0.82,
+      "look": "atc2",
+      "pose": "idle",
+      "expr": "normal",
+      "h": 0.36,
+      "base": 0.86,
+      "behind": true
+     }
+    ],
+    "labels": [
+     {
+      "text": "\"CONTACT THE NEXT CONTROLLER\nON THIS FREQUENCY\"",
+      "x": 0.62,
+      "y": 0.72,
+      "style": "note",
+      "size": 28,
+      "at": 0
+     },
+     {
+      "text": "PILOT READS IT BACK",
+      "x": 0.62,
+      "y": 0.9,
+      "style": "tag",
+      "size": 28,
+      "at": 1
+     }
+    ],
     "at": [
      "contact",
      "reads"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "FAA AIM"
   },
@@ -224,25 +1127,182 @@
    "id": "s13",
    "text": "On a cross-country flight, you might be passed along more than a dozen times, and you'd never notice.",
    "visual": {
-    "type": "relay",
-    "plus": true
+    "type": "illo",
+    "set": "radar",
+    "props": [
+     {
+      "kind": "blip",
+      "x": 0.623,
+      "y": 0.412,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.588,
+      "y": 0.395,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.682,
+      "y": 0.401,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.718,
+      "y": 0.253,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.625,
+      "y": 0.268,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.568,
+      "y": 0.33,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.636,
+      "y": 0.406,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.648,
+      "y": 0.572,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.674,
+      "y": 0.175,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.634,
+      "y": 0.277,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.586,
+      "y": 0.506,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.607,
+      "y": 0.142,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.644,
+      "y": 0.313,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.543,
+      "y": 0.244,
+      "s": 0.9
+     }
+    ],
+    "people": [
+     {
+      "x": 0.14,
+      "look": "juno",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "labels": [
+     {
+      "text": "A DOZEN+ HANDOFFS\nON ONE FLIGHT",
+      "x": 0.62,
+      "y": 0.72,
+      "style": "sign",
+      "size": 34,
+      "at": null
+     }
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s14",
    "text": "It wasn't always like this.",
    "visual": {
-    "type": "history",
-    "mode": "intro",
-    "chapter": "PART 3 · RULES WRITTEN IN THE SKY"
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "juno",
+      "pose": "think",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "big",
+     "value": "1956",
+     "sub": "IT WASN'T ALWAYS LIKE THIS",
+     "color": [
+      130,
+      90,
+      60
+     ]
+    },
+    "tint": "sepia",
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s15",
    "text": "On June 30, 1956, two airliners left Los Angeles minutes apart.",
    "visual": {
-    "type": "history",
-    "mode": "takeoff"
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "juno",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "list",
+     "title": "JUNE 30, 1956",
+     "items": [
+      "Two airliners leave Los Angeles",
+      "Minutes apart"
+     ]
+    },
+    "tint": "sepia",
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "FAA Lessons Learned"
   },
@@ -250,11 +1310,40 @@
    "id": "s16",
    "text": "Back then, much of the sky was uncontrolled. Pilots could fly \"off airways\" and simply look out for each other.",
    "visual": {
-    "type": "history",
-    "mode": "open",
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "juno",
+      "pose": "present",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "list",
+     "title": "THE SKY IN 1956",
+     "items": [
+      "Much of it uncontrolled",
+      "Pilots could fly \"off airways\"",
+      "\"See and be seen\""
+     ],
+     "at": [
+      null,
+      0,
+      0
+     ]
+    },
+    "tint": "sepia",
     "at": [
      "airways"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "FAA Lessons Learned"
   },
@@ -262,12 +1351,40 @@
    "id": "s17",
    "text": "Over the Grand Canyon, the two planes collided. All one hundred twenty-eight people on board were killed.",
    "visual": {
-    "type": "history",
-    "mode": "collide",
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "juno",
+      "pose": "idle",
+      "expr": "sad",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "big",
+     "value": "128 LIVES LOST",
+     "sub": "GRAND CANYON MID-AIR COLLISION · 1956",
+     "color": [
+      150,
+      50,
+      40
+     ],
+     "at": [
+      1
+     ]
+    },
+    "tint": "sepia",
     "at": [
      "collided",
      "All"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "FAA Lessons Learned"
   },
@@ -275,11 +1392,38 @@
    "id": "s18",
    "text": "The shock changed everything. Two years later, Congress created the Federal Aviation Agency, today's FAA.",
    "visual": {
-    "type": "history",
-    "mode": "law",
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "juno",
+      "pose": "present",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "list",
+     "title": "WHAT CHANGED",
+     "items": [
+      "1958: Congress creates the Federal Aviation Agency",
+      "Today's FAA"
+     ],
+     "at": [
+      0,
+      0
+     ]
+    },
+    "tint": "sepia",
     "at": [
      "Congress"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "FAA Historical Chronology"
   },
@@ -287,28 +1431,139 @@
    "id": "s19",
    "text": "Many of the rules you just saw exist because of that day.",
    "visual": {
-    "type": "history",
-    "mode": "legacy"
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "juno",
+      "pose": "idle",
+      "expr": "normal",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "big",
+     "value": "RULES FROM\nTHAT DAY",
+     "color": [
+      130,
+      90,
+      60
+     ]
+    },
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s20",
    "text": "So what happens when too many planes arrive at once?",
    "visual": {
-    "type": "holding",
-    "mode": "funnel",
-    "chapter": "PART 4 · THE TRAFFIC JAM IN THE SKY"
+    "type": "illo",
+    "set": "sky",
+    "props": [
+     {
+      "kind": "jet",
+      "x": 0.2,
+      "y": 0.3,
+      "s": 0.6
+     },
+     {
+      "kind": "jet",
+      "x": 0.45,
+      "y": 0.42,
+      "s": 0.6
+     },
+     {
+      "kind": "jet",
+      "x": 0.7,
+      "y": 0.32,
+      "s": 0.6
+     },
+     {
+      "kind": "jet",
+      "x": 0.35,
+      "y": 0.6,
+      "s": 0.6
+     },
+     {
+      "kind": "jet",
+      "x": 0.62,
+      "y": 0.66,
+      "s": 0.6
+     },
+     {
+      "kind": "jet",
+      "x": 0.85,
+      "y": 0.55,
+      "s": 0.6
+     }
+    ],
+    "labels": [
+     {
+      "text": "TOO MANY PLANES AT ONCE?",
+      "x": 0.5,
+      "y": 0.86,
+      "style": "red",
+      "size": 38,
+      "at": null
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    }
   },
   {
    "id": "s21",
    "text": "You can't park a plane in the air. So controllers send it into a holding pattern: a racetrack in the sky.",
    "visual": {
-    "type": "holding",
-    "mode": "race",
+    "type": "illo",
+    "set": "sky",
+    "props": [
+     {
+      "kind": "track",
+      "x": 0.5,
+      "y": 0.5,
+      "w": 0.6,
+      "h": 0.32
+     },
+     {
+      "kind": "jet",
+      "x": 0.45,
+      "y": 0.37,
+      "s": 0.7
+     }
+    ],
+    "labels": [
+     {
+      "text": "A HOLDING PATTERN",
+      "x": 0.5,
+      "y": 0.12,
+      "style": "sign",
+      "size": 40,
+      "at": 0
+     },
+     {
+      "text": "RACETRACK IN THE SKY",
+      "x": 0.5,
+      "y": 0.86,
+      "style": "tag",
+      "size": 34,
+      "at": null
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
     "at": [
      "holding"
-    ]
+    ],
+    "zoom": 1.0
    },
    "source": "FAA AIM 5-3-8"
   },
@@ -316,11 +1571,48 @@
    "id": "s22",
    "text": "Lower down, each straight leg takes about one minute.",
    "visual": {
-    "type": "holding",
-    "mode": "timer",
+    "type": "illo",
+    "set": "sky",
+    "props": [
+     {
+      "kind": "track",
+      "x": 0.5,
+      "y": 0.5,
+      "w": 0.6,
+      "h": 0.32
+     },
+     {
+      "kind": "jet",
+      "x": 0.45,
+      "y": 0.37,
+      "s": 0.7
+     }
+    ],
+    "labels": [
+     {
+      "text": "EACH STRAIGHT LEG ≈ 1 MIN",
+      "x": 0.5,
+      "y": 0.86,
+      "style": "burst",
+      "size": 36,
+      "at": 0
+     },
+     {
+      "text": "LOWER DOWN",
+      "x": 0.5,
+      "y": 0.12,
+      "style": "dark",
+      "size": 32,
+      "at": null
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
     "at": [
      "minute"
-    ]
+    ],
+    "zoom": 1.0
    },
    "source": "FAA AIM 5-3-8"
   },
@@ -328,41 +1620,155 @@
    "id": "s23",
    "text": "And when several planes wait, they're stacked, each one a thousand feet above the next, peeled off from the bottom one at a time.",
    "visual": {
-    "type": "holding",
-    "mode": "stack",
+    "type": "illo",
+    "set": "sky",
+    "props": [
+     {
+      "kind": "track",
+      "x": 0.5,
+      "y": 0.22,
+      "w": 0.5,
+      "h": 0.14
+     },
+     {
+      "kind": "track",
+      "x": 0.5,
+      "y": 0.44,
+      "w": 0.5,
+      "h": 0.14
+     },
+     {
+      "kind": "track",
+      "x": 0.5,
+      "y": 0.66,
+      "w": 0.5,
+      "h": 0.14
+     },
+     {
+      "kind": "jet",
+      "x": 0.45,
+      "y": 0.17,
+      "s": 0.5
+     },
+     {
+      "kind": "jet",
+      "x": 0.55,
+      "y": 0.39,
+      "s": 0.5,
+      "flip": true
+     },
+     {
+      "kind": "jet",
+      "x": 0.45,
+      "y": 0.61,
+      "s": 0.5
+     }
+    ],
+    "labels": [
+     {
+      "text": "+1,000 FT",
+      "x": 0.88,
+      "y": 0.33,
+      "style": "tag",
+      "size": 30,
+      "at": 0
+     },
+     {
+      "text": "+1,000 FT",
+      "x": 0.88,
+      "y": 0.55,
+      "style": "tag",
+      "size": 30,
+      "at": 0
+     },
+     {
+      "text": "FIRST OUT: THE BOTTOM ONE",
+      "x": 0.5,
+      "y": 0.87,
+      "style": "sign",
+      "size": 32,
+      "at": 1
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
     "at": [
      "stacked",
      "peeled"
-    ]
+    ],
+    "zoom": 1.0
    }
   },
   {
    "id": "s24",
    "text": "Often the smarter move happens before takeoff: keep the plane at the gate, where waiting doesn't burn fuel in the air.",
    "visual": {
-    "type": "holding",
-    "mode": "gate"
+    "type": "illo",
+    "set": "gate",
+    "people": [
+     {
+      "x": 0.86,
+      "look": "juno",
+      "pose": "pointl",
+      "expr": "smirk",
+      "h": 0.56,
+      "base": 0.99
+     }
+    ],
+    "labels": [
+     {
+      "text": "WAIT AT THE GATE\n= NO FUEL BURNED IN THE AIR",
+      "x": 0.36,
+      "y": 0.68,
+      "style": "sign",
+      "size": 30,
+      "at": null
+     }
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "b1",
    "text": "So how busy can it get? In 2025, the FAA handled more than seventeen million flights, its busiest year in over fifteen years.",
    "visual": {
-    "type": "calendar",
-    "chapter": "PART 5 · THE BUSIEST DAY",
-    "cal": [
-     "2025",
-     "17M+",
-     "FLIGHTS"
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "juno",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
     ],
-    "value": 17.2,
-    "fmt": "{:.1f}M",
-    "label": "FLIGHTS IN 2025",
-    "sub": "BUSIEST YEAR IN 15+ YEARS",
+    "board": {
+     "kind": "big",
+     "value": "17 MILLION+",
+     "sub": "FLIGHTS IN 2025 · FAA'S BUSIEST YEAR IN 15+ YEARS",
+     "color": [
+      70,
+      120,
+      200
+     ],
+     "at": [
+      1
+     ]
+    },
     "at": [
      "busy",
      "handled"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "FAA, 8 Jan 2026"
   },
@@ -370,19 +1776,39 @@
    "id": "b2",
    "text": "The single busiest day was Thursday, July seventeenth: fifty-six thousand, six hundred seventy-six flights.",
    "visual": {
-    "type": "calendar",
-    "cal": [
-     "JULY",
-     "17",
-     "THURSDAY, 2025"
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "juno",
+      "pose": "point",
+      "expr": "surprised",
+      "h": 0.6,
+      "base": 0.98
+     }
     ],
-    "value": 56676,
-    "label": "FLIGHTS IN ONE DAY",
-    "sub": "BUSIEST DAY OF 2025",
+    "board": {
+     "kind": "big",
+     "value": "56,676",
+     "sub": "FLIGHTS ON THURSDAY, JULY 17, 2025 · BUSIEST DAY",
+     "color": [
+      230,
+      80,
+      80
+     ],
+     "at": [
+      1
+     ]
+    },
     "at": [
      "busiest",
      "Thursday"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "FAA, 8 Jan 2026"
   },
@@ -390,22 +1816,62 @@
    "id": "b3",
    "text": "That's almost thirty percent more than an average day, squeezed through the same sky, the same runways, and the same controllers.",
    "visual": {
-    "type": "bars",
-    "items": [
-     [
-      "AVERAGE DAY",
-      44360,
-      "w"
-     ],
-     [
-      "JULY 17, 2025",
-      56676,
-      "g"
-     ]
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "juno",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
     ],
-    "fmt": "{:,.0f}",
-    "title": "FLIGHTS HANDLED IN A DAY",
-    "chip": "+28% · OUR MATH"
+    "board": {
+     "kind": "bars",
+     "title": "FLIGHTS IN ONE DAY",
+     "items": [
+      [
+       "AVERAGE DAY",
+       44000,
+       [
+        196,
+        196,
+        204
+       ],
+       "~44,000"
+      ],
+      [
+       "JULY 17, 2025",
+       56676,
+       [
+        230,
+        80,
+        80
+       ],
+       "56,676"
+      ]
+     ],
+     "at": [
+      null,
+      null
+     ]
+    },
+    "labels": [
+     {
+      "text": "~30% MORE",
+      "x": 0.62,
+      "y": 0.76,
+      "style": "burst",
+      "size": 34,
+      "at": null
+     }
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "FAA (our math)"
   },
@@ -413,22 +1879,137 @@
    "id": "b4",
    "text": "Summer is the hardest: more flights, and afternoon thunderstorms that close whole chunks of sky, so traffic has to squeeze around them.",
    "visual": {
-    "type": "storm",
+    "type": "illo",
+    "set": "sky",
+    "props": [
+     {
+      "kind": "storm",
+      "x": 0.5,
+      "y": 0.55,
+      "s": 1.6
+     },
+     {
+      "kind": "jet",
+      "x": 0.18,
+      "y": 0.4,
+      "s": 0.6
+     },
+     {
+      "kind": "jet",
+      "x": 0.84,
+      "y": 0.72,
+      "s": 0.6,
+      "flip": true
+     }
+    ],
+    "labels": [
+     {
+      "text": "SUMMER THUNDERSTORMS\nCLOSE CHUNKS OF SKY",
+      "x": 0.5,
+      "y": 0.86,
+      "style": "red",
+      "size": 32,
+      "at": 0
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
     "at": [
      "thunderstorms"
-    ]
+    ],
+    "zoom": 1.0
    }
   },
   {
    "id": "b5",
    "text": "And people? The record for travelers screened at US airports in one day is three point one three million, on the Sunday after Thanksgiving, 2025.",
    "visual": {
-    "type": "crowd",
-    "value": 3.13,
-    "sub": "SUNDAY AFTER THANKSGIVING 2025 · TSA",
+    "type": "illo",
+    "set": "checkin",
+    "people": [
+     {
+      "x": 0.12,
+      "look": "fan",
+      "pose": "idle",
+      "expr": "happy",
+      "h": 0.38,
+      "base": 0.95
+     },
+     {
+      "x": 0.25,
+      "look": "fan2",
+      "pose": "idle",
+      "expr": "normal",
+      "h": 0.38,
+      "base": 0.95
+     },
+     {
+      "x": 0.38,
+      "look": "suit",
+      "pose": "idle",
+      "expr": "worried",
+      "h": 0.38,
+      "base": 0.95
+     },
+     {
+      "x": 0.51,
+      "look": "fan3",
+      "pose": "idle",
+      "expr": "surprised",
+      "h": 0.38,
+      "base": 0.95
+     },
+     {
+      "x": 0.64,
+      "look": "old",
+      "pose": "idle",
+      "expr": "normal",
+      "h": 0.38,
+      "base": 0.95
+     },
+     {
+      "x": 0.77,
+      "look": "kid",
+      "pose": "idle",
+      "expr": "happy",
+      "h": 0.38,
+      "base": 0.95
+     },
+     {
+      "x": 0.9,
+      "look": "juno",
+      "pose": "pointl",
+      "expr": "surprised",
+      "h": 0.5,
+      "base": 0.99
+     }
+    ],
+    "labels": [
+     {
+      "text": "RECORD: 3.13M\nSCREENED IN ONE DAY",
+      "x": 0.5,
+      "y": 0.48,
+      "style": "burst",
+      "size": 34,
+      "at": 0
+     },
+     {
+      "text": "SUNDAY AFTER THANKSGIVING 2025",
+      "x": 0.5,
+      "y": 0.9,
+      "style": "dark",
+      "size": 26,
+      "at": null
+     }
+    ],
     "at": [
      "record"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "TSA via AP (reported)"
   },
@@ -436,19 +2017,192 @@
    "id": "c1",
    "text": "Which raises a question: who's watching all of this?",
    "visual": {
-    "type": "controller",
-    "chapter": "PART 6 · WHY THERE AREN'T ENOUGH CONTROLLERS"
+    "type": "illo",
+    "set": "radar",
+    "props": [
+     {
+      "kind": "blip",
+      "x": 0.623,
+      "y": 0.412,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.588,
+      "y": 0.395,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.682,
+      "y": 0.401,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.718,
+      "y": 0.253,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.625,
+      "y": 0.268,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.568,
+      "y": 0.33,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.636,
+      "y": 0.406,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.648,
+      "y": 0.572,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.674,
+      "y": 0.175,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.634,
+      "y": 0.277,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.586,
+      "y": 0.506,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.607,
+      "y": 0.142,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.644,
+      "y": 0.313,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.543,
+      "y": 0.244,
+      "s": 0.9
+     }
+    ],
+    "people": [
+     {
+      "x": 0.42,
+      "look": "atc",
+      "pose": "idle",
+      "expr": "talk",
+      "h": 0.36,
+      "base": 0.86,
+      "behind": true
+     },
+     {
+      "x": 0.82,
+      "look": "atc2",
+      "pose": "idle",
+      "expr": "normal",
+      "h": 0.36,
+      "base": 0.86,
+      "behind": true
+     },
+     {
+      "x": 0.14,
+      "look": "juno",
+      "pose": "think",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "labels": [
+     {
+      "text": "WHO'S WATCHING?",
+      "x": 0.62,
+      "y": 0.72,
+      "style": "sign",
+      "size": 38,
+      "at": null
+     }
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "c2",
    "text": "As of spring 2026, the FAA had about eleven thousand fully certified controllers. Its own target is more than twelve and a half thousand.",
    "visual": {
-    "type": "headcount",
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "juno",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "bars",
+     "title": "FAA CERTIFIED CONTROLLERS · SPRING 2026",
+     "items": [
+      [
+       "ON THE JOB",
+       11000,
+       [
+        70,
+        120,
+        200
+       ],
+       "~11,000"
+      ],
+      [
+       "FAA'S OWN TARGET",
+       12500,
+       [
+        100,
+        190,
+        110
+       ],
+       "12,500+"
+      ]
+     ],
+     "at": [
+      0,
+      1
+     ]
+    },
     "at": [
      "FAA",
      "target"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "FAA workforce plan 2026–2028"
   },
@@ -456,12 +2210,41 @@
    "id": "c3",
    "text": "Why not just hire more? Because it takes years to fully train one. Several years of classes, simulators, and supervised work on live traffic.",
    "visual": {
-    "type": "pipeline",
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "juno",
+      "pose": "present",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "list",
+     "title": "YEARS TO TRAIN ONE CONTROLLER",
+     "items": [
+      "Classes",
+      "Simulators",
+      "Supervised work on live traffic"
+     ],
+     "at": [
+      0,
+      1,
+      2
+     ]
+    },
     "at": [
      "classes",
      "simulators",
      "supervised"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "CBS News (reported)"
   },
@@ -469,15 +2252,40 @@
    "id": "c4",
    "text": "Many trainees never make it to the end, and at the other end, the law says controllers must retire at fifty-six.",
    "visual": {
-    "type": "pipeline",
-    "drops": true,
-    "retire": true,
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "juno",
+      "pose": "point",
+      "expr": "worried",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "list",
+     "title": "WHY THE GAP IS HARD TO CLOSE",
+     "items": [
+      "Many trainees never finish",
+      "By law, controllers retire at 56"
+     ],
+     "at": [
+      null,
+      3
+     ]
+    },
     "at": [
      null,
      null,
      null,
      "law"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "FAA CAMI (retirement at 56)"
   },
@@ -485,13 +2293,32 @@
    "id": "c5",
    "text": "The FAA hired more than two thousand trainees in 2025, the most since 2008. But with people leaving, even that isn't expected to close the gap quickly.",
    "visual": {
-    "type": "bignum",
-    "value": 2028,
-    "fmt": "{:,.0f}",
-    "label": "CONTROLLER TRAINEES HIRED · FY2025",
-    "sub": "MOST SINCE 2008 · FAA",
-    "color": "g",
-    "count": 1.6
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "juno",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "big",
+     "value": "2,000+",
+     "sub": "TRAINEES HIRED IN 2025 · MOST SINCE 2008",
+     "color": [
+      100,
+      190,
+      110
+     ]
+    },
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "FAA; Flying (reported)"
   },
@@ -499,24 +2326,108 @@
    "id": "c6",
    "text": "So a lot of controllers work overtime. And when a facility is short-staffed, the fix is simple and frustrating: fewer planes are let through, which is one reason your flight can be delayed on a clear, sunny day.",
    "visual": {
-    "type": "delayboard"
+    "type": "illo",
+    "set": "gate",
+    "people": [
+     {
+      "x": 0.86,
+      "look": "juno",
+      "pose": "shrug",
+      "expr": "worried",
+      "h": 0.56,
+      "base": 0.99
+     },
+     {
+      "x": 0.14,
+      "look": "fan2",
+      "pose": "idle",
+      "expr": "sad",
+      "h": 0.44,
+      "base": 0.93
+     }
+    ],
+    "labels": [
+     {
+      "text": "SHORT-STAFFED\n= FEWER PLANES LET THROUGH",
+      "x": 0.4,
+      "y": 0.68,
+      "style": "red",
+      "size": 30,
+      "at": null
+     },
+     {
+      "text": "DELAYED · SUNNY DAY",
+      "x": 0.4,
+      "y": 0.86,
+      "style": "dark",
+      "size": 28,
+      "at": null
+     }
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s25",
    "text": "Now fly out over the Atlantic, and the radar runs out.",
    "visual": {
-    "type": "ocean",
-    "mode": "coast",
-    "chapter": "PART 7 · NO RADAR OVER THE OCEAN"
+    "type": "illo",
+    "set": "ocean",
+    "props": [
+     {
+      "kind": "jet",
+      "x": 0.5,
+      "y": 0.42,
+      "s": 1.0
+     }
+    ],
+    "labels": [
+     {
+      "text": "OVER THE ATLANTIC: NO RADAR",
+      "x": 0.5,
+      "y": 0.12,
+      "style": "red",
+      "size": 38,
+      "at": null
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    }
   },
   {
    "id": "s26",
    "text": "For decades, controllers there worked partly blind, using position reports that came roughly every fourteen minutes.",
    "visual": {
-    "type": "ocean",
-    "mode": "reports"
+    "type": "illo",
+    "set": "ocean",
+    "props": [
+     {
+      "kind": "jet",
+      "x": 0.5,
+      "y": 0.42,
+      "s": 1.0
+     }
+    ],
+    "labels": [
+     {
+      "text": "POSITION REPORT\n≈ EVERY 14 MIN",
+      "x": 0.5,
+      "y": 0.82,
+      "style": "sign",
+      "size": 36,
+      "at": null
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    },
    "source": "reported"
   },
@@ -524,8 +2435,57 @@
    "id": "s27",
    "text": "So the ocean got its own invisible highways: a fresh set of parallel tracks, drawn every day around the winds.",
    "visual": {
-    "type": "ocean",
-    "mode": "tracks"
+    "type": "illo",
+    "set": "ocean",
+    "props": [
+     {
+      "kind": "dash",
+      "x": 0.5,
+      "y": 0.2,
+      "w": 1.0,
+      "text": "TRACK A"
+     },
+     {
+      "kind": "dash",
+      "x": 0.5,
+      "y": 0.32,
+      "w": 1.0,
+      "text": "TRACK B"
+     },
+     {
+      "kind": "dash",
+      "x": 0.5,
+      "y": 0.44,
+      "w": 1.0,
+      "text": "TRACK C"
+     },
+     {
+      "kind": "jet",
+      "x": 0.3,
+      "y": 0.32,
+      "s": 0.6
+     },
+     {
+      "kind": "jet",
+      "x": 0.7,
+      "y": 0.44,
+      "s": 0.6
+     }
+    ],
+    "labels": [
+     {
+      "text": "NEW TRACKS DRAWN EVERY DAY\nAROUND THE WINDS",
+      "x": 0.5,
+      "y": 0.82,
+      "style": "sign",
+      "size": 32,
+      "at": null
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    },
    "source": "NAV CANADA / NATS"
   },
@@ -533,11 +2493,39 @@
    "id": "s28",
    "text": "Since 2019, satellites have changed the game, picking up a plane's position about every eight seconds.",
    "visual": {
-    "type": "ocean",
-    "mode": "sat",
+    "type": "illo",
+    "set": "ocean",
+    "props": [
+     {
+      "kind": "satellite",
+      "x": 0.78,
+      "y": 0.2,
+      "s": 1.4
+     },
+     {
+      "kind": "jet",
+      "x": 0.4,
+      "y": 0.46,
+      "s": 0.9
+     }
+    ],
+    "labels": [
+     {
+      "text": "SINCE 2019: POSITION\n≈ EVERY 8 SECONDS",
+      "x": 0.5,
+      "y": 0.82,
+      "style": "burst",
+      "size": 34,
+      "at": 0
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
     "at": [
      "satellites"
-    ]
+    ],
+    "zoom": 1.0
    },
    "source": "NAV CANADA (reported)"
   },
@@ -545,20 +2533,103 @@
    "id": "s29",
    "text": "And if everything else fails, the planes can talk to each other.",
    "visual": {
-    "type": "tcas",
-    "mode": "talk",
-    "chapter": "PART 8 · THE LAST LINE OF DEFENSE"
+    "type": "illo",
+    "set": "sky",
+    "props": [
+     {
+      "kind": "jet",
+      "x": 0.28,
+      "y": 0.45,
+      "s": 0.8
+     },
+     {
+      "kind": "jet",
+      "x": 0.72,
+      "y": 0.55,
+      "s": 0.8,
+      "flip": true
+     }
+    ],
+    "labels": [
+     {
+      "text": "PLANES TALK\nTO EACH OTHER",
+      "x": 0.5,
+      "y": 0.82,
+      "style": "sign",
+      "size": 36,
+      "at": null
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    }
   },
   {
    "id": "s30",
    "text": "A system called TCAS watches the planes nearby. If two get too close, it gives one pilot \"climb\" and the other \"descend\".",
    "visual": {
-    "type": "tcas",
-    "mode": "ra",
+    "type": "illo",
+    "set": "sky",
+    "props": [
+     {
+      "kind": "jet",
+      "x": 0.28,
+      "y": 0.45,
+      "s": 0.8
+     },
+     {
+      "kind": "jet",
+      "x": 0.72,
+      "y": 0.55,
+      "s": 0.8,
+      "flip": true
+     }
+    ],
+    "labels": [
+     {
+      "text": "TCAS",
+      "x": 0.5,
+      "y": 0.12,
+      "style": "dark",
+      "size": 40,
+      "at": null
+     },
+     {
+      "text": "CLIMB! ↑",
+      "x": 0.28,
+      "y": 0.24,
+      "style": "tag",
+      "size": 40,
+      "at": 0,
+      "color": [
+       200,
+       245,
+       200
+      ]
+     },
+     {
+      "text": "DESCEND! ↓",
+      "x": 0.72,
+      "y": 0.8,
+      "style": "tag",
+      "size": 40,
+      "at": 0,
+      "color": [
+       255,
+       210,
+       200
+      ]
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
     "at": [
      "climb"
-    ]
+    ],
+    "zoom": 1.0
    },
    "source": "FAA AC 120-55C"
   },
@@ -566,11 +2637,40 @@
    "id": "s31",
    "text": "In the US it's been required on airliners since the early nineteen-nineties.",
    "visual": {
-    "type": "tcas",
-    "mode": "stamp",
+    "type": "illo",
+    "set": "sky",
+    "props": [
+     {
+      "kind": "jet",
+      "x": 0.3,
+      "y": 0.45,
+      "s": 0.8
+     },
+     {
+      "kind": "jet",
+      "x": 0.72,
+      "y": 0.62,
+      "s": 0.8,
+      "flip": true
+     }
+    ],
+    "labels": [
+     {
+      "text": "TCAS: REQUIRED ON US AIRLINERS\nSINCE THE EARLY 1990s",
+      "x": 0.5,
+      "y": 0.86,
+      "style": "sign",
+      "size": 32,
+      "at": 0
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
     "at": [
      "required"
-    ]
+    ],
+    "zoom": 1.0
    },
    "source": "Flight Safety Foundation (reported)"
   },
@@ -578,42 +2678,132 @@
    "id": "s32",
    "text": "Floors, bubbles, a relay of controllers, and a computer as a final safety net. That's why a sky this busy stays this safe.",
    "visual": {
-    "type": "threeideas",
-    "labels": [
-     "FLOORS",
-     "BUBBLES",
-     "THE RELAY",
-     "TCAS"
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "juno",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
     ],
+    "board": {
+     "kind": "list",
+     "title": "WHY A BUSY SKY STAYS SAFE",
+     "items": [
+      "Floors",
+      "Bubbles",
+      "A relay of controllers",
+      "A computer safety net"
+     ],
+     "at": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
     "at": [
      "Floors",
      "bubbles",
      "relay",
      "computer"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s33",
    "text": "Next time you look up and see two contrails crossing, remember: they're probably a thousand feet apart, and someone's watching both.",
    "visual": {
-    "type": "tcas",
-    "mode": "cross",
+    "type": "illo",
+    "set": "sky",
+    "props": [
+     {
+      "kind": "jet",
+      "x": 0.3,
+      "y": 0.35,
+      "s": 0.7
+     },
+     {
+      "kind": "jet",
+      "x": 0.7,
+      "y": 0.55,
+      "s": 0.7,
+      "flip": true
+     }
+    ],
+    "labels": [
+     {
+      "text": "~1,000 FT APART",
+      "x": 0.3,
+      "y": 0.5,
+      "style": "burst",
+      "size": 36,
+      "at": 0
+     },
+     {
+      "text": "SOMEONE'S WATCHING BOTH",
+      "x": 0.5,
+      "y": 0.86,
+      "style": "dark",
+      "size": 32,
+      "at": null
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
     "at": [
      "probably"
-    ]
+    ],
+    "zoom": 1.0
    }
   },
   {
    "id": "s34",
    "text": "Follow Runway Logic for more of the hidden systems behind flying.",
    "visual": {
-    "type": "title",
-    "lines": [
-     "RUNWAY LOGIC"
+    "type": "illo",
+    "set": "apron",
+    "props": [
+     {
+      "kind": "tower",
+      "x": 0.84,
+      "y": 0.6,
+      "s": 1.2
+     }
     ],
-    "accent": 0,
-    "sub": "THE HIDDEN SYSTEMS BEHIND FLYING"
+    "people": [
+     {
+      "x": 0.16,
+      "look": "juno",
+      "pose": "wave",
+      "expr": "happy",
+      "h": 0.5,
+      "base": 0.99
+     }
+    ],
+    "labels": [
+     {
+      "text": "FOLLOW\nRUNWAY LOGIC",
+      "x": 0.5,
+      "y": 0.16,
+      "style": "red",
+      "size": 40,
+      "at": null
+     }
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   }
  ],
@@ -672,5 +2862,7 @@
     "pill": "y"
    }
   ]
- }
+ },
+ "callouts": false,
+ "brand_mark": false
 }

@@ -32,36 +32,124 @@
   "theaters",
   "ticket"
  ],
- "callouts_numeric": true,
+ "callouts_numeric": false,
  "max_still": 4.0,
  "mascot": {
-  "on": true,
-  "height": 235
+  "on": false
  },
  "scenes": [
   {
    "id": "h1",
    "text": "Here's a strange truth about movie theaters. The movie isn't really what they're selling.",
    "visual": {
-    "type": "cinema",
-    "glow_at": 2.0,
+    "type": "illo",
+    "set": "concession",
+    "people": [
+     {
+      "x": 0.2,
+      "look": "host",
+      "pose": "hold",
+      "expr": "smirk",
+      "h": 0.5,
+      "base": 0.97,
+      "hold": "popcorn"
+     },
+     {
+      "x": 0.86,
+      "look": "worker",
+      "pose": "present",
+      "expr": "smirk",
+      "h": 0.44,
+      "base": 0.66,
+      "behind": true
+     }
+    ],
+    "props": [
+     {
+      "kind": "soda",
+      "x": 0.45,
+      "y": 0.51,
+      "s": 1.0
+     },
+     {
+      "kind": "popcorn",
+      "x": 0.53,
+      "y": 0.51,
+      "s": 0.8
+     }
+    ],
+    "labels": [
+     {
+      "text": "THE MOVIE ISN'T\nTHE PRODUCT",
+      "x": 0.42,
+      "y": 0.74,
+      "style": "burst",
+      "size": 40,
+      "at": 1
+     }
+    ],
     "at": [
      null,
      "selling"
     ],
-    "tag": "talk"
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "h2",
    "text": "For every dollar you spend on popcorn and soda at AMC, America's biggest theater chain, the food and drinks themselves cost about nineteen cents.",
    "visual": {
-    "type": "coinsplit",
+    "type": "illo",
+    "set": "boardroom",
+    "people": [
+     {
+      "x": 0.16,
+      "look": "host",
+      "pose": "point",
+      "expr": "talk",
+      "h": 0.62,
+      "base": 0.95
+     }
+    ],
+    "board": {
+     "kind": "split",
+     "title": "EVERY $1 OF POPCORN & SODA AT AMC",
+     "parts": [
+      [
+       "FOOD & DRINK COST",
+       19,
+       [
+        240,
+        180,
+        60
+       ]
+      ],
+      [
+       "EVERYTHING ELSE",
+       81,
+       [
+        100,
+        190,
+        110
+       ]
+      ]
+     ],
+     "at": [
+      1,
+      1
+     ]
+    },
     "at": [
      null,
      "food"
     ],
-    "caption": "PER $1 OF POPCORN & SODA AT AMC"
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "AMC 10-Q, 9 months 2024 (our math)"
   },
@@ -69,15 +157,53 @@
    "id": "h3",
    "text": "And your ticket? Roughly half of that money leaves the building.",
    "visual": {
-    "type": "tickettear",
-    "price": "$11.56",
+    "type": "illo",
+    "set": "boxoffice",
+    "people": [
+     {
+      "x": 0.4,
+      "look": "worker2",
+      "pose": "idle",
+      "expr": "happy",
+      "h": 0.17,
+      "base": 0.635,
+      "behind": true
+     },
+     {
+      "x": 0.17,
+      "look": "fan",
+      "pose": "hold",
+      "expr": "happy",
+      "h": 0.46,
+      "base": 0.97,
+      "hold": "ticket"
+     },
+     {
+      "x": 0.86,
+      "look": "host",
+      "pose": "pointl",
+      "expr": "surprised",
+      "h": 0.5,
+      "base": 0.97
+     }
+    ],
+    "labels": [
+     {
+      "text": "~HALF LEAVES\nTHE BUILDING",
+      "x": 0.18,
+      "y": 0.4,
+      "style": "red",
+      "size": 36,
+      "at": 0
+     }
+    ],
     "at": [
      "half"
     ],
-    "labels": [
-     "~51¢ STAYS",
-     "~49¢ TO THE STUDIO"
-    ]
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "AMC 10-Q, 9 months 2024 (our math)"
   },
@@ -85,49 +211,216 @@
    "id": "h4",
    "text": "So who really gets your money at the movies? And why does a theater with a packed snack bar still lose money?",
    "visual": {
-    "type": "lobby",
-    "qmarks": 2,
+    "type": "illo",
+    "set": "lobby",
+    "people": [
+     {
+      "x": 0.2,
+      "look": "fan2",
+      "pose": "shrug",
+      "expr": "worried",
+      "h": 0.46,
+      "base": 0.97
+     },
+     {
+      "x": 0.5,
+      "look": "host",
+      "pose": "think",
+      "expr": "worried",
+      "h": 0.44,
+      "base": 0.97
+     },
+     {
+      "x": 0.8,
+      "look": "fan3",
+      "pose": "idle",
+      "expr": "surprised",
+      "h": 0.46,
+      "base": 0.97
+     }
+    ],
+    "labels": [
+     {
+      "text": "WHO GETS\nYOUR MONEY?",
+      "x": 0.3,
+      "y": 0.72,
+      "style": "sign",
+      "size": 36,
+      "at": 2
+     },
+     {
+      "text": "PACKED SNACK BAR…\nSTILL LOSING MONEY?",
+      "x": 0.7,
+      "y": 0.72,
+      "style": "red",
+      "size": 32,
+      "at": 3
+     }
+    ],
     "at": [
      null,
      null,
      "who",
      "why"
     ],
-    "tag": "shrug"
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "h5",
    "text": "Let's follow your money, from the ticket booth to the bottom of the popcorn bucket.",
    "visual": {
-    "type": "title",
-    "lines": [
-     "WHERE YOUR",
-     "MOVIE MONEY GOES"
+    "type": "illo",
+    "set": "boxoffice",
+    "people": [
+     {
+      "x": 0.4,
+      "look": "worker2",
+      "pose": "idle",
+      "expr": "happy",
+      "h": 0.17,
+      "base": 0.635,
+      "behind": true
+     },
+     {
+      "x": 0.17,
+      "look": "host",
+      "pose": "wave",
+      "expr": "happy",
+      "h": 0.5,
+      "base": 0.97
+     }
     ],
-    "accent": 1
+    "props": [
+     {
+      "kind": "ticket",
+      "x": 0.83,
+      "y": 0.62,
+      "s": 1.4
+     },
+     {
+      "kind": "popcorn",
+      "x": 0.92,
+      "y": 0.66,
+      "s": 1.2
+     }
+    ],
+    "labels": [
+     {
+      "text": "FOLLOW THE MONEY",
+      "x": 0.84,
+      "y": 0.4,
+      "style": "dark",
+      "size": 34,
+      "at": null
+     }
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s02",
    "text": "Welcome to Behind The Price. Let's start at the box office.",
    "visual": {
-    "type": "booth",
-    "marquee": "NOW SHOWING",
-    "chapter": "PART 1 · THE TICKET"
+    "type": "illo",
+    "set": "boxoffice",
+    "people": [
+     {
+      "x": 0.4,
+      "look": "worker2",
+      "pose": "idle",
+      "expr": "happy",
+      "h": 0.17,
+      "base": 0.635,
+      "behind": true
+     },
+     {
+      "x": 0.17,
+      "look": "host",
+      "pose": "wave",
+      "expr": "happy",
+      "h": 0.5,
+      "base": 0.97
+     }
+    ],
+    "labels": [
+     {
+      "text": "STOP 1:\nTHE BOX OFFICE",
+      "x": 0.83,
+      "y": 0.42,
+      "style": "sign",
+      "size": 36,
+      "at": null
+     }
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s03",
    "text": "In late twenty twenty-four, the average AMC customer paid about eleven dollars and fifty-six cents in admission.",
    "visual": {
-    "type": "bignum",
-    "value": 11.56,
-    "fmt": "${:.2f}",
-    "label": "ADMISSION PER PERSON",
-    "sub": "AMC · Q4 2024",
-    "color": "y",
-    "count": 1.2
+    "type": "illo",
+    "set": "boxoffice",
+    "people": [
+     {
+      "x": 0.4,
+      "look": "worker2",
+      "pose": "idle",
+      "expr": "happy",
+      "h": 0.17,
+      "base": 0.635,
+      "behind": true
+     },
+     {
+      "x": 0.17,
+      "look": "fan",
+      "pose": "hold",
+      "expr": "happy",
+      "h": 0.46,
+      "base": 0.97,
+      "hold": "ticket"
+     },
+     {
+      "x": 0.86,
+      "look": "host",
+      "pose": "pointl",
+      "expr": "talk",
+      "h": 0.5,
+      "base": 0.97
+     }
+    ],
+    "labels": [
+     {
+      "text": "AVERAGE TICKET\n$11.56",
+      "x": 0.18,
+      "y": 0.4,
+      "style": "tag",
+      "size": 38,
+      "at": null
+     },
+     {
+      "text": "AMC · LATE 2024",
+      "x": 0.62,
+      "y": 0.86,
+      "style": "dark",
+      "size": 26,
+      "at": null
+     }
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "AMC Q4 2024 results"
   },
@@ -135,40 +428,119 @@
    "id": "s04",
    "text": "But the theater doesn't keep all of it. The studio that made the film takes a cut, called film rent.",
    "visual": {
-    "type": "tickettear",
-    "price": "$11.56",
+    "type": "illo",
+    "set": "boxoffice",
+    "people": [
+     {
+      "x": 0.4,
+      "look": "worker2",
+      "pose": "idle",
+      "expr": "happy",
+      "h": 0.17,
+      "base": 0.635,
+      "behind": true
+     },
+     {
+      "x": 0.17,
+      "look": "fan",
+      "pose": "hold",
+      "expr": "worried",
+      "h": 0.46,
+      "base": 0.97,
+      "hold": "ticket"
+     },
+     {
+      "x": 0.86,
+      "look": "suit2",
+      "pose": "hold",
+      "expr": "smirk",
+      "h": 0.5,
+      "base": 0.97,
+      "hold": "money",
+      "at": 0
+     }
+    ],
+    "labels": [
+     {
+      "text": "FILM RENT",
+      "x": 0.83,
+      "y": 0.42,
+      "style": "red",
+      "size": 40,
+      "at": 0
+     },
+     {
+      "text": "THE STUDIO'S CUT",
+      "x": 0.18,
+      "y": 0.4,
+      "style": "tag",
+      "size": 32,
+      "at": 0
+     }
+    ],
     "at": [
      "cut"
     ],
-    "labels": [
-     "THE THEATER",
-     "FILM RENT"
-    ]
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s05",
    "text": "In the first nine months of twenty twenty-four, AMC paid studios about forty-nine cents of every admission dollar. Cinemark, another big chain, reported a US film rent rate of fifty-eight percent for twenty twenty-five.",
    "visual": {
-    "type": "bars",
-    "items": [
-     [
-      "AMC · 2024 (9 MONTHS)",
-      48.6,
-      "g"
-     ],
-     [
-      "CINEMARK · US 2025",
-      58.0,
-      "r"
-     ]
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
     ],
-    "fmt": "{:.0f}%",
-    "title": "SHARE OF TICKET MONEY PAID TO STUDIOS",
+    "board": {
+     "kind": "bars",
+     "title": "STUDIO'S SHARE OF TICKET MONEY",
+     "items": [
+      [
+       "AMC · JAN–SEP 2024",
+       49,
+       [
+        70,
+        120,
+        200
+       ],
+       "49%"
+      ],
+      [
+       "CINEMARK US · 2025",
+       58,
+       [
+        230,
+        80,
+        80
+       ],
+       "58%"
+      ]
+     ],
+     "at": [
+      null,
+      1
+     ]
+    },
     "at": [
      null,
      "Cinemark"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "AMC 10-Q 2024 (our math); Cinemark 2025 (reported)"
   },
@@ -176,32 +548,78 @@
    "id": "s06",
    "text": "And the deal usually tilts toward the studio early. The studio's share is often highest in a film's opening weeks, exactly when the crowds are biggest.",
    "visual": {
-    "type": "bars",
-    "items": [
-     [
-      "WEEK 1",
-      60,
-      "r"
-     ],
-     [
-      "WEEK 2",
-      55,
-      "r"
-     ],
-     [
-      "WEEK 3",
-      50,
-      "w"
-     ],
-     [
-      "WEEK 4",
-      45,
-      "w"
-     ]
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
     ],
-    "fmt": "{:.0f}%",
-    "title": "STUDIO SHARE BY WEEK",
-    "chip": "ILLUSTRATIVE · TERMS VARY BY FILM"
+    "board": {
+     "kind": "bars",
+     "title": "STUDIO'S SHARE OVER A FILM'S RUN",
+     "items": [
+      [
+       "OPENING",
+       100,
+       [
+        230,
+        80,
+        80
+       ],
+       "HIGHEST"
+      ],
+      [
+       "WEEK 2",
+       82,
+       [
+        240,
+        180,
+        60
+       ],
+       ""
+      ],
+      [
+       "WEEK 3",
+       68,
+       [
+        240,
+        180,
+        60
+       ],
+       ""
+      ],
+      [
+       "LATER",
+       55,
+       [
+        100,
+        190,
+        110
+       ],
+       "LOWER"
+      ]
+     ]
+    },
+    "labels": [
+     {
+      "text": "ILLUSTRATIVE · TERMS VARY",
+      "x": 0.6,
+      "y": 0.76,
+      "style": "dark",
+      "size": 24,
+      "at": null
+     }
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "Industry practice (reported); bars are an illustration"
   },
@@ -209,44 +627,77 @@
    "id": "s07",
    "text": "So that opening-weekend blockbuster with every seat full? A big part of that ticket money goes straight back to Hollywood.",
    "visual": {
-    "type": "cinema",
-    "full": true,
-    "coins": true,
-    "buckets": false,
+    "type": "illo",
+    "set": "auditorium",
+    "people": [
+     {
+      "x": 0.13,
+      "look": "host",
+      "pose": "point",
+      "expr": "smirk",
+      "h": 0.56,
+      "base": 1.02
+     }
+    ],
+    "labels": [
+     {
+      "text": "SOLD OUT!",
+      "x": 0.5,
+      "y": 0.28,
+      "style": "burst",
+      "size": 50,
+      "at": null
+     },
+     {
+      "text": "A BIG CUT → HOLLYWOOD",
+      "x": 0.62,
+      "y": 0.64,
+      "style": "red",
+      "size": 36,
+      "at": 2
+     }
+    ],
     "at": [
      null,
      null,
      "ticket"
     ],
-    "coins_label": "TO HOLLYWOOD →"
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "t1",
    "text": "And ticket prices themselves? They've climbed for decades. In nineteen seventy-nine, the average American movie ticket cost about two dollars and forty-seven cents.",
    "visual": {
-    "type": "linechart",
-    "points": [
-     [
-      1979,
-      2.47
-     ],
-     [
-      2001,
-      5.66
-     ],
-     [
-      2010,
-      7.89
-     ],
-     [
-      2023,
-      10.78
-     ]
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
     ],
-    "show": 1,
-    "title": "AVERAGE US MOVIE TICKET",
-    "chapter": "PART 2 · 45 YEARS OF TICKET PRICES"
+    "board": {
+     "kind": "big",
+     "value": "$2.47",
+     "sub": "AVERAGE US MOVIE TICKET · 1979",
+     "color": [
+      70,
+      120,
+      200
+     ]
+    },
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "24/7 Wall St. (NATO data, reported)"
   },
@@ -254,27 +705,52 @@
    "id": "t2",
    "text": "By two thousand one, it was about five sixty-six. By twenty ten, about seven eighty-nine. And by twenty twenty-three, an estimated ten seventy-eight.",
    "visual": {
-    "type": "linechart",
-    "points": [
-     [
-      1979,
-      2.47
-     ],
-     [
-      2001,
-      5.66
-     ],
-     [
-      2010,
-      7.89
-     ],
-     [
-      2023,
-      10.78
-     ]
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
     ],
-    "from": 1,
-    "title": "AVERAGE US MOVIE TICKET"
+    "board": {
+     "kind": "line",
+     "title": "AVERAGE US MOVIE TICKET",
+     "points": [
+      [
+       1979,
+       2.47
+      ],
+      [
+       2001,
+       5.66
+      ],
+      [
+       2010,
+       7.89
+      ],
+      [
+       2023,
+       10.78
+      ]
+     ],
+     "fmt": "${:.2f}",
+     "lo": 0,
+     "hi": 12.5,
+     "color": [
+      230,
+      80,
+      80
+     ]
+    },
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "NATO via AARP / CBS; The Numbers 2023 estimate"
   },
@@ -282,45 +758,70 @@
    "id": "t3",
    "text": "That looks like a huge jump. But put nineteen seventy-nine's price through inflation, and it comes to about ten thirty-seven in twenty twenty-three money.",
    "visual": {
-    "type": "linechart",
-    "points": [
-     [
-      1979,
-      2.47
-     ],
-     [
-      2001,
-      5.66
-     ],
-     [
-      2010,
-      7.89
-     ],
-     [
-      2023,
-      10.78
-     ]
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "point",
+      "expr": "surprised",
+      "h": 0.6,
+      "base": 0.98
+     }
     ],
-    "from": 4,
-    "ghost": [
-     [
-      1979,
-      2.47
+    "board": {
+     "kind": "bars",
+     "title": "ADJUSTED FOR INFLATION (2023 DOLLARS)",
+     "items": [
+      [
+       "1979 PRICE",
+       2.47,
+       [
+        196,
+        196,
+        204
+       ],
+       "$2.47"
+      ],
+      [
+       "1979 IN 2023 $",
+       10.37,
+       [
+        70,
+        120,
+        200
+       ],
+       "$10.37"
+      ],
+      [
+       "2023 PRICE",
+       10.78,
+       [
+        230,
+        80,
+        80
+       ],
+       "$10.78"
+      ]
      ],
-     [
-      2023,
-      10.37
+     "at": [
+      null,
+      4,
+      4
      ]
-    ],
-    "ghost_label": "1979 PRICE + INFLATION ($10.37)",
-    "title": "AVERAGE US MOVIE TICKET",
+    },
     "at": [
      null,
      null,
      null,
      null,
      "inflation"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "BLS CPI-U (our math)"
   },
@@ -328,65 +829,222 @@
    "id": "t4",
    "text": "So after inflation, tickets cost only a little more than they did forty-five years ago. The bigger money was always somewhere else: the snack bar.",
    "visual": {
-    "type": "statement",
-    "lines": [
-     "AFTER INFLATION:",
-     "ALMOST THE SAME PRICE"
+    "type": "illo",
+    "set": "concession",
+    "people": [
+     {
+      "x": 0.2,
+      "look": "host",
+      "pose": "point",
+      "expr": "smirk",
+      "h": 0.5,
+      "base": 0.97
+     },
+     {
+      "x": 0.86,
+      "look": "worker",
+      "pose": "present",
+      "expr": "smirk",
+      "h": 0.44,
+      "base": 0.66,
+      "behind": true
+     }
     ],
-    "accent": 1,
+    "labels": [
+     {
+      "text": "TICKETS: ONLY A LITTLE MORE",
+      "x": 0.42,
+      "y": 0.74,
+      "style": "dark",
+      "size": 30,
+      "at": null
+     },
+     {
+      "text": "THE REAL MONEY\nIS HERE",
+      "x": 0.6,
+      "y": 0.55,
+      "style": "burst",
+      "size": 36,
+      "at": 1
+     }
+    ],
     "at": [
      null,
      "little"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s08",
    "text": "Now walk ten steps to the concession stand. Here, the math flips.",
    "visual": {
-    "type": "lobby",
-    "focus": "counter",
+    "type": "illo",
+    "set": "concession",
+    "people": [
+     {
+      "x": 0.2,
+      "look": "host",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.5,
+      "base": 0.97
+     },
+     {
+      "x": 0.86,
+      "look": "worker",
+      "pose": "present",
+      "expr": "smirk",
+      "h": 0.44,
+      "base": 0.66,
+      "behind": true
+     }
+    ],
+    "labels": [
+     {
+      "text": "STOP 2:\nTHE SNACK BAR",
+      "x": 0.42,
+      "y": 0.74,
+      "style": "sign",
+      "size": 36,
+      "at": null
+     },
+     {
+      "text": "THE MATH FLIPS",
+      "x": 0.6,
+      "y": 0.55,
+      "style": "burst",
+      "size": 34,
+      "at": 1
+     }
+    ],
     "at": [
      null,
      "concession"
     ],
-    "chapter": "PART 3 · THE POPCORN"
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s09",
    "text": "Food and drinks belong to the theater. No studio takes a cut.",
    "visual": {
-    "type": "nocut",
-    "caption": "FOOD & DRINKS BELONG TO THE THEATER",
+    "type": "illo",
+    "set": "concession",
+    "people": [
+     {
+      "x": 0.2,
+      "look": "suit2",
+      "pose": "shrug",
+      "expr": "sad",
+      "h": 0.5,
+      "base": 0.97
+     },
+     {
+      "x": 0.86,
+      "look": "worker",
+      "pose": "present",
+      "expr": "laugh",
+      "h": 0.44,
+      "base": 0.66,
+      "behind": true
+     }
+    ],
+    "props": [
+     {
+      "kind": "popcorn",
+      "x": 0.53,
+      "y": 0.51,
+      "s": 0.8
+     }
+    ],
+    "labels": [
+     {
+      "text": "NO STUDIO CUT",
+      "x": 0.42,
+      "y": 0.74,
+      "style": "red",
+      "size": 40,
+      "at": 0
+     },
+     {
+      "text": "100% THE THEATER'S",
+      "x": 0.62,
+      "y": 0.56,
+      "style": "tag",
+      "size": 30,
+      "at": 0
+     }
+    ],
     "at": [
      "studio"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s10",
    "text": "And the ingredients are cheap. In the first nine months of twenty twenty-four, AMC spent about two hundred twenty-three million dollars on food and drink costs, against nearly one point two billion dollars in food and beverage sales.",
    "visual": {
-    "type": "bars",
-    "items": [
-     [
-      "FOOD & DRINK SALES",
-      1178.7,
-      "g"
-     ],
-     [
-      "FOOD & DRINK COSTS",
-      222.6,
-      "r"
-     ]
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
     ],
-    "fmt": "${:,.0f}M",
-    "title": "AMC · FIRST 9 MONTHS OF 2024",
+    "board": {
+     "kind": "bars",
+     "title": "AMC FOOD & DRINK · JAN–SEP 2024",
+     "items": [
+      [
+       "SALES",
+       1179,
+       [
+        100,
+        190,
+        110
+       ],
+       "$1.18B"
+      ],
+      [
+       "INGREDIENT COSTS",
+       223,
+       [
+        240,
+        180,
+        60
+       ],
+       "$223M"
+      ]
+     ],
+     "at": [
+      null,
+      1
+     ]
+    },
     "at": [
      null,
      "against"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "AMC 10-Q, 9 months 2024"
   },
@@ -394,12 +1052,54 @@
    "id": "s11",
    "text": "That's about nineteen cents of cost for every dollar of popcorn, soda and candy.",
    "visual": {
-    "type": "coinsplit",
-    "caption": "PER $1 OF POPCORN, SODA & CANDY",
+    "type": "illo",
+    "set": "boardroom",
+    "people": [
+     {
+      "x": 0.16,
+      "look": "host",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.62,
+      "base": 0.95
+     }
+    ],
+    "board": {
+     "kind": "split",
+     "title": "EVERY $1 OF POPCORN, SODA & CANDY",
+     "parts": [
+      [
+       "INGREDIENTS",
+       19,
+       [
+        240,
+        180,
+        60
+       ]
+      ],
+      [
+       "THE OTHER 81¢",
+       81,
+       [
+        100,
+        190,
+        110
+       ]
+      ]
+     ],
+     "at": [
+      1,
+      1
+     ]
+    },
     "at": [
      null,
      "19"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "AMC 10-Q, 9 months 2024 (our math)"
   },
@@ -407,31 +1107,107 @@
    "id": "s12",
    "text": "Of course, the other eighty-one cents isn't all profit. It still pays for staff, rent and electricity. But next to the ticket, it's a much richer slice.",
    "visual": {
-    "type": "list",
-    "title": "THE 81¢ ISN'T ALL PROFIT",
-    "items": [
-     "STAFF",
-     "RENT",
-     "ELECTRICITY"
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "present",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
     ],
+    "board": {
+     "kind": "list",
+     "title": "THE OTHER 81¢ STILL PAYS FOR…",
+     "items": [
+      "Staff",
+      "Rent",
+      "Electricity"
+     ],
+     "at": [
+      0,
+      1,
+      2
+     ]
+    },
     "at": [
      "staff",
      "rent",
      "electricity"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s13",
    "text": "Now look at it per person. In late twenty twenty-four, the average AMC customer spent about seven dollars and fifteen cents on food and drinks.",
    "visual": {
-    "type": "bignum",
-    "value": 7.15,
-    "fmt": "${:.2f}",
-    "label": "FOOD & DRINK PER PERSON",
-    "sub": "AMC · Q4 2024",
-    "color": "g",
-    "count": 1.2
+    "type": "illo",
+    "set": "concession",
+    "people": [
+     {
+      "x": 0.2,
+      "look": "fan",
+      "pose": "hold",
+      "expr": "happy",
+      "h": 0.48,
+      "base": 0.97,
+      "hold": "popcorn"
+     },
+     {
+      "x": 0.86,
+      "look": "worker",
+      "pose": "present",
+      "expr": "smirk",
+      "h": 0.44,
+      "base": 0.66,
+      "behind": true
+     },
+     {
+      "x": 0.68,
+      "look": "host",
+      "pose": "pointl",
+      "expr": "talk",
+      "h": 0.5,
+      "base": 0.97
+     }
+    ],
+    "props": [
+     {
+      "kind": "soda",
+      "x": 0.45,
+      "y": 0.51,
+      "s": 1.0
+     }
+    ],
+    "labels": [
+     {
+      "text": "$7.15 ON SNACKS",
+      "x": 0.36,
+      "y": 0.74,
+      "style": "tag",
+      "size": 36,
+      "at": null
+     },
+     {
+      "text": "PER CUSTOMER · AMC · LATE 2024",
+      "x": 0.6,
+      "y": 0.9,
+      "style": "dark",
+      "size": 24,
+      "at": null
+     }
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "AMC Q4 2024 results"
   },
@@ -439,25 +1215,56 @@
    "id": "s14",
    "text": "After film rent, the theater keeps roughly half of that eleven fifty-six ticket. After ingredients, it keeps most of the seven fifteen in snacks.",
    "visual": {
-    "type": "coinstacks",
-    "items": [
-     [
-      "TICKET, AFTER FILM RENT",
-      5.94,
-      "w"
-     ],
-     [
-      "SNACKS, AFTER INGREDIENTS",
-      5.8,
-      "g"
-     ]
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
     ],
-    "title": "WHAT THE THEATER KEEPS PER PERSON",
-    "chip": "ROUGH MATH",
+    "board": {
+     "kind": "bars",
+     "title": "WHAT THE THEATER KEEPS, PER CUSTOMER (ROUGH)",
+     "items": [
+      [
+       "$11.56 TICKET − FILM RENT",
+       5.94,
+       [
+        70,
+        120,
+        200
+       ],
+       "≈$5.94"
+      ],
+      [
+       "$7.15 SNACKS − INGREDIENTS",
+       5.8,
+       [
+        100,
+        190,
+        110
+       ],
+       "≈$5.80"
+      ]
+     ],
+     "at": [
+      0,
+      1
+     ]
+    },
     "at": [
      "film",
      "ingredients"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "AMC filings (our rough math)"
   },
@@ -465,16 +1272,62 @@
    "id": "s15",
    "text": "So a customer who buys popcorn and a soda can be worth about twice as much to the theater as one who only buys a ticket.",
    "visual": {
-    "type": "twopaths",
-    "values": [
-     "≈ $5.94",
-     "≈ $11.74"
+    "type": "illo",
+    "set": "lobby",
+    "people": [
+     {
+      "x": 0.25,
+      "look": "fan2",
+      "pose": "hold",
+      "expr": "normal",
+      "h": 0.48,
+      "base": 0.97,
+      "hold": "ticket"
+     },
+     {
+      "x": 0.68,
+      "look": "fan",
+      "pose": "hold",
+      "expr": "happy",
+      "h": 0.48,
+      "base": 0.97,
+      "hold": "popcorn"
+     },
+     {
+      "x": 0.9,
+      "look": "host",
+      "pose": "pointl",
+      "expr": "smirk",
+      "h": 0.44,
+      "base": 0.97
+     }
     ],
-    "chip": "ROUGH MATH",
+    "labels": [
+     {
+      "text": "TICKET ONLY",
+      "x": 0.25,
+      "y": 0.72,
+      "style": "tag",
+      "size": 34,
+      "at": null
+     },
+     {
+      "text": "TICKET + SNACKS\n≈ 2× THE VALUE",
+      "x": 0.6,
+      "y": 0.72,
+      "style": "burst",
+      "size": 32,
+      "at": 1
+     }
+    ],
     "at": [
      null,
      "popcorn"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "AMC filings (our rough math)"
   },
@@ -482,18 +1335,108 @@
    "id": "s16",
    "text": "It wasn't always like this. In the early days, many theaters didn't want popcorn at all.",
    "visual": {
-    "type": "oldtheater",
-    "mode": "vendor",
-    "chapter": "PART 4 · HOW POPCORN SAVED THE MOVIES"
+    "type": "illo",
+    "set": "oldstreet",
+    "tint": "sepia",
+    "people": [
+     {
+      "x": 0.25,
+      "look": "old",
+      "pose": "idle",
+      "expr": "angry",
+      "h": 0.5,
+      "base": 0.97
+     },
+     {
+      "x": 0.75,
+      "look": "oldlady",
+      "pose": "idle",
+      "expr": "worried",
+      "h": 0.48,
+      "base": 0.97
+     }
+    ],
+    "labels": [
+     {
+      "text": "THE EARLY DAYS",
+      "x": 0.12,
+      "y": 0.1,
+      "style": "note",
+      "size": 40,
+      "at": null,
+      "rot": 6
+     },
+     {
+      "text": "NO POPCORN!",
+      "x": 0.5,
+      "y": 0.4,
+      "style": "sign",
+      "size": 40,
+      "at": null
+     }
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s17",
    "text": "Owners wanted their cinemas to feel like grand theaters, and popcorn meant crumbs on the carpet. So street vendors sold it outside.",
    "visual": {
-    "type": "oldtheater",
-    "mode": "vendor",
-    "caption": "POPCORN WAS SOLD OUTSIDE"
+    "type": "illo",
+    "set": "oldstreet",
+    "tint": "sepia",
+    "people": [
+     {
+      "x": 0.5,
+      "look": "seller",
+      "pose": "hold",
+      "expr": "happy",
+      "h": 0.48,
+      "base": 0.97,
+      "hold": "popcorn"
+     },
+     {
+      "x": 0.22,
+      "look": "old",
+      "pose": "idle",
+      "expr": "angry",
+      "h": 0.5,
+      "base": 0.97
+     },
+     {
+      "x": 0.7,
+      "look": "oldlady",
+      "pose": "idle",
+      "expr": "happy",
+      "h": 0.48,
+      "base": 0.97
+     }
+    ],
+    "labels": [
+     {
+      "text": "CRUMBS ON\nTHE CARPET?",
+      "x": 0.15,
+      "y": 0.33,
+      "style": "red",
+      "size": 32,
+      "at": null
+     },
+     {
+      "text": "SOLD OUTSIDE",
+      "x": 0.5,
+      "y": 0.36,
+      "style": "sign",
+      "size": 34,
+      "at": null
+     }
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "Smithsonian (reported)"
   },
@@ -501,15 +1444,71 @@
    "id": "s18",
    "text": "Then the Great Depression hit, and thousands of theaters closed. A bag of popcorn cost a nickel or a dime, one of the few treats people could still afford.",
    "visual": {
-    "type": "oldtheater",
-    "mode": "row",
-    "survivor": 1,
+    "type": "illo",
+    "set": "oldstreet",
+    "tint": "sepia",
+    "people": [
+     {
+      "x": 0.5,
+      "look": "seller",
+      "pose": "hold",
+      "expr": "happy",
+      "h": 0.48,
+      "base": 0.97,
+      "hold": "popcorn"
+     },
+     {
+      "x": 0.22,
+      "look": "old",
+      "pose": "idle",
+      "expr": "sad",
+      "h": 0.5,
+      "base": 0.97
+     },
+     {
+      "x": 0.7,
+      "look": "oldlady",
+      "pose": "idle",
+      "expr": "worried",
+      "h": 0.48,
+      "base": 0.97
+     }
+    ],
+    "labels": [
+     {
+      "text": "THE GREAT DEPRESSION",
+      "x": 0.5,
+      "y": 0.1,
+      "style": "dark",
+      "size": 32,
+      "at": 0
+     },
+     {
+      "text": "THOUSANDS OF\nTHEATERS CLOSE",
+      "x": 0.15,
+      "y": 0.33,
+      "style": "red",
+      "size": 30,
+      "at": 2
+     },
+     {
+      "text": "5–10¢ A BAG",
+      "x": 0.5,
+      "y": 0.36,
+      "style": "sign",
+      "size": 34,
+      "at": null
+     }
+    ],
     "at": [
      "Depression",
      "thousands",
      "closed"
     ],
-    "caption": "THE GREAT DEPRESSION"
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "Smithsonian (reported)"
   },
@@ -517,17 +1516,57 @@
    "id": "s19",
    "text": "Theaters that brought popcorn inside found a new source of money, and according to food historian Andrew Smith, those were often the ones that survived.",
    "visual": {
-    "type": "oldtheater",
-    "mode": "row",
-    "survivor": 1,
+    "type": "illo",
+    "set": "concession",
+    "tint": "sepia",
+    "people": [
+     {
+      "x": 0.86,
+      "look": "seller",
+      "pose": "present",
+      "expr": "happy",
+      "h": 0.44,
+      "base": 0.66,
+      "behind": true
+     },
+     {
+      "x": 0.22,
+      "look": "old",
+      "pose": "hold",
+      "expr": "happy",
+      "h": 0.46,
+      "base": 0.97,
+      "hold": "popcorn"
+     }
+    ],
+    "labels": [
+     {
+      "text": "POPCORN MOVES INSIDE",
+      "x": 0.45,
+      "y": 0.74,
+      "style": "sign",
+      "size": 34,
+      "at": 3
+     },
+     {
+      "text": "FOOD HISTORIAN ANDREW F. SMITH",
+      "x": 0.5,
+      "y": 0.92,
+      "style": "dark",
+      "size": 24,
+      "at": null
+     }
+    ],
     "at": [
      null,
      null,
      null,
      "popcorn"
     ],
-    "caption": "POPCORN MOVED INSIDE",
-    "instant": true
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "Smithsonian / Andrew F. Smith (reported)"
   },
@@ -535,93 +1574,340 @@
    "id": "s20",
    "text": "Almost a century later, the business model hasn't changed. The movie brings you in. The popcorn pays the bills.",
    "visual": {
-    "type": "statement",
-    "lines": [
-     "THE MOVIE BRINGS YOU IN.",
-     "THE POPCORN PAYS THE BILLS."
+    "type": "illo",
+    "set": "auditorium",
+    "people": [
+     {
+      "x": 0.13,
+      "look": "host",
+      "pose": "hold",
+      "expr": "happy",
+      "h": 0.56,
+      "base": 1.02,
+      "hold": "popcorn"
+     }
     ],
-    "accent": 1,
+    "labels": [
+     {
+      "text": "THE MOVIE BRINGS YOU IN",
+      "x": 0.5,
+      "y": 0.2,
+      "style": "dark",
+      "size": 36,
+      "at": null
+     },
+     {
+      "text": "THE POPCORN PAYS THE BILLS",
+      "x": 0.6,
+      "y": 0.64,
+      "style": "burst",
+      "size": 32,
+      "at": 1
+     }
+    ],
     "at": [
      null,
      "popcorn"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s21",
    "text": "So why is it so expensive? Three reasons.",
    "visual": {
-    "type": "title",
-    "lines": [
-     "WHY SO",
-     "EXPENSIVE?"
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "present",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
     ],
-    "accent": 1,
-    "chapter": "PART 5 · WHY IT COSTS SO MUCH"
+    "board": {
+     "kind": "list",
+     "title": "WHY IS IT SO EXPENSIVE?",
+     "items": [
+      "1. You're a captive customer",
+      "2. Sizes built to upsell",
+      "3. Two prices, two kinds of fans"
+     ]
+    },
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s22",
    "text": "One: once you're inside, the snack bar is the only option. Many theaters ask you not to bring outside food, so you're a captive customer.",
    "visual": {
-    "type": "lobby",
-    "doors_close": true,
-    "focus": "counter",
+    "type": "illo",
+    "set": "concession",
+    "people": [
+     {
+      "x": 0.2,
+      "look": "fan3",
+      "pose": "shrug",
+      "expr": "worried",
+      "h": 0.48,
+      "base": 0.97
+     },
+     {
+      "x": 0.86,
+      "look": "worker",
+      "pose": "present",
+      "expr": "smirk",
+      "h": 0.44,
+      "base": 0.66,
+      "behind": true
+     }
+    ],
+    "labels": [
+     {
+      "text": "PLEASE: NO OUTSIDE FOOD",
+      "x": 0.42,
+      "y": 0.74,
+      "style": "sign",
+      "size": 30,
+      "at": null
+     },
+     {
+      "text": "CAPTIVE\nCUSTOMER",
+      "x": 0.6,
+      "y": 0.55,
+      "style": "red",
+      "size": 34,
+      "at": 1
+     }
+    ],
     "at": [
      null,
      "captive"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s23",
    "text": "Two: the sizes are designed to push you up. When the medium costs almost as much as the large, the large suddenly looks like a bargain. Behavioral economists call that middle option a decoy.",
    "visual": {
-    "type": "decoy",
-    "chip": "EXAMPLE PRICES",
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "bars",
+     "title": "EXAMPLE PRICES (NOT REAL)",
+     "items": [
+      [
+       "SMALL",
+       7.5,
+       [
+        196,
+        196,
+        204
+       ],
+       "$7.50"
+      ],
+      [
+       "MEDIUM",
+       8.75,
+       [
+        240,
+        180,
+        60
+       ],
+       "$8.75"
+      ],
+      [
+       "LARGE",
+       9.25,
+       [
+        100,
+        190,
+        110
+       ],
+       "$9.25"
+      ]
+     ],
+     "at": [
+      null,
+      1,
+      2
+     ]
+    },
+    "labels": [
+     {
+      "text": "THE DECOY",
+      "x": 0.6,
+      "y": 0.76,
+      "style": "burst",
+      "size": 34,
+      "at": 3
+     }
+    ],
     "at": [
      null,
      "medium",
      "large",
      "decoy"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s24",
    "text": "Three: it lets theaters charge two prices to two kinds of people. Price-sensitive fans skip the snack bar. Everyone who doesn't mind paying for convenience pays more.",
    "visual": {
-    "type": "statement",
-    "lines": [
-     "TWO KINDS OF CUSTOMERS,",
-     "TWO PRICES"
+    "type": "illo",
+    "set": "lobby",
+    "people": [
+     {
+      "x": 0.28,
+      "look": "fan2",
+      "pose": "idle",
+      "expr": "normal",
+      "h": 0.5,
+      "base": 0.97
+     },
+     {
+      "x": 0.64,
+      "look": "fan",
+      "pose": "hold",
+      "expr": "happy",
+      "h": 0.5,
+      "base": 0.97,
+      "hold": "popcorn"
+     }
     ],
-    "accent": 1
+    "labels": [
+     {
+      "text": "SKIPS\nSNACKS",
+      "x": 0.43,
+      "y": 0.7,
+      "style": "tag",
+      "size": 30,
+      "at": null
+     },
+     {
+      "text": "PAYS FOR\nCONVENIENCE",
+      "x": 0.81,
+      "y": 0.7,
+      "style": "tag",
+      "size": 30,
+      "at": null
+     }
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s25",
    "text": "So with snacks this profitable, theaters must be making a fortune, right?",
    "visual": {
-    "type": "statement",
-    "lines": [
-     "MAKING A FORTUNE?"
+    "type": "illo",
+    "set": "boardroom",
+    "people": [
+     {
+      "x": 0.16,
+      "look": "exec",
+      "pose": "cheer",
+      "expr": "laugh",
+      "h": 0.62,
+      "base": 0.95
+     }
     ],
-    "accent": 0,
-    "chapter": "PART 6 · THE TWIST"
+    "board": {
+     "kind": "big",
+     "value": "A FORTUNE?",
+     "color": [
+      100,
+      190,
+      110
+     ]
+    },
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s26",
    "text": "Not quite. In twenty twenty-four, AMC brought in about four point six billion dollars from some two hundred twenty-four million moviegoers, and still reported a net loss of about three hundred fifty-three million dollars.",
    "visual": {
-    "type": "bignum",
-    "value": 352.6,
-    "fmt": "−${:.0f}M",
-    "label": "AMC NET LOSS · 2024",
-    "sub": "ON $4.6B REVENUE · ~224M MOVIEGOERS",
-    "color": "r",
-    "count": 1.4
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "point",
+      "expr": "shock",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "bars",
+     "title": "AMC 2024 · ~224 MILLION MOVIEGOERS",
+     "items": [
+      [
+       "REVENUE",
+       4637,
+       [
+        70,
+        120,
+        200
+       ],
+       "$4.64B"
+      ],
+      [
+       "NET RESULT",
+       353,
+       [
+        230,
+        80,
+        80
+       ],
+       "−$353M LOSS"
+      ]
+     ],
+     "at": [
+      null,
+      null
+     ]
+    },
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "AMC FY2024 results"
   },
@@ -629,54 +1915,156 @@
    "id": "s27",
    "text": "Rent for giant buildings, thousands of staff and the cost of running all those screens eat most of it.",
    "visual": {
-    "type": "list",
-    "title": "WHERE IT GOES",
-    "items": [
-     "RENT FOR GIANT BUILDINGS",
-     "THOUSANDS OF STAFF",
-     "RUNNING THE SCREENS"
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "present",
+      "expr": "worried",
+      "h": 0.6,
+      "base": 0.98
+     }
     ],
+    "board": {
+     "kind": "list",
+     "title": "WHERE THE MONEY GOES",
+     "items": [
+      "Rent for giant buildings",
+      "Thousands of staff",
+      "Running all those screens"
+     ],
+     "at": [
+      0,
+      1,
+      2
+     ]
+    },
     "at": [
      "rent",
      "staff",
      "running"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s28",
    "text": "Which means without the popcorn, the picture would look a lot worse. That bucket in your hands is quietly keeping the lights on.",
    "visual": {
-    "type": "cinema",
-    "glow_at": 0.5,
-    "lights": 0.3
+    "type": "illo",
+    "set": "auditorium",
+    "people": [
+     {
+      "x": 0.13,
+      "look": "host",
+      "pose": "hold",
+      "expr": "smirk",
+      "h": 0.56,
+      "base": 1.02,
+      "hold": "popcorn"
+     }
+    ],
+    "labels": [
+     {
+      "text": "KEEPING THE\nLIGHTS ON",
+      "x": 0.6,
+      "y": 0.64,
+      "style": "sign",
+      "size": 36,
+      "at": null
+     }
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s29",
    "text": "So next time you pay for popcorn, you'll know where the money goes. Not to the corn. To the screen, the seats and the lights above your head.",
    "visual": {
-    "type": "list",
-    "title": "WHERE YOUR MOVIE MONEY GOES",
-    "items": [
-     "TICKET → ~HALF TO THE STUDIO",
-     "POPCORN → ~81¢ STAYS",
-     "IT KEEPS THE LIGHTS ON"
-    ]
+    "type": "illo",
+    "set": "auditorium",
+    "people": [
+     {
+      "x": 0.13,
+      "look": "host",
+      "pose": "hold",
+      "expr": "happy",
+      "h": 0.56,
+      "base": 1.02,
+      "hold": "popcorn"
+     }
+    ],
+    "labels": [
+     {
+      "text": "NOT THE CORN",
+      "x": 0.5,
+      "y": 0.22,
+      "style": "red",
+      "size": 44,
+      "at": null
+     },
+     {
+      "text": "THE SCREEN · THE SEATS · THE LIGHTS",
+      "x": 0.6,
+      "y": 0.64,
+      "style": "dark",
+      "size": 30,
+      "at": null
+     }
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s30",
    "text": "Every price has a story behind it. Subscribe to Behind The Price, and we'll open up the next one.",
    "visual": {
-    "type": "title",
-    "lines": [
-     "BEHIND",
-     "THE PRICE"
+    "type": "illo",
+    "set": "boxoffice",
+    "people": [
+     {
+      "x": 0.4,
+      "look": "worker2",
+      "pose": "idle",
+      "expr": "happy",
+      "h": 0.17,
+      "base": 0.635,
+      "behind": true
+     },
+     {
+      "x": 0.17,
+      "look": "host",
+      "pose": "wave",
+      "expr": "happy",
+      "h": 0.5,
+      "base": 0.97
+     }
     ],
-    "accent": 1,
-    "sub": "SUBSCRIBE FOR THE NEXT ONE",
-    "subscribe": true
+    "labels": [
+     {
+      "text": "SUBSCRIBE\nBEHIND THE PRICE",
+      "x": 0.83,
+      "y": 0.42,
+      "style": "red",
+      "size": 36,
+      "at": null
+     }
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   }
  ],
@@ -745,5 +2133,7 @@
     "pill": "r"
    }
   ]
- }
+ },
+ "callouts": false,
+ "brand_mark": false
 }

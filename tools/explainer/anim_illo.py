@@ -148,6 +148,9 @@ LOOKS = {
     "brick": {"name": "Brick", "skin": "2", "hair": "short", "hairc": (110, 70, 40), "top": "tee", "topc": RED, "pants": (50, 60, 90), "small": True},
     "zara": {"name": "Zara", "skin": "4", "hair": "pony", "hairc": (30, 22, 20), "top": "tee", "topc": (240, 110, 160), "pants": (70, 60, 110), "small": True},
     "teacher": {"name": "Teacher", "skin": "2", "hair": "side", "hairc": (90, 60, 40), "glasses": True, "top": "sweater" if False else "shirt", "topc": (170, 200, 230), "pants": (80, 80, 96)},
+    "atc": {"skin": "2", "hair": "short", "hairc": (60, 40, 30), "top": "shirt", "topc": (170, 200, 230), "pants": (60, 64, 80), "acc": ("headphones",)},
+    "atc2": {"skin": "5", "hair": "pony", "hairc": (20, 18, 18), "top": "polo", "topc": (60, 90, 150), "pants": (50, 50, 60), "acc": ("headphones",)},
+    "pilot": {"skin": "1", "hair": "side", "hairc": (120, 80, 40), "hat": "visor", "hatc": NAVY, "top": "suit", "topc": NAVY, "tie": (30, 30, 36), "pants": NAVY},
     "suit": {"skin": "1", "hair": "side", "hairc": (70, 50, 40), "top": "suit", "topc": NAVY, "tie": RED, "pants": NAVY},
     "suit2": {"skin": "4", "hair": "short", "hairc": (30, 26, 24), "top": "suit", "topc": (64, 64, 72), "tie": BLUE, "pants": (64, 64, 72)},
     "exec": {"skin": "1", "hair": "bald", "top": "suit", "topc": (30, 30, 36), "tie": (200, 160, 40), "pants": (30, 30, 36), "mustache": True},
@@ -553,6 +556,108 @@ def prop(p, kind, x, y, s=1.0, **kw):
             p.d.ellipse((px - R * 0.2, py - R * 0.2, px + R * 0.2, py + R * 0.2), fill=(30, 30, 36), outline=INK, width=max(2, p.ow // 2))
         p.d.ellipse((cx - R * 0.15, by - R * 1.15, cx + R * 0.15, by - R * 0.85), fill=GREY, outline=INK, width=max(2, p.ow // 2))
 
+    elif kind == "barrel":  # oil barrel
+        w, h = 70 * k, 100 * k
+        p.pbox(cx - w / 2, by - h, cx + w / 2, by, kw.get("color", (40, 40, 48)), r=8 * k)
+        for f in (0.3, 0.7):
+            p.d.line((cx - w / 2, by - h * f, cx + w / 2, by - h * f), fill=INK, width=p.ow)
+        if kw.get("label"):
+            p.d.text((cx, by - h / 2), kw["label"], font=F(18 * k, "Black"), fill=YELLOW, anchor="mm")
+    elif kind == "fueltruck":  # airport fuel truck, cab on the right
+        w, h = 260 * k, 90 * k
+        p.pbox(cx - w / 2, by - h - 14 * k, cx + w * 0.2, by - 14 * k, (240, 240, 236), r=30 * k)
+        p.d.text((cx - w * 0.15, by - h / 2 - 14 * k), "JET A", font=F(30 * k, "Black"), fill=RED, anchor="mm")
+        p.pbox(cx + w * 0.22, by - h * 0.95 - 14 * k, cx + w / 2, by - 14 * k, RED, r=10 * k)
+        p.pbox(cx + w * 0.3, by - h * 0.85 - 14 * k, cx + w * 0.46, by - h * 0.45 - 14 * k, (170, 210, 240), r=4 * k)
+        for wx in (cx - w * 0.32, cx + w * 0.05, cx + w * 0.38):
+            p.d.ellipse((wx - 20 * k, by - 40 * k, wx + 20 * k, by), fill=(40, 40, 44), outline=INK, width=p.ow)
+    elif kind == "jet":  # airliner seen from the side; s=1 is ~0.15 of the frame wide; flip=True faces left
+        sz = 0.6 * s
+        if kw.get("flip"):
+            tmp = Image.new("RGBA", p.img.size, (0, 0, 0, 0))
+            tp = Pen(tmp, p.k)
+            plane_side(tp, 1 - x, y, sz)
+            p.img.alpha_composite(tmp.transpose(Image.FLIP_LEFT_RIGHT))
+        else:
+            plane_side(p, x, y, sz)
+    elif kind == "bubble":  # dashed safety bubble (centre x, y = centre, r = radius as a fraction of height)
+        R = kw.get("r", 0.12) * p.H; cy = p.Y(y)
+        col = tuple(kw.get("color", (230, 80, 80)))
+        tmp = Image.new("RGBA", p.img.size, (0, 0, 0, 0))
+        ImageDraw.Draw(tmp).ellipse((cx - R, cy - R, cx + R, cy + R), fill=col + (50,))
+        p.img.alpha_composite(tmp)
+        n = 28
+        for i in range(n):
+            if i % 2:
+                continue
+            a0, a1 = i / n * 360, (i + 1) / n * 360
+            p.d.arc((cx - R, cy - R, cx + R, cy + R), a0, a1, fill=col, width=max(3, int(p.ow * 0.9)))
+    elif kind == "dash":  # horizontal dashed altitude line across w, text at the left end
+        w = kw.get("w", 0.8) * p.W; yy = by
+        col = tuple(kw.get("color", (255, 255, 255)))
+        xx = cx - w / 2
+        while xx < cx + w / 2:
+            p.d.line((xx, yy, min(xx + 24 * p.k, cx + w / 2), yy), fill=col, width=max(3, int(p.ow * 0.8)))
+            xx += 40 * p.k
+        if kw.get("text"):
+            f = F(26 * p.k, "Black")
+            p.d.text((cx - w / 2 + 0.05 * p.W, yy - 8 * p.k), kw["text"], font=f, fill=col, anchor="ls", stroke_width=int(4 * p.k), stroke_fill=INK)
+    elif kind == "track":  # holding pattern racetrack (dashed), w/h as fractions
+        w, h = kw.get("w", 0.4) * p.W, kw.get("h", 0.16) * p.H; cy = p.Y(y)
+        col = tuple(kw.get("color", (255, 255, 255)))
+        r = h / 2
+        pts = []
+        for i in range(60):
+            a = math.pi / 2 + i / 59 * math.pi
+            pts.append((cx - w / 2 + r + math.cos(a) * r, cy + math.sin(a) * r * -1))
+        for i in range(60):
+            a = -math.pi / 2 + i / 59 * math.pi
+            pts.append((cx + w / 2 - r + math.cos(a) * r, cy + math.sin(a) * r * -1))
+        pts.append(pts[0])
+        dash, gap, acc, on = 22 * p.k, 16 * p.k, 0.0, True
+        for a, b in zip(pts, pts[1:]):  # dash along the whole path by length
+            L = math.dist(a, b); u = 0.0
+            while u < L:
+                step = min((dash if on else gap) - acc, L - u)
+                if on:
+                    p.d.line((a[0] + (b[0] - a[0]) * u / L, a[1] + (b[1] - a[1]) * u / L, a[0] + (b[0] - a[0]) * (u + step) / L, a[1] + (b[1] - a[1]) * (u + step) / L), fill=col, width=max(3, int(p.ow * 0.9)))
+                u += step; acc += step
+                if acc >= (dash if on else gap) - 1e-6:
+                    acc, on = 0.0, not on
+    elif kind == "storm":  # dark thunder cloud with a bolt
+        R = 60 * k
+        for dx, dy, r in [(-1.1, 0.2, 0.8), (0, -0.3, 1.1), (1.1, 0.2, 0.8), (0.5, 0.4, 0.8), (-0.5, 0.4, 0.8)]:
+            p.d.ellipse((cx + dx * R - r * R * 1.3, by - 1.4 * R + dy * R - r * R, cx + dx * R + r * R * 1.3, by - 1.4 * R + dy * R + r * R), fill=(90, 96, 116), outline=INK, width=p.ow)
+        for dx, dy, r in [(-1.1, 0.2, 0.8), (0, -0.3, 1.1), (1.1, 0.2, 0.8), (0.5, 0.4, 0.8), (-0.5, 0.4, 0.8)]:
+            p.d.ellipse((cx + dx * R - r * R * 1.3 + p.ow, by - 1.4 * R + dy * R - r * R + p.ow, cx + dx * R + r * R * 1.3 - p.ow, by - 1.4 * R + dy * R + r * R - p.ow), fill=(90, 96, 116))
+        bolt = [(0, 0), (-0.25, 0.9), (0.05, 0.9), (-0.2, 1.8), (0.4, 0.6), (0.1, 0.6), (0.3, 0)]
+        p.d.polygon([(cx + a * R, by - 0.6 * R + b * R) for a, b in bolt], fill=YELLOW, outline=INK, width=max(2, p.ow // 2))
+    elif kind == "satellite":
+        w = 50 * k
+        p.pbox(cx - w * 0.4, by - w * 1.2, cx + w * 0.4, by - w * 0.4, (220, 220, 230), r=4 * k)
+        for sgn in (-1, 1):
+            x0 = cx + sgn * w * 0.5; x1 = cx + sgn * w * 2.0
+            p.pbox(min(x0, x1), by - w, max(x0, x1), by - w * 0.6, (60, 100, 180))
+        p.d.line((cx, by - w * 0.4, cx, by - w * 0.1), fill=INK, width=p.ow)
+        p.d.ellipse((cx - w * 0.15, by - w * 0.2, cx + w * 0.15, by + w * 0.05), fill=GREY, outline=INK, width=max(2, p.ow // 2))
+    elif kind == "blip":  # radar blip with a data tag (text)
+        col = tuple(kw.get("color", (120, 255, 150)))
+        R = 10 * k
+        p.d.polygon([(cx, by - 2 * R), (cx + R, by), (cx - R, by)], fill=col)
+        p.d.line((cx + R, by - R, cx + 3 * R, by - 3 * R), fill=col, width=max(2, int(2 * k)))
+        if kw.get("text"):
+            p.d.text((cx + 3.4 * R, by - 3.4 * R), kw["text"], font=F(24 * k, "Black"), fill=col, anchor="ls")
+    elif kind == "tower":  # airport control tower (exterior)
+        w = 60 * k
+        p.pbox(cx - w * 0.35, by - w * 4, cx + w * 0.35, by, (220, 216, 206))
+        p.d.polygon([(cx - w * 1.0, by - w * 4.0), (cx + w * 1.0, by - w * 4.0), (cx + w * 0.8, by - w * 4.9), (cx - w * 0.8, by - w * 4.9)], fill=(110, 170, 210), outline=INK)
+        p.d.line([(cx - w * 1.0, by - w * 4.0), (cx + w * 1.0, by - w * 4.0), (cx + w * 0.8, by - w * 4.9), (cx - w * 0.8, by - w * 4.9), (cx - w * 1.0, by - w * 4.0)], fill=INK, width=p.ow)
+        for i in range(1, 4):
+            xx = cx - w * 0.9 + i * w * 0.45
+            p.d.line((xx, by - w * 4.0, xx + (cx - xx) * 0.1, by - w * 4.9), fill=INK, width=max(2, p.ow // 2))
+        p.pbox(cx - w * 0.9, by - w * 5.3, cx + w * 0.9, by - w * 4.9, (200, 196, 186))
+        p.d.line((cx, by - w * 5.3, cx, by - w * 5.9), fill=INK, width=p.ow)
+        p.d.ellipse((cx - w * 0.1, by - w * 6.0, cx + w * 0.1, by - w * 5.8), fill=RED, outline=INK, width=2)
 
 # ------------------------------------------------------------------ labels (pop-ins)
 def label(p, text, x, y, style="tag", size=40, color=None, arrow=None, rot=0):
@@ -869,6 +974,7 @@ def build_set(name, W, H, k, rects=None):
             p.text(bx + 0.1, 0.135, tt, 30, YELLOW)
             for i, (a, b) in enumerate(items):
                 p.text(bx + 0.02, 0.19 + i * 0.055, a, 22, WHITE, anchor="lm"); p.text(bx + 0.18, 0.19 + i * 0.055, b, 24, YELLOW, anchor="rm")
+        p.text(0.52, 0.39, "EXAMPLE PRICES", 18, (240, 200, 200))
         _poster(p, 0.04, 0.12, 0.17, 0.46, (60, 90, 170), "GALAXY RUN", 1)
         _poster(p, 0.83, 0.12, 0.96, 0.46, (40, 130, 90), "DINO PARK", 2)
         _floor(p, 0.62, (80, 30, 50), (110, 50, 70), "carpet")
@@ -1000,6 +1106,68 @@ def build_set(name, W, H, k, rects=None):
         p.box(0.35, 0.22, 0.65, 0.3, (40, 70, 140), r=6); p.text(0.5, 0.26, "TERMINAL 2", 40, WHITE)
         _floor(p, 0.6, (120, 124, 132), (140, 144, 152), "tiles")
         plane_side(p, 0.5, 0.86, 1.4)
+    elif name == "sky":  # open sky, a hint of ground far below
+        _sky(p, 1.0, (90, 160, 230), (190, 226, 250))
+        p.d.rectangle((0, p.Y(0.93), W, H), fill=(150, 190, 130)); p.d.line((0, p.Y(0.93), W, p.Y(0.93)), fill=INK, width=p.ow)
+        rnd = random.Random(3)
+        for i in range(10):
+            xx = rnd.random()
+            p.d.rectangle((p.X(xx), p.Y(0.93), p.X(xx + 0.04), p.Y(0.95)), fill=(120, 160, 100))
+    elif name == "nightsky":
+        _sky(p, 1.0, (20, 30, 70), (60, 80, 140))
+        rnd = random.Random(5)
+        for i in range(60):
+            xx, yy = rnd.random(), rnd.random() * 0.85
+            r = 2 * p.k
+            p.d.ellipse((p.X(xx) - r, p.Y(yy) - r, p.X(xx) + r, p.Y(yy) + r), fill=(250, 250, 220))
+        p.d.rectangle((0, p.Y(0.93), W, H), fill=(30, 40, 50)); p.d.line((0, p.Y(0.93), W, p.Y(0.93)), fill=INK, width=p.ow)
+    elif name == "ocean":
+        _sky(p, 0.6, (110, 180, 236), (200, 230, 250))
+        p.d.rectangle((0, p.Y(0.6), W, H), fill=(40, 100, 170)); p.d.line((0, p.Y(0.6), W, p.Y(0.6)), fill=INK, width=p.ow)
+        rnd = random.Random(9)
+        for i in range(26):
+            xx, yy = rnd.random(), 0.64 + rnd.random() * 0.34
+            p.d.arc((p.X(xx) - 30 * p.k, p.Y(yy) - 10 * p.k, p.X(xx) + 30 * p.k, p.Y(yy) + 10 * p.k), 200, 340, fill=(140, 200, 240), width=max(2, int(4 * p.k)))
+    elif name == "tower":  # inside a control tower cab: slanted windows over the airfield, consoles
+        p.d.rectangle((0, 0, W, H), fill=(70, 76, 92))
+        _sky(p, 0.36, (120, 186, 236), (200, 230, 250))
+        p.d.rectangle((0, p.Y(0.36), W, p.Y(0.56)), fill=(130, 170, 110))
+        p.d.rectangle((0, p.Y(0.43), W, p.Y(0.5)), fill=(90, 92, 100))
+        for i in range(10):
+            p.d.line((p.X(0.03 + i * 0.1), p.Y(0.465), p.X(0.08 + i * 0.1), p.Y(0.465)), fill=WHITE, width=int(5 * p.k))
+        plane_side(p, 0.62, 0.47, 0.32)
+        p.d.line((0, p.Y(0.36), W, p.Y(0.36)), fill=INK, width=p.ow)
+        for i in range(6):  # window mullions
+            xx = i * 0.2
+            p.d.line((p.X(xx), 0, p.X(xx + 0.02), p.Y(0.56)), fill=(50, 54, 66), width=int(p.ow * 2.2))
+        p.d.rectangle((0, 0, W, p.Y(0.04)), fill=(50, 54, 66))
+        p.box(-0.01, 0.56, 1.01, 0.6, (90, 96, 112))
+        p.box(-0.01, 0.6, 1.01, 0.78, (110, 116, 132))  # console desk
+        for i in range(4):
+            sx = 0.08 + i * 0.24
+            p.box(sx, 0.62, sx + 0.14, 0.74, (24, 40, 30), r=6)
+            p.oval(sx + 0.035, 0.635, sx + 0.105, 0.725, (30, 70, 44), ow=max(2, p.ow // 2))
+            p.d.line((p.X(sx + 0.07), p.Y(0.68), p.X(sx + 0.1), p.Y(0.645)), fill=(120, 255, 150), width=int(3 * p.k))
+        _floor(p, 0.78, (60, 64, 76), (74, 78, 92), "tiles")
+    elif name == "radar":  # dark radar room: one big scope on the wall, consoles
+        p.d.rectangle((0, 0, W, H), fill=(26, 32, 44))
+        p.box(0.3, 0.05, 0.94, 0.63, (16, 22, 20), r=12)
+        cx, cy, R = 0.62, 0.34, 0.26
+        RR = R * p.H
+        for i in range(1, 5):
+            r = RR * i / 4
+            p.d.ellipse((p.X(cx) - r, p.Y(cy) - r, p.X(cx) + r, p.Y(cy) + r), outline=(50, 120, 70), width=max(2, int(3 * p.k)))
+        p.d.line((p.X(cx) - RR, p.Y(cy), p.X(cx) + RR, p.Y(cy)), fill=(40, 100, 60), width=max(2, int(2 * p.k)))
+        p.d.line((p.X(cx), p.Y(cy) - RR, p.X(cx), p.Y(cy) + RR), fill=(40, 100, 60), width=max(2, int(2 * p.k)))
+        p.d.pieslice((p.X(cx) - RR, p.Y(cy) - RR, p.X(cx) + RR, p.Y(cy) + RR), -60, -20, fill=(60, 160, 90, 90))
+        p.d.line((p.X(cx), p.Y(cy), p.X(cx) + RR * math.cos(math.radians(-20)), p.Y(cy) + RR * math.sin(math.radians(-20))), fill=(140, 255, 170), width=int(4 * p.k))
+        p.box(0.05, 0.12, 0.25, 0.5, (16, 22, 20), r=8)  # side strip list
+        for i in range(6):
+            p.box(0.07, 0.15 + i * 0.055, 0.23, 0.19 + i * 0.055, (30, 60, 40), r=3, ow=max(2, p.ow // 2))
+        p.box(-0.01, 0.66, 1.01, 0.8, (60, 66, 82))
+        for i in range(5):
+            p.box(0.04 + i * 0.2, 0.68, 0.16 + i * 0.2, 0.77, (24, 40, 30), r=5, ow=max(2, p.ow // 2))
+        _floor(p, 0.8, (40, 44, 56), (50, 54, 68), "tiles")
     else:  # plain studio wall
         p.d.rectangle((0, 0, W, H), fill=(236, 230, 218))
         _floor(p, 0.7, (176, 140, 104), (150, 116, 84))
@@ -1027,7 +1195,7 @@ def plane_side(p, x, y, s):
 
 def set_fg(p, name):
     """Foreground pieces of a set (counters, tables, window frames): drawn over people marked "behind": true."""
-    if name in ("lobby", "concession"):
+    if name == "concession":
         p.box(0.02, 0.52, 0.98, 0.72, (60, 60, 70), r=8)
         p.box(0.02, 0.5, 0.98, 0.54, (170, 170, 180), r=6)
         p.box(0.05, 0.57, 0.95, 0.69, (90, 90, 104), r=6)
