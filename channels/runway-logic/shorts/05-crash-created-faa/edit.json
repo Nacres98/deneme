@@ -18,9 +18,7 @@
  "ambient": true,
  "max_still": 3.5,
  "mascot": {
-  "on": true,
-  "height": 300,
-  "character": "pip"
+  "on": false
  },
  "sfx_pack": "aviation",
  "title": "The 1956 Crash That Created the FAA",
@@ -41,14 +39,52 @@
  "pad_overrides": {
   "a1": 0.15
  },
- "callouts_numeric": true,
+ "callouts_numeric": false,
  "scenes": [
   {
    "id": "a1",
    "text": "In 1956, much of the American sky had no air traffic control at all.",
    "visual": {
-    "type": "history",
-    "mode": "intro"
+    "type": "illo",
+    "set": "sky",
+    "props": [
+     {
+      "kind": "jet",
+      "x": 0.3,
+      "y": 0.4,
+      "s": 0.7
+     },
+     {
+      "kind": "jet",
+      "x": 0.7,
+      "y": 0.62,
+      "s": 0.7,
+      "flip": true
+     }
+    ],
+    "labels": [
+     {
+      "text": "1956",
+      "x": 0.5,
+      "y": 0.12,
+      "style": "burst",
+      "size": 55,
+      "at": null
+     },
+     {
+      "text": "MUCH OF THE SKY:\nNO AIR TRAFFIC CONTROL",
+      "x": 0.5,
+      "y": 0.84,
+      "style": "sign",
+      "size": 35,
+      "at": null
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "tint": "sepia",
+    "zoom": 1.0
    },
    "source": "FAA Lessons Learned"
   },
@@ -56,8 +92,49 @@
    "id": "a2",
    "text": "On June thirtieth, two airliners left Los Angeles minutes apart.",
    "visual": {
-    "type": "history",
-    "mode": "takeoff"
+    "type": "illo",
+    "set": "apron",
+    "people": [
+     {
+      "x": 0.82,
+      "look": "pilot",
+      "pose": "wave",
+      "expr": "happy",
+      "h": 0.4,
+      "base": 0.99
+     }
+    ],
+    "labels": [
+     {
+      "text": "JUNE 30, 1956 · LOS ANGELES",
+      "x": 0.5,
+      "y": 0.1,
+      "style": "sign",
+      "size": 38,
+      "at": null
+     },
+     {
+      "text": "TWO AIRLINERS,\nMINUTES APART",
+      "x": 0.3,
+      "y": 0.48,
+      "style": "tag",
+      "size": 38,
+      "at": null
+     }
+    ],
+    "props": [
+     {
+      "kind": "jet",
+      "x": 0.36,
+      "y": 0.72,
+      "s": 0.8
+     }
+    ],
+    "tint": "sepia",
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    },
    "source": "FAA Lessons Learned"
   },
@@ -65,11 +142,48 @@
    "id": "a3",
    "text": "Pilots could fly off the airways and simply look out for each other.",
    "visual": {
-    "type": "history",
-    "mode": "open",
+    "type": "illo",
+    "set": "sky",
+    "props": [
+     {
+      "kind": "jet",
+      "x": 0.28,
+      "y": 0.36,
+      "s": 0.7
+     },
+     {
+      "kind": "jet",
+      "x": 0.62,
+      "y": 0.58,
+      "s": 0.7
+     }
+    ],
+    "labels": [
+     {
+      "text": "OFF THE AIRWAYS",
+      "x": 0.5,
+      "y": 0.12,
+      "style": "sign",
+      "size": 42,
+      "at": 0
+     },
+     {
+      "text": "PILOTS: LOOK OUT\nFOR EACH OTHER",
+      "x": 0.5,
+      "y": 0.84,
+      "style": "tag",
+      "size": 38,
+      "at": null
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "tint": "sepia",
     "at": [
      "airways"
-    ]
+    ],
+    "zoom": 1.0
    },
    "source": "FAA Lessons Learned"
   },
@@ -77,12 +191,50 @@
    "id": "a4",
    "text": "Over the Grand Canyon, the two planes collided. All one hundred twenty-eight people on board were killed.",
    "visual": {
-    "type": "history",
-    "mode": "collide",
+    "type": "illo",
+    "set": "sky",
+    "props": [
+     {
+      "kind": "jet",
+      "x": 0.42,
+      "y": 0.48,
+      "s": 0.7
+     },
+     {
+      "kind": "jet",
+      "x": 0.6,
+      "y": 0.56,
+      "s": 0.7,
+      "flip": true
+     }
+    ],
+    "labels": [
+     {
+      "text": "OVER THE GRAND CANYON",
+      "x": 0.5,
+      "y": 0.12,
+      "style": "sign",
+      "size": 40,
+      "at": 0
+     },
+     {
+      "text": "128 PEOPLE KILLED",
+      "x": 0.5,
+      "y": 0.84,
+      "style": "red",
+      "size": 42,
+      "at": 1
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "tint": "sepia",
     "at": [
      "collided",
      "All"
-    ]
+    ],
+    "zoom": 1.0
    },
    "source": "FAA Lessons Learned"
   },
@@ -90,13 +242,52 @@
    "id": "a5",
    "text": "Two years later, Congress created the Federal Aviation Agency, today's FAA. Many of the rules that keep you safe began that day. Follow Runway Logic.",
    "visual": {
-    "type": "history",
-    "mode": "law",
+    "type": "illo",
+    "set": "boardroom",
+    "people": [
+     {
+      "x": 0.17,
+      "look": "juno",
+      "pose": "point",
+      "expr": "talk",
+      "h": 0.6,
+      "base": 0.95
+     }
+    ],
+    "board": {
+     "kind": "big",
+     "value": "1958: THE FAA",
+     "sub": "FEDERAL AVIATION AGENCY · CREATED BY CONGRESS",
+     "color": [
+      70,
+      120,
+      200
+     ],
+     "at": [
+      0
+     ]
+    },
+    "labels": [
+     {
+      "text": "FOLLOW RUNWAY LOGIC",
+      "x": 0.6,
+      "y": 0.88,
+      "style": "dark",
+      "size": 30,
+      "at": null
+     }
+    ],
     "at": [
      "Congress"
-    ]
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    },
    "source": "FAA Historical Chronology"
   }
- ]
+ ],
+ "callouts": false,
+ "brand_mark": false
 }

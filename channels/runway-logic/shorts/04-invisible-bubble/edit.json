@@ -18,9 +18,7 @@
  "ambient": true,
  "max_still": 3.5,
  "mascot": {
-  "on": true,
-  "height": 300,
-  "character": "pip"
+  "on": false
  },
  "sfx_pack": "aviation",
  "title": "Every Plane Flies Inside an Invisible Bubble",
@@ -42,27 +40,112 @@
  "pad_overrides": {
   "a1": 0.15
  },
- "callouts_numeric": true,
+ "callouts_numeric": false,
  "scenes": [
   {
    "id": "a1",
    "text": "Every plane in the sky is flying inside an invisible bubble.",
    "visual": {
-    "type": "bubble",
+    "type": "illo",
+    "set": "sky",
+    "props": [
+     {
+      "kind": "jet",
+      "x": 0.5,
+      "y": 0.6,
+      "s": 1.1
+     },
+     {
+      "kind": "bubble",
+      "x": 0.5,
+      "y": 0.52,
+      "r": 0.3,
+      "at": 0
+     }
+    ],
+    "labels": [
+     {
+      "text": "AN INVISIBLE BUBBLE",
+      "x": 0.5,
+      "y": 0.12,
+      "style": "sign",
+      "size": 48,
+      "at": 0
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
     "at": [
      "bubble"
-    ]
+    ],
+    "zoom": 1.0
    }
   },
   {
    "id": "a2",
    "text": "Near airports, it's about three miles wide. At cruising altitude, about five.",
    "visual": {
-    "type": "bubble",
+    "type": "illo",
+    "set": "sky",
+    "props": [
+     {
+      "kind": "bubble",
+      "x": 0.27,
+      "y": 0.56,
+      "r": 0.18
+     },
+     {
+      "kind": "jet",
+      "x": 0.27,
+      "y": 0.62,
+      "s": 0.7
+     },
+     {
+      "kind": "jet",
+      "x": 0.73,
+      "y": 0.62,
+      "s": 0.7,
+      "flip": true
+     },
+     {
+      "kind": "bubble",
+      "x": 0.73,
+      "y": 0.56,
+      "r": 0.27,
+      "at": 0,
+      "color": [
+       60,
+       110,
+       220
+      ]
+     }
+    ],
+    "labels": [
+     {
+      "text": "AIRPORT ≈ 3 MI",
+      "x": 0.27,
+      "y": 0.16,
+      "style": "tag",
+      "size": 40,
+      "at": null
+     },
+     {
+      "text": "CRUISE ≈ 5 MI",
+      "x": 0.73,
+      "y": 0.16,
+      "style": "tag",
+      "size": 40,
+      "at": 0
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
     "at": [
-     null,
      "cruising"
-    ]
+    ],
+    "zoom": 1.0
    },
    "source": "FAA JO 7110.65"
   },
@@ -70,12 +153,78 @@
    "id": "a3",
    "text": "And the sky is stacked in floors, usually at least a thousand feet apart, with opposite directions on different floors.",
    "visual": {
-    "type": "layers",
+    "type": "illo",
+    "set": "sky",
+    "props": [
+     {
+      "kind": "dash",
+      "x": 0.5,
+      "y": 0.3,
+      "w": 1.0,
+      "text": "36,000 FT"
+     },
+     {
+      "kind": "dash",
+      "x": 0.5,
+      "y": 0.5,
+      "w": 1.0,
+      "text": "35,000 FT"
+     },
+     {
+      "kind": "dash",
+      "x": 0.5,
+      "y": 0.7,
+      "w": 1.0,
+      "text": "34,000 FT"
+     },
+     {
+      "kind": "jet",
+      "x": 0.38,
+      "y": 0.3,
+      "s": 0.8
+     },
+     {
+      "kind": "jet",
+      "x": 0.66,
+      "y": 0.5,
+      "s": 0.8,
+      "flip": true
+     }
+    ],
+    "labels": [
+     {
+      "text": "≥ 1,000 FT APART",
+      "x": 0.5,
+      "y": 0.86,
+      "style": "burst",
+      "size": 45,
+      "at": 0
+     },
+     {
+      "text": "OPPOSITE WAYS = DIFFERENT FLOORS",
+      "x": 0.5,
+      "y": 0.12,
+      "style": "sign",
+      "size": 35,
+      "at": 1
+     },
+     {
+      "text": "SIMPLIFIED",
+      "x": 0.86,
+      "y": 0.95,
+      "style": "dark",
+      "size": 25,
+      "at": null
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
     "at": [
      "thousand",
      "opposite"
     ],
-    "chip": "SIMPLIFIED"
+    "zoom": 1.0
    },
    "source": "FAA JO 7110.65"
   },
@@ -83,23 +232,182 @@
    "id": "a4",
    "text": "An air traffic controller's whole job, in one sentence: never let two bubbles touch.",
    "visual": {
-    "type": "bubble",
-    "mode": "nudge",
+    "type": "illo",
+    "set": "sky",
+    "props": [
+     {
+      "kind": "bubble",
+      "x": 0.28,
+      "y": 0.54,
+      "r": 0.18
+     },
+     {
+      "kind": "bubble",
+      "x": 0.72,
+      "y": 0.54,
+      "r": 0.18
+     },
+     {
+      "kind": "jet",
+      "x": 0.28,
+      "y": 0.6,
+      "s": 0.7
+     },
+     {
+      "kind": "jet",
+      "x": 0.72,
+      "y": 0.6,
+      "s": 0.7,
+      "flip": true
+     }
+    ],
+    "labels": [
+     {
+      "text": "NEVER LET TWO\nBUBBLES TOUCH",
+      "x": 0.5,
+      "y": 0.18,
+      "style": "burst",
+      "size": 48,
+      "at": 0
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
     "at": [
      "never"
-    ]
+    ],
+    "zoom": 1.0
    }
   },
   {
    "id": "a5",
    "text": "That's how more than forty-four thousand flights a day share one sky. Follow Runway Logic for more.",
    "visual": {
-    "type": "radar",
-    "counter": 44360,
-    "label": "FLIGHTS A DAY (FAA)",
-    "count": 1.8
+    "type": "illo",
+    "set": "radar",
+    "people": [
+     {
+      "x": 0.17,
+      "look": "juno",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.56,
+      "base": 0.98
+     }
+    ],
+    "labels": [
+     {
+      "text": "44,000+ FLIGHTS A DAY (FAA)",
+      "x": 0.6,
+      "y": 0.74,
+      "style": "sign",
+      "size": 38,
+      "at": null
+     },
+     {
+      "text": "FOLLOW RUNWAY LOGIC",
+      "x": 0.6,
+      "y": 0.88,
+      "style": "dark",
+      "size": 30,
+      "at": null
+     }
+    ],
+    "props": [
+     {
+      "kind": "blip",
+      "x": 0.624,
+      "y": 0.412,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.572,
+      "y": 0.395,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.713,
+      "y": 0.401,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.767,
+      "y": 0.253,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.627,
+      "y": 0.268,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.542,
+      "y": 0.33,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.644,
+      "y": 0.406,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.662,
+      "y": 0.572,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.701,
+      "y": 0.175,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.641,
+      "y": 0.277,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.569,
+      "y": 0.506,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.6,
+      "y": 0.142,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.655,
+      "y": 0.313,
+      "s": 0.9
+     },
+     {
+      "kind": "blip",
+      "x": 0.504,
+      "y": 0.244,
+      "s": 0.9
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    },
    "source": "FAA Air Traffic By the Numbers"
   }
- ]
+ ],
+ "callouts": false,
+ "brand_mark": false
 }

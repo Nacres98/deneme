@@ -22,9 +22,7 @@
  ],
  "max_still": 3.5,
  "mascot": {
-  "on": true,
-  "height": 300,
-  "character": "pip"
+  "on": false
  },
  "sfx_pack": "aviation",
  "title": "Airlines Sell Seats That Don't Exist",
@@ -46,58 +44,149 @@
    "id": "b1",
    "text": "This plane has one hundred eighty seats. The airline sold one hundred eighty-one tickets. On purpose.",
    "visual": {
-    "type": "statement",
-    "lines": [
-     "180 SEATS.",
-     "181 TICKETS."
-    ],
-    "accent": 1,
-    "chip": "EXAMPLE",
-    "at": [
-     null,
-     "sold"
-    ]
-   },
-   "beats": [
-    {
-     "at": "purpose",
-     "visual": {
-      "type": "statement",
-      "lines": [
-       "ON PURPOSE."
-      ],
-      "accent": 0
+    "type": "illo",
+    "set": "cabin",
+    "people": [
+     {
+      "x": 0.36,
+      "look": "fan",
+      "pose": "idle",
+      "expr": "happy",
+      "h": 0.5,
+      "base": 0.95,
+      "behind": true
+     },
+     {
+      "x": 0.52,
+      "look": "fan3",
+      "pose": "idle",
+      "expr": "happy",
+      "h": 0.5,
+      "base": 0.95,
+      "behind": true
+     },
+     {
+      "x": 0.86,
+      "look": "juno",
+      "pose": "pointl",
+      "expr": "smirk",
+      "h": 0.58,
+      "base": 1.0
      }
-    }
-   ]
+    ],
+    "labels": [
+     {
+      "text": "180 SEATS",
+      "x": 0.44,
+      "y": 0.12,
+      "style": "sign",
+      "size": 42,
+      "at": null
+     },
+     {
+      "text": "181 TICKETS",
+      "x": 0.44,
+      "y": 0.28,
+      "style": "red",
+      "size": 45,
+      "at": 0
+     },
+     {
+      "text": "ON PURPOSE.",
+      "x": 0.44,
+      "y": 0.46,
+      "style": "burst",
+      "size": 42,
+      "at": 1
+     },
+     {
+      "text": "EXAMPLE",
+      "x": 0.44,
+      "y": 0.9,
+      "style": "dark",
+      "size": 28,
+      "at": null
+     }
+    ],
+    "props": [],
+    "at": [
+     "sold",
+     "purpose"
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
+   }
   },
   {
    "id": "b2",
    "text": "Because some passengers never show up, and an empty seat earns nothing once the door closes.",
    "visual": {
-    "type": "list",
-    "title": "WHY SELL EXTRA TICKETS?",
-    "items": [
-     "SOME PASSENGERS NEVER SHOW UP",
-     "AN EMPTY SEAT EARNS $0"
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.17,
+      "look": "juno",
+      "pose": "present",
+      "expr": "happy",
+      "h": 0.56,
+      "base": 0.98
+     }
     ],
+    "board": {
+     "kind": "list",
+     "title": "WHY SELL EXTRA TICKETS?",
+     "items": [
+      "Some passengers never show up",
+      "An empty seat earns $0"
+     ],
+     "at": [
+      0,
+      1
+     ]
+    },
     "at": [
      "never",
      "empty"
-    ]
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    }
   },
   {
    "id": "b3",
    "text": "And it rarely goes wrong. In late twenty twenty-four, US airlines bumped about zero point two five passengers per ten thousand against their will.",
    "visual": {
-    "type": "bignum",
-    "value": 0.25,
-    "fmt": "{:.2f}",
-    "label": "BUMPED PER 10,000",
-    "sub": "Q4 2024 · US AIRLINES · INVOLUNTARY",
-    "color": "g",
-    "count": 1.2
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.17,
+      "look": "juno",
+      "pose": "point",
+      "expr": "surprised",
+      "h": 0.56,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "big",
+     "value": "0.25",
+     "sub": "BUMPED PER 10,000 · Q4 2024 · US AIRLINES · INVOLUNTARY",
+     "color": [
+      100,
+      190,
+      110
+     ]
+    },
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    },
    "source": "DOT Air Travel Consumer Report, Q4 2024"
   },
@@ -105,33 +194,86 @@
    "id": "b4",
    "text": "That's roughly one in forty thousand.",
    "visual": {
-    "type": "dots",
-    "label": "≈ 1 IN 40,000",
-    "sub": "OUR MATH FROM THE DOT RATE"
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.17,
+      "look": "juno",
+      "pose": "point",
+      "expr": "smirk",
+      "h": 0.56,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "big",
+     "value": "≈ 1 IN\n40,000",
+     "sub": "OUR MATH FROM THE RATE",
+     "color": [
+      70,
+      120,
+      200
+     ]
+    },
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    }
   },
   {
    "id": "b5",
    "text": "Bumped against your will on a domestic flight and more than two hours late? You can be owed four times your one-way fare, up to two thousand one hundred fifty dollars.",
    "visual": {
-    "type": "cards",
-    "items": [
-     [
-      "1–2 HOURS LATE",
-      "200%",
-      "ONE-WAY FARE · MAX $1,075"
-     ],
-     [
-      "2+ HOURS LATE",
-      "400%",
-      "ONE-WAY FARE · MAX $2,150"
-     ]
+    "type": "illo",
+    "set": "checkin",
+    "people": [
+     {
+      "x": 0.62,
+      "look": "worker",
+      "pose": "idle",
+      "expr": "worried",
+      "h": 0.42,
+      "base": 0.62,
+      "behind": true
+     },
+     {
+      "x": 0.2,
+      "look": "fan",
+      "pose": "shrug",
+      "expr": "angry",
+      "h": 0.55,
+      "base": 0.98
+     }
     ],
-    "note": "DOMESTIC · INVOLUNTARY BUMPING",
+    "labels": [
+     {
+      "text": "BUMPED, 2+ HOURS LATE",
+      "x": 0.5,
+      "y": 0.9,
+      "style": "dark",
+      "size": 35,
+      "at": 0
+     },
+     {
+      "text": "4× ONE-WAY FARE\nUP TO $2,150",
+      "x": 0.76,
+      "y": 0.72,
+      "style": "burst",
+      "size": 38,
+      "at": 1
+     }
+    ],
+    "props": [],
     "at": [
      "against",
      "four"
-    ]
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    },
    "source": "DOT bumping & oversales rules (14 CFR 250.5)"
   },
@@ -139,15 +281,58 @@
    "id": "b6",
    "text": "But first, the airline has to ask for volunteers. Full breakdown on our channel.",
    "visual": {
-    "type": "title",
-    "lines": [
-     "OVERSOLD?",
-     "VOLUNTEERS FIRST."
+    "type": "illo",
+    "set": "checkin",
+    "people": [
+     {
+      "x": 0.62,
+      "look": "worker2",
+      "pose": "present",
+      "expr": "happy",
+      "h": 0.42,
+      "base": 0.62,
+      "behind": true
+     },
+     {
+      "x": 0.2,
+      "look": "juno",
+      "pose": "wave",
+      "expr": "happy",
+      "h": 0.56,
+      "base": 0.98
+     }
     ],
-    "accent": 1,
-    "sub": "FULL BREAKDOWN ON THE CHANNEL"
+    "labels": [
+     {
+      "text": "OVERSOLD?\nVOLUNTEERS FIRST.",
+      "x": 0.76,
+      "y": 0.72,
+      "style": "sign",
+      "size": 38,
+      "at": null
+     },
+     {
+      "text": "FULL BREAKDOWN ON THE CHANNEL",
+      "x": 0.5,
+      "y": 0.9,
+      "style": "dark",
+      "size": 30,
+      "at": 0
+     }
+    ],
+    "props": [],
+    "at": [
+     "Full"
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    },
    "source": "14 CFR Part 250 (DOT oversales rule)"
   }
- ]
+ ],
+ "callouts": false,
+ "callouts_numeric": false,
+ "brand_mark": false
 }

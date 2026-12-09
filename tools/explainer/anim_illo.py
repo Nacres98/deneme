@@ -538,6 +538,21 @@ def prop(p, kind, x, y, s=1.0, **kw):
         p.d.ellipse((cx - 50 * k, by - 40 * k, cx - 6 * k, by - 10 * k), fill=(250, 230, 120), outline=INK, width=p.ow)
         p.pbox(cx + 10 * k, by - 48 * k, cx + 40 * k, by - 10 * k, WHITE, r=3 * k)
         p.pbox(cx - w / 2, by - 14 * k, cx + w / 2, by, (230, 130, 80), r=5 * k)
+    elif kind == "card":  # membership-style card (generic, no real logo)
+        w, h = 240 * k, 150 * k; c = kw.get("color", (240, 196, 70))
+        p.pbox(cx - w / 2, by - h, cx + w / 2, by, c, r=16 * k)
+        p.d.rectangle((cx - w / 2 + p.ow, by - h + 26 * k, cx + w / 2 - p.ow, by - h + 50 * k), fill=shade(c, 0.7))
+        fs = 52 * k
+        while F(fs, "Black").getlength(kw.get("big", "")) > w * 0.8 and fs > 12:
+            fs -= 2
+        p.d.text((cx, by - h * 0.32), kw.get("big", ""), font=F(fs, "Black"), fill=INK, anchor="mm")
+        p.d.text((cx - w / 2 + 18 * k, by - h + 13 * k), kw.get("label", "MEMBER"), font=F(17 * k, "Black"), fill=INK, anchor="lm")
+        p.pbox(cx + w / 2 - 70 * k, by - h + 62 * k, cx + w / 2 - 22 * k, by - h + 96 * k, (250, 230, 160), r=5 * k, ow=max(2, p.ow // 2))
+    elif kind == "hotdog":
+        w = 150 * k
+        p.d.rounded_rectangle((cx - w / 2, by - 44 * k, cx + w / 2, by), radius=22 * k, fill=(236, 186, 110), outline=INK, width=p.ow)
+        p.d.rounded_rectangle((cx - w / 2 - 12 * k, by - 58 * k, cx + w / 2 + 12 * k, by - 30 * k), radius=14 * k, fill=(196, 84, 60), outline=INK, width=p.ow)
+        p.d.line([(cx - w / 2 + 6 * k + i * 15 * k, by - 44 * k + (5 if i % 2 else -5) * k) for i in range(10)], fill=YELLOW, width=int(6 * k))
     elif kind == "suitcase":
         w, h = 90 * k, 120 * k; c = kw.get("color", (220, 80, 70))
         p.pbox(cx - 22 * k, by - h - 28 * k, cx + 22 * k, by - h + 6 * k, (60, 60, 66), r=6 * k)
@@ -1281,6 +1296,26 @@ def build_set(name, W, H, k, rects=None):
                     p.box(xx, yy - hh, min(xx + ww, x0 + 0.45), yy, col, ow=max(2, p.ow // 2))
                     xx += ww + 0.004
         _floor(p, 0.64, (220, 222, 226), (200, 202, 208), "tiles")
+    elif name == "warehouse":  # members-only warehouse store: tall racks, pallets of boxes, concrete floor
+        p.d.rectangle((0, 0, W, H), fill=(214, 218, 224))
+        for i in range(7):  # roof trusses
+            p.d.line((p.X(i * 0.17), 0, p.X(i * 0.17 + 0.08), p.Y(0.1)), fill=(170, 176, 186), width=p.ow)
+        p.d.line((0, p.Y(0.1), W, p.Y(0.1)), fill=(150, 156, 166), width=p.ow)
+        p.box(0.3, 0.02, 0.7, 0.09, RED, r=6); p.text(0.5, 0.055, "WAREHOUSE CLUB", 34, WHITE)
+        for x0 in (0.0, 0.36, 0.72):
+            x1 = x0 + 0.3
+            for xx in (x0 + 0.01, x1 - 0.025):
+                p.box(xx, 0.14, xx + 0.016, 0.7, (240, 130, 40))
+            for r in range(3):
+                yy = 0.3 + r * 0.2
+                p.box(x0, yy, x1, yy + 0.022, (50, 90, 170))
+                rnd = random.Random(int(x0 * 100) + r)
+                xx = x0 + 0.03
+                while xx < x1 - 0.06:
+                    ww = 0.05 + rnd.random() * 0.03; hh = 0.07 + rnd.random() * 0.06
+                    p.box(xx, yy - hh, min(xx + ww, x1 - 0.03), yy, rnd.choice([(206, 160, 104), (190, 144, 92), (222, 178, 120)]), ow=max(2, p.ow // 2))
+                    xx += ww + 0.008
+        _floor(p, 0.7, (186, 188, 192), (170, 172, 176), "tiles")
     elif name == "baghall":  # behind the wall: conveyor belts, a scanner tunnel, bags everywhere
         p.d.rectangle((0, 0, W, H), fill=(70, 78, 96))
         for i in range(8):

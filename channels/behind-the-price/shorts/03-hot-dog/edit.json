@@ -22,8 +22,7 @@
  ],
  "max_still": 3.5,
  "mascot": {
-  "on": true,
-  "height": 300
+  "on": false
  },
  "title": "The $1.50 Hot Dog That Never Changed",
  "headline": [
@@ -44,14 +43,65 @@
    "id": "c1",
    "text": "Costco's hot dog and soda combo has been reported at a dollar fifty since the nineteen eighties.",
    "visual": {
-    "type": "bignum",
-    "value": 1.5,
-    "fmt": "${:.2f}",
-    "label": "HOT DOG + SODA",
-    "sub": "REPORTED PRICE SINCE THE 1980s",
-    "sub_at": "since",
-    "count": 0.9,
-    "zoom": 1.06
+    "type": "illo",
+    "set": "warehouse",
+    "people": [
+     {
+      "x": 0.2,
+      "look": "host",
+      "pose": "point",
+      "expr": "talk",
+      "h": 0.52,
+      "base": 0.99
+     }
+    ],
+    "labels": [
+     {
+      "text": "$1.50",
+      "x": 0.64,
+      "y": 0.14,
+      "style": "burst",
+      "size": 75,
+      "at": null
+     },
+     {
+      "text": "HOT DOG + SODA",
+      "x": 0.64,
+      "y": 0.32,
+      "style": "sign",
+      "size": 40,
+      "at": null
+     },
+     {
+      "text": "REPORTED PRICE SINCE THE 1980s",
+      "x": 0.62,
+      "y": 0.86,
+      "style": "dark",
+      "size": 30,
+      "at": 0
+     }
+    ],
+    "props": [
+     {
+      "kind": "hotdog",
+      "x": 0.58,
+      "y": 0.66,
+      "s": 1.5
+     },
+     {
+      "kind": "soda",
+      "x": 0.76,
+      "y": 0.66,
+      "s": 1.4
+     }
+    ],
+    "at": [
+     "since"
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    },
    "source": "Widely reported"
   },
@@ -59,31 +109,67 @@
    "id": "c2",
    "text": "Run that through inflation. A dollar fifty in nineteen eighty-five had the buying power of about four dollars thirty-seven in twenty twenty-four.",
    "visual": {
-    "type": "bars",
-    "items": [
-     [
-      "1985 PRICE",
-      1.5,
-      "w"
-     ],
-     [
-      "2024 PRICE",
-      1.5,
-      "g"
-     ],
-     [
-      "1985 + INFLATION",
-      4.37,
-      "r"
-     ]
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.17,
+      "look": "host",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.56,
+      "base": 0.98
+     }
     ],
-    "fmt": "${:.2f}",
-    "title": "THE COMBO VS. INFLATION",
+    "board": {
+     "kind": "bars",
+     "title": "THE COMBO VS. INFLATION",
+     "items": [
+      [
+       "1985 PRICE",
+       1.5,
+       [
+        196,
+        196,
+        204
+       ],
+       "$1.50"
+      ],
+      [
+       "2024 PRICE",
+       1.5,
+       [
+        100,
+        190,
+        110
+       ],
+       "$1.50"
+      ],
+      [
+       "1985 + INFLATION",
+       4.37,
+       [
+        230,
+        80,
+        80
+       ],
+       "$4.37"
+      ]
+     ],
+     "at": [
+      null,
+      0,
+      1
+     ]
+    },
     "at": [
-     null,
      "1985",
      "buying"
-    ]
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    },
    "source": "BLS CPI-U 1985 (107.6) and 2024 (313.7); our math"
   },
@@ -91,16 +177,38 @@
    "id": "c3",
    "text": "In twenty twenty-four, Costco's chief financial officer said on an earnings call that the price would stay.",
    "visual": {
-    "type": "statement",
-    "lines": [
-     "CFO, 2024 EARNINGS CALL:",
-     "THE PRICE STAYS"
+    "type": "illo",
+    "set": "boardroom",
+    "people": [
+     {
+      "x": 0.17,
+      "look": "exec",
+      "pose": "point",
+      "expr": "talk",
+      "h": 0.6,
+      "base": 0.95
+     }
     ],
-    "accent": 1,
+    "board": {
+     "kind": "big",
+     "value": "THE PRICE STAYS",
+     "sub": "CFO · 2024 EARNINGS CALL",
+     "color": [
+      100,
+      190,
+      110
+     ],
+     "at": [
+      0
+     ]
+    },
     "at": [
-     null,
      "price"
-    ]
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    },
    "source": "CFO comment, May 30 2024 earnings call (reported)"
   },
@@ -108,91 +216,186 @@
    "id": "c4",
    "text": "Does Costco make money on it? We don't know. The company doesn't break it out.",
    "visual": {
-    "type": "statement",
-    "lines": [
-     "DOES COSTCO",
-     "MAKE MONEY ON IT?"
+    "type": "illo",
+    "set": "warehouse",
+    "people": [
+     {
+      "x": 0.2,
+      "look": "host",
+      "pose": "shrug",
+      "expr": "worried",
+      "h": 0.52,
+      "base": 0.99
+     }
     ],
-    "accent": 1
-   },
-   "beats": [
-    {
-     "at": "know",
-     "visual": {
-      "type": "statement",
-      "lines": [
-       "WE DON'T KNOW."
-      ],
-      "accent": 0
+    "labels": [
+     {
+      "text": "DOES IT MAKE MONEY?",
+      "x": 0.62,
+      "y": 0.14,
+      "style": "sign",
+      "size": 40,
+      "at": null
+     },
+     {
+      "text": "WE DON'T KNOW.",
+      "x": 0.62,
+      "y": 0.3,
+      "style": "burst",
+      "size": 45,
+      "at": 0
+     },
+     {
+      "text": "NOT REPORTED SEPARATELY",
+      "x": 0.62,
+      "y": 0.86,
+      "style": "dark",
+      "size": 32,
+      "at": 1
      }
+    ],
+    "props": [
+     {
+      "kind": "hotdog",
+      "x": 0.62,
+      "y": 0.66,
+      "s": 1.5
+     }
+    ],
+    "at": [
+     "know",
+     "break"
+    ],
+    "cam": {
+     "zoom": 1.04
     },
-    {
-     "at": "break",
-     "visual": {
-      "type": "statement",
-      "lines": [
-       "NOT REPORTED",
-       "SEPARATELY"
-      ],
-      "accent": -1
-     }
-    }
-   ]
+    "zoom": 1.0
+   }
   },
   {
    "id": "c5",
    "text": "But a price that never moves is a story people repeat. That's advertising money can't buy.",
    "visual": {
-    "type": "statement",
-    "lines": [
-     "A PRICE THAT NEVER MOVES",
-     "IS A STORY",
-     "PEOPLE REPEAT"
-    ],
-    "accent": 2,
-    "at": [
-     null,
-     "story",
-     "repeat"
-    ]
-   },
-   "beats": [
-    {
-     "at": "advertising",
-     "visual": {
-      "type": "statement",
-      "lines": [
-       "FREE",
-       "ADVERTISING"
-      ],
-      "accent": 1
+    "type": "illo",
+    "set": "warehouse",
+    "people": [
+     {
+      "x": 0.2,
+      "look": "host",
+      "pose": "idle",
+      "expr": "smirk",
+      "h": 0.52,
+      "base": 0.99
+     },
+     {
+      "x": 0.56,
+      "look": "fan",
+      "pose": "point",
+      "expr": "talk",
+      "h": 0.46,
+      "base": 0.99
+     },
+     {
+      "x": 0.82,
+      "look": "fan2",
+      "pose": "idle",
+      "expr": "laugh",
+      "h": 0.46,
+      "base": 0.99
      }
-    }
-   ]
+    ],
+    "labels": [
+     {
+      "text": "A PRICE THAT NEVER MOVES\nIS A STORY PEOPLE REPEAT",
+      "x": 0.6,
+      "y": 0.16,
+      "style": "sign",
+      "size": 35,
+      "at": 0
+     },
+     {
+      "text": "FREE ADVERTISING",
+      "x": 0.6,
+      "y": 0.36,
+      "style": "burst",
+      "size": 45,
+      "at": 1
+     }
+    ],
+    "props": [],
+    "at": [
+     "story",
+     "advertising"
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
+   }
   },
   {
    "id": "c6",
    "text": "And it sells the real product: the membership. Full breakdown on our channel.",
    "visual": {
-    "type": "cardreveal",
-    "big": "$65",
-    "label": "MEMBERSHIP",
-    "caption": "THE REAL PRODUCT"
-   },
-   "beats": [
-    {
-     "at": "Full",
-     "visual": {
-      "type": "title",
-      "lines": [
-       "THE HOT DOG",
-       "SELLS THE CARD."
-      ],
-      "accent": 1,
-      "sub": "FULL BREAKDOWN ON THE CHANNEL"
+    "type": "illo",
+    "set": "warehouse",
+    "people": [
+     {
+      "x": 0.2,
+      "look": "host",
+      "pose": "point",
+      "expr": "smirk",
+      "h": 0.52,
+      "base": 0.99
      }
-    }
-   ]
+    ],
+    "labels": [
+     {
+      "text": "THE REAL PRODUCT",
+      "x": 0.64,
+      "y": 0.24,
+      "style": "sign",
+      "size": 45,
+      "at": null
+     },
+     {
+      "text": "THE HOT DOG\nSELLS THE CARD.",
+      "x": 0.62,
+      "y": 0.44,
+      "style": "burst",
+      "size": 40,
+      "at": 0
+     },
+     {
+      "text": "FULL BREAKDOWN ON THE CHANNEL",
+      "x": 0.62,
+      "y": 0.9,
+      "style": "dark",
+      "size": 30,
+      "at": 0
+     }
+    ],
+    "props": [
+     {
+      "kind": "card",
+      "x": 0.64,
+      "y": 0.74,
+      "s": 1.3,
+      "big": "MEMBER",
+      "label": "MEMBERSHIP"
+     }
+    ],
+    "at": [
+     "Full"
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
+   }
   }
- ]
+ ],
+ "callouts": false,
+ "callouts_numeric": false,
+ "brand_mark": false
 }

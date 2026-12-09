@@ -22,9 +22,7 @@
  ],
  "max_still": 3.5,
  "mascot": {
-  "on": true,
-  "height": 300,
-  "character": "pip"
+  "on": false
  },
  "sfx_pack": "aviation",
  "title": "Why Your Flight Price Jumped Overnight",
@@ -46,89 +44,176 @@
    "id": "a1",
    "text": "Monday, you check a flight: eighty-nine dollars. Tuesday, same flight: one hundred forty-nine.",
    "visual": {
-    "type": "buckets",
-    "boxes": [
-     [
-      "Q",
-      "$89"
-     ],
-     [
-      "M",
-      "$149"
-     ],
-     [
-      "H",
-      "$219"
-     ],
-     [
-      "B",
-      "$309"
-     ],
-     [
-      "Y",
-      "$412"
-     ]
+    "type": "illo",
+    "set": "gate",
+    "people": [
+     {
+      "x": 0.5,
+      "look": "fan",
+      "pose": "hold",
+      "expr": "shock",
+      "h": 0.52,
+      "base": 0.97,
+      "hold": "phone"
+     }
     ],
-    "close": 1,
-    "chip": "EXAMPLE PRICES",
+    "labels": [
+     {
+      "text": "MONDAY $89",
+      "x": 0.24,
+      "y": 0.3,
+      "style": "tag",
+      "size": 45,
+      "at": null
+     },
+     {
+      "text": "TUESDAY $149",
+      "x": 0.76,
+      "y": 0.3,
+      "style": "red",
+      "size": 48,
+      "at": 0
+     },
+     {
+      "text": "EXAMPLE PRICES",
+      "x": 0.5,
+      "y": 0.9,
+      "style": "dark",
+      "size": 30,
+      "at": null
+     }
+    ],
+    "props": [],
     "at": [
      "Tuesday"
-    ]
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    }
   },
   {
    "id": "a2",
    "text": "Did the airline raise the price? Usually, no.",
    "visual": {
-    "type": "statement",
-    "lines": [
-     "DID THE AIRLINE",
-     "RAISE THE PRICE?"
-    ],
-    "accent": 1
-   },
-   "beats": [
-    {
-     "at": "Usually",
-     "visual": {
-      "type": "statement",
-      "lines": [
-       "USUALLY, NO."
-      ],
-      "accent": 0
+    "type": "illo",
+    "set": "checkin",
+    "people": [
+     {
+      "x": 0.2,
+      "look": "juno",
+      "pose": "shrug",
+      "expr": "surprised",
+      "h": 0.56,
+      "base": 0.98
      }
-    }
-   ]
+    ],
+    "labels": [
+     {
+      "text": "DID THE AIRLINE\nRAISE THE PRICE?",
+      "x": 0.62,
+      "y": 0.62,
+      "style": "sign",
+      "size": 40,
+      "at": null
+     },
+     {
+      "text": "USUALLY, NO.",
+      "x": 0.62,
+      "y": 0.84,
+      "style": "burst",
+      "size": 45,
+      "at": 0
+     }
+    ],
+    "props": [],
+    "at": [
+     "Usually"
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
+   }
   },
   {
    "id": "a3",
    "text": "The seats on every flight are split into fare boxes. Each box has its own price and its own letter code.",
    "visual": {
-    "type": "buckets",
-    "boxes": [
-     [
-      "Q",
-      "$89"
-     ],
-     [
-      "M",
-      "$149"
-     ],
-     [
-      "H",
-      "$219"
-     ],
-     [
-      "B",
-      "$309"
-     ],
-     [
-      "Y",
-      "$412"
-     ]
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.17,
+      "look": "juno",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.56,
+      "base": 0.98
+     }
     ],
-    "stagger": true,
-    "chip": "EXAMPLE PRICES"
+    "board": {
+     "kind": "boxes",
+     "title": "EVERY FLIGHT, SPLIT INTO FARE BOXES",
+     "items": [
+      [
+       "Q",
+       "$89",
+       "",
+       "open"
+      ],
+      [
+       "M",
+       "$149",
+       "",
+       "open"
+      ],
+      [
+       "H",
+       "$219",
+       "",
+       "open"
+      ],
+      [
+       "B",
+       "$309",
+       "",
+       "open"
+      ],
+      [
+       "Y",
+       "$412",
+       "",
+       "open"
+      ]
+     ],
+     "at": [
+      null,
+      0,
+      0,
+      1,
+      1
+     ]
+    },
+    "labels": [
+     {
+      "text": "EXAMPLE PRICES",
+      "x": 0.6,
+      "y": 0.72,
+      "style": "dark",
+      "size": 30,
+      "at": null
+     }
+    ],
+    "at": [
+     "price",
+     "letter"
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    },
    "source": "Fare classes / booking codes: industry practice"
   },
@@ -136,65 +221,183 @@
    "id": "a4",
    "text": "The cheapest box is small. When it sells out, it closes, and the next ticket comes from the next box up.",
    "visual": {
-    "type": "buckets",
-    "boxes": [
-     [
-      "Q",
-      "$89"
-     ],
-     [
-      "M",
-      "$149"
-     ],
-     [
-      "H",
-      "$219"
-     ],
-     [
-      "B",
-      "$309"
-     ],
-     [
-      "Y",
-      "$412"
-     ]
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.17,
+      "look": "juno",
+      "pose": "point",
+      "expr": "surprised",
+      "h": 0.56,
+      "base": 0.98
+     }
     ],
-    "close": 1,
-    "chip": "EXAMPLE PRICES",
-    "at": [
-     "closes"
-    ]
+    "board": {
+     "kind": "boxes",
+     "title": "THE CHEAPEST BOX SELLS OUT",
+     "items": [
+      [
+       "Q",
+       "$89",
+       "",
+       "closed"
+      ],
+      [
+       "M",
+       "$149",
+       "",
+       "next"
+      ],
+      [
+       "H",
+       "$219",
+       "",
+       "open"
+      ],
+      [
+       "B",
+       "$309",
+       "",
+       "open"
+      ],
+      [
+       "Y",
+       "$412",
+       "",
+       "open"
+      ]
+     ]
+    },
+    "labels": [
+     {
+      "text": "EXAMPLE PRICES",
+      "x": 0.6,
+      "y": 0.72,
+      "style": "dark",
+      "size": 30,
+      "at": null
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    }
   },
   {
    "id": "a5",
    "text": "So the jump you saw wasn't a price hike. A cheap box closed.",
    "visual": {
-    "type": "statement",
-    "lines": [
-     "NOT A PRICE HIKE.",
-     "A BOX CLOSED."
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.17,
+      "look": "juno",
+      "pose": "point",
+      "expr": "smirk",
+      "h": 0.56,
+      "base": 0.98
+     }
     ],
-    "accent": 1,
-    "at": [
-     null,
-     "cheap"
-    ]
+    "board": {
+     "kind": "big",
+     "value": "NOT A PRICE HIKE.\nA BOX CLOSED.",
+     "color": [
+      230,
+      80,
+      80
+     ]
+    },
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    }
   },
   {
    "id": "a6",
    "text": "That's why booking early, while the cheap boxes are still open, usually saves money. Full breakdown on our channel.",
    "visual": {
-    "type": "title",
-    "lines": [
-     "BOOK BEFORE",
-     "THE BOX CLOSES"
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.17,
+      "look": "juno",
+      "pose": "wave",
+      "expr": "happy",
+      "h": 0.56,
+      "base": 0.98
+     }
     ],
-    "accent": 1,
-    "sub": "FULL BREAKDOWN ON THE CHANNEL"
+    "board": {
+     "kind": "boxes",
+     "title": "BOOK BEFORE THE BOX CLOSES",
+     "items": [
+      [
+       "Q",
+       "$89",
+       "",
+       "next"
+      ],
+      [
+       "M",
+       "$149",
+       "",
+       "open"
+      ],
+      [
+       "H",
+       "$219",
+       "",
+       "open"
+      ],
+      [
+       "B",
+       "$309",
+       "",
+       "open"
+      ],
+      [
+       "Y",
+       "$412",
+       "",
+       "open"
+      ]
+     ]
+    },
+    "labels": [
+     {
+      "text": "EXAMPLE PRICES",
+      "x": 0.6,
+      "y": 0.72,
+      "style": "dark",
+      "size": 30,
+      "at": null
+     },
+     {
+      "text": "FULL BREAKDOWN ON THE CHANNEL",
+      "x": 0.6,
+      "y": 0.86,
+      "style": "dark",
+      "size": 30,
+      "at": 0
+     }
+    ],
+    "at": [
+     "Full"
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    },
    "source": "Expedia 2025 Air Hacks report, ARC data (reported)"
   }
- ]
+ ],
+ "callouts": false,
+ "callouts_numeric": false,
+ "brand_mark": false
 }

@@ -17,9 +17,7 @@
  "ambient": true,
  "max_still": 3.5,
  "mascot": {
-  "on": true,
-  "height": 300,
-  "character": "pip"
+  "on": false
  },
  "sfx_pack": "aviation",
  "title": "The Quietest Day to Fly for Christmas",
@@ -41,86 +39,186 @@
   "airports"
  ],
  "pad_overrides": {},
- "callouts_numeric": true,
+ "callouts_numeric": false,
  "scenes": [
   {
    "id": "a1",
    "text": "Want a nearly empty airport this Christmas? Fly on Christmas Day.",
    "visual": {
-    "type": "daystrip",
-    "title": "CHRISTMAS 2026",
-    "days": [
-     [
-      "WED",
-      "23"
-     ],
-     [
-      "THU",
-      "24"
-     ],
-     [
-      "FRI",
-      "25"
-     ],
-     [
-      "SAT",
-      "26"
-     ],
-     [
-      "SUN",
-      "27"
-     ]
+    "type": "illo",
+    "set": "studio",
+    "props": [
+     {
+      "kind": "calendar",
+      "x": 0.14,
+      "y": 0.5,
+      "s": 1.25,
+      "month": "WED",
+      "label": "23"
+     },
+     {
+      "kind": "calendar",
+      "x": 0.32,
+      "y": 0.5,
+      "s": 1.25,
+      "month": "THU",
+      "label": "24"
+     },
+     {
+      "kind": "calendar",
+      "x": 0.5,
+      "y": 0.5,
+      "s": 1.25,
+      "month": "FRI",
+      "label": "25"
+     },
+     {
+      "kind": "calendar",
+      "x": 0.68,
+      "y": 0.5,
+      "s": 1.25,
+      "month": "SAT",
+      "label": "26"
+     },
+     {
+      "kind": "calendar",
+      "x": 0.86,
+      "y": 0.5,
+      "s": 1.25,
+      "month": "SUN",
+      "label": "27"
+     }
     ],
-    "marks": [
-     [
-      2,
-      "CHRISTMAS DAY",
-      "quiet"
-     ]
+    "people": [
+     {
+      "x": 0.5,
+      "look": "juno",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.3,
+      "base": 0.98
+     }
+    ],
+    "labels": [
+     {
+      "text": "CHRISTMAS 2026",
+      "x": 0.5,
+      "y": 0.1,
+      "style": "sign",
+      "size": 38,
+      "at": null
+     },
+     {
+      "text": "CHRISTMAS DAY",
+      "x": 0.5,
+      "y": 0.565,
+      "style": "tag",
+      "size": 28,
+      "at": 0,
+      "color": [
+       200,
+       245,
+       200
+      ]
+     }
     ],
     "at": [
      "Christmas"
-    ]
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    }
   },
   {
    "id": "a2",
    "text": "NerdWallet looked at TSA checkpoint numbers from 2021 to 2025. December twenty-fifth was the least crowded day of the whole holiday stretch.",
    "visual": {
-    "type": "daystrip",
-    "title": "TSA DATA 2021–2025 (NERDWALLET)",
-    "days": [
-     [
-      "WED",
-      "23"
-     ],
-     [
-      "THU",
-      "24"
-     ],
-     [
-      "FRI",
-      "25"
-     ],
-     [
-      "SAT",
-      "26"
-     ],
-     [
-      "SUN",
-      "27"
-     ]
+    "type": "illo",
+    "set": "studio",
+    "props": [
+     {
+      "kind": "calendar",
+      "x": 0.14,
+      "y": 0.5,
+      "s": 1.25,
+      "month": "WED",
+      "label": "23"
+     },
+     {
+      "kind": "calendar",
+      "x": 0.32,
+      "y": 0.5,
+      "s": 1.25,
+      "month": "THU",
+      "label": "24"
+     },
+     {
+      "kind": "calendar",
+      "x": 0.5,
+      "y": 0.5,
+      "s": 1.25,
+      "month": "FRI",
+      "label": "25"
+     },
+     {
+      "kind": "calendar",
+      "x": 0.68,
+      "y": 0.5,
+      "s": 1.25,
+      "month": "SAT",
+      "label": "26"
+     },
+     {
+      "kind": "calendar",
+      "x": 0.86,
+      "y": 0.5,
+      "s": 1.25,
+      "month": "SUN",
+      "label": "27"
+     }
     ],
-    "marks": [
-     [
-      2,
-      "LEAST CROWDED",
-      "quiet"
-     ]
+    "people": [
+     {
+      "x": 0.5,
+      "look": "juno",
+      "pose": "point",
+      "expr": "talk",
+      "h": 0.3,
+      "base": 0.98
+     }
+    ],
+    "labels": [
+     {
+      "text": "TSA DATA 2021–2025 (NERDWALLET)",
+      "x": 0.5,
+      "y": 0.1,
+      "style": "sign",
+      "size": 38,
+      "at": null
+     },
+     {
+      "text": "LEAST CROWDED",
+      "x": 0.5,
+      "y": 0.565,
+      "style": "tag",
+      "size": 28,
+      "at": 0,
+      "color": [
+       200,
+       245,
+       200
+      ]
+     }
     ],
     "at": [
      "least"
-    ]
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    },
    "source": "NerdWallet analysis of TSA data (reported)"
   },
@@ -128,46 +226,103 @@
    "id": "a3",
    "text": "Christmas Eve came in second. Most people are already where they want to be.",
    "visual": {
-    "type": "daystrip",
-    "title": "TSA DATA 2021–2025 (NERDWALLET)",
-    "days": [
-     [
-      "WED",
-      "23"
-     ],
-     [
-      "THU",
-      "24"
-     ],
-     [
-      "FRI",
-      "25"
-     ],
-     [
-      "SAT",
-      "26"
-     ],
-     [
-      "SUN",
-      "27"
-     ]
+    "type": "illo",
+    "set": "studio",
+    "props": [
+     {
+      "kind": "calendar",
+      "x": 0.14,
+      "y": 0.5,
+      "s": 1.25,
+      "month": "WED",
+      "label": "23"
+     },
+     {
+      "kind": "calendar",
+      "x": 0.32,
+      "y": 0.5,
+      "s": 1.25,
+      "month": "THU",
+      "label": "24"
+     },
+     {
+      "kind": "calendar",
+      "x": 0.5,
+      "y": 0.5,
+      "s": 1.25,
+      "month": "FRI",
+      "label": "25"
+     },
+     {
+      "kind": "calendar",
+      "x": 0.68,
+      "y": 0.5,
+      "s": 1.25,
+      "month": "SAT",
+      "label": "26"
+     },
+     {
+      "kind": "calendar",
+      "x": 0.86,
+      "y": 0.5,
+      "s": 1.25,
+      "month": "SUN",
+      "label": "27"
+     }
     ],
-    "marks": [
-     [
-      2,
-      "QUIETEST",
-      "quiet"
-     ],
-     [
-      1,
-      "2ND QUIETEST",
-      "quiet"
-     ]
+    "people": [
+     {
+      "x": 0.5,
+      "look": "juno",
+      "pose": "idle",
+      "expr": "happy",
+      "h": 0.3,
+      "base": 0.98
+     }
+    ],
+    "labels": [
+     {
+      "text": "TSA DATA 2021–2025 (NERDWALLET)",
+      "x": 0.5,
+      "y": 0.1,
+      "style": "sign",
+      "size": 38,
+      "at": null
+     },
+     {
+      "text": "2ND QUIETEST",
+      "x": 0.32,
+      "y": 0.635,
+      "style": "tag",
+      "size": 28,
+      "at": 0,
+      "color": [
+       200,
+       245,
+       200
+      ]
+     },
+     {
+      "text": "QUIETEST",
+      "x": 0.5,
+      "y": 0.565,
+      "style": "tag",
+      "size": 28,
+      "at": null,
+      "color": [
+       200,
+       245,
+       200
+      ]
+     }
     ],
     "at": [
-     null,
      "Eve"
-    ]
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    },
    "source": "NerdWallet analysis of TSA data (reported)"
   },
@@ -175,52 +330,124 @@
    "id": "a4",
    "text": "The day after is a different story. The rush home starts, and it peaks around the Sunday after Christmas.",
    "visual": {
-    "type": "daystrip",
-    "title": "THE RUSH HOME",
-    "days": [
-     [
-      "WED",
-      "23"
-     ],
-     [
-      "THU",
-      "24"
-     ],
-     [
-      "FRI",
-      "25"
-     ],
-     [
-      "SAT",
-      "26"
-     ],
-     [
-      "SUN",
-      "27"
-     ]
+    "type": "illo",
+    "set": "studio",
+    "props": [
+     {
+      "kind": "calendar",
+      "x": 0.14,
+      "y": 0.5,
+      "s": 1.25,
+      "month": "WED",
+      "label": "23"
+     },
+     {
+      "kind": "calendar",
+      "x": 0.32,
+      "y": 0.5,
+      "s": 1.25,
+      "month": "THU",
+      "label": "24"
+     },
+     {
+      "kind": "calendar",
+      "x": 0.5,
+      "y": 0.5,
+      "s": 1.25,
+      "month": "FRI",
+      "label": "25"
+     },
+     {
+      "kind": "calendar",
+      "x": 0.68,
+      "y": 0.5,
+      "s": 1.25,
+      "month": "SAT",
+      "label": "26"
+     },
+     {
+      "kind": "calendar",
+      "x": 0.86,
+      "y": 0.5,
+      "s": 1.25,
+      "month": "SUN",
+      "label": "27"
+     }
     ],
-    "marks": [
-     [
-      2,
-      "QUIET",
-      "quiet"
-     ],
-     [
-      3,
-      "BUSY",
-      "busy"
-     ],
-     [
-      4,
-      "BUSIEST",
-      "busy"
-     ]
+    "people": [
+     {
+      "x": 0.3,
+      "look": "fan",
+      "pose": "hold",
+      "expr": "happy",
+      "h": 0.28,
+      "base": 0.98,
+      "hold": "suitcase"
+     },
+     {
+      "x": 0.5,
+      "look": "juno",
+      "pose": "point",
+      "expr": "talk",
+      "h": 0.3,
+      "base": 0.98
+     },
+     {
+      "x": 0.72,
+      "look": "fan3",
+      "pose": "idle",
+      "expr": "happy",
+      "h": 0.28,
+      "base": 0.98
+     }
+    ],
+    "labels": [
+     {
+      "text": "THE RUSH HOME",
+      "x": 0.5,
+      "y": 0.1,
+      "style": "sign",
+      "size": 38,
+      "at": null
+     },
+     {
+      "text": "QUIET",
+      "x": 0.5,
+      "y": 0.565,
+      "style": "tag",
+      "size": 28,
+      "at": null,
+      "color": [
+       200,
+       245,
+       200
+      ]
+     },
+     {
+      "text": "BUSY",
+      "x": 0.68,
+      "y": 0.635,
+      "style": "red",
+      "size": 28,
+      "at": 0
+     },
+     {
+      "text": "BUSIEST",
+      "x": 0.86,
+      "y": 0.565,
+      "style": "red",
+      "size": 28,
+      "at": 1
+     }
     ],
     "at": [
-     null,
      "after",
      "Sunday"
-    ]
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    },
    "source": "TSA / Airlines for America, 2025"
   },
@@ -228,48 +455,108 @@
    "id": "a5",
    "text": "Flying back later? New Year's Eve and New Year's Day are usually quiet too. Follow Runway Logic for more.",
    "visual": {
-    "type": "daystrip",
-    "title": "THE WAY BACK",
-    "days": [
-     [
-      "MON",
-      "28"
-     ],
-     [
-      "TUE",
-      "29"
-     ],
-     [
-      "WED",
-      "30"
-     ],
-     [
-      "THU",
-      "31"
-     ],
-     [
-      "FRI",
-      "1"
-     ]
+    "type": "illo",
+    "set": "studio",
+    "props": [
+     {
+      "kind": "calendar",
+      "x": 0.14,
+      "y": 0.5,
+      "s": 1.25,
+      "month": "MON",
+      "label": "28"
+     },
+     {
+      "kind": "calendar",
+      "x": 0.32,
+      "y": 0.5,
+      "s": 1.25,
+      "month": "TUE",
+      "label": "29"
+     },
+     {
+      "kind": "calendar",
+      "x": 0.5,
+      "y": 0.5,
+      "s": 1.25,
+      "month": "WED",
+      "label": "30"
+     },
+     {
+      "kind": "calendar",
+      "x": 0.68,
+      "y": 0.5,
+      "s": 1.25,
+      "month": "THU",
+      "label": "31"
+     },
+     {
+      "kind": "calendar",
+      "x": 0.86,
+      "y": 0.5,
+      "s": 1.25,
+      "month": "FRI",
+      "label": "1"
+     }
     ],
-    "marks": [
-     [
-      3,
-      "NEW YEAR'S EVE",
-      "quiet"
-     ],
-     [
-      4,
-      "NEW YEAR'S DAY",
-      "quiet"
-     ]
+    "people": [
+     {
+      "x": 0.5,
+      "look": "juno",
+      "pose": "wave",
+      "expr": "happy",
+      "h": 0.3,
+      "base": 0.98
+     }
+    ],
+    "labels": [
+     {
+      "text": "THE WAY BACK",
+      "x": 0.5,
+      "y": 0.1,
+      "style": "sign",
+      "size": 38,
+      "at": null
+     },
+     {
+      "text": "NEW YEAR'S EVE",
+      "x": 0.68,
+      "y": 0.635,
+      "style": "tag",
+      "size": 28,
+      "at": 0,
+      "color": [
+       200,
+       245,
+       200
+      ]
+     },
+     {
+      "text": "NEW YEAR'S DAY",
+      "x": 0.86,
+      "y": 0.565,
+      "style": "tag",
+      "size": 28,
+      "at": 1,
+      "color": [
+       200,
+       245,
+       200
+      ]
+     }
     ],
     "at": [
      "Eve",
      "Day"
-    ]
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    },
    "source": "NerdWallet analysis of TSA data (reported)"
   }
- ]
+ ],
+ "callouts": false,
+ "brand_mark": false
 }

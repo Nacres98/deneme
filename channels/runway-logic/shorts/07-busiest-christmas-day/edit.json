@@ -17,9 +17,7 @@
  "ambient": true,
  "max_still": 3.5,
  "mascot": {
-  "on": true,
-  "height": 300,
-  "character": "pip"
+  "on": false
  },
  "sfx_pack": "aviation",
  "title": "The Busiest Day to Fly This Christmas",
@@ -41,72 +39,215 @@
   "airports"
  ],
  "pad_overrides": {},
- "callouts_numeric": true,
+ "callouts_numeric": false,
  "scenes": [
   {
    "id": "a1",
    "text": "The busiest day to fly this Christmas probably isn't before Christmas at all. It's the Sunday after.",
    "visual": {
-    "type": "daystrip",
-    "title": "CHRISTMAS 2026",
-    "days": [
-     [
-      "WED",
-      "23"
-     ],
-     [
-      "THU",
-      "24"
-     ],
-     [
-      "FRI",
-      "25"
-     ],
-     [
-      "SAT",
-      "26"
-     ],
-     [
-      "SUN",
-      "27"
-     ]
+    "type": "illo",
+    "set": "studio",
+    "props": [
+     {
+      "kind": "calendar",
+      "x": 0.14,
+      "y": 0.5,
+      "s": 1.25,
+      "month": "WED",
+      "label": "23"
+     },
+     {
+      "kind": "calendar",
+      "x": 0.32,
+      "y": 0.5,
+      "s": 1.25,
+      "month": "THU",
+      "label": "24"
+     },
+     {
+      "kind": "calendar",
+      "x": 0.5,
+      "y": 0.5,
+      "s": 1.25,
+      "month": "FRI",
+      "label": "25"
+     },
+     {
+      "kind": "calendar",
+      "x": 0.68,
+      "y": 0.5,
+      "s": 1.25,
+      "month": "SAT",
+      "label": "26"
+     },
+     {
+      "kind": "calendar",
+      "x": 0.86,
+      "y": 0.5,
+      "s": 1.25,
+      "month": "SUN",
+      "label": "27"
+     }
     ],
-    "marks": [
-     [
-      2,
-      "CHRISTMAS",
-      "quiet"
-     ],
-     [
-      4,
-      "THE SUNDAY AFTER",
-      "busy"
-     ]
+    "people": [
+     {
+      "x": 0.3,
+      "look": "fan",
+      "pose": "hold",
+      "expr": "happy",
+      "h": 0.28,
+      "base": 0.98,
+      "hold": "suitcase"
+     },
+     {
+      "x": 0.5,
+      "look": "juno",
+      "pose": "point",
+      "expr": "talk",
+      "h": 0.3,
+      "base": 0.98
+     },
+     {
+      "x": 0.72,
+      "look": "fan3",
+      "pose": "idle",
+      "expr": "happy",
+      "h": 0.28,
+      "base": 0.98
+     }
+    ],
+    "labels": [
+     {
+      "text": "CHRISTMAS 2026",
+      "x": 0.5,
+      "y": 0.1,
+      "style": "sign",
+      "size": 38,
+      "at": null
+     },
+     {
+      "text": "CHRISTMAS",
+      "x": 0.5,
+      "y": 0.565,
+      "style": "tag",
+      "size": 28,
+      "at": 0,
+      "color": [
+       200,
+       245,
+       200
+      ]
+     },
+     {
+      "text": "SUNDAY AFTER",
+      "x": 0.86,
+      "y": 0.565,
+      "style": "red",
+      "size": 28,
+      "at": 1
+     }
     ],
     "at": [
      "Christmas",
      "Sunday"
-    ]
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    }
   },
   {
    "id": "a2",
    "text": "Last season, the TSA expected its single busiest holiday day to be Sunday, December twenty-eighth, with about two point eight six million people.",
    "visual": {
-    "type": "calendar",
-    "cal": [
-     "DEC",
-     "28",
-     "SUNDAY"
+    "type": "illo",
+    "set": "gate",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "fan",
+      "pose": "idle",
+      "expr": "worried",
+      "h": 0.36,
+      "base": 0.97
+     },
+     {
+      "x": 0.28500000000000003,
+      "look": "fan2",
+      "pose": "idle",
+      "expr": "normal",
+      "h": 0.36,
+      "base": 0.97
+     },
+     {
+      "x": 0.43,
+      "look": "fan3",
+      "pose": "idle",
+      "expr": "surprised",
+      "h": 0.36,
+      "base": 0.97
+     },
+     {
+      "x": 0.575,
+      "look": "juno",
+      "pose": "idle",
+      "expr": "talk",
+      "h": 0.36,
+      "base": 0.97
+     },
+     {
+      "x": 0.72,
+      "look": "suit",
+      "pose": "idle",
+      "expr": "worried",
+      "h": 0.36,
+      "base": 0.97
+     },
+     {
+      "x": 0.865,
+      "look": "kid",
+      "pose": "idle",
+      "expr": "happy",
+      "h": 0.36,
+      "base": 0.97
+     }
     ],
-    "value": 2.86,
-    "fmt": "{:.2f}M",
-    "label": "TRAVELERS (TSA FORECAST)",
-    "sub": "2025 HOLIDAY SEASON",
+    "labels": [
+     {
+      "text": "SUN, DEC 28",
+      "x": 0.5,
+      "y": 0.1,
+      "style": "sign",
+      "size": 42,
+      "at": 0
+     },
+     {
+      "text": "2.86M TRAVELERS",
+      "x": 0.5,
+      "y": 0.26,
+      "style": "burst",
+      "size": 45,
+      "at": 1
+     },
+     {
+      "text": "TSA FORECAST · 2025 HOLIDAY SEASON",
+      "x": 0.5,
+      "y": 0.42,
+      "style": "dark",
+      "size": 28,
+      "at": null
+     }
+    ],
+    "props": [],
     "at": [
      "Sunday",
      "million"
-    ]
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    },
    "source": "TSA holiday forecast, Dec 2025"
   },
@@ -114,105 +255,327 @@
    "id": "a3",
    "text": "Why? Millions of people head home on the same weekend, right before work and school start again.",
    "visual": {
-    "type": "crowd",
-    "value": 2.86,
-    "label": "PEAK DAY (TSA FORECAST)",
+    "type": "illo",
+    "set": "gate",
+    "people": [
+     {
+      "x": 0.1,
+      "look": "fan",
+      "pose": "idle",
+      "expr": "normal",
+      "h": 0.32,
+      "base": 0.97
+     },
+     {
+      "x": 0.2,
+      "look": "fan2",
+      "pose": "idle",
+      "expr": "worried",
+      "h": 0.32,
+      "base": 0.97
+     },
+     {
+      "x": 0.30000000000000004,
+      "look": "fan3",
+      "pose": "idle",
+      "expr": "normal",
+      "h": 0.32,
+      "base": 0.97
+     },
+     {
+      "x": 0.4,
+      "look": "suit",
+      "pose": "idle",
+      "expr": "worried",
+      "h": 0.32,
+      "base": 0.97
+     },
+     {
+      "x": 0.5,
+      "look": "kid",
+      "pose": "idle",
+      "expr": "normal",
+      "h": 0.32,
+      "base": 0.97
+     },
+     {
+      "x": 0.6,
+      "look": "fan",
+      "pose": "idle",
+      "expr": "worried",
+      "h": 0.32,
+      "base": 0.97
+     },
+     {
+      "x": 0.7000000000000001,
+      "look": "fan3",
+      "pose": "idle",
+      "expr": "normal",
+      "h": 0.32,
+      "base": 0.97
+     },
+     {
+      "x": 0.8,
+      "look": "suit2",
+      "pose": "idle",
+      "expr": "worried",
+      "h": 0.32,
+      "base": 0.97
+     },
+     {
+      "x": 0.9,
+      "look": "fan2",
+      "pose": "idle",
+      "expr": "normal",
+      "h": 0.32,
+      "base": 0.97
+     }
+    ],
+    "labels": [
+     {
+      "text": "EVERYONE HEADS HOME\nTHE SAME WEEKEND",
+      "x": 0.5,
+      "y": 0.18,
+      "style": "burst",
+      "size": 38,
+      "at": 0
+     }
+    ],
+    "props": [],
     "at": [
      "Millions"
     ],
-    "sub": "2025 HOLIDAY SEASON"
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    }
   },
   {
    "id": "a4",
    "text": "This year, Christmas is on a Friday. So the big wave home should hit on Sunday, December twenty-seventh. That's our estimate, based on past years.",
    "visual": {
-    "type": "daystrip",
-    "title": "CHRISTMAS 2026 · OUR ESTIMATE",
-    "days": [
-     [
-      "WED",
-      "23"
-     ],
-     [
-      "THU",
-      "24"
-     ],
-     [
-      "FRI",
-      "25"
-     ],
-     [
-      "SAT",
-      "26"
-     ],
-     [
-      "SUN",
-      "27"
-     ]
+    "type": "illo",
+    "set": "studio",
+    "props": [
+     {
+      "kind": "calendar",
+      "x": 0.14,
+      "y": 0.5,
+      "s": 1.25,
+      "month": "WED",
+      "label": "23"
+     },
+     {
+      "kind": "calendar",
+      "x": 0.32,
+      "y": 0.5,
+      "s": 1.25,
+      "month": "THU",
+      "label": "24"
+     },
+     {
+      "kind": "calendar",
+      "x": 0.5,
+      "y": 0.5,
+      "s": 1.25,
+      "month": "FRI",
+      "label": "25"
+     },
+     {
+      "kind": "calendar",
+      "x": 0.68,
+      "y": 0.5,
+      "s": 1.25,
+      "month": "SAT",
+      "label": "26"
+     },
+     {
+      "kind": "calendar",
+      "x": 0.86,
+      "y": 0.5,
+      "s": 1.25,
+      "month": "SUN",
+      "label": "27"
+     }
     ],
-    "marks": [
-     [
-      2,
-      "CHRISTMAS",
-      "quiet"
-     ],
-     [
-      4,
-      "LIKELY BUSIEST",
-      "busy"
-     ]
+    "people": [
+     {
+      "x": 0.3,
+      "look": "fan",
+      "pose": "hold",
+      "expr": "happy",
+      "h": 0.28,
+      "base": 0.98,
+      "hold": "suitcase"
+     },
+     {
+      "x": 0.5,
+      "look": "juno",
+      "pose": "point",
+      "expr": "talk",
+      "h": 0.3,
+      "base": 0.98
+     },
+     {
+      "x": 0.72,
+      "look": "fan3",
+      "pose": "idle",
+      "expr": "happy",
+      "h": 0.28,
+      "base": 0.98
+     }
+    ],
+    "labels": [
+     {
+      "text": "CHRISTMAS 2026 · OUR ESTIMATE",
+      "x": 0.5,
+      "y": 0.1,
+      "style": "sign",
+      "size": 38,
+      "at": null
+     },
+     {
+      "text": "CHRISTMAS",
+      "x": 0.5,
+      "y": 0.565,
+      "style": "tag",
+      "size": 28,
+      "at": 0,
+      "color": [
+       200,
+       245,
+       200
+      ]
+     },
+     {
+      "text": "LIKELY BUSIEST",
+      "x": 0.86,
+      "y": 0.565,
+      "style": "red",
+      "size": 28,
+      "at": 1
+     }
     ],
     "at": [
      "Friday",
      "wave"
-    ]
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    }
   },
   {
    "id": "a5",
    "text": "And going out? Last year, airlines named the weekend before Christmas among the busiest days too.",
    "visual": {
-    "type": "daystrip",
-    "title": "THE WEEKEND BEFORE",
-    "days": [
-     [
-      "FRI",
-      "18"
-     ],
-     [
-      "SAT",
-      "19"
-     ],
-     [
-      "SUN",
-      "20"
-     ],
-     [
-      "MON",
-      "21"
-     ],
-     [
-      "TUE",
-      "22"
-     ]
+    "type": "illo",
+    "set": "studio",
+    "props": [
+     {
+      "kind": "calendar",
+      "x": 0.14,
+      "y": 0.5,
+      "s": 1.25,
+      "month": "FRI",
+      "label": "18"
+     },
+     {
+      "kind": "calendar",
+      "x": 0.32,
+      "y": 0.5,
+      "s": 1.25,
+      "month": "SAT",
+      "label": "19"
+     },
+     {
+      "kind": "calendar",
+      "x": 0.5,
+      "y": 0.5,
+      "s": 1.25,
+      "month": "SUN",
+      "label": "20"
+     },
+     {
+      "kind": "calendar",
+      "x": 0.68,
+      "y": 0.5,
+      "s": 1.25,
+      "month": "MON",
+      "label": "21"
+     },
+     {
+      "kind": "calendar",
+      "x": 0.86,
+      "y": 0.5,
+      "s": 1.25,
+      "month": "TUE",
+      "label": "22"
+     }
     ],
-    "marks": [
-     [
-      0,
-      "BUSY",
-      "busy"
-     ],
-     [
-      2,
-      "BUSY",
-      "busy"
-     ]
+    "people": [
+     {
+      "x": 0.3,
+      "look": "fan",
+      "pose": "hold",
+      "expr": "happy",
+      "h": 0.28,
+      "base": 0.98,
+      "hold": "suitcase"
+     },
+     {
+      "x": 0.5,
+      "look": "juno",
+      "pose": "point",
+      "expr": "talk",
+      "h": 0.3,
+      "base": 0.98
+     },
+     {
+      "x": 0.72,
+      "look": "fan3",
+      "pose": "idle",
+      "expr": "happy",
+      "h": 0.28,
+      "base": 0.98
+     }
+    ],
+    "labels": [
+     {
+      "text": "THE WEEKEND BEFORE",
+      "x": 0.5,
+      "y": 0.1,
+      "style": "sign",
+      "size": 38,
+      "at": null
+     },
+     {
+      "text": "BUSY",
+      "x": 0.14,
+      "y": 0.565,
+      "style": "red",
+      "size": 28,
+      "at": 1
+     },
+     {
+      "text": "BUSY",
+      "x": 0.5,
+      "y": 0.565,
+      "style": "red",
+      "size": 28,
+      "at": 1
+     }
     ],
     "at": [
      "weekend",
      "busiest"
-    ]
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    },
    "source": "Airlines for America, 2025"
   },
@@ -220,14 +583,44 @@
    "id": "a6",
    "text": "Want the quietest day instead? That's our next Short. Follow Runway Logic.",
    "visual": {
-    "type": "title",
-    "lines": [
-     "RUNWAY",
-     "LOGIC"
+    "type": "illo",
+    "set": "gate",
+    "people": [
+     {
+      "x": 0.5,
+      "look": "juno",
+      "pose": "wave",
+      "expr": "happy",
+      "h": 0.52,
+      "base": 0.97
+     }
     ],
-    "accent": 1,
-    "sub": "FOLLOW FOR MORE"
+    "labels": [
+     {
+      "text": "QUIETEST DAY?\nNEXT SHORT",
+      "x": 0.24,
+      "y": 0.3,
+      "style": "sign",
+      "size": 38,
+      "at": null
+     },
+     {
+      "text": "FOLLOW RUNWAY LOGIC",
+      "x": 0.76,
+      "y": 0.3,
+      "style": "burst",
+      "size": 38,
+      "at": null
+     }
+    ],
+    "props": [],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    }
   }
- ]
+ ],
+ "callouts": false,
+ "brand_mark": false
 }

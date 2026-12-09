@@ -18,8 +18,7 @@
  "ambient": true,
  "max_still": 3.5,
  "mascot": {
-  "on": true,
-  "height": 300
+  "on": false
  },
  "title": "Popcorn Costs the Theater 19 Cents per Dollar",
  "headline": [
@@ -41,18 +40,59 @@
  "pad_overrides": {
   "a1": 0.15
  },
- "callouts_numeric": true,
+ "callouts_numeric": false,
  "scenes": [
   {
    "id": "a1",
    "text": "For every dollar you spend on popcorn and soda at AMC, the food itself costs the theater about nineteen cents.",
    "visual": {
-    "type": "coinsplit",
+    "type": "illo",
+    "set": "boardroom",
+    "people": [
+     {
+      "x": 0.17,
+      "look": "host",
+      "pose": "point",
+      "expr": "talk",
+      "h": 0.6,
+      "base": 0.95
+     }
+    ],
+    "board": {
+     "kind": "split",
+     "title": "EVERY $1 OF POPCORN & SODA AT AMC",
+     "parts": [
+      [
+       "FOOD COST ≈ 19¢",
+       19,
+       [
+        240,
+        180,
+        60
+       ]
+      ],
+      [
+       "EVERYTHING ELSE",
+       81,
+       [
+        100,
+        190,
+        110
+       ]
+      ]
+     ],
+     "at": [
+      0,
+      0
+     ]
+    },
     "at": [
-     null,
      "food"
     ],
-    "caption": "PER $1 OF POPCORN & SODA"
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    },
    "source": "AMC 10-Q Q3 2024 (our math)"
   },
@@ -60,15 +100,63 @@
    "id": "a2",
    "text": "Your ticket is different. Roughly half of it leaves the building and goes to the studio that made the film.",
    "visual": {
-    "type": "tickettear",
-    "price": "TICKET",
+    "type": "illo",
+    "set": "boxoffice",
+    "people": [
+     {
+      "x": 0.4,
+      "look": "worker2",
+      "pose": "idle",
+      "expr": "happy",
+      "h": 0.17,
+      "base": 0.635,
+      "behind": true
+     },
+     {
+      "x": 0.2,
+      "look": "fan",
+      "pose": "hold",
+      "expr": "worried",
+      "h": 0.46,
+      "base": 0.97,
+      "hold": "ticket"
+     },
+     {
+      "x": 0.84,
+      "look": "suit2",
+      "pose": "hold",
+      "expr": "smirk",
+      "h": 0.5,
+      "base": 0.97,
+      "hold": "money",
+      "at": 0
+     }
+    ],
+    "labels": [
+     {
+      "text": "~51¢ STAYS",
+      "x": 0.38,
+      "y": 0.86,
+      "style": "tag",
+      "size": 38,
+      "at": null
+     },
+     {
+      "text": "~49¢ TO THE STUDIO",
+      "x": 0.7,
+      "y": 0.42,
+      "style": "red",
+      "size": 38,
+      "at": 0
+     }
+    ],
     "at": [
      "half"
     ],
-    "labels": [
-     "~51¢ STAYS",
-     "~49¢ TO THE STUDIO"
-    ]
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    },
    "source": "AMC 10-Q Q3 2024 (our math)"
   },
@@ -76,25 +164,105 @@
    "id": "a3",
    "text": "So the snack bar is where a theater actually keeps its money. The movie brings you in. The popcorn pays the bills.",
    "visual": {
-    "type": "cinema",
-    "glow_at": 1.0,
+    "type": "illo",
+    "set": "auditorium",
+    "people": [
+     {
+      "x": 0.17,
+      "look": "host",
+      "pose": "hold",
+      "expr": "happy",
+      "h": 0.56,
+      "base": 1.02,
+      "hold": "popcorn"
+     }
+    ],
+    "labels": [
+     {
+      "text": "THE MOVIE BRINGS YOU IN",
+      "x": 0.56,
+      "y": 0.2,
+      "style": "dark",
+      "size": 40,
+      "at": null
+     },
+     {
+      "text": "THE POPCORN\nPAYS THE BILLS",
+      "x": 0.6,
+      "y": 0.62,
+      "style": "burst",
+      "size": 40,
+      "at": 0
+     }
+    ],
     "at": [
-     null,
      "popcorn"
-    ]
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    }
   },
   {
    "id": "a4",
    "text": "And it's not new. During the Great Depression, theaters that started selling popcorn were often the ones that survived.",
    "visual": {
-    "type": "oldtheater",
-    "mode": "row",
-    "survivor": 1,
+    "type": "illo",
+    "set": "oldstreet",
+    "tint": "sepia",
+    "people": [
+     {
+      "x": 0.5,
+      "look": "seller",
+      "pose": "hold",
+      "expr": "happy",
+      "h": 0.48,
+      "base": 0.97,
+      "hold": "popcorn"
+     },
+     {
+      "x": 0.24,
+      "look": "old",
+      "pose": "idle",
+      "expr": "sad",
+      "h": 0.5,
+      "base": 0.97
+     },
+     {
+      "x": 0.76,
+      "look": "oldlady",
+      "pose": "idle",
+      "expr": "happy",
+      "h": 0.48,
+      "base": 0.97
+     }
+    ],
+    "labels": [
+     {
+      "text": "THE GREAT DEPRESSION",
+      "x": 0.5,
+      "y": 0.1,
+      "style": "dark",
+      "size": 38,
+      "at": 0
+     },
+     {
+      "text": "5–10¢ A BAG",
+      "x": 0.5,
+      "y": 0.36,
+      "style": "sign",
+      "size": 40,
+      "at": null
+     }
+    ],
     "at": [
      "Depression"
     ],
-    "caption": "THE GREAT DEPRESSION"
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    },
    "source": "Smithsonian (reported)"
   },
@@ -102,14 +270,52 @@
    "id": "a5",
    "text": "So next time you pay for popcorn, you know where the money goes. Follow Behind The Price for more.",
    "visual": {
-    "type": "title",
-    "lines": [
-     "BEHIND",
-     "THE PRICE"
+    "type": "illo",
+    "set": "concession",
+    "people": [
+     {
+      "x": 0.2,
+      "look": "host",
+      "pose": "wave",
+      "expr": "happy",
+      "h": 0.5,
+      "base": 0.97
+     },
+     {
+      "x": 0.84,
+      "look": "worker",
+      "pose": "present",
+      "expr": "smirk",
+      "h": 0.44,
+      "base": 0.66,
+      "behind": true
+     }
     ],
-    "accent": 1,
-    "sub": "FOLLOW FOR MORE"
+    "props": [
+     {
+      "kind": "popcorn",
+      "x": 0.53,
+      "y": 0.51,
+      "s": 0.8
+     }
+    ],
+    "labels": [
+     {
+      "text": "FOLLOW\nBEHIND THE PRICE",
+      "x": 0.5,
+      "y": 0.76,
+      "style": "red",
+      "size": 40,
+      "at": null
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    }
   }
- ]
+ ],
+ "callouts": false,
+ "brand_mark": false
 }

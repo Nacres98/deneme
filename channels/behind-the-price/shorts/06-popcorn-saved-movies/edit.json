@@ -18,8 +18,7 @@
  "ambient": true,
  "max_still": 3.5,
  "mascot": {
-  "on": true,
-  "height": 300
+  "on": false
  },
  "title": "How Popcorn Saved Movie Theaters",
  "headline": [
@@ -40,15 +39,47 @@
  "pad_overrides": {
   "a1": 0.15
  },
- "callouts_numeric": true,
+ "callouts_numeric": false,
  "scenes": [
   {
    "id": "a1",
    "text": "Movie theaters once refused to sell popcorn.",
    "visual": {
-    "type": "oldtheater",
-    "mode": "vendor",
-    "caption": "NO POPCORN INSIDE"
+    "type": "illo",
+    "set": "oldstreet",
+    "tint": "sepia",
+    "people": [
+     {
+      "x": 0.28,
+      "look": "old",
+      "pose": "idle",
+      "expr": "angry",
+      "h": 0.5,
+      "base": 0.97
+     },
+     {
+      "x": 0.72,
+      "look": "oldlady",
+      "pose": "idle",
+      "expr": "worried",
+      "h": 0.48,
+      "base": 0.97
+     }
+    ],
+    "labels": [
+     {
+      "text": "NO POPCORN INSIDE",
+      "x": 0.5,
+      "y": 0.36,
+      "style": "sign",
+      "size": 42,
+      "at": null
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    },
    "source": "Smithsonian (reported)"
   },
@@ -56,9 +87,58 @@
    "id": "a2",
    "text": "Owners wanted their cinemas to feel like fancy theaters, and popcorn meant crumbs on the carpet. So street vendors sold it outside.",
    "visual": {
-    "type": "oldtheater",
-    "mode": "vendor",
-    "caption": "POPCORN WAS SOLD OUTSIDE"
+    "type": "illo",
+    "set": "oldstreet",
+    "tint": "sepia",
+    "people": [
+     {
+      "x": 0.5,
+      "look": "seller",
+      "pose": "hold",
+      "expr": "happy",
+      "h": 0.48,
+      "base": 0.97,
+      "hold": "popcorn"
+     },
+     {
+      "x": 0.24,
+      "look": "old",
+      "pose": "idle",
+      "expr": "angry",
+      "h": 0.5,
+      "base": 0.97
+     },
+     {
+      "x": 0.76,
+      "look": "oldlady",
+      "pose": "idle",
+      "expr": "happy",
+      "h": 0.48,
+      "base": 0.97
+     }
+    ],
+    "labels": [
+     {
+      "text": "CRUMBS ON\nTHE CARPET?",
+      "x": 0.24,
+      "y": 0.33,
+      "style": "red",
+      "size": 38,
+      "at": null
+     },
+     {
+      "text": "SOLD OUTSIDE",
+      "x": 0.5,
+      "y": 0.36,
+      "style": "sign",
+      "size": 40,
+      "at": null
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    },
    "source": "Smithsonian (reported)"
   },
@@ -66,13 +146,62 @@
    "id": "a3",
    "text": "Then the Great Depression hit. A bag of popcorn cost a nickel or a dime, one of the few treats people could still afford.",
    "visual": {
-    "type": "oldtheater",
-    "mode": "row",
-    "survivor": 1,
+    "type": "illo",
+    "set": "oldstreet",
+    "tint": "sepia",
+    "people": [
+     {
+      "x": 0.5,
+      "look": "seller",
+      "pose": "hold",
+      "expr": "happy",
+      "h": 0.48,
+      "base": 0.97,
+      "hold": "popcorn"
+     },
+     {
+      "x": 0.24,
+      "look": "old",
+      "pose": "idle",
+      "expr": "sad",
+      "h": 0.5,
+      "base": 0.97
+     },
+     {
+      "x": 0.76,
+      "look": "oldlady",
+      "pose": "hold",
+      "expr": "happy",
+      "h": 0.48,
+      "base": 0.97,
+      "hold": "popcorn"
+     }
+    ],
+    "labels": [
+     {
+      "text": "THE GREAT DEPRESSION",
+      "x": 0.5,
+      "y": 0.1,
+      "style": "dark",
+      "size": 38,
+      "at": 0
+     },
+     {
+      "text": "5–10¢ A BAG",
+      "x": 0.5,
+      "y": 0.36,
+      "style": "sign",
+      "size": 40,
+      "at": null
+     }
+    ],
     "at": [
      "Depression"
     ],
-    "caption": "THE GREAT DEPRESSION"
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    },
    "source": "Smithsonian (reported)"
   },
@@ -80,17 +209,54 @@
    "id": "a4",
    "text": "Theaters that brought popcorn inside found a new source of money, and many of them made it through while others closed.",
    "visual": {
-    "type": "oldtheater",
-    "mode": "row",
-    "survivor": 1,
+    "type": "illo",
+    "set": "concession",
+    "tint": "sepia",
+    "people": [
+     {
+      "x": 0.84,
+      "look": "seller",
+      "pose": "present",
+      "expr": "happy",
+      "h": 0.44,
+      "base": 0.66,
+      "behind": true
+     },
+     {
+      "x": 0.22,
+      "look": "old",
+      "pose": "hold",
+      "expr": "happy",
+      "h": 0.46,
+      "base": 0.97,
+      "hold": "popcorn"
+     }
+    ],
+    "labels": [
+     {
+      "text": "POPCORN MOVES INSIDE",
+      "x": 0.5,
+      "y": 0.74,
+      "style": "sign",
+      "size": 40,
+      "at": 0
+     },
+     {
+      "text": "NEW MONEY",
+      "x": 0.56,
+      "y": 0.56,
+      "style": "burst",
+      "size": 38,
+      "at": 0
+     }
+    ],
     "at": [
-     null,
-     null,
-     null,
      "popcorn"
     ],
-    "caption": "POPCORN MOVED INSIDE",
-    "instant": true
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    },
    "source": "Smithsonian / Andrew F. Smith (reported)"
   },
@@ -98,9 +264,52 @@
    "id": "a5",
    "text": "Almost a hundred years later, it's the same deal. The popcorn still pays the bills. Follow Behind The Price for more.",
    "visual": {
-    "type": "cinema",
-    "glow_at": 0.6
+    "type": "illo",
+    "set": "auditorium",
+    "people": [
+     {
+      "x": 0.17,
+      "look": "host",
+      "pose": "hold",
+      "expr": "happy",
+      "h": 0.56,
+      "base": 1.02,
+      "hold": "popcorn"
+     }
+    ],
+    "labels": [
+     {
+      "text": "~100 YEARS LATER…",
+      "x": 0.56,
+      "y": 0.2,
+      "style": "dark",
+      "size": 40,
+      "at": null
+     },
+     {
+      "text": "THE POPCORN STILL\nPAYS THE BILLS",
+      "x": 0.6,
+      "y": 0.62,
+      "style": "burst",
+      "size": 38,
+      "at": null
+     },
+     {
+      "text": "FOLLOW BEHIND THE PRICE",
+      "x": 0.6,
+      "y": 0.86,
+      "style": "dark",
+      "size": 30,
+      "at": null
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    }
   }
- ]
+ ],
+ "callouts": false,
+ "brand_mark": false
 }

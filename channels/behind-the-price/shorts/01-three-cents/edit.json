@@ -22,8 +22,7 @@
  ],
  "max_still": 3.5,
  "mascot": {
-  "on": true,
-  "height": 300
+  "on": false
  },
  "title": "Costco Keeps 3 Cents of Every Dollar",
  "headline": [
@@ -45,12 +44,48 @@
    "id": "a1",
    "text": "Last year, Costco sold two hundred ninety-seven billion dollars of stuff.",
    "visual": {
-    "type": "bignum",
-    "value": 297.2,
-    "fmt": "${:.1f}B",
-    "label": "SOLD IN ONE YEAR",
-    "count": 0.9,
-    "zoom": 1.06
+    "type": "illo",
+    "set": "warehouse",
+    "people": [
+     {
+      "x": 0.2,
+      "look": "host",
+      "pose": "point",
+      "expr": "talk",
+      "h": 0.52,
+      "base": 0.99
+     }
+    ],
+    "labels": [
+     {
+      "text": "$297.2B",
+      "x": 0.62,
+      "y": 0.14,
+      "style": "burst",
+      "size": 70,
+      "at": null
+     },
+     {
+      "text": "SOLD IN ONE YEAR",
+      "x": 0.62,
+      "y": 0.32,
+      "style": "sign",
+      "size": 40,
+      "at": null
+     }
+    ],
+    "props": [
+     {
+      "kind": "cart",
+      "x": 0.66,
+      "y": 0.95,
+      "s": 1.5
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    },
    "source": "Costco FY2026 results"
   },
@@ -58,11 +93,53 @@
    "id": "a2",
    "text": "But out of every dollar you spent there, it kept about three cents.",
    "visual": {
-    "type": "dollar",
-    "keep": 0.031,
-    "label": "WHAT COSTCO KEEPS FROM EVERY $1",
-    "keep_label": "≈ 3¢",
-    "fast": true
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.17,
+      "look": "host",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.56,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "split",
+     "title": "FROM EVERY $1 YOU SPEND THERE",
+     "parts": [
+      [
+       "EVERYTHING ELSE",
+       97,
+       [
+        196,
+        196,
+        204
+       ]
+      ],
+      [
+       "KEPT ≈ 3¢",
+       3,
+       [
+        100,
+        190,
+        110
+       ]
+      ]
+     ],
+     "at": [
+      0,
+      0
+     ]
+    },
+    "at": [
+     "kept"
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    },
    "source": "Costco FY2026: net income $9.2B / net sales $297.2B (our math)"
   },
@@ -70,25 +147,55 @@
    "id": "a3",
    "text": "Net income was about nine point two billion. Big money, but tiny next to sales.",
    "visual": {
-    "type": "bars",
-    "items": [
-     [
-      "NET SALES",
-      297.2,
-      "w"
-     ],
-     [
-      "NET INCOME",
-      9.226,
-      "g"
-     ]
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.17,
+      "look": "host",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.56,
+      "base": 0.98
+     }
     ],
-    "fmt": "${:.1f}B",
-    "title": "FISCAL 2026",
+    "board": {
+     "kind": "bars",
+     "title": "FISCAL 2026",
+     "items": [
+      [
+       "NET SALES",
+       297.2,
+       [
+        196,
+        196,
+        204
+       ],
+       "$297.2B"
+      ],
+      [
+       "NET INCOME",
+       9.226,
+       [
+        100,
+        190,
+        110
+       ],
+       "$9.2B"
+      ]
+     ],
+     "at": [
+      null,
+      0
+     ]
+    },
     "at": [
-     null,
      "Net"
-    ]
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    },
    "source": "Costco Q4 & FY2026 results"
   },
@@ -96,38 +203,117 @@
    "id": "a4",
    "text": "So where does Costco's profit really come from?",
    "visual": {
-    "type": "statement",
-    "lines": [
-     "SO WHERE DOES",
-     "THE PROFIT COME FROM?"
+    "type": "illo",
+    "set": "warehouse",
+    "people": [
+     {
+      "x": 0.2,
+      "look": "host",
+      "pose": "shrug",
+      "expr": "surprised",
+      "h": 0.52,
+      "base": 0.99
+     }
     ],
-    "accent": 1,
+    "labels": [
+     {
+      "text": "SO WHERE DOES\nTHE PROFIT COME FROM?",
+      "x": 0.62,
+      "y": 0.3,
+      "style": "burst",
+      "size": 42,
+      "at": 0
+     }
+    ],
+    "props": [
+     {
+      "kind": "cart",
+      "x": 0.66,
+      "y": 0.95,
+      "s": 1.5
+     }
+    ],
     "at": [
-     null,
      "profit"
-    ]
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    }
   },
   {
    "id": "a5",
    "text": "From this. The membership card. Members paid five point nine billion dollars in fees last year.",
    "visual": {
-    "type": "cardreveal",
-    "big": "$65",
-    "label": "MEMBERSHIP",
-    "caption": "THE REAL PRODUCT"
+    "type": "illo",
+    "set": "warehouse",
+    "people": [
+     {
+      "x": 0.2,
+      "look": "host",
+      "pose": "point",
+      "expr": "smirk",
+      "h": 0.52,
+      "base": 0.99
+     }
+    ],
+    "labels": [
+     {
+      "text": "THE REAL PRODUCT",
+      "x": 0.64,
+      "y": 0.24,
+      "style": "sign",
+      "size": 45,
+      "at": null
+     }
+    ],
+    "props": [
+     {
+      "kind": "card",
+      "x": 0.64,
+      "y": 0.66,
+      "s": 1.6,
+      "big": "MEMBER",
+      "label": "MEMBERSHIP"
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    },
    "source": "Costco FY2026 results",
    "beats": [
     {
      "at": "Members",
      "visual": {
-      "type": "bignum",
-      "value": 5.907,
-      "fmt": "${:.1f}B",
-      "label": "MEMBERSHIP FEES · ONE YEAR",
-      "color": "g",
-      "count": 1.0
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.17,
+        "look": "host",
+        "pose": "point",
+        "expr": "surprised",
+        "h": 0.56,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "big",
+       "value": "$5.9B",
+       "sub": "MEMBERSHIP FEES · ONE YEAR",
+       "color": [
+        100,
+        190,
+        110
+       ]
+      },
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.04
+      }
      }
     }
    ]
@@ -136,29 +322,75 @@
    "id": "a6",
    "text": "By our math, that's about half of Costco's operating income. The groceries just get you through the door.",
    "visual": {
-    "type": "bignum",
-    "value": 51,
-    "fmt": "{:.0f}%",
-    "label": "OF OPERATING INCOME",
-    "sub": "FEES $5.9B ÷ OPERATING INCOME $11.7B (OUR MATH)",
-    "color": "g",
-    "count": 1.0
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.17,
+      "look": "host",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.56,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "big",
+     "value": "~51%",
+     "sub": "OF OPERATING INCOME · FEES $5.9B ÷ $11.7B (OUR MATH)",
+     "color": [
+      100,
+      190,
+      110
+     ]
+    },
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    },
    "source": "Costco FY2026 results; our math",
    "beats": [
     {
      "at": "groceries",
      "visual": {
-      "type": "statement",
-      "lines": [
-       "THE GROCERIES",
-       "GET YOU IN"
+      "type": "illo",
+      "set": "warehouse",
+      "people": [
+       {
+        "x": 0.2,
+        "look": "host",
+        "pose": "point",
+        "expr": "smirk",
+        "h": 0.52,
+        "base": 0.99
+       }
       ],
-      "accent": 1,
+      "labels": [
+       {
+        "text": "THE GROCERIES\nGET YOU IN",
+        "x": 0.62,
+        "y": 0.26,
+        "style": "burst",
+        "size": 48,
+        "at": 0
+       }
+      ],
+      "props": [
+       {
+        "kind": "cart",
+        "x": 0.66,
+        "y": 0.95,
+        "s": 1.5
+       }
+      ],
       "at": [
-       null,
        "door"
-      ]
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.04
+      }
      }
     }
    ]
@@ -167,19 +399,58 @@
    "id": "a7",
    "text": "The card is the product. The full breakdown is on our channel.",
    "visual": {
-    "type": "title",
-    "lines": [
-     "THE CARD IS",
-     "THE PRODUCT."
+    "type": "illo",
+    "set": "warehouse",
+    "people": [
+     {
+      "x": 0.2,
+      "look": "host",
+      "pose": "wave",
+      "expr": "happy",
+      "h": 0.52,
+      "base": 0.99
+     }
     ],
-    "accent": 1,
-    "sub": "FULL BREAKDOWN ON THE CHANNEL",
+    "labels": [
+     {
+      "text": "THE CARD IS\nTHE PRODUCT.",
+      "x": 0.64,
+      "y": 0.22,
+      "style": "burst",
+      "size": 48,
+      "at": 0
+     },
+     {
+      "text": "FULL BREAKDOWN ON THE CHANNEL",
+      "x": 0.62,
+      "y": 0.86,
+      "style": "dark",
+      "size": 32,
+      "at": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "card",
+      "x": 0.64,
+      "y": 0.7,
+      "s": 1.3,
+      "big": "MEMBER",
+      "label": "MEMBERSHIP"
+     }
+    ],
     "at": [
-     null,
-     "product"
+     "product",
+     "full"
     ],
-    "sub_at": "full"
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    }
   }
- ]
+ ],
+ "callouts": false,
+ "callouts_numeric": false,
+ "brand_mark": false
 }

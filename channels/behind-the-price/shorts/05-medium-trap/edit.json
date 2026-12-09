@@ -18,8 +18,7 @@
  "ambient": true,
  "max_still": 3.5,
  "mascot": {
-  "on": true,
-  "height": 300
+  "on": false
  },
  "title": "The Medium Popcorn Is a Trap",
  "headline": [
@@ -41,65 +40,235 @@
  "pad_overrides": {
   "a1": 0.15
  },
- "callouts_numeric": true,
+ "callouts_numeric": false,
  "scenes": [
   {
    "id": "a1",
    "text": "Ever noticed the medium popcorn costs almost as much as the large? That's not an accident.",
    "visual": {
-    "type": "statement",
-    "lines": [
-     "MEDIUM ≈ LARGE?",
-     "NOT AN ACCIDENT."
+    "type": "illo",
+    "set": "concession",
+    "people": [
+     {
+      "x": 0.2,
+      "look": "host",
+      "pose": "think",
+      "expr": "surprised",
+      "h": 0.5,
+      "base": 0.97
+     },
+     {
+      "x": 0.84,
+      "look": "worker",
+      "pose": "present",
+      "expr": "smirk",
+      "h": 0.44,
+      "base": 0.66,
+      "behind": true
+     }
     ],
-    "accent": 1,
+    "labels": [
+     {
+      "text": "MEDIUM ≈ LARGE?",
+      "x": 0.5,
+      "y": 0.74,
+      "style": "sign",
+      "size": 42,
+      "at": null
+     },
+     {
+      "text": "NOT AN ACCIDENT.",
+      "x": 0.56,
+      "y": 0.56,
+      "style": "burst",
+      "size": 40,
+      "at": 0
+     }
+    ],
     "at": [
-     null,
      "accident"
-    ]
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    }
   },
   {
    "id": "a2",
    "text": "Say the small is seven fifty, the medium is eight seventy-five, and the large is nine twenty-five. These are example prices.",
    "visual": {
-    "type": "decoy",
-    "chip": "EXAMPLE PRICES",
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.17,
+      "look": "host",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.56,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "bars",
+     "title": "EXAMPLE PRICES (NOT REAL)",
+     "items": [
+      [
+       "SMALL",
+       7.5,
+       [
+        196,
+        196,
+        204
+       ],
+       "$7.50"
+      ],
+      [
+       "MEDIUM",
+       8.75,
+       [
+        240,
+        180,
+        60
+       ],
+       "$8.75"
+      ],
+      [
+       "LARGE",
+       9.25,
+       [
+        100,
+        190,
+        110
+       ],
+       "$9.25"
+      ]
+     ],
+     "at": [
+      0,
+      1,
+      2
+     ]
+    },
     "at": [
      "small",
      "medium",
      "large"
-    ]
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    }
   },
   {
    "id": "a3",
    "text": "Next to the medium, the large suddenly looks like a bargain. Just fifty cents more for a lot more popcorn.",
    "visual": {
-    "type": "decoy",
-    "chip": "EXAMPLE PRICES",
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.17,
+      "look": "host",
+      "pose": "point",
+      "expr": "smirk",
+      "h": 0.56,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "bars",
+     "title": "EXAMPLE PRICES (NOT REAL)",
+     "items": [
+      [
+       "SMALL",
+       7.5,
+       [
+        196,
+        196,
+        204
+       ],
+       "$7.50"
+      ],
+      [
+       "MEDIUM",
+       8.75,
+       [
+        240,
+        180,
+        60
+       ],
+       "$8.75"
+      ],
+      [
+       "LARGE",
+       9.25,
+       [
+        100,
+        190,
+        110
+       ],
+       "$9.25"
+      ]
+     ]
+    },
+    "labels": [
+     {
+      "text": "JUST 50¢ MORE!",
+      "x": 0.62,
+      "y": 0.74,
+      "style": "burst",
+      "size": 40,
+      "at": 0
+     }
+    ],
     "at": [
-     null,
-     null,
      "bargain"
-    ]
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    }
   },
   {
    "id": "a4",
    "text": "Economists call that middle option a decoy. It's there to make the bigger option look smarter.",
    "visual": {
-    "type": "statement",
-    "lines": [
-     "THE DECOY",
-     "EFFECT"
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.17,
+      "look": "host",
+      "pose": "present",
+      "expr": "happy",
+      "h": 0.56,
+      "base": 0.98
+     }
     ],
-    "accent": 1,
-    "chip": "HUBER, PAYNE & PUTO (1982)",
+    "board": {
+     "kind": "big",
+     "value": "THE DECOY\nEFFECT",
+     "sub": "HUBER, PAYNE & PUTO (1982)",
+     "color": [
+      230,
+      80,
+      80
+     ],
+     "at": [
+      0
+     ]
+    },
     "at": [
-     null,
      "decoy"
-    ]
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    },
    "source": "Huber, Payne & Puto (1982)"
   },
@@ -107,14 +276,60 @@
    "id": "a5",
    "text": "And for the theater, popcorn is the most profitable thing in the building. Follow Behind The Price for more.",
    "visual": {
-    "type": "title",
-    "lines": [
-     "BEHIND",
-     "THE PRICE"
+    "type": "illo",
+    "set": "concession",
+    "people": [
+     {
+      "x": 0.2,
+      "look": "host",
+      "pose": "wave",
+      "expr": "happy",
+      "h": 0.5,
+      "base": 0.97
+     },
+     {
+      "x": 0.84,
+      "look": "worker",
+      "pose": "present",
+      "expr": "laugh",
+      "h": 0.44,
+      "base": 0.66,
+      "behind": true
+     }
     ],
-    "accent": 1,
-    "sub": "FOLLOW FOR MORE"
+    "props": [
+     {
+      "kind": "popcorn",
+      "x": 0.53,
+      "y": 0.51,
+      "s": 0.8
+     }
+    ],
+    "labels": [
+     {
+      "text": "MOST PROFITABLE\nTHING IN THE BUILDING",
+      "x": 0.5,
+      "y": 0.74,
+      "style": "sign",
+      "size": 35,
+      "at": null
+     },
+     {
+      "text": "FOLLOW BEHIND THE PRICE",
+      "x": 0.56,
+      "y": 0.9,
+      "style": "dark",
+      "size": 30,
+      "at": null
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    }
   }
- ]
+ ],
+ "callouts": false,
+ "brand_mark": false
 }

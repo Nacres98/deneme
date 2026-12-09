@@ -22,8 +22,7 @@
  ],
  "max_still": 3.5,
  "mascot": {
-  "on": true,
-  "height": 300
+  "on": false
  },
  "title": "Half of Costco's Profit Is a Card",
  "headline": [
@@ -44,10 +43,42 @@
    "id": "b1",
    "text": "This card is worth about half of Costco's profit.",
    "visual": {
-    "type": "cardreveal",
-    "big": "$65",
-    "label": "MEMBERSHIP",
-    "caption": "≈ HALF THE PROFIT"
+    "type": "illo",
+    "set": "warehouse",
+    "people": [
+     {
+      "x": 0.2,
+      "look": "host",
+      "pose": "point",
+      "expr": "surprised",
+      "h": 0.52,
+      "base": 0.99
+     }
+    ],
+    "labels": [
+     {
+      "text": "≈ HALF THE PROFIT",
+      "x": 0.64,
+      "y": 0.22,
+      "style": "burst",
+      "size": 50,
+      "at": null
+     }
+    ],
+    "props": [
+     {
+      "kind": "card",
+      "x": 0.64,
+      "y": 0.66,
+      "s": 1.6,
+      "big": "MEMBER",
+      "label": "MEMBERSHIP"
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    },
    "source": "Costco FY2026 results; our math"
   },
@@ -55,24 +86,77 @@
    "id": "b2",
    "text": "A Gold Star membership costs sixty-five dollars a year. Executive costs one hundred thirty.",
    "visual": {
-    "type": "cards",
-    "items": [
-     [
-      "GOLD STAR",
-      "$65",
-      "PER YEAR"
-     ],
-     [
-      "EXECUTIVE",
-      "$130",
-      "PER YEAR · 2% BACK"
-     ]
+    "type": "illo",
+    "set": "studio",
+    "people": [
+     {
+      "x": 0.17,
+      "look": "host",
+      "pose": "present",
+      "expr": "talk",
+      "h": 0.56,
+      "base": 0.98
+     }
     ],
-    "note": "US & CANADA · SINCE SEP 1, 2024",
+    "props": [
+     {
+      "kind": "card",
+      "x": 0.48,
+      "y": 0.5,
+      "s": 1.15,
+      "big": "$65",
+      "label": "GOLD STAR",
+      "at": 0
+     },
+     {
+      "kind": "card",
+      "x": 0.8,
+      "y": 0.5,
+      "s": 1.15,
+      "big": "$130",
+      "label": "EXECUTIVE",
+      "color": [
+       170,
+       176,
+       190
+      ],
+      "at": 1
+     }
+    ],
+    "labels": [
+     {
+      "text": "PER YEAR",
+      "x": 0.48,
+      "y": 0.6,
+      "style": "tag",
+      "size": 35,
+      "at": 0
+     },
+     {
+      "text": "PER YEAR · 2% BACK",
+      "x": 0.8,
+      "y": 0.6,
+      "style": "tag",
+      "size": 32,
+      "at": 1
+     },
+     {
+      "text": "US & CANADA · SINCE SEP 1, 2024",
+      "x": 0.64,
+      "y": 0.86,
+      "style": "dark",
+      "size": 30,
+      "at": null
+     }
+    ],
     "at": [
      "Gold",
      "Executive"
-    ]
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    },
    "source": "Costco membership fees, effective Sep 1 2024"
   },
@@ -80,11 +164,32 @@
    "id": "b3",
    "text": "Costco has eighty-four point one million paid members.",
    "visual": {
-    "type": "bignum",
-    "value": 84.1,
-    "fmt": "{:.1f}M",
-    "label": "PAID MEMBERS",
-    "count": 1.1
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.17,
+      "look": "host",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.56,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "big",
+     "value": "84.1M",
+     "sub": "PAID MEMBERS",
+     "color": [
+      70,
+      120,
+      200
+     ]
+    },
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    },
    "source": "Costco Q4 FY2026 results"
   },
@@ -92,14 +197,45 @@
    "id": "b4",
    "text": "Last year, they paid about five point nine billion dollars, just for the right to shop there.",
    "visual": {
-    "type": "bignum",
-    "value": 5.907,
-    "fmt": "${:.1f}B",
-    "label": "MEMBERSHIP FEES · FISCAL 2026",
-    "color": "g",
-    "sub": "JUST TO GET IN THE DOOR",
-    "sub_at": "right",
-    "count": 1.1
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.17,
+      "look": "host",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.56,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "big",
+     "value": "$5.9B",
+     "sub": "MEMBERSHIP FEES · FISCAL 2026",
+     "color": [
+      100,
+      190,
+      110
+     ]
+    },
+    "labels": [
+     {
+      "text": "JUST TO GET IN THE DOOR",
+      "x": 0.6,
+      "y": 0.74,
+      "style": "burst",
+      "size": 38,
+      "at": 0
+     }
+    ],
+    "at": [
+     "right"
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    },
    "source": "Costco Q4 & FY2026 results"
   },
@@ -107,37 +243,97 @@
    "id": "b5",
    "text": "Costco's operating income was about eleven point seven billion. So by our math, the fees alone equal about half of it.",
    "visual": {
-    "type": "bignum",
-    "value": 11.685,
-    "fmt": "${:.1f}B",
-    "label": "OPERATING INCOME · FISCAL 2026",
-    "count": 1.1
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.17,
+      "look": "host",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.56,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "big",
+     "value": "$11.7B",
+     "sub": "OPERATING INCOME · FISCAL 2026",
+     "color": [
+      70,
+      120,
+      200
+     ]
+    },
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    },
    "source": "Costco FY2026 results; split is our math",
    "beats": [
     {
      "at": "So",
      "visual": {
-      "type": "stack",
-      "total": 11.685,
-      "parts": [
-       [
-        "FEES",
-        5.907,
-        "g"
-       ],
-       [
-        "EVERYTHING ELSE",
-        5.778,
-        "w"
-       ]
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.17,
+        "look": "host",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.56,
+        "base": 0.98
+       }
       ],
-      "title": "OPERATING INCOME · $11.7B",
-      "fmt": "${:.1f}B",
+      "board": {
+       "kind": "bars",
+       "title": "OPERATING INCOME · $11.7B",
+       "items": [
+        [
+         "FEES",
+         5.907,
+         [
+          100,
+          190,
+          110
+         ],
+         "$5.9B"
+        ],
+        [
+         "EVERYTHING ELSE",
+         5.778,
+         [
+          196,
+          196,
+          204
+         ],
+         "$5.8B"
+        ]
+       ],
+       "at": [
+        null,
+        0
+       ]
+      },
+      "labels": [
+       {
+        "text": "≈ HALF",
+        "x": 0.6,
+        "y": 0.74,
+        "style": "burst",
+        "size": 42,
+        "at": 0
+       }
+      ],
       "at": [
-       "fees",
        "half"
-      ]
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.04
+      }
      }
     }
    ]
@@ -146,9 +342,32 @@
    "id": "b6",
    "text": "And members keep paying. In the US and Canada, ninety-two point three percent renew.",
    "visual": {
-    "type": "donut",
-    "value": 92.3,
-    "label": "RENEWAL RATE · US & CANADA"
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.17,
+      "look": "host",
+      "pose": "point",
+      "expr": "surprised",
+      "h": 0.56,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "big",
+     "value": "92.3%",
+     "sub": "RENEW EVERY YEAR · US & CANADA",
+     "color": [
+      100,
+      190,
+      110
+     ]
+    },
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    },
    "source": "Costco Q4 FY2026 results"
   },
@@ -156,19 +375,67 @@
    "id": "b7",
    "text": "The groceries bring you in. The card pays the bills. Full breakdown on our channel.",
    "visual": {
-    "type": "title",
-    "lines": [
-     "THE GROCERIES BRING YOU IN.",
-     "THE CARD PAYS THE BILLS."
+    "type": "illo",
+    "set": "warehouse",
+    "people": [
+     {
+      "x": 0.2,
+      "look": "host",
+      "pose": "wave",
+      "expr": "happy",
+      "h": 0.52,
+      "base": 0.99
+     }
     ],
-    "accent": 1,
-    "sub": "FULL BREAKDOWN ON THE CHANNEL",
+    "labels": [
+     {
+      "text": "THE GROCERIES BRING YOU IN.",
+      "x": 0.62,
+      "y": 0.14,
+      "style": "sign",
+      "size": 38,
+      "at": 0
+     },
+     {
+      "text": "THE CARD PAYS THE BILLS.",
+      "x": 0.62,
+      "y": 0.3,
+      "style": "burst",
+      "size": 40,
+      "at": 1
+     },
+     {
+      "text": "FULL BREAKDOWN ON THE CHANNEL",
+      "x": 0.62,
+      "y": 0.86,
+      "style": "dark",
+      "size": 32,
+      "at": 2
+     }
+    ],
+    "props": [
+     {
+      "kind": "card",
+      "x": 0.64,
+      "y": 0.7,
+      "s": 1.2,
+      "big": "MEMBER",
+      "label": "MEMBERSHIP"
+     }
+    ],
     "at": [
      "groceries",
-     "card"
+     "card",
+     "Full"
     ],
-    "sub_at": "Full"
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    }
   }
- ]
+ ],
+ "callouts": false,
+ "callouts_numeric": false,
+ "brand_mark": false
 }
