@@ -66,7 +66,8 @@
     "cam": {
      "zoom": 1.08
     },
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -98,7 +99,8 @@
       "r"
      ]
     ],
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -134,7 +136,8 @@
     "at": [
      "only"
     ],
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -158,7 +161,8 @@
      "zoom": 1.1,
      "move": "pull"
     },
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -179,7 +183,8 @@
     "char": "kai",
     "expr": "happy",
     "pose": "wave",
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -207,7 +212,8 @@
      "kind": "shout",
      "at": 0
     },
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -245,7 +251,8 @@
     "at": [
      "Ghostmoth"
     ],
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -278,7 +285,8 @@
     "fx": [
      "sparkle"
     ],
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -309,7 +317,8 @@
      "zoom": 1.12,
      "x": 0.65
     },
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -336,7 +345,8 @@
       "y"
      ]
     ],
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -366,7 +376,8 @@
      "text": "She's a SPY.",
      "at": 0
     },
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -395,7 +406,8 @@
      "text": "Exactly.",
      "at": 0
     },
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -417,7 +429,8 @@
     "fx": [
      "speed"
     ],
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -447,7 +460,8 @@
     "at": [
      "tournament"
     ],
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -474,7 +488,8 @@
      "zoom": 1.15,
      "y": 0.4
     },
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -508,7 +523,8 @@
       "face": -1
      }
     ],
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -538,7 +554,8 @@
      "zoom": 1.12,
      "x": 0.6
     },
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -568,7 +585,8 @@
      "text": "My grandma plays better!",
      "at": 0
     },
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -589,7 +607,8 @@
     "fx": [
      "sparkle"
     ],
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -611,7 +630,8 @@
     "cam": {
      "zoom": 1.08
     },
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -637,7 +657,8 @@
      "x": 0.65,
      "move": "push"
     },
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -663,7 +684,8 @@
      "x": 0.6,
      "y": 0.55
     },
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -692,7 +714,8 @@
     "cam": {
      "zoom": 1.15
     },
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -726,7 +749,8 @@
     "at": [
      "Ghostmoth"
     ],
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -761,7 +785,8 @@
     "at": [
      "gasp"
     ],
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -786,7 +811,8 @@
      "slams",
      "speaks"
     ],
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -814,7 +840,8 @@
      "y": 0.4,
      "move": "still"
     },
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -838,7 +865,8 @@
       "pose": "idle"
      }
     ],
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -871,7 +899,8 @@
     "at": [
      "stare"
     ],
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -897,7 +926,8 @@
      "kind": "think",
      "at": 0
     },
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -929,7 +959,8 @@
     "at": [
      "promise"
     ],
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -961,7 +992,8 @@
     "at": [
      "hooks"
     ],
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -981,7 +1013,8 @@
     "cam": {
      "zoom": 1.15
     },
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -1013,7 +1046,8 @@
      "text": "You hold your controller wrong.",
      "at": 0
     },
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -1042,7 +1076,8 @@
     "at": [
      "trains"
     ],
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -1069,7 +1104,8 @@
      }
     ],
     "title": "DAY 1 · 40 LOSSES",
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -1102,7 +1138,8 @@
      }
     ],
     "title": "DAY 5 · 20 LOSSES",
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -1126,7 +1163,8 @@
     "cam": {
      "zoom": 1.15
     },
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -1156,7 +1194,8 @@
      "move": "snap",
      "at": 0
     },
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -1186,7 +1225,8 @@
     "at": [
      "mom"
     ],
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -1214,7 +1254,8 @@
     "fx": [
      "hearts"
     ],
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -1235,7 +1276,8 @@
     "fx": [
      "sparkle"
     ],
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -1262,7 +1304,8 @@
      }
     ],
     "tint": "sunset",
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -1284,7 +1327,8 @@
     "cam": {
      "zoom": 1.12
     },
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -1323,7 +1367,8 @@
     "at": [
      "caption"
     ],
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -1347,7 +1392,8 @@
      "zoom": 1.15,
      "y": 0.4
     },
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -1368,7 +1414,8 @@
      }
     ],
     "tint": "night",
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -1390,7 +1437,8 @@
     "fx": [
      "rain"
     ],
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -1414,7 +1462,8 @@
       "pose": "idle"
      }
     ],
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -1447,7 +1496,8 @@
     "at": [
      "cousin"
     ],
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -1475,7 +1525,8 @@
      "zoom": 1.12,
      "x": 0.6
     },
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -1496,7 +1547,8 @@
      "zoom": 1.2,
      "y": 0.42
     },
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -1521,7 +1573,8 @@
     "at": [
      "packed"
     ],
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -1548,7 +1601,8 @@
     "fx": [
      "crowd"
     ],
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -1584,7 +1638,8 @@
      "text": "Even the teams don't want him!",
      "at": 0
     },
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -1610,7 +1665,8 @@
      "text": "Anyone?",
      "at": 0
     },
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -1636,7 +1692,8 @@
      "y": 0.45,
      "move": "push"
     },
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -1665,7 +1722,8 @@
      "move": "snap",
      "at": 0
     },
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -1695,7 +1753,8 @@
     "fx": [
      "spot"
     ],
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -1720,7 +1779,8 @@
      "zoom": 1.2,
      "y": 0.45
     },
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -1748,7 +1808,8 @@
     "fx": [
      "crowd"
     ],
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -1783,7 +1844,8 @@
     "at": [
      "whispers"
     ],
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -1825,7 +1887,8 @@
      }
     ],
     "title": "FINAL · ROUND 1",
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -1852,7 +1915,8 @@
      "kind": "shout",
      "at": 0
     },
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -1880,7 +1944,8 @@
      "y": 0.42,
      "move": "still"
     },
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -1906,7 +1971,8 @@
      "zoom": 1.15,
      "move": "push"
     },
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -1936,7 +2002,8 @@
     "fx": [
      "gasp"
     ],
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -1966,7 +2033,8 @@
      "text": "Only ONE person can do that.",
      "at": 0
     },
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -1987,7 +2055,8 @@
     "fx": [
      "crowd"
     ],
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -2015,7 +2084,8 @@
     "cam": {
      "zoom": 1.2
     },
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -2041,7 +2111,8 @@
      "y": 0.45,
      "move": "push"
     },
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -2077,7 +2148,8 @@
      "move": "snap",
      "at": 0
     },
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -2098,7 +2170,8 @@
      "confetti",
      "crowd"
     ],
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -2122,7 +2195,8 @@
      "zoom": 1.2,
      "y": 0.42
     },
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -2153,7 +2227,8 @@
      "text": "Are you... Ghostmoth?",
      "at": 0
     },
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -2178,7 +2253,8 @@
       "pose": "idle"
      }
     ],
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -2199,7 +2275,8 @@
      "zoom": 1.3,
      "y": 0.42
     },
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -2233,7 +2310,8 @@
      "text": "But Kai made the winning shot.",
      "at": 0
     },
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -2260,7 +2338,8 @@
      "kind": "shout",
      "at": 0
     },
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -2289,7 +2368,8 @@
      "text": "...Teach me the spiral?",
      "at": 0
     },
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -2315,7 +2395,8 @@
       "face": -1
      }
     ],
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -2340,7 +2421,8 @@
     "at": [
      "Ghostmoth"
     ],
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -2359,7 +2441,8 @@
      }
     ],
     "tint": "night",
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -2384,7 +2467,8 @@
     "fx": [
      "hearts"
     ],
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -2420,7 +2504,8 @@
       "y": 0.82
      }
     ],
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -2458,7 +2543,8 @@
       "y"
      ]
     ],
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   },
   {
@@ -2483,7 +2569,8 @@
     "char": "mira",
     "expr": "smirk",
     "pose": "wave",
-    "zoom": 1.0
+    "zoom": 1.0,
+    "style": "box"
    }
   }
  ],
@@ -2524,7 +2611,8 @@
       "h": 0.62,
       "base": 1.3
      }
-    ]
+    ],
+    "style": "box"
    },
    {
     "layout": "story",
@@ -2560,7 +2648,8 @@
     "badge_xy": [
      0.74,
      0.1
-    ]
+    ],
+    "style": "box"
    },
    {
     "layout": "story",
@@ -2601,7 +2690,8 @@
     ],
     "fx": [
      "sparkle"
-    ]
+    ],
+    "style": "box"
    }
   ]
  }

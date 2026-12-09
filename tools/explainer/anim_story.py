@@ -402,11 +402,69 @@ def _window(d, x0, y0, x1, y1, sky=((150, 210, 255), (210, 240, 255)), frame=(25
     d.ellipse((x0 + (x1 - x0) * 0.15, y0 + (y1 - y0) * 0.55, x0 + (x1 - x0) * 0.55, y0 + (y1 - y0) * 0.95), fill=(120, 200, 120, 255))
 
 
-def build_set(name, w=W0, h=H0):
-    key = (name, w, h)
+class InkDraw(ImageDraw.ImageDraw):
+    """ImageDraw that gives every sizeable filled shape a thick ink outline (the box-head "illo" look).
+    Sides lying on the canvas edge get no line; small details, lines and text are left as they are."""
+    INK_W = 6
+    MIN = 26
+
+    def _big(self, xy):
+        try:
+            if len(xy) == 4 and not isinstance(xy[0], (tuple, list)):
+                x0, y0, x1, y1 = xy
+            else:
+                pts = [tuple(q) for q in xy]
+                x0, x1 = min(q[0] for q in pts), max(q[0] for q in pts); y0, y1 = min(q[1] for q in pts), max(q[1] for q in pts)
+            return (x1 - x0 >= self.MIN and y1 - y0 >= self.MIN), (x0, y0, x1, y1)
+        except Exception:
+            return False, None
+
+    def _ok(self, kw):
+        f = kw.get("fill")
+        return kw.get("outline") is None and f is not None and (len(f) < 4 or f[3] > 200)
+
+    def rectangle(self, xy, fill=None, outline=None, width=1):
+        big, b = self._big(xy)
+        if outline is None and fill is not None and big and (len(fill) < 4 or fill[3] > 200):
+            super().rectangle(xy, fill=fill)
+            W_, H_ = self.im.size
+            x0, y0, x1, y1 = b; w = self.INK_W
+            for on, seg in ((x0 > 1, (x0, y0, x0, y1)), (x1 < W_ - 1, (x1, y0, x1, y1)), (y0 > 1, (x0, y0, x1, y0)), (y1 < H_ - 1, (x0, y1, x1, y1))):
+                if on:
+                    super().line(seg, fill=(28, 26, 34, 255), width=w)
+            return
+        super().rectangle(xy, fill=fill, outline=outline, width=width)
+
+    def rounded_rectangle(self, xy, radius=0, fill=None, outline=None, width=1, **kw):
+        big, _ = self._big(xy)
+        if outline is None and fill is not None and big and (len(fill) < 4 or fill[3] > 200):
+            outline, width = (28, 26, 34, 255), self.INK_W
+        super().rounded_rectangle(xy, radius=radius, fill=fill, outline=outline, width=width, **kw)
+
+    def ellipse(self, xy, fill=None, outline=None, width=1):
+        big, _ = self._big(xy)
+        if outline is None and fill is not None and big and (len(fill) < 4 or fill[3] > 200):
+            outline, width = (28, 26, 34, 255), self.INK_W
+        super().ellipse(xy, fill=fill, outline=outline, width=width)
+
+    def polygon(self, xy, fill=None, outline=None, width=1):
+        big, _ = self._big(xy)
+        if outline is None and fill is not None and big and (len(fill) < 4 or fill[3] > 200):
+            outline, width = (28, 26, 34, 255), self.INK_W
+        super().polygon(xy, fill=fill, outline=outline, width=width)
+
+    def chord(self, xy, start, end, fill=None, outline=None, width=1):
+        big, _ = self._big(xy)
+        if outline is None and fill is not None and big and (len(fill) < 4 or fill[3] > 200):
+            outline, width = (28, 26, 34, 255), self.INK_W
+        super().chord(xy, start, end, fill=fill, outline=outline, width=width)
+
+
+def build_set(name, w=W0, h=H0, ink=False):
+    key = (name, w, h, ink)
     if key in _SET:
         return _SET[key]
-    img = Image.new("RGBA", (w, h), (0, 0, 0, 255)); d = ImageDraw.Draw(img, "RGBA")
+    img = Image.new("RGBA", (w, h), (0, 0, 0, 255)); d = InkDraw(img, "RGBA") if ink else ImageDraw.Draw(img, "RGBA")
     fy = h * 0.74  # floor line
     if name == "classroom":
         d.rectangle((0, 0, w, fy), fill=(250, 226, 170, 255))
@@ -701,12 +759,82 @@ def spotlight(img, x, y, r, a=1.0):
 
 
 # ------------------------------------------------------------------ the shot
+
+# ------------------------------------------------------------------ box-head style ("style": "box" in a visual)
+# Same cast, drawn as the thick-outline box-head characters of tools/explainer/anim_illo.py.
+def _boxcast():
+    from tools.explainer import anim_illo as I
+    L = {k: dict(v, small=False) for k, v in I.LOOKS.items() if k in ("kai", "mira", "ollie", "brick", "zara", "teacher")}
+    L["principal"] = {"skin": "1", "hair": "bald", "top": "suit", "topc": (60, 64, 80), "tie": RED, "pants": (50, 54, 70), "mustache": True}
+    L["mom"] = {"skin": "3", "hair": "long", "hairc": (50, 34, 30), "top": "cardigan", "topc": (110, 170, 220), "pants": (60, 60, 80)}
+    L["dad"] = {"skin": "3", "hair": "short", "hairc": (40, 30, 28), "glasses": True, "top": "shirt", "topc": (240, 240, 240), "pants": (70, 80, 100)}
+    L["kid1"] = {"skin": "5", "hair": "short", "hairc": (20, 20, 20), "top": "tee", "topc": (100, 160, 255), "pants": (60, 60, 80)}
+    L["kid2"] = {"skin": "1", "hair": "pony", "hairc": (240, 200, 100), "top": "tee", "topc": (255, 160, 80), "pants": (60, 80, 120)}
+    L["kid3"] = {"skin": "4", "hat": "beanie", "hatc": (90, 90, 110), "top": "hoodie", "topc": (120, 120, 140), "pants": (50, 50, 60)}
+    return L
+
+
+_BOX = {}
+BOX_EXPR = {"shy": "happy", "love": "happy", "normal": "neutral", "think": "neutral", "cry": "cry", "proud": "proud"}
+BOX_POSE = {"up": "cheer", "hips": "idle", "cross": "hold", "facepalm": "think", "run": "idle"}
+BOX_H = 0.92  # box heads read smaller than round heads at the same height: scale up a little
+
+
+def box_head(x, base, h, adult=False):
+    """(hx, hy, r) of a box-head character drawn by draw_char_box, for bubbles and fx."""
+    H_ = h * BOX_H * (1.12 if adult else 1.0)
+    u = H_ / 100.0
+    return x, base - H_ + 17 * u, 18 * u
+
+
+def draw_char_box(img, who, x, base, h, t, expr="normal", pose="idle", face=1, talk=False, hold=None, blush=False, adult=False):
+    from tools.explainer import anim_illo as I
+    if not _BOX:
+        _BOX.update(_boxcast())
+    look = _BOX[who] if isinstance(who, str) else who
+    H_ = h * BOX_H * (1.12 if adult else 1.0)
+    lw, lh = int(H_ * 1.3), int(H_ * 1.12)
+    lay = Image.new("RGBA", (lw, lh), (0, 0, 0, 0))
+    pen = I.Pen(lay, H_ / 670.0)
+    e = BOX_EXPR.get(expr, expr)
+    if talk and int(t * 7) % 2 and e not in ("shock", "surprised", "scared"):
+        e = "talk"
+    bob = math.sin(t * 2.4) * 0.004 + (abs(math.sin(t * 6)) * -0.008 if pose == "up" else 0)
+    hand = None
+    pp = BOX_POSE.get(pose, pose)
+    if hold and pp not in ("hold", "holdpoint"):
+        pp = "hold"
+    r = I.person(pen, 0.5, 0.985 + bob, H_ / lh, look, pp, e, None, face)
+    hand = r["hand"]
+    cx, hy0, hw = r["head"]
+    u = H_ / 100.0
+    if blush or expr in ("shy", "love"):
+        for s_ in (-1, 1):
+            pen.d.ellipse((cx + s_ * 11 * u - 3.5 * u, hy0 + 21 * u, cx + s_ * 11 * u + 3.5 * u, hy0 + 25 * u), fill=(255, 130, 150, 170))
+    if expr == "cry":
+        for s_ in (-1, 1):
+            ty = hy0 + 22 * u + ((t * 40) % (8 * u))
+            pen.d.ellipse((cx + s_ * 8 * u - 1.6 * u, ty, cx + s_ * 8 * u + 1.6 * u, ty + 3.6 * u), fill=(110, 190, 255), outline=I.INK, width=max(1, pen.ow // 2))
+    if hold:
+        hx = cx
+        hy = r["hand"][1] + 6 * u
+        kind = hold if hold in ("controller", "phone", "laptop", "book", "tray") else hold
+        I.prop(pen, kind, hx / lw, hy / lh, H_ / 670.0 * (0.9 if kind != "laptop" else 0.8) / pen.k)
+    sh = ImageDraw.Draw(img, "RGBA")
+    sh.ellipse((x - H_ * 0.22, base - H_ * 0.025, x + H_ * 0.22, base + H_ * 0.025), fill=(0, 0, 0, 55))
+    img.alpha_composite(lay, (int(x - lw / 2), int(base - lh * 0.985)))
+
+
 def _spec(who):
     return CAST[who] if isinstance(who, str) else who
 
 
 def v_shot(img, d, T, W, H, t, dur, v):
-    canvas = _tint(build_set(v.get("set", "stage"), W, H), v.get("tint")).copy()
+    boxy = v.get("style") == "box"
+    if boxy:
+        canvas = _tint(build_set(v.get("set", "stage"), W, H, True), v.get("tint")).copy()
+    else:
+        canvas = _tint(build_set(v.get("set", "stage"), W, H), v.get("tint")).copy()
     cd = ImageDraw.Draw(canvas, "RGBA")
     base = H * float(v.get("floor", 0.9))
     for p in v.get("props", []):
@@ -733,8 +861,12 @@ def v_shot(img, d, T, W, H, t, dur, v):
         h = H * 0.62 * ch.get("scale", 1.0)
         bx = W * x
         bb = base + H * ch.get("dy", 0.0)
-        draw_char(canvas, sp, bx, bb, h, t + i * 0.7, expr, "run" if walk and ch.get("run") else pose, ch.get("face", 1), talk, 1.0, walk, ch.get("look", 0.0), hold, blush)
-        hx, hy, r = head_pos(bx, bb, h, sp.get("adult"))
+        if boxy:
+            draw_char_box(canvas, ch["who"], bx, bb, h, t + i * 0.7, expr, pose, ch.get("face", 1), talk, hold, blush, sp.get("adult"))
+            hx, hy, r = box_head(bx, bb, h, sp.get("adult"))
+        else:
+            draw_char(canvas, sp, bx, bb, h, t + i * 0.7, expr, "run" if walk and ch.get("run") else pose, ch.get("face", 1), talk, 1.0, walk, ch.get("look", 0.0), hold, blush)
+            hx, hy, r = head_pos(bx, bb, h, sp.get("adult"))
         heads.append((hx, hy, r))
         for fx in ch.get("fx", []):
             if fx == "hearts":
@@ -812,10 +944,13 @@ def v_shot(img, d, T, W, H, t, dur, v):
 
 def v_card(img, d, T, W, H, t, dur, v):
     """Full-screen title card (story chapter or end screen): bright gradient, big words, optional character."""
-    canvas = build_set("stage", W, H).copy(); cd = ImageDraw.Draw(canvas, "RGBA")
+    canvas = build_set("stage", W, H, v.get("style") == "box").copy(); cd = ImageDraw.Draw(canvas, "RGBA")
     fx_layer(cd, v.get("fx", "sparkle"), t, W, H, 0.8)
     if v.get("char"):
-        draw_char(canvas, _spec(v["char"]), W * 0.5, H * 0.98, H * 0.5, t, v.get("expr", "happy"), v.get("pose", "wave"))
+        if v.get("style") == "box":
+            draw_char_box(canvas, v["char"], W * 0.5, H * 0.98, H * 0.5, t, v.get("expr", "happy"), v.get("pose", "wave"))
+        else:
+            draw_char(canvas, _spec(v["char"]), W * 0.5, H * 0.98, H * 0.5, t, v.get("expr", "happy"), v.get("pose", "wave"))
     caption(cd, v.get("lines", [["PLOT TWIST", "y"], ["YOU", "w"]]), t, W, H, y0=H * 0.2)
     img.alpha_composite(canvas)
 
@@ -826,7 +961,8 @@ def thumb(v, out):
         "hold": None, "face": -1, "h": 0.95, "glow": "y"}], "words": [["SHE'S", "w"], ["#1", "y"]], "side": "left",
         "badge": "WORLD #1", "fx": ["sparkle"]}"""
     W, H = W0, H0
-    img = _tint(build_set(v.get("set", "stage"), W, H), v.get("tint")).copy()
+    boxy = v.get("style") == "box"
+    img = _tint(build_set(v.get("set", "stage"), W, H, boxy), v.get("tint")).copy()
     dk = Image.new("RGBA", (W, H), (10, 6, 30, 70)); img.alpha_composite(dk)
     d = ImageDraw.Draw(img, "RGBA")
     for fx in v.get("fx", []):
@@ -837,8 +973,12 @@ def thumb(v, out):
             g = Image.new("RGBA", (W, H), (0, 0, 0, 0))
             ImageDraw.Draw(g).ellipse((x - h * 0.45, base - h * 1.15, x + h * 0.45, base - h * 0.25), fill=COLS[ch["glow"]] + (150,))
             img.alpha_composite(g.filter(ImageFilter.GaussianBlur(70)))
-        draw_char(img, _spec(ch["who"]), x, base, h, 1.3, ch.get("expr", "happy"), ch.get("pose", "idle"), ch.get("face", 1),
-                  hold=ch.get("hold"), look=ch.get("look", 0.0), blush=ch.get("blush", False))
+        if boxy:
+            draw_char_box(img, ch["who"], x, base, h, 1.3, ch.get("expr", "happy"), ch.get("pose", "idle"), ch.get("face", 1),
+                          hold=ch.get("hold"), blush=ch.get("blush", False), adult=_spec(ch["who"]).get("adult"))
+        else:
+            draw_char(img, _spec(ch["who"]), x, base, h, 1.3, ch.get("expr", "happy"), ch.get("pose", "idle"), ch.get("face", 1),
+                      hold=ch.get("hold"), look=ch.get("look", 0.0), blush=ch.get("blush", False))
     d = ImageDraw.Draw(img, "RGBA")
     side = v.get("side", "left"); cx = W * (0.27 if side == "left" else 0.73 if side == "right" else 0.5)
     y = H * v.get("words_y", 0.1); maxw = W * (0.5 if side in ("left", "right") else 0.9)

@@ -369,7 +369,7 @@ def _hair_hat(p, L, cx, hy0, hy1, hw, u, ow, skin):
 
 def _face(p, L, cx, hy0, hy1, hw, u, ow, expr, face):
     ey = hy0 + 17 * u; ex = 7.5 * u; fx = cx + face * 1.5 * u
-    big = expr in ("shock", "surprised")
+    big = expr in ("shock", "surprised", "scared")
     for s in (-1, 1):
         x = fx + s * ex
         if expr in ("happy", "laugh") and False:
@@ -384,7 +384,9 @@ def _face(p, L, cx, hy0, hy1, hw, u, ow, expr, face):
         by = ey - 7 * u
         if expr == "angry":
             p.d.line((x - s * 3.5 * u, by - 1.5 * u, x + s * 3.5 * u, by + 1.5 * u), fill=INK, width=max(2, int(1.6 * u)))
-        elif expr in ("worried", "sad"):
+        elif expr == "determined":
+            p.d.line((x - s * 3.5 * u, by - 1 * u, x + s * 3.5 * u, by + 1 * u), fill=INK, width=max(2, int(1.6 * u)))
+        elif expr in ("worried", "sad", "scared", "cry"):
             p.d.line((x - s * 3.5 * u, by + 1.2 * u, x + s * 3.5 * u, by - 1.2 * u), fill=INK, width=max(2, int(1.4 * u)))
         elif expr in ("shock", "surprised"):
             p.d.arc((x - 3.5 * u, by - 3.5 * u, x + 3.5 * u, by + 1 * u), 200, 340, fill=INK, width=max(2, int(1.4 * u)))
@@ -403,9 +405,11 @@ def _face(p, L, cx, hy0, hy1, hw, u, ow, expr, face):
         p.d.chord((fx - 4.5 * u, my - 3.5 * u, fx + 4.5 * u, my + 4 * u), 0, 180, fill=(120, 30, 40), outline=INK, width=lw)
     elif expr in ("shock", "surprised"):
         p.d.ellipse((fx - 2.6 * u, my - 2.5 * u, fx + 2.6 * u, my + 3.5 * u), fill=(120, 30, 40), outline=INK, width=lw)
-    elif expr in ("sad", "worried"):
+    elif expr == "scared":
+        p.d.line([(fx - 4.5 * u + i * 1.5 * u, my + (1 if i % 2 else -1) * 0.9 * u) for i in range(7)], fill=INK, width=lw)
+    elif expr in ("sad", "worried", "cry"):
         p.d.arc((fx - 4 * u, my - 0.5 * u, fx + 4 * u, my + 5 * u), 200, 340, fill=INK, width=lw)
-    elif expr == "angry":
+    elif expr in ("angry", "determined"):
         p.d.line((fx - 4 * u, my + 1 * u, fx + 4 * u, my + 0 * u), fill=INK, width=lw)
     elif expr == "smirk":
         p.d.arc((fx - 1 * u, my - 4 * u, fx + 6 * u, my + 1.5 * u), 20, 140, fill=INK, width=lw)
@@ -518,6 +522,22 @@ def prop(p, kind, x, y, s=1.0, **kw):
         if kw.get("label"):
             for i, l in enumerate(kw["label"].split("\n")):
                 p.d.text((cx, by - h + 40 * k + i * 26 * k), l, font=F(17 * k, "Black"), fill=kw.get("ink", INK), anchor="mm")
+    elif kind == "controller":
+        w, h = 120 * k, 52 * k
+        p.pbox(cx - w / 2, by - h, cx + w / 2, by, (56, 56, 72), r=24 * k)
+        p.d.line((cx - 40 * k, by - h / 2, cx - 18 * k, by - h / 2), fill=WHITE, width=int(6 * k))
+        p.d.line((cx - 29 * k, by - h / 2 - 11 * k, cx - 29 * k, by - h / 2 + 11 * k), fill=WHITE, width=int(6 * k))
+        for dx, dy, cc in ((26, -8, RED), (40, 4, (110, 200, 255))):
+            p.d.ellipse((cx + dx * k - 6 * k, by - h / 2 + dy * k - 6 * k, cx + dx * k + 6 * k, by - h / 2 + dy * k + 6 * k), fill=cc, outline=INK, width=max(2, p.ow // 2))
+    elif kind == "book":
+        w, h = 100 * k, 70 * k
+        p.pbox(cx - w / 2, by - h, cx + w / 2, by, kw.get("color", (200, 70, 70)), r=4 * k)
+        p.d.line((cx, by - h, cx, by), fill=INK, width=p.ow)
+    elif kind == "tray":
+        w = 160 * k
+        p.d.ellipse((cx - 50 * k, by - 40 * k, cx - 6 * k, by - 10 * k), fill=(250, 230, 120), outline=INK, width=p.ow)
+        p.pbox(cx + 10 * k, by - 48 * k, cx + 40 * k, by - 10 * k, WHITE, r=3 * k)
+        p.pbox(cx - w / 2, by - 14 * k, cx + w / 2, by, (230, 130, 80), r=5 * k)
     elif kind == "suitcase":
         w, h = 90 * k, 120 * k; c = kw.get("color", (220, 80, 70))
         p.pbox(cx - 22 * k, by - h - 28 * k, cx + 22 * k, by - h + 6 * k, (60, 60, 66), r=6 * k)
