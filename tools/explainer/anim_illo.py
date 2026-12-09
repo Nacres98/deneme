@@ -597,6 +597,17 @@ def prop(p, kind, x, y, s=1.0, **kw):
         p.pbox(cx + w * 0.3, by - h * 0.68 - 16 * k, cx + w * 0.46, by - h * 0.38 - 16 * k, (170, 210, 240), r=4 * k)
         for wx in (cx - w * 0.32, cx + w * 0.02, cx + w * 0.38):
             p.d.ellipse((wx - 22 * k, by - 44 * k, wx + 22 * k, by), fill=(40, 40, 44), outline=INK, width=p.ow)
+    elif kind == "sandwich":
+        w, h = 110 * k, 60 * k
+        p.d.polygon([(cx - w / 2, by - 8 * k), (cx + w / 2, by - 8 * k), (cx, by - h)], fill=(240, 210, 150), outline=INK)
+        p.d.line([(cx - w / 2, by - 8 * k), (cx + w / 2, by - 8 * k), (cx, by - h), (cx - w / 2, by - 8 * k)], fill=INK, width=p.ow)
+        p.d.line((cx - w * 0.42, by - 16 * k, cx + w * 0.42, by - 16 * k), fill=(110, 190, 90), width=int(8 * k))
+        p.d.line((cx - w * 0.38, by - 24 * k, cx + w * 0.38, by - 24 * k), fill=(220, 80, 70), width=int(6 * k))
+        p.pbox(cx - w / 2, by - 10 * k, cx + w / 2, by, (240, 210, 150), r=4 * k)
+    elif kind == "bottle":  # empty reusable water bottle
+        w, h = 40 * k, 110 * k
+        p.pbox(cx - w / 2, by - h, cx + w / 2, by, (170, 220, 245), r=10 * k)
+        p.pbox(cx - w * 0.3, by - h - 18 * k, cx + w * 0.3, by - h + 2 * k, (60, 120, 200), r=4 * k)
     elif kind == "jet":  # airliner seen from the side; s=1 is ~0.15 of the frame wide; flip=True faces left
         sz = 0.6 * s
         if kw.get("flip"):
@@ -1158,6 +1169,30 @@ def build_set(name, W, H, k, rects=None):
         p.text(0.3, 0.14, "IRAN", 44, (120, 96, 60))
         p.text(0.88, 0.78, "OMAN", 44, (120, 96, 60))
         p.text(0.1, 0.96, "MAP NOT TO SCALE", 18, (120, 96, 60))
+    elif name == "security":  # airport checkpoint: walk-through metal detector, x-ray belt, "GATES" beyond
+        p.d.rectangle((0, 0, W, H), fill=(214, 220, 228))
+        p.box(0.0, 0.06, 1.0, 0.16, (40, 70, 140)); p.text(0.5, 0.11, "SECURITY CHECKPOINT", 44, WHITE)
+        p.box(0.7, 0.2, 0.97, 0.3, (24, 26, 34), r=6); p.text(0.835, 0.25, "GATES  →", 34, YELLOW)
+        _floor(p, 0.7, (196, 196, 204), (176, 176, 186), "tiles")
+        p.box(0.04, 0.5, 0.36, 0.62, (90, 96, 112), r=6)  # x-ray machine + belt
+        p.box(0.12, 0.34, 0.28, 0.52, (150, 156, 172), r=8)
+        p.box(0.14, 0.4, 0.26, 0.5, (30, 30, 40), r=4)
+        p.box(0.03, 0.62, 0.37, 0.65, (60, 60, 70))
+        p.box(0.47, 0.22, 0.49, 0.72, (170, 176, 190)); p.box(0.61, 0.22, 0.63, 0.72, (170, 176, 190))  # detector arch
+        p.box(0.46, 0.18, 0.64, 0.24, (170, 176, 190), r=6)
+        p.oval(0.545, 0.195, 0.555, 0.215, (110, 220, 120), ow=2)
+    elif name == "airfood":  # airport food counter behind security
+        p.d.rectangle((0, 0, W, H), fill=(230, 214, 186))
+        p.box(0.0, 0.0, 1.0, 0.07, (60, 70, 90))
+        p.box(0.22, 0.1, 0.78, 0.2, (40, 110, 80), r=8); p.text(0.5, 0.15, "GATE GRILL", 48, WHITE)
+        for j, items in enumerate([["SANDWICH", "SALAD", "WRAP"], ["COFFEE", "SODA", "WATER"]]):
+            bx = 0.26 + j * 0.25
+            p.box(bx, 0.23, bx + 0.22, 0.42, (30, 30, 36), r=6)
+            for i, a in enumerate(items):
+                p.text(bx + 0.11, 0.27 + i * 0.05, a, 22, WHITE)
+        p.box(0.03, 0.12, 0.17, 0.46, (180, 210, 230), ow=int(p.ow * 1.2))  # window onto the apron
+        plane_side(p, 0.1, 0.4, 0.2)
+        _floor(p, 0.62, (180, 170, 156), (160, 150, 136), "tiles")
     elif name == "sky":  # open sky, a hint of ground far below
         _sky(p, 1.0, (90, 160, 230), (190, 226, 250))
         p.d.rectangle((0, p.Y(0.93), W, H), fill=(150, 190, 130)); p.d.line((0, p.Y(0.93), W, p.Y(0.93)), fill=INK, width=p.ow)
@@ -1247,6 +1282,9 @@ def plane_side(p, x, y, s):
 
 def set_fg(p, name):
     """Foreground pieces of a set (counters, tables, window frames): drawn over people marked "behind": true."""
+    if name == "airfood":
+        p.box(0.02, 0.52, 0.98, 0.72, (150, 98, 58), r=8)
+        p.box(0.02, 0.5, 0.98, 0.54, (200, 200, 206), r=6)
     if name == "concession":
         p.box(0.02, 0.52, 0.98, 0.72, (60, 60, 70), r=8)
         p.box(0.02, 0.5, 0.98, 0.54, (170, 170, 180), r=6)
