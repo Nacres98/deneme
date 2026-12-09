@@ -18,11 +18,9 @@
  "ambient": true,
  "max_still": 4.0,
  "mascot": {
-  "on": true,
-  "height": 290,
-  "character": "pip"
+  "on": false
  },
- "callouts_numeric": true,
+ "callouts_numeric": false,
  "sfx_pack": "aviation",
  "title": "Where Your Checked Bag Goes in 45 Minutes",
  "pad_overrides": {
@@ -110,11 +108,56 @@
    "id": "h1",
    "text": "You hand over your bag at the counter. Forty-five minutes later, it's in the belly of the right plane. Usually.",
    "visual": {
-    "type": "beltmaze",
-    "mode": "trip",
-    "minutes": 45,
-    "chip": "EXAMPLE",
-    "tag": "talk"
+    "type": "illo",
+    "set": "checkin",
+    "people": [
+     {
+      "x": 0.18,
+      "look": "worker2",
+      "pose": "present",
+      "expr": "happy",
+      "h": 0.48,
+      "base": 0.95
+     },
+     {
+      "x": 0.84,
+      "look": "juno",
+      "pose": "pointl",
+      "expr": "talk",
+      "h": 0.52,
+      "base": 0.99
+     }
+    ],
+    "props": [
+     {
+      "kind": "suitcase",
+      "x": 0.48,
+      "y": 0.95,
+      "s": 1.4
+     }
+    ],
+    "labels": [
+     {
+      "text": "45 MINUTES LATER…",
+      "x": 0.5,
+      "y": 0.48,
+      "style": "sign",
+      "size": 36,
+      "at": null
+     },
+     {
+      "text": "…IN THE RIGHT PLANE. USUALLY.",
+      "x": 0.5,
+      "y": 0.6,
+      "style": "tag",
+      "size": 30,
+      "at": null
+     }
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "illustrative timing"
   },
@@ -122,14 +165,32 @@
    "id": "h2",
    "text": "In September alone, US airlines mishandled almost one hundred forty thousand bags.",
    "visual": {
-    "type": "bignum",
-    "value": 139962,
-    "fmt": "{:,.0f}",
-    "label": "MISHANDLED BAGS · US AIRLINES · SEPT 2026",
-    "sub": "US DOT AIR TRAVEL CONSUMER REPORT",
-    "color": "r",
-    "count": 1.2,
-    "tag": "surprised"
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "juno",
+      "pose": "point",
+      "expr": "surprised",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "big",
+     "value": "~140,000",
+     "sub": "BAGS MISHANDLED BY US AIRLINES · SEPTEMBER 2026",
+     "color": [
+      230,
+      80,
+      80
+     ]
+    },
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "DOT ATCR Nov 2026"
   },
@@ -137,56 +198,203 @@
    "id": "h3",
    "text": "So what really happens down there? And why do some bags end up in the wrong city?",
    "visual": {
-    "type": "beltmaze",
-    "mode": "wrong",
+    "type": "illo",
+    "set": "baghall",
+    "people": [
+     {
+      "x": 0.88,
+      "look": "juno",
+      "pose": "pointl",
+      "expr": "talk",
+      "h": 0.42,
+      "base": 0.99
+     }
+    ],
+    "labels": [
+     {
+      "text": "WHAT HAPPENS DOWN HERE?",
+      "x": 0.4,
+      "y": 0.1,
+      "style": "sign",
+      "size": 34,
+      "at": null
+     },
+     {
+      "text": "WHY THE WRONG CITY?",
+      "x": 0.4,
+      "y": 0.88,
+      "style": "red",
+      "size": 32,
+      "at": 2
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
     "at": [
      null,
      null,
      "wrong"
     ],
-    "wrong": "WRONG CITY"
+    "zoom": 1.0
    }
   },
   {
    "id": "h4",
    "text": "Let's follow one bag, from the counter to the cargo hold.",
    "visual": {
-    "type": "title",
-    "lines": [
-     "FOLLOW",
-     "THE BAG"
+    "type": "illo",
+    "set": "checkin",
+    "people": [
+     {
+      "x": 0.18,
+      "look": "worker2",
+      "pose": "present",
+      "expr": "happy",
+      "h": 0.48,
+      "base": 0.95
+     },
+     {
+      "x": 0.84,
+      "look": "juno",
+      "pose": "wave",
+      "expr": "happy",
+      "h": 0.52,
+      "base": 0.99
+     }
     ],
-    "accent": 1
+    "props": [
+     {
+      "kind": "suitcase",
+      "x": 0.48,
+      "y": 0.95,
+      "s": 1.4
+     }
+    ],
+    "labels": [
+     {
+      "text": "FOLLOW ONE BAG",
+      "x": 0.5,
+      "y": 0.48,
+      "style": "dark",
+      "size": 36,
+      "at": null
+     }
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s01",
    "text": "It starts with the sticker the agent loops around your handle. That tag is your bag's passport.",
    "visual": {
-    "type": "bagtag",
-    "mode": "wrap",
-    "code": "ORD",
+    "type": "illo",
+    "set": "studio",
+    "props": [
+     {
+      "kind": "bagtag",
+      "x": 0.4,
+      "y": 0.92,
+      "s": 2.4
+     }
+    ],
+    "people": [
+     {
+      "x": 0.84,
+      "look": "juno",
+      "pose": "pointl",
+      "expr": "talk",
+      "h": 0.56,
+      "base": 0.99
+     }
+    ],
+    "labels": [
+     {
+      "text": "THE STICKER",
+      "x": 0.12,
+      "y": 0.2,
+      "style": "tag",
+      "size": 36,
+      "at": 0
+     },
+     {
+      "text": "YOUR BAG'S PASSPORT",
+      "x": 0.14,
+      "y": 0.62,
+      "style": "burst",
+      "size": 30,
+      "at": 1
+     }
+    ],
     "at": [
      "sticker",
      "passport"
     ],
-    "chapter": "PART 1 · THE STICKER THAT DOES EVERYTHING"
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s02",
    "text": "Under the barcode sits a ten-digit number. In the airline's system, it's linked to your name, your flights, and your final airport.",
    "visual": {
-    "type": "bagtag",
-    "mode": "zoom",
-    "code": "ORD",
-    "chip": "EXAMPLE",
+    "type": "illo",
+    "set": "studio",
+    "props": [
+     {
+      "kind": "bagtag",
+      "x": 0.4,
+      "y": 0.92,
+      "s": 2.4
+     }
+    ],
+    "people": [
+     {
+      "x": 0.84,
+      "look": "juno",
+      "pose": "pointl",
+      "expr": "talk",
+      "h": 0.56,
+      "base": 0.99
+     }
+    ],
+    "labels": [
+     {
+      "text": "BARCODE",
+      "x": 0.13,
+      "y": 0.5,
+      "style": "tag",
+      "size": 32,
+      "at": 0,
+      "arrow": [
+       0.3,
+       0.6
+      ]
+     },
+     {
+      "text": "10-DIGIT NUMBER →\nNAME · FLIGHTS · FINAL AIRPORT",
+      "x": 0.66,
+      "y": 0.16,
+      "style": "sign",
+      "size": 26,
+      "at": 1
+     }
+    ],
     "at": [
      "barcode",
      "name",
      "flights",
      "final"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "IATA licence plate"
   },
@@ -194,14 +402,44 @@
    "id": "s04",
    "text": "Since twenty eighteen, an airline industry rule asks carriers to track bags at four points at least: check-in, loading, transfer, and arrival.",
    "visual": {
-    "type": "trackpoints",
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "juno",
+      "pose": "present",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "list",
+     "title": "TRACK AT LEAST 4 POINTS (INDUSTRY RULE, 2018)",
+     "items": [
+      "Check-in",
+      "Loading",
+      "Transfer",
+      "Arrival"
+     ],
+     "at": [
+      null,
+      1,
+      2,
+      3
+     ]
+    },
     "at": [
      null,
      "loading",
      "transfer",
      "arrival"
     ],
-    "tag": "point"
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "IATA Resolution 753"
   },
@@ -209,39 +447,127 @@
    "id": "s03",
    "text": "The big letters are for people. The barcode is for machines, and machines run most of your bag's trip.",
    "visual": {
-    "type": "bagtag",
-    "mode": "scan",
-    "code": "ORD",
+    "type": "illo",
+    "set": "studio",
+    "props": [
+     {
+      "kind": "bagtag",
+      "x": 0.4,
+      "y": 0.92,
+      "s": 2.4
+     }
+    ],
+    "people": [
+     {
+      "x": 0.84,
+      "look": "juno",
+      "pose": "pointl",
+      "expr": "talk",
+      "h": 0.56,
+      "base": 0.99
+     }
+    ],
+    "labels": [
+     {
+      "text": "BIG LETTERS: FOR PEOPLE",
+      "x": 0.66,
+      "y": 0.16,
+      "style": "tag",
+      "size": 28,
+      "at": null
+     },
+     {
+      "text": "BARCODE: FOR MACHINES",
+      "x": 0.66,
+      "y": 0.3,
+      "style": "sign",
+      "size": 28,
+      "at": 1
+     }
+    ],
     "at": [
      "barcode",
      "machines"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s05",
    "text": "Then your bag drops behind the wall, onto a conveyor belt, into a maze most passengers never see.",
    "visual": {
-    "type": "beltmaze",
-    "mode": "trip",
-    "focus": 0,
+    "type": "illo",
+    "set": "baghall",
+    "people": [
+     {
+      "x": 0.88,
+      "look": "juno",
+      "pose": "pointl",
+      "expr": "talk",
+      "h": 0.42,
+      "base": 0.99
+     }
+    ],
+    "labels": [
+     {
+      "text": "BEHIND THE WALL: THE BELT MAZE",
+      "x": 0.4,
+      "y": 0.1,
+      "style": "sign",
+      "size": 32,
+      "at": 0
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
     "at": [
      "conveyor"
     ],
-    "chapter": "PART 2 · THE MAZE UNDER YOUR FEET"
+    "zoom": 1.0
    }
   },
   {
    "id": "s06",
    "text": "First stop: security. The TSA screens about one point three million checked bags a day, mostly with big scanners.",
    "visual": {
-    "type": "bignum",
-    "value": 1.3,
-    "fmt": "{:.1f}M",
-    "label": "CHECKED BAGS SCREENED BY TSA · PER DAY",
-    "sub": "TSA.GOV",
-    "color": "y",
-    "count": 1.0
+    "type": "illo",
+    "set": "baghall",
+    "people": [
+     {
+      "x": 0.88,
+      "look": "juno",
+      "pose": "pointl",
+      "expr": "talk",
+      "h": 0.42,
+      "base": 0.99
+     }
+    ],
+    "labels": [
+     {
+      "text": "SECURITY SCAN",
+      "x": 0.48,
+      "y": 0.09,
+      "style": "dark",
+      "size": 30,
+      "at": null
+     },
+     {
+      "text": "TSA: ~1.3 MILLION\nCHECKED BAGS A DAY",
+      "x": 0.3,
+      "y": 0.88,
+      "style": "burst",
+      "size": 30,
+      "at": null
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    },
    "source": "TSA"
   },
@@ -249,14 +575,53 @@
    "id": "s07",
    "text": "If the scanner flags something, an officer opens the bag by hand, and leaves a notice inside so you know it was inspected.",
    "visual": {
-    "type": "beltmaze",
-    "mode": "inspect",
-    "focus": 1,
+    "type": "illo",
+    "set": "baghall",
+    "people": [
+     {
+      "x": 0.88,
+      "look": "juno",
+      "pose": "pointl",
+      "expr": "talk",
+      "h": 0.42,
+      "base": 0.99
+     },
+     {
+      "x": 0.7,
+      "look": "suit2",
+      "pose": "idle",
+      "expr": "normal",
+      "h": 0.4,
+      "base": 0.99
+     }
+    ],
+    "labels": [
+     {
+      "text": "FLAGGED? OPENED BY HAND",
+      "x": 0.4,
+      "y": 0.1,
+      "style": "red",
+      "size": 30,
+      "at": 1
+     },
+     {
+      "text": "+ A NOTICE INSIDE",
+      "x": 0.4,
+      "y": 0.88,
+      "style": "tag",
+      "size": 30,
+      "at": 2
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
     "at": [
      null,
      "opens",
      "notice"
-    ]
+    ],
+    "zoom": 1.0
    },
    "source": "TSA"
   },
@@ -264,88 +629,283 @@
    "id": "s08",
    "text": "Cleared bags roll on to the sorter. Scanners read every tag, and the system pushes each bag onto the belt for its flight.",
    "visual": {
-    "type": "beltmaze",
-    "mode": "sort",
-    "focus": 2,
+    "type": "illo",
+    "set": "baghall",
+    "people": [
+     {
+      "x": 0.88,
+      "look": "juno",
+      "pose": "pointl",
+      "expr": "talk",
+      "h": 0.42,
+      "base": 0.99
+     }
+    ],
+    "labels": [
+     {
+      "text": "THE SORTER READS EVERY TAG",
+      "x": 0.4,
+      "y": 0.1,
+      "style": "sign",
+      "size": 30,
+      "at": 0
+     },
+     {
+      "text": "→ THE BELT FOR YOUR FLIGHT",
+      "x": 0.4,
+      "y": 0.88,
+      "style": "tag",
+      "size": 30,
+      "at": 1
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
     "at": [
      "sorter",
      "pushes"
-    ]
+    ],
+    "zoom": 1.0
    }
   },
   {
    "id": "s09",
    "text": "At the end of that belt, handlers stack the bags onto carts. The carts drive out to the plane, and a belt loader lifts them into the hold.",
    "visual": {
-    "type": "ramp",
+    "type": "illo",
+    "set": "apron",
+    "people": [
+     {
+      "x": 0.12,
+      "look": "juno",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.5,
+      "base": 0.99
+     },
+     {
+      "x": 0.36,
+      "look": "worker",
+      "pose": "hold",
+      "expr": "happy",
+      "h": 0.42,
+      "base": 0.99,
+      "hold": "suitcase"
+     }
+    ],
+    "props": [
+     {
+      "kind": "bag",
+      "x": 0.56,
+      "y": 0.86,
+      "s": 1.0,
+      "color": [
+       60,
+       110,
+       190
+      ]
+     },
+     {
+      "kind": "bag",
+      "x": 0.6300000000000001,
+      "y": 0.86,
+      "s": 1.0,
+      "color": [
+       220,
+       70,
+       70
+      ]
+     },
+     {
+      "kind": "bag",
+      "x": 0.7000000000000001,
+      "y": 0.86,
+      "s": 1.0,
+      "color": [
+       60,
+       160,
+       90
+      ]
+     }
+    ],
+    "labels": [
+     {
+      "text": "CARTS → PLANE → BELT LOADER",
+      "x": 0.62,
+      "y": 0.14,
+      "style": "sign",
+      "size": 32,
+      "at": 1
+     }
+    ],
     "at": [
      null,
      "loader"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s10",
    "text": "Each step adds a scan. When it all works, the airline can tell you exactly where your bag is.",
    "visual": {
-    "type": "trackpoints",
-    "mode": "located",
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "juno",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "list",
+     "title": "EACH STEP ADDS A SCAN",
+     "items": [
+      "Check-in: scan",
+      "Loading: scan",
+      "Transfer: scan",
+      "Arrival: scan"
+     ]
+    },
+    "labels": [
+     {
+      "text": "EXACTLY WHERE IT IS",
+      "x": 0.6,
+      "y": 0.76,
+      "style": "burst",
+      "size": 30,
+      "at": 1
+     }
+    ],
     "at": [
      null,
      "exactly"
     ],
-    "tag": "happy"
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s11",
    "text": "So how do bags get lost? Mostly, they don't. They get late.",
    "visual": {
-    "type": "statement",
-    "lines": [
-     "LOST?",
-     "MOSTLY JUST",
-     "LATE."
+    "type": "illo",
+    "set": "baghall",
+    "people": [
+     {
+      "x": 0.88,
+      "look": "juno",
+      "pose": "shrug",
+      "expr": "smirk",
+      "h": 0.42,
+      "base": 0.99
+     }
     ],
-    "accent": 2,
+    "labels": [
+     {
+      "text": "LOST? MOSTLY NOT.",
+      "x": 0.4,
+      "y": 0.1,
+      "style": "sign",
+      "size": 34,
+      "at": 1
+     },
+     {
+      "text": "THEY GET LATE",
+      "x": 0.4,
+      "y": 0.88,
+      "style": "red",
+      "size": 34,
+      "at": 2
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
     "at": [
      null,
      "Mostly",
      "late"
     ],
-    "chapter": "PART 3 · WHERE IT GOES WRONG",
-    "tag": "think"
+    "zoom": 1.0
    }
   },
   {
    "id": "s12",
    "text": "Worldwide in twenty twenty-four, about three in four mishandled bags were simply delayed. Eighteen percent were damaged. Only eight percent were lost or stolen.",
    "visual": {
-    "type": "bars",
-    "items": [
-     [
-      "DELAYED",
-      74,
-      "y"
-     ],
-     [
-      "DAMAGED",
-      18,
-      "w"
-     ],
-     [
-      "LOST OR STOLEN",
-      8,
-      "r"
-     ]
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "juno",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
     ],
-    "fmt": "{:.0f}%",
-    "title": "MISHANDLED BAGS WORLDWIDE · 2024",
+    "board": {
+     "kind": "bars",
+     "title": "MISHANDLED BAGS WORLDWIDE · 2024",
+     "items": [
+      [
+       "DELAYED",
+       74,
+       [
+        240,
+        180,
+        60
+       ],
+       "~3 IN 4"
+      ],
+      [
+       "DAMAGED",
+       18,
+       [
+        70,
+        120,
+        200
+       ],
+       "18%"
+      ],
+      [
+       "LOST / STOLEN",
+       8,
+       [
+        230,
+        80,
+        80
+       ],
+       "8%"
+      ]
+     ],
+     "at": [
+      0,
+      1,
+      2
+     ]
+    },
     "at": [
      "delayed",
      "damaged",
      "lost"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "SITA 2025"
   },
@@ -353,38 +913,145 @@
    "id": "s13",
    "text": "The riskiest moment is the connection. Your bag has to leave one plane, cross the airport, and reach another, sometimes in under an hour.",
    "visual": {
-    "type": "transfer",
-    "minutes": 45,
+    "type": "illo",
+    "set": "apron",
+    "people": [
+     {
+      "x": 0.12,
+      "look": "juno",
+      "pose": "point",
+      "expr": "worried",
+      "h": 0.5,
+      "base": 0.99
+     }
+    ],
+    "props": [
+     {
+      "kind": "bag",
+      "x": 0.84,
+      "y": 0.98,
+      "s": 1.6,
+      "color": [
+       220,
+       70,
+       70
+      ]
+     }
+    ],
+    "labels": [
+     {
+      "text": "THE RISKIEST MOMENT:\nTHE CONNECTION",
+      "x": 0.6,
+      "y": 0.14,
+      "style": "red",
+      "size": 32,
+      "at": 0
+     },
+     {
+      "text": "< 1 HOUR TO CROSS THE AIRPORT",
+      "x": 0.6,
+      "y": 0.42,
+      "style": "tag",
+      "size": 26,
+      "at": null
+     }
+    ],
     "at": [
      "connection"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s14",
    "text": "If the first flight lands late, the bag can lose the race, and the second plane leaves without it.",
    "visual": {
-    "type": "transfer",
-    "mode": "miss",
-    "minutes": 30,
+    "type": "illo",
+    "set": "apron",
+    "people": [
+     {
+      "x": 0.12,
+      "look": "juno",
+      "pose": "shrug",
+      "expr": "worried",
+      "h": 0.5,
+      "base": 0.99
+     }
+    ],
+    "props": [
+     {
+      "kind": "bag",
+      "x": 0.84,
+      "y": 0.98,
+      "s": 1.6,
+      "color": [
+       220,
+       70,
+       70
+      ]
+     }
+    ],
+    "labels": [
+     {
+      "text": "FIRST FLIGHT LATE…",
+      "x": 0.6,
+      "y": 0.14,
+      "style": "tag",
+      "size": 32,
+      "at": null
+     },
+     {
+      "text": "SECOND PLANE LEAVES WITHOUT IT",
+      "x": 0.6,
+      "y": 0.42,
+      "style": "red",
+      "size": 28,
+      "at": 1
+     }
+    ],
     "at": [
      null,
      "leaves"
     ],
-    "tag": "worried"
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s15",
    "text": "In twenty twenty-five, transfers were involved in thirty-nine percent of all mishandled bags worldwide.",
    "visual": {
-    "type": "bignum",
-    "value": 39,
-    "fmt": "{:.0f}%",
-    "label": "OF MISHANDLED BAGS INVOLVED A TRANSFER · 2025",
-    "sub": "SITA BAGGAGE IT INSIGHTS 2026",
-    "color": "y",
-    "count": 1.0
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "juno",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "big",
+     "value": "39%",
+     "sub": "OF MISHANDLED BAGS INVOLVED A TRANSFER · WORLDWIDE 2025",
+     "color": [
+      230,
+      80,
+      80
+     ]
+    },
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "SITA 2026"
   },
@@ -392,29 +1059,41 @@
    "id": "s16",
    "text": "The other usual suspects: a tag the scanner can't read, a bag checked in too late, or one that simply never gets loaded.",
    "visual": {
-    "type": "cards",
-    "items": [
-     [
-      "THE TAG",
-      "TORN",
-      "OR UNREADABLE"
-     ],
-     [
-      "THE CLOCK",
-      "LATE",
-      "CHECKED IN LAST MINUTE"
-     ],
-     [
-      "THE RAMP",
-      "LEFT",
-      "NEVER LOADED"
-     ]
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "juno",
+      "pose": "present",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
     ],
+    "board": {
+     "kind": "list",
+     "title": "THE OTHER USUAL SUSPECTS",
+     "items": [
+      "A tag the scanner can't read",
+      "Checked in too late",
+      "Never loaded"
+     ],
+     "at": [
+      null,
+      1,
+      2
+     ]
+    },
     "at": [
      null,
      "late",
      "loaded"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "SITA cause categories"
   },
@@ -422,13 +1101,35 @@
    "id": "s17",
    "text": "Here's the good news. In September, US airlines mishandled about four bags in every thousand. That's roughly one in two hundred fifty.",
    "visual": {
-    "type": "onein",
-    "label": "≈ 1 IN 250 BAGS",
-    "sub": "US AIRLINES · SEPT 2026 · 0.39 PER 100 BAGS (DOT)",
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "juno",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "big",
+     "value": "~1 IN 250",
+     "sub": "US BAGS MISHANDLED · SEPTEMBER 2026 (ABOUT 4 PER 1,000)",
+     "color": [
+      100,
+      190,
+      110
+     ]
+    },
     "at": [
      null
     ],
-    "tag": "happy"
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "DOT ATCR; our math"
   },
@@ -436,25 +1137,39 @@
    "id": "s18",
    "text": "And it's getting better. Worldwide, the mishandling rate fell by almost a quarter in twenty twenty-five.",
    "visual": {
-    "type": "bars",
-    "items": [
-     [
-      "2024",
-      6.3,
-      "w"
-     ],
-     [
-      "2025",
-      4.9,
-      "g"
-     ]
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "juno",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
     ],
-    "fmt": "{:.1f}",
-    "title": "MISHANDLED BAGS PER 1,000 PASSENGERS · WORLDWIDE",
+    "board": {
+     "kind": "big",
+     "value": "−23%",
+     "sub": "WORLDWIDE MISHANDLING RATE · 2025",
+     "color": [
+      100,
+      190,
+      110
+     ],
+     "at": [
+      1
+     ]
+    },
     "at": [
      null,
      "fell"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "SITA"
   },
@@ -462,13 +1177,32 @@
    "id": "s19",
    "text": "Why do airlines care? Because every mishandled bag costs them money. Around six billion dollars a year, worldwide.",
    "visual": {
-    "type": "bignum",
-    "value": 6.3,
-    "fmt": "${:.1f}B",
-    "label": "COST OF MISHANDLED BAGS · 2025",
-    "sub": "≈ $260 PER BAG · SITA",
-    "color": "y",
-    "count": 1.0
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "juno",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "big",
+     "value": "~$6 BILLION",
+     "sub": "WHAT MISHANDLED BAGS COST AIRLINES A YEAR · WORLDWIDE",
+     "color": [
+      70,
+      120,
+      200
+     ]
+    },
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "SITA 2026"
   },
@@ -476,13 +1210,60 @@
    "id": "s20",
    "text": "Now, your rights. Under a US rule in force since late twenty twenty-four, if your checked bag is badly delayed, you get your bag fee back.",
    "visual": {
-    "type": "refund",
-    "hours": 12,
+    "type": "illo",
+    "set": "checkin",
+    "people": [
+     {
+      "x": 0.18,
+      "look": "worker2",
+      "pose": "present",
+      "expr": "happy",
+      "h": 0.48,
+      "base": 0.95
+     },
+     {
+      "x": 0.84,
+      "look": "juno",
+      "pose": "pointl",
+      "expr": "talk",
+      "h": 0.52,
+      "base": 0.99
+     }
+    ],
+    "props": [
+     {
+      "kind": "suitcase",
+      "x": 0.48,
+      "y": 0.95,
+      "s": 1.4
+     }
+    ],
+    "labels": [
+     {
+      "text": "YOUR RIGHTS (US, SINCE LATE 2024)",
+      "x": 0.5,
+      "y": 0.48,
+      "style": "dark",
+      "size": 30,
+      "at": null
+     },
+     {
+      "text": "BADLY DELAYED → BAG FEE BACK",
+      "x": 0.5,
+      "y": 0.6,
+      "style": "burst",
+      "size": 30,
+      "at": 1
+     }
+    ],
     "at": [
      null,
      "back"
     ],
-    "chapter": "PART 4 · WHAT YOU'RE OWED"
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "DOT final rule 2024"
   },
@@ -490,13 +1271,39 @@
    "id": "s21",
    "text": "Badly delayed means not delivered within twelve hours of a domestic flight landing. For international trips, it's fifteen or thirty hours, depending on flight length.",
    "visual": {
-    "type": "refund",
-    "mode": "limits",
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "juno",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "list",
+     "title": "\"BADLY DELAYED\" MEANS NOT DELIVERED WITHIN…",
+     "items": [
+      "12 hours (domestic)",
+      "15 or 30 hours (international, by flight length)"
+     ],
+     "at": [
+      null,
+      1
+     ]
+    },
     "at": [
      null,
      "international",
      "or"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "DOT final rule 2024"
   },
@@ -504,19 +1311,61 @@
    "id": "s22",
    "text": "The catch: you have to report it. File a mishandled bag report before you leave the airport.",
    "visual": {
-    "type": "statement",
-    "lines": [
-     "THE CATCH:",
-     "REPORT IT",
-     "AT THE AIRPORT"
+    "type": "illo",
+    "set": "checkin",
+    "people": [
+     {
+      "x": 0.18,
+      "look": "worker2",
+      "pose": "present",
+      "expr": "happy",
+      "h": 0.48,
+      "base": 0.95
+     },
+     {
+      "x": 0.84,
+      "look": "juno",
+      "pose": "pointl",
+      "expr": "talk",
+      "h": 0.52,
+      "base": 0.99
+     }
     ],
-    "accent": 1,
+    "props": [
+     {
+      "kind": "suitcase",
+      "x": 0.48,
+      "y": 0.95,
+      "s": 1.4
+     }
+    ],
+    "labels": [
+     {
+      "text": "THE CATCH: REPORT IT",
+      "x": 0.5,
+      "y": 0.48,
+      "style": "red",
+      "size": 34,
+      "at": 1
+     },
+     {
+      "text": "BEFORE YOU LEAVE THE AIRPORT",
+      "x": 0.5,
+      "y": 0.6,
+      "style": "tag",
+      "size": 30,
+      "at": 2
+     }
+    ],
     "at": [
      null,
      "report",
      "airport"
     ],
-    "tag": "point"
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    },
    "source": "DOT final rule 2024"
   },
@@ -524,59 +1373,147 @@
    "id": "s23",
    "text": "And a few habits help before you fly. Peel off old tags, so no scanner reads the wrong barcode. Take a photo of your bag and your tag receipt.",
    "visual": {
-    "type": "list",
-    "title": "BEFORE YOU FLY",
-    "items": [
-     "PEEL OFF OLD TAGS",
-     "PHOTO OF BAG + TAG RECEIPT"
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "juno",
+      "pose": "present",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
     ],
+    "board": {
+     "kind": "list",
+     "title": "BEFORE YOU FLY",
+     "items": [
+      "Peel off old tags",
+      "Photo of your bag + tag receipt"
+     ],
+     "at": [
+      0,
+      1
+     ]
+    },
     "at": [
      "Peel",
      "photo"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s24",
    "text": "Put your name and phone number inside the bag, not just on the outside. And on a tight connection, think about carrying on.",
    "visual": {
-    "type": "list",
-    "title": "BEFORE YOU FLY",
-    "items": [
-     "NAME & PHONE INSIDE",
-     "TIGHT CONNECTION? CARRY ON"
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "juno",
+      "pose": "present",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
     ],
+    "board": {
+     "kind": "list",
+     "title": "BEFORE YOU FLY",
+     "items": [
+      "Peel off old tags",
+      "Photo of your bag + tag receipt",
+      "Name & phone INSIDE the bag",
+      "Tight connection? Carry on"
+     ],
+     "at": [
+      null,
+      null,
+      0,
+      1
+     ]
+    },
     "at": [
      "inside",
      "connection"
-    ]
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   },
   {
    "id": "s25",
    "text": "A sticker, a maze, and a clock. That's the hidden trip behind every checked bag.",
    "visual": {
-    "type": "kinetic",
-    "words": [
-     "A STICKER.",
-     "A MAZE.",
-     "A CLOCK."
-    ]
+    "type": "illo",
+    "set": "baghall",
+    "people": [
+     {
+      "x": 0.88,
+      "look": "juno",
+      "pose": "wave",
+      "expr": "happy",
+      "h": 0.42,
+      "base": 0.99
+     }
+    ],
+    "labels": [
+     {
+      "text": "A STICKER · A MAZE · A CLOCK",
+      "x": 0.4,
+      "y": 0.1,
+      "style": "sign",
+      "size": 34,
+      "at": null
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "zoom": 1.0
    }
   },
   {
    "id": "s26",
    "text": "There's a hidden system behind every part of your flight. Subscribe to Runway Logic, and we'll show you the next one.",
    "visual": {
-    "type": "title",
-    "lines": [
-     "RUNWAY",
-     "LOGIC"
+    "type": "illo",
+    "set": "apron",
+    "people": [
+     {
+      "x": 0.16,
+      "look": "juno",
+      "pose": "wave",
+      "expr": "happy",
+      "h": 0.5,
+      "base": 0.99
+     }
     ],
-    "accent": 1,
-    "sub": "SUBSCRIBE FOR THE NEXT ONE",
-    "subscribe": true
+    "labels": [
+     {
+      "text": "SUBSCRIBE\nRUNWAY LOGIC",
+      "x": 0.6,
+      "y": 0.16,
+      "style": "red",
+      "size": 40,
+      "at": null
+     }
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
    }
   }
- ]
+ ],
+ "callouts": false,
+ "brand_mark": false
 }

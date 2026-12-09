@@ -634,6 +634,25 @@ def prop(p, kind, x, y, s=1.0, **kw):
         p.d.line((cx + w / 2, top, cx + w * 0.62, top - 30 * k), fill=INK, width=p.ow)
         for wx in (cx - w * 0.3, cx + w * 0.3):
             p.d.ellipse((wx - 14 * k, by - 28 * k, wx + 14 * k, by), fill=(40, 40, 44), outline=INK, width=p.ow)
+    elif kind == "bagtag":  # big airline bag tag: airport code, barcode, 10-digit number
+        w, h = 200 * k, 320 * k
+        p.pbox(cx - w / 2, by - h, cx + w / 2, by, WHITE, r=10 * k)
+        p.d.ellipse((cx - 10 * k, by - h + 14 * k, cx + 10 * k, by - h + 34 * k), fill=(200, 200, 206), outline=INK, width=2)
+        p.d.text((cx, by - h + 90 * k), kw.get("code", "DEN"), font=F(76 * k, "Black"), fill=INK, anchor="mm")
+        rnd = random.Random(11)
+        xx = cx - w * 0.38
+        while xx < cx + w * 0.38:
+            bw = (2 + rnd.random() * 5) * k
+            p.d.rectangle((xx, by - h * 0.55, xx + bw, by - h * 0.22), fill=INK)
+            xx += bw + (2 + rnd.random() * 4) * k
+        p.d.text((cx, by - h * 0.12), kw.get("num", "0 016 123456"), font=F(22 * k, "Black"), fill=INK, anchor="mm")
+    elif kind == "bag":  # suitcase on its side (for belts), colour kw
+        w, h = 110 * k, 70 * k
+        col = tuple(kw.get("color", (60, 110, 190)))
+        p.pbox(cx - w / 2, by - h, cx + w / 2, by, col, r=10 * k)
+        p.pbox(cx - w * 0.15, by - h - 12 * k, cx + w * 0.15, by - h + 2 * k, (60, 60, 66), r=4 * k, ow=max(2, p.ow // 2))
+        if kw.get("tagged", True):
+            p.pbox(cx + w * 0.2, by - h - 6 * k, cx + w * 0.34, by - h + 22 * k, WHITE, r=2 * k, ow=max(2, p.ow // 2))
     elif kind == "jet":  # airliner seen from the side; s=1 is ~0.15 of the frame wide; flip=True faces left
         sz = 0.6 * s
         if kw.get("flip"):
@@ -1235,6 +1254,24 @@ def build_set(name, W, H, k, rects=None):
                     p.box(xx, yy - hh, min(xx + ww, x0 + 0.45), yy, col, ow=max(2, p.ow // 2))
                     xx += ww + 0.004
         _floor(p, 0.64, (220, 222, 226), (200, 202, 208), "tiles")
+    elif name == "baghall":  # behind the wall: conveyor belts, a scanner tunnel, bags everywhere
+        p.d.rectangle((0, 0, W, H), fill=(70, 78, 96))
+        for i in range(8):
+            p.d.line((p.X(i * 0.14), 0, p.X(i * 0.14), p.Y(0.7)), fill=(60, 66, 82), width=int(p.ow * 1.4))
+        belts = [(0.0, 0.3, 0.62, 0.36), (0.38, 0.48, 1.0, 0.54), (0.0, 0.66, 0.7, 0.72)]
+        for x0, y0, x1, y1 in belts:
+            p.box(x0, y0, x1, y1, (50, 52, 60))
+            n = int((x1 - x0) / 0.03)
+            for i in range(n):
+                p.d.line((p.X(x0 + i * 0.03), p.Y(y0 + 0.005), p.X(x0 + i * 0.03), p.Y(y1 - 0.005)), fill=(80, 84, 96), width=max(2, int(2 * p.k)))
+            p.box(x0, y1, x1, y1 + 0.015, (230, 190, 60), ow=max(2, p.ow // 2))
+        p.box(0.4, 0.16, 0.56, 0.36, (190, 196, 210), r=8)  # scanner tunnel on the top belt
+        p.box(0.42, 0.22, 0.54, 0.36, (40, 40, 48), r=4)
+        p.oval(0.475, 0.18, 0.485, 0.2, (110, 220, 120), ow=2)
+        cols = [(60, 110, 190), (220, 70, 70), (60, 160, 90), (240, 180, 50), (130, 90, 190), (40, 40, 48)]
+        for i, (bx, by_) in enumerate([(0.08, 0.3), (0.26, 0.3), (0.62, 0.48), (0.8, 0.48), (0.94, 0.48), (0.14, 0.66), (0.36, 0.66), (0.56, 0.66)]):
+            prop(p, "bag", bx, by_, 1.6, color=cols[i % len(cols)])
+        _floor(p, 0.8, (60, 64, 76), (74, 78, 92), "tiles")
     elif name == "sky":  # open sky, a hint of ground far below
         _sky(p, 1.0, (90, 160, 230), (190, 226, 250))
         p.d.rectangle((0, p.Y(0.93), W, H), fill=(150, 190, 130)); p.d.line((0, p.Y(0.93), W, p.Y(0.93)), fill=INK, width=p.ow)
