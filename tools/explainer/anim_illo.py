@@ -45,10 +45,27 @@ def FH(size):  # condensed comic headline font
 
 
 # ------------------------------------------------------------------ primitives (k = pixels per 1080p pixel)
+class RecDraw(ImageDraw.ImageDraw):
+    """ImageDraw that remembers where text was written (normalized boxes), so pop-in labels can avoid covering it."""
+    rects = None
+
+    def text(self, xy, text, *a, **kw):
+        if self.rects is not None and str(text).strip():
+            try:
+                b = self.textbbox(xy, text, font=kw.get("font"), anchor=kw.get("anchor"), stroke_width=kw.get("stroke_width", 0))
+                W, H = self.im.size
+                self.rects.append((b[0] / W, b[1] / H, b[2] / W, b[3] / H, str(text)[:24]))
+            except Exception:
+                pass
+        return super().text(xy, text, *a, **kw)
+
+
 class Pen:
-    def __init__(self, img, k):
+    def __init__(self, img, k, record=None):
         self.img, self.k = img, k
-        self.d = ImageDraw.Draw(img, "RGBA")
+        self.d = RecDraw(img, "RGBA")
+        self.d.rects = record
+        self.heads = []
         self.W, self.H = img.size
         self.ow = max(2, int(5.5 * k))
 
@@ -111,8 +128,21 @@ def tint(c, k=1.2):
 
 # ------------------------------------------------------------------ people (original box-head cast)
 LOOKS = {
-    # BTP host "Max": tan head, orange beanie, round glasses, teal hoodie
-    "host": {"skin": "2", "hat": "beanie", "hatc": (240, 128, 48), "glasses": True, "top": "hoodie", "topc": (40, 160, 160), "pants": (60, 70, 96)},
+    # --- channel narrators (same character in every video of the channel) ---
+    # Behind The Price: "Max", the price detective: orange beanie, round glasses, teal hoodie, gold "$" badge
+    "host": {"name": "Max", "skin": "2", "hat": "beanie", "hatc": (240, 128, 48), "glasses": True, "top": "hoodie", "topc": (40, 160, 160),
+             "pants": (60, 70, 96), "acc": ("badge",), "badgec": YELLOW, "badget": "$"},
+    # Runway Logic: "Juno", the flight nerd: aviator goggles up, brown bomber jacket with fur collar, red scarf
+    "juno": {"name": "Juno", "skin": "4", "hair": "short", "hairc": (26, 22, 20), "top": "bomber", "topc": (150, 92, 50), "pants": (196, 170, 120),
+             "acc": ("goggles", "scarf"), "scarfc": RED},
+    # Plot Twist You: "Kai" (you), the hero of every story: spiky hair, yellow hoodie
+    "kai": {"name": "Kai", "skin": "3", "hair": "spiky", "hairc": (34, 28, 26), "top": "hoodie", "topc": (250, 196, 40), "pants": (60, 90, 160), "small": True},
+    "mira": {"name": "Mira", "skin": "1", "hair": "long", "hairc": (30, 26, 30), "top": "cardigan", "topc": (120, 90, 200), "pants": (50, 50, 66),
+             "acc": ("headphones",), "small": True},
+    "ollie": {"name": "Ollie", "skin": "1", "hair": "curly", "hairc": (220, 120, 50), "glasses": True, "top": "tee", "topc": (90, 190, 120), "pants": (70, 70, 90), "small": True},
+    "brick": {"name": "Brick", "skin": "2", "hair": "short", "hairc": (110, 70, 40), "top": "tee", "topc": RED, "pants": (50, 60, 90), "small": True},
+    "zara": {"name": "Zara", "skin": "4", "hair": "pony", "hairc": (30, 22, 20), "top": "tee", "topc": (240, 110, 160), "pants": (70, 60, 110), "small": True},
+    "teacher": {"name": "Teacher", "skin": "2", "hair": "side", "hairc": (90, 60, 40), "glasses": True, "top": "sweater" if False else "shirt", "topc": (170, 200, 230), "pants": (80, 80, 96)},
     "suit": {"skin": "1", "hair": "side", "hairc": (70, 50, 40), "top": "suit", "topc": NAVY, "tie": RED, "pants": NAVY},
     "suit2": {"skin": "4", "hair": "short", "hairc": (30, 26, 24), "top": "suit", "topc": (64, 64, 72), "tie": BLUE, "pants": (64, 64, 72)},
     "exec": {"skin": "1", "hair": "bald", "top": "suit", "topc": (30, 30, 36), "tie": (200, 160, 40), "pants": (30, 30, 36), "mustache": True},
@@ -209,6 +239,8 @@ def person(p, x, base, h, look="host", pose="idle", expr="happy", hold=None, fac
     p.pbox(cx - hw / 2, hy0, cx + hw / 2, hy1, skin, r=7 * u, ow=ow)
     _hair_hat(p, L, cx, hy0, hy1, hw, u, ow, skin)
     _face(p, L, cx, hy0, hy1, hw, u, ow, expr, face)
+    _acc(p, L, cx, hy0, hy1, hw, u, ow, ty0, tw)
+    p.heads.append(((cx - hw / 2) / p.W, (hy0 - 6 * u) / p.H, (cx + hw / 2) / p.W, hy1 / p.H, L.get("name", "person")))
     if hold:
         hx = (hands[-1][0] + hands[1][0]) / 2 if left == "front" and right == "front" else (hands[1] or hands[-1])[0]
         hy = (hands[1] or hands[-1])[1]
@@ -235,6 +267,15 @@ def _torso(p, L, cx, ty0, ty1, tw, u, topc, skin, ow):
     elif t == "jacket":
         p.d.rectangle((cx - 5 * u, ty0 + ow, cx + 5 * u, ty1 - ow), fill=(235, 235, 235))
         p.d.line((cx - 5 * u, ty0, cx - 5 * u, ty1), fill=INK, width=ow); p.d.line((cx + 5 * u, ty0, cx + 5 * u, ty1), fill=INK, width=ow)
+    elif t == "bomber":
+        p.d.rectangle((cx - 1.5 * u, ty0 + 6 * u, cx + 1.5 * u, ty1 - ow), fill=(200, 200, 200))
+        p.d.line((cx, ty0 + 6 * u, cx, ty1), fill=INK, width=max(1, ow // 2))
+        for sx in (-1, 1):  # fur collar
+            p.d.polygon([(cx + sx * 2 * u, ty0 + 1 * u), (cx + sx * 15 * u, ty0 + 1 * u), (cx + sx * 5 * u, ty0 + 12 * u)], fill=(236, 220, 190), outline=INK, width=ow)
+        p.d.rectangle((cx - tw / 2 + ow, ty1 - 5 * u, cx + tw / 2 - ow, ty1 - ow), fill=shade(topc, 0.8))
+    elif t == "cardigan":
+        p.d.rectangle((cx - 5 * u, ty0 + ow, cx + 5 * u, ty1 - ow), fill=WHITE)
+        p.d.line((cx - 5 * u, ty0, cx - 5 * u, ty1), fill=INK, width=ow); p.d.line((cx + 5 * u, ty0, cx + 5 * u, ty1), fill=INK, width=ow)
     elif t == "coat":
         for yy in (10, 18, 26):
             p.d.ellipse((cx - 1.6 * u, ty0 + yy * u, cx + 1.6 * u, ty0 + (yy + 3.2) * u), fill=INK)
@@ -244,8 +285,44 @@ def _torso(p, L, cx, ty0, ty1, tw, u, topc, skin, ow):
         p.pbox(cx - tw / 2 + 4 * u, ty0 + 12 * u, cx + tw / 2 - 4 * u, ty1 + 6 * u, (250, 250, 250) if topc != WHITE else (70, 60, 50), r=3 * u, ow=ow)
 
 
+def _acc(p, L, cx, hy0, hy1, hw, u, ow, ty0, tw):
+    a = L.get("acc", ())
+    if "scarf" in a:
+        sc = L.get("scarfc", RED)
+        p.pbox(cx - tw / 2 + 1 * u, ty0 - 2 * u, cx + tw / 2 - 1 * u, ty0 + 6 * u, sc, r=4 * u, ow=ow)
+        p.pbox(cx + 4 * u, ty0 + 3 * u, cx + 11 * u, ty0 + 20 * u, sc, r=3 * u, ow=ow)
+    if "goggles" in a:  # aviator goggles pushed up on the forehead
+        gy = hy0 + 4 * u
+        p.d.rectangle((cx - hw / 2 - 1 * u, gy - 1.5 * u, cx + hw / 2 + 1 * u, gy + 1.5 * u), fill=(60, 44, 36), outline=INK, width=max(1, ow // 2))
+        for sx in (-1, 1):
+            gx = cx + sx * 7.5 * u
+            p.d.ellipse((gx - 6.5 * u, gy - 5.5 * u, gx + 6.5 * u, gy + 5.5 * u), fill=(120, 80, 50), outline=INK, width=ow)
+            p.d.ellipse((gx - 4.2 * u, gy - 3.4 * u, gx + 4.2 * u, gy + 3.4 * u), fill=(150, 210, 240), outline=INK, width=max(1, ow // 2))
+            p.d.ellipse((gx - 2.5 * u, gy - 2.6 * u, gx - 0.5 * u, gy - 0.6 * u), fill=WHITE)
+    if "headphones" in a:
+        hc = L.get("phonec", WHITE)
+        p.d.arc((cx - hw / 2 - 3 * u, hy0 - 8 * u, cx + hw / 2 + 3 * u, hy0 + 26 * u), 180, 360, fill=INK, width=int(4.5 * u) + ow)
+        p.d.arc((cx - hw / 2 - 3 * u, hy0 - 8 * u, cx + hw / 2 + 3 * u, hy0 + 26 * u), 180, 360, fill=hc, width=int(4.5 * u))
+        for sx in (-1, 1):
+            ex = cx + sx * (hw / 2 + 1 * u)
+            p.pbox(ex - 4.5 * u, hy0 + 9 * u, ex + 4.5 * u, hy0 + 22 * u, hc, r=3 * u, ow=ow)
+    if "badge" in a:  # small round badge on the chest (narrator signature)
+        bx, by = cx - tw / 2 + 9 * u, ty0 + 11 * u
+        p.d.ellipse((bx - 4.5 * u, by - 4.5 * u, bx + 4.5 * u, by + 4.5 * u), fill=L.get("badgec", YELLOW), outline=INK, width=max(1, ow // 2))
+        if L.get("badget"):
+            p.d.text((bx, by), L["badget"], font=F(6.5 * u, "Black"), fill=INK, anchor="mm")
+
+
 def _hair_hat(p, L, cx, hy0, hy1, hw, u, ow, skin):
     hair, hc = L.get("hair"), L.get("hairc", (40, 30, 26))
+    if hair == "spiky":
+        pts = [(cx - hw / 2 - 2 * u, hy0 + 8 * u)]
+        n = 6
+        for i in range(n + 1):
+            xx = cx - hw / 2 - 2 * u + (hw + 4 * u) * i / n
+            pts.append((xx, hy0 - (9 if i % 2 else 2) * u))
+        pts.append((cx + hw / 2 + 2 * u, hy0 + 8 * u))
+        p.d.polygon(pts, fill=hc, outline=INK, width=ow)
     if hair == "side":
         p.pbox(cx - hw / 2, hy0, cx + hw / 2, hy0 + 8 * u, hc, r=6 * u, ow=ow)
         p.pbox(cx - hw / 2, hy0 + 2 * u, cx - hw / 2 + 6 * u, hy0 + 15 * u, hc, r=3 * u, ow=ow)
@@ -674,9 +751,9 @@ def _building(p, x0, x1, top, ground, col, sign=None, signc=RED, awning=None, do
         p.d.text((p.X((x0 + x1) / 2), p.Y(sy)), sign, font=f, fill=WHITE, anchor="mm")
 
 
-def build_set(name, W, H, k):
+def build_set(name, W, H, k, rects=None):
     img = Image.new("RGBA", (W, H), (255, 255, 255, 255))
-    p = Pen(img, k)
+    p = Pen(img, k, rects)
     if name in ("office", "boardroom"):
         p.d.rectangle((0, 0, W, H), fill=(238, 228, 210))
         p.box(-0.01, 0.6, 1.01, 0.63, (220, 210, 190))
@@ -775,10 +852,59 @@ def build_set(name, W, H, k):
         p.box(0.4, 0.4, 0.6, 0.74, (110, 60, 50))
         p.line([(0.5, 0.4), (0.5, 0.74)], 0.6)
         _floor(p, 0.74, (196, 180, 150), (170, 154, 126), "tiles")
+    elif name == "gate":  # airport gate: big window onto the apron, seats, gate sign, departures board
+        p.d.rectangle((0, 0, W, H), fill=(214, 218, 226))
+        p.box(0.03, 0.08, 0.68, 0.58, (150, 200, 236), ow=int(p.ow * 1.4))
+        p.d.rectangle((p.X(0.03), p.Y(0.42), p.X(0.68), p.Y(0.58)), fill=(120, 124, 132))
+        p.d.line((p.X(0.03), p.Y(0.42), p.X(0.68), p.Y(0.42)), fill=INK, width=p.ow)
+        for i in range(5):
+            p.d.line((p.X(0.06 + i * 0.13), p.Y(0.5), p.X(0.12 + i * 0.13), p.Y(0.5)), fill=WHITE, width=int(5 * p.k))
+        plane_side(p, 0.36, 0.42, 0.5)
+        for i in range(1, 4):
+            p.d.line((p.X(0.03 + i * 0.1625), p.Y(0.08), p.X(0.03 + i * 0.1625), p.Y(0.58)), fill=INK, width=int(p.ow * 1.2))
+        p.box(0.03, 0.08, 0.68, 0.58, None, ow=int(p.ow * 1.4))
+        p.box(0.73, 0.08, 0.97, 0.18, (30, 40, 70), r=6); p.text(0.85, 0.13, "GATE B12", 44, WHITE)
+        p.box(0.73, 0.22, 0.97, 0.5, (24, 26, 34), r=6)
+        p.text(0.85, 0.25, "DEPARTURES", 24, YELLOW)
+        for i, (a, b, c) in enumerate([("DENVER", "10:40", (110, 220, 120)), ("CHICAGO", "11:05", (110, 220, 120)), ("BOSTON", "11:30", (255, 120, 100)), ("SEATTLE", "12:10", (110, 220, 120))]):
+            yy = 0.3 + i * 0.05
+            p.text(0.745, yy, a, 20, WHITE, anchor="lm"); p.text(0.955, yy, b, 20, c, anchor="rm")
+        _floor(p, 0.62, (196, 190, 180), (170, 164, 154), "tiles")
+        for i in range(6):  # row of seats
+            sx = 0.06 + i * 0.1
+            p.box(sx, 0.6, sx + 0.085, 0.7, (40, 70, 130), r=10)
+            p.box(sx, 0.69, sx + 0.085, 0.74, (30, 54, 104), r=6)
+            p.line([(sx + 0.04, 0.74), (sx + 0.04, 0.8)], 0.8, (110, 110, 120))
+    elif name == "classroom":
+        p.d.rectangle((0, 0, W, H), fill=(246, 226, 168))
+        p.box(0.22, 0.08, 0.72, 0.44, (40, 92, 70), r=6)
+        p.box(0.22, 0.44, 0.72, 0.465, WOOD_L, r=4)
+        p.text(0.47, 0.17, "2 + 2 = ?", 50, (240, 240, 230))
+        _window(p, 0.78, 0.1, 0.96, 0.46)
+        p.oval(0.06, 0.08, 0.13, 0.205, WHITE)
+        p.line([(0.095, 0.142), (0.095, 0.11)], 0.6); p.line([(0.095, 0.142), (0.115, 0.15)], 0.6)
+        p.box(0.03, 0.26, 0.17, 0.46, (230, 120, 90), r=4); p.text(0.1, 0.36, "READ!", 26, WHITE)
+        _floor(p, 0.62, (196, 150, 104), (170, 126, 84))
     else:  # plain studio wall
         p.d.rectangle((0, 0, W, H), fill=(236, 230, 218))
         _floor(p, 0.7, (176, 140, 104), (150, 116, 84))
     return img
+
+
+def plane_side(p, x, y, s):
+    """Airliner seen from the side, nose to the right, wheels on y."""
+    k = s
+    L, Hh = 0.5 * k, 0.07 * k
+    x0, x1 = x - L / 2, x + L / 2; yb = y - 0.03 * k
+    p.poly([(x0 + 0.03 * k, yb - Hh), (x1 - 0.05 * k, yb - Hh), (x1, yb - Hh * 0.5), (x1 - 0.03 * k, yb), (x0 + 0.05 * k, yb), (x0, yb - Hh * 0.6)], WHITE)
+    p.poly([(x0 + 0.01 * k, yb - Hh * 0.9), (x0 + 0.06 * k, yb - Hh * 0.9), (x0 + 0.03 * k, yb - Hh * 2.3), (x0 - 0.005 * k, yb - Hh * 2.3)], BLUE)
+    p.poly([(x - 0.04 * k, yb - Hh * 0.35), (x + 0.06 * k, yb - Hh * 0.35), (x - 0.02 * k, yb + 0.02 * k), (x - 0.09 * k, yb + 0.02 * k)], (200, 206, 216))
+    p.d.line((p.X(x0 + 0.05 * k), p.Y(yb - Hh * 0.45), p.X(x1 - 0.06 * k), p.Y(yb - Hh * 0.45)), fill=BLUE, width=int(7 * p.k * k / 0.5))
+    for i in range(14):
+        wx = x0 + 0.08 * k + i * 0.024 * k
+        p.oval(wx - 0.005 * k, yb - Hh * 0.82, wx + 0.005 * k, yb - Hh * 0.62, (60, 80, 110), ow=max(1, p.ow // 3))
+    for wx in (x0 + 0.1 * k, x + 0.02 * k):
+        p.oval(wx - 0.008, y - 0.03 * k + 0.004, wx + 0.008, y, (40, 40, 44), ow=max(1, p.ow // 2))
 
 
 def set_fg(p, name):
@@ -821,8 +947,9 @@ def _static(v, W, H):
     if key in _CACHE:
         return _CACHE[key]
     k = H / 1080 * SS
-    img = build_set(v.get("set", "studio"), W * SS, H * SS, k)
-    p = Pen(img, k)
+    rects = []
+    img = build_set(v.get("set", "studio"), W * SS, H * SS, k, rects)
+    p = Pen(img, k, rects)
     for pr in v.get("props", []):
         if pr.get("at") is None:
             prop(p, pr["kind"], pr["x"], pr["y"], pr.get("s", 1.0), **{a: b for a, b in pr.items() if a not in ("kind", "x", "y", "s", "at")})
@@ -839,12 +966,55 @@ def _static(v, W, H):
             draw(pe)
     img = _apply_tint(img, v.get("tint"))
     if v.get("headline"):
-        headline(Pen(img, k), v["headline"])
+        headline(Pen(img, k, rects), v["headline"])
     img = img.resize((W, H), Image.LANCZOS)
+    img.info["rects"] = rects + [h for h in p.heads]
+    img.info["settext"] = list(rects); img.info["heads"] = list(p.heads)
     if len(_CACHE) > 6:
         _CACHE.clear()
     _CACHE[key] = img
     return img
+
+
+WARNED = set()
+
+
+def check_overlaps(v, base, W, H, sid=""):
+    """Warn when a pop-in label/board covers text that is part of the set, or a face. Returns the list of problems."""
+    probs = []
+    keep = base.info.get("rects", [])
+    boxes = []
+    for lb in v.get("labels", []):
+        layer, bb = _pop_layer("label", lb, W, H)
+        # label body only (arrows excluded): approximate by the text box around (x, y)
+        f = F(lb.get("size", 40), "Black"); lines = lb["text"].split("\n")
+        tw = max(f.getlength(l) for l in lines) / W + 0.03; th = len(lines) * lb.get("size", 40) * 1.12 / H + 0.03
+        boxes.append((lb["x"] - tw / 2, lb["y"] - th / 2, lb["x"] + tw / 2, lb["y"] + th / 2, "label " + lb["text"][:16].replace("\n", " ")))
+    if v.get("board"):
+        b = BOARD_BOX.get(v.get("set"), (0.3, 0.1, 0.9, 0.6)); boxes.append((*b, "board"))
+    for a in boxes:
+        for r in keep:
+            if a[4] == "board" and r[4] not in ("Max", "Juno", "Kai") and not str(r[4]).isalpha():
+                pass
+            ix = min(a[2], r[2]) - max(a[0], r[0]); iy = min(a[3], r[3]) - max(a[1], r[1])
+            if ix > 0.004 and iy > 0.004:
+                if a[4] == "board" and BOARD_BOX.get(v.get("set")) and r[1] >= a[1] - 0.01 and r[3] <= a[3] + 0.01 and r[0] >= a[0] - 0.01 and r[2] <= a[2] + 0.01:
+                    continue  # text that is part of the screen itself
+                probs.append(f"{a[4]} covers '{r[4]}'")
+    for h in base.info.get("heads", []):  # a face in front of the set's own writing (menus, boards, signs)
+        for r in base.info.get("settext", []):
+            ix = min(h[2], r[2]) - max(h[0], r[0]); iy = min(h[3], r[3]) - max(h[1], r[1])
+            if ix > 0.006 and iy > 0.006:
+                probs.append(f"{h[4]}'s head covers '{r[4]}'")
+    for i, a in enumerate(boxes):
+        for b2 in boxes[i + 1:]:
+            if min(a[2], b2[2]) > max(a[0], b2[0]) + 0.004 and min(a[3], b2[3]) > max(a[1], b2[1]) + 0.004:
+                probs.append(f"{a[4]} overlaps {b2[4]}")
+    key = (sid, tuple(probs))
+    if probs and key not in WARNED:
+        WARNED.add(key)
+        print(f"[illo] {sid}: " + "; ".join(probs))
+    return probs
 
 
 def _pop_layer(kind, spec, W, H):
@@ -883,7 +1053,10 @@ def _paste_pop(frame, layer, bb, k):
 
 
 def v_illo(img, d, T, W, H, t, dur, v):
-    canvas = _static(v, W, H).copy()
+    base = _static(v, W, H)
+    if t == 0 or v.get("_check"):
+        check_overlaps(v, base, W, H, v.get("_sid", ""))
+    canvas = base.copy()
     if v.get("board"):
         bx = BOARD_BOX.get(v.get("set"), (0.3, 0.1, 0.9, 0.6))
         k = H / 1080
