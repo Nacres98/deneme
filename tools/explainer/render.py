@@ -756,16 +756,23 @@ def make_voice(proj, spec, draft):
         vc = json.loads(chan.read_text())["voice_final"]
         if vc.get("engine") == "kokoro":  # free channels: the final uses the same local voice as the draft
             return make_voice(proj, dict(spec, voice_draft={"engine": "kokoro", "voice": vc["voice"], "speed": vc.get("speed", 1.0)}), True)
-        vdir = proj / "audio" / "elevenlabs"
-        sig = lambda s: s["text"] + f"|el|{vc['voice_id']}|{vc['model']}|{vc['settings'].get('speed', 1.0)}"
+        if vc.get("engine") == "chatterbox":  # local clone of the channel narrator (see tools/shorts/voice.py)
+            vc = dict(vc, ref=str(chan.parent / vc["ref"]))
+            vdir = proj / "audio" / "chatterbox"
+            sig = lambda s: s["text"] + "|cb|" + "|".join(str(vc.get(k)) for k in ("ref", "exaggeration", "cfg_weight", "gap", "tempo", "seed"))
+        else:
+            vdir = proj / "audio" / "elevenlabs"
+            sig = lambda s: s["text"] + f"|el|{vc['voice_id']}|{vc['model']}|{vc['settings'].get('speed', 1.0)}"
     vdir.mkdir(parents=True, exist_ok=True)
     cache = vdir / "spoken.json"
     have = json.loads(cache.read_text()) if cache.exists() else {}
     todo = [(s["id"], s["text"]) for s in scenes if have.get(s["id"]) != sig(s) or not (vdir / f"{s['id']}.wav").exists()]
     if todo:
-        print(f"[voice] {'kokoro' if draft else 'elevenlabs'}: {len(todo)} scene(s), {sum(len(x) for _, x in todo)} chars", flush=True)
+        print(f"[voice] {'kokoro' if draft else vc.get('engine', 'elevenlabs')}: {len(todo)} scene(s), {sum(len(x) for _, x in todo)} chars", flush=True)
         if draft:
             voice.tts_kokoro(todo, vc["voice"], vc["speed"], vdir)
+        elif vc.get("engine") == "chatterbox":
+            voice.tts_chatterbox(todo, vdir, vc)
         else:
             st = dict(vc["settings"]); spd = spec.get("voice_final_tempo", 1.0)
             voice.tts_elevenlabs(todo, vc["voice_id"], vdir, vc["model"], st, spd)

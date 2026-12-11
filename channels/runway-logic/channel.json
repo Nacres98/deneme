@@ -2,6 +2,26 @@
  "channel_name": "Runway Logic",
  "theme": "aviation",
  "voice_final": {
+  "engine": "chatterbox",
+  "ref": "voice/narrator_ref.flac",
+  "exaggeration": 0.5,
+  "cfg_weight": 0.5,
+  "gap": 0.25,
+  "tempo": 0.84,
+  "seed": 0,
+  "min_ratio": 0.93,
+  "note": "Chosen 2026-12-11 after the voice test (voice_tests/2026-12-11). Zero-shot clone of the old ElevenLabs narrator from a 13 s reference; spoken per sentence, slowed to the old pace, whisper-checked per scene. Watermarked (PerTh). Old settings kept in voice_final_elevenlabs."
+ },
+ "voice_draft": {
+  "engine": "kokoro",
+  "voice": "am_michael",
+  "speed": 0.95
+ },
+ "mascot": {
+  "character": "pip",
+  "name": "Pip"
+ },
+ "voice_final_elevenlabs": {
   "engine": "elevenlabs",
   "voice_id": "imYGistiISjmRQiK1FeE",
   "name": "Runway Logic Narrator (Voice Design, 2026-12-03)",
@@ -14,14 +34,5 @@
    "speed": 1.12
   },
   "note": "Option 1 (2026-12-03): same designed voice, paced like the Voice Design preview (speed 1.12)"
- },
- "voice_draft": {
-  "engine": "kokoro",
-  "voice": "am_michael",
-  "speed": 0.95
- },
- "mascot": {
-  "character": "pip",
-  "name": "Pip"
  }
 }

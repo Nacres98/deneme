@@ -34,7 +34,7 @@ keep the viewer hooked visually and with sound for the whole video. Every rule b
   Lists only with placeholders and at most 3 items.
 
 ## 3. Sound
-- Narrator: channel ElevenLabs voice, speed ~1.0, no long pauses (`pad` ≤ 0.5 s except before a twist).
+- Narrator: the channel's own narrator voice (channel.json `voice_final`), speed ~1.0, no long pauses (`pad` ≤ 0.5 s except before a twist).
 - Music bed at about −27 dB under the voice, ducking automatic. A sound effect on reveals (`sfx_pack`) and a whoosh on chapter changes.
 - A short silence (0.6–0.9 s pad) only right before a twist or a big number, as a deliberate beat.
 

@@ -27,3 +27,5 @@ channels/*/shorts/*/build/stills/
 channels/*/shorts/*/audio/*/_kokoro.py
 channels/*/shorts/*/audio/*/job.json
 channels/*/voice_previews/*.mp3
+.venv-cb/
+channels/*/*/*/audio/*/cb_job.json

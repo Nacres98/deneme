@@ -7,6 +7,9 @@
 - Pipeline: `python3 -m tools.shorts.build projects/<slug> [--draft]`; footage index: `tools/index_footage.py`.
 - Voice: channel defaults live in `config/channel.json`. Omit `voice` in edit.json and drafts use Kokoro (free), finals use
   the ElevenLabs "Channel Narrator (design_3)" voice. The key is injected by the proxy. Starter plan: max output mp3_44100_128.
+  Explainer channels override this in `channels/<slug>/channel.json`: Behind The Price and Runway Logic finals use a local
+  Chatterbox clone of their old ElevenLabs narrator (since 2026-12-11; `.venv-cb`, reference `channels/<slug>/voice/narrator_ref.flac`,
+  per-sentence + atempo + whisper check, PerTh watermark kept); Plot Twist You uses Kokoro af_heart.
 - Facts: every claim gets a source; label confirmed / reported / rumour. Never present speculation as confirmed,
   never pass GTA V footage off as GTA VI, never generate fake gameplay. Other creators' videos are style references only.
 - The user writes in Turkish; reply in Turkish. Video narration and on-screen text are English (US audience).

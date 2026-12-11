@@ -126,6 +126,68 @@ def align_units(units, wwords, offset=0.0, line_dur=None):
 
 
 # ---------------------------------------------------------------- ElevenLabs (paid, final narration)
+CB_PY = ROOT / ".venv-cb" / "bin" / "python"
+_NUMW = set("zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen "
+            "eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety hundred thousand million billion trillion "
+            "and point percent dollar dollars cent cents a".split())
+
+
+def _speech_score(text, wav):
+    """How completely a wav says `text`: (match ratio, tail ok). Numbers are ignored (whisper writes digits)."""
+    said = [norm(w["w"]) for w in whisper_words(wav, prompt=text)]
+    said = [w for w in said if w and not re.search(r"\d", w) and w not in _NUMW]
+    want = [w for w in (norm(x) for x in re.split(r"[\s\-–—/]+", text)) if w and not re.search(r"\d", w) and w not in _NUMW]
+    if not want:
+        return 1.0, True
+    ratio = difflib.SequenceMatcher(None, want, said, autojunk=False).ratio()
+    tail = want[-1] in said[-4:]
+    return ratio, tail
+
+
+def tts_chatterbox(lines, outdir, vc, tries=3):
+    """lines: [(id, text)] -> {id: wav_path}. Local zero-shot clone of the channel narrator (Chatterbox, MIT, watermarked).
+    vc (channel.json voice_final): ref, exaggeration, cfg_weight, gap, tempo, seed.
+    Spoken per sentence, slowed with atempo to the old ElevenLabs pace (rubberband changed the timbre), then checked with whisper against the
+    script: a scene that drops or adds words is generated again with another seed and the best try is kept."""
+    outdir = Path(outdir); outdir.mkdir(parents=True, exist_ok=True)
+    texts = dict(lines); best = {}
+    todo = list(texts)
+    for k in range(tries):
+        job = {"ref": str(vc["ref"]), "exaggeration": vc.get("exaggeration", 0.5), "cfg_weight": vc.get("cfg_weight", 0.5),
+               "gap": vc.get("gap", 0.25), "seed": vc.get("seed", 0) + k,
+               "lines": [{"text": texts[i], "out": str(outdir / f"{i}.try{k}.wav")} for i in todo]}
+        jp = outdir / "cb_job.json"; jp.write_text(json.dumps(job))
+        import os
+        subprocess.run([str(CB_PY), "-I", str(ROOT / "tools" / "shorts" / "chatterbox_worker.py"), str(jp)], check=True,
+                       env={**os.environ, "HF_HUB_DISABLE_XET": "1", "TQDM_DISABLE": "1"})
+        again = []
+        for i in todo:
+            raw, wav = outdir / f"{i}.try{k}.wav", outdir / f"{i}.try{k}.final.wav"
+            t = vc.get("tempo", 1.0)
+            af = [] if abs(t - 1.0) < 1e-3 else ["-af", f"atempo={t}"]
+            subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(raw), *af, "-ar", "48000", "-ac", "1", str(wav)], check=True)
+            ratio, tail = _speech_score(texts[i], wav)
+            score = ratio + (0.05 if tail else 0)
+            if i not in best or score > best[i][0]:
+                best[i] = (score, wav)
+            ok = ratio >= vc.get("min_ratio", 0.93) and tail
+            print(f"[chatterbox] {i} try {k + 1}: match {ratio:.2f}{'' if tail else ', ending missing'}{'' if ok else ' -> again'}", flush=True)
+            if not ok:
+                again.append(i)
+        todo = again
+        if not todo:
+            break
+    out = {}
+    for i, (score, wav) in best.items():
+        (outdir / f"{i}.wav").write_bytes(wav.read_bytes())
+        out[i] = outdir / f"{i}.wav"
+        if score < vc.get("min_ratio", 0.93) + 0.05:
+            print(f"[chatterbox] WARNING {i}: best try still differs from the script (score {score:.2f}); QA subs check will show it", flush=True)
+    for f in outdir.glob("*.try*.wav"):
+        f.unlink()
+    return out
+
+
 def tts_elevenlabs(lines, voice_id, outdir, model="eleven_multilingual_v2", settings=None, speed=1.0):
     """lines: [(id, text)] -> {id: wav_path}. Key is injected by the network proxy (never stored here).
     Callers cache per line, so only changed lines spend characters."""

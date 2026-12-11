@@ -45,3 +45,14 @@ Konuşmacı benzerliği: kanalın aynı metinli ElevenLabs örneğine cosine ben
 - **Chatterbox:** Hugging Face README'sine göre MIT lisanslı; ticari kullanım serbest. Filigran kapatılmamalı.
 - **ElevenLabs:** Şartlar indirilen çıktının dışarıda kullanılmasına izin veriyor. Ancak bu çıktıyı başka bir modelle ses klonlamak için referans olarak kullanmayı açıkça düzenleyen bir madde bulunamadı. Bu sesler hesapta "Voice Design" ile üretilmiş tasarım sesleri, gerçek bir kişinin sesi değil. Yine de bu gri bir alan. Kalıcı geçişten önce ElevenLabs şartlarını ya da desteğini kontrol etmek mantıklı.
   - Daha temiz bir yol: Chatterbox'a referans olarak ElevenLabs çıktısı yerine Kokoro ya da başka lisansı net bir ses vermek. Ama o zaman bugünkü anlatıcı sesi korunmaz.
+
+## Karar ve uygulama (11 Aralık 2026)
+Kullanıcı, Behind The Price ve Runway Logic'in final sesi olarak Chatterbox klonunu seçti. Uygulama:
+- **Ayarlar:** `channels/<slug>/channel.json` içinde `voice_final.engine = "chatterbox"`. Eski ElevenLabs ayarları `voice_final_elevenlabs` anahtarında, geri dönüş için duruyor.
+- **Referans ses:** testteki 13 saniyelik kesitin aynısı, `channels/<slug>/voice/narrator_ref.flac`.
+- **Ortam:** `.venv-cb` (git dışı). Kayıpsa yeniden kurulum: `uv venv -p 3.11 .venv-cb && VIRTUAL_ENV=$PWD/.venv-cb uv pip install chatterbox-tts "setuptools<81"`.
+- **Hız riski:** metin cümle cümle okunuyor, cümle arası 0.25 sn, ardından `atempo=0.84`. Test metinlerinde süreler ElevenLabs'la aynı çıktı: RL 15.0 / 15.1 sn, BTP 10.8 / 10.8 sn. RL06'nın ilk 4 sahnesi 21.4 / 20.9 sn.
+  - Rubberband filtresi tınıyı bozduğu için kullanılmıyor: BTP benzerliği 0.86'ya düşüyordu, atempo ile 0.95'te kalıyor.
+- **Atlanan cümle riski:** tek seferde uzun metin yerine cümle cümle üretim (atlama riski en çok uzun girdide). Ayrıca her sahne Whisper ile metne karşı kontrol ediliyor: eşleşme ≥ 0.93 ve son kelime yerinde olmalı. Olmazsa farklı seed ile en fazla 3 deneme yapılıyor ve en iyisi tutuluyor. QA'daki altyazı kontrolü ikinci bir güvence.
+- **Filigran:** PerTh filigranı cümle birleştirme ve atempo sonrasında da duruyor (1.0).
+- **Önbellek:** ses `audio/chatterbox/` altında saklanıyor. Daha önce ElevenLabs ile bitmiş videolar (`audio/elevenlabs/`) yeniden render edilmedikçe değişmez.
