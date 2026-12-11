@@ -423,7 +423,7 @@
     "at": [
      null,
      "player",
-     "half"
+     "brought"
     ],
     "zoom": 1.0,
     "cam": {
@@ -870,7 +870,7 @@
     "at": [
      null,
      "Quick",
-     "math"
+     "stop"
     ],
     "zoom": 1.0,
     "cam": {
@@ -1337,7 +1337,7 @@
     "at": [
      null,
      "agreed",
-     "refunds"
+     "without"
     ],
     "zoom": 1.0,
     "cam": {

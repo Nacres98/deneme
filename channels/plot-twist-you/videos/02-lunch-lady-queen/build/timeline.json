@@ -1,0 +1,4522 @@
+{
+ "total": 629.0749999999998,
+ "scenes": [
+  {
+   "id": "s01",
+   "t0": 0.0,
+   "dur": 6.025,
+   "voice_at": 0.1,
+   "callouts": [],
+   "voice_dur": 5.775,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "cafeteria",
+      "chars": [
+       {
+        "who": "pell",
+        "x": 0.74,
+        "expr": "angry",
+        "pose": "cross"
+       }
+      ],
+      "props": [
+       {
+        "kind": "counter",
+        "x": 0.74,
+        "y": 0.86,
+        "s": 1.6,
+        "w": 9,
+        "front": true
+       },
+       {
+        "kind": "sign",
+        "x": 0.5,
+        "y": 0.14,
+        "s": 1.4,
+        "text": "NO SECONDS!"
+       }
+      ],
+      "caption": [
+       [
+        "WHAT IF",
+        "w"
+       ],
+       [
+        "THE GRUMPY LUNCH LADY",
+        "y"
+       ]
+      ],
+      "cam": {
+       "zoom": 1.1,
+       "x": 0.7
+      },
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 6.025
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "t0": 6.025,
+   "dur": 5.2,
+   "voice_at": 6.125,
+   "callouts": [],
+   "voice_dur": 4.95,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "cafeteria",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.3,
+        "expr": "surprised",
+        "pose": "hold",
+        "hold": "tray"
+       },
+       {
+        "who": "pell",
+        "x": 0.74,
+        "expr": "normal",
+        "pose": "idle",
+        "face": -1
+       }
+      ],
+      "props": [
+       {
+        "kind": "counter",
+        "x": 0.74,
+        "y": 0.86,
+        "s": 1.6,
+        "w": 9,
+        "front": true
+       },
+       {
+        "kind": "sign",
+        "x": 0.5,
+        "y": 0.14,
+        "s": 1.4,
+        "text": "NO SECONDS!"
+       }
+      ],
+      "caption": [
+       [
+        "GAVE EXTRA FRIES",
+        "w"
+       ],
+       [
+        "TO ONLY YOU?",
+        "r"
+       ]
+      ],
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 5.2
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "t0": 11.225,
+   "dur": 5.775,
+   "voice_at": 11.325,
+   "callouts": [],
+   "voice_dur": 5.525,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "street",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.2,
+        "expr": "shock",
+        "pose": "up",
+        "fx": [
+         "exclaim"
+        ]
+       }
+      ],
+      "props": [
+       {
+        "kind": "limo",
+        "x": 0.62,
+        "y": 0.9,
+        "s": 2.6
+       }
+      ],
+      "cam": {
+       "zoom": 1.1,
+       "move": "snap",
+       "at": 0
+      },
+      "at": [
+       "limousine"
+      ],
+      "zoom": 1.0,
+      "style": "box",
+      "_t": [
+       2.9
+      ]
+     },
+     "end": 5.775
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "t0": 17.0,
+   "dur": 6.425,
+   "voice_at": 17.1,
+   "callouts": [],
+   "voice_dur": 6.175,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "schoolfront",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.5,
+        "expr": "determined",
+        "pose": "hips"
+       }
+      ],
+      "fx": [
+       "sparkle"
+      ],
+      "cam": {
+       "zoom": 1.1,
+       "move": "pull"
+      },
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 6.425
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "t0": 23.425,
+   "dur": 6.3,
+   "voice_at": 23.525,
+   "callouts": [],
+   "voice_dur": 6.05,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "card",
+      "lines": [
+       [
+        "YOU'RE",
+        "w"
+       ],
+       [
+        "KAI",
+        "y"
+       ]
+      ],
+      "char": "kai",
+      "expr": "happy",
+      "pose": "wave",
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 6.3
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "t0": 29.725,
+   "dur": 5.175,
+   "voice_at": 29.825,
+   "callouts": [],
+   "voice_dur": 4.925,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "cafeteria",
+      "chars": [
+       {
+        "who": "pell",
+        "x": 0.74,
+        "expr": "angry",
+        "pose": "cross"
+       }
+      ],
+      "props": [
+       {
+        "kind": "counter",
+        "x": 0.74,
+        "y": 0.86,
+        "s": 1.6,
+        "w": 9,
+        "front": true
+       },
+       {
+        "kind": "sign",
+        "x": 0.5,
+        "y": 0.14,
+        "s": 1.4,
+        "text": "NO SECONDS!"
+       }
+      ],
+      "title": "THE LUNCH LINE \u00b7 12:00 PM",
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 5.175
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "t0": 34.9,
+   "dur": 6.25,
+   "voice_at": 35.0,
+   "callouts": [],
+   "voice_dur": 6.0,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "cafeteria",
+      "chars": [
+       {
+        "who": "kid1",
+        "x": 0.2,
+        "expr": "scared",
+        "pose": "hold",
+        "hold": "tray"
+       },
+       {
+        "who": "pell",
+        "x": 0.74,
+        "expr": "angry",
+        "pose": "point",
+        "face": -1
+       }
+      ],
+      "props": [
+       {
+        "kind": "counter",
+        "x": 0.74,
+        "y": 0.86,
+        "s": 1.6,
+        "w": 9,
+        "front": true
+       },
+       {
+        "kind": "sign",
+        "x": 0.5,
+        "y": 0.14,
+        "s": 1.4,
+        "text": "NO SECONDS!"
+       }
+      ],
+      "bubble": {
+       "who": 1,
+       "text": "NO SECONDS.",
+       "kind": "shout",
+       "at": 0
+      },
+      "at": [
+       "rule"
+      ],
+      "zoom": 1.0,
+      "style": "box",
+      "_t": [
+       0.82
+      ]
+     },
+     "end": 6.25
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "t0": 41.15,
+   "dur": 6.65,
+   "voice_at": 41.25,
+   "callouts": [],
+   "voice_dur": 6.4,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "cafeteria",
+      "chars": [
+       {
+        "who": "ollie",
+        "x": 0.35,
+        "expr": "talk",
+        "pose": "point",
+        "talk": true
+       },
+       {
+        "who": "kai",
+        "x": 0.66,
+        "expr": "normal",
+        "pose": "idle",
+        "face": -1
+       }
+      ],
+      "bubble": {
+       "who": 0,
+       "text": "THE IRON LADLE.",
+       "at": 0
+      },
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 6.65
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "t0": 47.8,
+   "dur": 6.45,
+   "voice_at": 47.9,
+   "callouts": [],
+   "voice_dur": 6.2,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "cafeteria",
+      "chars": [
+       {
+        "who": "ollie",
+        "x": 0.35,
+        "expr": "smirk",
+        "pose": "cross",
+        "talk": true
+       },
+       {
+        "who": "kai",
+        "x": 0.66,
+        "expr": "normal",
+        "pose": "facepalm",
+        "face": -1
+       }
+      ],
+      "bubble": {
+       "who": 0,
+       "text": "TRAINED.",
+       "at": 0
+      },
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 6.45
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "t0": 54.25,
+   "dur": 8.075,
+   "voice_at": 54.35,
+   "callouts": [],
+   "voice_dur": 7.825,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "cafeteria",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.3,
+        "expr": "happy",
+        "pose": "hold",
+        "hold": "tray"
+       },
+       {
+        "who": "pell",
+        "x": 0.74,
+        "expr": "normal",
+        "pose": "idle",
+        "face": -1
+       }
+      ],
+      "props": [
+       {
+        "kind": "counter",
+        "x": 0.74,
+        "y": 0.86,
+        "s": 1.6,
+        "w": 9,
+        "front": true
+       },
+       {
+        "kind": "sign",
+        "x": 0.5,
+        "y": 0.14,
+        "s": 1.4,
+        "text": "NO SECONDS!"
+       }
+      ],
+      "bubble": {
+       "who": 0,
+       "text": "Thank you, Ms. Pell!",
+       "at": 0
+      },
+      "at": [
+       "Thank"
+      ],
+      "zoom": 1.0,
+      "style": "box",
+      "_t": [
+       6.34
+      ]
+     },
+     "end": 8.075
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "t0": 62.325,
+   "dur": 7.775,
+   "voice_at": 62.425,
+   "callouts": [],
+   "voice_dur": 7.525,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "cafeteria",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.3,
+        "expr": "happy",
+        "pose": "hold",
+        "hold": "tray"
+       },
+       {
+        "who": "pell",
+        "x": 0.74,
+        "expr": "normal",
+        "pose": "idle",
+        "face": -1
+       }
+      ],
+      "props": [
+       {
+        "kind": "counter",
+        "x": 0.74,
+        "y": 0.86,
+        "s": 1.6,
+        "w": 9,
+        "front": true
+       },
+       {
+        "kind": "sign",
+        "x": 0.5,
+        "y": 0.14,
+        "s": 1.4,
+        "text": "NO SECONDS!"
+       }
+      ],
+      "bubble": {
+       "who": 1,
+       "text": "Hmph.",
+       "at": 0
+      },
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 7.775
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "t0": 70.1,
+   "dur": 8.25,
+   "voice_at": 70.2,
+   "callouts": [],
+   "voice_dur": 8.0,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "cafeteria",
+      "chars": [
+       {
+        "who": "pell",
+        "x": 0.6,
+        "expr": "sad",
+        "pose": "idle"
+       }
+      ],
+      "title": "TUESDAY \u00b7 1:15 PM",
+      "fx": [
+       "gloom"
+      ],
+      "cam": {
+       "zoom": 1.12,
+       "x": 0.6
+      },
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 8.25
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "t0": 78.35,
+   "dur": 4.05,
+   "voice_at": 78.45,
+   "callouts": [],
+   "voice_dur": 3.8,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "cafeteria",
+      "chars": [
+       {
+        "who": "pell",
+        "x": 0.55,
+        "expr": "sad",
+        "pose": "idle",
+        "fx": [
+         "gloom"
+        ]
+       }
+      ],
+      "cam": {
+       "zoom": 1.2,
+       "x": 0.55,
+       "move": "push"
+      },
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 4.05
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "t0": 82.4,
+   "dur": 9.1,
+   "voice_at": 82.5,
+   "callouts": [],
+   "voice_dur": 8.85,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "bedroom",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.5,
+        "expr": "determined",
+        "pose": "hold",
+        "hold": "book"
+       }
+      ],
+      "tint": "night",
+      "props": [
+       {
+        "kind": "crown",
+        "x": 0.75,
+        "y": 0.5,
+        "s": 1.4
+       }
+      ],
+      "fx": [
+       "sparkle"
+      ],
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 9.1
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "t0": 91.5,
+   "dur": 7.35,
+   "voice_at": 91.6,
+   "callouts": [],
+   "voice_dur": 7.1,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "cafeteria",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.3,
+        "expr": "shy",
+        "pose": "point"
+       },
+       {
+        "who": "pell",
+        "x": 0.74,
+        "expr": "surprised",
+        "pose": "idle",
+        "face": -1
+       }
+      ],
+      "props": [
+       {
+        "kind": "counter",
+        "x": 0.74,
+        "y": 0.86,
+        "s": 1.6,
+        "w": 9,
+        "front": true
+       },
+       {
+        "kind": "sign",
+        "x": 0.5,
+        "y": 0.14,
+        "s": 1.4,
+        "text": "NO SECONDS!"
+       },
+       {
+        "kind": "crown",
+        "x": 0.5,
+        "y": 0.6,
+        "s": 0.8
+       }
+      ],
+      "cam": {
+       "zoom": 1.15,
+       "x": 0.6
+      },
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 7.35
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "t0": 98.85,
+   "dur": 4.025,
+   "voice_at": 98.95,
+   "callouts": [],
+   "voice_dur": 3.775,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "cafeteria",
+      "chars": [
+       {
+        "who": "pell",
+        "x": 0.74,
+        "expr": "shock",
+        "pose": "idle"
+       }
+      ],
+      "props": [
+       {
+        "kind": "counter",
+        "x": 0.74,
+        "y": 0.86,
+        "s": 1.6,
+        "w": 9,
+        "front": true
+       },
+       {
+        "kind": "sign",
+        "x": 0.5,
+        "y": 0.14,
+        "s": 1.4,
+        "text": "NO SECONDS!"
+       }
+      ],
+      "cam": {
+       "zoom": 1.3,
+       "x": 0.74,
+       "y": 0.42,
+       "move": "snap",
+       "at": 0
+      },
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 4.025
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "t0": 102.875,
+   "dur": 4.55,
+   "voice_at": 102.975,
+   "callouts": [],
+   "voice_dur": 4.3,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "cafeteria",
+      "chars": [
+       {
+        "who": "pell",
+        "x": 0.74,
+        "expr": "angry",
+        "pose": "cross"
+       }
+      ],
+      "props": [
+       {
+        "kind": "counter",
+        "x": 0.74,
+        "y": 0.86,
+        "s": 1.6,
+        "w": 9,
+        "front": true
+       },
+       {
+        "kind": "sign",
+        "x": 0.5,
+        "y": 0.14,
+        "s": 1.4,
+        "text": "NO SECONDS!"
+       }
+      ],
+      "bubble": {
+       "who": 0,
+       "text": "NEXT!",
+       "kind": "shout",
+       "at": 0
+      },
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 4.55
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "t0": 107.425,
+   "dur": 7.375,
+   "voice_at": 107.525,
+   "callouts": [],
+   "voice_dur": 7.125,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "cafeteria",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.5,
+        "expr": "shock",
+        "pose": "up",
+        "hold": "tray"
+       }
+      ],
+      "fx": [
+       "sparkle"
+      ],
+      "caption": [
+       [
+        "EXTRA FRIES",
+        "y"
+       ]
+      ],
+      "at": [
+       "Extra"
+      ],
+      "cam": {
+       "zoom": 1.15,
+       "move": "snap",
+       "at": 0
+      },
+      "zoom": 1.0,
+      "style": "box",
+      "_t": [
+       3.999999999999999
+      ]
+     },
+     "end": 7.375
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "t0": 114.8,
+   "dur": 7.9,
+   "voice_at": 114.9,
+   "callouts": [],
+   "voice_dur": 7.65,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "cafeteria",
+      "chars": [
+       {
+        "who": "ollie",
+        "x": 0.35,
+        "expr": "shock",
+        "pose": "point",
+        "talk": true
+       },
+       {
+        "who": "kai",
+        "x": 0.66,
+        "expr": "happy",
+        "pose": "hold",
+        "hold": "tray",
+        "face": -1
+       }
+      ],
+      "bubble": {
+       "who": 0,
+       "text": "...or POISONING you.",
+       "at": 0
+      },
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 7.9
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "t0": 122.7,
+   "dur": 6.55,
+   "voice_at": 122.8,
+   "callouts": [],
+   "voice_dur": 6.3,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "cafeteria",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.5,
+        "expr": "happy",
+        "pose": "hold",
+        "hold": "tray"
+       }
+      ],
+      "title": "DAY 2 \u00b7 DAY 3 \u00b7 DAY 4",
+      "fx": [
+       "hearts"
+      ],
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 6.55
+    }
+   ]
+  },
+  {
+   "id": "s21",
+   "t0": 129.25,
+   "dur": 7.175,
+   "voice_at": 129.35,
+   "callouts": [],
+   "voice_dur": 6.925,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "street",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.2,
+        "expr": "normal",
+        "pose": "idle"
+       }
+      ],
+      "tint": "sunset",
+      "title": "THURSDAY \u00b7 5:40 PM",
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 7.175
+    }
+   ]
+  },
+  {
+   "id": "s22",
+   "t0": 136.425,
+   "dur": 5.1,
+   "voice_at": 136.525,
+   "callouts": [],
+   "voice_dur": 4.85,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "street",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.15,
+        "expr": "surprised",
+        "pose": "idle"
+       }
+      ],
+      "tint": "sunset",
+      "props": [
+       {
+        "kind": "limo",
+        "x": 0.6,
+        "y": 0.9,
+        "s": 2.6
+       }
+      ],
+      "cam": {
+       "zoom": 1.15,
+       "x": 0.6,
+       "move": "push"
+      },
+      "at": [
+       "limousine"
+      ],
+      "zoom": 1.0,
+      "style": "box",
+      "_t": [
+       1.56
+      ]
+     },
+     "end": 5.1
+    }
+   ]
+  },
+  {
+   "id": "s23",
+   "t0": 141.525,
+   "dur": 8.35,
+   "voice_at": 141.625,
+   "callouts": [],
+   "voice_dur": 8.1,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "street",
+      "chars": [
+       {
+        "who": "envoy",
+        "x": 0.62,
+        "expr": "normal",
+        "pose": "idle",
+        "face": -1
+       }
+      ],
+      "tint": "sunset",
+      "at": [
+       "mustache"
+      ],
+      "cam": {
+       "zoom": 1.2,
+       "x": 0.62
+      },
+      "zoom": 1.0,
+      "style": "box",
+      "_t": [
+       3.64
+      ]
+     },
+     "end": 8.35
+    }
+   ]
+  },
+  {
+   "id": "s24",
+   "t0": 149.875,
+   "dur": 5.35,
+   "voice_at": 149.975,
+   "callouts": [],
+   "voice_dur": 5.1,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "street",
+      "chars": [
+       {
+        "who": "pell",
+        "x": 0.35,
+        "expr": "worried",
+        "pose": "idle",
+        "from": 0.05
+       },
+       {
+        "who": "envoy",
+        "x": 0.7,
+        "expr": "normal",
+        "pose": "idle",
+        "face": -1
+       }
+      ],
+      "tint": "sunset",
+      "at": [
+       "Pell"
+      ],
+      "zoom": 1.0,
+      "style": "box",
+      "_t": [
+       4.46
+      ]
+     },
+     "end": 5.35
+    }
+   ]
+  },
+  {
+   "id": "s25",
+   "t0": 155.225,
+   "dur": 3.7,
+   "voice_at": 155.325,
+   "callouts": [],
+   "voice_dur": 3.45,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "street",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.15,
+        "expr": "scared",
+        "pose": "idle",
+        "scale": 0.8,
+        "dy": 0.02
+       }
+      ],
+      "tint": "sunset",
+      "fx": [
+       "gasp"
+      ],
+      "cam": {
+       "zoom": 1.3,
+       "x": 0.2
+      },
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 3.7
+    }
+   ]
+  },
+  {
+   "id": "s26",
+   "t0": 158.925,
+   "dur": 5.65,
+   "voice_at": 159.025,
+   "callouts": [],
+   "voice_dur": 5.4,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "street",
+      "chars": [
+       {
+        "who": "envoy",
+        "x": 0.62,
+        "expr": "talk",
+        "pose": "think",
+        "face": -1,
+        "talk": true
+       },
+       {
+        "who": "pell",
+        "x": 0.35,
+        "expr": "sad",
+        "pose": "idle"
+       }
+      ],
+      "tint": "sunset",
+      "bubble": {
+       "who": 0,
+       "text": "Your Majesty.",
+       "at": 0
+      },
+      "at": [
+       "Majesty"
+      ],
+      "cam": {
+       "zoom": 1.15
+      },
+      "zoom": 1.0,
+      "style": "box",
+      "_t": [
+       3.3
+      ]
+     },
+     "end": 5.65
+    }
+   ]
+  },
+  {
+   "id": "s27",
+   "t0": 164.575,
+   "dur": 2.05,
+   "voice_at": 164.675,
+   "callouts": [],
+   "voice_dur": 1.8,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "street",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.5,
+        "expr": "shock",
+        "pose": "up",
+        "fx": [
+         "exclaim"
+        ]
+       }
+      ],
+      "tint": "sunset",
+      "caption": [
+       [
+        "YOUR",
+        "w"
+       ],
+       [
+        "MAJESTY?!",
+        "y"
+       ]
+      ],
+      "cam": {
+       "zoom": 1.25,
+       "move": "snap",
+       "at": 0
+      },
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 2.05
+    }
+   ]
+  },
+  {
+   "id": "s28",
+   "t0": 166.625,
+   "dur": 6.975,
+   "voice_at": 166.725,
+   "callouts": [],
+   "voice_dur": 6.725,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "street",
+      "chars": [
+       {
+        "who": "pell",
+        "x": 0.3,
+        "expr": "angry",
+        "pose": "cross",
+        "talk": true
+       },
+       {
+        "who": "envoy",
+        "x": 0.68,
+        "expr": "sad",
+        "pose": "idle",
+        "face": -1
+       }
+      ],
+      "tint": "sunset",
+      "bubble": {
+       "who": 0,
+       "text": "I make lunch now.",
+       "at": 0
+      },
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 6.975
+    }
+   ]
+  },
+  {
+   "id": "s29",
+   "t0": 173.6,
+   "dur": 7.25,
+   "voice_at": 173.7,
+   "callouts": [],
+   "voice_dur": 7.0,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "kitchen",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.35,
+        "expr": "shock",
+        "pose": "up",
+        "talk": true
+       },
+       {
+        "who": "mom",
+        "x": 0.68,
+        "expr": "surprised",
+        "pose": "hold",
+        "hold": "milk",
+        "face": -1
+       }
+      ],
+      "bubble": {
+       "who": 0,
+       "text": "Can a lunch lady be a QUEEN?",
+       "at": 0
+      },
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 7.25
+    }
+   ]
+  },
+  {
+   "id": "s30",
+   "t0": 180.85,
+   "dur": 7.325,
+   "voice_at": 180.95,
+   "callouts": [],
+   "voice_dur": 7.075,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "kitchen",
+      "chars": [
+       {
+        "who": "mom",
+        "x": 0.6,
+        "expr": "smirk",
+        "pose": "point",
+        "face": -1
+       },
+       {
+        "who": "kai",
+        "x": 0.35,
+        "expr": "normal",
+        "pose": "idle"
+       }
+      ],
+      "at": [
+       "forehead"
+      ],
+      "zoom": 1.0,
+      "style": "box",
+      "_t": [
+       4.88
+      ]
+     },
+     "end": 7.325
+    }
+   ]
+  },
+  {
+   "id": "s31",
+   "t0": 188.175,
+   "dur": 3.875,
+   "voice_at": 188.275,
+   "callouts": [],
+   "voice_dur": 3.625,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "hallway",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.38,
+        "expr": "talk",
+        "pose": "point",
+        "talk": true
+       },
+       {
+        "who": "ollie",
+        "x": 0.66,
+        "expr": "shock",
+        "pose": "idle",
+        "face": -1,
+        "fx": [
+         "exclaim"
+        ]
+       }
+      ],
+      "title": "FRIDAY \u00b7 7:55 AM",
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 3.875
+    }
+   ]
+  },
+  {
+   "id": "s32",
+   "t0": 192.05,
+   "dur": 6.3,
+   "voice_at": 192.15,
+   "callouts": [],
+   "voice_dur": 6.05,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "hallway",
+      "chars": [
+       {
+        "who": "ollie",
+        "x": 0.25,
+        "expr": "talk",
+        "pose": "idle",
+        "talk": true
+       },
+       {
+        "who": "kid2",
+        "x": 0.5,
+        "expr": "talk",
+        "pose": "idle",
+        "talk": true,
+        "face": -1
+       },
+       {
+        "who": "zara",
+        "x": 0.78,
+        "expr": "smirk",
+        "pose": "hold",
+        "hold": "phone",
+        "face": -1
+       }
+      ],
+      "fx": [
+       "speed"
+      ],
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 6.3
+    }
+   ]
+  },
+  {
+   "id": "s33",
+   "t0": 198.35,
+   "dur": 6.05,
+   "voice_at": 198.45,
+   "callouts": [],
+   "voice_dur": 5.8,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "hallway",
+      "chars": [
+       {
+        "who": "zara",
+        "x": 0.5,
+        "expr": "smirk",
+        "pose": "hold",
+        "hold": "phone"
+       }
+      ],
+      "fx": [
+       "sparkle"
+      ],
+      "caption": [
+       [
+        "LUNCH LADY",
+        "w"
+       ],
+       [
+        "= SPY??",
+        "r"
+       ]
+      ],
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 6.05
+    }
+   ]
+  },
+  {
+   "id": "s34",
+   "t0": 204.4,
+   "dur": 8.775,
+   "voice_at": 204.5,
+   "callouts": [],
+   "voice_dur": 8.525,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "hallway",
+      "chars": [
+       {
+        "who": "kid1",
+        "x": 0.2,
+        "expr": "surprised",
+        "pose": "idle"
+       },
+       {
+        "who": "kid3",
+        "x": 0.5,
+        "expr": "scared",
+        "pose": "idle"
+       },
+       {
+        "who": "kid2",
+        "x": 0.8,
+        "expr": "shock",
+        "pose": "idle",
+        "face": -1
+       }
+      ],
+      "bubble": {
+       "who": 2,
+       "text": "VAMPIRE!",
+       "kind": "shout",
+       "at": 0
+      },
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 8.775
+    }
+   ]
+  },
+  {
+   "id": "s35",
+   "t0": 213.175,
+   "dur": 6.45,
+   "voice_at": 213.275,
+   "callouts": [],
+   "voice_dur": 6.2,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "cafeteria",
+      "chars": [
+       {
+        "who": "kid1",
+        "x": 0.15,
+        "expr": "smirk",
+        "pose": "point"
+       },
+       {
+        "who": "kid3",
+        "x": 0.32,
+        "expr": "smirk",
+        "pose": "idle"
+       },
+       {
+        "who": "pell",
+        "x": 0.74,
+        "expr": "sad",
+        "pose": "idle",
+        "face": -1
+       }
+      ],
+      "props": [
+       {
+        "kind": "counter",
+        "x": 0.74,
+        "y": 0.86,
+        "s": 1.6,
+        "w": 9,
+        "front": true
+       },
+       {
+        "kind": "sign",
+        "x": 0.5,
+        "y": 0.14,
+        "s": 1.4,
+        "text": "NO SECONDS!"
+       }
+      ],
+      "fx": [
+       "gloom"
+      ],
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 6.45
+    }
+   ]
+  },
+  {
+   "id": "s36",
+   "t0": 219.625,
+   "dur": 7.0,
+   "voice_at": 219.725,
+   "callouts": [],
+   "voice_dur": 6.75,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "cafeteria",
+      "chars": [
+       {
+        "who": "brick",
+        "x": 0.3,
+        "expr": "smirk",
+        "pose": "point",
+        "talk": true
+       },
+       {
+        "who": "pell",
+        "x": 0.74,
+        "expr": "sad",
+        "pose": "idle",
+        "face": -1
+       }
+      ],
+      "props": [
+       {
+        "kind": "counter",
+        "x": 0.74,
+        "y": 0.86,
+        "s": 1.6,
+        "w": 9,
+        "front": true
+       },
+       {
+        "kind": "sign",
+        "x": 0.5,
+        "y": 0.14,
+        "s": 1.4,
+        "text": "NO SECONDS!"
+       }
+      ],
+      "bubble": {
+       "who": 0,
+       "text": "Is the corn BUGGED?",
+       "kind": "shout",
+       "at": 0
+      },
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 7.0
+    }
+   ]
+  },
+  {
+   "id": "s37",
+   "t0": 226.625,
+   "dur": 5.875,
+   "voice_at": 226.725,
+   "callouts": [],
+   "voice_dur": 5.625,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "cafeteria",
+      "chars": [
+       {
+        "who": "pell",
+        "x": 0.74,
+        "expr": "sad",
+        "pose": "idle"
+       }
+      ],
+      "props": [
+       {
+        "kind": "counter",
+        "x": 0.74,
+        "y": 0.86,
+        "s": 1.6,
+        "w": 9,
+        "front": true
+       },
+       {
+        "kind": "sign",
+        "x": 0.5,
+        "y": 0.14,
+        "s": 1.4,
+        "text": "NO SECONDS!"
+       }
+      ],
+      "cam": {
+       "zoom": 1.3,
+       "x": 0.74,
+       "y": 0.42
+      },
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 5.875
+    }
+   ]
+  },
+  {
+   "id": "s38",
+   "t0": 232.5,
+   "dur": 5.675,
+   "voice_at": 232.6,
+   "callouts": [],
+   "voice_dur": 5.425,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "cafeteria",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.3,
+        "expr": "sad",
+        "pose": "hold",
+        "hold": "tray"
+       },
+       {
+        "who": "pell",
+        "x": 0.74,
+        "expr": "sad",
+        "pose": "idle",
+        "face": -1
+       }
+      ],
+      "props": [
+       {
+        "kind": "counter",
+        "x": 0.74,
+        "y": 0.86,
+        "s": 1.6,
+        "w": 9,
+        "front": true
+       },
+       {
+        "kind": "sign",
+        "x": 0.5,
+        "y": 0.14,
+        "s": 1.4,
+        "text": "NO SECONDS!"
+       }
+      ],
+      "fx": [
+       "gloom"
+      ],
+      "at": [
+       "fries"
+      ],
+      "zoom": 1.0,
+      "style": "box",
+      "_t": [
+       2.88
+      ]
+     },
+     "end": 5.675
+    }
+   ]
+  },
+  {
+   "id": "s39",
+   "t0": 238.175,
+   "dur": 5.075,
+   "voice_at": 238.275,
+   "callouts": [],
+   "voice_dur": 4.825,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "cafeteria",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.5,
+        "expr": "cry",
+        "pose": "idle",
+        "fx": [
+         "gloom"
+        ]
+       }
+      ],
+      "cam": {
+       "zoom": 1.2,
+       "y": 0.42
+      },
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 5.075
+    }
+   ]
+  },
+  {
+   "id": "s40",
+   "t0": 243.25,
+   "dur": 5.35,
+   "voice_at": 243.35,
+   "callouts": [],
+   "voice_dur": 5.1,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "gym",
+      "chars": [
+       {
+        "who": "principal",
+        "x": 0.5,
+        "expr": "worried",
+        "pose": "hips",
+        "talk": true
+       }
+      ],
+      "title": "FRIDAY \u00b7 2:00 PM",
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 5.35
+    }
+   ]
+  },
+  {
+   "id": "s41",
+   "t0": 248.6,
+   "dur": 9.075,
+   "voice_at": 248.7,
+   "callouts": [],
+   "voice_dur": 8.825,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "gym",
+      "chars": [
+       {
+        "who": "principal",
+        "x": 0.5,
+        "expr": "sad",
+        "pose": "idle",
+        "talk": true
+       }
+      ],
+      "fx": [
+       "rain"
+      ],
+      "caption": [
+       [
+        "$5,000",
+        "y"
+       ],
+       [
+        "OR THE GYM CLOSES",
+        "w"
+       ]
+      ],
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 9.075
+    }
+   ]
+  },
+  {
+   "id": "s42",
+   "t0": 257.675,
+   "dur": 6.45,
+   "voice_at": 257.775,
+   "callouts": [],
+   "voice_dur": 6.2,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "gym",
+      "chars": [
+       {
+        "who": "kid1",
+        "x": 0.2,
+        "expr": "sad",
+        "pose": "idle"
+       },
+       {
+        "who": "brick",
+        "x": 0.5,
+        "expr": "shock",
+        "pose": "idle"
+       },
+       {
+        "who": "kid2",
+        "x": 0.8,
+        "expr": "sad",
+        "pose": "idle",
+        "face": -1
+       }
+      ],
+      "fx": [
+       "gloom"
+      ],
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 6.45
+    }
+   ]
+  },
+  {
+   "id": "s43",
+   "t0": 264.125,
+   "dur": 3.925,
+   "voice_at": 264.225,
+   "callouts": [],
+   "voice_dur": 3.675,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "gym",
+      "chars": [
+       {
+        "who": "principal",
+        "x": 0.65,
+        "expr": "happy",
+        "pose": "point",
+        "face": -1,
+        "talk": true
+       },
+       {
+        "who": "kai",
+        "x": 0.3,
+        "expr": "shock",
+        "pose": "up",
+        "fx": [
+         "exclaim"
+        ]
+       }
+      ],
+      "at": [
+       "Kai"
+      ],
+      "cam": {
+       "zoom": 1.12,
+       "move": "snap",
+       "at": 0
+      },
+      "zoom": 1.0,
+      "style": "box",
+      "_t": [
+       1.42
+      ]
+     },
+     "end": 3.925
+    }
+   ]
+  },
+  {
+   "id": "s44",
+   "t0": 268.05,
+   "dur": 3.35,
+   "voice_at": 268.15,
+   "callouts": [],
+   "voice_dur": 3.1,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "kitchen",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.5,
+        "expr": "sad",
+        "pose": "facepalm"
+       }
+      ],
+      "caption": [
+       [
+        "BURNED",
+        "w"
+       ],
+       [
+        "CEREAL",
+        "r"
+       ]
+      ],
+      "cam": {
+       "zoom": 1.1
+      },
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 3.35
+    }
+   ]
+  },
+  {
+   "id": "s45",
+   "t0": 271.4,
+   "dur": 7.375,
+   "voice_at": 271.5,
+   "callouts": [],
+   "voice_dur": 7.125,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "cafeteria",
+      "chars": [
+       {
+        "who": "pell",
+        "x": 0.65,
+        "expr": "sad",
+        "pose": "idle"
+       }
+      ],
+      "tint": "sunset",
+      "title": "FRIDAY \u00b7 4:10 PM",
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 7.375
+    }
+   ]
+  },
+  {
+   "id": "s46",
+   "t0": 278.775,
+   "dur": 6.625,
+   "voice_at": 278.875,
+   "callouts": [],
+   "voice_dur": 6.375,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "cafeteria",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.35,
+        "expr": "surprised",
+        "pose": "idle",
+        "look": 0.5
+       }
+      ],
+      "tint": "sunset",
+      "props": [
+       {
+        "kind": "locket",
+        "x": 0.58,
+        "y": 0.86,
+        "s": 3
+       }
+      ],
+      "at": [
+       "locket"
+      ],
+      "cam": {
+       "zoom": 1.25,
+       "x": 0.5,
+       "y": 0.6
+      },
+      "zoom": 1.0,
+      "style": "box",
+      "_t": [
+       3.96
+      ]
+     },
+     "end": 6.625
+    }
+   ]
+  },
+  {
+   "id": "s47",
+   "t0": 285.4,
+   "dur": 6.7,
+   "voice_at": 285.5,
+   "callouts": [],
+   "voice_dur": 6.45,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "cafeteria",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.5,
+        "expr": "shock",
+        "pose": "hold",
+        "hold": "locket"
+       }
+      ],
+      "tint": "sunset",
+      "props": [
+       {
+        "kind": "crown",
+        "x": 0.5,
+        "y": 0.32,
+        "s": 2
+       }
+      ],
+      "fx": [
+       "sparkle"
+      ],
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 6.7
+    }
+   ]
+  },
+  {
+   "id": "s48",
+   "t0": 292.1,
+   "dur": 3.7,
+   "voice_at": 292.2,
+   "callouts": [],
+   "voice_dur": 3.45,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "cafeteria",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.4,
+        "expr": "surprised",
+        "pose": "hold",
+        "hold": "locket"
+       },
+       {
+        "who": "pell",
+        "x": 0.72,
+        "expr": "worried",
+        "pose": "idle",
+        "face": -1
+       }
+      ],
+      "tint": "sunset",
+      "at": [
+       "smiling"
+      ],
+      "zoom": 1.0,
+      "style": "box",
+      "_t": [
+       2.44
+      ]
+     },
+     "end": 3.7
+    }
+   ]
+  },
+  {
+   "id": "s49",
+   "t0": 295.8,
+   "dur": 5.35,
+   "voice_at": 295.9,
+   "callouts": [],
+   "voice_dur": 5.1,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "cafeteria",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.38,
+        "expr": "cry",
+        "pose": "idle",
+        "talk": true
+       },
+       {
+        "who": "pell",
+        "x": 0.68,
+        "expr": "sad",
+        "pose": "idle",
+        "face": -1
+       }
+      ],
+      "tint": "sunset",
+      "bubble": {
+       "who": 0,
+       "text": "It's my fault.",
+       "at": 0
+      },
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 5.35
+    }
+   ]
+  },
+  {
+   "id": "s50",
+   "t0": 301.15,
+   "dur": 7.325,
+   "voice_at": 301.25,
+   "callouts": [],
+   "voice_dur": 7.075,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "cafeteria",
+      "chars": [
+       {
+        "who": "pell",
+        "x": 0.55,
+        "expr": "normal",
+        "pose": "sit"
+       }
+      ],
+      "tint": "sunset",
+      "at": [
+       "pats"
+      ],
+      "zoom": 1.0,
+      "style": "box",
+      "_t": [
+       5.359999999999999
+      ]
+     },
+     "end": 7.325
+    }
+   ]
+  },
+  {
+   "id": "s51",
+   "t0": 308.475,
+   "dur": 8.1,
+   "voice_at": 308.575,
+   "callouts": [],
+   "voice_dur": 7.85,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "night",
+      "chars": [
+       {
+        "who": "pell",
+        "x": 0.5,
+        "expr": "normal",
+        "pose": "idle",
+        "talk": true
+       }
+      ],
+      "props": [
+       {
+        "kind": "crown",
+        "x": 0.5,
+        "y": 0.22,
+        "s": 1.8
+       }
+      ],
+      "fx": [
+       "sparkle"
+      ],
+      "caption": [
+       [
+        "QUEEN OF",
+        "w"
+       ],
+       [
+        "VALLORIA",
+        "y"
+       ]
+      ],
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 8.1
+    }
+   ]
+  },
+  {
+   "id": "s52",
+   "t0": 316.575,
+   "dur": 7.625,
+   "voice_at": 316.675,
+   "callouts": [],
+   "voice_dur": 7.375,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "park",
+      "chars": [
+       {
+        "who": "pell",
+        "x": 0.5,
+        "expr": "happy",
+        "pose": "idle",
+        "talk": true
+       }
+      ],
+      "fx": [
+       "sparkle"
+      ],
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 7.625
+    }
+   ]
+  },
+  {
+   "id": "s53",
+   "t0": 324.2,
+   "dur": 8.8,
+   "voice_at": 324.3,
+   "callouts": [],
+   "voice_dur": 8.55,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "kitchen",
+      "chars": [
+       {
+        "who": "pell",
+        "x": 0.5,
+        "expr": "happy",
+        "pose": "hold",
+        "hold": "pot"
+       }
+      ],
+      "props": [
+       {
+        "kind": "pot",
+        "x": 0.75,
+        "y": 0.75,
+        "s": 2.8
+       }
+      ],
+      "at": [
+       "kitchen"
+      ],
+      "zoom": 1.0,
+      "style": "box",
+      "_t": [
+       7.52
+      ]
+     },
+     "end": 8.8
+    }
+   ]
+  },
+  {
+   "id": "s54",
+   "t0": 333.0,
+   "dur": 7.975,
+   "voice_at": 333.1,
+   "callouts": [],
+   "voice_dur": 7.725,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "night",
+      "chars": [
+       {
+        "who": "pell",
+        "x": 0.5,
+        "expr": "proud",
+        "pose": "idle",
+        "talk": true
+       }
+      ],
+      "props": [
+       {
+        "kind": "crown",
+        "x": 0.25,
+        "y": 0.4,
+        "s": 1.2
+       }
+      ],
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 7.975
+    }
+   ]
+  },
+  {
+   "id": "s55",
+   "t0": 340.975,
+   "dur": 7.55,
+   "voice_at": 341.075,
+   "callouts": [],
+   "voice_dur": 7.3,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "cafeteria",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.35,
+        "expr": "surprised",
+        "pose": "idle",
+        "talk": true
+       },
+       {
+        "who": "pell",
+        "x": 0.65,
+        "expr": "normal",
+        "pose": "shrug",
+        "face": -1
+       }
+      ],
+      "tint": "sunset",
+      "bubble": {
+       "who": 1,
+       "text": "I wanted them to see the food.",
+       "at": 0
+      },
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 7.55
+    }
+   ]
+  },
+  {
+   "id": "s56",
+   "t0": 348.525,
+   "dur": 8.575,
+   "voice_at": 348.625,
+   "callouts": [],
+   "voice_dur": 8.325,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "cafeteria",
+      "chars": [
+       {
+        "who": "pell",
+        "x": 0.62,
+        "expr": "shy",
+        "pose": "idle",
+        "face": -1,
+        "talk": true
+       },
+       {
+        "who": "kai",
+        "x": 0.35,
+        "expr": "shock",
+        "pose": "idle",
+        "blush": true
+       }
+      ],
+      "tint": "sunset",
+      "bubble": {
+       "who": 0,
+       "text": "Every single day.",
+       "at": 0
+      },
+      "fx": [
+       "hearts"
+      ],
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 8.575
+    }
+   ]
+  },
+  {
+   "id": "s57",
+   "t0": 357.1,
+   "dur": 10.35,
+   "voice_at": 357.2,
+   "callouts": [],
+   "voice_dur": 10.1,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "cafeteria",
+      "chars": [
+       {
+        "who": "pell",
+        "x": 0.6,
+        "expr": "worried",
+        "pose": "idle",
+        "talk": true
+       }
+      ],
+      "tint": "sunset",
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 10.35
+    }
+   ]
+  },
+  {
+   "id": "s58",
+   "t0": 367.45,
+   "dur": 6.575,
+   "voice_at": 367.55,
+   "callouts": [],
+   "voice_dur": 6.325,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "cafeteria",
+      "chars": [
+       {
+        "who": "pell",
+        "x": 0.6,
+        "expr": "sad",
+        "pose": "idle",
+        "fx": [
+         "gloom"
+        ]
+       }
+      ],
+      "tint": "sunset",
+      "cam": {
+       "zoom": 1.2,
+       "y": 0.45
+      },
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 6.575
+    }
+   ]
+  },
+  {
+   "id": "s59",
+   "t0": 374.025,
+   "dur": 7.425,
+   "voice_at": 374.125,
+   "callouts": [],
+   "voice_dur": 7.175,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "cafeteria",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.45,
+        "expr": "determined",
+        "pose": "hips"
+       }
+      ],
+      "tint": "sunset",
+      "fx": [
+       "sparkle"
+      ],
+      "caption": [
+       [
+        "NEXT",
+        "w"
+       ],
+       [
+        "SATURDAY",
+        "y"
+       ]
+      ],
+      "at": [
+       "idea"
+      ],
+      "zoom": 1.0,
+      "style": "box",
+      "_t": [
+       3.7399999999999998
+      ]
+     },
+     "end": 7.425
+    }
+   ]
+  },
+  {
+   "id": "s60",
+   "t0": 381.45,
+   "dur": 3.775,
+   "voice_at": 381.55,
+   "callouts": [],
+   "voice_dur": 3.525,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "cafeteria",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.38,
+        "expr": "smirk",
+        "pose": "point",
+        "talk": true
+       },
+       {
+        "who": "pell",
+        "x": 0.66,
+        "expr": "surprised",
+        "pose": "idle",
+        "face": -1,
+        "fx": [
+         "question"
+        ]
+       }
+      ],
+      "tint": "sunset",
+      "bubble": {
+       "who": 0,
+       "text": "What if Valloria came to YOU?",
+       "at": 0
+      },
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 3.775
+    }
+   ]
+  },
+  {
+   "id": "s61",
+   "t0": 385.225,
+   "dur": 8.55,
+   "voice_at": 385.325,
+   "callouts": [],
+   "voice_dur": 8.3,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "kitchen",
+      "chars": [
+       {
+        "who": "pell",
+        "x": 0.6,
+        "expr": "determined",
+        "pose": "hold",
+        "hold": "pot"
+       },
+       {
+        "who": "kai",
+        "x": 0.3,
+        "expr": "happy",
+        "pose": "up"
+       }
+      ],
+      "props": [
+       {
+        "kind": "pot",
+        "x": 0.82,
+        "y": 0.75,
+        "s": 2.8
+       }
+      ],
+      "title": "THE PLAN",
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 8.55
+    }
+   ]
+  },
+  {
+   "id": "s62",
+   "t0": 393.775,
+   "dur": 9.0,
+   "voice_at": 393.875,
+   "callouts": [],
+   "voice_dur": 8.75,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "kitchen",
+      "chars": [
+       {
+        "who": "ollie",
+        "x": 0.3,
+        "expr": "cry",
+        "pose": "hold",
+        "hold": "book"
+       },
+       {
+        "who": "kai",
+        "x": 0.6,
+        "expr": "happy",
+        "pose": "idle",
+        "face": -1
+       }
+      ],
+      "title": "MONDAY TO FRIDAY",
+      "props": [
+       {
+        "kind": "pot",
+        "x": 0.85,
+        "y": 0.75,
+        "s": 2.8
+       }
+      ],
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 9.0
+    }
+   ]
+  },
+  {
+   "id": "s63",
+   "t0": 402.775,
+   "dur": 8.025,
+   "voice_at": 402.875,
+   "callouts": [],
+   "voice_dur": 7.775,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "kitchen",
+      "chars": [
+       {
+        "who": "pell",
+        "x": 0.62,
+        "expr": "talk",
+        "pose": "point",
+        "face": -1,
+        "talk": true
+       },
+       {
+        "who": "kai",
+        "x": 0.32,
+        "expr": "happy",
+        "pose": "hold",
+        "hold": "milk"
+       }
+      ],
+      "bubble": {
+       "who": 0,
+       "text": "Never rush the soup.",
+       "at": 0
+      },
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 8.025
+    }
+   ]
+  },
+  {
+   "id": "s64",
+   "t0": 410.8,
+   "dur": 4.65,
+   "voice_at": 410.9,
+   "callouts": [],
+   "voice_dur": 4.4,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "kitchen",
+      "chars": [
+       {
+        "who": "pell",
+        "x": 0.6,
+        "expr": "smirk",
+        "pose": "idle",
+        "face": -1,
+        "talk": true
+       },
+       {
+        "who": "kai",
+        "x": 0.35,
+        "expr": "surprised",
+        "pose": "idle",
+        "fx": [
+         "question"
+        ]
+       }
+      ],
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 4.65
+    }
+   ]
+  },
+  {
+   "id": "s65",
+   "t0": 415.45,
+   "dur": 7.925,
+   "voice_at": 415.55,
+   "callouts": [],
+   "voice_dur": 7.675,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "kitchen",
+      "chars": [
+       {
+        "who": "pell",
+        "x": 0.62,
+        "expr": "happy",
+        "pose": "idle",
+        "face": -1
+       },
+       {
+        "who": "ollie",
+        "x": 0.32,
+        "expr": "proud",
+        "pose": "up",
+        "fx": [
+         "sparkle"
+        ]
+       }
+      ],
+      "fx": [
+       "confetti"
+      ],
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 7.925
+    }
+   ]
+  },
+  {
+   "id": "s66",
+   "t0": 423.375,
+   "dur": 7.25,
+   "voice_at": 423.475,
+   "callouts": [],
+   "voice_dur": 7.0,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "bedroom",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.5,
+        "expr": "determined",
+        "pose": "hold",
+        "hold": "laptop"
+       }
+      ],
+      "tint": "night",
+      "fx": [
+       "sparkle"
+      ],
+      "at": [
+       "email"
+      ],
+      "zoom": 1.0,
+      "style": "box",
+      "_t": [
+       2.6
+      ]
+     },
+     "end": 7.25
+    }
+   ]
+  },
+  {
+   "id": "s67",
+   "t0": 430.625,
+   "dur": 7.55,
+   "voice_at": 430.725,
+   "callouts": [],
+   "voice_dur": 7.3,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "gym",
+      "chars": [
+       {
+        "who": "kid1",
+        "x": 0.15,
+        "expr": "happy",
+        "pose": "idle"
+       },
+       {
+        "who": "mom",
+        "x": 0.35,
+        "expr": "happy",
+        "pose": "idle"
+       },
+       {
+        "who": "kid2",
+        "x": 0.6,
+        "expr": "happy",
+        "pose": "idle"
+       },
+       {
+        "who": "dad",
+        "x": 0.85,
+        "expr": "happy",
+        "pose": "idle",
+        "face": -1
+       }
+      ],
+      "title": "SATURDAY \u00b7 WINTER FAIR",
+      "fx": [
+       "confetti"
+      ],
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 7.55
+    }
+   ]
+  },
+  {
+   "id": "s68",
+   "t0": 438.175,
+   "dur": 8.125,
+   "voice_at": 438.275,
+   "callouts": [],
+   "voice_dur": 7.875,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "gym",
+      "chars": [
+       {
+        "who": "brick",
+        "x": 0.3,
+        "expr": "worried",
+        "pose": "idle"
+       },
+       {
+        "who": "zara",
+        "x": 0.7,
+        "expr": "worried",
+        "pose": "idle",
+        "face": -1
+       }
+      ],
+      "props": [
+       {
+        "kind": "sign",
+        "x": 0.5,
+        "y": 0.22,
+        "s": 1.6,
+        "text": "$100 / $5,000",
+        "fg": [
+         230,
+         70,
+         80
+        ]
+       }
+      ],
+      "at": [
+       "thermometer"
+      ],
+      "zoom": 1.0,
+      "style": "box",
+      "_t": [
+       5.38
+      ]
+     },
+     "end": 8.125
+    }
+   ]
+  },
+  {
+   "id": "s69",
+   "t0": 446.3,
+   "dur": 5.225,
+   "voice_at": 446.4,
+   "callouts": [],
+   "voice_dur": 4.975,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "gym",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.4,
+        "expr": "sad",
+        "pose": "idle"
+       },
+       {
+        "who": "pell",
+        "x": 0.68,
+        "expr": "sad",
+        "pose": "idle",
+        "face": -1
+       }
+      ],
+      "props": [
+       {
+        "kind": "pot",
+        "x": 0.55,
+        "y": 0.86,
+        "s": 2.8
+       }
+      ],
+      "fx": [
+       "gloom"
+      ],
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 5.225
+    }
+   ]
+  },
+  {
+   "id": "s70",
+   "t0": 451.525,
+   "dur": 5.9,
+   "voice_at": 451.625,
+   "callouts": [],
+   "voice_dur": 5.65,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "gym",
+      "chars": [
+       {
+        "who": "pell",
+        "x": 0.6,
+        "expr": "sad",
+        "pose": "idle",
+        "talk": true,
+        "face": -1
+       },
+       {
+        "who": "kai",
+        "x": 0.35,
+        "expr": "cry",
+        "pose": "idle"
+       }
+      ],
+      "bubble": {
+       "who": 0,
+       "text": "I should go.",
+       "at": 0
+      },
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 5.9
+    }
+   ]
+  },
+  {
+   "id": "s71",
+   "t0": 457.425,
+   "dur": 2.925,
+   "voice_at": 457.525,
+   "callouts": [],
+   "voice_dur": 2.675,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "gym",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.5,
+        "expr": "shock",
+        "pose": "up",
+        "fx": [
+         "exclaim"
+        ]
+       }
+      ],
+      "fx": [
+       "gasp"
+      ],
+      "cam": {
+       "zoom": 1.2,
+       "move": "snap",
+       "at": 0
+      },
+      "at": [
+       "doors"
+      ],
+      "zoom": 1.0,
+      "style": "box",
+      "_t": [
+       1.12
+      ]
+     },
+     "end": 2.925
+    }
+   ]
+  },
+  {
+   "id": "s72",
+   "t0": 460.35,
+   "dur": 11.2,
+   "voice_at": 460.45,
+   "callouts": [],
+   "voice_dur": 10.95,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "gym",
+      "chars": [
+       {
+        "who": "envoy",
+        "x": 0.4,
+        "expr": "proud",
+        "pose": "idle"
+       },
+       {
+        "who": "kid1",
+        "x": 0.65,
+        "expr": "happy",
+        "pose": "up"
+       },
+       {
+        "who": "kid3",
+        "x": 0.85,
+        "expr": "happy",
+        "pose": "up"
+       }
+      ],
+      "fx": [
+       "confetti",
+       "sparkle"
+      ],
+      "at": [
+       "Edmund",
+       "trumpet"
+      ],
+      "zoom": 1.0,
+      "style": "box",
+      "_t": [
+       0.92,
+       4.239999999999999
+      ]
+     },
+     "end": 11.2
+    }
+   ]
+  },
+  {
+   "id": "s73",
+   "t0": 471.55,
+   "dur": 4.9,
+   "voice_at": 471.65,
+   "callouts": [],
+   "voice_dur": 4.65,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "gym",
+      "chars": [
+       {
+        "who": "envoy",
+        "x": 0.5,
+        "expr": "talk",
+        "pose": "idle",
+        "talk": true
+       }
+      ],
+      "cam": {
+       "zoom": 1.25,
+       "y": 0.42
+      },
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 4.9
+    }
+   ]
+  },
+  {
+   "id": "s74",
+   "t0": 476.45,
+   "dur": 8.425,
+   "voice_at": 476.55,
+   "callouts": [],
+   "voice_dur": 8.175,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "gym",
+      "chars": [
+       {
+        "who": "envoy",
+        "x": 0.35,
+        "expr": "proud",
+        "pose": "point",
+        "talk": true
+       },
+       {
+        "who": "pell",
+        "x": 0.68,
+        "expr": "shock",
+        "pose": "idle",
+        "face": -1
+       }
+      ],
+      "bubble": {
+       "who": 0,
+       "text": "Queen Margarethe of Valloria!",
+       "kind": "shout",
+       "at": 0
+      },
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 8.425
+    }
+   ]
+  },
+  {
+   "id": "s75",
+   "t0": 484.875,
+   "dur": 7.45,
+   "voice_at": 484.975,
+   "callouts": [],
+   "voice_dur": 7.2,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "gym",
+      "chars": [
+       {
+        "who": "pell",
+        "x": 0.5,
+        "expr": "scared",
+        "pose": "idle"
+       }
+      ],
+      "fx": [
+       "spot"
+      ],
+      "cam": {
+       "zoom": 1.3,
+       "y": 0.42,
+       "move": "push"
+      },
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 7.45
+    }
+   ]
+  },
+  {
+   "id": "s76",
+   "t0": 492.325,
+   "dur": 4.65,
+   "voice_at": 492.425,
+   "callouts": [],
+   "voice_dur": 4.4,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "gym",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.5,
+        "expr": "determined",
+        "pose": "up",
+        "dy": -0.05
+       }
+      ],
+      "cam": {
+       "zoom": 1.15
+      },
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 4.65
+    }
+   ]
+  },
+  {
+   "id": "s77",
+   "t0": 496.975,
+   "dur": 6.925,
+   "voice_at": 497.075,
+   "callouts": [],
+   "voice_dur": 6.675,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "gym",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.5,
+        "expr": "determined",
+        "pose": "up",
+        "talk": true,
+        "dy": -0.05
+       }
+      ],
+      "bubble": {
+       "who": 0,
+       "text": "FIVE DOLLARS A BOWL!",
+       "kind": "shout",
+       "at": 0
+      },
+      "fx": [
+       "speed"
+      ],
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 6.925
+    }
+   ]
+  },
+  {
+   "id": "s78",
+   "t0": 503.9,
+   "dur": 9.35,
+   "voice_at": 504.0,
+   "callouts": [],
+   "voice_dur": 9.1,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "gym",
+      "chars": [
+       {
+        "who": "brick",
+        "x": 0.35,
+        "expr": "shy",
+        "pose": "idle",
+        "talk": true
+       },
+       {
+        "who": "pell",
+        "x": 0.66,
+        "expr": "surprised",
+        "pose": "idle",
+        "face": -1
+       }
+      ],
+      "props": [
+       {
+        "kind": "pot",
+        "x": 0.52,
+        "y": 0.86,
+        "s": 2.8
+       }
+      ],
+      "bubble": {
+       "who": 0,
+       "text": "...Please. Your Majesty.",
+       "at": 0
+      },
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 9.35
+    }
+   ]
+  },
+  {
+   "id": "s79",
+   "t0": 513.25,
+   "dur": 6.425,
+   "voice_at": 513.35,
+   "callouts": [],
+   "voice_dur": 6.175,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "gym",
+      "chars": [
+       {
+        "who": "brick",
+        "x": 0.5,
+        "expr": "shock",
+        "pose": "up",
+        "fx": [
+         "sparkle"
+        ]
+       }
+      ],
+      "cam": {
+       "zoom": 1.2,
+       "move": "snap",
+       "at": 0
+      },
+      "bubble": {
+       "who": 0,
+       "text": "BEST. THING. EVER.",
+       "kind": "shout",
+       "at": 0
+      },
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 6.425
+    }
+   ]
+  },
+  {
+   "id": "s80",
+   "t0": 519.675,
+   "dur": 7.4,
+   "voice_at": 519.775,
+   "callouts": [],
+   "voice_dur": 7.15,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "gym",
+      "chars": [
+       {
+        "who": "kid1",
+        "x": 0.15,
+        "expr": "happy",
+        "pose": "hold",
+        "hold": "tray"
+       },
+       {
+        "who": "principal",
+        "x": 0.38,
+        "expr": "happy",
+        "pose": "hold",
+        "hold": "tray"
+       },
+       {
+        "who": "kid2",
+        "x": 0.6,
+        "expr": "happy",
+        "pose": "idle"
+       },
+       {
+        "who": "pell",
+        "x": 0.85,
+        "expr": "happy",
+        "pose": "idle",
+        "face": -1
+       }
+      ],
+      "fx": [
+       "confetti"
+      ],
+      "at": [
+       "explodes"
+      ],
+      "zoom": 1.0,
+      "style": "box",
+      "_t": [
+       0.74
+      ]
+     },
+     "end": 7.4
+    }
+   ]
+  },
+  {
+   "id": "s81",
+   "t0": 527.075,
+   "dur": 9.8,
+   "voice_at": 527.175,
+   "callouts": [],
+   "voice_dur": 9.55,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "gym",
+      "chars": [
+       {
+        "who": "zara",
+        "x": 0.5,
+        "expr": "happy",
+        "pose": "hold",
+        "hold": "phone"
+       }
+      ],
+      "fx": [
+       "sparkle",
+       "confetti"
+      ],
+      "caption": [
+       [
+        "OUR LUNCH LADY",
+        "w"
+       ],
+       [
+        "IS A QUEEN!",
+        "y"
+       ]
+      ],
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 9.8
+    }
+   ]
+  },
+  {
+   "id": "s82",
+   "t0": 536.875,
+   "dur": 6.8,
+   "voice_at": 536.975,
+   "callouts": [],
+   "voice_dur": 6.55,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "gym",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.3,
+        "expr": "happy",
+        "pose": "up"
+       },
+       {
+        "who": "ollie",
+        "x": 0.7,
+        "expr": "happy",
+        "pose": "up",
+        "face": -1
+       }
+      ],
+      "props": [
+       {
+        "kind": "sign",
+        "x": 0.5,
+        "y": 0.22,
+        "s": 1.6,
+        "text": "$6,240 / $5,000",
+        "fg": [
+         40,
+         160,
+         90
+        ]
+       }
+      ],
+      "fx": [
+       "confetti"
+      ],
+      "at": [
+       "past"
+      ],
+      "zoom": 1.0,
+      "style": "box",
+      "_t": [
+       5.4799999999999995
+      ]
+     },
+     "end": 6.8
+    }
+   ]
+  },
+  {
+   "id": "s83",
+   "t0": 543.675,
+   "dur": 8.075,
+   "voice_at": 543.775,
+   "callouts": [],
+   "voice_dur": 7.825,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "gym",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.5,
+        "expr": "proud",
+        "pose": "up"
+       }
+      ],
+      "caption": [
+       [
+        "$6,240",
+        "y"
+       ],
+       [
+        "GYM SAVED!",
+        "w"
+       ]
+      ],
+      "fx": [
+       "confetti",
+       "sparkle"
+      ],
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 8.075
+    }
+   ]
+  },
+  {
+   "id": "s84",
+   "t0": 551.75,
+   "dur": 7.8,
+   "voice_at": 551.85,
+   "callouts": [],
+   "voice_dur": 7.55,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "gym",
+      "chars": [
+       {
+        "who": "pell",
+        "x": 0.62,
+        "expr": "happy",
+        "pose": "idle",
+        "face": -1
+       },
+       {
+        "who": "kai",
+        "x": 0.35,
+        "expr": "surprised",
+        "pose": "idle"
+       }
+      ],
+      "tint": "sunset",
+      "fx": [
+       "sparkle"
+      ],
+      "at": [
+       "smiles"
+      ],
+      "zoom": 1.0,
+      "style": "box",
+      "_t": [
+       6.4799999999999995
+      ]
+     },
+     "end": 7.8
+    }
+   ]
+  },
+  {
+   "id": "s85",
+   "t0": 559.55,
+   "dur": 6.125,
+   "voice_at": 559.65,
+   "callouts": [],
+   "voice_dur": 5.875,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "gym",
+      "chars": [
+       {
+        "who": "pell",
+        "x": 0.62,
+        "expr": "proud",
+        "pose": "point",
+        "face": -1,
+        "talk": true
+       },
+       {
+        "who": "kai",
+        "x": 0.38,
+        "expr": "shy",
+        "pose": "idle",
+        "dy": 0.06,
+        "scale": 0.85
+       }
+      ],
+      "tint": "sunset",
+      "bubble": {
+       "who": 0,
+       "text": "Kneel.",
+       "at": 0
+      },
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 6.125
+    }
+   ]
+  },
+  {
+   "id": "s86",
+   "t0": 565.675,
+   "dur": 5.05,
+   "voice_at": 565.775,
+   "callouts": [],
+   "voice_dur": 4.8,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "gym",
+      "chars": [
+       {
+        "who": "pell",
+        "x": 0.62,
+        "expr": "proud",
+        "pose": "point",
+        "face": -1,
+        "talk": true
+       },
+       {
+        "who": "kai",
+        "x": 0.38,
+        "expr": "happy",
+        "pose": "idle",
+        "dy": 0.06,
+        "scale": 0.85
+       }
+      ],
+      "tint": "sunset",
+      "caption": [
+       [
+        "ROYAL",
+        "y"
+       ],
+       [
+        "TASTE TESTER",
+        "w"
+       ]
+      ],
+      "fx": [
+       "sparkle"
+      ],
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 5.05
+    }
+   ]
+  },
+  {
+   "id": "s87",
+   "t0": 570.725,
+   "dur": 5.75,
+   "voice_at": 570.825,
+   "callouts": [],
+   "voice_dur": 5.5,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "gym",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.35,
+        "expr": "surprised",
+        "pose": "idle",
+        "talk": true
+       },
+       {
+        "who": "pell",
+        "x": 0.65,
+        "expr": "smirk",
+        "pose": "idle",
+        "face": -1
+       }
+      ],
+      "tint": "sunset",
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 5.75
+    }
+   ]
+  },
+  {
+   "id": "s88",
+   "t0": 576.475,
+   "dur": 4.975,
+   "voice_at": 576.575,
+   "callouts": [],
+   "voice_dur": 4.725,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "night",
+      "chars": [
+       {
+        "who": "pell",
+        "x": 0.5,
+        "expr": "happy",
+        "pose": "idle",
+        "talk": true
+       }
+      ],
+      "fx": [
+       "hearts"
+      ],
+      "bubble": {
+       "who": 0,
+       "text": "The person you're cooking for.",
+       "at": 0
+      },
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 4.975
+    }
+   ]
+  },
+  {
+   "id": "s89",
+   "t0": 581.45,
+   "dur": 6.625,
+   "voice_at": 581.55,
+   "callouts": [],
+   "voice_dur": 6.375,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "cafeteria",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.3,
+        "expr": "happy",
+        "pose": "hold",
+        "hold": "tray"
+       },
+       {
+        "who": "pell",
+        "x": 0.74,
+        "expr": "happy",
+        "pose": "idle",
+        "face": -1
+       }
+      ],
+      "props": [
+       {
+        "kind": "counter",
+        "x": 0.74,
+        "y": 0.86,
+        "s": 1.6,
+        "w": 9,
+        "front": true
+       }
+      ],
+      "title": "MONDAY \u00b7 12:00 PM",
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 6.625
+    }
+   ]
+  },
+  {
+   "id": "s90",
+   "t0": 588.075,
+   "dur": 2.725,
+   "voice_at": 588.175,
+   "callouts": [],
+   "voice_dur": 2.475,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "cafeteria",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.3,
+        "expr": "happy",
+        "pose": "up"
+       },
+       {
+        "who": "pell",
+        "x": 0.74,
+        "expr": "happy",
+        "pose": "idle",
+        "face": -1
+       }
+      ],
+      "props": [
+       {
+        "kind": "counter",
+        "x": 0.74,
+        "y": 0.86,
+        "s": 1.6,
+        "w": 9,
+        "front": true
+       },
+       {
+        "kind": "sign",
+        "x": 0.5,
+        "y": 0.14,
+        "s": 1.0,
+        "text": "SECONDS FOR ANYONE WHO SAYS THANK YOU",
+        "fg": [
+         40,
+         150,
+         90
+        ]
+       }
+      ],
+      "fx": [
+       "confetti"
+      ],
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 2.725
+    }
+   ]
+  },
+  {
+   "id": "s91",
+   "t0": 590.8,
+   "dur": 8.95,
+   "voice_at": 590.9,
+   "callouts": [],
+   "voice_dur": 8.7,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "cafeteria",
+      "chars": [
+       {
+        "who": "brick",
+        "x": 0.35,
+        "expr": "happy",
+        "pose": "hold",
+        "hold": "tray",
+        "talk": true
+       },
+       {
+        "who": "ollie",
+        "x": 0.65,
+        "expr": "happy",
+        "pose": "hold",
+        "hold": "tray",
+        "face": -1
+       }
+      ],
+      "bubble": {
+       "who": 0,
+       "text": "Thank you! Thank you!",
+       "at": 0
+      },
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 8.95
+    }
+   ]
+  },
+  {
+   "id": "s92",
+   "t0": 599.75,
+   "dur": 6.875,
+   "voice_at": 599.85,
+   "callouts": [],
+   "voice_dur": 6.625,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "bedroom",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.5,
+        "expr": "surprised",
+        "pose": "hold",
+        "hold": "letter"
+       }
+      ],
+      "tint": "night",
+      "props": [
+       {
+        "kind": "crown",
+        "x": 0.72,
+        "y": 0.42,
+        "s": 1.0
+       }
+      ],
+      "fx": [
+       "sparkle"
+      ],
+      "at": [
+       "letter"
+      ],
+      "zoom": 1.0,
+      "style": "box",
+      "_t": [
+       2.7399999999999998
+      ]
+     },
+     "end": 6.875
+    }
+   ]
+  },
+  {
+   "id": "s93",
+   "t0": 606.625,
+   "dur": 10.5,
+   "voice_at": 606.725,
+   "callouts": [],
+   "voice_dur": 10.25,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "bedroom",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.5,
+        "expr": "shock",
+        "pose": "up",
+        "hold": "letter",
+        "fx": [
+         "exclaim"
+        ]
+       }
+      ],
+      "tint": "night",
+      "caption": [
+       [
+        "YOU'RE INVITED",
+        "y"
+       ],
+       [
+        "TO A KINGDOM",
+        "w"
+       ]
+      ],
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 10.5
+    }
+   ]
+  },
+  {
+   "id": "s94",
+   "t0": 617.125,
+   "dur": 6.425,
+   "voice_at": 617.225,
+   "callouts": [],
+   "voice_dur": 6.175,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "schoolfront",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.38,
+        "expr": "happy",
+        "pose": "wave"
+       },
+       {
+        "who": "pell",
+        "x": 0.62,
+        "expr": "happy",
+        "pose": "wave",
+        "face": -1
+       }
+      ],
+      "tint": "sunset",
+      "fx": [
+       "sparkle"
+      ],
+      "caption": [
+       [
+        "WOULD YOU",
+        "w"
+       ],
+       [
+        "KEEP HER SECRET?",
+        "y"
+       ]
+      ],
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 6.425
+    }
+   ]
+  },
+  {
+   "id": "s95",
+   "t0": 623.55,
+   "dur": 5.525,
+   "voice_at": 623.65,
+   "callouts": [],
+   "voice_dur": 5.275,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "card",
+      "lines": [
+       [
+        "PLOT TWIST",
+        "y"
+       ],
+       [
+        "YOU",
+        "w"
+       ],
+       [
+        "SUBSCRIBE",
+        "r"
+       ]
+      ],
+      "char": "kai",
+      "expr": "happy",
+      "pose": "wave",
+      "zoom": 1.0,
+      "style": "box"
+     },
+     "end": 5.525
+    }
+   ]
+  }
+ ]
+}

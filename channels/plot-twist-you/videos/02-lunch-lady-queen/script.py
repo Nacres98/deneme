@@ -23,7 +23,7 @@ def CARD(text, lines, **kw):
 
 
 COUNTER = {"kind": "counter", "x": 0.74, "y": 0.86, "s": 1.6, "w": 9, "front": True}
-NOSEC = {"kind": "sign", "x": 0.74, "y": 0.2, "s": 1.6, "text": "NO SECONDS!"}
+NOSEC = {"kind": "sign", "x": 0.5, "y": 0.14, "s": 1.4, "text": "NO SECONDS!"}
 LINE = [COUNTER, NOSEC]
 
 
@@ -39,7 +39,7 @@ S("But every day, she secretly gave extra fries to just one kid. You.",
   "cafeteria", [C("kai", 0.3, "surprised", "hold", hold="tray"), C("pell", 0.74, "normal", "idle", face=-1)], props=LINE,
   caption=[["GAVE EXTRA FRIES", "w"], ["TO ONLY YOU?", "r"]])
 S("And then one afternoon, you saw a long black limousine waiting for her behind the school.",
-  "street", [C("kai", 0.2, "shock", "up", fx=["exclaim"])], props=[{"kind": "limo", "x": 0.62, "y": 0.86, "s": 1.6}], cam=dict(zoom=1.1, move="snap", at=0), at=["limousine"])
+  "street", [C("kai", 0.2, "shock", "up", fx=["exclaim"])], props=[{"kind": "limo", "x": 0.62, "y": 0.9, "s": 2.6}], cam=dict(zoom=1.1, move="snap", at=0), at=["limousine"])
 S("So stay until the very end, because the lunch lady is hiding a secret as big as a castle.",
   "schoolfront", [C("kai", 0.5, "determined", "hips")], fx=["sparkle"], cam=dict(zoom=1.1, move="pull"))
 CARD("You're Kai. And at Maple Grove Middle, you are about to learn that nobody is only what they seem.",
@@ -47,7 +47,7 @@ CARD("You're Kai. And at Maple Grove Middle, you are about to learn that nobody 
 
 # ---------------------------------------------------------------- setup
 lunch([C("pell", 0.74, "angry", "cross")], text="This is Ms. Pell. She has run the Maple Grove lunch line for eleven years.",
-      title="THE LUNCH LINE · 12:00 PM", at=["Pell"])
+      title="THE LUNCH LINE · 12:00 PM")
 lunch([C("kid1", 0.2, "scared", "hold", hold="tray"), C("pell", 0.74, "angry", "point", face=-1)],
       text="She has one rule, and it's painted on the wall in giant red letters. No seconds. Ever.",
       bubble={"who": 1, "text": "NO SECONDS.", "kind": "shout", "at": 0}, at=["rule"])
@@ -85,7 +85,7 @@ S("You eat every single fry. You do not get poisoned. And it happens again the n
 S("Then, on Thursday, you stay late for art club. When you leave, the parking lot is empty. Except for one thing.",
   "street", [C("kai", 0.2, "normal", "idle")], tint="sunset", title="THURSDAY · 5:40 PM")
 S("A long, shiny, black limousine. With a tiny purple flag on the front.",
-  "street", [C("kai", 0.15, "surprised")], tint="sunset", props=[{"kind": "limo", "x": 0.6, "y": 0.86, "s": 1.6}], cam=dict(zoom=1.15, x=0.6, move="push"), at=["limousine"])
+  "street", [C("kai", 0.15, "surprised")], tint="sunset", props=[{"kind": "limo", "x": 0.6, "y": 0.9, "s": 2.6}], cam=dict(zoom=1.15, x=0.6, move="push"), at=["limousine"])
 S("A tall man in a fancy suit steps out. He has a silver mustache, white gloves, and the straightest back you have ever seen.",
   "street", [C("envoy", 0.62, "normal", "idle", face=-1)], tint="sunset", at=["mustache"], cam=dict(zoom=1.2, x=0.62))
 S("And walking toward him, still in her apron and her paper hat... is Ms. Pell.",
@@ -144,9 +144,9 @@ S("You. The kid who once burned a bowl of cereal.",
 S("After school, you go back to the cafeteria to apologize. The lights are off. Ms. Pell is packing up her things.",
   "cafeteria", [C("pell", 0.65, "sad", "idle")], tint="sunset", title="FRIDAY · 4:10 PM")
 S("Something falls out of her bag and rolls across the floor. A golden locket, with a tiny crown on it.",
-  "cafeteria", [C("kai", 0.35, "surprised", look=0.5)], tint="sunset", props=[{"kind": "locket", "x": 0.55, "y": 0.86, "s": 1.4}], at=["locket"], cam=dict(zoom=1.25, x=0.5, y=0.6))
+  "cafeteria", [C("kai", 0.35, "surprised", look=0.5)], tint="sunset", props=[{"kind": "locket", "x": 0.58, "y": 0.86, "s": 3}], at=["locket"], cam=dict(zoom=1.25, x=0.5, y=0.6))
 S("You pick it up. Inside is an old photo: a young woman in a crown, standing in front of a castle.",
-  "cafeteria", [C("kai", 0.5, "shock", "hold", hold="locket")], tint="sunset", props=[{"kind": "crown", "x": 0.5, "y": 0.32, "s": 2}], fx=["sparkle"], at=["photo"])
+  "cafeteria", [C("kai", 0.5, "shock", "hold", hold="locket")], tint="sunset", props=[{"kind": "crown", "x": 0.5, "y": 0.32, "s": 2}], fx=["sparkle"])
 S("It's Ms. Pell. Forty years younger. And she's smiling.",
   "cafeteria", [C("kai", 0.4, "surprised", "hold", hold="locket"), C("pell", 0.72, "worried", "idle", face=-1)], tint="sunset", at=["smiling"])
 S("\"I'm sorry,\" you say. \"I told my friend, and it spread everywhere. It's my fault.\"",
@@ -159,7 +159,7 @@ S("\"My real name,\" she says, \"is Margarethe. And a long time ago, I was the q
 S("\"It has one castle, two rivers, and nine hundred people. Most of them are farmers. And every one of them can cook.\"",
   "park", [C("pell", 0.5, "happy", "idle", talk=True)], fx=["sparkle"])
 S("\"Being queen meant meetings. Speeches. Waving. So much waving. But the only place I was ever happy was the palace kitchen.\"",
-  "kitchen", [C("pell", 0.5, "happy", "hold", hold="pot")], props=[{"kind": "pot", "x": 0.75, "y": 0.75, "s": 1.6}], at=["kitchen"])
+  "kitchen", [C("pell", 0.5, "happy", "hold", hold="pot")], props=[{"kind": "pot", "x": 0.75, "y": 0.75, "s": 2.8}], at=["kitchen"])
 S("\"So one day, I gave the crown to my little sister. She loves waving. And I came here, to cook for people who are hungry.\"",
   "night", [C("pell", 0.5, "proud", "idle", talk=True)], props=[{"kind": "crown", "x": 0.25, "y": 0.4, "s": 1.2}])
 S("\"Why didn't you tell anyone?\" you ask. She shrugs. \"Because then they would see a queen. I just wanted them to see the food.\"",
@@ -180,9 +180,9 @@ S("\"Ms. Pell,\" you say. \"What if Valloria came to you?\"",
 
 # ---------------------------------------------------------------- the plan
 S("The plan is simple. And completely ridiculous. Ms. Pell will cook her famous Valloria Sunshine Stew for the Winter Fair.",
-  "kitchen", [C("pell", 0.6, "determined", "hold", hold="pot"), C("kai", 0.3, "happy", "up")], props=[{"kind": "pot", "x": 0.82, "y": 0.75, "s": 1.6}], title="THE PLAN")
+  "kitchen", [C("pell", 0.6, "determined", "hold", hold="pot"), C("kai", 0.3, "happy", "up")], props=[{"kind": "pot", "x": 0.82, "y": 0.75, "s": 2.8}], title="THE PLAN")
 S("All week, after school, you and Ollie chop carrots in the cafeteria kitchen. Ollie cries the whole time, but only because of the onions.",
-  "kitchen", [C("ollie", 0.3, "cry", "hold", hold="book"), C("kai", 0.6, "happy", "idle", face=-1)], title="MONDAY TO FRIDAY", props=[{"kind": "pot", "x": 0.85, "y": 0.75, "s": 1.4}])
+  "kitchen", [C("ollie", 0.3, "cry", "hold", hold="book"), C("kai", 0.6, "happy", "idle", face=-1)], title="MONDAY TO FRIDAY", props=[{"kind": "pot", "x": 0.85, "y": 0.75, "s": 2.8}])
 S("Ms. Pell teaches you three royal rules of cooking. Rule one: taste everything. Rule two: never rush the soup.",
   "kitchen", [C("pell", 0.62, "talk", "point", face=-1, talk=True), C("kai", 0.32, "happy", "hold", hold="milk")], bubble={"who": 0, "text": "Never rush the soup.", "at": 0})
 S("\"And rule three?\" you ask. She taps her nose. \"You'll find out.\"",
@@ -198,7 +198,7 @@ S("Saturday. The Winter Fair. The gym is packed with parents, kids, teachers, an
 S("Brick's dunk tank makes forty dollars. Zara's face painting makes sixty. The giant thermometer on the wall barely moves.",
   "gym", [C("brick", 0.3, "worried"), C("zara", 0.7, "worried", face=-1)], props=[{"kind": "sign", "x": 0.5, "y": 0.22, "s": 1.6, "text": "$100 / $5,000", "fg": (230, 70, 80)}], at=["thermometer"])
 S("And your food stand? Empty. Nobody wants stew from the spy lunch lady.",
-  "gym", [C("kai", 0.4, "sad", "idle"), C("pell", 0.68, "sad", "idle", face=-1)], props=[{"kind": "pot", "x": 0.55, "y": 0.86, "s": 1.6}], fx=["gloom"])
+  "gym", [C("kai", 0.4, "sad", "idle"), C("pell", 0.68, "sad", "idle", face=-1)], props=[{"kind": "pot", "x": 0.55, "y": 0.86, "s": 2.8}], fx=["gloom"])
 S("Ms. Pell takes off her apron. \"It was a lovely idea, Kai. But I think I should go.\"",
   "gym", [C("pell", 0.6, "sad", "idle", talk=True, face=-1), C("kai", 0.35, "cry")], bubble={"who": 0, "text": "I should go.", "at": 0})
 S("And that's when the gym doors swing open.",
@@ -216,7 +216,7 @@ S("And then you climb on a chair, and you say the only thing you can think of.",
 S("\"She's not a spy! She's a queen who chose to make our lunch! And her stew is amazing! Five dollars a bowl!\"",
   "gym", [C("kai", 0.5, "determined", "up", talk=True, dy=-0.05)], bubble={"who": 0, "text": "FIVE DOLLARS A BOWL!", "kind": "shout", "at": 0}, fx=["speed"])
 S("For one terrible second, nobody moves. Then Brick walks up, puts five dollars on the table, and mumbles, \"One stew. Please. Your Majesty.\"",
-  "gym", [C("brick", 0.35, "shy", "idle", talk=True), C("pell", 0.66, "surprised", "idle", face=-1)], props=[{"kind": "pot", "x": 0.52, "y": 0.86, "s": 1.4}],
+  "gym", [C("brick", 0.35, "shy", "idle", talk=True), C("pell", 0.66, "surprised", "idle", face=-1)], props=[{"kind": "pot", "x": 0.52, "y": 0.86, "s": 2.8}],
   bubble={"who": 0, "text": "...Please. Your Majesty.", "at": 0})
 S("He takes one bite. His eyes go wide. \"Oh my gosh. This is the best thing I have ever eaten.\"",
   "gym", [C("brick", 0.5, "shock", "up", fx=["sparkle"])], cam=dict(zoom=1.2, move="snap", at=0), bubble={"who": 0, "text": "BEST. THING. EVER.", "kind": "shout", "at": 0})
@@ -247,7 +247,7 @@ lunch([C("kai", 0.3, "happy", "hold", hold="tray"), C("pell", 0.74, "happy", "id
       text="On Monday, there's a new sign in the cafeteria. The old one said, \"No seconds.\" The new one says...",
       props=[COUNTER], title="MONDAY · 12:00 PM")
 lunch([C("kai", 0.3, "happy", "up"), C("pell", 0.74, "happy", "idle", face=-1)], text="\"Seconds for anyone who says thank you.\"",
-      props=[COUNTER, {"kind": "sign", "x": 0.74, "y": 0.2, "s": 1.3, "text": "SECONDS FOR ANYONE WHO SAYS THANK YOU", "fg": (40, 150, 90)}], fx=["confetti"])
+      props=[COUNTER, {"kind": "sign", "x": 0.5, "y": 0.14, "s": 1.0, "text": "SECONDS FOR ANYONE WHO SAYS THANK YOU", "fg": (40, 150, 90)}], fx=["confetti"])
 S("And from then on, the Maple Grove lunch line is the most polite place in the whole state. Brick says thank you four times. Just to be safe.",
   "cafeteria", [C("brick", 0.35, "happy", "hold", hold="tray", talk=True), C("ollie", 0.65, "happy", "hold", hold="tray", face=-1)], bubble={"who": 0, "text": "Thank you! Thank you!", "at": 0})
 S("But that night, there's one more surprise. A letter on your pillow, sealed with purple wax and a tiny crown.",

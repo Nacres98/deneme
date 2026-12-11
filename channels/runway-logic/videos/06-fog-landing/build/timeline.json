@@ -1,5 +1,5 @@
 {
- "total": 206.4150208333333,
+ "total": 206.0650208333333,
  "scenes": [
   {
    "id": "h1",
@@ -126,12 +126,12 @@
   {
    "id": "h3",
    "t0": 12.849,
-   "dur": 6.594,
-   "voice_at": 13.199,
+   "dur": 6.244,
+   "voice_at": 12.849,
    "callouts": [],
    "voice_dur": 5.944,
-   "chapter": "LANDING BLIND",
-   "chapter_new": true,
+   "chapter": null,
+   "chapter_new": false,
    "cut": true,
    "beats": [
     {
@@ -183,7 +183,6 @@
         "at": 1
        }
       ],
-      "chapter": "LANDING BLIND",
       "at": [
        null,
        "diverted"
@@ -194,21 +193,21 @@
       },
       "_t": [
        null,
-       4.67
+       4.32
       ]
      },
-     "end": 6.594312499999999
+     "end": 6.2443124999999995
     }
    ]
   },
   {
    "id": "h4",
-   "t0": 19.444,
+   "t0": 19.094,
    "dur": 3.101,
-   "voice_at": 19.444,
+   "voice_at": 19.094,
    "callouts": [],
    "voice_dur": 2.601,
-   "chapter": "LANDING BLIND",
+   "chapter": null,
    "chapter_new": false,
    "cut": true,
    "beats": [
@@ -264,9 +263,9 @@
   },
   {
    "id": "s01",
-   "t0": 22.544,
+   "t0": 22.194,
    "dur": 8.881,
-   "voice_at": 22.894,
+   "voice_at": 22.544,
    "callouts": [],
    "voice_dur": 8.081,
    "chapter": "THE INVISIBLE RAILS",
@@ -325,9 +324,9 @@
   },
   {
    "id": "s02",
-   "t0": 31.425,
+   "t0": 31.075,
    "dur": 9.041,
-   "voice_at": 31.525,
+   "voice_at": 31.175,
    "callouts": [],
    "voice_dur": 8.591,
    "chapter": "THE INVISIBLE RAILS",
@@ -387,9 +386,9 @@
   },
   {
    "id": "s03",
-   "t0": 40.466,
+   "t0": 40.116,
    "dur": 9.506,
-   "voice_at": 40.566,
+   "voice_at": 40.216,
    "callouts": [],
    "voice_dur": 9.056,
    "chapter": "THE INVISIBLE RAILS",
@@ -458,9 +457,9 @@
   },
   {
    "id": "s03b",
-   "t0": 49.972,
+   "t0": 49.622,
    "dur": 7.648,
-   "voice_at": 50.072,
+   "voice_at": 49.722,
    "callouts": [],
    "voice_dur": 7.198,
    "chapter": "THE INVISIBLE RAILS",
@@ -516,9 +515,9 @@
   },
   {
    "id": "s04",
-   "t0": 57.62,
+   "t0": 57.27,
    "dur": 8.159,
-   "voice_at": 57.72,
+   "voice_at": 57.37,
    "callouts": [],
    "voice_dur": 7.709,
    "chapter": "THE INVISIBLE RAILS",
@@ -573,9 +572,9 @@
   },
   {
    "id": "s05",
-   "t0": 65.779,
+   "t0": 65.429,
    "dur": 6.348,
-   "voice_at": 65.879,
+   "voice_at": 65.529,
    "callouts": [],
    "voice_dur": 5.898,
    "chapter": "THE INVISIBLE RAILS",
@@ -634,9 +633,9 @@
   },
   {
    "id": "s06",
-   "t0": 72.127,
+   "t0": 71.777,
    "dur": 6.744,
-   "voice_at": 72.477,
+   "voice_at": 72.127,
    "callouts": [],
    "voice_dur": 5.944,
    "chapter": "THE MOMENT OF TRUTH",
@@ -688,9 +687,9 @@
   },
   {
    "id": "s07",
-   "t0": 78.872,
+   "t0": 78.522,
    "dur": 7.016,
-   "voice_at": 78.872,
+   "voice_at": 78.522,
    "callouts": [],
    "voice_dur": 6.316,
    "chapter": "THE MOMENT OF TRUTH",
@@ -752,9 +751,9 @@
   },
   {
    "id": "s08",
-   "t0": 85.887,
+   "t0": 85.537,
    "dur": 6.998,
-   "voice_at": 85.987,
+   "voice_at": 85.637,
    "callouts": [],
    "voice_dur": 6.548,
    "chapter": "THE MOMENT OF TRUTH",
@@ -823,9 +822,9 @@
   },
   {
    "id": "s09",
-   "t0": 92.885,
+   "t0": 92.535,
    "dur": 7.416,
-   "voice_at": 92.985,
+   "voice_at": 92.635,
    "callouts": [],
    "voice_dur": 6.966,
    "chapter": "THE MOMENT OF TRUTH",
@@ -916,9 +915,9 @@
   },
   {
    "id": "s09b",
-   "t0": 100.301,
+   "t0": 99.951,
    "dur": 10.342,
-   "voice_at": 100.401,
+   "voice_at": 100.051,
    "callouts": [],
    "voice_dur": 9.892,
    "chapter": "THE MOMENT OF TRUTH",
@@ -979,9 +978,9 @@
   },
   {
    "id": "s10",
-   "t0": 110.643,
+   "t0": 110.293,
    "dur": 7.798,
-   "voice_at": 110.643,
+   "voice_at": 110.293,
    "callouts": [],
    "voice_dur": 7.198,
    "chapter": "THE MOMENT OF TRUTH",
@@ -1037,9 +1036,9 @@
   },
   {
    "id": "s11",
-   "t0": 118.441,
+   "t0": 118.091,
    "dur": 8.973,
-   "voice_at": 118.791,
+   "voice_at": 118.441,
    "callouts": [],
    "voice_dur": 8.173,
    "chapter": "WHEN THE PLANE LANDS ITSELF",
@@ -1101,9 +1100,9 @@
   },
   {
    "id": "s12",
-   "t0": 127.415,
+   "t0": 127.065,
    "dur": 5.93,
-   "voice_at": 127.515,
+   "voice_at": 127.165,
    "callouts": [],
    "voice_dur": 5.48,
    "chapter": "WHEN THE PLANE LANDS ITSELF",
@@ -1164,9 +1163,9 @@
   },
   {
    "id": "s13",
-   "t0": 133.345,
+   "t0": 132.995,
    "dur": 8.716,
-   "voice_at": 133.445,
+   "voice_at": 133.095,
    "callouts": [],
    "voice_dur": 8.266,
    "chapter": "WHEN THE PLANE LANDS ITSELF",
@@ -1220,9 +1219,9 @@
   },
   {
    "id": "s14",
-   "t0": 142.061,
+   "t0": 141.711,
    "dur": 7.116,
-   "voice_at": 142.411,
+   "voice_at": 142.061,
    "callouts": [],
    "voice_dur": 6.316,
    "chapter": "WHY YOUR FLIGHT STILL DIVERTS",
@@ -1298,9 +1297,9 @@
   },
   {
    "id": "s15",
-   "t0": 149.177,
+   "t0": 148.827,
    "dur": 7.927,
-   "voice_at": 149.277,
+   "voice_at": 148.927,
    "callouts": [],
    "voice_dur": 7.477,
    "chapter": "WHY YOUR FLIGHT STILL DIVERTS",
@@ -1357,9 +1356,9 @@
   },
   {
    "id": "s16",
-   "t0": 157.104,
+   "t0": 156.754,
    "dur": 8.02,
-   "voice_at": 157.204,
+   "voice_at": 156.854,
    "callouts": [],
    "voice_dur": 7.57,
    "chapter": "WHY YOUR FLIGHT STILL DIVERTS",
@@ -1428,9 +1427,9 @@
   },
   {
    "id": "s17",
-   "t0": 165.123,
+   "t0": 164.773,
    "dur": 4.444,
-   "voice_at": 165.223,
+   "voice_at": 164.873,
    "callouts": [],
    "voice_dur": 3.994,
    "chapter": "WHY YOUR FLIGHT STILL DIVERTS",
@@ -1489,9 +1488,9 @@
   },
   {
    "id": "s18",
-   "t0": 169.567,
+   "t0": 169.217,
    "dur": 7.509,
-   "voice_at": 169.667,
+   "voice_at": 169.317,
    "callouts": [],
    "voice_dur": 7.059,
    "chapter": "WHY YOUR FLIGHT STILL DIVERTS",
@@ -1551,9 +1550,9 @@
   },
   {
    "id": "s19",
-   "t0": 177.076,
+   "t0": 176.726,
    "dur": 7.277,
-   "voice_at": 177.176,
+   "voice_at": 176.826,
    "callouts": [],
    "voice_dur": 6.827,
    "chapter": "WHY YOUR FLIGHT STILL DIVERTS",
@@ -1626,9 +1625,9 @@
   },
   {
    "id": "s20",
-   "t0": 184.353,
+   "t0": 184.003,
    "dur": 6.673,
-   "voice_at": 184.453,
+   "voice_at": 184.103,
    "callouts": [],
    "voice_dur": 6.223,
    "chapter": "WHY YOUR FLIGHT STILL DIVERTS",
@@ -1705,9 +1704,9 @@
   },
   {
    "id": "s21",
-   "t0": 191.026,
+   "t0": 190.676,
    "dur": 7.973,
-   "voice_at": 191.126,
+   "voice_at": 190.776,
    "callouts": [],
    "voice_dur": 7.523,
    "chapter": "WHY YOUR FLIGHT STILL DIVERTS",
@@ -1776,9 +1775,9 @@
   },
   {
    "id": "s22",
-   "t0": 198.999,
+   "t0": 198.649,
    "dur": 7.416,
-   "voice_at": 199.099,
+   "voice_at": 198.749,
    "callouts": [],
    "voice_dur": 6.966,
    "chapter": "WHY YOUR FLIGHT STILL DIVERTS",
