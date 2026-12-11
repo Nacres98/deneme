@@ -1,0 +1,1839 @@
+{
+ "total": 206.4150208333333,
+ "scenes": [
+  {
+   "id": "h1",
+   "t0": 0.0,
+   "dur": 7.77,
+   "voice_at": 0.0,
+   "callouts": [],
+   "voice_dur": 7.57,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "cockpit",
+      "people": [],
+      "props": [],
+      "labels": [
+       {
+        "text": "100 FT ABOVE THE GROUND\u2026",
+        "x": 0.5,
+        "y": 0.16,
+        "style": "sign",
+        "size": 40,
+        "at": null
+       },
+       {
+        "text": "\u2026STILL ONLY FOG",
+        "x": 0.5,
+        "y": 0.3,
+        "style": "red",
+        "size": 36,
+        "at": 1
+       }
+      ],
+      "cam": {
+       "zoom": 1.03
+      },
+      "at": [
+       null,
+       "Sometimes"
+      ],
+      "zoom": 1.0,
+      "_t": [
+       null,
+       5.22
+      ]
+     },
+     "end": 7.769708333333334
+    }
+   ]
+  },
+  {
+   "id": "h2",
+   "t0": 7.77,
+   "dur": 5.08,
+   "voice_at": 7.77,
+   "callouts": [],
+   "voice_dur": 4.83,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "fogside",
+      "people": [
+       {
+        "x": 0.1,
+        "look": "juno",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.42,
+        "base": 0.99
+       }
+      ],
+      "props": [
+       {
+        "kind": "jet",
+        "x": 0.6072,
+        "y": 0.7752000000000001,
+        "s": 0.55
+       }
+      ],
+      "labels": [
+       {
+        "text": "ON THE CENTERLINE",
+        "x": 0.5,
+        "y": 0.1,
+        "style": "tag",
+        "size": 36,
+        "at": null
+       },
+       {
+        "text": "AT THE RIGHT ANGLE",
+        "x": 0.5,
+        "y": 0.22,
+        "style": "tag",
+        "size": 36,
+        "at": 1
+       }
+      ],
+      "at": [
+       null,
+       "angle"
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
+      "_t": [
+       null,
+       2.92
+      ]
+     },
+     "end": 5.079770833333333
+    }
+   ]
+  },
+  {
+   "id": "h3",
+   "t0": 12.849,
+   "dur": 6.594,
+   "voice_at": 13.199,
+   "callouts": [],
+   "voice_dur": 5.944,
+   "chapter": "LANDING BLIND",
+   "chapter_new": true,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "gate",
+      "people": [
+       {
+        "x": 0.85,
+        "look": "juno",
+        "pose": "shrug",
+        "expr": "worried",
+        "h": 0.4,
+        "base": 0.99
+       },
+       {
+        "x": 0.3,
+        "look": "fan3",
+        "pose": "idle",
+        "expr": "worried",
+        "h": 0.4,
+        "base": 0.97
+       },
+       {
+        "x": 0.42,
+        "look": "fan2",
+        "pose": "shrug",
+        "expr": "worried",
+        "h": 0.42,
+        "base": 0.97
+       }
+      ],
+      "labels": [
+       {
+        "text": "HOW, IF NOBODY CAN SEE?",
+        "x": 0.36,
+        "y": 0.14,
+        "style": "sign",
+        "size": 34,
+        "at": null
+       },
+       {
+        "text": "WHY DIVERTED?",
+        "x": 0.36,
+        "y": 0.27,
+        "style": "red",
+        "size": 34,
+        "at": 1
+       }
+      ],
+      "chapter": "LANDING BLIND",
+      "at": [
+       null,
+       "diverted"
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
+      "_t": [
+       null,
+       4.67
+      ]
+     },
+     "end": 6.594312499999999
+    }
+   ]
+  },
+  {
+   "id": "h4",
+   "t0": 19.444,
+   "dur": 3.101,
+   "voice_at": 19.444,
+   "callouts": [],
+   "voice_dur": 2.601,
+   "chapter": "LANDING BLIND",
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "fogside",
+      "people": [
+       {
+        "x": 0.1,
+        "look": "juno",
+        "pose": "wave",
+        "expr": "happy",
+        "h": 0.42,
+        "base": 0.99
+       }
+      ],
+      "props": [
+       {
+        "kind": "jet",
+        "x": 0.207,
+        "y": 0.404,
+        "s": 0.55
+       }
+      ],
+      "labels": [
+       {
+        "text": "RIDE THE INVISIBLE RAILS",
+        "x": 0.55,
+        "y": 0.12,
+        "style": "burst",
+        "size": 38,
+        "at": 1
+       }
+      ],
+      "at": [
+       null,
+       "rails"
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
+      "_t": [
+       null,
+       0.78
+      ]
+     },
+     "end": 3.1006458333333335
+    }
+   ]
+  },
+  {
+   "id": "s01",
+   "t0": 22.544,
+   "dur": 8.881,
+   "voice_at": 22.894,
+   "callouts": [],
+   "voice_dur": 8.081,
+   "chapter": "THE INVISIBLE RAILS",
+   "chapter_new": true,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "fogtop",
+      "people": [],
+      "props": [
+       {
+        "kind": "planetop",
+        "x": 0.22,
+        "y": 0.5,
+        "s": 1.0
+       }
+      ],
+      "labels": [
+       {
+        "text": "THE RUNWAY SENDS 2 RADIO BEAMS",
+        "x": 0.5,
+        "y": 0.1,
+        "style": "sign",
+        "size": 36,
+        "at": 1
+       },
+       {
+        "text": "(DRAWING NOT TO SCALE)",
+        "x": 0.7,
+        "y": 0.9,
+        "style": "dark",
+        "size": 22,
+        "at": null
+       }
+      ],
+      "cam": {
+       "zoom": 1.03
+      },
+      "chapter": "THE INVISIBLE RAILS",
+      "at": [
+       null,
+       "two"
+      ],
+      "zoom": 1.0,
+      "_t": [
+       null,
+       3.05
+      ]
+     },
+     "end": 8.880562499999998
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "t0": 31.425,
+   "dur": 9.041,
+   "voice_at": 31.525,
+   "callouts": [],
+   "voice_dur": 8.591,
+   "chapter": "THE INVISIBLE RAILS",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "fogtop",
+      "people": [],
+      "props": [
+       {
+        "kind": "planetop",
+        "x": 0.22,
+        "y": 0.38,
+        "s": 1.0
+       }
+      ],
+      "labels": [
+       {
+        "text": "BEAM 1: THE LOCALIZER",
+        "x": 0.5,
+        "y": 0.1,
+        "style": "sign",
+        "size": 36,
+        "at": 1
+       },
+       {
+        "text": "\u2190 TOO FAR LEFT: STEER RIGHT",
+        "x": 0.32,
+        "y": 0.86,
+        "style": "red",
+        "size": 30,
+        "at": 2
+       }
+      ],
+      "cam": {
+       "zoom": 1.03
+      },
+      "at": [
+       null,
+       "localizer",
+       "left"
+      ],
+      "zoom": 1.0,
+      "_t": [
+       null,
+       1.0,
+       6.739999999999999
+      ]
+     },
+     "end": 9.041395833333333
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "t0": 40.466,
+   "dur": 9.506,
+   "voice_at": 40.566,
+   "callouts": [],
+   "voice_dur": 9.056,
+   "chapter": "THE INVISIBLE RAILS",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "fogside",
+      "people": [
+       {
+        "x": 0.1,
+        "look": "juno",
+        "pose": "point",
+        "expr": "talk",
+        "h": 0.42,
+        "base": 0.99
+       }
+      ],
+      "props": [
+       {
+        "kind": "jet",
+        "x": 0.3105,
+        "y": 0.5,
+        "s": 0.55
+       }
+      ],
+      "labels": [
+       {
+        "text": "BEAM 2: THE GLIDE SLOPE",
+        "x": 0.58,
+        "y": 0.1,
+        "style": "sign",
+        "size": 36,
+        "at": 1
+       },
+       {
+        "text": "~3\u00b0 \u00b7 AN INVISIBLE RAMP (NOT TO SCALE)",
+        "x": 0.58,
+        "y": 0.22,
+        "style": "tag",
+        "size": 28,
+        "at": 2
+       }
+      ],
+      "at": [
+       null,
+       "glide",
+       "ramp"
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
+      "_t": [
+       null,
+       0.86,
+       7.039999999999999
+      ]
+     },
+     "end": 9.505791666666665
+    }
+   ]
+  },
+  {
+   "id": "s03b",
+   "t0": 49.972,
+   "dur": 7.648,
+   "voice_at": 50.072,
+   "callouts": [],
+   "voice_dur": 7.198,
+   "chapter": "THE INVISIBLE RAILS",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "big",
+       "value": "~300 FT / MILE",
+       "sub": "A 3\u00b0 PATH: ABOUT 318 FT DOWN PER NAUTICAL MILE (OUR MATH)",
+       "color": [
+        70,
+        120,
+        200
+       ],
+       "at": [
+        1
+       ]
+      },
+      "at": [
+       null,
+       "steady",
+       "nautical"
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
+      "_t": [
+       null,
+       2.68,
+       5.72
+      ]
+     },
+     "end": 7.648187500000001
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "t0": 57.62,
+   "dur": 8.159,
+   "voice_at": 57.72,
+   "callouts": [],
+   "voice_dur": 7.709,
+   "chapter": "THE INVISIBLE RAILS",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "present",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "list",
+       "title": "ILS = INSTRUMENT LANDING SYSTEM",
+       "items": [
+        "Localizer \u2192 left / right",
+        "Glide slope \u2192 up / down",
+        "Together: a rail in the sky"
+       ],
+       "at": [
+        null,
+        null,
+        1
+       ]
+      },
+      "at": [
+       null,
+       "ILS"
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
+      "_t": [
+       null,
+       4.3
+      ]
+     },
+     "end": 8.159041666666667
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "t0": 65.779,
+   "dur": 6.348,
+   "voice_at": 65.879,
+   "callouts": [],
+   "voice_dur": 5.898,
+   "chapter": "THE INVISIBLE RAILS",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "fogside",
+      "people": [
+       {
+        "x": 0.1,
+        "look": "juno",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.42,
+        "base": 0.99
+       }
+      ],
+      "props": [
+       {
+        "kind": "jet",
+        "x": 0.6416999999999999,
+        "y": 0.8072000000000001,
+        "s": 0.55
+       }
+      ],
+      "labels": [
+       {
+        "text": "\u2192 THE TOUCHDOWN ZONE",
+        "x": 0.62,
+        "y": 0.62,
+        "style": "burst",
+        "size": 34,
+        "at": 1
+       }
+      ],
+      "at": [
+       null,
+       "touchdown"
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
+      "_t": [
+       null,
+       4.739999999999999
+      ]
+     },
+     "end": 6.347875
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "t0": 72.127,
+   "dur": 6.744,
+   "voice_at": 72.477,
+   "callouts": [],
+   "voice_dur": 5.944,
+   "chapter": "THE MOMENT OF TRUTH",
+   "chapter_new": true,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "cockpit",
+      "people": [],
+      "props": [],
+      "labels": [
+       {
+        "text": "BEAMS AREN'T EYES",
+        "x": 0.5,
+        "y": 0.16,
+        "style": "tag",
+        "size": 38,
+        "at": null
+       },
+       {
+        "text": "THE DECISION HEIGHT",
+        "x": 0.5,
+        "y": 0.3,
+        "style": "burst",
+        "size": 38,
+        "at": 1
+       }
+      ],
+      "cam": {
+       "zoom": 1.03
+      },
+      "chapter": "THE MOMENT OF TRUTH",
+      "at": [
+       null,
+       "decision"
+      ],
+      "zoom": 1.0,
+      "_t": [
+       null,
+       5.069999999999999
+      ]
+     },
+     "end": 6.7443124999999995
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "t0": 78.872,
+   "dur": 7.016,
+   "voice_at": 78.872,
+   "callouts": [],
+   "voice_dur": 6.316,
+   "chapter": "THE MOMENT OF TRUTH",
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "cockpit",
+      "people": [],
+      "props": [
+       {
+        "kind": "rwylights",
+        "x": 0.5,
+        "y": 0.38,
+        "s": 1.0,
+        "alpha": 170,
+        "at": 2
+       }
+      ],
+      "labels": [
+       {
+        "text": "NORMAL APPROACH: 200 FT",
+        "x": 0.5,
+        "y": 0.12,
+        "style": "sign",
+        "size": 36,
+        "at": 1
+       },
+       {
+        "text": "RUNWAY LIGHTS IN SIGHT?",
+        "x": 0.5,
+        "y": 0.26,
+        "style": "tag",
+        "size": 34,
+        "at": 2
+       }
+      ],
+      "cam": {
+       "zoom": 1.03
+      },
+      "at": [
+       null,
+       "normal",
+       "lights"
+      ],
+      "zoom": 1.0,
+      "_t": [
+       null,
+       0.14,
+       5.38
+      ]
+     },
+     "end": 7.015833333333333
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "t0": 85.887,
+   "dur": 6.998,
+   "voice_at": 85.987,
+   "callouts": [],
+   "voice_dur": 6.548,
+   "chapter": "THE MOMENT OF TRUTH",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "sky",
+      "people": [],
+      "props": [
+       {
+        "kind": "jet",
+        "x": 0.5,
+        "y": 0.62,
+        "s": 1.4
+       }
+      ],
+      "labels": [
+       {
+        "text": "NO LIGHTS? NO GUESSING",
+        "x": 0.5,
+        "y": 0.14,
+        "style": "red",
+        "size": 36,
+        "at": null
+       },
+       {
+        "text": "POWER UP \u00b7 CLIMB AWAY",
+        "x": 0.5,
+        "y": 0.78,
+        "style": "tag",
+        "size": 34,
+        "at": 1
+       },
+       {
+        "text": "= A GO-AROUND",
+        "x": 0.5,
+        "y": 0.9,
+        "style": "burst",
+        "size": 34,
+        "at": 2
+       }
+      ],
+      "cam": {
+       "zoom": 1.1,
+       "y": 0.4
+      },
+      "at": [
+       null,
+       "power",
+       "go"
+      ],
+      "zoom": 1.0,
+      "_t": [
+       null,
+       2.82,
+       5.52
+      ]
+     },
+     "end": 6.9980416666666665
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "t0": 92.885,
+   "dur": 7.416,
+   "voice_at": 92.985,
+   "callouts": [],
+   "voice_dur": 6.966,
+   "chapter": "THE MOMENT OF TRUTH",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "present",
+        "expr": "talk",
+        "h": 0.6,
+        "base": 0.98
+       }
+      ],
+      "props": [
+       {
+        "kind": "stairs",
+        "x": 0.33,
+        "y": 0.6,
+        "w": 0.52,
+        "h": 0.44,
+        "steps": [
+         [
+          "CAT I \u00b7 200 FT",
+          4
+         ],
+         [
+          "CAT II \u00b7 100 FT",
+          2
+         ],
+         [
+          "CAT IIIA \u00b7 <100",
+          1.2
+         ],
+         [
+          "CAT IIIB \u00b7 <50",
+          0.8
+         ]
+        ],
+        "color": [
+         150,
+         190,
+         240
+        ]
+       }
+      ],
+      "labels": [
+       {
+        "text": "HOW LOW BEFORE YOU MUST SEE THE RUNWAY",
+        "x": 0.59,
+        "y": 0.1,
+        "style": "sign",
+        "size": 26,
+        "at": null
+       },
+       {
+        "text": "WORSE FOG \u2192 LOWER LIMIT",
+        "x": 0.59,
+        "y": 0.72,
+        "style": "tag",
+        "size": 28,
+        "at": 1
+       }
+      ],
+      "at": [
+       null,
+       "lower"
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
+      "_t": [
+       null,
+       1.6600000000000001
+      ]
+     },
+     "end": 7.416
+    }
+   ]
+  },
+  {
+   "id": "s09b",
+   "t0": 100.301,
+   "dur": 10.342,
+   "voice_at": 100.401,
+   "callouts": [],
+   "voice_dur": 9.892,
+   "chapter": "THE MOMENT OF TRUTH",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "cockpit",
+      "people": [],
+      "props": [
+       {
+        "kind": "rwylights",
+        "x": 0.5,
+        "y": 0.38,
+        "s": 1.0,
+        "alpha": 60
+       }
+      ],
+      "labels": [
+       {
+        "text": "LOWEST APPROACHES: ~50 M OF VISIBLE RUNWAY",
+        "x": 0.5,
+        "y": 0.12,
+        "style": "sign",
+        "size": 32,
+        "at": 1
+       },
+       {
+        "text": "\u2248 165 FT",
+        "x": 0.5,
+        "y": 0.26,
+        "style": "burst",
+        "size": 36,
+        "at": 2
+       }
+      ],
+      "cam": {
+       "zoom": 1.03
+      },
+      "at": [
+       null,
+       "lowest",
+       "That's"
+      ],
+      "zoom": 1.0,
+      "_t": [
+       null,
+       2.2,
+       7.6
+      ]
+     },
+     "end": 10.341708333333333
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "t0": 110.643,
+   "dur": 7.798,
+   "voice_at": 110.643,
+   "callouts": [],
+   "voice_dur": 7.198,
+   "chapter": "THE MOMENT OF TRUTH",
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "point",
+        "expr": "surprised",
+        "h": 0.6,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "big",
+       "value": "NO DECISION\nHEIGHT",
+       "sub": "CAT III: AUTOLAND DOES THE LANDING",
+       "color": [
+        70,
+        120,
+        200
+       ],
+       "at": [
+        1
+       ]
+      },
+      "at": [
+       null,
+       "advanced",
+       "lands"
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
+      "_t": [
+       null,
+       0.44000000000000006,
+       5.56
+      ]
+     },
+     "end": 7.7981875
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "t0": 118.441,
+   "dur": 8.973,
+   "voice_at": 118.791,
+   "callouts": [],
+   "voice_dur": 8.173,
+   "chapter": "WHEN THE PLANE LANDS ITSELF",
+   "chapter_new": true,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "cockpit",
+      "people": [],
+      "props": [
+       {
+        "kind": "rwylights",
+        "x": 0.5,
+        "y": 0.38,
+        "s": 1.0,
+        "alpha": 70
+       }
+      ],
+      "labels": [
+       {
+        "text": "AUTOLAND",
+        "x": 0.5,
+        "y": 0.12,
+        "style": "burst",
+        "size": 40,
+        "at": null
+       },
+       {
+        "text": "2\u20133 AUTOPILOTS, CHECKING EACH OTHER",
+        "x": 0.5,
+        "y": 0.26,
+        "style": "tag",
+        "size": 32,
+        "at": 1
+       }
+      ],
+      "cam": {
+       "zoom": 1.03
+      },
+      "chapter": "WHEN THE PLANE LANDS ITSELF",
+      "at": [
+       null,
+       "autopilots",
+       "checking"
+      ],
+      "zoom": 1.0,
+      "_t": [
+       null,
+       3.65,
+       7.2299999999999995
+      ]
+     },
+     "end": 8.9734375
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "t0": 127.415,
+   "dur": 5.93,
+   "voice_at": 127.515,
+   "callouts": [],
+   "voice_dur": 5.48,
+   "chapter": "WHEN THE PLANE LANDS ITSELF",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "cockpit",
+      "people": [],
+      "props": [
+       {
+        "kind": "rwylights",
+        "x": 0.5,
+        "y": 0.38,
+        "s": 1.0,
+        "alpha": 120
+       }
+      ],
+      "labels": [
+       {
+        "text": "THE PILOTS WATCH EVERY NUMBER",
+        "x": 0.5,
+        "y": 0.12,
+        "style": "sign",
+        "size": 34,
+        "at": 1
+       },
+       {
+        "text": "READY TO GO AROUND",
+        "x": 0.5,
+        "y": 0.26,
+        "style": "red",
+        "size": 34,
+        "at": 2
+       }
+      ],
+      "cam": {
+       "zoom": 1.03
+      },
+      "at": [
+       null,
+       "watch",
+       "ready"
+      ],
+      "zoom": 1.0,
+      "_t": [
+       null,
+       1.96,
+       2.94
+      ]
+     },
+     "end": 5.929916666666667
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "t0": 133.345,
+   "dur": 8.716,
+   "voice_at": 133.445,
+   "callouts": [],
+   "voice_dur": 8.266,
+   "chapter": "WHEN THE PLANE LANDS ITSELF",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "big",
+       "value": "1968",
+       "sub": "FIRST AIRLINER CERTIFIED FOR CAT III: THE CARAVELLE (REPORTED)",
+       "color": [
+        240,
+        180,
+        60
+       ],
+       "at": [
+        1
+       ]
+      },
+      "at": [
+       null,
+       "French"
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
+      "_t": [
+       null,
+       4.26
+      ]
+     },
+     "end": 8.716312499999999
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "t0": 142.061,
+   "dur": 7.116,
+   "voice_at": 142.411,
+   "callouts": [],
+   "voice_dur": 6.316,
+   "chapter": "WHY YOUR FLIGHT STILL DIVERTS",
+   "chapter_new": true,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "gate",
+      "people": [
+       {
+        "x": 0.85,
+        "look": "juno",
+        "pose": "shrug",
+        "expr": "worried",
+        "h": 0.4,
+        "base": 0.99
+       },
+       {
+        "x": 0.3,
+        "look": "fan3",
+        "pose": "idle",
+        "expr": "worried",
+        "h": 0.4,
+        "base": 0.97
+       },
+       {
+        "x": 0.42,
+        "look": "fan2",
+        "pose": "shrug",
+        "expr": "worried",
+        "h": 0.42,
+        "base": 0.97
+       }
+      ],
+      "labels": [
+       {
+        "text": "DIVERTED: FOG",
+        "x": 0.36,
+        "y": 0.27,
+        "style": "red",
+        "size": 34,
+        "at": null
+       },
+       {
+        "text": "EVERY LINK MUST BE CERTIFIED",
+        "x": 0.36,
+        "y": 0.14,
+        "style": "sign",
+        "size": 32,
+        "at": 1
+       }
+      ],
+      "chapter": "WHY YOUR FLIGHT STILL DIVERTS",
+      "at": [
+       null,
+       "everything"
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
+      "_t": [
+       null,
+       3.39
+      ]
+     },
+     "end": 7.115833333333333
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "t0": 149.177,
+   "dur": 7.927,
+   "voice_at": 149.277,
+   "callouts": [],
+   "voice_dur": 7.477,
+   "chapter": "WHY YOUR FLIGHT STILL DIVERTS",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "present",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "list",
+       "title": "FOR THE LOWEST LANDINGS, ALL 3 NEED APPROVAL",
+       "items": [
+        "The plane: certified equipment",
+        "The crew: special training",
+        "The airport & runway: approved systems"
+       ],
+       "at": [
+        null,
+        1,
+        2
+       ]
+      },
+      "at": [
+       null,
+       "crew",
+       "airport"
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
+      "_t": [
+       null,
+       2.18,
+       4.499999999999999
+      ]
+     },
+     "end": 7.926833333333334
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "t0": 157.104,
+   "dur": 8.02,
+   "voice_at": 157.204,
+   "callouts": [],
+   "voice_dur": 7.57,
+   "chapter": "WHY YOUR FLIGHT STILL DIVERTS",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "sky",
+      "people": [],
+      "props": [
+       {
+        "kind": "jet",
+        "x": 0.55,
+        "y": 0.5,
+        "s": 1.2,
+        "flip": true
+       }
+      ],
+      "labels": [
+       {
+        "text": "ONE LINK MISSING",
+        "x": 0.5,
+        "y": 0.14,
+        "style": "red",
+        "size": 36,
+        "at": null
+       },
+       {
+        "text": "RUNWAY RATED: NORMAL ONLY",
+        "x": 0.5,
+        "y": 0.74,
+        "style": "tag",
+        "size": 30,
+        "at": 1
+       },
+       {
+        "text": "\u2192 HOLD OR DIVERT",
+        "x": 0.5,
+        "y": 0.86,
+        "style": "burst",
+        "size": 34,
+        "at": 2
+       }
+      ],
+      "at": [
+       null,
+       "runway",
+       "wait"
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
+      "_t": [
+       null,
+       2.0,
+       5.64
+      ]
+     },
+     "end": 8.019708333333334
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "t0": 165.123,
+   "dur": 4.444,
+   "voice_at": 165.223,
+   "callouts": [],
+   "voice_dur": 3.994,
+   "chapter": "WHY YOUR FLIGHT STILL DIVERTS",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "tower",
+      "people": [
+       {
+        "x": 0.3,
+        "look": "atc2",
+        "pose": "hold",
+        "expr": "worried",
+        "h": 0.5,
+        "base": 0.97
+       },
+       {
+        "x": 0.8,
+        "look": "juno",
+        "pose": "pointl",
+        "expr": "talk",
+        "h": 0.5,
+        "base": 0.99
+       }
+      ],
+      "labels": [
+       {
+        "text": "FOG SLOWS THE WHOLE AIRPORT",
+        "x": 0.55,
+        "y": 0.12,
+        "style": "sign",
+        "size": 34,
+        "at": 1
+       }
+      ],
+      "at": [
+       null,
+       "fog"
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
+      "_t": [
+       null,
+       2.0
+      ]
+     },
+     "end": 4.443833333333333
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "t0": 169.567,
+   "dur": 7.509,
+   "voice_at": 169.667,
+   "callouts": [],
+   "voice_dur": 7.059,
+   "chapter": "WHY YOUR FLIGHT STILL DIVERTS",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "fogtop",
+      "people": [],
+      "props": [
+       {
+        "kind": "planetop",
+        "x": 0.22,
+        "y": 0.5,
+        "s": 1.0
+       }
+      ],
+      "labels": [
+       {
+        "text": "PROTECT THE BEAMS: KEEP CLEAR",
+        "x": 0.5,
+        "y": 0.1,
+        "style": "red",
+        "size": 34,
+        "at": 1
+       },
+       {
+        "text": "BIGGER GAPS BETWEEN LANDINGS",
+        "x": 0.5,
+        "y": 0.88,
+        "style": "tag",
+        "size": 32,
+        "at": 2
+       }
+      ],
+      "cam": {
+       "zoom": 1.03
+      },
+      "at": [
+       null,
+       "stay",
+       "gaps"
+      ],
+      "zoom": 1.0,
+      "_t": [
+       null,
+       3.28,
+       5.079999999999999
+      ]
+     },
+     "end": 7.508875
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "t0": 177.076,
+   "dur": 7.277,
+   "voice_at": 177.176,
+   "callouts": [],
+   "voice_dur": 6.827,
+   "chapter": "WHY YOUR FLIGHT STILL DIVERTS",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "whiteboard",
+      "people": [
+       {
+        "x": 0.14,
+        "look": "juno",
+        "pose": "point",
+        "expr": "surprised",
+        "h": 0.6,
+        "base": 0.98
+       }
+      ],
+      "board": {
+       "kind": "bars",
+       "title": "HEATHROW ARRIVALS PER HOUR (1996\u20132001 DATA)",
+       "items": [
+        [
+         "GOOD WEATHER",
+         44,
+         [
+          100,
+          190,
+          110
+         ],
+         "~44"
+        ],
+        [
+         "LOW VISIBILITY",
+         26,
+         [
+          230,
+          80,
+          80
+         ],
+         "22\u201330"
+        ]
+       ],
+       "at": [
+        null,
+        1
+       ]
+      },
+      "at": [
+       null,
+       "landings",
+       "between"
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
+      "_t": [
+       null,
+       2.22,
+       4.56
+      ]
+     },
+     "end": 7.276666666666667
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "t0": 184.353,
+   "dur": 6.673,
+   "voice_at": 184.453,
+   "callouts": [],
+   "voice_dur": 6.223,
+   "chapter": "WHY YOUR FLIGHT STILL DIVERTS",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "gate",
+      "people": [
+       {
+        "x": 0.85,
+        "look": "juno",
+        "pose": "shrug",
+        "expr": "worried",
+        "h": 0.4,
+        "base": 0.99
+       },
+       {
+        "x": 0.3,
+        "look": "fan3",
+        "pose": "idle",
+        "expr": "worried",
+        "h": 0.4,
+        "base": 0.97
+       },
+       {
+        "x": 0.42,
+        "look": "fan2",
+        "pose": "shrug",
+        "expr": "worried",
+        "h": 0.42,
+        "base": 0.97
+       }
+      ],
+      "labels": [
+       {
+        "text": "UP TO HALF THE LANDINGS, GONE",
+        "x": 0.36,
+        "y": 0.14,
+        "style": "red",
+        "size": 32,
+        "at": 1
+       },
+       {
+        "text": "DELAYS RIPPLE",
+        "x": 0.36,
+        "y": 0.27,
+        "style": "tag",
+        "size": 32,
+        "at": 2
+       }
+      ],
+      "at": [
+       null,
+       "half",
+       "ripple"
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
+      "_t": [
+       null,
+       0.52,
+       4.159999999999999
+      ]
+     },
+     "end": 6.672958333333334
+    }
+   ]
+  },
+  {
+   "id": "s21",
+   "t0": 191.026,
+   "dur": 7.973,
+   "voice_at": 191.126,
+   "callouts": [],
+   "voice_dur": 7.523,
+   "chapter": "WHY YOUR FLIGHT STILL DIVERTS",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "fogside",
+      "people": [
+       {
+        "x": 0.1,
+        "look": "juno",
+        "pose": "point",
+        "expr": "smirk",
+        "h": 0.42,
+        "base": 0.99
+       }
+      ],
+      "props": [
+       {
+        "kind": "jet",
+        "x": 0.5519999999999999,
+        "y": 0.724,
+        "s": 0.55
+       }
+      ],
+      "labels": [
+       {
+        "text": "INVISIBLE RAILS",
+        "x": 0.55,
+        "y": 0.12,
+        "style": "tag",
+        "size": 36,
+        "at": 1
+       },
+       {
+        "text": "+ ONE MOMENT OF TRUTH",
+        "x": 0.55,
+        "y": 0.24,
+        "style": "burst",
+        "size": 34,
+        "at": 2
+       }
+      ],
+      "at": [
+       null,
+       "rails",
+       "moment"
+      ],
+      "zoom": 1.0,
+      "cam": {
+       "zoom": 1.06
+      },
+      "_t": [
+       null,
+       4.159999999999999,
+       6.859999999999999
+      ]
+     },
+     "end": 7.973270833333333
+    }
+   ]
+  },
+  {
+   "id": "s22",
+   "t0": 198.999,
+   "dur": 7.416,
+   "voice_at": 199.099,
+   "callouts": [],
+   "voice_dur": 6.966,
+   "chapter": "WHY YOUR FLIGHT STILL DIVERTS",
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "cockpit",
+      "people": [],
+      "props": [
+       {
+        "kind": "rwylights",
+        "x": 0.5,
+        "y": 0.38,
+        "s": 1.0,
+        "alpha": 220
+       }
+      ],
+      "labels": [
+       {
+        "text": "RUNWAY IN SIGHT\u2026 OR GO AROUND",
+        "x": 0.5,
+        "y": 0.12,
+        "style": "burst",
+        "size": 36,
+        "at": null
+       },
+       {
+        "text": "SUBSCRIBE \u00b7 RUNWAY LOGIC",
+        "x": 0.5,
+        "y": 0.26,
+        "style": "red",
+        "size": 34,
+        "at": 1
+       }
+      ],
+      "cam": {
+       "zoom": 1.03
+      },
+      "at": [
+       null,
+       "Subscribe"
+      ],
+      "zoom": 1.0,
+      "_t": [
+       null,
+       3.22
+      ]
+     },
+     "end": 7.416
+    }
+   ]
+  }
+ ]
+}

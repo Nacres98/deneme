@@ -105,3 +105,18 @@ Official pages (faa.gov) are not reachable from the build container; figures com
 | TSA screens about 1.3 million checked bags a day for explosives; most need no physical search; if a bag is opened a "notice of baggage inspection" is left inside | confirmed (TSA) | https://www.tsa.gov/travel/security-screening |
 | Belt maze / scanner / sorter / cart / hold sequence and "45 minutes" | illustrative (typical flow; exact layouts and minimum check-in times vary by airport/airline) | — |
 | "1 in 250 bags" ≈ 0.39 per 100 | our math | — |
+
+## Landing in fog (video 06)
+| Fact | Label | Source |
+|---|---|---|
+| ILS = two radio beams: the localizer gives left/right guidance along the runway centerline; the glide slope gives the descent path, normally set to 3° above horizontal | confirmed (FAA AIM ch. 1 §1) | https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html (mirror: https://faraim.org/faa/aim/52/aim-52.html) |
+| Approach categories by decision height (DH): CAT I ≥ 200 ft (RVR ≥ 550 m); CAT II 100–200 ft (RVR ≥ 300 m); CAT IIIA < 100 ft or no DH (RVR ≥ 175 m); CAT IIIB < 50 ft or no DH (RVR ≥ 50 m); CAT IIIC no DH, no RVR limit | confirmed (ICAO categories as published in national AIPs; figures vary slightly by country) | Airservices Australia AIP SUP https://www.airservicesaustralia.com/aip/current/sup/a14-h15.pdf ; CASA https://www.casa.gov.au/aeroplane-low-visibility-operations-conduct-and-approvals |
+| At DH the pilot may continue only with the required runway visual references in sight; otherwise a missed approach (go-around) | confirmed (US rule) | 14 CFR 91.175, https://www.ecfr.gov/current/title-14/section-91.175 |
+| CAT III needs operator authorization (FAA OpSpec C060), an approved training program and qualified pilots | confirmed (FAA) | FAA Notice 8900.182 https://www.faa.gov/documentLibrary/media/Notice/N%208900.182.pdf ; FAA Order 8400.13F https://www.faa.gov/documentLibrary/media/Order/FAA_Order_8400.13F.pdf |
+| Autoland: two, often three, independent autopilots work together; the crew supervises | reported | https://en.wikipedia.org/wiki/Autoland |
+| First airliner certified for CAT III: Sud Aviation Caravelle, 28 Dec 1968 | reported | https://en.wikipedia.org/wiki/Autoland ; https://www.airlineratings.com/articles/foggy-landings |
+| Heathrow: ~44 arrivals/hour in good weather vs 22–30 under low visibility procedures (1996–2001 data), mostly to protect the ILS beams from interference | reported (ICAO conference paper) | https://www.icao.int/sites/default/files/Meetings/AMC/MA/Eleventh%20Air%20Navigation%20Conference%20%28ANConf11%29/anconf11_ip040_app_en.pdf |
+| Low visibility procedures limit vehicles/aircraft near the runway and set a lower movement rate | confirmed (UK MAA RA3274) | https://assets.publishing.service.gov.uk/media/6062d262e90e072d99697546/RA3274_Issue_5.pdf |
+| → up to ~half the landings per hour (22 vs 44) | estimate | our math |
+| A 3° glide path descends ~318 ft per nautical mile (tan 3° × 6,076 ft) | estimate | our math |
+| 50 m ≈ 165 ft (CAT IIIB minimum RVR) | estimate | unit conversion |

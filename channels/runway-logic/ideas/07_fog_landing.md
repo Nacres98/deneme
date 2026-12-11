@@ -1,6 +1,6 @@
 # Video 07: Landing When Pilots Can't See the Runway
 
-Status: **idea bank (picked from outlier research 2026-12-06, pick score 23/25)** · Format: long-form 16:9, 4.5–6 min, fully animated, ElevenLabs narration
+Status: **produced 2026-12-11 as `videos/06-fog-landing`** (pick score 23/25) · Format: long-form 16:9, 4.5–6 min, fully animated, ElevenLabs narration
 Research: `../research/outliers_2026-12-06.md`, `../research/picks_2026-12-06.md` · Workflow: `../../research_workflow.md` · Retention: `../../retention_playbook.md`
 
 Reference videos are demand/style evidence only: no copying of script, title, thumbnail, footage or beat order.

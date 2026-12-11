@@ -1,0 +1,355 @@
+1
+00:00:00,000 --> 00:00:04,120
+This game costs $0 to download, yet Phone
+
+2
+00:00:04,120 --> 00:00:07,219
+Games made about $113 billion last year.
+
+3
+00:00:07,673 --> 00:00:09,972
+That's more than PC and console games combined.
+
+4
+00:00:10,612 --> 00:00:12,392
+So, if the game is free, who's paying?
+
+5
+00:00:13,992 --> 00:00:15,332
+And why do you always end up with
+
+6
+00:00:15,332 --> 00:00:16,152
+coins left over?
+
+7
+00:00:16,667 --> 00:00:19,147
+Let's follow one $10 purchase and find the
+
+8
+00:00:19,147 --> 00:00:20,268
+price tag you never see.
+
+9
+00:00:21,318 --> 00:00:22,358
+Here's the first surprise.
+
+10
+00:00:23,798 --> 00:00:25,358
+Most players never spend a cent.
+
+11
+00:00:26,678 --> 00:00:29,658
+In one 2024 report, fewer than two in
+
+12
+00:00:29,658 --> 00:00:31,698
+every hundred mobile players bought anything.
+
+13
+00:00:32,643 --> 00:00:34,483
+So a free game isn't really selling to
+
+14
+00:00:34,483 --> 00:00:34,722
+you.
+
+15
+00:00:35,762 --> 00:00:37,362
+It's selling to a small group of players
+
+16
+00:00:37,362 --> 00:00:38,162
+who spend a lot.
+
+17
+00:00:38,945 --> 00:00:41,204
+An older study found that the biggest spenders,
+
+18
+00:00:41,424 --> 00:00:44,625
+about 1 player in 500, brought in nearly
+
+19
+00:00:44,625 --> 00:00:45,804
+half of all the money.
+
+20
+00:00:46,639 --> 00:00:48,439
+Put another way, in a game with a
+
+21
+00:00:48,439 --> 00:00:51,279
+million players, about 1,900 of them could be
+
+22
+00:00:51,279 --> 00:00:52,299
+bringing in half the money.
+
+23
+00:00:53,079 --> 00:00:54,920
+The industry even has a nickname for them,
+
+24
+00:00:55,420 --> 00:00:55,600
+whales.
+
+25
+00:00:56,939 --> 00:00:58,879
+Everyone else fills the game so it never
+
+26
+00:00:58,879 --> 00:00:59,479
+feels empty.
+
+27
+00:01:00,606 --> 00:01:01,906
+Now let's walk into the shop.
+
+28
+00:01:03,106 --> 00:01:04,746
+This is our own made -up store, but
+
+29
+00:01:04,746 --> 00:01:06,287
+you'll probably recognize the setup.
+
+30
+00:01:07,194 --> 00:01:08,774
+You can't pay dollars for the outfit.
+
+31
+00:01:10,134 --> 00:01:11,114
+First you buy coins.
+
+32
+00:01:11,634 --> 00:01:13,713
+A bundle of 1,000 coins costs $10.
+
+33
+00:01:14,695 --> 00:01:16,896
+But the cape you want costs 1200 coins,
+
+34
+00:01:17,316 --> 00:01:18,536
+so one bundle isn't enough.
+
+35
+00:01:19,575 --> 00:01:20,875
+So you buy a second bundle.
+
+36
+00:01:22,215 --> 00:01:24,814
+Now you've spent $20 and 800 coins are
+
+37
+00:01:24,814 --> 00:01:25,875
+left sitting in your account.
+
+38
+00:01:26,665 --> 00:01:28,146
+Those leftovers pull you back.
+
+39
+00:01:28,506 --> 00:01:30,985
+The next item costs 1200 coins too, and
+
+40
+00:01:30,985 --> 00:01:33,286
+you're only 400 away, so you buy again.
+
+41
+00:01:34,081 --> 00:01:35,321
+And coins hide the price.
+
+42
+00:01:35,841 --> 00:01:37,461
+Quick, is 1200 coins a lot?
+
+43
+00:01:37,801 --> 00:01:39,021
+You'd have to stop and do the math.
+
+44
+00:01:39,825 --> 00:01:42,245
+In our example, you paid $20 for a
+
+45
+00:01:42,245 --> 00:01:43,365
+cape worth about $12.
+
+46
+00:01:44,635 --> 00:01:46,785
+The other $8 sit in your account as
+
+47
+00:01:46,785 --> 00:01:48,645
+coins, waiting for your next purchase.
+
+48
+00:01:49,768 --> 00:01:51,007
+Now let's follow your $10.
+
+49
+00:01:51,587 --> 00:01:52,808
+First stop, the App Store.
+
+50
+00:01:53,754 --> 00:01:56,214
+On Apple's App Store, the standard cut on
+
+51
+00:01:56,214 --> 00:01:58,474
+in -app purchases is 30%.
+
+52
+00:01:58,474 --> 00:02:01,214
+That's $3 of your $10, gone before the
+
+53
+00:02:01,214 --> 00:02:02,314
+game maker sees a cent.
+
+54
+00:02:03,120 --> 00:02:05,740
+Smaller developers, earning under a million dollars a
+
+55
+00:02:05,740 --> 00:02:07,640
+year, pay 15% instead.
+
+56
+00:02:08,447 --> 00:02:10,287
+The other $7 go to the studio.
+
+57
+00:02:11,266 --> 00:02:13,326
+That pays the artists, the coders, and the
+
+58
+00:02:13,326 --> 00:02:14,627
+servers that keep the game running.
+
+59
+00:02:15,444 --> 00:02:17,844
+And those servers run for everyone, including the
+
+60
+00:02:17,844 --> 00:02:19,444
+98% who never pay.
+
+61
+00:02:20,884 --> 00:02:22,204
+The spenders cover them all.
+
+62
+00:02:23,251 --> 00:02:25,070
+Sometimes the design crosses a line.
+
+63
+00:02:25,450 --> 00:02:28,390
+In 2022, the US Federal Trade Commission went
+
+64
+00:02:28,390 --> 00:02:30,691
+after Epic Games, the maker of Fortnite.
+
+65
+00:02:31,455 --> 00:02:33,816
+The FTC said the game's buttons made it
+
+66
+00:02:33,816 --> 00:02:35,955
+too easy to buy things by accident, with
+
+67
+00:02:35,955 --> 00:02:36,715
+one wrong press.
+
+68
+00:02:37,822 --> 00:02:41,402
+Epic agreed to pay $520 million without admitting
+
+69
+00:02:41,402 --> 00:02:41,801
+wrongdoing.
+
+70
+00:02:42,361 --> 00:02:45,162
+$245 million of that was for refunds to
+
+71
+00:02:45,162 --> 00:02:45,421
+players.
+
+72
+00:02:46,306 --> 00:02:49,466
+The other $275 million was a separate penalty
+
+73
+00:02:49,466 --> 00:02:50,906
+over children's privacy.
+
+74
+00:02:52,346 --> 00:02:54,866
+The biggest ever for breaking an FTC rule.
+
+75
+00:02:55,718 --> 00:02:58,978
+In December 2024, the first refunds went out.
+
+76
+00:03:00,418 --> 00:03:04,258
+More than 600,000 players got about $114 each,
+
+77
+00:03:04,598 --> 00:03:05,079
+on average.
+
+78
+00:03:06,217 --> 00:03:07,497
+So what does a free game cost?
+
+79
+00:03:09,018 --> 00:03:10,617
+For most players, nothing but time.
+
+80
+00:03:10,957 --> 00:03:11,937
+For a few, a lot.
+
+81
+00:03:12,897 --> 00:03:14,957
+Before you buy, check the real price in
+
+82
+00:03:14,957 --> 00:03:17,377
+dollars, and how many coins will be left
+
+83
+00:03:17,377 --> 00:03:17,717
+over.
+
+84
+00:03:18,418 --> 00:03:20,457
+If the bundle doesn't match the item, that
+
+85
+00:03:20,457 --> 00:03:21,617
+gap is part of the price.
+
+86
+00:03:22,496 --> 00:03:23,236
+The game is free.
+
+87
+00:03:23,556 --> 00:03:24,415
+The store is the business.
+
+88
+00:03:25,156 --> 00:03:26,676
+Subscribe to Behind the Price for the money
+
+89
+00:03:26,676 --> 00:03:27,656
+behind what you pay.

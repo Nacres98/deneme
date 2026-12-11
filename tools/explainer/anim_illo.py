@@ -704,6 +704,28 @@ def prop(p, kind, x, y, s=1.0, **kw):
             p.img.alpha_composite(tmp.transpose(Image.FLIP_LEFT_RIGHT))
         else:
             plane_side(p, x, y, sz)
+    elif kind == "planetop":  # airliner seen from above, nose pointing right; y = centre
+        L = 150 * k; cy = p.Y(y)
+        p.d.polygon([(cx - 0.05 * L, cy), (cx + 0.12 * L, cy - 0.62 * L), (cx + 0.26 * L, cy - 0.62 * L), (cx + 0.2 * L, cy)], fill=(230, 232, 238), outline=INK, width=p.ow)
+        p.d.polygon([(cx - 0.05 * L, cy), (cx + 0.12 * L, cy + 0.62 * L), (cx + 0.26 * L, cy + 0.62 * L), (cx + 0.2 * L, cy)], fill=(230, 232, 238), outline=INK, width=p.ow)
+        p.d.polygon([(cx - 0.62 * L, cy), (cx - 0.68 * L, cy - 0.24 * L), (cx - 0.58 * L, cy - 0.24 * L), (cx - 0.5 * L, cy)], fill=(230, 232, 238), outline=INK, width=p.ow)
+        p.d.polygon([(cx - 0.62 * L, cy), (cx - 0.68 * L, cy + 0.24 * L), (cx - 0.58 * L, cy + 0.24 * L), (cx - 0.5 * L, cy)], fill=(230, 232, 238), outline=INK, width=p.ow)
+        p.d.rounded_rectangle((cx - 0.7 * L, cy - 0.09 * L, cx + 0.6 * L, cy + 0.09 * L), radius=0.09 * L, fill=WHITE, outline=INK, width=p.ow)
+        p.d.ellipse((cx + 0.4 * L, cy - 0.05 * L, cx + 0.52 * L, cy + 0.05 * L), fill=(70, 110, 170))
+    elif kind == "rwylights":  # approach lights + runway seen from the cockpit, softened by fog (x = centre, y = horizon)
+        lay = Image.new("RGBA", p.img.size, (0, 0, 0, 0)); lp = Pen(lay, p.k)
+        hz = y; bot = 0.6
+        lp.d.polygon([(lp.X(x - 0.03), lp.Y(hz)), (lp.X(x + 0.03), lp.Y(hz)), (lp.X(x + 0.22), lp.Y(bot)), (lp.X(x - 0.22), lp.Y(bot))], fill=(90, 92, 100, 255))
+        for i in range(9):
+            u = i / 8; yy = hz + (bot - hz) * (u ** 1.6); half = 0.03 + 0.2 * (u ** 1.6)
+            r = (3 + 9 * u) * p.k
+            for sgn in (-1, 1):
+                X = lp.X(x + sgn * half * 1.08)
+                lp.d.ellipse((X - r, lp.Y(yy) - r, X + r, lp.Y(yy) + r), fill=(255, 240, 160, 255))
+            X = lp.X(x); lp.d.ellipse((X - r, lp.Y(yy) - r, X + r, lp.Y(yy) + r), fill=(255, 255, 255, 255))
+        a = kw.get("alpha", 200)
+        lay.putalpha(lay.getchannel("A").point(lambda v: v * a // 255))
+        p.img.alpha_composite(lay)
     elif kind == "bubble":  # dashed safety bubble (centre x, y = centre, r = radius as a fraction of height)
         R = kw.get("r", 0.12) * p.H; cy = p.Y(y)
         col = tuple(kw.get("color", (230, 80, 80)))
@@ -851,6 +873,8 @@ def board(p, spec, box, t=99.0, times=None):
     """Chart drawn inside `box` (fractions) of a screen/whiteboard. spec kinds: bars, line, big, split, list."""
     x0, y0, x1, y1 = box
     kind = spec["kind"]; k = p.k
+    if spec.get("bg"):
+        p.box(x0, y0, x1, y1, tuple(spec["bg"]), r=4, ow=0)
     title = spec.get("title")
     if title:
         f = p.fit(title, (x1 - x0) * 0.9, 34)
@@ -919,7 +943,7 @@ def board(p, spec, box, t=99.0, times=None):
                 lx = p.X(cx) + side * RR * 1.25; ly = p.Y(cy) + math.sin(am) * RR * 0.5
                 p.d.line((p.X(cx) + math.cos(am) * RR * 0.75, p.Y(cy) + math.sin(am) * RR * 0.75, lx - side * 12 * k, ly), fill=INK, width=max(2, int(3 * k)))
                 anc = "lm" if side > 0 else "rm"
-                p.d.text((lx, ly - 22 * k), f"{c}¢", font=F(64 * k, "Black"), fill=tuple(col) if False else INK, anchor=anc)
+                p.d.text((lx, ly - 22 * k), spec.get("fmt", "{}¢").format(c), font=F(64 * k, "Black"), fill=tuple(col) if False else INK, anchor=anc)
                 p.d.text((lx, ly + 30 * k), lab, font=F(28 * k, "ExtraBold"), fill=INK, anchor=anc)
     elif kind == "boxes":  # fare buckets: boxes with letter, price, seats; closed ones crossed out
         items = spec["items"]  # [letter, price, seats, state] state: open|closed|next
@@ -947,6 +971,38 @@ def board(p, spec, box, t=99.0, times=None):
                 fc = F(24 * k, "Black")
                 p.d.text((p.X((bx0 + bx1) / 2), p.Y(top - 0.025)), "SOLD OUT", font=fc, fill=RED, anchor="mm")
         p.line([(x0 + 0.01, y1 - 0.06), (x1 - 0.01, y1 - 0.06)], 0.8)
+    elif kind == "shop":  # made-up game store: coin bundles, one item, the wallet. at: [bundle0, bundle1, ..., item, wallet]
+        bundles = spec.get("bundles", []); nb = len(bundles)
+        item = spec.get("item"); wallet = spec.get("wallet")
+        cw = (x1 - x0 - 0.04) / max(nb + (1 if item else 0), 1)
+        for i, (coins, price) in enumerate(bundles):
+            if t < T(i):
+                continue
+            bx0 = x0 + 0.02 + cw * i + 0.008; bx1 = bx0 + cw - 0.016; top = y0 + 0.02; bot = y1 - (0.12 if wallet else 0.04)
+            hi = spec.get("hi") == i
+            p.box(bx0, top, bx1, bot, (70, 60, 140) if not hi else (110, 80, 200), r=10)
+            for j in range(3):  # coin pile
+                coin(p, (bx0 + bx1) / 2 + (j - 1) * 0.03, top + 0.13 - (j % 2) * 0.02, 0.026)
+            f1 = p.fit(f"{coins} COINS", cw * 0.85, 34)
+            p.d.text((p.X((bx0 + bx1) / 2), p.Y(top + 0.25)), f"{coins} COINS", font=f1, fill=YELLOW, anchor="mm")
+            p.box(bx0 + 0.02, bot - 0.1, bx1 - 0.02, bot - 0.03, GREEN, r=8)
+            p.text((bx0 + bx1) / 2, bot - 0.065, price, 34, WHITE)
+        if item:
+            i = nb
+            if t >= T(i):
+                bx0 = x0 + 0.02 + cw * i + 0.008; bx1 = bx0 + cw - 0.016; top = y0 + 0.02; bot = y1 - (0.12 if wallet else 0.04)
+                p.box(bx0, top, bx1, bot, (230, 120, 60), r=10)
+                hx = (bx0 + bx1) / 2  # a simple cape icon
+                p.d.polygon([(p.X(hx - 0.035), p.Y(top + 0.05)), (p.X(hx + 0.035), p.Y(top + 0.05)), (p.X(hx + 0.05), p.Y(top + 0.2)), (p.X(hx - 0.05), p.Y(top + 0.2))],
+                            fill=RED, outline=INK, width=p.ow)
+                p.oval(hx - 0.012, top + 0.03, hx + 0.012, top + 0.07, YELLOW)
+                f1 = p.fit(item[0], cw * 0.85, 30)
+                p.d.text((p.X(hx), p.Y(top + 0.25)), item[0], font=f1, fill=WHITE, anchor="mm")
+                p.box(bx0 + 0.02, bot - 0.1, bx1 - 0.02, bot - 0.03, (40, 30, 70), r=8)
+                p.text(hx, bot - 0.065, f"{item[1]} COINS", 30, YELLOW)
+        if wallet is not None and t >= T(nb + (1 if item else 0)):
+            p.box(x0 + 0.02, y1 - 0.1, x1 - 0.02, y1 - 0.025, (30, 26, 50), r=8)
+            p.text((x0 + x1) / 2, y1 - 0.0625, f"YOUR COINS: {wallet}", 34, YELLOW)
     elif kind == "list":
         items = spec["items"]; yy = y0 + 0.03
         for i, s in enumerate(items):
@@ -1014,11 +1070,13 @@ def _poster(p, x0, y0, x1, y1, col, title, seed=1):
     p.d.text((p.X(cx), p.Y(y1 - 0.05)), title, font=f, fill=WHITE, anchor="mm", stroke_width=int(3 * p.k), stroke_fill=INK)
 
 
-def _sky(p, y1, top=(130, 196, 240), bot=(196, 230, 250)):
+def _sky(p, y1, top=(130, 196, 240), bot=(196, 230, 250), clouds=True):
     for i in range(40):
         a = i / 39
         c = tuple(int(top[j] + (bot[j] - top[j]) * a) for j in range(3))
         p.d.rectangle((0, p.Y(y1 * i / 40), p.W, p.Y(y1 * (i + 1) / 40) + 1), fill=c)
+    if not clouds:
+        return
     rnd = random.Random(7)
     for i in range(4):
         cx, cy = 0.1 + i * 0.27 + rnd.random() * 0.05, 0.08 + rnd.random() * 0.1
@@ -1209,6 +1267,81 @@ def build_set(name, W, H, k, rects=None):
             p.box(0.12 + i * 0.28, 0.26, 0.3 + i * 0.28, 0.42, (24, 26, 34), r=6)
             p.text(0.21 + i * 0.28, 0.3, "FLIGHT 2" + str(41 + i), 22, YELLOW); p.text(0.21 + i * 0.28, 0.36, ["DENVER", "BOSTON", "MIAMI"][i], 26, WHITE)
         _floor(p, 0.66, (200, 196, 188), (176, 170, 160), "tiles")
+    elif name == "gameroom":  # living room at night: big wall TV (boards draw on it), couch, rug, shelf
+        p.d.rectangle((0, 0, W, H), fill=(70, 72, 120))
+        for i in range(9):
+            p.d.line((p.X(i * 0.125), 0, p.X(i * 0.125), p.Y(0.66)), fill=(62, 64, 108), width=p.ow)
+        _window(p, 0.03, 0.1, 0.17, 0.46, night=True)
+        p.box(0.27, 0.04, 0.95, 0.6, (24, 24, 30), r=12)  # TV
+        p.box(0.285, 0.065, 0.935, 0.575, (90, 170, 240), r=4)
+        p.box(0.285, 0.42, 0.935, 0.575, (90, 190, 100), ow=0)  # made-up game title screen
+        p.oval(0.36, 0.33, 0.52, 0.5, (70, 170, 80)); p.oval(0.7, 0.36, 0.9, 0.52, (70, 170, 80))
+        p.box(0.56, 0.24, 0.66, 0.44, (200, 200, 210)); p.box(0.585, 0.17, 0.635, 0.24, (230, 80, 80))
+        p.text(0.61, 0.13, "SKY CASTLE", 54, WHITE, stroke=4)
+        p.box(0.53, 0.47, 0.69, 0.54, YELLOW, r=10); p.text(0.61, 0.505, "PLAY FREE", 30, INK)
+        p.box(0.4, 0.6, 0.82, 0.66, WOOD_L, r=4)  # TV stand
+        p.box(0.03, 0.5, 0.2, 0.53, WOOD_L); p.box(0.05, 0.44, 0.08, 0.5, RED); p.box(0.09, 0.42, 0.12, 0.5, BLUE); p.box(0.13, 0.45, 0.16, 0.5, YELLOW)
+        _floor(p, 0.66, (150, 110, 90), (130, 94, 76))
+        p.oval(0.25, 0.8, 0.95, 0.98, (200, 90, 90))
+    elif name == "fogside":  # side view of a final approach in fog: glide path to the runway (not to scale)
+        _sky(p, 0.86, (150, 160, 172), (205, 210, 216), clouds=False)
+        p.d.rectangle((0, p.Y(0.86), W, H), fill=(110, 140, 100)); p.d.line((0, p.Y(0.86), W, p.Y(0.86)), fill=INK, width=p.ow)
+        p.box(0.66, 0.84, 1.02, 0.875, (70, 72, 80))
+        for i in range(6):
+            p.box(0.69 + i * 0.055, 0.853, 0.715 + i * 0.055, 0.861, WHITE, ow=0)
+        for i in range(7):  # approach lights on poles
+            xx = 0.47 + i * 0.027
+            p.d.line((p.X(xx), p.Y(0.86), p.X(xx), p.Y(0.835)), fill=INK, width=max(2, p.ow // 2))
+            p.d.ellipse((p.X(xx) - 6 * p.k, p.Y(0.835) - 6 * p.k, p.X(xx) + 6 * p.k, p.Y(0.835) + 6 * p.k), fill=(255, 236, 140), outline=INK, width=2)
+        p.box(0.9, 0.79, 0.93, 0.84, (230, 90, 70))  # glide slope antenna
+        x0_, y0_, x1_, y1_ = 0.0, 0.2, 0.69, 0.84
+        n = 34
+        for i in range(n):
+            if i % 2:
+                continue
+            a, b = i / n, (i + 1) / n
+            p.d.line((p.X(x0_ + (x1_ - x0_) * a), p.Y(y0_ + (y1_ - y0_) * a), p.X(x0_ + (x1_ - x0_) * b), p.Y(y0_ + (y1_ - y0_) * b)),
+                     fill=(255, 210, 60), width=max(4, int(p.ow * 1.1)))
+        fog = Image.new("RGBA", (W, H), (0, 0, 0, 0)); fd = ImageDraw.Draw(fog)
+        for i in range(40):
+            yy = 0.48 + i * 0.01
+            fd.rectangle((0, p.Y(yy), W, p.Y(yy + 0.01)), fill=(236, 238, 240, int(40 + 130 * min(1, i / 25))))
+        img.alpha_composite(fog)
+    elif name == "fogtop":  # top-down: runway, localizer antenna at the far end, beam fan along the centerline
+        p.d.rectangle((0, 0, W, H), fill=(118, 160, 100))
+        beam = Image.new("RGBA", (W, H), (0, 0, 0, 0)); bd = ImageDraw.Draw(beam)
+        bd.polygon([(p.X(0.97), p.Y(0.5)), (p.X(-0.02), p.Y(0.12)), (p.X(-0.02), p.Y(0.88))], fill=(120, 220, 255, 70))
+        bd.polygon([(p.X(0.97), p.Y(0.5)), (p.X(-0.02), p.Y(0.12)), (p.X(-0.02), p.Y(0.5))], fill=(255, 120, 120, 50))
+        img.alpha_composite(beam)
+        p.box(0.45, 0.44, 0.95, 0.56, (72, 74, 82))
+        for i in range(8):
+            p.box(0.47 + i * 0.058, 0.495, 0.5 + i * 0.058, 0.505, WHITE, ow=0)
+        for j in range(5):
+            p.box(0.455, 0.452 + j * 0.022, 0.47, 0.464 + j * 0.022, WHITE, ow=0)
+        p.box(0.965, 0.46, 0.98, 0.54, (230, 90, 70))
+        xx = 0.43
+        while xx > 0.0:
+            p.d.line((p.X(xx), p.Y(0.5), p.X(xx - 0.02), p.Y(0.5)), fill=(255, 255, 255), width=max(3, p.ow // 2)); xx -= 0.04
+        fog = Image.new("RGBA", (W, H), (232, 234, 236, 80)); img.alpha_composite(fog)
+    elif name == "cockpit":  # pilots' view through the windshield into fog; instruments below
+        _sky(p, 0.62, (190, 196, 202), (226, 228, 230), clouds=False)
+        p.d.rectangle((0, p.Y(0.6), W, H), fill=(46, 48, 58))
+        p.d.polygon([(0, 0), (p.X(0.08), 0), (p.X(0.02), p.Y(0.62)), (0, p.Y(0.62))], fill=(40, 40, 48))
+        p.d.polygon([(W, 0), (p.X(0.92), 0), (p.X(0.98), p.Y(0.62)), (W, p.Y(0.62))], fill=(40, 40, 48))
+        p.box(-0.01, -0.01, 1.01, 0.04, (40, 40, 48))
+        p.box(-0.01, 0.6, 1.01, 0.66, (30, 30, 36), r=0)
+        for i, xx in enumerate((0.06, 0.25, 0.58, 0.77)):
+            p.box(xx, 0.69, xx + 0.17, 0.95, (20, 22, 30), r=6)
+            if i in (0, 2):  # attitude display
+                p.box(xx + 0.015, 0.71, xx + 0.155, 0.82, (70, 140, 220), r=0, ow=0); p.box(xx + 0.015, 0.82, xx + 0.155, 0.93, (150, 100, 60), ow=0)
+                p.line([(xx + 0.05, 0.82), (xx + 0.12, 0.82)], 0.8, YELLOW)
+            else:
+                for j in range(4):
+                    p.box(xx + 0.02, 0.72 + j * 0.055, xx + 0.15, 0.75 + j * 0.055, (40, 80, 60), ow=0)
+        p.box(0.44, 0.68, 0.56, 0.98, (36, 38, 46), r=6)
+        for j in range(3):
+            for q in range(3):
+                p.oval(0.455 + q * 0.035, 0.71 + j * 0.08, 0.475 + q * 0.035, 0.745 + j * 0.08, (90, 90, 100), ow=2)
     elif name == "servers":  # data centre: racks of blinking servers
         p.d.rectangle((0, 0, W, H), fill=(30, 36, 54))
         for i in range(8):
@@ -1496,7 +1629,7 @@ def _apply_tint(img, kind):
 
 # ------------------------------------------------------------------ the shot
 _CACHE = {}
-BOARD_BOX = {"boardroom": (0.385, 0.09, 0.915, 0.53), "whiteboard": (0.305, 0.1, 0.875, 0.63), "office": (0.355, 0.13, 0.615, 0.41)}
+BOARD_BOX = {"gameroom": (0.285, 0.065, 0.935, 0.575), "boardroom": (0.385, 0.09, 0.915, 0.53), "whiteboard": (0.305, 0.1, 0.875, 0.63), "office": (0.355, 0.13, 0.615, 0.41)}
 
 
 def _static(v, W, H):

@@ -48,6 +48,8 @@ CAST = {
     "dad":   dict(skin="3", hair="short", hair_col=(40, 30, 28), outfit="shirt", top=(240, 240, 240), pants=(70, 80, 100), acc="glasses", adult=True),
     "teacher": dict(skin="5", hair="short", hair_col=(30, 30, 30), outfit="cardigan", top=(170, 110, 80), inner=(240, 236, 220), pants=(60, 50, 50), acc="glasses", adult=True),
     "principal": dict(skin="1", hair="bald", hair_col=(200, 200, 200), outfit="suit", top=(60, 64, 80), pants=(50, 54, 70), acc="mustache", adult=True, wide=1.15),
+    "pell":  dict(skin="2", hair="bun", hair_col=(170, 170, 176), outfit="shirt", top=(190, 180, 230), pants=(70, 70, 90), acc=None, adult=True),
+    "envoy": dict(skin="5", hair="short", hair_col=(200, 200, 200), outfit="suit", top=(40, 40, 90), pants=(40, 40, 70), acc="mustache", adult=True),
     "kid1":  dict(skin="5", hair="short", hair_col=(20, 20, 20), outfit="tshirt", top=(100, 160, 255), pants=(60, 60, 80), acc=None),
     "kid2":  dict(skin="1", hair="ponytail", hair_col=(240, 200, 100), outfit="tshirt", top=(255, 160, 80), pants=(60, 80, 120), acc=None),
     "kid3":  dict(skin="4", hair="beanie", hair_col=(30, 20, 20), outfit="hoodie", top=(120, 120, 140), pants=(50, 50, 60), acc=None),
@@ -337,8 +339,55 @@ def head_pos(x, base, h, adult=False):
 
 
 # ------------------------------------------------------------------ props
-def draw_prop(d, kind, x, y, s, t=0.0, a=1.0):
-    if kind == "milk":
+def draw_prop(d, kind, x, y, s, t=0.0, a=1.0, **kw):
+    ink = c(INK, a)
+    if kind == "crown":
+        pts = [(x - s * 0.6, y), (x - s * 0.6, y - s * 0.6), (x - s * 0.3, y - s * 0.25), (x, y - s * 0.75), (x + s * 0.3, y - s * 0.25), (x + s * 0.6, y - s * 0.6), (x + s * 0.6, y)]
+        d.polygon(pts, fill=c(YEL, a), outline=ink, width=max(3, int(s * 0.07)))
+        for gx, gc in ((-0.3, RED), (0, CYAN), (0.3, RED)):
+            d.ellipse((x + gx * s - s * 0.08, y - s * 0.18, x + gx * s + s * 0.08, y - s * 0.02), fill=c(gc, a), outline=ink, width=2)
+    elif kind == "limo":  # long black car, facing right; y = ground
+        L = s * 6
+        _rr(d, (x - L / 2, y - s * 1.0, x + L / 2, y - s * 0.25), s * 0.2, c((24, 24, 30), a))
+        _rr(d, (x - L * 0.32, y - s * 1.45, x + L * 0.26, y - s * 0.9), s * 0.25, c((30, 30, 38), a))
+        for i in range(4):
+            wx = x - L * 0.28 + i * L * 0.13
+            _rr(d, (wx, y - s * 1.35, wx + L * 0.1, y - s * 0.98), s * 0.06, c((140, 170, 200), a))
+        for wx in (x - L * 0.33, x + L * 0.33):
+            d.ellipse((wx - s * 0.32, y - s * 0.6, wx + s * 0.32, y + s * 0.04), fill=c((20, 20, 24), a), outline=c((120, 120, 130), a), width=max(3, int(s * 0.08)))
+        d.ellipse((x + L / 2 - s * 0.2, y - s * 0.85, x + L / 2 - s * 0.02, y - s * 0.65), fill=c(YEL, a))
+        flag = kw.get("flag", True)
+        if flag:  # small royal pennant on the front
+            d.line((x + L * 0.42, y - s * 1.0, x + L * 0.42, y - s * 1.6), fill=c((200, 200, 200), a), width=4)
+            d.polygon([(x + L * 0.42, y - s * 1.6), (x + L * 0.42 + s * 0.5, y - s * 1.45), (x + L * 0.42, y - s * 1.3)], fill=c(PURP, a))
+    elif kind == "pot":  # big cooking pot with steam
+        _rr(d, (x - s * 0.8, y - s * 0.9, x + s * 0.8, y), s * 0.12, c((170, 176, 190), a), ink, max(3, int(s * 0.06)))
+        _rr(d, (x - s * 0.9, y - s * 1.0, x + s * 0.9, y - s * 0.85), s * 0.06, c((140, 146, 160), a), ink, max(3, int(s * 0.06)))
+        for k in range(3):
+            ph = (t * 0.5 + k / 3) % 1.0
+            sx = x + (k - 1) * s * 0.4 + math.sin(t * 2 + k) * s * 0.08
+            d.ellipse((sx - s * 0.15, y - s * 1.2 - ph * s * 0.9 - s * 0.15, sx + s * 0.15, y - s * 1.2 - ph * s * 0.9 + s * 0.15), fill=c(WHT, a * (1 - ph) * 0.8))
+    elif kind == "locket":
+        d.line((x - s * 0.3, y - s * 0.7, x, y - s * 0.25, x + s * 0.3, y - s * 0.7), fill=c(YEL, a), width=4)
+        d.ellipse((x - s * 0.28, y - s * 0.3, x + s * 0.28, y + s * 0.3), fill=c(YEL, a), outline=ink, width=3)
+        draw_prop(d, "crown", x, y + s * 0.12, s * 0.28, t, a)
+    elif kind == "counter":  # serving counter (drawn in front of the characters with "front": true); w = width in px factor
+        Wd = s * kw.get("w", 8)
+        _rr(d, (x - Wd / 2, y - s * 1.6, x + Wd / 2, y + s * 2), s * 0.08, c((180, 186, 198), a), ink, max(3, int(s * 0.06)))
+        _rr(d, (x - Wd / 2 - s * 0.1, y - s * 1.75, x + Wd / 2 + s * 0.1, y - s * 1.5), s * 0.06, c((210, 214, 224), a), ink, max(3, int(s * 0.06)))
+        n = int(Wd // (s * 1.6))
+        for i in range(n):
+            px = x - Wd / 2 + s * 0.25 + i * s * 1.6
+            col = [(240, 200, 90), (200, 90, 70), (120, 180, 90), (240, 230, 200)][i % 4]
+            _rr(d, (px, y - s * 1.95, px + s * 1.3, y - s * 1.65), s * 0.05, c(col, a), ink, 2)
+        for i in range(int(Wd // (s * 1.2))):
+            d.line((x - Wd / 2 + s * 0.6 + i * s * 1.2, y - s * 1.2, x - Wd / 2 + s * 0.6 + i * s * 1.2, y + s * 1.8), fill=c((160, 166, 178), a), width=3)
+    elif kind == "sign":  # wall sign with text
+        txt = kw.get("text", "SIGN"); f = F(int(s * 0.5), "Black")
+        tw = f.getlength(txt)
+        _rr(d, (x - tw / 2 - s * 0.4, y - s * 0.5, x + tw / 2 + s * 0.4, y + s * 0.5), s * 0.12, c(tuple(kw.get("bg", (250, 250, 250))), a), ink, max(3, int(s * 0.06)))
+        d.text((x, y), txt, font=f, fill=c(tuple(kw.get("fg", RED)), a), anchor="mm")
+    elif kind == "milk":
         _rr(d, (x - s * 0.35, y - s * 0.6, x + s * 0.35, y + s * 0.5), s * 0.06, c((250, 250, 255), a))
         d.polygon([(x - s * 0.35, y - s * 0.6), (x, y - s * 0.95), (x + s * 0.35, y - s * 0.6)], fill=c((230, 230, 240), a))
         _rr(d, (x - s * 0.35, y - s * 0.25, x + s * 0.35, y + s * 0.1), 2, c((140, 90, 60), a))
@@ -768,6 +817,8 @@ def _boxcast():
     L["principal"] = {"skin": "1", "hair": "bald", "top": "suit", "topc": (60, 64, 80), "tie": RED, "pants": (50, 54, 70), "mustache": True}
     L["mom"] = {"skin": "3", "hair": "long", "hairc": (50, 34, 30), "top": "cardigan", "topc": (110, 170, 220), "pants": (60, 60, 80)}
     L["dad"] = {"skin": "3", "hair": "short", "hairc": (40, 30, 28), "glasses": True, "top": "shirt", "topc": (240, 240, 240), "pants": (70, 80, 100)}
+    L["pell"] = {"skin": "2", "hair": "side", "hairc": (170, 170, 176), "hat": "paper", "hatc": (250, 250, 250), "top": "shirt", "topc": (190, 180, 230), "apron": True, "pants": (70, 70, 90)}
+    L["envoy"] = {"skin": "5", "hair": "short", "hairc": (200, 200, 200), "top": "suit", "topc": (40, 40, 90), "tie": (230, 180, 40), "pants": (40, 40, 70), "mustache": True}
     L["kid1"] = {"skin": "5", "hair": "short", "hairc": (20, 20, 20), "top": "tee", "topc": (100, 160, 255), "pants": (60, 60, 80)}
     L["kid2"] = {"skin": "1", "hair": "pony", "hairc": (240, 200, 100), "top": "tee", "topc": (255, 160, 80), "pants": (60, 80, 120)}
     L["kid3"] = {"skin": "4", "hat": "beanie", "hatc": (90, 90, 110), "top": "hoodie", "topc": (120, 120, 140), "pants": (50, 50, 60)}
@@ -837,10 +888,14 @@ def v_shot(img, d, T, W, H, t, dur, v):
         canvas = _tint(build_set(v.get("set", "stage"), W, H), v.get("tint")).copy()
     cd = ImageDraw.Draw(canvas, "RGBA")
     base = H * float(v.get("floor", 0.9))
-    for p in v.get("props", []):
-        if p.get("at") is not None and t < ET(v, p["at"], 0):
-            continue
-        draw_prop(cd, p["kind"], W * p.get("x", 0.5), H * p.get("y", 0.75), 60 * p.get("s", 1.0), t, 1.0)
+    PK = ("kind", "x", "y", "s", "at", "front")
+
+    def _props(front):
+        for p in v.get("props", []):
+            if bool(p.get("front")) != front or (p.get("at") is not None and t < ET(v, p["at"], 0)):
+                continue
+            draw_prop(cd, p["kind"], W * p.get("x", 0.5), H * p.get("y", 0.75), 60 * p.get("s", 1.0), t, 1.0, **{a: b for a, b in p.items() if a not in PK})
+    _props(False)
     chars = v.get("chars", [])
     heads = []
     order = sorted(range(len(chars)), key=lambda i: chars[i].get("z", 0))
@@ -887,6 +942,7 @@ def v_shot(img, d, T, W, H, t, dur, v):
             elif fx == "gloom":
                 for k in range(4):
                     cd.line((hx - r + k * r * 0.6, hy - r * 1.5, hx - r + k * r * 0.6, hy - r * 0.9), fill=c((90, 90, 160), 0.6), width=6)
+    _props(True)
     for fx in v.get("fx", []):
         if fx == "spot" and heads:
             spotlight(canvas, heads[0][0], heads[0][1] + heads[0][2] * 1.5, heads[0][2] * 3.2)

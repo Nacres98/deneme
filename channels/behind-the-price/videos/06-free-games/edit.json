@@ -1,0 +1,1766 @@
+{
+ "theme": "economy",
+ "brand": "BEHIND THE PRICE",
+ "width": 1920,
+ "height": 1080,
+ "fps": 30,
+ "voice_draft": {
+  "engine": "kokoro",
+  "voice": "am_fenrir",
+  "speed": 0.92
+ },
+ "music": {
+  "on": true,
+  "db": -27
+ },
+ "pad": 0.45,
+ "subtitles": true,
+ "ambient": true,
+ "max_still": 4.0,
+ "title": "What \"Free\" Games Actually Cost You",
+ "mascot": {
+  "on": false
+ },
+ "callouts": false,
+ "callouts_numeric": false,
+ "brand_mark": false,
+ "pad_overrides": {
+  "h1": 0.15,
+  "h2": 0.2,
+  "h3": 0.25,
+  "h4": 0.4,
+  "s07": 0.6,
+  "s17": 0.6
+ },
+ "sub_fix": {
+  "swerve": "Swrve",
+  "epic's": "Epic's",
+  "fortnight": "Fortnite",
+  "wales": "whales",
+  "ascent": "a cent"
+ },
+ "scenes": [
+  {
+   "id": "h1",
+   "text": "This game costs zero dollars to download. Yet phone games made about a hundred and thirteen billion dollars last year.",
+   "visual": {
+    "type": "illo",
+    "set": "gameroom",
+    "people": [
+     {
+      "x": 0.13,
+      "look": "host",
+      "pose": "point",
+      "expr": "talk",
+      "h": 0.6,
+      "base": 0.99
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "labels": [
+     {
+      "text": "$0 TO DOWNLOAD",
+      "x": 0.61,
+      "y": 0.69,
+      "style": "burst",
+      "size": 40,
+      "at": null
+     },
+     {
+      "text": "PHONE GAMES 2025: $113 BILLION",
+      "x": 0.61,
+      "y": 0.83,
+      "style": "red",
+      "size": 34,
+      "at": 1
+     }
+    ],
+    "at": [
+     null,
+     "Yet"
+    ],
+    "zoom": 1.0
+   },
+   "source": "Newzoo 2025 (via PocketGamer.biz)"
+  },
+  {
+   "id": "h2",
+   "text": "That's more than PC and console games combined.",
+   "visual": {
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "point",
+      "expr": "surprised",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "bars",
+     "title": "GAMES REVENUE 2025 (NEWZOO)",
+     "items": [
+      [
+       "PHONES",
+       113.3,
+       [
+        130,
+        100,
+        210
+       ],
+       "$113B"
+      ],
+      [
+       "CONSOLE",
+       44.7,
+       [
+        196,
+        196,
+        204
+       ],
+       "$45B"
+      ],
+      [
+       "PC",
+       43.6,
+       [
+        196,
+        196,
+        204
+       ],
+       "$44B"
+      ]
+     ],
+     "at": [
+      null,
+      1,
+      1
+     ]
+    },
+    "at": [
+     null,
+     "console"
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
+   },
+   "source": "Newzoo 2025"
+  },
+  {
+   "id": "h3",
+   "text": "So if the game is free, who's paying? And why do you always end up with coins left over?",
+   "visual": {
+    "type": "illo",
+    "set": "gameroom",
+    "people": [
+     {
+      "x": 0.13,
+      "look": "host",
+      "pose": "shrug",
+      "expr": "worried",
+      "h": 0.6,
+      "base": 0.99
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "board": {
+     "kind": "shop",
+     "bundles": [
+      [
+       "1,000",
+       "$10"
+      ]
+     ],
+     "item": [
+      "HERO CAPE",
+      "1,200"
+     ],
+     "wallet": "800",
+     "at": [
+      null,
+      null,
+      1
+     ],
+     "bg": [
+      30,
+      26,
+      50
+     ]
+    },
+    "at": [
+     null,
+     "coins"
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "h4",
+   "text": "Let's follow one ten-dollar purchase, and find the price tag you never see.",
+   "visual": {
+    "type": "illo",
+    "set": "gameroom",
+    "people": [
+     {
+      "x": 0.13,
+      "look": "host",
+      "pose": "hold",
+      "expr": "smirk",
+      "h": 0.6,
+      "base": 0.99,
+      "hold": "phone"
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "labels": [
+     {
+      "text": "ONE $10 PURCHASE",
+      "x": 0.61,
+      "y": 0.69,
+      "style": "sign",
+      "size": 38,
+      "at": null
+     },
+     {
+      "text": "THE PRICE TAG YOU NEVER SEE",
+      "x": 0.61,
+      "y": 0.83,
+      "style": "tag",
+      "size": 32,
+      "at": 1
+     }
+    ],
+    "at": [
+     null,
+     "price"
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s01",
+   "text": "Here's the first surprise. Most players never spend a cent. In one 2024 report, fewer than two in every hundred mobile players bought anything.",
+   "visual": {
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "point",
+      "expr": "surprised",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "big",
+     "value": "< 2 IN 100",
+     "sub": "MOBILE PLAYERS WHO BUY ANYTHING (UNITY, 2024 · REPORTED)",
+     "color": [
+      230,
+      80,
+      80
+     ],
+     "at": [
+      1
+     ]
+    },
+    "chapter": "WHO ACTUALLY PAYS?",
+    "at": [
+     null,
+     "report"
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
+   },
+   "source": "Unity 2024 report (reported)"
+  },
+  {
+   "id": "s02",
+   "text": "So a free game isn't really selling to you. It's selling to a small group of players who spend a lot.",
+   "visual": {
+    "type": "illo",
+    "set": "boardroom",
+    "people": [
+     {
+      "x": 0.08,
+      "look": "fan",
+      "pose": "idle",
+      "expr": "happy",
+      "h": 0.42,
+      "base": 0.97
+     },
+     {
+      "x": 0.17,
+      "look": "fan3",
+      "pose": "idle",
+      "expr": "happy",
+      "h": 0.42,
+      "base": 0.97
+     },
+     {
+      "x": 0.26,
+      "look": "kid",
+      "pose": "wave",
+      "expr": "happy",
+      "h": 0.36,
+      "base": 0.97
+     },
+     {
+      "x": 0.35,
+      "look": "fan2",
+      "pose": "idle",
+      "expr": "happy",
+      "h": 0.42,
+      "base": 0.97
+     },
+     {
+      "x": 0.44,
+      "look": "host",
+      "pose": "point",
+      "expr": "talk",
+      "h": 0.46,
+      "base": 0.98
+     },
+     {
+      "x": 0.78,
+      "look": "exec",
+      "pose": "hold",
+      "expr": "laugh",
+      "h": 0.46,
+      "base": 0.97,
+      "hold": "money"
+     }
+    ],
+    "labels": [],
+    "board": {
+     "kind": "big",
+     "value": "98 FREE · 2 PAY",
+     "color": [
+      130,
+      100,
+      210
+     ]
+    },
+    "at": [
+     null,
+     "small"
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
+   }
+  },
+  {
+   "id": "s03",
+   "text": "An older study found that the biggest spenders, about one player in five hundred, brought in nearly half of all the money.",
+   "visual": {
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "split",
+     "parts": [
+      [
+       "1 IN 500 PLAYERS",
+       48,
+       [
+        240,
+        180,
+        60
+       ]
+      ],
+      [
+       "EVERYONE ELSE",
+       52,
+       [
+        196,
+        196,
+        204
+       ]
+      ]
+     ],
+     "fmt": "{}%",
+     "at": [
+      1,
+      2
+     ]
+    },
+    "labels": [
+     {
+      "text": "SWRVE STUDY (2016 DATA) · REPORTED",
+      "x": 0.59,
+      "y": 0.71,
+      "style": "dark",
+      "size": 24,
+      "at": null
+     }
+    ],
+    "at": [
+     null,
+     "player",
+     "half"
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
+   },
+   "source": "Swrve 2016 (reported)"
+  },
+  {
+   "id": "s03b",
+   "text": "Put another way: in a game with a million players, about nineteen hundred of them could be bringing in half the money.",
+   "visual": {
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "point",
+      "expr": "surprised",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "big",
+     "value": "1,000,000 → 1,900",
+     "sub": "PLAYERS → THE ONES BRINGING IN ~HALF THE MONEY (OUR MATH)",
+     "color": [
+      240,
+      180,
+      60
+     ],
+     "at": [
+      1
+     ]
+    },
+    "at": [
+     null,
+     "million",
+     "half"
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
+   },
+   "source": "Our math from Swrve"
+  },
+  {
+   "id": "s04",
+   "text": "The industry even has a nickname for them: whales. Everyone else fills the game, so it never feels empty.",
+   "visual": {
+    "type": "illo",
+    "set": "gameroom",
+    "people": [
+     {
+      "x": 0.13,
+      "look": "host",
+      "pose": "point",
+      "expr": "smirk",
+      "h": 0.6,
+      "base": 0.99
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "labels": [
+     {
+      "text": "THE INDUSTRY NICKNAME: \"WHALES\"",
+      "x": 0.61,
+      "y": 0.69,
+      "style": "burst",
+      "size": 34,
+      "at": 1
+     },
+     {
+      "text": "FREE PLAYERS FILL THE GAME",
+      "x": 0.61,
+      "y": 0.83,
+      "style": "tag",
+      "size": 30,
+      "at": 2
+     }
+    ],
+    "at": [
+     null,
+     "nickname",
+     "Everyone"
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s05",
+   "text": "Now let's walk into the shop. This is our own made-up store, but you'll probably recognize the setup.",
+   "visual": {
+    "type": "illo",
+    "set": "gameroom",
+    "people": [
+     {
+      "x": 0.13,
+      "look": "host",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.99
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "chapter": "THE LEFTOVER COIN TRICK",
+    "board": {
+     "kind": "shop",
+     "bundles": [
+      [
+       "500",
+       "$5"
+      ],
+      [
+       "1,000",
+       "$10"
+      ],
+      [
+       "2,800",
+       "$25"
+      ]
+     ],
+     "at": [
+      null,
+      null,
+      null
+     ],
+     "bg": [
+      30,
+      26,
+      50
+     ]
+    },
+    "labels": [
+     {
+      "text": "OUR MADE-UP STORE · EXAMPLE PRICES",
+      "x": 0.61,
+      "y": 0.69,
+      "style": "dark",
+      "size": 26,
+      "at": 1
+     }
+    ],
+    "at": [
+     null,
+     "made"
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s06",
+   "text": "You can't pay dollars for the outfit. First, you buy coins. A bundle of one thousand coins costs ten dollars.",
+   "visual": {
+    "type": "illo",
+    "set": "gameroom",
+    "people": [
+     {
+      "x": 0.13,
+      "look": "host",
+      "pose": "point",
+      "expr": "talk",
+      "h": 0.6,
+      "base": 0.99
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "board": {
+     "kind": "shop",
+     "bundles": [
+      [
+       "1,000",
+       "$10"
+      ]
+     ],
+     "hi": 0,
+     "item": [
+      "HERO CAPE",
+      "???"
+     ],
+     "at": [
+      1,
+      null
+     ],
+     "bg": [
+      30,
+      26,
+      50
+     ]
+    },
+    "labels": [
+     {
+      "text": "STEP 1: DOLLARS → COINS",
+      "x": 0.61,
+      "y": 0.69,
+      "style": "sign",
+      "size": 32,
+      "at": null
+     }
+    ],
+    "at": [
+     null,
+     "bundle"
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s07",
+   "text": "But the cape you want costs twelve hundred coins. So one bundle isn't enough.",
+   "visual": {
+    "type": "illo",
+    "set": "gameroom",
+    "people": [
+     {
+      "x": 0.13,
+      "look": "host",
+      "pose": "shrug",
+      "expr": "surprised",
+      "h": 0.6,
+      "base": 0.99
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "board": {
+     "kind": "shop",
+     "bundles": [
+      [
+       "1,000",
+       "$10"
+      ]
+     ],
+     "item": [
+      "HERO CAPE",
+      "1,200"
+     ],
+     "wallet": "1,000",
+     "at": [
+      null,
+      null,
+      null
+     ],
+     "bg": [
+      30,
+      26,
+      50
+     ]
+    },
+    "labels": [
+     {
+      "text": "200 COINS SHORT",
+      "x": 0.61,
+      "y": 0.69,
+      "style": "red",
+      "size": 36,
+      "at": 1
+     }
+    ],
+    "at": [
+     null,
+     "bundle"
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s08",
+   "text": "So you buy a second bundle. Now you've spent twenty dollars, and eight hundred coins are left sitting in your account.",
+   "visual": {
+    "type": "illo",
+    "set": "gameroom",
+    "people": [
+     {
+      "x": 0.13,
+      "look": "host",
+      "pose": "point",
+      "expr": "worried",
+      "h": 0.6,
+      "base": 0.99
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "board": {
+     "kind": "shop",
+     "bundles": [
+      [
+       "1,000",
+       "$10"
+      ],
+      [
+       "1,000",
+       "$10"
+      ]
+     ],
+     "hi": 1,
+     "item": [
+      "HERO CAPE",
+      "1,200"
+     ],
+     "wallet": "800",
+     "at": [
+      null,
+      null,
+      null,
+      2
+     ],
+     "bg": [
+      30,
+      26,
+      50
+     ]
+    },
+    "labels": [
+     {
+      "text": "SPENT: $20",
+      "x": 0.61,
+      "y": 0.69,
+      "style": "red",
+      "size": 36,
+      "at": 1
+     }
+    ],
+    "at": [
+     null,
+     "spent",
+     "coins"
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s09",
+   "text": "Those leftovers pull you back. The next item costs twelve hundred coins too, and you're only four hundred away. So you buy again.",
+   "visual": {
+    "type": "illo",
+    "set": "gameroom",
+    "people": [
+     {
+      "x": 0.13,
+      "look": "host",
+      "pose": "think",
+      "expr": "smirk",
+      "h": 0.6,
+      "base": 0.99
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "board": {
+     "kind": "shop",
+     "bundles": [
+      [
+       "1,000",
+       "$10"
+      ]
+     ],
+     "item": [
+      "GOLD SWORD",
+      "1,200"
+     ],
+     "wallet": "800",
+     "at": [
+      null,
+      null,
+      null
+     ],
+     "bg": [
+      30,
+      26,
+      50
+     ]
+    },
+    "labels": [
+     {
+      "text": "ONLY 400 AWAY…",
+      "x": 0.61,
+      "y": 0.69,
+      "style": "tag",
+      "size": 34,
+      "at": 1
+     },
+     {
+      "text": "+$10 AGAIN",
+      "x": 0.61,
+      "y": 0.83,
+      "style": "red",
+      "size": 34,
+      "at": 2
+     }
+    ],
+    "at": [
+     null,
+     "away",
+     "buy"
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s10",
+   "text": "And coins hide the price. Quick: is twelve hundred coins a lot? You'd have to stop and do the math.",
+   "visual": {
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "present",
+      "expr": "talk",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "list",
+     "title": "1,200 COINS = ?",
+     "items": [
+      "1,000 coins = $10",
+      "1,200 coins ≈ $12",
+      "…but you paid $20"
+     ],
+     "at": [
+      null,
+      1,
+      2
+     ]
+    },
+    "at": [
+     null,
+     "Quick",
+     "math"
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
+   }
+  },
+  {
+   "id": "s10b",
+   "text": "In our example, you paid twenty dollars for a cape worth about twelve. The other eight dollars sit in your account as coins, waiting for your next purchase.",
+   "visual": {
+    "type": "illo",
+    "set": "gameroom",
+    "people": [
+     {
+      "x": 0.13,
+      "look": "host",
+      "pose": "shrug",
+      "expr": "surprised",
+      "h": 0.6,
+      "base": 0.99
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "board": {
+     "kind": "big",
+     "value": "$20 FOR A $12 CAPE",
+     "sub": "$8 LEFT AS COINS · OUR EXAMPLE",
+     "color": [
+      230,
+      80,
+      80
+     ],
+     "bg": [
+      250,
+      246,
+      236
+     ],
+     "at": [
+      1
+     ]
+    },
+    "at": [
+     null,
+     "cape",
+     "account"
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s11",
+   "text": "Now let's follow your ten dollars. First stop: the app store.",
+   "visual": {
+    "type": "illo",
+    "set": "gameroom",
+    "people": [
+     {
+      "x": 0.13,
+      "look": "host",
+      "pose": "hold",
+      "expr": "talk",
+      "h": 0.6,
+      "base": 0.99,
+      "hold": "phone"
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "chapter": "WHERE YOUR $10 GOES",
+    "labels": [
+     {
+      "text": "YOUR $10",
+      "x": 0.61,
+      "y": 0.69,
+      "style": "burst",
+      "size": 40,
+      "at": null
+     },
+     {
+      "text": "STOP 1: THE APP STORE",
+      "x": 0.61,
+      "y": 0.83,
+      "style": "sign",
+      "size": 32,
+      "at": 1
+     }
+    ],
+    "at": [
+     null,
+     "app"
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s12",
+   "text": "On Apple's App Store, the standard cut on in-app purchases is thirty percent. That's three dollars of your ten, gone before the game maker sees a cent.",
+   "visual": {
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "split",
+     "parts": [
+      [
+       "APP STORE: $3",
+       30,
+       [
+        230,
+        80,
+        80
+       ]
+      ],
+      [
+       "GAME STUDIO: $7",
+       70,
+       [
+        100,
+        190,
+        110
+       ]
+      ]
+     ],
+     "fmt": "{}%",
+     "at": [
+      1,
+      2
+     ]
+    },
+    "labels": [
+     {
+      "text": "STANDARD RATE · APPLE",
+      "x": 0.59,
+      "y": 0.71,
+      "style": "dark",
+      "size": 24,
+      "at": null
+     }
+    ],
+    "at": [
+     null,
+     "standard",
+     "That's"
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
+   },
+   "source": "Apple App Store terms"
+  },
+  {
+   "id": "s13",
+   "text": "Smaller developers, earning under a million dollars a year, pay fifteen percent instead.",
+   "visual": {
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "present",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "bars",
+     "title": "APP STORE CUT",
+     "items": [
+      [
+       "STANDARD",
+       30,
+       [
+        230,
+        80,
+        80
+       ],
+       "30%"
+      ],
+      [
+       "SMALL STUDIOS (<$1M/YR)",
+       15,
+       [
+        240,
+        180,
+        60
+       ],
+       "15%"
+      ]
+     ],
+     "at": [
+      null,
+      1
+     ]
+    },
+    "at": [
+     null,
+     "pay"
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
+   },
+   "source": "Apple Small Business Program"
+  },
+  {
+   "id": "s14",
+   "text": "The other seven dollars go to the studio. That pays the artists, the coders, and the servers that keep the game running.",
+   "visual": {
+    "type": "illo",
+    "set": "servers",
+    "people": [
+     {
+      "x": 0.5,
+      "look": "host",
+      "pose": "point",
+      "expr": "talk",
+      "h": 0.58,
+      "base": 0.98
+     }
+    ],
+    "labels": [
+     {
+      "text": "$7 → THE STUDIO",
+      "x": 0.25,
+      "y": 0.14,
+      "style": "burst",
+      "size": 36,
+      "at": null
+     },
+     {
+      "text": "ARTISTS · CODERS",
+      "x": 0.75,
+      "y": 0.14,
+      "style": "tag",
+      "size": 30,
+      "at": 1
+     },
+     {
+      "text": "SERVERS, 24/7",
+      "x": 0.75,
+      "y": 0.3,
+      "style": "tag",
+      "size": 30,
+      "at": 2
+     }
+    ],
+    "at": [
+     null,
+     "artists",
+     "servers"
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
+   }
+  },
+  {
+   "id": "s15",
+   "text": "And those servers run for everyone, including the ninety-eight percent who never pay. The spenders cover them all.",
+   "visual": {
+    "type": "illo",
+    "set": "servers",
+    "people": [
+     {
+      "x": 0.5,
+      "look": "host",
+      "pose": "shrug",
+      "expr": "surprised",
+      "h": 0.58,
+      "base": 0.98
+     }
+    ],
+    "labels": [
+     {
+      "text": "98% PLAY FREE",
+      "x": 0.25,
+      "y": 0.14,
+      "style": "tag",
+      "size": 34,
+      "at": 1
+     },
+     {
+      "text": "2% PAY THE BILL",
+      "x": 0.75,
+      "y": 0.14,
+      "style": "red",
+      "size": 34,
+      "at": 2
+     }
+    ],
+    "at": [
+     null,
+     "including",
+     "spenders"
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
+   }
+  },
+  {
+   "id": "s16",
+   "text": "Sometimes the design crosses a line. In 2022, the US Federal Trade Commission went after Epic Games, the maker of Fortnite.",
+   "visual": {
+    "type": "illo",
+    "set": "boardroom",
+    "people": [
+     {
+      "x": 0.16,
+      "look": "suit",
+      "pose": "point",
+      "expr": "talk",
+      "h": 0.62,
+      "base": 0.95
+     }
+    ],
+    "labels": [
+     {
+      "text": "THE US CONSUMER WATCHDOG",
+      "x": 0.65,
+      "y": 0.62,
+      "style": "dark",
+      "size": 26,
+      "at": 1
+     }
+    ],
+    "board": {
+     "kind": "big",
+     "value": "FTC vs. EPIC",
+     "sub": "FORTNITE'S MAKER · DECEMBER 2022",
+     "color": [
+      230,
+      80,
+      80
+     ],
+     "at": [
+      2
+     ]
+    },
+    "chapter": "WHEN IT GOES TOO FAR",
+    "at": [
+     null,
+     "Federal",
+     "Epic"
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
+   },
+   "source": "FTC press release, 19 Dec 2022"
+  },
+  {
+   "id": "s17",
+   "text": "The FTC said the game's buttons made it too easy to buy things by accident, with one wrong press.",
+   "visual": {
+    "type": "illo",
+    "set": "gameroom",
+    "people": [
+     {
+      "x": 0.13,
+      "look": "host",
+      "pose": "hold",
+      "expr": "scared",
+      "h": 0.6,
+      "base": 0.99,
+      "hold": "controller"
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "labels": [
+     {
+      "text": "ONE WRONG PRESS = A PURCHASE",
+      "x": 0.61,
+      "y": 0.69,
+      "style": "red",
+      "size": 34,
+      "at": 1
+     },
+     {
+      "text": "THE FTC'S ALLEGATION",
+      "x": 0.61,
+      "y": 0.83,
+      "style": "dark",
+      "size": 26,
+      "at": null
+     }
+    ],
+    "at": [
+     null,
+     "accident"
+    ],
+    "zoom": 1.0
+   },
+   "source": "FTC complaint (as reported)"
+  },
+  {
+   "id": "s18",
+   "text": "Epic agreed to pay five hundred twenty million dollars, without admitting wrongdoing. Two hundred forty-five million of that was for refunds to players.",
+   "visual": {
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "point",
+      "expr": "surprised",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "bars",
+     "title": "EPIC'S FTC SETTLEMENTS (2022)",
+     "items": [
+      [
+       "TOTAL",
+       520,
+       [
+        196,
+        196,
+        204
+       ],
+       "$520M"
+      ],
+      [
+       "REFUNDS",
+       245,
+       [
+        100,
+        190,
+        110
+       ],
+       "$245M"
+      ]
+     ],
+     "at": [
+      1,
+      2
+     ]
+    },
+    "at": [
+     null,
+     "agreed",
+     "refunds"
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
+   },
+   "source": "FTC press release, 19 Dec 2022"
+  },
+  {
+   "id": "s18b",
+   "text": "The other two hundred seventy-five million was a separate penalty over children's privacy, the biggest ever for breaking an FTC rule.",
+   "visual": {
+    "type": "illo",
+    "set": "boardroom",
+    "people": [
+     {
+      "x": 0.16,
+      "look": "suit",
+      "pose": "point",
+      "expr": "talk",
+      "h": 0.62,
+      "base": 0.95
+     }
+    ],
+    "labels": [
+     {
+      "text": "A SEPARATE CASE",
+      "x": 0.65,
+      "y": 0.62,
+      "style": "dark",
+      "size": 26,
+      "at": 1
+     }
+    ],
+    "board": {
+     "kind": "big",
+     "value": "$275M",
+     "sub": "CHILDREN'S PRIVACY PENALTY · RECORD FOR AN FTC RULE",
+     "color": [
+      230,
+      80,
+      80
+     ],
+     "at": [
+      2
+     ]
+    },
+    "at": [
+     null,
+     "separate",
+     "biggest"
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
+   },
+   "source": "FTC press release, 19 Dec 2022"
+  },
+  {
+   "id": "s19",
+   "text": "In December 2024, the first refunds went out. More than six hundred thousand players got about a hundred fourteen dollars each, on average.",
+   "visual": {
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "host",
+      "pose": "cheer",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "big",
+     "value": "~$114",
+     "sub": "AVERAGE REFUND · 629,344 PLAYERS · DEC 2024 (FTC)",
+     "color": [
+      100,
+      190,
+      110
+     ],
+     "at": [
+      1
+     ]
+    },
+    "at": [
+     null,
+     "refunds",
+     "players"
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
+   },
+   "source": "FTC, Dec 2024"
+  },
+  {
+   "id": "s20",
+   "text": "So what does a free game cost? For most players, nothing but time. For a few, a lot.",
+   "visual": {
+    "type": "illo",
+    "set": "boardroom",
+    "people": [
+     {
+      "x": 0.1,
+      "look": "fan",
+      "pose": "idle",
+      "expr": "happy",
+      "h": 0.42,
+      "base": 0.97
+     },
+     {
+      "x": 0.2,
+      "look": "fan3",
+      "pose": "idle",
+      "expr": "happy",
+      "h": 0.42,
+      "base": 0.97
+     },
+     {
+      "x": 0.3,
+      "look": "kid",
+      "pose": "wave",
+      "expr": "happy",
+      "h": 0.36,
+      "base": 0.97
+     },
+     {
+      "x": 0.45,
+      "look": "host",
+      "pose": "shrug",
+      "expr": "talk",
+      "h": 0.46,
+      "base": 0.98
+     },
+     {
+      "x": 0.78,
+      "look": "fan2",
+      "pose": "hold",
+      "expr": "worried",
+      "h": 0.46,
+      "base": 0.97,
+      "hold": "phone"
+     }
+    ],
+    "labels": [
+     {
+      "text": "MOST PLAYERS: $0",
+      "x": 0.3,
+      "y": 0.62,
+      "style": "tag",
+      "size": 32,
+      "at": 1
+     },
+     {
+      "text": "A FEW: A LOT",
+      "x": 0.72,
+      "y": 0.62,
+      "style": "red",
+      "size": 34,
+      "at": 2
+     }
+    ],
+    "chapter": "SO WHAT DOES FREE COST?",
+    "board": {
+     "kind": "big",
+     "value": "FREE?",
+     "sub": "IT DEPENDS WHO YOU ARE",
+     "color": [
+      130,
+      100,
+      210
+     ]
+    },
+    "at": [
+     null,
+     "most",
+     "few"
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
+   }
+  },
+  {
+   "id": "s21",
+   "text": "Before you buy, check the real price in dollars, and how many coins will be left over. If the bundle doesn't match the item, that gap is part of the price.",
+   "visual": {
+    "type": "illo",
+    "set": "gameroom",
+    "people": [
+     {
+      "x": 0.13,
+      "look": "host",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.99
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "board": {
+     "kind": "shop",
+     "bundles": [
+      [
+       "1,000",
+       "$10"
+      ]
+     ],
+     "item": [
+      "HERO CAPE",
+      "1,200"
+     ],
+     "wallet": "?",
+     "at": [
+      null,
+      null,
+      2
+     ],
+     "bg": [
+      30,
+      26,
+      50
+     ]
+    },
+    "labels": [
+     {
+      "text": "1. THE REAL PRICE IN $",
+      "x": 0.61,
+      "y": 0.69,
+      "style": "sign",
+      "size": 30,
+      "at": 1
+     },
+     {
+      "text": "2. THE LEFTOVER COINS",
+      "x": 0.61,
+      "y": 0.83,
+      "style": "sign",
+      "size": 30,
+      "at": 2
+     }
+    ],
+    "at": [
+     null,
+     "dollars",
+     "left"
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s22",
+   "text": "The game is free. The store is the business. Subscribe to Behind The Price for the money behind what you pay.",
+   "visual": {
+    "type": "illo",
+    "set": "gameroom",
+    "people": [
+     {
+      "x": 0.13,
+      "look": "host",
+      "pose": "wave",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.99
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "labels": [
+     {
+      "text": "THE GAME IS FREE. THE STORE IS THE BUSINESS.",
+      "x": 0.61,
+      "y": 0.69,
+      "style": "burst",
+      "size": 28,
+      "at": 1
+     },
+     {
+      "text": "SUBSCRIBE · BEHIND THE PRICE",
+      "x": 0.61,
+      "y": 0.83,
+      "style": "red",
+      "size": 32,
+      "at": 2
+     }
+    ],
+    "at": [
+     null,
+     "store",
+     "Subscribe"
+    ],
+    "zoom": 1.0
+   }
+  }
+ ],
+ "thumbnail": {
+  "variants": [
+   {
+    "layout": "illo",
+    "scene": {
+     "type": "illo",
+     "set": "gameroom",
+     "people": [
+      {
+       "x": 0.13,
+       "look": "host",
+       "pose": "point",
+       "expr": "smirk",
+       "h": 0.62,
+       "base": 1.0
+      }
+     ]
+    },
+    "words": [
+     [
+      "\"FREE\"",
+      "y"
+     ],
+     [
+      "GAMES",
+      "w"
+     ],
+     [
+      "COST $",
+      "w"
+     ]
+    ],
+    "small": "THE PRICE TAG YOU NEVER SEE",
+    "pill": "y"
+   },
+   {
+    "layout": "illo",
+    "scene": {
+     "type": "illo",
+     "set": "gameroom",
+     "people": [
+      {
+       "x": 0.13,
+       "look": "host",
+       "pose": "point",
+       "expr": "surprised",
+       "h": 0.62,
+       "base": 1.0
+      }
+     ],
+     "board": {
+      "kind": "shop",
+      "bundles": [
+       [
+        "1,000",
+        "$10"
+       ]
+      ],
+      "item": [
+       "HERO CAPE",
+       "1,200"
+      ],
+      "bg": [
+       30,
+       26,
+       50
+      ]
+     }
+    },
+    "words": [
+     [
+      "1,000 COINS",
+      "w"
+     ],
+     [
+      "FOR A",
+      "w"
+     ],
+     [
+      "1,200 ITEM?",
+      "r"
+     ]
+    ],
+    "small": "THE LEFTOVER COIN TRICK",
+    "pill": "y"
+   },
+   {
+    "layout": "illo",
+    "scene": {
+     "type": "illo",
+     "set": "gameroom",
+     "people": [
+      {
+       "x": 0.13,
+       "look": "host",
+       "pose": "shrug",
+       "expr": "surprised",
+       "h": 0.62,
+       "base": 1.0
+      }
+     ]
+    },
+    "words": [
+     [
+      "THE $0 GAME",
+      "w"
+     ],
+     [
+      "THAT MADE",
+      "w"
+     ],
+     [
+      "$113B",
+      "y"
+     ]
+    ],
+    "small": "WHO ACTUALLY PAYS?",
+    "pill": "y"
+   }
+  ]
+ }
+}

@@ -116,3 +116,17 @@ All CPI series are BLS CPI-U, US city average. FRED pages are copies of the BLS 
 | CPI food away from home (US city avg, NSA): Jan 2019 280.380 → Oct 2026 400.850 (+43%); all items 251.712 → 337.511 (+34%) | confirmed (BLS via FRED) / our math | https://fred.stlouisfed.org/series/CUUR0000SEFV ; https://fred.stlouisfed.org/series/CPIAUCNS |
 | McDonald's Extra Value Meals return (Sept 2025), ~15% cheaper than buying items separately, aimed at low-income customers | reported (Fortune) | https://fortune.com/2025/09/02/mcdonalds-slashes-prices-extra-value-meals-lower-income-consumer/ |
 | California fast-food minimum wage $20/hour from April 1, 2024 (AB 1228; chains with 60+ locations nationally) | confirmed (California DIR) | https://www.dir.ca.gov/dlse/Fast-Food-Minimum-Wage-FAQ.htm |
+
+## "Free" games (video 06)
+| Fact | Label | Source |
+|---|---|---|
+| FTC + Epic Games (Fortnite), 19 Dec 2022: $520M total = $275M COPPA civil penalty (largest for an FTC rule) + $245M consumer refunds over "dark patterns" | confirmed (FTC) | https://www.ftc.gov/news-events/news/press-releases/2022/12/fortnite-video-game-maker-epic-games-pay-more-half-billion-dollars-over-ftc-allegations ; NPR https://www.npr.org/2022/12/19/1144119348/fortnite-epic-games-ftc-child-privacy-dark-patterns-deceptive-design |
+| FTC alleged the purchase design made it easy for an inadvertent button press to cause unwanted charges, with inconsistent, counterintuitive button settings; order bans charging without affirmative consent. Epic did not admit wrongdoing | confirmed (FTC, as reported) | same FTC release; PBS https://www.pbs.org/newshour/nation/fortnite-maker-epic-games-to-settle-ftc-case-pay-520-million-in-penalties-and-refunds |
+| First refund round Dec 2024: $72M+ to 629,344 players, average ~$114 | confirmed (FTC) | https://www.ftc.gov/news-events/news/press-releases/2024/12/ftc-sends-refund-payments-consumers-impacted-epic-games-unlawful-billing-practices ; BleepingComputer https://www.bleepingcomputer.com/news/gaming/ftc-distributes-72-million-in-fortnite-refunds-from-epic-games/ |
+| Apple App Store: standard commission 30% on in-app purchases (US); 15% for developers earning up to $1M/yr (Small Business Program, from Jan 2021) | confirmed (Apple) | https://www.apple.com/newsroom/2020/11/apple-announces-app-store-small-business-program/ |
+| → on a $10 purchase at the standard rate, the store keeps $3, the developer gets $7 | estimate | our math (10 × 30%) |
+| Unity 2024: ~1.83% of mobile players spend money on in-app purchases | reported (Unity report via trade press) | https://www.pocketgamer.biz/less-than-2-of-mobile-gamers-make-an-in-app-purchase |
+| Swrve (Feb 2016 data): 1.9% of players bought something in a month; 48.4% of revenue came from the top 10% of payers (≈ 0.19% of all players) | reported (Swrve report via trade press) | https://gamedeveloper.com/business/just-1-9-percent-of-mobile-players-make-a-purchase-says-new-report ; https://qz.com/720635/almost-nobody-pays-for-virtual-goods-in-apps-but-those-who-do-shell-out-a-lot |
+| → roughly 1 player in 50 pays; about 1 in 500 brings in about half the money | estimate | our math (1.9% ≈ 1/50; 0.19% ≈ 1/500) |
+| Newzoo: 2025 global games revenue $201.6B; mobile $113.3B (≈56%, our math) | reported (Newzoo via PocketGamer.biz) | https://www.pocketgamer.biz/global-games-revenue-surpasses-200bn-for-the-first-time-mobile-generates-113bn/ |
+| Coin-bundle mismatch (buy 1,000 coins, item costs 1,200) | example (our made-up store; no real game) | illustration only |

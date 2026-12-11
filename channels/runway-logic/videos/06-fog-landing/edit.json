@@ -1,0 +1,1513 @@
+{
+ "theme": "aviation",
+ "brand": "RUNWAY LOGIC",
+ "width": 1920,
+ "height": 1080,
+ "fps": 30,
+ "voice_draft": {
+  "engine": "kokoro",
+  "voice": "am_michael",
+  "speed": 0.95
+ },
+ "music": {
+  "on": true,
+  "db": -27
+ },
+ "pad": 0.45,
+ "subtitles": true,
+ "ambient": true,
+ "max_still": 4.0,
+ "sfx_pack": "aviation",
+ "title": "How Planes Land When Pilots Can't See",
+ "mascot": {
+  "on": false
+ },
+ "callouts": false,
+ "callouts_numeric": false,
+ "brand_mark": false,
+ "pad_overrides": {
+  "h1": 0.2,
+  "h2": 0.25,
+  "h3": 0.3,
+  "h4": 0.5,
+  "s07": 0.7,
+  "s10": 0.6
+ },
+ "sub_fix": {
+  "localiser": "localizer",
+  "caravel": "Caravelle",
+  "glideslope": "glide slope",
+  "heathrow's": "Heathrow's",
+  "center line": "centerline",
+  "auto land": "autoland",
+  "fogg": "fog"
+ },
+ "scenes": [
+  {
+   "id": "h1",
+   "text": "In thick fog, the pilots may not see the runway until they're a hundred feet above it. Sometimes, not even then.",
+   "visual": {
+    "type": "illo",
+    "set": "cockpit",
+    "people": [],
+    "props": [],
+    "labels": [
+     {
+      "text": "100 FT ABOVE THE GROUND…",
+      "x": 0.5,
+      "y": 0.16,
+      "style": "sign",
+      "size": 40,
+      "at": null
+     },
+     {
+      "text": "…STILL ONLY FOG",
+      "x": 0.5,
+      "y": 0.3,
+      "style": "red",
+      "size": 36,
+      "at": 1
+     }
+    ],
+    "cam": {
+     "zoom": 1.03
+    },
+    "at": [
+     null,
+     "Sometimes"
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "h2",
+   "text": "Yet the plane comes down right on the centerline, at the right angle, almost every time.",
+   "visual": {
+    "type": "illo",
+    "set": "fogside",
+    "people": [
+     {
+      "x": 0.1,
+      "look": "juno",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.42,
+      "base": 0.99
+     }
+    ],
+    "props": [
+     {
+      "kind": "jet",
+      "x": 0.6072,
+      "y": 0.7752000000000001,
+      "s": 0.55
+     }
+    ],
+    "labels": [
+     {
+      "text": "ON THE CENTERLINE",
+      "x": 0.5,
+      "y": 0.1,
+      "style": "tag",
+      "size": 36,
+      "at": null
+     },
+     {
+      "text": "AT THE RIGHT ANGLE",
+      "x": 0.5,
+      "y": 0.22,
+      "style": "tag",
+      "size": 36,
+      "at": 1
+     }
+    ],
+    "at": [
+     null,
+     "angle"
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
+   }
+  },
+  {
+   "id": "h3",
+   "text": "So how does a plane land when nobody can see? And why does your flight still get diverted sometimes?",
+   "visual": {
+    "type": "illo",
+    "set": "gate",
+    "people": [
+     {
+      "x": 0.85,
+      "look": "juno",
+      "pose": "shrug",
+      "expr": "worried",
+      "h": 0.4,
+      "base": 0.99
+     },
+     {
+      "x": 0.3,
+      "look": "fan3",
+      "pose": "idle",
+      "expr": "worried",
+      "h": 0.4,
+      "base": 0.97
+     },
+     {
+      "x": 0.42,
+      "look": "fan2",
+      "pose": "shrug",
+      "expr": "worried",
+      "h": 0.42,
+      "base": 0.97
+     }
+    ],
+    "labels": [
+     {
+      "text": "HOW, IF NOBODY CAN SEE?",
+      "x": 0.36,
+      "y": 0.14,
+      "style": "sign",
+      "size": 34,
+      "at": null
+     },
+     {
+      "text": "WHY DIVERTED?",
+      "x": 0.36,
+      "y": 0.27,
+      "style": "red",
+      "size": 34,
+      "at": 1
+     }
+    ],
+    "at": [
+     null,
+     "diverted"
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
+   }
+  },
+  {
+   "id": "h4",
+   "text": "Let's ride the invisible rails down to the runway.",
+   "visual": {
+    "type": "illo",
+    "set": "fogside",
+    "people": [
+     {
+      "x": 0.1,
+      "look": "juno",
+      "pose": "wave",
+      "expr": "happy",
+      "h": 0.42,
+      "base": 0.99
+     }
+    ],
+    "props": [
+     {
+      "kind": "jet",
+      "x": 0.207,
+      "y": 0.404,
+      "s": 0.55
+     }
+    ],
+    "labels": [
+     {
+      "text": "RIDE THE INVISIBLE RAILS",
+      "x": 0.55,
+      "y": 0.12,
+      "style": "burst",
+      "size": 38,
+      "at": 1
+     }
+    ],
+    "at": [
+     null,
+     "rails"
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
+   }
+  },
+  {
+   "id": "s01",
+   "text": "Here's the secret. The runway sends out two radio beams, and the plane can feel them even when the pilots can't see a thing.",
+   "visual": {
+    "type": "illo",
+    "set": "fogtop",
+    "people": [],
+    "props": [
+     {
+      "kind": "planetop",
+      "x": 0.22,
+      "y": 0.5,
+      "s": 1.0
+     }
+    ],
+    "labels": [
+     {
+      "text": "THE RUNWAY SENDS 2 RADIO BEAMS",
+      "x": 0.5,
+      "y": 0.1,
+      "style": "sign",
+      "size": 36,
+      "at": 1
+     },
+     {
+      "text": "(DRAWING NOT TO SCALE)",
+      "x": 0.7,
+      "y": 0.9,
+      "style": "dark",
+      "size": 22,
+      "at": null
+     }
+    ],
+    "cam": {
+     "zoom": 1.03
+    },
+    "chapter": "THE INVISIBLE RAILS",
+    "at": [
+     null,
+     "two"
+    ],
+    "zoom": 1.0
+   },
+   "source": "FAA AIM, ILS"
+  },
+  {
+   "id": "s02",
+   "text": "The first beam is the localizer. It points straight down the runway's centerline and tells the plane: a little left, a little right.",
+   "visual": {
+    "type": "illo",
+    "set": "fogtop",
+    "people": [],
+    "props": [
+     {
+      "kind": "planetop",
+      "x": 0.22,
+      "y": 0.38,
+      "s": 1.0
+     }
+    ],
+    "labels": [
+     {
+      "text": "BEAM 1: THE LOCALIZER",
+      "x": 0.5,
+      "y": 0.1,
+      "style": "sign",
+      "size": 36,
+      "at": 1
+     },
+     {
+      "text": "← TOO FAR LEFT: STEER RIGHT",
+      "x": 0.32,
+      "y": 0.86,
+      "style": "red",
+      "size": 30,
+      "at": 2
+     }
+    ],
+    "cam": {
+     "zoom": 1.03
+    },
+    "at": [
+     null,
+     "localizer",
+     "left"
+    ],
+    "zoom": 1.0
+   },
+   "source": "FAA AIM, ILS"
+  },
+  {
+   "id": "s03",
+   "text": "The second is the glide slope. It's a slanted beam, usually tilted about three degrees, like an invisible ramp down to the runway.",
+   "visual": {
+    "type": "illo",
+    "set": "fogside",
+    "people": [
+     {
+      "x": 0.1,
+      "look": "juno",
+      "pose": "point",
+      "expr": "talk",
+      "h": 0.42,
+      "base": 0.99
+     }
+    ],
+    "props": [
+     {
+      "kind": "jet",
+      "x": 0.3105,
+      "y": 0.5,
+      "s": 0.55
+     }
+    ],
+    "labels": [
+     {
+      "text": "BEAM 2: THE GLIDE SLOPE",
+      "x": 0.58,
+      "y": 0.1,
+      "style": "sign",
+      "size": 36,
+      "at": 1
+     },
+     {
+      "text": "~3° · AN INVISIBLE RAMP (NOT TO SCALE)",
+      "x": 0.58,
+      "y": 0.22,
+      "style": "tag",
+      "size": 28,
+      "at": 2
+     }
+    ],
+    "at": [
+     null,
+     "glide",
+     "ramp"
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
+   },
+   "source": "FAA AIM, ILS"
+  },
+  {
+   "id": "s03b",
+   "text": "Three degrees sounds tiny, but it's steady: roughly three hundred feet lower for every nautical mile flown.",
+   "visual": {
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "juno",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "big",
+     "value": "~300 FT / MILE",
+     "sub": "A 3° PATH: ABOUT 318 FT DOWN PER NAUTICAL MILE (OUR MATH)",
+     "color": [
+      70,
+      120,
+      200
+     ],
+     "at": [
+      1
+     ]
+    },
+    "at": [
+     null,
+     "steady",
+     "nautical"
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
+   },
+   "source": "Our math"
+  },
+  {
+   "id": "s04",
+   "text": "Together they form a kind of rail in the sky. The system is called ILS, the instrument landing system.",
+   "visual": {
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "juno",
+      "pose": "present",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "list",
+     "title": "ILS = INSTRUMENT LANDING SYSTEM",
+     "items": [
+      "Localizer → left / right",
+      "Glide slope → up / down",
+      "Together: a rail in the sky"
+     ],
+     "at": [
+      null,
+      null,
+      1
+     ]
+    },
+    "at": [
+     null,
+     "ILS"
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
+   }
+  },
+  {
+   "id": "s05",
+   "text": "Follow both beams, and the plane slides down a path that ends right at the touchdown zone.",
+   "visual": {
+    "type": "illo",
+    "set": "fogside",
+    "people": [
+     {
+      "x": 0.1,
+      "look": "juno",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.42,
+      "base": 0.99
+     }
+    ],
+    "props": [
+     {
+      "kind": "jet",
+      "x": 0.6416999999999999,
+      "y": 0.8072000000000001,
+      "s": 0.55
+     }
+    ],
+    "labels": [
+     {
+      "text": "→ THE TOUCHDOWN ZONE",
+      "x": 0.62,
+      "y": 0.62,
+      "style": "burst",
+      "size": 34,
+      "at": 1
+     }
+    ],
+    "at": [
+     null,
+     "touchdown"
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
+   }
+  },
+  {
+   "id": "s06",
+   "text": "But beams aren't eyes. So every approach has a moment of truth: the decision height.",
+   "visual": {
+    "type": "illo",
+    "set": "cockpit",
+    "people": [],
+    "props": [],
+    "labels": [
+     {
+      "text": "BEAMS AREN'T EYES",
+      "x": 0.5,
+      "y": 0.16,
+      "style": "tag",
+      "size": 38,
+      "at": null
+     },
+     {
+      "text": "THE DECISION HEIGHT",
+      "x": 0.5,
+      "y": 0.3,
+      "style": "burst",
+      "size": 38,
+      "at": 1
+     }
+    ],
+    "cam": {
+     "zoom": 1.03
+    },
+    "chapter": "THE MOMENT OF TRUTH",
+    "at": [
+     null,
+     "decision"
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s07",
+   "text": "On a normal approach, that's two hundred feet above the ground. At that point, the pilots must see the runway lights.",
+   "visual": {
+    "type": "illo",
+    "set": "cockpit",
+    "people": [],
+    "props": [
+     {
+      "kind": "rwylights",
+      "x": 0.5,
+      "y": 0.38,
+      "s": 1.0,
+      "alpha": 170,
+      "at": 2
+     }
+    ],
+    "labels": [
+     {
+      "text": "NORMAL APPROACH: 200 FT",
+      "x": 0.5,
+      "y": 0.12,
+      "style": "sign",
+      "size": 36,
+      "at": 1
+     },
+     {
+      "text": "RUNWAY LIGHTS IN SIGHT?",
+      "x": 0.5,
+      "y": 0.26,
+      "style": "tag",
+      "size": 34,
+      "at": 2
+     }
+    ],
+    "cam": {
+     "zoom": 1.03
+    },
+    "at": [
+     null,
+     "normal",
+     "lights"
+    ],
+    "zoom": 1.0
+   },
+   "source": "ICAO CAT I / 14 CFR 91.175"
+  },
+  {
+   "id": "s08",
+   "text": "If they can't, there's no guessing. They push the power up and climb away. It's called a go-around.",
+   "visual": {
+    "type": "illo",
+    "set": "sky",
+    "people": [],
+    "props": [
+     {
+      "kind": "jet",
+      "x": 0.5,
+      "y": 0.62,
+      "s": 1.4
+     }
+    ],
+    "labels": [
+     {
+      "text": "NO LIGHTS? NO GUESSING",
+      "x": 0.5,
+      "y": 0.14,
+      "style": "red",
+      "size": 36,
+      "at": null
+     },
+     {
+      "text": "POWER UP · CLIMB AWAY",
+      "x": 0.5,
+      "y": 0.78,
+      "style": "tag",
+      "size": 34,
+      "at": 1
+     },
+     {
+      "text": "= A GO-AROUND",
+      "x": 0.5,
+      "y": 0.9,
+      "style": "burst",
+      "size": 34,
+      "at": 2
+     }
+    ],
+    "cam": {
+     "zoom": 1.1,
+     "y": 0.4
+    },
+    "at": [
+     null,
+     "power",
+     "go"
+    ],
+    "zoom": 1.0
+   },
+   "source": "14 CFR 91.175"
+  },
+  {
+   "id": "s09",
+   "text": "The worse the fog, the lower an approach is allowed to go: two hundred feet, then one hundred, then fifty.",
+   "visual": {
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "juno",
+      "pose": "present",
+      "expr": "talk",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "props": [
+     {
+      "kind": "stairs",
+      "x": 0.33,
+      "y": 0.6,
+      "w": 0.52,
+      "h": 0.44,
+      "steps": [
+       [
+        "CAT I · 200 FT",
+        4
+       ],
+       [
+        "CAT II · 100 FT",
+        2
+       ],
+       [
+        "CAT IIIA · <100",
+        1.2
+       ],
+       [
+        "CAT IIIB · <50",
+        0.8
+       ]
+      ],
+      "color": [
+       150,
+       190,
+       240
+      ]
+     }
+    ],
+    "labels": [
+     {
+      "text": "HOW LOW BEFORE YOU MUST SEE THE RUNWAY",
+      "x": 0.59,
+      "y": 0.1,
+      "style": "sign",
+      "size": 26,
+      "at": null
+     },
+     {
+      "text": "WORSE FOG → LOWER LIMIT",
+      "x": 0.59,
+      "y": 0.72,
+      "style": "tag",
+      "size": 28,
+      "at": 1
+     }
+    ],
+    "at": [
+     null,
+     "lower"
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
+   },
+   "source": "ICAO approach categories"
+  },
+  {
+   "id": "s09b",
+   "text": "Visibility counts too. On the lowest approaches, the pilots may see only about fifty meters of runway ahead. That's around a hundred sixty-five feet.",
+   "visual": {
+    "type": "illo",
+    "set": "cockpit",
+    "people": [],
+    "props": [
+     {
+      "kind": "rwylights",
+      "x": 0.5,
+      "y": 0.38,
+      "s": 1.0,
+      "alpha": 60
+     }
+    ],
+    "labels": [
+     {
+      "text": "LOWEST APPROACHES: ~50 M OF VISIBLE RUNWAY",
+      "x": 0.5,
+      "y": 0.12,
+      "style": "sign",
+      "size": 32,
+      "at": 1
+     },
+     {
+      "text": "≈ 165 FT",
+      "x": 0.5,
+      "y": 0.26,
+      "style": "burst",
+      "size": 36,
+      "at": 2
+     }
+    ],
+    "cam": {
+     "zoom": 1.03
+    },
+    "at": [
+     null,
+     "lowest",
+     "That's"
+    ],
+    "zoom": 1.0
+   },
+   "source": "ICAO CAT IIIB minimum RVR"
+  },
+  {
+   "id": "s10",
+   "text": "And in the most advanced categories, there may be no decision height at all. The plane lands itself.",
+   "visual": {
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "juno",
+      "pose": "point",
+      "expr": "surprised",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "big",
+     "value": "NO DECISION\nHEIGHT",
+     "sub": "CAT III: AUTOLAND DOES THE LANDING",
+     "color": [
+      70,
+      120,
+      200
+     ],
+     "at": [
+      1
+     ]
+    },
+    "at": [
+     null,
+     "advanced",
+     "lands"
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
+   },
+   "source": "ICAO approach categories"
+  },
+  {
+   "id": "s11",
+   "text": "That's autoland. Two, often three, autopilots fly the approach together, and they keep checking each other.",
+   "visual": {
+    "type": "illo",
+    "set": "cockpit",
+    "people": [],
+    "props": [
+     {
+      "kind": "rwylights",
+      "x": 0.5,
+      "y": 0.38,
+      "s": 1.0,
+      "alpha": 70
+     }
+    ],
+    "labels": [
+     {
+      "text": "AUTOLAND",
+      "x": 0.5,
+      "y": 0.12,
+      "style": "burst",
+      "size": 40,
+      "at": null
+     },
+     {
+      "text": "2–3 AUTOPILOTS, CHECKING EACH OTHER",
+      "x": 0.5,
+      "y": 0.26,
+      "style": "tag",
+      "size": 32,
+      "at": 1
+     }
+    ],
+    "cam": {
+     "zoom": 1.03
+    },
+    "chapter": "WHEN THE PLANE LANDS ITSELF",
+    "at": [
+     null,
+     "autopilots",
+     "checking"
+    ],
+    "zoom": 1.0
+   },
+   "source": "Autoland (reported)"
+  },
+  {
+   "id": "s12",
+   "text": "The pilots don't relax. They watch every number, ready to take over or go around.",
+   "visual": {
+    "type": "illo",
+    "set": "cockpit",
+    "people": [],
+    "props": [
+     {
+      "kind": "rwylights",
+      "x": 0.5,
+      "y": 0.38,
+      "s": 1.0,
+      "alpha": 120
+     }
+    ],
+    "labels": [
+     {
+      "text": "THE PILOTS WATCH EVERY NUMBER",
+      "x": 0.5,
+      "y": 0.12,
+      "style": "sign",
+      "size": 34,
+      "at": 1
+     },
+     {
+      "text": "READY TO GO AROUND",
+      "x": 0.5,
+      "y": 0.26,
+      "style": "red",
+      "size": 34,
+      "at": 2
+     }
+    ],
+    "cam": {
+     "zoom": 1.03
+    },
+    "at": [
+     null,
+     "watch",
+     "ready"
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s13",
+   "text": "This isn't new. The first airliner certified for these landings was a French jet, the Caravelle, back in 1968.",
+   "visual": {
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "juno",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "big",
+     "value": "1968",
+     "sub": "FIRST AIRLINER CERTIFIED FOR CAT III: THE CARAVELLE (REPORTED)",
+     "color": [
+      240,
+      180,
+      60
+     ],
+     "at": [
+      1
+     ]
+    },
+    "at": [
+     null,
+     "French"
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
+   },
+   "source": "Autoland history (reported)"
+  },
+  {
+   "id": "s14",
+   "text": "So why do flights still get diverted in fog? Because everything in the chain has to be certified.",
+   "visual": {
+    "type": "illo",
+    "set": "gate",
+    "people": [
+     {
+      "x": 0.85,
+      "look": "juno",
+      "pose": "shrug",
+      "expr": "worried",
+      "h": 0.4,
+      "base": 0.99
+     },
+     {
+      "x": 0.3,
+      "look": "fan3",
+      "pose": "idle",
+      "expr": "worried",
+      "h": 0.4,
+      "base": 0.97
+     },
+     {
+      "x": 0.42,
+      "look": "fan2",
+      "pose": "shrug",
+      "expr": "worried",
+      "h": 0.42,
+      "base": 0.97
+     }
+    ],
+    "labels": [
+     {
+      "text": "DIVERTED: FOG",
+      "x": 0.36,
+      "y": 0.27,
+      "style": "red",
+      "size": 34,
+      "at": null
+     },
+     {
+      "text": "EVERY LINK MUST BE CERTIFIED",
+      "x": 0.36,
+      "y": 0.14,
+      "style": "sign",
+      "size": 32,
+      "at": 1
+     }
+    ],
+    "chapter": "WHY YOUR FLIGHT STILL DIVERTS",
+    "at": [
+     null,
+     "everything"
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
+   }
+  },
+  {
+   "id": "s15",
+   "text": "The plane needs the right equipment. The crew needs special training. And the airport and runway need approved systems too.",
+   "visual": {
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "juno",
+      "pose": "present",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "list",
+     "title": "FOR THE LOWEST LANDINGS, ALL 3 NEED APPROVAL",
+     "items": [
+      "The plane: certified equipment",
+      "The crew: special training",
+      "The airport & runway: approved systems"
+     ],
+     "at": [
+      null,
+      1,
+      2
+     ]
+    },
+    "at": [
+     null,
+     "crew",
+     "airport"
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
+   },
+   "source": "FAA OpSpec C060 / Order 8400.13"
+  },
+  {
+   "id": "s16",
+   "text": "If one link is missing, say a runway only approved for normal approaches, the plane must wait or divert.",
+   "visual": {
+    "type": "illo",
+    "set": "sky",
+    "people": [],
+    "props": [
+     {
+      "kind": "jet",
+      "x": 0.55,
+      "y": 0.5,
+      "s": 1.2,
+      "flip": true
+     }
+    ],
+    "labels": [
+     {
+      "text": "ONE LINK MISSING",
+      "x": 0.5,
+      "y": 0.14,
+      "style": "red",
+      "size": 36,
+      "at": null
+     },
+     {
+      "text": "RUNWAY RATED: NORMAL ONLY",
+      "x": 0.5,
+      "y": 0.74,
+      "style": "tag",
+      "size": 30,
+      "at": 1
+     },
+     {
+      "text": "→ HOLD OR DIVERT",
+      "x": 0.5,
+      "y": 0.86,
+      "style": "burst",
+      "size": 34,
+      "at": 2
+     }
+    ],
+    "at": [
+     null,
+     "runway",
+     "wait"
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
+   }
+  },
+  {
+   "id": "s17",
+   "text": "And even when everything works, fog slows the whole airport down.",
+   "visual": {
+    "type": "illo",
+    "set": "tower",
+    "people": [
+     {
+      "x": 0.3,
+      "look": "atc2",
+      "pose": "hold",
+      "expr": "worried",
+      "h": 0.5,
+      "base": 0.97
+     },
+     {
+      "x": 0.8,
+      "look": "juno",
+      "pose": "pointl",
+      "expr": "talk",
+      "h": 0.5,
+      "base": 0.99
+     }
+    ],
+    "labels": [
+     {
+      "text": "FOG SLOWS THE WHOLE AIRPORT",
+      "x": 0.55,
+      "y": 0.12,
+      "style": "sign",
+      "size": 34,
+      "at": 1
+     }
+    ],
+    "at": [
+     null,
+     "fog"
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
+   }
+  },
+  {
+   "id": "s18",
+   "text": "Those radio beams are sensitive. Planes and vehicles must stay clear of them, so the gaps between landings get bigger.",
+   "visual": {
+    "type": "illo",
+    "set": "fogtop",
+    "people": [],
+    "props": [
+     {
+      "kind": "planetop",
+      "x": 0.22,
+      "y": 0.5,
+      "s": 1.0
+     }
+    ],
+    "labels": [
+     {
+      "text": "PROTECT THE BEAMS: KEEP CLEAR",
+      "x": 0.5,
+      "y": 0.1,
+      "style": "red",
+      "size": 34,
+      "at": 1
+     },
+     {
+      "text": "BIGGER GAPS BETWEEN LANDINGS",
+      "x": 0.5,
+      "y": 0.88,
+      "style": "tag",
+      "size": 32,
+      "at": 2
+     }
+    ],
+    "cam": {
+     "zoom": 1.03
+    },
+    "at": [
+     null,
+     "stay",
+     "gaps"
+    ],
+    "zoom": 1.0
+   },
+   "source": "UK MAA RA3274; ICAO paper"
+  },
+  {
+   "id": "s19",
+   "text": "At London Heathrow, an older study found landings fell from about forty-four an hour to between twenty-two and thirty.",
+   "visual": {
+    "type": "illo",
+    "set": "whiteboard",
+    "people": [
+     {
+      "x": 0.14,
+      "look": "juno",
+      "pose": "point",
+      "expr": "surprised",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "board": {
+     "kind": "bars",
+     "title": "HEATHROW ARRIVALS PER HOUR (1996–2001 DATA)",
+     "items": [
+      [
+       "GOOD WEATHER",
+       44,
+       [
+        100,
+        190,
+        110
+       ],
+       "~44"
+      ],
+      [
+       "LOW VISIBILITY",
+       26,
+       [
+        230,
+        80,
+        80
+       ],
+       "22–30"
+      ]
+     ],
+     "at": [
+      null,
+      1
+     ]
+    },
+    "at": [
+     null,
+     "landings",
+     "between"
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
+   },
+   "source": "ICAO conference paper (reported)"
+  },
+  {
+   "id": "s20",
+   "text": "That's up to half the landings, gone. So one foggy morning can ripple through the whole day's schedule.",
+   "visual": {
+    "type": "illo",
+    "set": "gate",
+    "people": [
+     {
+      "x": 0.85,
+      "look": "juno",
+      "pose": "shrug",
+      "expr": "worried",
+      "h": 0.4,
+      "base": 0.99
+     },
+     {
+      "x": 0.3,
+      "look": "fan3",
+      "pose": "idle",
+      "expr": "worried",
+      "h": 0.4,
+      "base": 0.97
+     },
+     {
+      "x": 0.42,
+      "look": "fan2",
+      "pose": "shrug",
+      "expr": "worried",
+      "h": 0.42,
+      "base": 0.97
+     }
+    ],
+    "labels": [
+     {
+      "text": "UP TO HALF THE LANDINGS, GONE",
+      "x": 0.36,
+      "y": 0.14,
+      "style": "red",
+      "size": 32,
+      "at": 1
+     },
+     {
+      "text": "DELAYS RIPPLE",
+      "x": 0.36,
+      "y": 0.27,
+      "style": "tag",
+      "size": 32,
+      "at": 2
+     }
+    ],
+    "at": [
+     null,
+     "half",
+     "ripple"
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
+   }
+  },
+  {
+   "id": "s21",
+   "text": "So next time you land in fog, you'll know: the plane was riding invisible rails, and the pilots were waiting for one moment.",
+   "visual": {
+    "type": "illo",
+    "set": "fogside",
+    "people": [
+     {
+      "x": 0.1,
+      "look": "juno",
+      "pose": "point",
+      "expr": "smirk",
+      "h": 0.42,
+      "base": 0.99
+     }
+    ],
+    "props": [
+     {
+      "kind": "jet",
+      "x": 0.5519999999999999,
+      "y": 0.724,
+      "s": 0.55
+     }
+    ],
+    "labels": [
+     {
+      "text": "INVISIBLE RAILS",
+      "x": 0.55,
+      "y": 0.12,
+      "style": "tag",
+      "size": 36,
+      "at": 1
+     },
+     {
+      "text": "+ ONE MOMENT OF TRUTH",
+      "x": 0.55,
+      "y": 0.24,
+      "style": "burst",
+      "size": 34,
+      "at": 2
+     }
+    ],
+    "at": [
+     null,
+     "rails",
+     "moment"
+    ],
+    "zoom": 1.0,
+    "cam": {
+     "zoom": 1.06
+    }
+   }
+  },
+  {
+   "id": "s22",
+   "text": "Runway in sight, or go around. Subscribe to Runway Logic for more of how flying really works.",
+   "visual": {
+    "type": "illo",
+    "set": "cockpit",
+    "people": [],
+    "props": [
+     {
+      "kind": "rwylights",
+      "x": 0.5,
+      "y": 0.38,
+      "s": 1.0,
+      "alpha": 220
+     }
+    ],
+    "labels": [
+     {
+      "text": "RUNWAY IN SIGHT… OR GO AROUND",
+      "x": 0.5,
+      "y": 0.12,
+      "style": "burst",
+      "size": 36,
+      "at": null
+     },
+     {
+      "text": "SUBSCRIBE · RUNWAY LOGIC",
+      "x": 0.5,
+      "y": 0.26,
+      "style": "red",
+      "size": 34,
+      "at": 1
+     }
+    ],
+    "cam": {
+     "zoom": 1.03
+    },
+    "at": [
+     null,
+     "Subscribe"
+    ],
+    "zoom": 1.0
+   }
+  }
+ ],
+ "thumbnail": {
+  "variants": [
+   {
+    "layout": "illo",
+    "scene": {
+     "type": "illo",
+     "set": "cockpit",
+     "props": [
+      {
+       "kind": "rwylights",
+       "x": 0.62,
+       "y": 0.38,
+       "s": 1.0,
+       "alpha": 150
+      }
+     ]
+    },
+    "words": [
+     [
+      "LANDING",
+      "w"
+     ],
+     [
+      "BLIND",
+      "y"
+     ],
+     [
+      "IN FOG",
+      "w"
+     ]
+    ],
+    "small": "100 FT AND STILL NOTHING",
+    "pill": "y"
+   },
+   {
+    "layout": "illo",
+    "scene": {
+     "type": "illo",
+     "set": "fogside",
+     "people": [
+      {
+       "x": 0.1,
+       "look": "juno",
+       "pose": "point",
+       "expr": "surprised",
+       "h": 0.5,
+       "base": 1.0
+      }
+     ],
+     "props": [
+      {
+       "kind": "jet",
+       "x": 0.5,
+       "y": 0.75,
+       "s": 0.7
+      }
+     ]
+    },
+    "words": [
+     [
+      "THE",
+      "w"
+     ],
+     [
+      "INVISIBLE",
+      "y"
+     ],
+     [
+      "RAILS",
+      "w"
+     ]
+    ],
+    "small": "HOW ILS WORKS",
+    "pill": "y"
+   },
+   {
+    "layout": "illo",
+    "scene": {
+     "type": "illo",
+     "set": "gate",
+     "people": [
+      {
+       "x": 0.12,
+       "look": "juno",
+       "pose": "shrug",
+       "expr": "worried",
+       "h": 0.6,
+       "base": 1.0
+      }
+     ]
+    },
+    "words": [
+     [
+      "WHY YOUR",
+      "w"
+     ],
+     [
+      "FLIGHT",
+      "w"
+     ],
+     [
+      "DIVERTED",
+      "r"
+     ]
+    ],
+    "small": "FOG, EXPLAINED",
+    "pill": "y"
+   }
+  ]
+ }
+}

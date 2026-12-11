@@ -1,0 +1,3370 @@
+{
+ "title": "What If the Lunch Lady Was Secretly a Queen?",
+ "theme": "story",
+ "brand": "PLOT TWIST YOU",
+ "brand_mark": false,
+ "callouts": false,
+ "width": 1920,
+ "height": 1080,
+ "fps": 30,
+ "voice_draft": {
+  "engine": "kokoro",
+  "voice": "af_heart",
+  "speed": 1.0
+ },
+ "music": {
+  "on": true,
+  "db": -26
+ },
+ "pad": 0.25,
+ "subtitles": true,
+ "ambient": false,
+ "max_still": 5.0,
+ "mascot": {
+  "on": false
+ },
+ "callouts_numeric": false,
+ "callout_skip": [],
+ "sub_fix": {
+  "ali": "Ollie",
+  "alis": "Ollie",
+  "olly": "Ollie",
+  "pel": "Pell",
+  "pells": "Pell's",
+  "margaret": "Margarethe",
+  "margareta": "Margarethe",
+  "valorya": "Valloria",
+  "valoria": "Valloria",
+  "valhalla": "Valloria",
+  "edmond": "Edmund"
+ },
+ "scenes": [
+  {
+   "id": "s01",
+   "text": "What if the grumpiest lunch lady in your school had never smiled. Not once. Not ever?",
+   "visual": {
+    "type": "shot",
+    "set": "cafeteria",
+    "chars": [
+     {
+      "who": "pell",
+      "x": 0.74,
+      "expr": "angry",
+      "pose": "cross"
+     }
+    ],
+    "props": [
+     {
+      "kind": "counter",
+      "x": 0.74,
+      "y": 0.86,
+      "s": 1.6,
+      "w": 9,
+      "front": true
+     },
+     {
+      "kind": "sign",
+      "x": 0.74,
+      "y": 0.2,
+      "s": 1.6,
+      "text": "NO SECONDS!"
+     }
+    ],
+    "caption": [
+     [
+      "WHAT IF",
+      "w"
+     ],
+     [
+      "THE GRUMPY LUNCH LADY",
+      "y"
+     ]
+    ],
+    "cam": {
+     "zoom": 1.1,
+     "x": 0.7
+    },
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s02",
+   "text": "But every day, she secretly gave extra fries to just one kid. You.",
+   "visual": {
+    "type": "shot",
+    "set": "cafeteria",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.3,
+      "expr": "surprised",
+      "pose": "hold",
+      "hold": "tray"
+     },
+     {
+      "who": "pell",
+      "x": 0.74,
+      "expr": "normal",
+      "pose": "idle",
+      "face": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "counter",
+      "x": 0.74,
+      "y": 0.86,
+      "s": 1.6,
+      "w": 9,
+      "front": true
+     },
+     {
+      "kind": "sign",
+      "x": 0.74,
+      "y": 0.2,
+      "s": 1.6,
+      "text": "NO SECONDS!"
+     }
+    ],
+    "caption": [
+     [
+      "GAVE EXTRA FRIES",
+      "w"
+     ],
+     [
+      "TO ONLY YOU?",
+      "r"
+     ]
+    ],
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s03",
+   "text": "And then one afternoon, you saw a long black limousine waiting for her behind the school.",
+   "visual": {
+    "type": "shot",
+    "set": "street",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.2,
+      "expr": "shock",
+      "pose": "up",
+      "fx": [
+       "exclaim"
+      ]
+     }
+    ],
+    "props": [
+     {
+      "kind": "limo",
+      "x": 0.62,
+      "y": 0.86,
+      "s": 1.6
+     }
+    ],
+    "cam": {
+     "zoom": 1.1,
+     "move": "snap",
+     "at": 0
+    },
+    "at": [
+     "limousine"
+    ],
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s04",
+   "text": "So stay until the very end, because the lunch lady is hiding a secret as big as a castle.",
+   "visual": {
+    "type": "shot",
+    "set": "schoolfront",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.5,
+      "expr": "determined",
+      "pose": "hips"
+     }
+    ],
+    "fx": [
+     "sparkle"
+    ],
+    "cam": {
+     "zoom": 1.1,
+     "move": "pull"
+    },
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s05",
+   "text": "You're Kai. And at Maple Grove Middle, you are about to learn that nobody is only what they seem.",
+   "visual": {
+    "type": "card",
+    "lines": [
+     [
+      "YOU'RE",
+      "w"
+     ],
+     [
+      "KAI",
+      "y"
+     ]
+    ],
+    "char": "kai",
+    "expr": "happy",
+    "pose": "wave",
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s06",
+   "text": "This is Ms. Pell. She has run the Maple Grove lunch line for eleven years.",
+   "visual": {
+    "type": "shot",
+    "set": "cafeteria",
+    "chars": [
+     {
+      "who": "pell",
+      "x": 0.74,
+      "expr": "angry",
+      "pose": "cross"
+     }
+    ],
+    "props": [
+     {
+      "kind": "counter",
+      "x": 0.74,
+      "y": 0.86,
+      "s": 1.6,
+      "w": 9,
+      "front": true
+     },
+     {
+      "kind": "sign",
+      "x": 0.74,
+      "y": 0.2,
+      "s": 1.6,
+      "text": "NO SECONDS!"
+     }
+    ],
+    "title": "THE LUNCH LINE · 12:00 PM",
+    "at": [
+     "Pell"
+    ],
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s07",
+   "text": "She has one rule, and it's painted on the wall in giant red letters. No seconds. Ever.",
+   "visual": {
+    "type": "shot",
+    "set": "cafeteria",
+    "chars": [
+     {
+      "who": "kid1",
+      "x": 0.2,
+      "expr": "scared",
+      "pose": "hold",
+      "hold": "tray"
+     },
+     {
+      "who": "pell",
+      "x": 0.74,
+      "expr": "angry",
+      "pose": "point",
+      "face": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "counter",
+      "x": 0.74,
+      "y": 0.86,
+      "s": 1.6,
+      "w": 9,
+      "front": true
+     },
+     {
+      "kind": "sign",
+      "x": 0.74,
+      "y": 0.2,
+      "s": 1.6,
+      "text": "NO SECONDS!"
+     }
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "NO SECONDS.",
+     "kind": "shout",
+     "at": 0
+    },
+    "at": [
+     "rule"
+    ],
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s08",
+   "text": "Kids call her the Iron Ladle. Ollie says she can hear a cookie being stolen from three tables away.",
+   "visual": {
+    "type": "shot",
+    "set": "cafeteria",
+    "chars": [
+     {
+      "who": "ollie",
+      "x": 0.35,
+      "expr": "talk",
+      "pose": "point",
+      "talk": true
+     },
+     {
+      "who": "kai",
+      "x": 0.66,
+      "expr": "normal",
+      "pose": "idle",
+      "face": -1
+     }
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "THE IRON LADLE.",
+     "at": 0
+    },
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s09",
+   "text": "\"She's a former secret agent,\" Ollie whispers. \"Nobody stands that still unless they've been trained.\"",
+   "visual": {
+    "type": "shot",
+    "set": "cafeteria",
+    "chars": [
+     {
+      "who": "ollie",
+      "x": 0.35,
+      "expr": "smirk",
+      "pose": "cross",
+      "talk": true
+     },
+     {
+      "who": "kai",
+      "x": 0.66,
+      "expr": "normal",
+      "pose": "facepalm",
+      "face": -1
+     }
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "TRAINED.",
+     "at": 0
+    },
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s10",
+   "text": "But you do one small thing every single day. When she drops the mashed potatoes on your tray, you say, \"Thank you, Ms. Pell.\"",
+   "visual": {
+    "type": "shot",
+    "set": "cafeteria",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.3,
+      "expr": "happy",
+      "pose": "hold",
+      "hold": "tray"
+     },
+     {
+      "who": "pell",
+      "x": 0.74,
+      "expr": "normal",
+      "pose": "idle",
+      "face": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "counter",
+      "x": 0.74,
+      "y": 0.86,
+      "s": 1.6,
+      "w": 9,
+      "front": true
+     },
+     {
+      "kind": "sign",
+      "x": 0.74,
+      "y": 0.2,
+      "s": 1.6,
+      "text": "NO SECONDS!"
+     }
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Thank you, Ms. Pell!",
+     "at": 0
+    },
+    "at": [
+     "Thank"
+    ],
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s11",
+   "text": "She never answers. She just grunts. But you keep saying it anyway, because your mom says everybody deserves a thank you.",
+   "visual": {
+    "type": "shot",
+    "set": "cafeteria",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.3,
+      "expr": "happy",
+      "pose": "hold",
+      "hold": "tray"
+     },
+     {
+      "who": "pell",
+      "x": 0.74,
+      "expr": "normal",
+      "pose": "idle",
+      "face": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "counter",
+      "x": 0.74,
+      "y": 0.86,
+      "s": 1.6,
+      "w": 9,
+      "front": true
+     },
+     {
+      "kind": "sign",
+      "x": 0.74,
+      "y": 0.2,
+      "s": 1.6,
+      "text": "NO SECONDS!"
+     }
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "Hmph.",
+     "at": 0
+    },
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s12",
+   "text": "Then one Tuesday, you notice something. After lunch, Ms. Pell eats alone, in the empty cafeteria, at the very last table.",
+   "visual": {
+    "type": "shot",
+    "set": "cafeteria",
+    "chars": [
+     {
+      "who": "pell",
+      "x": 0.6,
+      "expr": "sad",
+      "pose": "idle"
+     }
+    ],
+    "title": "TUESDAY · 1:15 PM",
+    "fx": [
+     "gloom"
+    ],
+    "cam": {
+     "zoom": 1.12,
+     "x": 0.6
+    },
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s13",
+   "text": "Nobody sits with the Iron Ladle. Nobody ever has.",
+   "visual": {
+    "type": "shot",
+    "set": "cafeteria",
+    "chars": [
+     {
+      "who": "pell",
+      "x": 0.55,
+      "expr": "sad",
+      "pose": "idle",
+      "fx": [
+       "gloom"
+      ]
+     }
+    ],
+    "cam": {
+     "zoom": 1.2,
+     "x": 0.55,
+     "move": "push"
+    },
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s14",
+   "text": "So that night, you draw her a card. A golden crown, because she runs the lunch line like a queen. And you write, \"Thanks for the food. Kai.\"",
+   "visual": {
+    "type": "shot",
+    "set": "bedroom",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.5,
+      "expr": "determined",
+      "pose": "hold",
+      "hold": "book"
+     }
+    ],
+    "tint": "night",
+    "props": [
+     {
+      "kind": "crown",
+      "x": 0.75,
+      "y": 0.5,
+      "s": 1.4
+     }
+    ],
+    "fx": [
+     "sparkle"
+    ],
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s15",
+   "text": "The next day, you slide the card across the counter. Ms. Pell looks at the crown. And her face does something strange.",
+   "visual": {
+    "type": "shot",
+    "set": "cafeteria",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.3,
+      "expr": "shy",
+      "pose": "point"
+     },
+     {
+      "who": "pell",
+      "x": 0.74,
+      "expr": "surprised",
+      "pose": "idle",
+      "face": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "counter",
+      "x": 0.74,
+      "y": 0.86,
+      "s": 1.6,
+      "w": 9,
+      "front": true
+     },
+     {
+      "kind": "sign",
+      "x": 0.74,
+      "y": 0.2,
+      "s": 1.6,
+      "text": "NO SECONDS!"
+     },
+     {
+      "kind": "crown",
+      "x": 0.5,
+      "y": 0.6,
+      "s": 0.8
+     }
+    ],
+    "cam": {
+     "zoom": 1.15,
+     "x": 0.6
+    },
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s16",
+   "text": "For one second, the Iron Ladle looks like she might cry.",
+   "visual": {
+    "type": "shot",
+    "set": "cafeteria",
+    "chars": [
+     {
+      "who": "pell",
+      "x": 0.74,
+      "expr": "shock",
+      "pose": "idle"
+     }
+    ],
+    "props": [
+     {
+      "kind": "counter",
+      "x": 0.74,
+      "y": 0.86,
+      "s": 1.6,
+      "w": 9,
+      "front": true
+     },
+     {
+      "kind": "sign",
+      "x": 0.74,
+      "y": 0.2,
+      "s": 1.6,
+      "text": "NO SECONDS!"
+     }
+    ],
+    "cam": {
+     "zoom": 1.3,
+     "x": 0.74,
+     "y": 0.42,
+     "move": "snap",
+     "at": 0
+    },
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s17",
+   "text": "Then she grunts, louder than ever, and points at the line. \"Next!\"",
+   "visual": {
+    "type": "shot",
+    "set": "cafeteria",
+    "chars": [
+     {
+      "who": "pell",
+      "x": 0.74,
+      "expr": "angry",
+      "pose": "cross"
+     }
+    ],
+    "props": [
+     {
+      "kind": "counter",
+      "x": 0.74,
+      "y": 0.86,
+      "s": 1.6,
+      "w": 9,
+      "front": true
+     },
+     {
+      "kind": "sign",
+      "x": 0.74,
+      "y": 0.2,
+      "s": 1.6,
+      "text": "NO SECONDS!"
+     }
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "NEXT!",
+     "kind": "shout",
+     "at": 0
+    },
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s18",
+   "text": "But when you sit down, you look at your tray. And there they are. Extra fries. A whole mountain of extra fries.",
+   "visual": {
+    "type": "shot",
+    "set": "cafeteria",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.5,
+      "expr": "shock",
+      "pose": "up",
+      "hold": "tray"
+     }
+    ],
+    "fx": [
+     "sparkle"
+    ],
+    "caption": [
+     [
+      "EXTRA FRIES",
+      "y"
+     ]
+    ],
+    "at": [
+     "Extra"
+    ],
+    "cam": {
+     "zoom": 1.15,
+     "move": "snap",
+     "at": 0
+    },
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s19",
+   "text": "Ollie gasps. \"Nobody has ever gotten seconds from the Iron Ladle. Kai. She's either adopting you, or poisoning you.\"",
+   "visual": {
+    "type": "shot",
+    "set": "cafeteria",
+    "chars": [
+     {
+      "who": "ollie",
+      "x": 0.35,
+      "expr": "shock",
+      "pose": "point",
+      "talk": true
+     },
+     {
+      "who": "kai",
+      "x": 0.66,
+      "expr": "happy",
+      "pose": "hold",
+      "hold": "tray",
+      "face": -1
+     }
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "...or POISONING you.",
+     "at": 0
+    },
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s20",
+   "text": "You eat every single fry. You do not get poisoned. And it happens again the next day. And the next.",
+   "visual": {
+    "type": "shot",
+    "set": "cafeteria",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.5,
+      "expr": "happy",
+      "pose": "hold",
+      "hold": "tray"
+     }
+    ],
+    "title": "DAY 2 · DAY 3 · DAY 4",
+    "fx": [
+     "hearts"
+    ],
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s21",
+   "text": "Then, on Thursday, you stay late for art club. When you leave, the parking lot is empty. Except for one thing.",
+   "visual": {
+    "type": "shot",
+    "set": "street",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.2,
+      "expr": "normal",
+      "pose": "idle"
+     }
+    ],
+    "tint": "sunset",
+    "title": "THURSDAY · 5:40 PM",
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s22",
+   "text": "A long, shiny, black limousine. With a tiny purple flag on the front.",
+   "visual": {
+    "type": "shot",
+    "set": "street",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.15,
+      "expr": "surprised",
+      "pose": "idle"
+     }
+    ],
+    "tint": "sunset",
+    "props": [
+     {
+      "kind": "limo",
+      "x": 0.6,
+      "y": 0.86,
+      "s": 1.6
+     }
+    ],
+    "cam": {
+     "zoom": 1.15,
+     "x": 0.6,
+     "move": "push"
+    },
+    "at": [
+     "limousine"
+    ],
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s23",
+   "text": "A tall man in a fancy suit steps out. He has a silver mustache, white gloves, and the straightest back you have ever seen.",
+   "visual": {
+    "type": "shot",
+    "set": "street",
+    "chars": [
+     {
+      "who": "envoy",
+      "x": 0.62,
+      "expr": "normal",
+      "pose": "idle",
+      "face": -1
+     }
+    ],
+    "tint": "sunset",
+    "at": [
+     "mustache"
+    ],
+    "cam": {
+     "zoom": 1.2,
+     "x": 0.62
+    },
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s24",
+   "text": "And walking toward him, still in her apron and her paper hat... is Ms. Pell.",
+   "visual": {
+    "type": "shot",
+    "set": "street",
+    "chars": [
+     {
+      "who": "pell",
+      "x": 0.35,
+      "expr": "worried",
+      "pose": "idle",
+      "from": 0.05
+     },
+     {
+      "who": "envoy",
+      "x": 0.7,
+      "expr": "normal",
+      "pose": "idle",
+      "face": -1
+     }
+    ],
+    "tint": "sunset",
+    "at": [
+     "Pell"
+    ],
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s25",
+   "text": "You duck behind a trash can. Your heart is pounding.",
+   "visual": {
+    "type": "shot",
+    "set": "street",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.15,
+      "expr": "scared",
+      "pose": "idle",
+      "scale": 0.8,
+      "dy": 0.02
+     }
+    ],
+    "tint": "sunset",
+    "fx": [
+     "gasp"
+    ],
+    "cam": {
+     "zoom": 1.3,
+     "x": 0.2
+    },
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s26",
+   "text": "The man bows. A deep, slow bow. And he says, \"Your Majesty. The kingdom needs you.\"",
+   "visual": {
+    "type": "shot",
+    "set": "street",
+    "chars": [
+     {
+      "who": "envoy",
+      "x": 0.62,
+      "expr": "talk",
+      "pose": "think",
+      "face": -1,
+      "talk": true
+     },
+     {
+      "who": "pell",
+      "x": 0.35,
+      "expr": "sad",
+      "pose": "idle"
+     }
+    ],
+    "tint": "sunset",
+    "bubble": {
+     "who": 0,
+     "text": "Your Majesty.",
+     "at": 0
+    },
+    "at": [
+     "Majesty"
+    ],
+    "cam": {
+     "zoom": 1.15
+    },
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s27",
+   "text": "Your. Majesty.",
+   "visual": {
+    "type": "shot",
+    "set": "street",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.5,
+      "expr": "shock",
+      "pose": "up",
+      "fx": [
+       "exclaim"
+      ]
+     }
+    ],
+    "tint": "sunset",
+    "caption": [
+     [
+      "YOUR",
+      "w"
+     ],
+     [
+      "MAJESTY?!",
+      "y"
+     ]
+    ],
+    "cam": {
+     "zoom": 1.25,
+     "move": "snap",
+     "at": 0
+    },
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s28",
+   "text": "Ms. Pell shakes her head. \"I told you, Edmund. That life is over. I make lunch now.\" And she walks away.",
+   "visual": {
+    "type": "shot",
+    "set": "street",
+    "chars": [
+     {
+      "who": "pell",
+      "x": 0.3,
+      "expr": "angry",
+      "pose": "cross",
+      "talk": true
+     },
+     {
+      "who": "envoy",
+      "x": 0.68,
+      "expr": "sad",
+      "pose": "idle",
+      "face": -1
+     }
+    ],
+    "tint": "sunset",
+    "bubble": {
+     "who": 0,
+     "text": "I make lunch now.",
+     "at": 0
+    },
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s29",
+   "text": "You run all the way home and burst into the kitchen. \"Mom! Is it possible for a lunch lady to be a queen?\"",
+   "visual": {
+    "type": "shot",
+    "set": "kitchen",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.35,
+      "expr": "shock",
+      "pose": "up",
+      "talk": true
+     },
+     {
+      "who": "mom",
+      "x": 0.68,
+      "expr": "surprised",
+      "pose": "hold",
+      "hold": "milk",
+      "face": -1
+     }
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Can a lunch lady be a QUEEN?",
+     "at": 0
+    },
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s30",
+   "text": "Mom thinks about it. \"Sweetie, anybody can be anything.\" Then she feels your forehead to check if you have a fever.",
+   "visual": {
+    "type": "shot",
+    "set": "kitchen",
+    "chars": [
+     {
+      "who": "mom",
+      "x": 0.6,
+      "expr": "smirk",
+      "pose": "point",
+      "face": -1
+     },
+     {
+      "who": "kai",
+      "x": 0.35,
+      "expr": "normal",
+      "pose": "idle"
+     }
+    ],
+    "at": [
+     "forehead"
+    ],
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s31",
+   "text": "The next morning, you make a big mistake. You tell Ollie.",
+   "visual": {
+    "type": "shot",
+    "set": "hallway",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.38,
+      "expr": "talk",
+      "pose": "point",
+      "talk": true
+     },
+     {
+      "who": "ollie",
+      "x": 0.66,
+      "expr": "shock",
+      "pose": "idle",
+      "face": -1,
+      "fx": [
+       "exclaim"
+      ]
+     }
+    ],
+    "title": "FRIDAY · 7:55 AM",
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s32",
+   "text": "Ollie makes a bigger mistake. He tells his lab partner, who tells her cousin, who tells Zara.",
+   "visual": {
+    "type": "shot",
+    "set": "hallway",
+    "chars": [
+     {
+      "who": "ollie",
+      "x": 0.25,
+      "expr": "talk",
+      "pose": "idle",
+      "talk": true
+     },
+     {
+      "who": "kid2",
+      "x": 0.5,
+      "expr": "talk",
+      "pose": "idle",
+      "talk": true,
+      "face": -1
+     },
+     {
+      "who": "zara",
+      "x": 0.78,
+      "expr": "smirk",
+      "pose": "hold",
+      "hold": "phone",
+      "face": -1
+     }
+    ],
+    "fx": [
+     "speed"
+    ],
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s33",
+   "text": "And Zara knows what to do with a secret. By lunchtime, the whole school has seen her post.",
+   "visual": {
+    "type": "shot",
+    "set": "hallway",
+    "chars": [
+     {
+      "who": "zara",
+      "x": 0.5,
+      "expr": "smirk",
+      "pose": "hold",
+      "hold": "phone"
+     }
+    ],
+    "fx": [
+     "sparkle"
+    ],
+    "caption": [
+     [
+      "LUNCH LADY",
+      "w"
+     ],
+     [
+      "= SPY??",
+      "r"
+     ]
+    ],
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s34",
+   "text": "Some kids think she's a spy. Some think she's a jewel thief. One sixth-grader is sure she's a vampire, because she never goes outside.",
+   "visual": {
+    "type": "shot",
+    "set": "hallway",
+    "chars": [
+     {
+      "who": "kid1",
+      "x": 0.2,
+      "expr": "surprised",
+      "pose": "idle"
+     },
+     {
+      "who": "kid3",
+      "x": 0.5,
+      "expr": "scared",
+      "pose": "idle"
+     },
+     {
+      "who": "kid2",
+      "x": 0.8,
+      "expr": "shock",
+      "pose": "idle",
+      "face": -1
+     }
+    ],
+    "bubble": {
+     "who": 2,
+     "text": "VAMPIRE!",
+     "kind": "shout",
+     "at": 0
+    },
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s35",
+   "text": "At lunch, kids stare at Ms. Pell. They whisper. Someone hums spy music while she scoops the corn.",
+   "visual": {
+    "type": "shot",
+    "set": "cafeteria",
+    "chars": [
+     {
+      "who": "kid1",
+      "x": 0.15,
+      "expr": "smirk",
+      "pose": "point"
+     },
+     {
+      "who": "kid3",
+      "x": 0.32,
+      "expr": "smirk",
+      "pose": "idle"
+     },
+     {
+      "who": "pell",
+      "x": 0.74,
+      "expr": "sad",
+      "pose": "idle",
+      "face": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "counter",
+      "x": 0.74,
+      "y": 0.86,
+      "s": 1.6,
+      "w": 9,
+      "front": true
+     },
+     {
+      "kind": "sign",
+      "x": 0.74,
+      "y": 0.2,
+      "s": 1.6,
+      "text": "NO SECONDS!"
+     }
+    ],
+    "fx": [
+     "gloom"
+    ],
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s36",
+   "text": "Brick holds up his tray and shouts, \"Hey Agent Ladle! Is the corn bugged?\" Half the cafeteria laughs.",
+   "visual": {
+    "type": "shot",
+    "set": "cafeteria",
+    "chars": [
+     {
+      "who": "brick",
+      "x": 0.3,
+      "expr": "smirk",
+      "pose": "point",
+      "talk": true
+     },
+     {
+      "who": "pell",
+      "x": 0.74,
+      "expr": "sad",
+      "pose": "idle",
+      "face": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "counter",
+      "x": 0.74,
+      "y": 0.86,
+      "s": 1.6,
+      "w": 9,
+      "front": true
+     },
+     {
+      "kind": "sign",
+      "x": 0.74,
+      "y": 0.2,
+      "s": 1.6,
+      "text": "NO SECONDS!"
+     }
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Is the corn BUGGED?",
+     "kind": "shout",
+     "at": 0
+    },
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s37",
+   "text": "Ms. Pell doesn't grunt this time. She doesn't say anything at all. She just looks at the floor.",
+   "visual": {
+    "type": "shot",
+    "set": "cafeteria",
+    "chars": [
+     {
+      "who": "pell",
+      "x": 0.74,
+      "expr": "sad",
+      "pose": "idle"
+     }
+    ],
+    "props": [
+     {
+      "kind": "counter",
+      "x": 0.74,
+      "y": 0.86,
+      "s": 1.6,
+      "w": 9,
+      "front": true
+     },
+     {
+      "kind": "sign",
+      "x": 0.74,
+      "y": 0.2,
+      "s": 1.6,
+      "text": "NO SECONDS!"
+     }
+    ],
+    "cam": {
+     "zoom": 1.3,
+     "x": 0.74,
+     "y": 0.42
+    },
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s38",
+   "text": "And when you get to the front of the line, there are no extra fries. She won't even look at you.",
+   "visual": {
+    "type": "shot",
+    "set": "cafeteria",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.3,
+      "expr": "sad",
+      "pose": "hold",
+      "hold": "tray"
+     },
+     {
+      "who": "pell",
+      "x": 0.74,
+      "expr": "sad",
+      "pose": "idle",
+      "face": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "counter",
+      "x": 0.74,
+      "y": 0.86,
+      "s": 1.6,
+      "w": 9,
+      "front": true
+     },
+     {
+      "kind": "sign",
+      "x": 0.74,
+      "y": 0.2,
+      "s": 1.6,
+      "text": "NO SECONDS!"
+     }
+    ],
+    "fx": [
+     "gloom"
+    ],
+    "at": [
+     "fries"
+    ],
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s39",
+   "text": "Your stomach drops. She knows. She knows the secret got out because of you.",
+   "visual": {
+    "type": "shot",
+    "set": "cafeteria",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.5,
+      "expr": "cry",
+      "pose": "idle",
+      "fx": [
+       "gloom"
+      ]
+     }
+    ],
+    "cam": {
+     "zoom": 1.2,
+     "y": 0.42
+    },
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s40",
+   "text": "And as if things couldn't get worse, Principal Hawthorne calls an emergency assembly.",
+   "visual": {
+    "type": "shot",
+    "set": "gym",
+    "chars": [
+     {
+      "who": "principal",
+      "x": 0.5,
+      "expr": "worried",
+      "pose": "hips",
+      "talk": true
+     }
+    ],
+    "title": "FRIDAY · 2:00 PM",
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s41",
+   "text": "\"Students, the gym roof is leaking. If we don't raise five thousand dollars at the Winter Fair next Saturday, the gym closes until spring.\"",
+   "visual": {
+    "type": "shot",
+    "set": "gym",
+    "chars": [
+     {
+      "who": "principal",
+      "x": 0.5,
+      "expr": "sad",
+      "pose": "idle",
+      "talk": true
+     }
+    ],
+    "fx": [
+     "rain"
+    ],
+    "caption": [
+     [
+      "$5,000",
+      "y"
+     ],
+     [
+      "OR THE GYM CLOSES",
+      "w"
+     ]
+    ],
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s42",
+   "text": "No gym means no basketball, no dances, and no school talent show. The whole room groans.",
+   "visual": {
+    "type": "shot",
+    "set": "gym",
+    "chars": [
+     {
+      "who": "kid1",
+      "x": 0.2,
+      "expr": "sad",
+      "pose": "idle"
+     },
+     {
+      "who": "brick",
+      "x": 0.5,
+      "expr": "shock",
+      "pose": "idle"
+     },
+     {
+      "who": "kid2",
+      "x": 0.8,
+      "expr": "sad",
+      "pose": "idle",
+      "face": -1
+     }
+    ],
+    "fx": [
+     "gloom"
+    ],
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s43",
+   "text": "And then he says, \"Kai, you're in charge of the food stand.\"",
+   "visual": {
+    "type": "shot",
+    "set": "gym",
+    "chars": [
+     {
+      "who": "principal",
+      "x": 0.65,
+      "expr": "happy",
+      "pose": "point",
+      "face": -1,
+      "talk": true
+     },
+     {
+      "who": "kai",
+      "x": 0.3,
+      "expr": "shock",
+      "pose": "up",
+      "fx": [
+       "exclaim"
+      ]
+     }
+    ],
+    "at": [
+     "Kai"
+    ],
+    "cam": {
+     "zoom": 1.12,
+     "move": "snap",
+     "at": 0
+    },
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s44",
+   "text": "You. The kid who once burned a bowl of cereal.",
+   "visual": {
+    "type": "shot",
+    "set": "kitchen",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.5,
+      "expr": "sad",
+      "pose": "facepalm"
+     }
+    ],
+    "caption": [
+     [
+      "BURNED",
+      "w"
+     ],
+     [
+      "CEREAL",
+      "r"
+     ]
+    ],
+    "cam": {
+     "zoom": 1.1
+    },
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s45",
+   "text": "After school, you go back to the cafeteria to apologize. The lights are off. Ms. Pell is packing up her things.",
+   "visual": {
+    "type": "shot",
+    "set": "cafeteria",
+    "chars": [
+     {
+      "who": "pell",
+      "x": 0.65,
+      "expr": "sad",
+      "pose": "idle"
+     }
+    ],
+    "tint": "sunset",
+    "title": "FRIDAY · 4:10 PM",
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s46",
+   "text": "Something falls out of her bag and rolls across the floor. A golden locket, with a tiny crown on it.",
+   "visual": {
+    "type": "shot",
+    "set": "cafeteria",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.35,
+      "expr": "surprised",
+      "pose": "idle",
+      "look": 0.5
+     }
+    ],
+    "tint": "sunset",
+    "props": [
+     {
+      "kind": "locket",
+      "x": 0.55,
+      "y": 0.86,
+      "s": 1.4
+     }
+    ],
+    "at": [
+     "locket"
+    ],
+    "cam": {
+     "zoom": 1.25,
+     "x": 0.5,
+     "y": 0.6
+    },
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s47",
+   "text": "You pick it up. Inside is an old photo: a young woman in a crown, standing in front of a castle.",
+   "visual": {
+    "type": "shot",
+    "set": "cafeteria",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.5,
+      "expr": "shock",
+      "pose": "hold",
+      "hold": "locket"
+     }
+    ],
+    "tint": "sunset",
+    "props": [
+     {
+      "kind": "crown",
+      "x": 0.5,
+      "y": 0.32,
+      "s": 2
+     }
+    ],
+    "fx": [
+     "sparkle"
+    ],
+    "at": [
+     "photo"
+    ],
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s48",
+   "text": "It's Ms. Pell. Forty years younger. And she's smiling.",
+   "visual": {
+    "type": "shot",
+    "set": "cafeteria",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.4,
+      "expr": "surprised",
+      "pose": "hold",
+      "hold": "locket"
+     },
+     {
+      "who": "pell",
+      "x": 0.72,
+      "expr": "worried",
+      "pose": "idle",
+      "face": -1
+     }
+    ],
+    "tint": "sunset",
+    "at": [
+     "smiling"
+    ],
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s49",
+   "text": "\"I'm sorry,\" you say. \"I told my friend, and it spread everywhere. It's my fault.\"",
+   "visual": {
+    "type": "shot",
+    "set": "cafeteria",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.38,
+      "expr": "cry",
+      "pose": "idle",
+      "talk": true
+     },
+     {
+      "who": "pell",
+      "x": 0.68,
+      "expr": "sad",
+      "pose": "idle",
+      "face": -1
+     }
+    ],
+    "tint": "sunset",
+    "bubble": {
+     "who": 0,
+     "text": "It's my fault.",
+     "at": 0
+    },
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s50",
+   "text": "Ms. Pell is quiet for a long time. Then she sits down at the very last table, and pats the seat next to her.",
+   "visual": {
+    "type": "shot",
+    "set": "cafeteria",
+    "chars": [
+     {
+      "who": "pell",
+      "x": 0.55,
+      "expr": "normal",
+      "pose": "sit"
+     }
+    ],
+    "tint": "sunset",
+    "at": [
+     "pats"
+    ],
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s51",
+   "text": "\"My real name,\" she says, \"is Margarethe. And a long time ago, I was the queen of a very small country called Valloria.\"",
+   "visual": {
+    "type": "shot",
+    "set": "night",
+    "chars": [
+     {
+      "who": "pell",
+      "x": 0.5,
+      "expr": "normal",
+      "pose": "idle",
+      "talk": true
+     }
+    ],
+    "props": [
+     {
+      "kind": "crown",
+      "x": 0.5,
+      "y": 0.22,
+      "s": 1.8
+     }
+    ],
+    "fx": [
+     "sparkle"
+    ],
+    "caption": [
+     [
+      "QUEEN OF",
+      "w"
+     ],
+     [
+      "VALLORIA",
+      "y"
+     ]
+    ],
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s52",
+   "text": "\"It has one castle, two rivers, and nine hundred people. Most of them are farmers. And every one of them can cook.\"",
+   "visual": {
+    "type": "shot",
+    "set": "park",
+    "chars": [
+     {
+      "who": "pell",
+      "x": 0.5,
+      "expr": "happy",
+      "pose": "idle",
+      "talk": true
+     }
+    ],
+    "fx": [
+     "sparkle"
+    ],
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s53",
+   "text": "\"Being queen meant meetings. Speeches. Waving. So much waving. But the only place I was ever happy was the palace kitchen.\"",
+   "visual": {
+    "type": "shot",
+    "set": "kitchen",
+    "chars": [
+     {
+      "who": "pell",
+      "x": 0.5,
+      "expr": "happy",
+      "pose": "hold",
+      "hold": "pot"
+     }
+    ],
+    "props": [
+     {
+      "kind": "pot",
+      "x": 0.75,
+      "y": 0.75,
+      "s": 1.6
+     }
+    ],
+    "at": [
+     "kitchen"
+    ],
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s54",
+   "text": "\"So one day, I gave the crown to my little sister. She loves waving. And I came here, to cook for people who are hungry.\"",
+   "visual": {
+    "type": "shot",
+    "set": "night",
+    "chars": [
+     {
+      "who": "pell",
+      "x": 0.5,
+      "expr": "proud",
+      "pose": "idle",
+      "talk": true
+     }
+    ],
+    "props": [
+     {
+      "kind": "crown",
+      "x": 0.25,
+      "y": 0.4,
+      "s": 1.2
+     }
+    ],
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s55",
+   "text": "\"Why didn't you tell anyone?\" you ask. She shrugs. \"Because then they would see a queen. I just wanted them to see the food.\"",
+   "visual": {
+    "type": "shot",
+    "set": "cafeteria",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.35,
+      "expr": "surprised",
+      "pose": "idle",
+      "talk": true
+     },
+     {
+      "who": "pell",
+      "x": 0.65,
+      "expr": "normal",
+      "pose": "shrug",
+      "face": -1
+     }
+    ],
+    "tint": "sunset",
+    "bubble": {
+     "who": 1,
+     "text": "I wanted them to see the food.",
+     "at": 0
+    },
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s56",
+   "text": "\"And the extra fries?\" Ms. Pell almost smiles. \"In eleven years, you are the only child who said thank you. Every single day.\"",
+   "visual": {
+    "type": "shot",
+    "set": "cafeteria",
+    "chars": [
+     {
+      "who": "pell",
+      "x": 0.62,
+      "expr": "shy",
+      "pose": "idle",
+      "face": -1,
+      "talk": true
+     },
+     {
+      "who": "kai",
+      "x": 0.35,
+      "expr": "shock",
+      "pose": "idle",
+      "blush": true
+     }
+    ],
+    "tint": "sunset",
+    "bubble": {
+     "who": 0,
+     "text": "Every single day.",
+     "at": 0
+    },
+    "fx": [
+     "hearts"
+    ],
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s57",
+   "text": "Then her face falls. \"But Edmund is right about one thing. Valloria's harvest festival is next Saturday. My sister is sick, and the people want their queen.\"",
+   "visual": {
+    "type": "shot",
+    "set": "cafeteria",
+    "chars": [
+     {
+      "who": "pell",
+      "x": 0.6,
+      "expr": "worried",
+      "pose": "idle",
+      "talk": true
+     }
+    ],
+    "tint": "sunset",
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s58",
+   "text": "\"And I won't go,\" she says. \"I'm a lunch lady now. A lunch lady who everybody thinks is a spy.\"",
+   "visual": {
+    "type": "shot",
+    "set": "cafeteria",
+    "chars": [
+     {
+      "who": "pell",
+      "x": 0.6,
+      "expr": "sad",
+      "pose": "idle",
+      "fx": [
+       "gloom"
+      ]
+     }
+    ],
+    "tint": "sunset",
+    "cam": {
+     "zoom": 1.2,
+     "y": 0.45
+    },
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s59",
+   "text": "Next Saturday. The same day as the Winter Fair. You get an idea. Possibly the best idea you have ever had.",
+   "visual": {
+    "type": "shot",
+    "set": "cafeteria",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.45,
+      "expr": "determined",
+      "pose": "hips"
+     }
+    ],
+    "tint": "sunset",
+    "fx": [
+     "sparkle"
+    ],
+    "caption": [
+     [
+      "NEXT",
+      "w"
+     ],
+     [
+      "SATURDAY",
+      "y"
+     ]
+    ],
+    "at": [
+     "idea"
+    ],
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s60",
+   "text": "\"Ms. Pell,\" you say. \"What if Valloria came to you?\"",
+   "visual": {
+    "type": "shot",
+    "set": "cafeteria",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.38,
+      "expr": "smirk",
+      "pose": "point",
+      "talk": true
+     },
+     {
+      "who": "pell",
+      "x": 0.66,
+      "expr": "surprised",
+      "pose": "idle",
+      "face": -1,
+      "fx": [
+       "question"
+      ]
+     }
+    ],
+    "tint": "sunset",
+    "bubble": {
+     "who": 0,
+     "text": "What if Valloria came to YOU?",
+     "at": 0
+    },
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s61",
+   "text": "The plan is simple. And completely ridiculous. Ms. Pell will cook her famous Valloria Sunshine Stew for the Winter Fair.",
+   "visual": {
+    "type": "shot",
+    "set": "kitchen",
+    "chars": [
+     {
+      "who": "pell",
+      "x": 0.6,
+      "expr": "determined",
+      "pose": "hold",
+      "hold": "pot"
+     },
+     {
+      "who": "kai",
+      "x": 0.3,
+      "expr": "happy",
+      "pose": "up"
+     }
+    ],
+    "props": [
+     {
+      "kind": "pot",
+      "x": 0.82,
+      "y": 0.75,
+      "s": 1.6
+     }
+    ],
+    "title": "THE PLAN",
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s62",
+   "text": "All week, after school, you and Ollie chop carrots in the cafeteria kitchen. Ollie cries the whole time, but only because of the onions.",
+   "visual": {
+    "type": "shot",
+    "set": "kitchen",
+    "chars": [
+     {
+      "who": "ollie",
+      "x": 0.3,
+      "expr": "cry",
+      "pose": "hold",
+      "hold": "book"
+     },
+     {
+      "who": "kai",
+      "x": 0.6,
+      "expr": "happy",
+      "pose": "idle",
+      "face": -1
+     }
+    ],
+    "title": "MONDAY TO FRIDAY",
+    "props": [
+     {
+      "kind": "pot",
+      "x": 0.85,
+      "y": 0.75,
+      "s": 1.4
+     }
+    ],
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s63",
+   "text": "Ms. Pell teaches you three royal rules of cooking. Rule one: taste everything. Rule two: never rush the soup.",
+   "visual": {
+    "type": "shot",
+    "set": "kitchen",
+    "chars": [
+     {
+      "who": "pell",
+      "x": 0.62,
+      "expr": "talk",
+      "pose": "point",
+      "face": -1,
+      "talk": true
+     },
+     {
+      "who": "kai",
+      "x": 0.32,
+      "expr": "happy",
+      "pose": "hold",
+      "hold": "milk"
+     }
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Never rush the soup.",
+     "at": 0
+    },
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s64",
+   "text": "\"And rule three?\" you ask. She taps her nose. \"You'll find out.\"",
+   "visual": {
+    "type": "shot",
+    "set": "kitchen",
+    "chars": [
+     {
+      "who": "pell",
+      "x": 0.6,
+      "expr": "smirk",
+      "pose": "idle",
+      "face": -1,
+      "talk": true
+     },
+     {
+      "who": "kai",
+      "x": 0.35,
+      "expr": "surprised",
+      "pose": "idle",
+      "fx": [
+       "question"
+      ]
+     }
+    ],
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s65",
+   "text": "And every day, she grunts a little less. On Wednesday, she laughs at one of Ollie's jokes. Ollie talks about it for two days.",
+   "visual": {
+    "type": "shot",
+    "set": "kitchen",
+    "chars": [
+     {
+      "who": "pell",
+      "x": 0.62,
+      "expr": "happy",
+      "pose": "idle",
+      "face": -1
+     },
+     {
+      "who": "ollie",
+      "x": 0.32,
+      "expr": "proud",
+      "pose": "up",
+      "fx": [
+       "sparkle"
+      ]
+     }
+    ],
+    "fx": [
+     "confetti"
+    ],
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s66",
+   "text": "But on Thursday night, you send one secret email. To an address on the back of the locket. Valloria Palace.",
+   "visual": {
+    "type": "shot",
+    "set": "bedroom",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.5,
+      "expr": "determined",
+      "pose": "hold",
+      "hold": "laptop"
+     }
+    ],
+    "tint": "night",
+    "fx": [
+     "sparkle"
+    ],
+    "at": [
+     "email"
+    ],
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s67",
+   "text": "Saturday. The Winter Fair. The gym is packed with parents, kids, teachers, and buckets catching drips from the roof.",
+   "visual": {
+    "type": "shot",
+    "set": "gym",
+    "chars": [
+     {
+      "who": "kid1",
+      "x": 0.15,
+      "expr": "happy",
+      "pose": "idle"
+     },
+     {
+      "who": "mom",
+      "x": 0.35,
+      "expr": "happy",
+      "pose": "idle"
+     },
+     {
+      "who": "kid2",
+      "x": 0.6,
+      "expr": "happy",
+      "pose": "idle"
+     },
+     {
+      "who": "dad",
+      "x": 0.85,
+      "expr": "happy",
+      "pose": "idle",
+      "face": -1
+     }
+    ],
+    "title": "SATURDAY · WINTER FAIR",
+    "fx": [
+     "confetti"
+    ],
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s68",
+   "text": "Brick's dunk tank makes forty dollars. Zara's face painting makes sixty. The giant thermometer on the wall barely moves.",
+   "visual": {
+    "type": "shot",
+    "set": "gym",
+    "chars": [
+     {
+      "who": "brick",
+      "x": 0.3,
+      "expr": "worried",
+      "pose": "idle"
+     },
+     {
+      "who": "zara",
+      "x": 0.7,
+      "expr": "worried",
+      "pose": "idle",
+      "face": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "sign",
+      "x": 0.5,
+      "y": 0.22,
+      "s": 1.6,
+      "text": "$100 / $5,000",
+      "fg": [
+       230,
+       70,
+       80
+      ]
+     }
+    ],
+    "at": [
+     "thermometer"
+    ],
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s69",
+   "text": "And your food stand? Empty. Nobody wants stew from the spy lunch lady.",
+   "visual": {
+    "type": "shot",
+    "set": "gym",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.4,
+      "expr": "sad",
+      "pose": "idle"
+     },
+     {
+      "who": "pell",
+      "x": 0.68,
+      "expr": "sad",
+      "pose": "idle",
+      "face": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "pot",
+      "x": 0.55,
+      "y": 0.86,
+      "s": 1.6
+     }
+    ],
+    "fx": [
+     "gloom"
+    ],
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s70",
+   "text": "Ms. Pell takes off her apron. \"It was a lovely idea, Kai. But I think I should go.\"",
+   "visual": {
+    "type": "shot",
+    "set": "gym",
+    "chars": [
+     {
+      "who": "pell",
+      "x": 0.6,
+      "expr": "sad",
+      "pose": "idle",
+      "talk": true,
+      "face": -1
+     },
+     {
+      "who": "kai",
+      "x": 0.35,
+      "expr": "cry",
+      "pose": "idle"
+     }
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "I should go.",
+     "at": 0
+    },
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s71",
+   "text": "And that's when the gym doors swing open.",
+   "visual": {
+    "type": "shot",
+    "set": "gym",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.5,
+      "expr": "shock",
+      "pose": "up",
+      "fx": [
+       "exclaim"
+      ]
+     }
+    ],
+    "fx": [
+     "gasp"
+    ],
+    "cam": {
+     "zoom": 1.2,
+     "move": "snap",
+     "at": 0
+    },
+    "at": [
+     "doors"
+    ],
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s72",
+   "text": "In walks Sir Edmund, in his fanciest suit. Behind him, a trumpet player. And behind her, twenty people from Valloria, holding baskets of bread and purple flags.",
+   "visual": {
+    "type": "shot",
+    "set": "gym",
+    "chars": [
+     {
+      "who": "envoy",
+      "x": 0.4,
+      "expr": "proud",
+      "pose": "idle"
+     },
+     {
+      "who": "kid1",
+      "x": 0.65,
+      "expr": "happy",
+      "pose": "up"
+     },
+     {
+      "who": "kid3",
+      "x": 0.85,
+      "expr": "happy",
+      "pose": "up"
+     }
+    ],
+    "fx": [
+     "confetti",
+     "sparkle"
+    ],
+    "at": [
+     "Edmund",
+     "trumpet"
+    ],
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s73",
+   "text": "Sir Edmund clears his throat, and says loud enough for the whole gym to hear...",
+   "visual": {
+    "type": "shot",
+    "set": "gym",
+    "chars": [
+     {
+      "who": "envoy",
+      "x": 0.5,
+      "expr": "talk",
+      "pose": "idle",
+      "talk": true
+     }
+    ],
+    "cam": {
+     "zoom": 1.25,
+     "y": 0.42
+    },
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s74",
+   "text": "\"Presenting Her Royal Highness, Queen Margarethe of Valloria. Former queen. Current lunch lady. Best cook in two countries.\"",
+   "visual": {
+    "type": "shot",
+    "set": "gym",
+    "chars": [
+     {
+      "who": "envoy",
+      "x": 0.35,
+      "expr": "proud",
+      "pose": "point",
+      "talk": true
+     },
+     {
+      "who": "pell",
+      "x": 0.68,
+      "expr": "shock",
+      "pose": "idle",
+      "face": -1
+     }
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Queen Margarethe of Valloria!",
+     "kind": "shout",
+     "at": 0
+    },
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s75",
+   "text": "The gym goes completely silent. Two hundred people turn and stare at Ms. Pell. The thing she was afraid of most.",
+   "visual": {
+    "type": "shot",
+    "set": "gym",
+    "chars": [
+     {
+      "who": "pell",
+      "x": 0.5,
+      "expr": "scared",
+      "pose": "idle"
+     }
+    ],
+    "fx": [
+     "spot"
+    ],
+    "cam": {
+     "zoom": 1.3,
+     "y": 0.42,
+     "move": "push"
+    },
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s76",
+   "text": "And then you climb on a chair, and you say the only thing you can think of.",
+   "visual": {
+    "type": "shot",
+    "set": "gym",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.5,
+      "expr": "determined",
+      "pose": "up",
+      "dy": -0.05
+     }
+    ],
+    "cam": {
+     "zoom": 1.15
+    },
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s77",
+   "text": "\"She's not a spy! She's a queen who chose to make our lunch! And her stew is amazing! Five dollars a bowl!\"",
+   "visual": {
+    "type": "shot",
+    "set": "gym",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.5,
+      "expr": "determined",
+      "pose": "up",
+      "talk": true,
+      "dy": -0.05
+     }
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "FIVE DOLLARS A BOWL!",
+     "kind": "shout",
+     "at": 0
+    },
+    "fx": [
+     "speed"
+    ],
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s78",
+   "text": "For one terrible second, nobody moves. Then Brick walks up, puts five dollars on the table, and mumbles, \"One stew. Please. Your Majesty.\"",
+   "visual": {
+    "type": "shot",
+    "set": "gym",
+    "chars": [
+     {
+      "who": "brick",
+      "x": 0.35,
+      "expr": "shy",
+      "pose": "idle",
+      "talk": true
+     },
+     {
+      "who": "pell",
+      "x": 0.66,
+      "expr": "surprised",
+      "pose": "idle",
+      "face": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "pot",
+      "x": 0.52,
+      "y": 0.86,
+      "s": 1.4
+     }
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "...Please. Your Majesty.",
+     "at": 0
+    },
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s79",
+   "text": "He takes one bite. His eyes go wide. \"Oh my gosh. This is the best thing I have ever eaten.\"",
+   "visual": {
+    "type": "shot",
+    "set": "gym",
+    "chars": [
+     {
+      "who": "brick",
+      "x": 0.5,
+      "expr": "shock",
+      "pose": "up",
+      "fx": [
+       "sparkle"
+      ]
+     }
+    ],
+    "cam": {
+     "zoom": 1.2,
+     "move": "snap",
+     "at": 0
+    },
+    "bubble": {
+     "who": 0,
+     "text": "BEST. THING. EVER.",
+     "kind": "shout",
+     "at": 0
+    },
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s80",
+   "text": "And the line explodes. Parents. Teachers. Principal Hawthorne buys three bowls and hides one in his desk.",
+   "visual": {
+    "type": "shot",
+    "set": "gym",
+    "chars": [
+     {
+      "who": "kid1",
+      "x": 0.15,
+      "expr": "happy",
+      "pose": "hold",
+      "hold": "tray"
+     },
+     {
+      "who": "principal",
+      "x": 0.38,
+      "expr": "happy",
+      "pose": "hold",
+      "hold": "tray"
+     },
+     {
+      "who": "kid2",
+      "x": 0.6,
+      "expr": "happy",
+      "pose": "idle"
+     },
+     {
+      "who": "pell",
+      "x": 0.85,
+      "expr": "happy",
+      "pose": "idle",
+      "face": -1
+     }
+    ],
+    "fx": [
+     "confetti"
+    ],
+    "at": [
+     "explodes"
+    ],
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s81",
+   "text": "The people from Valloria sing old harvest songs while they hand out bread. Zara films everything, and this time, her post says something different.",
+   "visual": {
+    "type": "shot",
+    "set": "gym",
+    "chars": [
+     {
+      "who": "zara",
+      "x": 0.5,
+      "expr": "happy",
+      "pose": "hold",
+      "hold": "phone"
+     }
+    ],
+    "fx": [
+     "sparkle",
+     "confetti"
+    ],
+    "caption": [
+     [
+      "OUR LUNCH LADY",
+      "w"
+     ],
+     [
+      "IS A QUEEN!",
+      "y"
+     ]
+    ],
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s82",
+   "text": "By the end of the night, the giant thermometer doesn't just reach five thousand dollars. It goes past it.",
+   "visual": {
+    "type": "shot",
+    "set": "gym",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.3,
+      "expr": "happy",
+      "pose": "up"
+     },
+     {
+      "who": "ollie",
+      "x": 0.7,
+      "expr": "happy",
+      "pose": "up",
+      "face": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "sign",
+      "x": 0.5,
+      "y": 0.22,
+      "s": 1.6,
+      "text": "$6,240 / $5,000",
+      "fg": [
+       40,
+       160,
+       90
+      ]
+     }
+    ],
+    "fx": [
+     "confetti"
+    ],
+    "at": [
+     "past"
+    ],
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s83",
+   "text": "Six thousand two hundred and forty dollars. The gym is saved. The roof gets fixed. And the talent show is back on.",
+   "visual": {
+    "type": "shot",
+    "set": "gym",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.5,
+      "expr": "proud",
+      "pose": "up"
+     }
+    ],
+    "caption": [
+     [
+      "$6,240",
+      "y"
+     ],
+     [
+      "GYM SAVED!",
+      "w"
+     ]
+    ],
+    "fx": [
+     "confetti",
+     "sparkle"
+    ],
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s84",
+   "text": "When the gym is almost empty, Ms. Pell finds you stacking chairs. And for the first time in eleven years, she smiles.",
+   "visual": {
+    "type": "shot",
+    "set": "gym",
+    "chars": [
+     {
+      "who": "pell",
+      "x": 0.62,
+      "expr": "happy",
+      "pose": "idle",
+      "face": -1
+     },
+     {
+      "who": "kai",
+      "x": 0.35,
+      "expr": "surprised",
+      "pose": "idle"
+     }
+    ],
+    "tint": "sunset",
+    "fx": [
+     "sparkle"
+    ],
+    "at": [
+     "smiles"
+    ],
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s85",
+   "text": "\"Kneel,\" she says. You kneel. She takes her silver ladle, taps you on one shoulder, then the other.",
+   "visual": {
+    "type": "shot",
+    "set": "gym",
+    "chars": [
+     {
+      "who": "pell",
+      "x": 0.62,
+      "expr": "proud",
+      "pose": "point",
+      "face": -1,
+      "talk": true
+     },
+     {
+      "who": "kai",
+      "x": 0.38,
+      "expr": "shy",
+      "pose": "idle",
+      "dy": 0.06,
+      "scale": 0.85
+     }
+    ],
+    "tint": "sunset",
+    "bubble": {
+     "who": 0,
+     "text": "Kneel.",
+     "at": 0
+    },
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s86",
+   "text": "\"By the power of Valloria, I name you Kai, Royal Taste Tester. For life.\"",
+   "visual": {
+    "type": "shot",
+    "set": "gym",
+    "chars": [
+     {
+      "who": "pell",
+      "x": 0.62,
+      "expr": "proud",
+      "pose": "point",
+      "face": -1,
+      "talk": true
+     },
+     {
+      "who": "kai",
+      "x": 0.38,
+      "expr": "happy",
+      "pose": "idle",
+      "dy": 0.06,
+      "scale": 0.85
+     }
+    ],
+    "tint": "sunset",
+    "caption": [
+     [
+      "ROYAL",
+      "y"
+     ],
+     [
+      "TASTE TESTER",
+      "w"
+     ]
+    ],
+    "fx": [
+     "sparkle"
+    ],
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s87",
+   "text": "\"Wait,\" you say. \"You never told me rule three.\" Ms. Pell puts her paper hat back on.",
+   "visual": {
+    "type": "shot",
+    "set": "gym",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.35,
+      "expr": "surprised",
+      "pose": "idle",
+      "talk": true
+     },
+     {
+      "who": "pell",
+      "x": 0.65,
+      "expr": "smirk",
+      "pose": "idle",
+      "face": -1
+     }
+    ],
+    "tint": "sunset",
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s88",
+   "text": "\"Rule three: the most important ingredient is the person you're cooking for.\"",
+   "visual": {
+    "type": "shot",
+    "set": "night",
+    "chars": [
+     {
+      "who": "pell",
+      "x": 0.5,
+      "expr": "happy",
+      "pose": "idle",
+      "talk": true
+     }
+    ],
+    "fx": [
+     "hearts"
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "The person you're cooking for.",
+     "at": 0
+    },
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s89",
+   "text": "On Monday, there's a new sign in the cafeteria. The old one said, \"No seconds.\" The new one says...",
+   "visual": {
+    "type": "shot",
+    "set": "cafeteria",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.3,
+      "expr": "happy",
+      "pose": "hold",
+      "hold": "tray"
+     },
+     {
+      "who": "pell",
+      "x": 0.74,
+      "expr": "happy",
+      "pose": "idle",
+      "face": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "counter",
+      "x": 0.74,
+      "y": 0.86,
+      "s": 1.6,
+      "w": 9,
+      "front": true
+     }
+    ],
+    "title": "MONDAY · 12:00 PM",
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s90",
+   "text": "\"Seconds for anyone who says thank you.\"",
+   "visual": {
+    "type": "shot",
+    "set": "cafeteria",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.3,
+      "expr": "happy",
+      "pose": "up"
+     },
+     {
+      "who": "pell",
+      "x": 0.74,
+      "expr": "happy",
+      "pose": "idle",
+      "face": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "counter",
+      "x": 0.74,
+      "y": 0.86,
+      "s": 1.6,
+      "w": 9,
+      "front": true
+     },
+     {
+      "kind": "sign",
+      "x": 0.74,
+      "y": 0.2,
+      "s": 1.3,
+      "text": "SECONDS FOR ANYONE WHO SAYS THANK YOU",
+      "fg": [
+       40,
+       150,
+       90
+      ]
+     }
+    ],
+    "fx": [
+     "confetti"
+    ],
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s91",
+   "text": "And from then on, the Maple Grove lunch line is the most polite place in the whole state. Brick says thank you four times. Just to be safe.",
+   "visual": {
+    "type": "shot",
+    "set": "cafeteria",
+    "chars": [
+     {
+      "who": "brick",
+      "x": 0.35,
+      "expr": "happy",
+      "pose": "hold",
+      "hold": "tray",
+      "talk": true
+     },
+     {
+      "who": "ollie",
+      "x": 0.65,
+      "expr": "happy",
+      "pose": "hold",
+      "hold": "tray",
+      "face": -1
+     }
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Thank you! Thank you!",
+     "at": 0
+    },
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s92",
+   "text": "But that night, there's one more surprise. A letter on your pillow, sealed with purple wax and a tiny crown.",
+   "visual": {
+    "type": "shot",
+    "set": "bedroom",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.5,
+      "expr": "surprised",
+      "pose": "hold",
+      "hold": "letter"
+     }
+    ],
+    "tint": "night",
+    "props": [
+     {
+      "kind": "crown",
+      "x": 0.72,
+      "y": 0.42,
+      "s": 1.0
+     }
+    ],
+    "fx": [
+     "sparkle"
+    ],
+    "at": [
+     "letter"
+    ],
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s93",
+   "text": "\"The Kingdom of Valloria invites its Royal Taste Tester to the summer harvest festival. Bring an appetite. And bring Ollie. Ms. Pell says he chops a good carrot.\"",
+   "visual": {
+    "type": "shot",
+    "set": "bedroom",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.5,
+      "expr": "shock",
+      "pose": "up",
+      "hold": "letter",
+      "fx": [
+       "exclaim"
+      ]
+     }
+    ],
+    "tint": "night",
+    "caption": [
+     [
+      "YOU'RE INVITED",
+      "y"
+     ],
+     [
+      "TO A KINGDOM",
+      "w"
+     ]
+    ],
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s94",
+   "text": "So, would YOU have kept the lunch lady's secret? Or would you have told everyone? Tell me in the comments.",
+   "visual": {
+    "type": "shot",
+    "set": "schoolfront",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.38,
+      "expr": "happy",
+      "pose": "wave"
+     },
+     {
+      "who": "pell",
+      "x": 0.62,
+      "expr": "happy",
+      "pose": "wave",
+      "face": -1
+     }
+    ],
+    "tint": "sunset",
+    "fx": [
+     "sparkle"
+    ],
+    "caption": [
+     [
+      "WOULD YOU",
+      "w"
+     ],
+     [
+      "KEEP HER SECRET?",
+      "y"
+     ]
+    ],
+    "zoom": 1.0,
+    "style": "box"
+   }
+  },
+  {
+   "id": "s95",
+   "text": "And subscribe, so you don't miss what happens when Kai and Ollie visit a real castle.",
+   "visual": {
+    "type": "card",
+    "lines": [
+     [
+      "PLOT TWIST",
+      "y"
+     ],
+     [
+      "YOU",
+      "w"
+     ],
+     [
+      "SUBSCRIBE",
+      "r"
+     ]
+    ],
+    "char": "kai",
+    "expr": "happy",
+    "pose": "wave",
+    "zoom": 1.0,
+    "style": "box"
+   }
+  }
+ ],
+ "thumbnail": {
+  "variants": [
+   {
+    "layout": "story",
+    "set": "cafeteria",
+    "words": [
+     [
+      "THE LUNCH",
+      "w"
+     ],
+     [
+      "LADY IS",
+      "w"
+     ],
+     [
+      "A QUEEN?!",
+      "y"
+     ]
+    ],
+    "side": "left",
+    "chars": [
+     {
+      "who": "pell",
+      "x": 0.72,
+      "expr": "smirk",
+      "face": -1,
+      "glow": "y",
+      "h": 1.0
+     },
+     {
+      "who": "kai",
+      "x": 0.92,
+      "expr": "shock",
+      "face": -1,
+      "h": 0.6,
+      "base": 1.3
+     }
+    ],
+    "badge": "SECRET QUEEN",
+    "badge_col": "y",
+    "badge_xy": [
+     0.72,
+     0.1
+    ],
+    "style": "box"
+   },
+   {
+    "layout": "story",
+    "set": "street",
+    "tint": "sunset",
+    "words": [
+     [
+      "WHY IS A",
+      "w"
+     ],
+     [
+      "LIMO WAITING",
+      "y"
+     ],
+     [
+      "FOR HER?",
+      "w"
+     ]
+    ],
+    "side": "left",
+    "chars": [
+     {
+      "who": "pell",
+      "x": 0.74,
+      "expr": "worried",
+      "face": -1,
+      "h": 1.0
+     }
+    ],
+    "fx": [
+     "sparkle"
+    ],
+    "style": "box"
+   },
+   {
+    "layout": "story",
+    "set": "cafeteria",
+    "words": [
+     [
+      "SHE ONLY",
+      "w"
+     ],
+     [
+      "GIVES ME",
+      "w"
+     ],
+     [
+      "EXTRA FRIES",
+      "y"
+     ]
+    ],
+    "side": "left",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.72,
+      "expr": "shock",
+      "hold": "tray",
+      "face": -1,
+      "glow": "c",
+      "h": 1.0
+     }
+    ],
+    "style": "box"
+   }
+  ]
+ }
+}
