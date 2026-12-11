@@ -452,11 +452,11 @@ corn.
 
 114
 00:03:39,724 --> 00:03:42,185
-Brick holds up his tray and shouts, "'Hey,
+Brick holds up his tray and shouts, "Hey,
 
 115
 00:03:42,284 --> 00:03:44,924
-Agent Ladle, is the corn bugged?'" Half the
+Agent Ladle, is the corn bugged?" Half the
 
 116
 00:03:44,924 --> 00:03:45,824
@@ -736,7 +736,7 @@ But Edmund is right about one thing.
 
 185
 00:06:01,319 --> 00:06:03,579
-Valloria's's Harvest Festival is next Saturday.
+Valloria's Harvest Festival is next Saturday.
 
 186
 00:06:04,139 --> 00:06:06,159
