@@ -792,7 +792,7 @@ def _fix_words(words):
         if core in SUB_FIX:
             w["w"] = re.sub(r"[\w]+", SUB_FIX[core], w["w"], count=1)
     for w in words:  # whisper keeps the script's nested quote marks: 'Hey ... bugged?' -> drop stray single quotes
-        w["w"] = re.sub(r"(?<![sS])'(?=[\s.,?!]*$)", "", re.sub(r"^(\s*)'", r"\1", w["w"]))
+        w["w"] = re.sub(r"(?<![sS])'(?=[\s.,?!\"]*$)", "", re.sub(r"^(\s*\"?)'", r"\1", w["w"]))
     return [w for w in words if w["w"].strip(" .,?!")]  # a sub_fix to "" drops a hallucinated word
 
 

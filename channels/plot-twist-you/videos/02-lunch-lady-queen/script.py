@@ -268,7 +268,7 @@ SPEC = {
     "mascot": {"on": False}, "callouts_numeric": False, "callout_skip": [],
     "sub_fix": {"ali": "Ollie", "alis": "Ollie", "olly": "Ollie", "pel": "Pell", "pells": "Pell's", "margaret": "Margarethe", "margareta": "Margarethe",
                 "valorya": "Valloria", "valoria": "Valloria", "valhalla": "Valloria", "edmond": "Edmund", "pal": "Pell", "falloria": "Valloria", "margareth": "Margarethe", "margaretha": "Margarethe",
-                "valorias": "Valloria's", "faux dough": "photo"},
+                "valorias": "Valloria", "faux dough": "photo"},
     "scenes": SCENES,
     "thumbnail": {"variants": [
         {"layout": "story", "set": "cafeteria", "words": [["THE LUNCH", "w"], ["LADY IS", "w"], ["A QUEEN?!", "y"]], "side": "left",
