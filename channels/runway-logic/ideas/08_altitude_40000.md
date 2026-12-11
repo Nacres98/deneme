@@ -1,6 +1,6 @@
 # Video 08: Why Jets Don't Fly Higher Than 40,000 ft
 
-Status: **idea bank (picked from outlier research 2026-12-06, pick score 21/25)** · Format: long-form 16:9, 4.5–6 min, fully animated, ElevenLabs narration
+Status: **merged 2026-12-11 into long-form `13_how_planes_fly.md`; keep this note for Shorts.** Was: idea bank (picked from outlier research 2026-12-06, pick score 21/25)** · Format: long-form 16:9, 4.5–6 min, fully animated, ElevenLabs narration
 Research: `../research/outliers_2026-12-06.md`, `../research/picks_2026-12-06.md` · Workflow: `../../research_workflow.md` · Retention: `../../retention_playbook.md`
 
 Reference videos are demand/style evidence only: no copying of script, title, thumbnail, footage or beat order.

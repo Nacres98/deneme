@@ -13,7 +13,7 @@ Checks (see channels/retention_playbook.md for the why):
   mix      one visual type is more than 25% of the scenes                     WARN
   subs     a caption word that is not in the script (whisper mishearing)       FAIL -> add to edit.json "sub_fix"
   words    a narration sentence longer than 28 words (hard to follow)          WARN
-  length   long video under 3:30 or over 8:00 / Short over 59 s                WARN
+  length   long video outside edit.json length_target (default 3.5–8 min) / Short over 59 s                WARN
 Exit code 1 if any FAIL.
 """
 import io, json, re, subprocess, sys
@@ -110,8 +110,9 @@ def main():
     total = tl["total"]
     if short and total > 59:
         add("WARN", "-", "length", f"Short is {total:.1f}s (> 59 s)")
-    if not short and not 210 <= total <= 480:
-        add("WARN", "-", "length", f"video is {total / 60:.1f} min (target 3.5–8)")
+    lo, hi = spec.get("length_target", [3.5, 8])  # minutes; long-form plan (2026-12-11) sets [8, 12] in edit.json
+    if not short and not lo * 60 <= total <= hi * 60:
+        add("WARN", "-", "length", f"video is {total / 60:.1f} min (target {lo}–{hi})")
 
     for lvl, sid, kind, msg in sorted(issues, key=lambda x: (x[0] != "FAIL", x[1])):
         print(f"{lvl:4} {sid:5} {kind:7} {msg}")

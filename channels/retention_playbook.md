@@ -39,7 +39,8 @@ keep the viewer hooked visually and with sound for the whole video. Every rule b
 - A short silence (0.6–0.9 s pad) only right before a twist or a big number, as a deliberate beat.
 
 ## 4. Length
-- Long videos 3.5–6 min (the topic decides; no padding). Shorts 30–50 s, a hard cut every 3–6 s, a loopable last line.
+- Long videos **8–12 min** from 2026-12-11 (`long_form_plan.md`: 6–8 chapters, a re-hook at ~45%, 2–3 open loops; no padding).
+  Set `"length_target": [8, 12]` in edit.json. Shorts 30–50 s, a hard cut every 3–6 s, a loopable last line.
 
 ## 5. Mandatory QA before delivery (every render)
 1. `python3 -m tools.explainer.render <proj> --draft --still` → look at the stills grid; fix layout overlaps.

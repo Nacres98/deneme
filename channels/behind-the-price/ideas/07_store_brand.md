@@ -1,6 +1,6 @@
 # Video 07: The Store Brand Secret
 
-Status: **idea bank (picked from outlier research 2026-12-06, pick score 19/25)** · Format: long-form 16:9, 4.5–6 min, fully animated, ElevenLabs narration
+Status: **merged 2026-12-11 into long-form `09_grocery_dollar.md (chapter 3)`; keep this note for Shorts.** Was: idea bank (picked from outlier research 2026-12-06, pick score 19/25)** · Format: long-form 16:9, 4.5–6 min, fully animated, ElevenLabs narration
 Research: `../research/outliers_2026-12-06.md`, `../research/picks_2026-12-06.md` · Workflow: `../../research_workflow.md` · Retention: `../../retention_playbook.md`
 
 Reference videos are demand/style evidence only: no copying of script, title, thumbnail, footage or beat order.
