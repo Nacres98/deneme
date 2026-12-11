@@ -1178,12 +1178,12 @@
       ],
       "tint": "sunset",
       "at": [
-       "Pell"
+       "apron"
       ],
       "zoom": 1.0,
       "style": "box",
       "_t": [
-       4.46
+       1.94
       ]
      },
      "end": 5.35
@@ -2542,12 +2542,12 @@
        }
       ],
       "at": [
-       "kitchen"
+       "only"
       ],
       "zoom": 1.0,
       "style": "box",
       "_t": [
-       7.52
+       5.38
       ]
      },
      "end": 8.8
@@ -3885,12 +3885,12 @@
        "confetti"
       ],
       "at": [
-       "past"
+       "thermometer"
       ],
       "zoom": 1.0,
       "style": "box",
       "_t": [
-       5.4799999999999995
+       1.94
       ]
      },
      "end": 6.8
@@ -3978,12 +3978,12 @@
        "sparkle"
       ],
       "at": [
-       "smiles"
+       "first"
       ],
       "zoom": 1.0,
       "style": "box",
       "_t": [
-       6.4799999999999995
+       4.8
       ]
      },
      "end": 7.8

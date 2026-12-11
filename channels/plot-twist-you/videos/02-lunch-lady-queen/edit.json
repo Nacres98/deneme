@@ -36,7 +36,13 @@
   "valorya": "Valloria",
   "valoria": "Valloria",
   "valhalla": "Valloria",
-  "edmond": "Edmund"
+  "edmond": "Edmund",
+  "pal": "Pell",
+  "falloria": "Valloria",
+  "margareth": "Margarethe",
+  "margaretha": "Margarethe",
+  "valorias": "Valloria's",
+  "faux dough": "photo"
  },
  "scenes": [
   {
@@ -889,7 +895,7 @@
     ],
     "tint": "sunset",
     "at": [
-     "Pell"
+     "apron"
     ],
     "zoom": 1.0,
     "style": "box"
@@ -1852,7 +1858,7 @@
      }
     ],
     "at": [
-     "kitchen"
+     "only"
     ],
     "zoom": 1.0,
     "style": "box"
@@ -2796,7 +2802,7 @@
      "confetti"
     ],
     "at": [
-     "past"
+     "thermometer"
     ],
     "zoom": 1.0,
     "style": "box"
@@ -2860,7 +2866,7 @@
      "sparkle"
     ],
     "at": [
-     "smiles"
+     "first"
     ],
     "zoom": 1.0,
     "style": "box"

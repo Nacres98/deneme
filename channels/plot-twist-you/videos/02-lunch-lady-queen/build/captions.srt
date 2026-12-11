@@ -64,7 +64,7 @@ This is Ms.
 
 17
 00:00:30,945 --> 00:00:30,945
-Pal.
+Pell.
 
 18
 00:00:31,524 --> 00:00:33,284
@@ -595,16 +595,16 @@ it.
 You pick it up.
 
 150
-00:04:47,220 --> 00:04:49,060
-Inside is an old faux dough, a young
+00:04:47,220 --> 00:04:49,279
+Inside is an old photo, a young woman
 
 151
-00:04:49,060 --> 00:04:50,899
-woman in a crown standing in front of
+00:04:49,279 --> 00:04:51,000
+in a crown standing in front of a
 
 152
-00:04:50,899 --> 00:04:51,300
-a castle.
+00:04:51,000 --> 00:04:51,300
+castle.
 
 153
 00:04:52,199 --> 00:04:52,759
@@ -644,7 +644,7 @@ and pats the seat next to her.
 
 162
 00:05:08,574 --> 00:05:11,954
-My real name, she says, is Margareth, and
+My real name, she says, is Margarethe, and
 
 163
 00:05:11,954 --> 00:05:13,714
@@ -736,7 +736,7 @@ But Edmund is right about one thing.
 
 185
 00:06:01,319 --> 00:06:03,579
-Valoria's Harvest Festival is next Saturday.
+Valloria's's Harvest Festival is next Saturday.
 
 186
 00:06:04,139 --> 00:06:06,159
@@ -776,7 +776,7 @@ Ms.
 
 195
 00:06:22,310 --> 00:06:24,350
-Pell, you say, what if Falloria came to
+Pell, you say, what if Valloria came to
 
 196
 00:06:24,350 --> 00:06:24,550
@@ -948,7 +948,7 @@ enough for the whole gym to hear.
 
 238
 00:07:56,550 --> 00:08:00,509
-Presenting her Royal Highness, Queen Margaretha Valloria, former
+Presenting her Royal Highness, Queen Margarethe Valloria, former
 
 239
 00:08:00,509 --> 00:08:03,689

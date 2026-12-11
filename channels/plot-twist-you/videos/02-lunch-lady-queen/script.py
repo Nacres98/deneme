@@ -89,7 +89,7 @@ S("A long, shiny, black limousine. With a tiny purple flag on the front.",
 S("A tall man in a fancy suit steps out. He has a silver mustache, white gloves, and the straightest back you have ever seen.",
   "street", [C("envoy", 0.62, "normal", "idle", face=-1)], tint="sunset", at=["mustache"], cam=dict(zoom=1.2, x=0.62))
 S("And walking toward him, still in her apron and her paper hat... is Ms. Pell.",
-  "street", [C("pell", 0.35, "worried", "idle", **{"from": 0.05}), C("envoy", 0.7, "normal", "idle", face=-1)], tint="sunset", at=["Pell"])
+  "street", [C("pell", 0.35, "worried", "idle", **{"from": 0.05}), C("envoy", 0.7, "normal", "idle", face=-1)], tint="sunset", at=["apron"])
 S("You duck behind a trash can. Your heart is pounding.",
   "street", [C("kai", 0.15, "scared", "idle", scale=0.8, dy=0.02)], tint="sunset", fx=["gasp"], cam=dict(zoom=1.3, x=0.2))
 S("The man bows. A deep, slow bow. And he says, \"Your Majesty. The kingdom needs you.\"",
@@ -159,7 +159,7 @@ S("\"My real name,\" she says, \"is Margarethe. And a long time ago, I was the q
 S("\"It has one castle, two rivers, and nine hundred people. Most of them are farmers. And every one of them can cook.\"",
   "park", [C("pell", 0.5, "happy", "idle", talk=True)], fx=["sparkle"])
 S("\"Being queen meant meetings. Speeches. Waving. So much waving. But the only place I was ever happy was the palace kitchen.\"",
-  "kitchen", [C("pell", 0.5, "happy", "hold", hold="pot")], props=[{"kind": "pot", "x": 0.75, "y": 0.75, "s": 2.8}], at=["kitchen"])
+  "kitchen", [C("pell", 0.5, "happy", "hold", hold="pot")], props=[{"kind": "pot", "x": 0.75, "y": 0.75, "s": 2.8}], at=["only"])
 S("\"So one day, I gave the crown to my little sister. She loves waving. And I came here, to cook for people who are hungry.\"",
   "night", [C("pell", 0.5, "proud", "idle", talk=True)], props=[{"kind": "crown", "x": 0.25, "y": 0.4, "s": 1.2}])
 S("\"Why didn't you tell anyone?\" you ask. She shrugs. \"Because then they would see a queen. I just wanted them to see the food.\"",
@@ -227,13 +227,13 @@ S("The people from Valloria sing old harvest songs while they hand out bread. Za
   "gym", [C("zara", 0.5, "happy", "hold", hold="phone")], fx=["sparkle", "confetti"], caption=[["OUR LUNCH LADY", "w"], ["IS A QUEEN!", "y"]])
 S("By the end of the night, the giant thermometer doesn't just reach five thousand dollars. It goes past it.",
   "gym", [C("kai", 0.3, "happy", "up"), C("ollie", 0.7, "happy", "up", face=-1)], props=[{"kind": "sign", "x": 0.5, "y": 0.22, "s": 1.6, "text": "$6,240 / $5,000", "fg": (40, 160, 90)}],
-  fx=["confetti"], at=["past"])
+  fx=["confetti"], at=["thermometer"])
 S("Six thousand two hundred and forty dollars. The gym is saved. The roof gets fixed. And the talent show is back on.",
   "gym", [C("kai", 0.5, "proud", "up")], caption=[["$6,240", "y"], ["GYM SAVED!", "w"]], fx=["confetti", "sparkle"])
 
 # ---------------------------------------------------------------- ending
 S("When the gym is almost empty, Ms. Pell finds you stacking chairs. And for the first time in eleven years, she smiles.",
-  "gym", [C("pell", 0.62, "happy", "idle", face=-1), C("kai", 0.35, "surprised")], tint="sunset", fx=["sparkle"], at=["smiles"])
+  "gym", [C("pell", 0.62, "happy", "idle", face=-1), C("kai", 0.35, "surprised")], tint="sunset", fx=["sparkle"], at=["first"])
 S("\"Kneel,\" she says. You kneel. She takes her silver ladle, taps you on one shoulder, then the other.",
   "gym", [C("pell", 0.62, "proud", "point", face=-1, talk=True), C("kai", 0.38, "shy", "idle", dy=0.06, scale=0.85)], tint="sunset", bubble={"who": 0, "text": "Kneel.", "at": 0})
 S("\"By the power of Valloria, I name you Kai, Royal Taste Tester. For life.\"",
@@ -267,7 +267,8 @@ SPEC = {
     "music": {"on": True, "db": -26}, "pad": 0.25, "subtitles": True, "ambient": False, "max_still": 5.0,
     "mascot": {"on": False}, "callouts_numeric": False, "callout_skip": [],
     "sub_fix": {"ali": "Ollie", "alis": "Ollie", "olly": "Ollie", "pel": "Pell", "pells": "Pell's", "margaret": "Margarethe", "margareta": "Margarethe",
-                "valorya": "Valloria", "valoria": "Valloria", "valhalla": "Valloria", "edmond": "Edmund"},
+                "valorya": "Valloria", "valoria": "Valloria", "valhalla": "Valloria", "edmond": "Edmund", "pal": "Pell", "falloria": "Valloria", "margareth": "Margarethe", "margaretha": "Margarethe",
+                "valorias": "Valloria's", "faux dough": "photo"},
     "scenes": SCENES,
     "thumbnail": {"variants": [
         {"layout": "story", "set": "cafeteria", "words": [["THE LUNCH", "w"], ["LADY IS", "w"], ["A QUEEN?!", "y"]], "side": "left",
