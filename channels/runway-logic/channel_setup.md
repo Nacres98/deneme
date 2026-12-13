@@ -32,7 +32,7 @@ Business inquiries: [kanal iş e-postası]
 | Ayar | Değer |
 |---|---|
 | Ülke | Gerçekte yaşadığın ülke (Türkiye) |
-| Anahtar kelimeler | `aviation explained, how airlines make money, airports explained, air travel, airplane facts, air traffic control, transport explained, aviation documentary` |
+| Anahtar kelimeler | §6'daki liste (2026-12-13) |
 | Kitle | Hayır, çocuklara özel değil |
 | Kategori | Education (yükleme sayfalarıyla aynı) |
 | Video / başlık dili | English (United States) |
@@ -41,3 +41,31 @@ Business inquiries: [kanal iş e-postası]
 ## 5. Hesap açma ve ısınma
 Behind The Price ile aynı kurallar (`../behind-the-price/channel_setup.md` §5). İki kanalı aynı Google hesabının altında
 iki ayrı Brand Account olarak açmak serbesttir; ama içerikleri asla aynı olmamalı, aynı videoyu iki kanala yükleme.
+
+## 6. SEO anahtar kelimeleri (2026-12-13)
+Seçim kaynağı: araştırma sorguları ve 11 Aralık outlier taraması (`research/outliers_2026-12-11.md`); yayınlanan ve planlanan videolar (`../long_form_plan.md`).
+
+**Kanal anahtar kelimeleri** (YouTube Studio → Ayarlar → Kanal → Temel bilgiler → Anahtar kelimeler; ~390/500 karakter):
+```
+runway logic, aviation explained, how planes fly, how airlines make money, how jet engines work, air traffic control explained, why are flights so expensive, how airports work, airline industry, airplane facts, aviation documentary, how planes land, aircraft engineering, air travel explained, flight explained, boeing vs airbus, concorde, airplane animation
+```
+
+**Ana kelime grupları:** her videonun başlığı ve açıklamasının ilk satırı bunlardan birini taşır.
+| Grup | Güçlü aramalar | Videolarımız |
+|---|---|---|
+| Uçak nasıl çalışır | how planes fly, how jet engines work, how planes land in fog, why planes fly at 35000 feet | RL06 fog, RL10 jet engine, RL13 how planes fly |
+| Havayolu ekonomisi | how airlines make money, why are flights so expensive, airline pricing, how airports make money | RL01, RL03, RL04, RL09 |
+| Havalimanı ve sistemler | air traffic control explained, what happens to your luggage, busiest airport | RL02 ATC, RL05 bag |
+| Uçak mühendisliği ve tarih | how airplanes are built, concorde, supersonic flight, boeing vs airbus | RL11, RL12 |
+
+**Kanal açıklamasının ilk iki satırı** (arama ve kanal sayfasında görünen kısım):
+```
+Aviation explained with animation: how planes fly, how jet engines work, how airlines and airports make money, and why flights cost what they cost. Runway Logic explains the hidden systems behind air travel.
+```
+
+**Etiketleme (hashtag):** açıklamada her zaman şu üçü: `#aviation #airplane #explained`. Konuya göre birini değiştir: `#jetengine`, `#airline`, `#airport`.
+
+**Kurallar**
+- Başlık: ana arama ifadesi + merak. Örnek: "How Planes Land When Pilots Can't See".
+- Kullanmadığımız ifadeler: "pilot explains" (pilot değiliz, yanıltıcı olur), gerçek havayolu ve üretici adlarını kanal anahtar kelimesi olarak kullanmak. Tek istisna "boeing vs airbus": aranan bir karşılaştırma ifadesi; videoda ve görselde logo yok.
+- Kanal anahtar kelimeleri YouTube'da küçük bir sinyal. Asıl etki başlık, açıklamanın ilk 2 satırı, bölümler ve izlenme süresinden gelir.
