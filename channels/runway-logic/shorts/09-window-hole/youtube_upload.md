@@ -27,7 +27,7 @@ Educational content only. Not affiliated with any airline or aircraft maker.
 
 ## Pinned comment
 ```
-Plane Secrets, every day. Follow Runway Logic for the next one ✈️ What should we explain next?
+Plane Secrets, 4 times a week. Follow Runway Logic for the next one ✈️ What should we explain next?
 ```
 
 ## Tags
@@ -38,5 +38,5 @@ airplane window hole, why airplane windows have holes, airplane window, breather
 - Captions: upload build/captions.srt (English)
 - Altered or synthetic content: No (drawn cartoon animation and a designed narrator voice; no realistic people or events)
 - Audience: not made for kids · Comments: on
-- Schedule: see the panel "Yükleme takvimi"; one Short per day (US Eastern 13:00)
+- Schedule: see the panel "Yükleme takvimi"; 4 Shorts a week: Mon, Wed, Fri, Sun; US Eastern 13:00
 - 1–2 h after upload: check "viewed vs swiped away" in Studio; note it at 48 h in analytics/scoreboard.csv

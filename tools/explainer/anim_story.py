@@ -52,6 +52,7 @@ CAST = {
     "envoy": dict(skin="5", hair="short", hair_col=(200, 200, 200), outfit="suit", top=(40, 40, 90), pants=(40, 40, 70), acc="mustache", adult=True),
     "kid1":  dict(skin="5", hair="short", hair_col=(20, 20, 20), outfit="tshirt", top=(100, 160, 255), pants=(60, 60, 80), acc=None),
     "kid2":  dict(skin="1", hair="ponytail", hair_col=(240, 200, 100), outfit="tshirt", top=(255, 160, 80), pants=(60, 80, 120), acc=None),
+    "shadow": dict(skin="3", hair="spiky", hair_col=(40, 34, 60), outfit="hoodie", top=(52, 46, 76), pants=(44, 40, 64), acc=None),
     "kid3":  dict(skin="4", hair="beanie", hair_col=(30, 20, 20), outfit="hoodie", top=(120, 120, 140), pants=(50, 50, 60), acc=None),
 }
 
@@ -822,6 +823,7 @@ def _boxcast():
     L["kid1"] = {"skin": "5", "hair": "short", "hairc": (20, 20, 20), "top": "tee", "topc": (100, 160, 255), "pants": (60, 60, 80)}
     L["kid2"] = {"skin": "1", "hair": "pony", "hairc": (240, 200, 100), "top": "tee", "topc": (255, 160, 80), "pants": (60, 80, 120)}
     L["kid3"] = {"skin": "4", "hat": "beanie", "hatc": (90, 90, 110), "top": "hoodie", "topc": (120, 120, 140), "pants": (50, 50, 60)}
+    L["shadow"] = {"skin": "s", "hair": "spiky", "hairc": (40, 34, 60), "top": "hoodie", "topc": (52, 46, 76), "pants": (44, 40, 64)}  # Kai's shadow (PTY Short 01)
     return L
 
 

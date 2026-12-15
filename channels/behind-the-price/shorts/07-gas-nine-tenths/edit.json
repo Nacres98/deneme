@@ -1,0 +1,336 @@
+{
+ "theme": "economy",
+ "brand": "BEHIND THE PRICE",
+ "format": "short",
+ "fps": 30,
+ "voice_draft": {
+  "engine": "kokoro",
+  "voice": "am_fenrir",
+  "speed": 0.95
+ },
+ "music": {
+  "on": true,
+  "db": -26
+ },
+ "pad": 0.25,
+ "subtitles": true,
+ "ambient": true,
+ "max_still": 3.5,
+ "mascot": {
+  "on": false
+ },
+ "title": "Why Gas Prices End in 9/10 of a Cent",
+ "series": "Why It Costs That",
+ "length_target": [
+  0.4,
+  0.98
+ ],
+ "headline": [
+  [
+   "WHY DOES EVERY",
+   "w"
+  ],
+  [
+   "GAS PRICE END IN 9?",
+   "g"
+  ]
+ ],
+ "callout_skip": [
+  "gas",
+  "cent",
+  "nine"
+ ],
+ "pad_overrides": {
+  "a1": 0.1
+ },
+ "callouts_numeric": false,
+ "callouts": false,
+ "brand_mark": false,
+ "scenes": [
+  {
+   "id": "a1",
+   "text": "Every gas price in America ends with a tiny nine. Nine tenths of a cent. Why is it there?",
+   "visual": {
+    "type": "illo",
+    "set": "station",
+    "props": [
+     {
+      "kind": "gassign",
+      "x": 0.78,
+      "y": 0.92,
+      "s": 1.25
+     },
+     {
+      "kind": "gassign",
+      "x": 0.78,
+      "y": 0.92,
+      "s": 1.25,
+      "ring": true,
+      "at": 0
+     }
+    ],
+    "labels": [
+     {
+      "text": "WHY 9/10?",
+      "x": 0.3,
+      "y": 0.86,
+      "style": "burst",
+      "size": 50,
+      "at": 1
+     }
+    ],
+    "cam": {
+     "zoom": 1.06,
+     "x": 0.7,
+     "y": 0.45
+    },
+    "at": [
+     "tiny",
+     "Why"
+    ]
+   }
+  },
+  {
+   "id": "a2",
+   "text": "It goes back to the 1930s, when gas cost pennies a gallon and taxes were added in fractions of a cent.",
+   "visual": {
+    "type": "illo",
+    "set": "oldstreet",
+    "props": [
+     {
+      "kind": "coins",
+      "x": 0.5,
+      "y": 0.86,
+      "s": 1.2,
+      "at": 1
+     }
+    ],
+    "labels": [
+     {
+      "text": "THE 1930s",
+      "x": 0.5,
+      "y": 0.12,
+      "style": "sign",
+      "size": 50,
+      "at": null
+     },
+     {
+      "text": "TAX IN FRACTIONS OF A CENT",
+      "x": 0.5,
+      "y": 0.7,
+      "style": "burst",
+      "size": 38,
+      "at": 2
+     }
+    ],
+    "cam": {
+     "zoom": 1.05
+    },
+    "at": [
+     null,
+     "pennies",
+     "fractions"
+    ]
+   },
+   "source": "reported: NACS, HowStuffWorks"
+  },
+  {
+   "id": "a3",
+   "text": "Back then, rounding up a whole cent was a big price jump. So stations priced in tenths.",
+   "visual": {
+    "type": "illo",
+    "set": "oldstreet",
+    "props": [
+     {
+      "kind": "coins",
+      "x": 0.3,
+      "y": 0.86,
+      "s": 1.2
+     }
+    ],
+    "labels": [
+     {
+      "text": "+1¢ = BIG JUMP",
+      "x": 0.32,
+      "y": 0.2,
+      "style": "burst",
+      "size": 46,
+      "at": 0
+     },
+     {
+      "text": "PRICED IN TENTHS",
+      "x": 0.68,
+      "y": 0.6,
+      "style": "sign",
+      "size": 42,
+      "at": 1
+     }
+    ],
+    "cam": {
+     "zoom": 1.05
+    },
+    "at": [
+     "jump",
+     "tenths"
+    ]
+   },
+   "source": "reported"
+  },
+  {
+   "id": "a4",
+   "text": "Gas got expensive. The habit stayed. Because three forty-nine and nine tenths just feels cheaper than three fifty.",
+   "visual": {
+    "type": "illo",
+    "set": "station",
+    "props": [
+     {
+      "kind": "gassign",
+      "x": 0.3,
+      "y": 0.92,
+      "s": 1.0
+     },
+     {
+      "kind": "gassign",
+      "x": 0.7,
+      "y": 0.92,
+      "s": 1.0,
+      "price": "3.50",
+      "frac": "",
+      "at": 1
+     }
+    ],
+    "labels": [
+     {
+      "text": "THE HABIT STAYED",
+      "x": 0.5,
+      "y": 0.1,
+      "style": "sign",
+      "size": 40,
+      "at": 0
+     },
+     {
+      "text": "FEELS CHEAPER",
+      "x": 0.3,
+      "y": 0.36,
+      "style": "burst",
+      "size": 40,
+      "at": 2
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "at": [
+     "habit",
+     "feels",
+     "cheaper"
+    ]
+   },
+   "source": "reported: Mental Floss"
+  },
+  {
+   "id": "a5",
+   "text": "On a fifteen-gallon fill-up, that tiny nine costs you about thirteen cents.",
+   "visual": {
+    "type": "illo",
+    "set": "station",
+    "people": [
+     {
+      "x": 0.3,
+      "look": "host",
+      "pose": "point",
+      "expr": "smirk",
+      "h": 0.55,
+      "base": 0.97
+     }
+    ],
+    "props": [
+     {
+      "kind": "gassign",
+      "x": 0.78,
+      "y": 0.92,
+      "s": 1.0
+     }
+    ],
+    "labels": [
+     {
+      "text": "≈ 13¢ PER FILL-UP",
+      "x": 0.62,
+      "y": 0.14,
+      "style": "burst",
+      "size": 46,
+      "at": 0
+     },
+     {
+      "text": "OUR MATH: 15 GAL × 0.9¢",
+      "x": 0.7,
+      "y": 0.97,
+      "style": "dark",
+      "size": 24,
+      "at": null
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "at": [
+     "tiny"
+    ]
+   }
+  },
+  {
+   "id": "a6",
+   "text": "So next time you fill up, look for the tiny nine.",
+   "visual": {
+    "type": "illo",
+    "set": "station",
+    "people": [
+     {
+      "x": 0.28,
+      "look": "host",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.55,
+      "base": 0.97
+     }
+    ],
+    "props": [
+     {
+      "kind": "gassign",
+      "x": 0.74,
+      "y": 0.92,
+      "s": 1.15
+     },
+     {
+      "kind": "gassign",
+      "x": 0.74,
+      "y": 0.92,
+      "s": 1.15,
+      "ring": true,
+      "at": 0
+     }
+    ],
+    "labels": [
+     {
+      "text": "LOOK FOR THE 9",
+      "x": 0.32,
+      "y": 0.12,
+      "style": "burst",
+      "size": 44,
+      "at": 0
+     }
+    ],
+    "cam": {
+     "zoom": 1.05
+    },
+    "at": [
+     "look"
+    ]
+   }
+  }
+ ],
+ "sub_fix": {
+  "fillip": "fill-up",
+  "intents": "in tenths"
+ }
+}

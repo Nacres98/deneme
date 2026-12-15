@@ -1,0 +1,307 @@
+{
+ "theme": "story",
+ "brand": "PLOT TWIST YOU",
+ "format": "short",
+ "fps": 30,
+ "voice_draft": {
+  "engine": "kokoro",
+  "voice": "af_heart",
+  "speed": 1.0
+ },
+ "music": {
+  "on": true,
+  "db": -26
+ },
+ "pad": 0.25,
+ "subtitles": true,
+ "ambient": false,
+ "max_still": 3.5,
+ "mascot": {
+  "on": false
+ },
+ "series": "What If YOU…",
+ "length_target": [
+  0.4,
+  0.98
+ ],
+ "callouts_numeric": false,
+ "callouts": false,
+ "brand_mark": false,
+ "callout_skip": [],
+ "title": "What If You Could Freeze Your Whole School?",
+ "headline": [
+  [
+   "YOU SNAP.",
+   "w"
+  ],
+  [
+   "THE SCHOOL FREEZES.",
+   "y"
+  ]
+ ],
+ "scenes": [
+  {
+   "id": "s1",
+   "text": "What if you snapped your fingers... and the whole school froze?",
+   "visual": {
+    "type": "shot",
+    "set": "classroom",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.28,
+      "expr": "determined",
+      "pose": "up"
+     },
+     {
+      "who": "teacher",
+      "x": 0.62,
+      "expr": "talk",
+      "pose": "point",
+      "face": -1
+     },
+     {
+      "who": "kid2",
+      "x": 0.84,
+      "expr": "surprised",
+      "pose": "idle",
+      "face": -1,
+      "scale": 0.8
+     }
+    ],
+    "style": "box",
+    "fx": [
+     "speed"
+    ],
+    "cam": {
+     "zoom": 1.08
+    }
+   }
+  },
+  {
+   "id": "s2",
+   "text": "Your teacher stops mid-sentence. Nobody blinks. Total silence.",
+   "visual": {
+    "type": "shot",
+    "set": "classroom",
+    "chars": [
+     {
+      "who": "teacher",
+      "x": 0.4,
+      "expr": "talk",
+      "pose": "point"
+     },
+     {
+      "who": "kid1",
+      "x": 0.7,
+      "expr": "sleepy",
+      "pose": "idle",
+      "scale": 0.8
+     },
+     {
+      "who": "kai",
+      "x": 0.88,
+      "expr": "smirk",
+      "pose": "hips",
+      "face": -1,
+      "scale": 0.85
+     }
+    ],
+    "style": "box",
+    "props": [
+     {
+      "kind": "sign",
+      "x": 0.5,
+      "y": 0.16,
+      "s": 1.1,
+      "text": "SILENCE",
+      "at": 0
+     }
+    ],
+    "at": [
+     "stops"
+    ],
+    "cam": {
+     "zoom": 1.1,
+     "move": "pan",
+     "x0": 0.4,
+     "x": 0.65
+    }
+   }
+  },
+  {
+   "id": "s3",
+   "text": "So you do what anyone would do. You take the last slice of pizza.",
+   "visual": {
+    "type": "shot",
+    "set": "cafeteria",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.36,
+      "expr": "happy",
+      "pose": "idle"
+     },
+     {
+      "who": "brick",
+      "x": 0.72,
+      "expr": "angry",
+      "pose": "point",
+      "face": -1
+     }
+    ],
+    "style": "box",
+    "props": [
+     {
+      "kind": "pizza",
+      "x": 0.52,
+      "y": 0.6,
+      "s": 2.6,
+      "at": 0
+     }
+    ],
+    "at": [
+     "take"
+    ],
+    "cam": {
+     "zoom": 1.05
+    }
+   }
+  },
+  {
+   "id": "s4",
+   "text": "Then you hear it. Footsteps. Someone else is moving.",
+   "visual": {
+    "type": "shot",
+    "set": "hallway",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.32,
+      "expr": "scared",
+      "pose": "idle",
+      "fx": [
+       "exclaim"
+      ]
+     },
+     {
+      "who": "zara",
+      "x": 0.72,
+      "expr": "normal",
+      "pose": "idle",
+      "face": -1,
+      "from": 1.15,
+      "walk_at": 0
+     }
+    ],
+    "style": "box",
+    "at": [
+     "Footsteps"
+    ],
+    "fx": [
+     "gasp"
+    ],
+    "cam": {
+     "zoom": 1.08
+    }
+   }
+  },
+  {
+   "id": "s5",
+   "text": "It's the new kid, Zara. She's not frozen either. And she's smiling.",
+   "visual": {
+    "type": "shot",
+    "set": "hallway",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.3,
+      "expr": "shock",
+      "pose": "idle"
+     },
+     {
+      "who": "zara",
+      "x": 0.66,
+      "expr": "smirk",
+      "pose": "hips",
+      "face": -1
+     }
+    ],
+    "style": "box",
+    "cam": {
+     "zoom": 1.12,
+     "x": 0.6
+    }
+   }
+  },
+  {
+   "id": "s6",
+   "text": "Took you long enough, she says. I've been snapping since Monday.",
+   "visual": {
+    "type": "shot",
+    "set": "hallway",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.3,
+      "expr": "surprised",
+      "pose": "idle"
+     },
+     {
+      "who": "zara",
+      "x": 0.66,
+      "expr": "smirk",
+      "pose": "point",
+      "face": -1,
+      "talk": true
+     }
+    ],
+    "style": "box",
+    "bubble": {
+     "who": 1,
+     "text": "Took you long enough!",
+     "at": null,
+     "kind": "say"
+    },
+    "cam": {
+     "zoom": 1.06
+    }
+   }
+  },
+  {
+   "id": "s7",
+   "text": "She snaps. The noise comes back. And tomorrow morning... she snaps first.",
+   "visual": {
+    "type": "shot",
+    "set": "classroom",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.3,
+      "expr": "surprised",
+      "pose": "idle"
+     },
+     {
+      "who": "zara",
+      "x": 0.62,
+      "expr": "smirk",
+      "pose": "up",
+      "face": -1,
+      "fx": [
+       "sparkle"
+      ]
+     }
+    ],
+    "style": "box",
+    "at": [
+     "tomorrow"
+    ],
+    "cam": {
+     "zoom": 1.12,
+     "move": "snap",
+     "at": 0
+    }
+   }
+  }
+ ]
+}

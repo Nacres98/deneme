@@ -11,7 +11,7 @@ His own pages could not be opened from this container. These points come from pu
   2. **Completion compulsion**: a looped arc that only makes sense once you reach the end. The last line leads back into the first.
   3. **Open-loop hook**: the first line asks a question and does not answer it until the end.
 - **The metric that matters**: how many viewers get past the first ~3 seconds (YouTube Studio → Shorts: *viewed vs swiped away*). Judge a Short on that and on its first hours of push, not on total views.
-- **Volume and consistency**: his finance/business Shorts channel reportedly passed 235,000 subscribers in 100 days with steady daily posting. We post one Short a day per channel.
+- **Volume and consistency**: his finance/business Shorts channel reportedly passed 235,000 subscribers in 100 days with steady daily posting. We post 4 Shorts a week per channel (see §5).
 - **What we do not copy**: his AI-imitation experiment (AI clips "in the style of" another viral channel) goes against our rules. Never copy another creator's format, script, title or footage, and never generate fake footage.
 
 ## 2. Our Shorts rules (method + our retention rules)
@@ -52,6 +52,21 @@ His own pages could not be opened from this container. These points come from pu
 | Plot Twist You | "A 45-second story where YOU are the main character, with a twist at the end." | What If YOU… | children and families; **made for kids decision is the user's** (see `plot-twist-you/channel_setup.md`) |
 
 The idea banks are in `channels/<slug>/shorts_ideas.json`. The panel's "Sırada" list reads them.
+
+## 5. Posting frequency (researched 2026-12-15)
+- **YouTube's own line (reported from a Creator Insider interview with the Shorts product lead):** the number of Shorts posted is not what makes one take off; quality comes first. Posting a lot does not hurt the other Shorts either.
+- **Third-party data (correlation, not proof):** vidIQ's study of 10.2 million channels finds growth rises with upload frequency; a sample of 168 breakout channels found Shorts-first channels posting about 5 a week, and only about 1 in 10 posting more than daily.
+- **Our plan:**
+  - **Now:** 4 Shorts a week per channel, Mon / Wed / Fri / Sun, at the staggered US lunch times (`schedule.json` → `short_weekdays`). Every Short has to clear the 12/15 idea score and QA; we never ship a weaker Short just to fill a day.
+  - **Step up to 5, then 7 a week** only when both hold: at least one week of finished Shorts in the buffer, and the channel's *viewed vs swiped away* share holds steady for two weeks.
+  - **Step down** if quality slips (QA fails, weaker hooks).
+- Sources:
+  - [vidIQ upload frequency study](https://vidiq.com/research/youtube-upload-frequency-study/)
+  - [vidIQ first 10 videos study](https://vidiq.com/research/youtube-first-10-videos-study/)
+  - [OverseerOS breakout channels](https://www.overseeros.com/blog/youtube-upload-frequency)
+  - [Benzinga on the Shorts lead's comments](https://benzinga.com/z/34020532)
+  - [TechCrunch: YouTube demystifies the Shorts algorithm](https://techcrunch.com/2023/08/25/youtube-demystifies-the-shorts-algorithm-views-and-answers-other-creator-questions/)
+  - [AIR Media-Tech on Shorts frequency](https://air.io/en/youtube-hacks/how-often-should-you-post-shorts-to-grow-faster)
 
 ## Sources (method, reported)
 - [LADbible on Jack Craig's Shorts channel](https://ladbible.com/entertainment/youtube/jack-craig-youtube-shorts-earnings-409207-20250115)

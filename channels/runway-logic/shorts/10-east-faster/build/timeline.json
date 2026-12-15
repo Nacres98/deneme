@@ -1,0 +1,431 @@
+{
+ "total": 37.59129166666666,
+ "scenes": [
+  {
+   "id": "a1",
+   "t0": 0.0,
+   "dur": 6.579,
+   "voice_at": 0.0,
+   "callouts": [],
+   "voice_dur": 6.479,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "ocean",
+      "props": [
+       {
+        "kind": "jet",
+        "x": 0.3,
+        "y": 0.42,
+        "s": 1.0,
+        "flip": false
+       },
+       {
+        "kind": "jet",
+        "x": 0.7,
+        "y": 0.5,
+        "s": 1.0,
+        "flip": true,
+        "at": 1
+       }
+      ],
+      "labels": [
+       {
+        "text": "NEW YORK",
+        "x": 0.12,
+        "y": 0.92,
+        "style": "tag",
+        "size": 34,
+        "at": null
+       },
+       {
+        "text": "LONDON",
+        "x": 0.88,
+        "y": 0.92,
+        "style": "tag",
+        "size": 34,
+        "at": null
+       },
+       {
+        "text": "FASTER \u2192",
+        "x": 0.3,
+        "y": 0.14,
+        "style": "sign",
+        "size": 38,
+        "at": 0
+       },
+       {
+        "text": "\u2190 SLOWER",
+        "x": 0.7,
+        "y": 0.24,
+        "style": "burst",
+        "size": 40,
+        "at": 1
+       }
+      ],
+      "cam": {
+       "zoom": 1.05
+      },
+      "at": [
+       "London",
+       "home"
+      ],
+      "_t": [
+       0.9800000000000001,
+       2.2199999999999998
+      ]
+     },
+     "end": 6.578708333333333
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "t0": 6.579,
+   "dur": 7.218,
+   "voice_at": 6.679,
+   "callouts": [],
+   "voice_dur": 6.968,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "sky",
+      "props": [
+       {
+        "kind": "wind",
+        "x": 0.5,
+        "y": 0.42,
+        "w": 1.05,
+        "dir": 1,
+        "th": 0.08,
+        "text": "JET STREAM"
+       },
+       {
+        "kind": "jet",
+        "x": 0.2,
+        "y": 0.62,
+        "s": 0.8,
+        "at": 0
+       }
+      ],
+      "labels": [
+       {
+        "text": "WEST \u2192 EAST",
+        "x": 0.5,
+        "y": 0.8,
+        "style": "burst",
+        "size": 46,
+        "at": 1
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "at": [
+       "river",
+       "blows"
+      ],
+      "_t": [
+       2.42,
+       5.06
+      ]
+     },
+     "end": 7.217958333333334
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "t0": 13.797,
+   "dur": 6.985,
+   "voice_at": 13.897,
+   "callouts": [],
+   "voice_dur": 6.735,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "sky",
+      "props": [
+       {
+        "kind": "wind",
+        "x": 0.5,
+        "y": 0.3,
+        "w": 1.05,
+        "dir": 1,
+        "th": 0.06
+       },
+       {
+        "kind": "wind",
+        "x": 0.5,
+        "y": 0.55,
+        "w": 1.05,
+        "dir": 1,
+        "th": 0.1,
+        "at": 1
+       }
+      ],
+      "labels": [
+       {
+        "text": "\u2248 110 MPH AVERAGE",
+        "x": 0.5,
+        "y": 0.12,
+        "style": "sign",
+        "size": 42,
+        "at": 0
+       },
+       {
+        "text": "200+ MPH",
+        "x": 0.5,
+        "y": 0.82,
+        "style": "burst",
+        "size": 52,
+        "at": 1
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "at": [
+       "average",
+       "Atlantic"
+      ],
+      "_t": [
+       0.5,
+       4.18
+      ]
+     },
+     "end": 6.98475
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "t0": 20.781,
+   "dur": 4.386,
+   "voice_at": 20.881,
+   "callouts": [],
+   "voice_dur": 4.136,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "sky",
+      "props": [
+       {
+        "kind": "wind",
+        "x": 0.5,
+        "y": 0.5,
+        "w": 1.05,
+        "dir": 1,
+        "th": 0.14
+       },
+       {
+        "kind": "jet",
+        "x": 0.5,
+        "y": 0.56,
+        "s": 1.1,
+        "flip": false
+       }
+      ],
+      "labels": [
+       {
+        "text": "TAILWIND",
+        "x": 0.5,
+        "y": 0.14,
+        "style": "burst",
+        "size": 52,
+        "at": 0
+       },
+       {
+        "text": "EAST",
+        "x": 0.88,
+        "y": 0.86,
+        "style": "tag",
+        "size": 34,
+        "at": null
+       }
+      ],
+      "cam": {
+       "zoom": 1.05
+      },
+      "at": [
+       "rides"
+      ],
+      "_t": [
+       1.56
+      ]
+     },
+     "end": 4.385541666666667
+    }
+   ]
+  },
+  {
+   "id": "a5",
+   "t0": 25.167,
+   "dur": 6.928,
+   "voice_at": 25.267,
+   "callouts": [],
+   "voice_dur": 6.678,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "sky",
+      "props": [
+       {
+        "kind": "wind",
+        "x": 0.5,
+        "y": 0.3,
+        "w": 1.05,
+        "dir": 1,
+        "th": 0.1
+       },
+       {
+        "kind": "jet",
+        "x": 0.55,
+        "y": 0.72,
+        "s": 1.0,
+        "flip": true
+       }
+      ],
+      "labels": [
+       {
+        "text": "FLY AROUND IT",
+        "x": 0.5,
+        "y": 0.52,
+        "style": "sign",
+        "size": 40,
+        "at": 0
+       },
+       {
+        "text": "HEADWIND = SLOWER",
+        "x": 0.5,
+        "y": 0.1,
+        "style": "burst",
+        "size": 42,
+        "at": 1
+       },
+       {
+        "text": "WEST",
+        "x": 0.12,
+        "y": 0.86,
+        "style": "tag",
+        "size": 34,
+        "at": null
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "at": [
+       "around",
+       "escalator"
+      ],
+      "_t": [
+       2.2399999999999998,
+       5.779999999999999
+      ]
+     },
+     "end": 6.9285
+    }
+   ]
+  },
+  {
+   "id": "a6",
+   "t0": 32.095,
+   "dur": 5.496,
+   "voice_at": 32.195,
+   "callouts": [],
+   "voice_dur": 5.246,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "ocean",
+      "people": [
+       {
+        "x": 0.2,
+        "look": "juno",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.98
+       }
+      ],
+      "props": [
+       {
+        "kind": "wind",
+        "x": 0.5,
+        "y": 0.25,
+        "w": 1.05,
+        "dir": 1,
+        "th": 0.07
+       },
+       {
+        "kind": "jet",
+        "x": 0.62,
+        "y": 0.42,
+        "s": 0.9,
+        "flip": false
+       },
+       {
+        "kind": "jet",
+        "x": 0.72,
+        "y": 0.62,
+        "s": 0.9,
+        "flip": true
+       }
+      ],
+      "labels": [
+       {
+        "text": "CHECK BOTH WAYS",
+        "x": 0.62,
+        "y": 0.88,
+        "style": "burst",
+        "size": 44,
+        "at": 0
+       }
+      ],
+      "cam": {
+       "zoom": 1.05
+      },
+      "at": [
+       "check"
+      ],
+      "_t": [
+       3.64
+      ]
+     },
+     "end": 5.495833333333334
+    }
+   ]
+  }
+ ]
+}

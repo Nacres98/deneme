@@ -229,8 +229,10 @@ def schedule(chans):
             d += timedelta(days=1)
         placed, used = set(), set()
 
-        def free_day(d):  # one Short per day, never on a long-video day
-            while d.weekday() in wds or d in used:
+        swd = r.get("short_weekdays", list(range(7)))  # Short days (default every day)
+
+        def free_day(d):  # one Short per day, only on Short days, never on a long-video day
+            while d.weekday() in wds or d in used or d.weekday() not in swd:
                 d += timedelta(days=1)
             used.add(d); return d
         for v, d in zip(longs, slots):
@@ -246,7 +248,7 @@ def schedule(chans):
             s_["plan"] = at(free_day(cstart), r["short_et"])
             events.append({"ch": c["slug"], "name": c["name"], "uid": s_["uid"], "kind": "short", "title": s_["titles"][0] if s_["titles"] else s_["id"], **s_["plan"]})
         days = ["Pazartesi", "Salı", "Çarşamba", "Perşembe", "Cuma", "Cumartesi", "Pazar"]
-        rules.append({"name": c["name"], "long_day": " ve ".join(days[w] for w in wds) or "yok (yalnız Shorts, her gün 1 Short)", "long_et": r["long_et"], "short_et": r["short_et"],
+        rules.append({"name": c["name"], "long_day": " ve ".join(days[w] for w in wds) or ("yok (yalnız Shorts, haftada %d Short: %s)" % (len(swd), ", ".join(days[w] for w in swd)) if len(swd) < 7 else "yok (yalnız Shorts, her gün 1 Short)"), "long_et": r["long_et"], "short_et": r["short_et"],
                       "long_tr_winter": at(date(2027, 1, 5), r["long_et"])["tr"][11:16], "long_tr_summer": at(date(2027, 6, 1), r["long_et"])["tr"][11:16],
                       "short_tr_winter": at(date(2027, 1, 5), r["short_et"])["tr"][11:16], "short_tr_summer": at(date(2027, 6, 1), r["short_et"])["tr"][11:16]})
     events.sort(key=lambda e: e["tr"])

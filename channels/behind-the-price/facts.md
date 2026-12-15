@@ -130,3 +130,16 @@ All CPI series are BLS CPI-U, US city average. FRED pages are copies of the BLS 
 | → roughly 1 player in 50 pays; about 1 in 500 brings in about half the money | estimate | our math (1.9% ≈ 1/50; 0.19% ≈ 1/500) |
 | Newzoo: 2025 global games revenue $201.6B; mobile $113.3B (≈56%, our math) | reported (Newzoo via PocketGamer.biz) | https://www.pocketgamer.biz/global-games-revenue-surpasses-200bn-for-the-first-time-mobile-generates-113bn/ |
 | Coin-bundle mismatch (buy 1,000 coins, item costs 1,200) | example (our made-up store; no real game) | illustration only |
+
+## Gas prices end in 9/10 of a cent (Short 07, "Why It Costs That")
+| Fact | Label | Source |
+|---|---|---|
+| Fractional pump pricing dates back to early federal/state gas taxes in the 1930s, when taxes came in fractions of a cent and gas cost only cents a gallon, so a whole cent was a big jump | reported (widely repeated explanation, not a documented policy) | https://www.convenience.org/topics/fuels-and-energy/why-gas-is-priced-using-fractions-of-a-penny ; https://auto.howstuffworks.com/fuel-efficiency/fuel-consumption/why-is-9-10-added-to-gas-prices.htm |
+| The habit stayed; prices ending in 9 are perceived as lower | reported | https://www.mentalfloss.com/article/643539/reason-gas-stations-charge-910-cent |
+| 15 gal × $0.009 = $0.135 ≈ 13 cents per fill-up | our math | — |
+
+## Why cereal boxes have air (Short 08)
+| Fact | Label | Source |
+|---|---|---|
+| Under 21 CFR 100.100 a food is misbranded if its container is filled so as to be misleading; empty space with no function is "nonfunctional slack-fill" | confirmed (federal regulation; text read via search results, eCFR/Cornell not reachable from here) | https://www.law.cornell.edu/cfr/text/21/100.100 |
+| Slack-fill is allowed when it has a reason, e.g. protecting the contents, the needs of the filling machines, and unavoidable product settling during shipping and handling | confirmed (same rule's exceptions) | https://www.law.cornell.edu/cfr/text/21/100.100 ; https://www.packworld.com/home/blog/13373614/usually-packages-are-filled-that-way-for-good-and-lawful-reasons |

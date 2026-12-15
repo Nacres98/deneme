@@ -1,0 +1,380 @@
+{
+ "theme": "aviation",
+ "brand": "RUNWAY LOGIC",
+ "format": "short",
+ "fps": 30,
+ "voice_draft": {
+  "engine": "kokoro",
+  "voice": "am_michael",
+  "speed": 0.95
+ },
+ "music": {
+  "on": true,
+  "db": -26
+ },
+ "pad": 0.25,
+ "subtitles": true,
+ "ambient": true,
+ "max_still": 3.5,
+ "mascot": {
+  "on": false
+ },
+ "sfx_pack": "aviation",
+ "title": "Why Is the Flight Home Always Longer?",
+ "series": "Plane Secrets",
+ "length_target": [
+  0.4,
+  0.98
+ ],
+ "headline": [
+  [
+   "SAME PLANE.",
+   "w"
+  ],
+  [
+   "WHY IS HOME SLOWER?",
+   "g"
+  ]
+ ],
+ "callout_skip": [
+  "plane",
+  "flight"
+ ],
+ "pad_overrides": {
+  "a1": 0.1
+ },
+ "callouts_numeric": false,
+ "callouts": false,
+ "brand_mark": false,
+ "scenes": [
+  {
+   "id": "a1",
+   "text": "Fly from New York to London, and the trip home takes longer. Same plane. Same distance. Why?",
+   "visual": {
+    "type": "illo",
+    "set": "ocean",
+    "props": [
+     {
+      "kind": "jet",
+      "x": 0.3,
+      "y": 0.42,
+      "s": 1.0,
+      "flip": false
+     },
+     {
+      "kind": "jet",
+      "x": 0.7,
+      "y": 0.5,
+      "s": 1.0,
+      "flip": true,
+      "at": 1
+     }
+    ],
+    "labels": [
+     {
+      "text": "NEW YORK",
+      "x": 0.12,
+      "y": 0.92,
+      "style": "tag",
+      "size": 34,
+      "at": null
+     },
+     {
+      "text": "LONDON",
+      "x": 0.88,
+      "y": 0.92,
+      "style": "tag",
+      "size": 34,
+      "at": null
+     },
+     {
+      "text": "FASTER →",
+      "x": 0.3,
+      "y": 0.14,
+      "style": "sign",
+      "size": 38,
+      "at": 0
+     },
+     {
+      "text": "← SLOWER",
+      "x": 0.7,
+      "y": 0.24,
+      "style": "burst",
+      "size": 40,
+      "at": 1
+     }
+    ],
+    "cam": {
+     "zoom": 1.05
+    },
+    "at": [
+     "London",
+     "home"
+    ]
+   }
+  },
+  {
+   "id": "a2",
+   "text": "High up where planes cruise, there's a river of wind called the jet stream. It blows from west to east.",
+   "visual": {
+    "type": "illo",
+    "set": "sky",
+    "props": [
+     {
+      "kind": "wind",
+      "x": 0.5,
+      "y": 0.42,
+      "w": 1.05,
+      "dir": 1,
+      "th": 0.08,
+      "text": "JET STREAM"
+     },
+     {
+      "kind": "jet",
+      "x": 0.2,
+      "y": 0.62,
+      "s": 0.8,
+      "at": 0
+     }
+    ],
+    "labels": [
+     {
+      "text": "WEST → EAST",
+      "x": 0.5,
+      "y": 0.8,
+      "style": "burst",
+      "size": 46,
+      "at": 1
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "at": [
+     "river",
+     "blows"
+    ]
+   },
+   "source": "NOAA"
+  },
+  {
+   "id": "a3",
+   "text": "Its winds average around a hundred and ten miles an hour. And over the Atlantic, they can top two hundred.",
+   "visual": {
+    "type": "illo",
+    "set": "sky",
+    "props": [
+     {
+      "kind": "wind",
+      "x": 0.5,
+      "y": 0.3,
+      "w": 1.05,
+      "dir": 1,
+      "th": 0.06
+     },
+     {
+      "kind": "wind",
+      "x": 0.5,
+      "y": 0.55,
+      "w": 1.05,
+      "dir": 1,
+      "th": 0.1,
+      "at": 1
+     }
+    ],
+    "labels": [
+     {
+      "text": "≈ 110 MPH AVERAGE",
+      "x": 0.5,
+      "y": 0.12,
+      "style": "sign",
+      "size": 42,
+      "at": 0
+     },
+     {
+      "text": "200+ MPH",
+      "x": 0.5,
+      "y": 0.82,
+      "style": "burst",
+      "size": 52,
+      "at": 1
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "at": [
+     "average",
+     "Atlantic"
+    ]
+   },
+   "source": "reported: NOAA via Fox Weather"
+  },
+  {
+   "id": "a4",
+   "text": "Heading east, the plane rides it like a free push from behind.",
+   "visual": {
+    "type": "illo",
+    "set": "sky",
+    "props": [
+     {
+      "kind": "wind",
+      "x": 0.5,
+      "y": 0.5,
+      "w": 1.05,
+      "dir": 1,
+      "th": 0.14
+     },
+     {
+      "kind": "jet",
+      "x": 0.5,
+      "y": 0.56,
+      "s": 1.1,
+      "flip": false
+     }
+    ],
+    "labels": [
+     {
+      "text": "TAILWIND",
+      "x": 0.5,
+      "y": 0.14,
+      "style": "burst",
+      "size": 52,
+      "at": 0
+     },
+     {
+      "text": "EAST",
+      "x": 0.88,
+      "y": 0.86,
+      "style": "tag",
+      "size": 34,
+      "at": null
+     }
+    ],
+    "cam": {
+     "zoom": 1.05
+    },
+    "at": [
+     "rides"
+    ]
+   }
+  },
+  {
+   "id": "a5",
+   "text": "Heading west, pilots try to fly around it, because flying into it is like walking up a down escalator.",
+   "visual": {
+    "type": "illo",
+    "set": "sky",
+    "props": [
+     {
+      "kind": "wind",
+      "x": 0.5,
+      "y": 0.3,
+      "w": 1.05,
+      "dir": 1,
+      "th": 0.1
+     },
+     {
+      "kind": "jet",
+      "x": 0.55,
+      "y": 0.72,
+      "s": 1.0,
+      "flip": true
+     }
+    ],
+    "labels": [
+     {
+      "text": "FLY AROUND IT",
+      "x": 0.5,
+      "y": 0.52,
+      "style": "sign",
+      "size": 40,
+      "at": 0
+     },
+     {
+      "text": "HEADWIND = SLOWER",
+      "x": 0.5,
+      "y": 0.1,
+      "style": "burst",
+      "size": 42,
+      "at": 1
+     },
+     {
+      "text": "WEST",
+      "x": 0.12,
+      "y": 0.86,
+      "style": "tag",
+      "size": 34,
+      "at": null
+     }
+    ],
+    "cam": {
+     "zoom": 1.04
+    },
+    "at": [
+     "around",
+     "escalator"
+    ]
+   },
+   "source": "reported: The Conversation"
+  },
+  {
+   "id": "a6",
+   "text": "That's why the flight home feels longer. Next time, check the times both ways.",
+   "visual": {
+    "type": "illo",
+    "set": "ocean",
+    "people": [
+     {
+      "x": 0.2,
+      "look": "juno",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.6,
+      "base": 0.98
+     }
+    ],
+    "props": [
+     {
+      "kind": "wind",
+      "x": 0.5,
+      "y": 0.25,
+      "w": 1.05,
+      "dir": 1,
+      "th": 0.07
+     },
+     {
+      "kind": "jet",
+      "x": 0.62,
+      "y": 0.42,
+      "s": 0.9,
+      "flip": false
+     },
+     {
+      "kind": "jet",
+      "x": 0.72,
+      "y": 0.62,
+      "s": 0.9,
+      "flip": true
+     }
+    ],
+    "labels": [
+     {
+      "text": "CHECK BOTH WAYS",
+      "x": 0.62,
+      "y": 0.88,
+      "style": "burst",
+      "size": 44,
+      "at": 0
+     }
+    ],
+    "cam": {
+     "zoom": 1.05
+    },
+    "at": [
+     "check"
+    ]
+   }
+  }
+ ]
+}

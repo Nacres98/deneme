@@ -35,7 +35,7 @@ NAVY = (36, 48, 84)
 WOOD = (150, 98, 58)
 WOOD_L = (190, 132, 82)
 GREY = (150, 150, 158)
-SKINS = {"1": (255, 224, 196), "2": (241, 194, 150), "3": (214, 160, 112), "4": (176, 118, 76), "5": (126, 82, 52), "w": (246, 246, 246)}
+SKINS = {"1": (255, 224, 196), "2": (241, 194, 150), "3": (214, 160, 112), "4": (176, 118, 76), "5": (126, 82, 52), "w": (246, 246, 246), "s": (64, 56, 92)}
 COLS = {"w": WHITE, "y": YELLOW, "r": RED, "g": (110, 220, 120), "b": (120, 190, 255), "k": INK}
 
 
@@ -806,6 +806,67 @@ def prop(p, kind, x, y, s=1.0, **kw):
                     arr(x0, top + f * hh, tx, top + f * hh, 12)
             if kw.get("dry"):
                 arr(xm + tm + 0.06 * p.W, hole_y, xi + ti + 14 * p.k, hole_y, 9)
+    elif kind == "wind":  # jet stream band: wavy cyan ribbon with arrows; x = centre, y = centre line, w = width fraction, dir = 1 (east) | -1
+        w = kw.get("w", 1.0) * p.W; cy = p.Y(y); amp = kw.get("amp", 0.03) * p.H; th = kw.get("th", 0.05) * p.H
+        col = tuple(kw.get("color", (120, 220, 255)))
+        lay = Image.new("RGBA", p.img.size, (0, 0, 0, 0)); ld = ImageDraw.Draw(lay)
+        pts = [(cx - w / 2 + i / 80 * w, cy + math.sin(i / 80 * math.pi * 3) * amp) for i in range(81)]
+        ld.line(pts, fill=col + (120,), width=int(th), joint="curve")
+        p.img.alpha_composite(lay)
+        dr = kw.get("dir", 1)
+        for j in range(kw.get("n", 6)):
+            i = int((j + 0.5) / kw.get("n", 6) * 80); x0, y0 = pts[i]
+            a = math.atan2(pts[min(i + 1, 80)][1] - pts[max(i - 1, 0)][1], pts[min(i + 1, 80)][0] - pts[max(i - 1, 0)][0]) + (0 if dr > 0 else math.pi)
+            L = th * 0.55
+            tri = [(x0 + math.cos(a) * L, y0 + math.sin(a) * L), (x0 + math.cos(a + 2.5) * L, y0 + math.sin(a + 2.5) * L), (x0 + math.cos(a - 2.5) * L, y0 + math.sin(a - 2.5) * L)]
+            p.d.polygon(tri, fill=WHITE, outline=INK, width=max(2, p.ow // 2))
+        if kw.get("text"):
+            p.d.text((cx, cy - amp - th * 0.9), kw["text"], font=F(30 * p.k, "Black"), fill=WHITE, anchor="ms", stroke_width=int(5 * p.k), stroke_fill=INK)
+    elif kind == "gassign":  # roadside gas price sign: price + small 9/10; x = centre, y = bottom; s = size; kw price, frac, ring
+        w, h = 320 * k, 300 * k
+        p.pbox(cx - 10 * k, by - h * 0.55, cx + 10 * k, by, (120, 120, 130))
+        top = by - h
+        p.pbox(cx - w / 2, top, cx + w / 2, top + h * 0.5, (36, 40, 52), r=10 * k)
+        p.pbox(cx - w / 2, top - 46 * k, cx + w / 2, top + 4 * k, RED, r=10 * k)
+        p.d.text((cx, top - 21 * k), kw.get("label", "REGULAR"), font=F(30 * k, "Black"), fill=WHITE, anchor="mm")
+        f = F(92 * k, "Black"); pr = kw.get("price", "3.49")
+        tw = f.getlength(pr)
+        px0 = cx - (tw + 56 * k) / 2
+        p.d.text((px0, top + h * 0.26), pr, font=f, fill=(255, 214, 80), anchor="lm")
+        fx0 = px0 + tw + 6 * k
+        fr = kw.get("frac", "9")
+        f2 = F(34 * k, "Black")
+        if not fr:
+            px0 = cx - tw / 2
+        if not fr:
+            p.d.rectangle((cx - w / 2 + 8 * k, top + 8 * k, cx + w / 2 - 8 * k, top + h * 0.5 - 8 * k), fill=(36, 40, 52))
+            p.d.text((cx, top + h * 0.26), pr, font=f, fill=(255, 214, 80), anchor="mm")
+        if fr:
+          p.d.text((fx0 + 22 * k, top + h * 0.15), fr, font=f2, fill=(255, 214, 80), anchor="mm")
+          p.d.line((fx0 + 6 * k, top + h * 0.22, fx0 + 38 * k, top + h * 0.22), fill=(255, 214, 80), width=int(4 * k))
+          p.d.text((fx0 + 22 * k, top + h * 0.3), "10", font=f2, fill=(255, 214, 80), anchor="mm")
+        if kw.get("ring"):
+            R = 40 * k
+            p.d.ellipse((fx0 + 22 * k - R, top + h * 0.22 - R * 1.25, fx0 + 22 * k + R, top + h * 0.22 + R * 1.25), outline=RED, width=int(7 * k))
+    elif kind == "cereal":  # generic cereal box in cut-away: flakes up to `fill` (0-1); x = centre, y = bottom; kw fill, line, name
+        w, h = 210 * k, 320 * k; x0, y0 = cx - w / 2, by - h
+        p.pbox(x0, y0, x0 + w, by, (250, 200, 60), r=8 * k)
+        p.pbox(x0 + 16 * k, y0 + 16 * k, x0 + w - 16 * k, by - 16 * k, (255, 248, 230), r=6 * k, ow=max(2, p.ow // 2))
+        fl = kw.get("fill", 0.95); iy0 = y0 + 16 * k; ih = h - 32 * k
+        lvl = by - 16 * k - ih * fl
+        rnd = random.Random(4)
+        for i in range(int(90 * fl) + 10):
+            fx_ = x0 + 26 * k + rnd.random() * (w - 52 * k); fy = lvl + 10 * k + rnd.random() * (by - 26 * k - lvl - 10 * k)
+            r = (9 + rnd.random() * 6) * k
+            p.d.ellipse((fx_ - r, fy - r * 0.7, fx_ + r, fy + r * 0.7), fill=(230, 160, 60), outline=(150, 90, 30), width=max(1, int(2 * k)))
+        p.d.text((cx, y0 + 46 * k), kw.get("name", "FLAKES"), font=F(40 * k, "Black"), fill=RED, anchor="mm", stroke_width=int(4 * k), stroke_fill=WHITE)
+        if kw.get("line"):  # dashed "filled to" line at the top + arrow down to the current level
+            yy = iy0 + ih * 0.03; xx = x0 + 16 * k
+            while xx < x0 + w - 16 * k:
+                p.d.line((xx, yy, min(xx + 14 * k, x0 + w - 16 * k), yy), fill=RED, width=int(4 * k)); xx += 24 * k
+            if fl < 0.9:
+                p.d.line((x0 + w + 24 * k, yy, x0 + w + 24 * k, lvl), fill=RED, width=int(6 * k))
+                p.d.polygon([(x0 + w + 24 * k, lvl + 4 * k), (x0 + w + 12 * k, lvl - 16 * k), (x0 + w + 36 * k, lvl - 16 * k)], fill=RED)
     elif kind == "bubble":  # dashed safety bubble (centre x, y = centre, r = radius as a fraction of height)
         R = kw.get("r", 0.12) * p.H; cy = p.Y(y)
         col = tuple(kw.get("color", (230, 80, 80)))

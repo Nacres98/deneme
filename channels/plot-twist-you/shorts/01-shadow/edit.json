@@ -1,0 +1,317 @@
+{
+ "theme": "story",
+ "brand": "PLOT TWIST YOU",
+ "format": "short",
+ "fps": 30,
+ "voice_draft": {
+  "engine": "kokoro",
+  "voice": "af_heart",
+  "speed": 1.0
+ },
+ "music": {
+  "on": true,
+  "db": -26
+ },
+ "pad": 0.25,
+ "subtitles": true,
+ "ambient": false,
+ "max_still": 3.5,
+ "mascot": {
+  "on": false
+ },
+ "series": "What If YOU…",
+ "length_target": [
+  0.4,
+  0.98
+ ],
+ "callouts_numeric": false,
+ "callouts": false,
+ "brand_mark": false,
+ "callout_skip": [],
+ "title": "What If Your Shadow Waved at You?",
+ "headline": [
+  [
+   "YOUR SHADOW",
+   "w"
+  ],
+  [
+   "JUST WAVED AT YOU",
+   "y"
+  ]
+ ],
+ "scenes": [
+  {
+   "id": "s1",
+   "text": "What if your shadow waved at you... and you didn't move at all?",
+   "visual": {
+    "type": "shot",
+    "set": "bedroom",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.32,
+      "expr": "shock",
+      "pose": "idle"
+     },
+     {
+      "who": "shadow",
+      "x": 0.62,
+      "expr": "happy",
+      "pose": "wave",
+      "face": -1
+     }
+    ],
+    "style": "box",
+    "tint": "night",
+    "cam": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   }
+  },
+  {
+   "id": "s2",
+   "text": "You freeze. It waves again. Then it points. At the calendar.",
+   "visual": {
+    "type": "shot",
+    "set": "bedroom",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.3,
+      "expr": "scared",
+      "pose": "idle"
+     },
+     {
+      "who": "shadow",
+      "x": 0.58,
+      "expr": "normal",
+      "pose": "point"
+     }
+    ],
+    "style": "box",
+    "tint": "night",
+    "props": [
+     {
+      "kind": "sign",
+      "x": 0.84,
+      "y": 0.3,
+      "s": 1.1,
+      "text": "TUESDAY",
+      "at": 0
+     }
+    ],
+    "at": [
+     "points"
+    ],
+    "cam": {
+     "zoom": 1.06
+    }
+   }
+  },
+  {
+   "id": "s3",
+   "text": "Just a normal Tuesday. You shrug and go to school.",
+   "visual": {
+    "type": "shot",
+    "set": "hallway",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.36,
+      "expr": "normal",
+      "pose": "shrug"
+     },
+     {
+      "who": "shadow",
+      "x": 0.62,
+      "expr": "worried",
+      "pose": "point",
+      "face": -1
+     }
+    ],
+    "style": "box",
+    "cam": {
+     "zoom": 1.05
+    }
+   }
+  },
+  {
+   "id": "s4",
+   "text": "But all day, your shadow keeps pointing. At the flower shop. At the bakery. At every card in the store.",
+   "visual": {
+    "type": "shot",
+    "set": "street",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.3,
+      "expr": "surprised",
+      "pose": "idle"
+     },
+     {
+      "who": "shadow",
+      "x": 0.52,
+      "expr": "determined",
+      "pose": "point"
+     }
+    ],
+    "style": "box",
+    "props": [
+     {
+      "kind": "sign",
+      "x": 0.82,
+      "y": 0.24,
+      "s": 1.0,
+      "text": "FLOWERS",
+      "at": 0
+     },
+     {
+      "kind": "sign",
+      "x": 0.82,
+      "y": 0.42,
+      "s": 1.0,
+      "text": "BAKERY",
+      "at": 1
+     },
+     {
+      "kind": "sign",
+      "x": 0.82,
+      "y": 0.6,
+      "s": 1.0,
+      "text": "CARDS",
+      "at": 2
+     }
+    ],
+    "at": [
+     "flower",
+     "bakery",
+     "card"
+    ],
+    "cam": {
+     "zoom": 1.04
+    }
+   }
+  },
+  {
+   "id": "s5",
+   "text": "Then you remember. Tuesday. Mom's birthday. And you forgot.",
+   "visual": {
+    "type": "shot",
+    "set": "bedroom",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.4,
+      "expr": "shock",
+      "pose": "up",
+      "fx": [
+       "exclaim"
+      ]
+     },
+     {
+      "who": "shadow",
+      "x": 0.66,
+      "expr": "proud",
+      "pose": "hips",
+      "face": -1
+     }
+    ],
+    "style": "box",
+    "bubble": {
+     "who": 0,
+     "text": "MOM'S BIRTHDAY!",
+     "at": 0,
+     "kind": "think"
+    },
+    "fx": [
+     "gasp"
+    ],
+    "at": [
+     "birthday"
+    ],
+    "cam": {
+     "zoom": 1.12,
+     "move": "snap",
+     "at": 0
+    }
+   }
+  },
+  {
+   "id": "s6",
+   "text": "You run home, make a card, and give it to her just in time.",
+   "visual": {
+    "type": "shot",
+    "set": "kitchen",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.34,
+      "expr": "proud",
+      "pose": "idle"
+     },
+     {
+      "who": "mom",
+      "x": 0.66,
+      "expr": "love",
+      "pose": "idle",
+      "face": -1,
+      "fx": [
+       "hearts"
+      ]
+     }
+    ],
+    "style": "box",
+    "props": [
+     {
+      "kind": "gift",
+      "x": 0.5,
+      "y": 0.8,
+      "s": 1.2,
+      "at": 0
+     }
+    ],
+    "at": [
+     "card"
+    ],
+    "cam": {
+     "zoom": 1.05
+    }
+   }
+  },
+  {
+   "id": "s7",
+   "text": "And your shadow? It gives you a thumbs up. Then tonight... it waves again.",
+   "visual": {
+    "type": "shot",
+    "set": "bedroom",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.32,
+      "expr": "surprised",
+      "pose": "idle"
+     },
+     {
+      "who": "shadow",
+      "x": 0.62,
+      "expr": "happy",
+      "pose": "wave",
+      "face": -1
+     }
+    ],
+    "style": "box",
+    "tint": "night",
+    "at": [
+     "thumbs"
+    ],
+    "cam": {
+     "zoom": 1.12,
+     "move": "snap",
+     "at": 0
+    }
+   }
+  }
+ ]
+}

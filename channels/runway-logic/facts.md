@@ -130,3 +130,10 @@ No official Boeing/Airbus page was reachable from here, so every line is *report
 | It equalizes pressure between the cabin and the gap between the panes, so the outer pane carries the cabin pressure load | reported | https://time.com/4725944/tiny-hole-airplane-windows-travel ; https://gizmodo.com/why-is-there-a-hole-in-airplane-windows-1703660371 |
 | The middle pane is a fail-safe: it holds the pressure if the outer pane fails | reported | https://fortune.com/2015/06/01/airplane-window-holes/ ; https://gizmodo.com/why-is-there-a-hole-in-airplane-windows-1703660371 |
 | The hole lets moisture out of the gap, so the window does not fog or frost up | reported | https://time.com/4725944/tiny-hole-airplane-windows-travel ; https://www.globalair.com/articles/why-do-airplane-windows-have-tiny-holes/11063 |
+
+## East is faster: the jet stream (Short 10, "Plane Secrets")
+| Fact | Label | Source |
+|---|---|---|
+| The jet stream is a band of fast wind high in the atmosphere that blows mainly from west to east | confirmed (NOAA) | https://scijinks.gov/jet-stream/ ; https://www.noaa.gov/node/10335 |
+| Jet stream winds average about 110 mph and can exceed 200 mph | reported (NOAA figure as cited by Fox Weather) | https://foxweather.com/learn/what-is-the-jet-stream |
+| Eastbound flights use it as a tailwind; westbound flights plan around the headwind, so the same route is usually faster eastbound (e.g. New York → London vs London → New York) | reported | https://theconversation.com/why-does-it-take-longer-to-fly-from-east-to-west-on-an-airplane-151180 ; https://www.slashgear.com/1925985/why-atlantic-crossings-are-faster-from-north-america-to-europe ; https://thepointsguy.com/guide/planes-fly-faster-east-than-west-jet-stream/ |

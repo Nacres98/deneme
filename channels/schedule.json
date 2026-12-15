@@ -1,26 +1,44 @@
 {
- "_note": "Upload plan shown in the panel (Takvim). Since 2026-12-15 all three channels are Shorts-only: long_weekdays is empty, one Short a day per channel at short_et (US Eastern; the panel shows Turkey time, DST handled). weekday: 0=Mon ... 6=Sun.",
+ "_note": "Upload plan shown in the panel (Takvim). Shorts-only since 2026-12-15. Since 2026-12-15 (frequency research): 4 Shorts a week per channel on short_weekdays (Mon, Wed, Fri, Sun) at short_et (US Eastern; the panel shows Turkey time, DST handled). weekday: 0=Mon ... 6=Sun. Raise to 5-7 a week only when the buffer of finished Shorts is at least one week and hooks hold (see shorts_playbook.md §5).",
  "start": "2026-12-08",
  "channels": {
   "behind-the-price": {
    "long_weekdays": [],
    "long_et": "15:00",
-   "short_et": "12:00"
+   "short_et": "12:00",
+   "short_weekdays": [
+    0,
+    2,
+    4,
+    6
+   ]
   },
   "runway-logic": {
    "long_weekdays": [],
    "long_et": "15:00",
-   "short_et": "13:00"
+   "short_et": "13:00",
+   "short_weekdays": [
+    0,
+    2,
+    4,
+    6
+   ]
   },
   "plot-twist-you": {
    "long_weekdays": [],
    "long_et": "16:00",
    "short_et": "11:00",
-   "start": "2026-12-14"
+   "start": "2026-12-14",
+   "short_weekdays": [
+    0,
+    2,
+    4,
+    6
+   ]
   }
  },
  "why": [
-  "2026-12-15: üç kanal da yalnız Shorts kanalı. Her kanal her gün 1 Short; düzenli günlük yükleme, kanalın Shorts akışında sürekli test edilmesini sağlar.",
+  "2026-12-15 (araştırma sonrası): üç kanal da yalnız Shorts; her kanal haftada 4 Short (Pazartesi, Çarşamba, Cuma, Pazar). YouTube'un Shorts ekibi sayının değil kalitenin önemli olduğunu söylüyor; büyüyen Shorts kanalları ortalama haftada ~5 paylaşıyor. Elde en az 1 haftalık hazır Short birikince ve kancalar tutunca 5'e, sonra her güne çıkılır.",
   "Saatler ABD öğle arası (Doğu 11:00–13:00): ABD izleyicisi telefonda en aktifken yayına girer, ilk saatlerdeki Shorts akışı testi bu kitleyle yapılır.",
   "Üç kanal farklı saatlerde yayınlar (Plot Twist You 11:00, Behind The Price 12:00, Runway Logic 13:00 ET), böylece aynı anda çakışmazlar.",
   "İlk 1–2 saatte 'Görüntülendi / Kaydırıp geçti' oranına bak (YouTube Studio → Shorts). Oran düşükse kanca kötüdür: aynı fikri yeni bir ilk saniyeyle yeniden yap.",

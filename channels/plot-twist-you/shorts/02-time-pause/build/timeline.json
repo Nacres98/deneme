@@ -1,0 +1,371 @@
+{
+ "total": 30.5,
+ "scenes": [
+  {
+   "id": "s1",
+   "t0": 0.0,
+   "dur": 3.825,
+   "voice_at": 0.1,
+   "callouts": [],
+   "voice_dur": 3.575,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "classroom",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.28,
+        "expr": "determined",
+        "pose": "up"
+       },
+       {
+        "who": "teacher",
+        "x": 0.62,
+        "expr": "talk",
+        "pose": "point",
+        "face": -1
+       },
+       {
+        "who": "kid2",
+        "x": 0.84,
+        "expr": "surprised",
+        "pose": "idle",
+        "face": -1,
+        "scale": 0.8
+       }
+      ],
+      "style": "box",
+      "fx": [
+       "speed"
+      ],
+      "cam": {
+       "zoom": 1.08
+      }
+     },
+     "end": 3.825
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "t0": 3.825,
+   "dur": 4.775,
+   "voice_at": 3.925,
+   "callouts": [],
+   "voice_dur": 4.525,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "classroom",
+      "chars": [
+       {
+        "who": "teacher",
+        "x": 0.4,
+        "expr": "talk",
+        "pose": "point"
+       },
+       {
+        "who": "kid1",
+        "x": 0.7,
+        "expr": "sleepy",
+        "pose": "idle",
+        "scale": 0.8
+       },
+       {
+        "who": "kai",
+        "x": 0.88,
+        "expr": "smirk",
+        "pose": "hips",
+        "face": -1,
+        "scale": 0.85
+       }
+      ],
+      "style": "box",
+      "props": [
+       {
+        "kind": "sign",
+        "x": 0.5,
+        "y": 0.16,
+        "s": 1.1,
+        "text": "SILENCE",
+        "at": 0
+       }
+      ],
+      "at": [
+       "stops"
+      ],
+      "cam": {
+       "zoom": 1.1,
+       "move": "pan",
+       "x0": 0.4,
+       "x": 0.65
+      },
+      "_t": [
+       0.6799999999999999
+      ]
+     },
+     "end": 4.775
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "t0": 8.6,
+   "dur": 4.375,
+   "voice_at": 8.7,
+   "callouts": [],
+   "voice_dur": 4.125,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "cafeteria",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.36,
+        "expr": "happy",
+        "pose": "idle"
+       },
+       {
+        "who": "brick",
+        "x": 0.72,
+        "expr": "angry",
+        "pose": "point",
+        "face": -1
+       }
+      ],
+      "style": "box",
+      "props": [
+       {
+        "kind": "pizza",
+        "x": 0.52,
+        "y": 0.6,
+        "s": 2.6,
+        "at": 0
+       }
+      ],
+      "at": [
+       "take"
+      ],
+      "cam": {
+       "zoom": 1.05
+      },
+      "_t": [
+       2.0
+      ]
+     },
+     "end": 4.375
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "t0": 12.975,
+   "dur": 3.7,
+   "voice_at": 13.075,
+   "callouts": [],
+   "voice_dur": 3.45,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "hallway",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.32,
+        "expr": "scared",
+        "pose": "idle",
+        "fx": [
+         "exclaim"
+        ]
+       },
+       {
+        "who": "zara",
+        "x": 0.72,
+        "expr": "normal",
+        "pose": "idle",
+        "face": -1,
+        "from": 1.15,
+        "walk_at": 0
+       }
+      ],
+      "style": "box",
+      "at": [
+       "Footsteps"
+      ],
+      "fx": [
+       "gasp"
+      ],
+      "cam": {
+       "zoom": 1.08
+      },
+      "_t": [
+       1.2800000000000002
+      ]
+     },
+     "end": 3.7
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "t0": 16.675,
+   "dur": 4.6,
+   "voice_at": 16.775,
+   "callouts": [],
+   "voice_dur": 4.35,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "hallway",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.3,
+        "expr": "shock",
+        "pose": "idle"
+       },
+       {
+        "who": "zara",
+        "x": 0.66,
+        "expr": "smirk",
+        "pose": "hips",
+        "face": -1
+       }
+      ],
+      "style": "box",
+      "cam": {
+       "zoom": 1.12,
+       "x": 0.6
+      }
+     },
+     "end": 4.6
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "t0": 21.275,
+   "dur": 4.125,
+   "voice_at": 21.375,
+   "callouts": [],
+   "voice_dur": 3.875,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "hallway",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.3,
+        "expr": "surprised",
+        "pose": "idle"
+       },
+       {
+        "who": "zara",
+        "x": 0.66,
+        "expr": "smirk",
+        "pose": "point",
+        "face": -1,
+        "talk": true
+       }
+      ],
+      "style": "box",
+      "bubble": {
+       "who": 1,
+       "text": "Took you long enough!",
+       "at": null,
+       "kind": "say"
+      },
+      "cam": {
+       "zoom": 1.06
+      }
+     },
+     "end": 4.125
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "t0": 25.4,
+   "dur": 5.1,
+   "voice_at": 25.5,
+   "callouts": [],
+   "voice_dur": 4.85,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "classroom",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.3,
+        "expr": "surprised",
+        "pose": "idle"
+       },
+       {
+        "who": "zara",
+        "x": 0.62,
+        "expr": "smirk",
+        "pose": "up",
+        "face": -1,
+        "fx": [
+         "sparkle"
+        ]
+       }
+      ],
+      "style": "box",
+      "at": [
+       "tomorrow"
+      ],
+      "cam": {
+       "zoom": 1.12,
+       "move": "snap",
+       "at": 0
+      },
+      "_t": [
+       2.32
+      ]
+     },
+     "end": 5.1
+    }
+   ]
+  }
+ ]
+}

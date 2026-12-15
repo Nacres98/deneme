@@ -1,0 +1,385 @@
+{
+ "total": 36.50933333333333,
+ "scenes": [
+  {
+   "id": "a1",
+   "t0": 0.0,
+   "dur": 7.18,
+   "voice_at": 0.0,
+   "callouts": [],
+   "voice_dur": 7.08,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": true,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "station",
+      "props": [
+       {
+        "kind": "gassign",
+        "x": 0.78,
+        "y": 0.92,
+        "s": 1.25
+       },
+       {
+        "kind": "gassign",
+        "x": 0.78,
+        "y": 0.92,
+        "s": 1.25,
+        "ring": true,
+        "at": 0
+       }
+      ],
+      "labels": [
+       {
+        "text": "WHY 9/10?",
+        "x": 0.3,
+        "y": 0.86,
+        "style": "burst",
+        "size": 50,
+        "at": 1
+       }
+      ],
+      "cam": {
+       "zoom": 1.06,
+       "x": 0.7,
+       "y": 0.45
+      },
+      "at": [
+       "tiny",
+       "Why"
+      ],
+      "_t": [
+       2.1399999999999997,
+       5.64
+      ]
+     },
+     "end": 7.180083333333333
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "t0": 7.18,
+   "dur": 6.824,
+   "voice_at": 7.28,
+   "callouts": [],
+   "voice_dur": 6.574,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "oldstreet",
+      "props": [
+       {
+        "kind": "coins",
+        "x": 0.5,
+        "y": 0.86,
+        "s": 1.2,
+        "at": 1
+       }
+      ],
+      "labels": [
+       {
+        "text": "THE 1930s",
+        "x": 0.5,
+        "y": 0.12,
+        "style": "sign",
+        "size": 50,
+        "at": null
+       },
+       {
+        "text": "TAX IN FRACTIONS OF A CENT",
+        "x": 0.5,
+        "y": 0.7,
+        "style": "burst",
+        "size": 38,
+        "at": 2
+       }
+      ],
+      "cam": {
+       "zoom": 1.05
+      },
+      "at": [
+       null,
+       "pennies",
+       "fractions"
+      ],
+      "_t": [
+       null,
+       3.16,
+       5.3999999999999995
+      ]
+     },
+     "end": 6.824083333333333
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "t0": 14.004,
+   "dur": 6.34,
+   "voice_at": 14.104,
+   "callouts": [],
+   "voice_dur": 6.09,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "oldstreet",
+      "props": [
+       {
+        "kind": "coins",
+        "x": 0.3,
+        "y": 0.86,
+        "s": 1.2
+       }
+      ],
+      "labels": [
+       {
+        "text": "+1\u00a2 = BIG JUMP",
+        "x": 0.32,
+        "y": 0.2,
+        "style": "burst",
+        "size": 46,
+        "at": 0
+       },
+       {
+        "text": "PRICED IN TENTHS",
+        "x": 0.68,
+        "y": 0.6,
+        "style": "sign",
+        "size": 42,
+        "at": 1
+       }
+      ],
+      "cam": {
+       "zoom": 1.05
+      },
+      "at": [
+       "jump",
+       "tenths"
+      ],
+      "_t": [
+       3.04,
+       null
+      ]
+     },
+     "end": 6.34025
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "t0": 20.344,
+   "dur": 7.737,
+   "voice_at": 20.444,
+   "callouts": [],
+   "voice_dur": 7.487,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "station",
+      "props": [
+       {
+        "kind": "gassign",
+        "x": 0.3,
+        "y": 0.92,
+        "s": 1.0
+       },
+       {
+        "kind": "gassign",
+        "x": 0.7,
+        "y": 0.92,
+        "s": 1.0,
+        "price": "3.50",
+        "frac": "",
+        "at": 1
+       }
+      ],
+      "labels": [
+       {
+        "text": "THE HABIT STAYED",
+        "x": 0.5,
+        "y": 0.1,
+        "style": "sign",
+        "size": 40,
+        "at": 0
+       },
+       {
+        "text": "FEELS CHEAPER",
+        "x": 0.3,
+        "y": 0.36,
+        "style": "burst",
+        "size": 40,
+        "at": 2
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "at": [
+       "habit",
+       "feels",
+       "cheaper"
+      ],
+      "_t": [
+       1.6800000000000002,
+       5.76,
+       6.06
+      ]
+     },
+     "end": 7.736833333333333
+    }
+   ]
+  },
+  {
+   "id": "a5",
+   "t0": 28.081,
+   "dur": 5.122,
+   "voice_at": 28.181,
+   "callouts": [],
+   "voice_dur": 4.872,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "station",
+      "people": [
+       {
+        "x": 0.3,
+        "look": "host",
+        "pose": "point",
+        "expr": "smirk",
+        "h": 0.55,
+        "base": 0.97
+       }
+      ],
+      "props": [
+       {
+        "kind": "gassign",
+        "x": 0.78,
+        "y": 0.92,
+        "s": 1.0
+       }
+      ],
+      "labels": [
+       {
+        "text": "\u2248 13\u00a2 PER FILL-UP",
+        "x": 0.62,
+        "y": 0.14,
+        "style": "burst",
+        "size": 46,
+        "at": 0
+       },
+       {
+        "text": "OUR MATH: 15 GAL \u00d7 0.9\u00a2",
+        "x": 0.7,
+        "y": 0.97,
+        "style": "dark",
+        "size": 24,
+        "at": null
+       }
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "at": [
+       "tiny"
+      ],
+      "_t": [
+       2.08
+      ]
+     },
+     "end": 5.121791666666667
+    }
+   ]
+  },
+  {
+   "id": "a6",
+   "t0": 33.203,
+   "dur": 3.306,
+   "voice_at": 33.303,
+   "callouts": [],
+   "voice_dur": 3.056,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "station",
+      "people": [
+       {
+        "x": 0.28,
+        "look": "host",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.55,
+        "base": 0.97
+       }
+      ],
+      "props": [
+       {
+        "kind": "gassign",
+        "x": 0.74,
+        "y": 0.92,
+        "s": 1.15
+       },
+       {
+        "kind": "gassign",
+        "x": 0.74,
+        "y": 0.92,
+        "s": 1.15,
+        "ring": true,
+        "at": 0
+       }
+      ],
+      "labels": [
+       {
+        "text": "LOOK FOR THE 9",
+        "x": 0.32,
+        "y": 0.12,
+        "style": "burst",
+        "size": 44,
+        "at": 0
+       }
+      ],
+      "cam": {
+       "zoom": 1.05
+      },
+      "at": [
+       "look"
+      ],
+      "_t": [
+       1.7200000000000002
+      ]
+     },
+     "end": 3.3062916666666666
+    }
+   ]
+  }
+ ]
+}

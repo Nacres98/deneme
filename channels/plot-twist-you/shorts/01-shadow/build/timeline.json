@@ -1,0 +1,386 @@
+{
+ "total": 32.199999999999996,
+ "scenes": [
+  {
+   "id": "s1",
+   "t0": 0.0,
+   "dur": 3.75,
+   "voice_at": 0.1,
+   "callouts": [],
+   "voice_dur": 3.5,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "bedroom",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.32,
+        "expr": "shock",
+        "pose": "idle"
+       },
+       {
+        "who": "shadow",
+        "x": 0.62,
+        "expr": "happy",
+        "pose": "wave",
+        "face": -1
+       }
+      ],
+      "style": "box",
+      "tint": "night",
+      "cam": {
+       "zoom": 1.1,
+       "x": 0.5,
+       "y": 0.5
+      }
+     },
+     "end": 3.75
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "t0": 3.75,
+   "dur": 4.25,
+   "voice_at": 3.85,
+   "callouts": [],
+   "voice_dur": 4.0,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "bedroom",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.3,
+        "expr": "scared",
+        "pose": "idle"
+       },
+       {
+        "who": "shadow",
+        "x": 0.58,
+        "expr": "normal",
+        "pose": "point"
+       }
+      ],
+      "style": "box",
+      "tint": "night",
+      "props": [
+       {
+        "kind": "sign",
+        "x": 0.84,
+        "y": 0.3,
+        "s": 1.1,
+        "text": "TUESDAY",
+        "at": 0
+       }
+      ],
+      "at": [
+       "points"
+      ],
+      "cam": {
+       "zoom": 1.06
+      },
+      "_t": [
+       2.2399999999999998
+      ]
+     },
+     "end": 4.25
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "t0": 8.0,
+   "dur": 3.775,
+   "voice_at": 8.1,
+   "callouts": [],
+   "voice_dur": 3.525,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "hallway",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.36,
+        "expr": "normal",
+        "pose": "shrug"
+       },
+       {
+        "who": "shadow",
+        "x": 0.62,
+        "expr": "worried",
+        "pose": "point",
+        "face": -1
+       }
+      ],
+      "style": "box",
+      "cam": {
+       "zoom": 1.05
+      }
+     },
+     "end": 3.775
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "t0": 11.775,
+   "dur": 7.05,
+   "voice_at": 11.875,
+   "callouts": [],
+   "voice_dur": 6.8,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "street",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.3,
+        "expr": "surprised",
+        "pose": "idle"
+       },
+       {
+        "who": "shadow",
+        "x": 0.52,
+        "expr": "determined",
+        "pose": "point"
+       }
+      ],
+      "style": "box",
+      "props": [
+       {
+        "kind": "sign",
+        "x": 0.82,
+        "y": 0.24,
+        "s": 1.0,
+        "text": "FLOWERS",
+        "at": 0
+       },
+       {
+        "kind": "sign",
+        "x": 0.82,
+        "y": 0.42,
+        "s": 1.0,
+        "text": "BAKERY",
+        "at": 1
+       },
+       {
+        "kind": "sign",
+        "x": 0.82,
+        "y": 0.6,
+        "s": 1.0,
+        "text": "CARDS",
+        "at": 2
+       }
+      ],
+      "at": [
+       "flower",
+       "bakery",
+       "card"
+      ],
+      "cam": {
+       "zoom": 1.04
+      },
+      "_t": [
+       3.0,
+       4.26,
+       5.42
+      ]
+     },
+     "end": 7.05
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "t0": 18.825,
+   "dur": 4.35,
+   "voice_at": 18.925,
+   "callouts": [],
+   "voice_dur": 4.1,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "bedroom",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.4,
+        "expr": "shock",
+        "pose": "up",
+        "fx": [
+         "exclaim"
+        ]
+       },
+       {
+        "who": "shadow",
+        "x": 0.66,
+        "expr": "proud",
+        "pose": "hips",
+        "face": -1
+       }
+      ],
+      "style": "box",
+      "bubble": {
+       "who": 0,
+       "text": "MOM'S BIRTHDAY!",
+       "at": 0,
+       "kind": "think"
+      },
+      "fx": [
+       "gasp"
+      ],
+      "at": [
+       "birthday"
+      ],
+      "cam": {
+       "zoom": 1.12,
+       "move": "snap",
+       "at": 0
+      },
+      "_t": [
+       2.32
+      ]
+     },
+     "end": 4.35
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "t0": 23.175,
+   "dur": 4.125,
+   "voice_at": 23.275,
+   "callouts": [],
+   "voice_dur": 3.875,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "kitchen",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.34,
+        "expr": "proud",
+        "pose": "idle"
+       },
+       {
+        "who": "mom",
+        "x": 0.66,
+        "expr": "love",
+        "pose": "idle",
+        "face": -1,
+        "fx": [
+         "hearts"
+        ]
+       }
+      ],
+      "style": "box",
+      "props": [
+       {
+        "kind": "gift",
+        "x": 0.5,
+        "y": 0.8,
+        "s": 1.2,
+        "at": 0
+       }
+      ],
+      "at": [
+       "card"
+      ],
+      "cam": {
+       "zoom": 1.05
+      },
+      "_t": [
+       1.44
+      ]
+     },
+     "end": 4.125
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "t0": 27.3,
+   "dur": 4.9,
+   "voice_at": 27.4,
+   "callouts": [],
+   "voice_dur": 4.65,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "bedroom",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.32,
+        "expr": "surprised",
+        "pose": "idle"
+       },
+       {
+        "who": "shadow",
+        "x": 0.62,
+        "expr": "happy",
+        "pose": "wave",
+        "face": -1
+       }
+      ],
+      "style": "box",
+      "tint": "night",
+      "at": [
+       "thumbs"
+      ],
+      "cam": {
+       "zoom": 1.12,
+       "move": "snap",
+       "at": 0
+      },
+      "_t": [
+       1.62
+      ]
+     },
+     "end": 4.9
+    }
+   ]
+  }
+ ]
+}
