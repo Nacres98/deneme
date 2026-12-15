@@ -1,0 +1,91 @@
+1
+00:00:00,100 --> 00:00:01,720
+You're flying from Tokyo to New York.
+
+2
+00:00:01,933 --> 00:00:03,854
+Easy, draw a straight line on the map.
+
+3
+00:00:04,075 --> 00:00:05,575
+But that straight line is the long way.
+
+4
+00:00:05,756 --> 00:00:06,916
+Because the Earth isn't flat.
+
+5
+00:00:07,198 --> 00:00:09,239
+Flat maps stretch everything near the poles.
+
+6
+00:00:09,561 --> 00:00:11,041
+So you grab a globe and a piece
+
+7
+00:00:11,041 --> 00:00:11,521
+of string.
+
+8
+00:00:11,739 --> 00:00:13,499
+Stretch it tight between the two cities.
+
+9
+00:00:13,808 --> 00:00:15,388
+and it bends up toward the North Pole.
+
+10
+00:00:15,621 --> 00:00:17,602
+That's a great circle, the shortest path on
+
+11
+00:00:17,602 --> 00:00:17,902
+a ball.
+
+12
+00:00:18,085 --> 00:00:19,225
+Put it back on the flat map
+
+13
+00:00:19,475 --> 00:00:21,035
+and the shortest path looks like a giant
+
+14
+00:00:21,035 --> 00:00:21,375
+curve.
+
+15
+00:00:21,699 --> 00:00:22,939
+Then the jet stream shows up.
+
+16
+00:00:23,100 --> 00:00:25,179
+Flying east, you bend the route to ride
+
+17
+00:00:25,179 --> 00:00:25,380
+it.
+
+18
+00:00:25,538 --> 00:00:27,757
+Some airspace is closed, so you bend around
+
+19
+00:00:27,757 --> 00:00:28,257
+that too.
+
+20
+00:00:28,478 --> 00:00:30,118
+Now your route looks nothing like a straight
+
+21
+00:00:30,118 --> 00:00:30,419
+line
+
+22
+00:00:30,609 --> 00:00:31,849
+But it's the fastest way there.
+
+23
+00:00:32,201 --> 00:00:33,780
+Next flight, watch the map.

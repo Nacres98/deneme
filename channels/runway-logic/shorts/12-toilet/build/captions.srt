@@ -1,0 +1,99 @@
+1
+00:00:00,100 --> 00:00:02,020
+You're designing the toilet for a plane.
+
+2
+00:00:02,734 --> 00:00:03,714
+Problem 1.
+
+3
+00:00:04,075 --> 00:00:04,695
+Water is heavy.
+
+4
+00:00:05,419 --> 00:00:07,480
+You can't carry tanks of it for every
+
+5
+00:00:07,480 --> 00:00:07,799
+flush.
+
+6
+00:00:08,554 --> 00:00:11,494
+So older planes reused a blue liquid instead.
+
+7
+00:00:12,240 --> 00:00:14,099
+pumped around and around the bowl.
+
+8
+00:00:14,800 --> 00:00:17,519
+Then someone had a smarter idea, use the
+
+9
+00:00:17,519 --> 00:00:17,820
+air.
+
+10
+00:00:18,484 --> 00:00:20,884
+Up high, the air outside is thinner than
+
+11
+00:00:20,884 --> 00:00:21,384
+in the cabin.
+
+12
+00:00:22,120 --> 00:00:23,780
+Connect the waste tank to it.
+
+13
+00:00:24,355 --> 00:00:27,094
+and the tank's pressure drops below the cabins.
+
+14
+00:00:27,690 --> 00:00:29,609
+Press flush and a valve opens.
+
+15
+00:00:30,324 --> 00:00:33,445
+Cabin air rushes in and yanks everything down
+
+16
+00:00:33,445 --> 00:00:33,865
+the pipe.
+
+17
+00:00:34,534 --> 00:00:36,934
+Just a splash of water rinses the bowl.
+
+18
+00:00:37,619 --> 00:00:39,780
+It all lands in a sealed tank under
+
+19
+00:00:39,780 --> 00:00:40,179
+the floor.
+
+20
+00:00:40,929 --> 00:00:43,390
+On the ground, there's no thin air, so
+
+21
+00:00:43,390 --> 00:00:44,450
+a blower does the pulling.
+
+22
+00:00:45,215 --> 00:00:48,195
+After landing, a service truck empties the tank
+
+23
+00:00:48,195 --> 00:00:48,695
+at the gate.
+
+24
+00:00:49,375 --> 00:00:51,475
+So that loud whoosh on your next flight,
+
+25
+00:00:51,914 --> 00:00:53,094
+that's air doing the work.

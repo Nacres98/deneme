@@ -1,0 +1,664 @@
+{
+ "total": 35.43000000000001,
+ "scenes": [
+  {
+   "id": "s1",
+   "t0": 0.0,
+   "dur": 3.005,
+   "voice_at": 0.1,
+   "callouts": [],
+   "voice_dur": 2.925,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "bedroom",
+      "style": "box",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.32,
+        "expr": "sleepy",
+        "pose": "idle"
+       }
+      ],
+      "props": [
+       {
+        "kind": "dog",
+        "x": 0.66,
+        "y": 0.9,
+        "s": 2.0,
+        "talk": true
+       }
+      ],
+      "bubble": {
+       "bx": 0.68,
+       "by": 0.3,
+       "text": "Awake?",
+       "kind": "think",
+       "at": 0
+      },
+      "at": [
+       "hear"
+      ],
+      "cam": {
+       "zoom": 1.25,
+       "move": "push",
+       "x": 0.6
+      },
+      "fx": [
+       "sparkle"
+      ],
+      "_t": [
+       1.48
+      ]
+     },
+     "end": 3.005
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "t0": 3.005,
+   "dur": 3.88,
+   "voice_at": 3.105,
+   "callouts": [],
+   "voice_dur": 3.8,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "bedroom",
+      "style": "box",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.32,
+        "expr": "surprised",
+        "pose": "up"
+       }
+      ],
+      "props": [
+       {
+        "kind": "dog",
+        "x": 0.66,
+        "y": 0.9,
+        "s": 2.0,
+        "talk": true,
+        "wag": 2
+       }
+      ],
+      "bubble": {
+       "bx": 0.7,
+       "by": 0.28,
+       "text": "AWAKE?! AWAKE!!",
+       "kind": "shout",
+       "at": 0
+      },
+      "at": [
+       "voice"
+      ],
+      "cam": {
+       "zoom": 1.3,
+       "move": "snap",
+       "x": 0.66
+      },
+      "fx": [
+       "exclaim"
+      ],
+      "_t": [
+       1.2400000000000002
+      ]
+     },
+     "end": 3.88
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "t0": 6.885,
+   "dur": 2.88,
+   "voice_at": 6.985,
+   "callouts": [],
+   "voice_dur": 2.8,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "kitchen",
+      "style": "box",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.3,
+        "expr": "shock",
+        "pose": "facepalm",
+        "from": 0.1
+       }
+      ],
+      "props": [
+       {
+        "kind": "dog",
+        "x": 0.62,
+        "y": 0.9,
+        "s": 2.0,
+        "talk": true
+       }
+      ],
+      "bubble": {
+       "bx": 0.66,
+       "by": 0.3,
+       "text": "blah blah blah",
+       "kind": "say",
+       "at": 0
+      },
+      "at": [
+       "stop"
+      ],
+      "cam": {
+       "zoom": 1.1,
+       "move": "pan",
+       "x0": 0.3,
+       "x": 0.6
+      },
+      "_t": [
+       1.54
+      ]
+     },
+     "end": 2.88
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "t0": 9.765,
+   "dur": 3.63,
+   "voice_at": 9.865,
+   "callouts": [],
+   "voice_dur": 3.55,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "kitchen",
+      "style": "box",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.3,
+        "expr": "smirk",
+        "pose": "hold",
+        "hold": "tray"
+       }
+      ],
+      "props": [
+       {
+        "kind": "dog",
+        "x": 0.6,
+        "y": 0.9,
+        "s": 2.0,
+        "talk": true,
+        "wag": 2.5
+       }
+      ],
+      "bubble": [
+       {
+        "bx": 0.62,
+        "by": 0.28,
+        "text": "BACON?",
+        "kind": "think",
+        "at": 0
+       },
+       {
+        "bx": 0.62,
+        "by": 0.12,
+        "text": "FOR ME!",
+        "kind": "shout",
+        "at": 1
+       }
+      ],
+      "at": [
+       "bacon",
+       "me"
+      ],
+      "cam": {
+       "zoom": 1.35,
+       "move": "push",
+       "x": 0.6
+      },
+      "fx": [
+       "hearts"
+      ],
+      "_t": [
+       1.12,
+       2.1
+      ]
+     },
+     "end": 3.63
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "t0": 13.395,
+   "dur": 3.605,
+   "voice_at": 13.495,
+   "callouts": [],
+   "voice_dur": 3.525,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "street",
+      "style": "box",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.7,
+        "expr": "happy",
+        "pose": "wave",
+        "face": 1,
+        "from": 0.35
+       }
+      ],
+      "props": [
+       {
+        "kind": "dog",
+        "x": 0.22,
+        "y": 0.9,
+        "s": 2.0,
+        "talk": true,
+        "face": 1,
+        "wag": 0.3
+       }
+      ],
+      "bubble": {
+       "bx": 0.26,
+       "by": 0.3,
+       "text": "Coming back??",
+       "kind": "say",
+       "at": 1
+      },
+      "at": [
+       "school",
+       "back"
+      ],
+      "cam": {
+       "zoom": 1.15,
+       "move": "pan",
+       "x0": 0.6,
+       "x": 0.35
+      },
+      "_t": [
+       0.86,
+       2.66
+      ]
+     },
+     "end": 3.605
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "t0": 17.0,
+   "dur": 4.155,
+   "voice_at": 17.1,
+   "callouts": [],
+   "voice_dur": 4.075,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "classroom",
+      "style": "box",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.4,
+        "expr": "worried",
+        "pose": "think"
+       },
+       {
+        "who": "teacher",
+        "x": 0.8,
+        "expr": "talk",
+        "pose": "point",
+        "face": -1
+       }
+      ],
+      "props": [],
+      "bubble": {
+       "bx": 0.4,
+       "by": 0.25,
+       "text": "still gone... still gone...",
+       "kind": "think",
+       "at": 1
+      },
+      "at": [
+       "hear",
+       "Still"
+      ],
+      "cam": {
+       "zoom": 1.3,
+       "move": "push",
+       "x": 0.4
+      },
+      "fx": [
+       "gloom"
+      ],
+      "_t": [
+       1.42,
+       2.3
+      ]
+     },
+     "end": 4.155
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "t0": 21.155,
+   "dur": 1.98,
+   "voice_at": 21.255,
+   "callouts": [],
+   "voice_dur": 1.9,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "street",
+      "style": "box",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.75,
+        "expr": "determined",
+        "pose": "run",
+        "from": 0.05
+       }
+      ],
+      "props": [],
+      "at": [
+       "run"
+      ],
+      "cam": {
+       "zoom": 1.2,
+       "move": "pan",
+       "x0": 0.3,
+       "x": 0.7
+      },
+      "fx": [
+       "speed"
+      ],
+      "_t": [
+       0.48
+      ]
+     },
+     "end": 1.98
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "t0": 23.135,
+   "dur": 3.155,
+   "voice_at": 23.235,
+   "callouts": [],
+   "voice_dur": 3.075,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "kitchen",
+      "style": "box",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.25,
+        "expr": "happy",
+        "pose": "wave"
+       }
+      ],
+      "props": [
+       {
+        "kind": "dog",
+        "x": 0.62,
+        "y": 0.9,
+        "s": 2.0,
+        "talk": true,
+        "wag": 3
+       }
+      ],
+      "bubble": {
+       "bx": 0.64,
+       "by": 0.26,
+       "text": "YOU CAME BACK!!!",
+       "kind": "shout",
+       "at": 0
+      },
+      "at": [
+       "opens"
+      ],
+      "cam": {
+       "zoom": 1.35,
+       "move": "snap",
+       "x": 0.6
+      },
+      "fx": [
+       "exclaim"
+      ],
+      "_t": [
+       0.48
+      ]
+     },
+     "end": 3.1550000000000002
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "t0": 26.29,
+   "dur": 1.78,
+   "voice_at": 26.39,
+   "callouts": [],
+   "voice_dur": 1.7,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "kitchen",
+      "style": "box",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.42,
+        "expr": "love",
+        "pose": "hold"
+       }
+      ],
+      "props": [
+       {
+        "kind": "dog",
+        "x": 0.6,
+        "y": 0.9,
+        "s": 2.0,
+        "talk": true,
+        "wag": 3
+       }
+      ],
+      "at": [
+       "always"
+      ],
+      "cam": {
+       "zoom": 1.45,
+       "move": "push",
+       "x": 0.5
+      },
+      "fx": [
+       "hearts"
+      ],
+      "_t": [
+       0.38
+      ]
+     },
+     "end": 1.78
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "t0": 28.07,
+   "dur": 3.455,
+   "voice_at": 28.17,
+   "callouts": [],
+   "voice_dur": 3.375,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "night",
+      "style": "box",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.4,
+        "expr": "sad",
+        "pose": "sit"
+       }
+      ],
+      "props": [
+       {
+        "kind": "dog",
+        "x": 0.6,
+        "y": 0.9,
+        "s": 1.8,
+        "wag": 0.4
+       }
+      ],
+      "bubble": {
+       "bx": 0.62,
+       "by": 0.3,
+       "text": "...will you come back?",
+       "kind": "think",
+       "at": 0
+      },
+      "at": [
+       "only"
+      ],
+      "cam": {
+       "zoom": 1.2,
+       "move": "push",
+       "x": 0.5
+      },
+      "tint": "night",
+      "_t": [
+       1.38
+      ]
+     },
+     "end": 3.455
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "t0": 31.525,
+   "dur": 3.905,
+   "voice_at": 31.625,
+   "callouts": [],
+   "voice_dur": 3.825,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "bedroom",
+      "style": "box",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.32,
+        "expr": "love",
+        "pose": "idle"
+       }
+      ],
+      "props": [
+       {
+        "kind": "dog",
+        "x": 0.66,
+        "y": 0.9,
+        "s": 2.0,
+        "talk": true,
+        "wag": 2
+       }
+      ],
+      "bubble": {
+       "bx": 0.68,
+       "by": 0.3,
+       "text": "Awake?",
+       "kind": "think",
+       "at": 0
+      },
+      "at": [
+       "awake"
+      ],
+      "cam": {
+       "zoom": 1.25,
+       "move": "push",
+       "x": 0.6
+      },
+      "fx": [
+       "hearts"
+      ],
+      "_t": [
+       1.7200000000000002
+      ]
+     },
+     "end": 3.9050000000000002
+    }
+   ]
+  }
+ ]
+}

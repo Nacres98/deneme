@@ -1,0 +1,19 @@
+{
+ "s01": "You're flying from Tokyo to New York.|cb|/home/user/deneme/channels/runway-logic/voice/narrator_ref.flac|0.5|0.5|0.08|1.0|0",
+ "s02": "Easy. Draw a straight line on the map.|cb|/home/user/deneme/channels/runway-logic/voice/narrator_ref.flac|0.5|0.5|0.08|1.0|0",
+ "s03": "But that straight line is the long way.|cb|/home/user/deneme/channels/runway-logic/voice/narrator_ref.flac|0.5|0.5|0.08|1.0|0",
+ "s04": "Because the Earth isn't flat.|cb|/home/user/deneme/channels/runway-logic/voice/narrator_ref.flac|0.5|0.5|0.08|1.0|0",
+ "s05": "Flat maps stretch everything near the poles.|cb|/home/user/deneme/channels/runway-logic/voice/narrator_ref.flac|0.5|0.5|0.08|1.0|0",
+ "s06": "So you grab a globe and a piece of string.|cb|/home/user/deneme/channels/runway-logic/voice/narrator_ref.flac|0.5|0.5|0.08|1.0|0",
+ "s07": "Stretch it tight between the two cities,|cb|/home/user/deneme/channels/runway-logic/voice/narrator_ref.flac|0.5|0.5|0.08|1.0|0",
+ "s08": "and it bends up toward the North Pole.|cb|/home/user/deneme/channels/runway-logic/voice/narrator_ref.flac|0.5|0.5|0.08|1.0|0",
+ "s09": "That's a great circle: the shortest path on a ball.|cb|/home/user/deneme/channels/runway-logic/voice/narrator_ref.flac|0.5|0.5|0.08|1.0|0",
+ "s10": "Put it back on the flat map,|cb|/home/user/deneme/channels/runway-logic/voice/narrator_ref.flac|0.5|0.5|0.08|1.0|0",
+ "s11": "and the shortest path looks like a giant curve.|cb|/home/user/deneme/channels/runway-logic/voice/narrator_ref.flac|0.5|0.5|0.08|1.0|0",
+ "s12": "Then the jet stream shows up.|cb|/home/user/deneme/channels/runway-logic/voice/narrator_ref.flac|0.5|0.5|0.08|1.0|0",
+ "s13": "Flying east, you bend the route to ride it.|cb|/home/user/deneme/channels/runway-logic/voice/narrator_ref.flac|0.5|0.5|0.08|1.0|0",
+ "s14": "Some airspace is closed, so you bend around that too.|cb|/home/user/deneme/channels/runway-logic/voice/narrator_ref.flac|0.5|0.5|0.08|1.0|0",
+ "s15": "Now your route looks nothing like a straight line.|cb|/home/user/deneme/channels/runway-logic/voice/narrator_ref.flac|0.5|0.5|0.08|1.0|0",
+ "s16": "But it's the fastest way there.|cb|/home/user/deneme/channels/runway-logic/voice/narrator_ref.flac|0.5|0.5|0.08|1.0|0",
+ "s17": "Next flight, watch the map.|cb|/home/user/deneme/channels/runway-logic/voice/narrator_ref.flac|0.5|0.5|0.08|1.0|0"
+}

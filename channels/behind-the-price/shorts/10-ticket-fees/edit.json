@@ -1,0 +1,849 @@
+{
+ "theme": "economy",
+ "brand": "BEHIND THE PRICE",
+ "format": "short",
+ "fps": 30,
+ "voice_draft": {
+  "engine": "kokoro",
+  "voice": "am_fenrir",
+  "speed": 1.08
+ },
+ "music": {
+  "on": true,
+  "db": -26
+ },
+ "pad": 0.06,
+ "subtitles": true,
+ "ambient": true,
+ "max_still": 2.5,
+ "mascot": {
+  "on": false
+ },
+ "title": "Why Did My $80 Ticket Cost $112?",
+ "series": "Why It Costs That",
+ "length_target": [
+  0.4,
+  0.98
+ ],
+ "headline": [
+  [
+   "$80 TICKET.",
+   "w"
+  ],
+  [
+   "WHY $112?",
+   "g"
+  ]
+ ],
+ "callout_skip": [
+  "ticket",
+  "fee"
+ ],
+ "pad_overrides": {},
+ "callouts_numeric": false,
+ "callouts": false,
+ "brand_mark": false,
+ "voice_final_override": {
+  "tempo": 1.0,
+  "gap": 0.08
+ },
+ "sub_fix": {},
+ "scenes": [
+  {
+   "id": "s01",
+   "text": "You sell concert tickets online.",
+   "visual": {
+    "type": "illo",
+    "set": "boxoffice",
+    "zoom": 1.0,
+    "props": [],
+    "people": [
+     {
+      "x": 0.5,
+      "look": "host",
+      "pose": "wave",
+      "expr": "happy",
+      "h": 0.62,
+      "base": 0.97,
+      "live": true
+     }
+    ],
+    "labels": [],
+    "at": [
+     "concert"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.5,
+       "x": 0.5,
+       "y": 0.55
+      },
+      {
+       "t0": 0,
+       "dur": 2.2,
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s02",
+   "text": "So you show the lowest number you can: eighty dollars.",
+   "visual": {
+    "type": "illo",
+    "set": "boxoffice",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "pricetag",
+      "x": 0.5,
+      "y": 0.7,
+      "live": true,
+      "s": 1.3,
+      "val": 80,
+      "label": "TICKET"
+     }
+    ],
+    "people": [
+     {
+      "x": 0.16,
+      "look": "host",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.5,
+      "base": 0.97,
+      "live": true
+     }
+    ],
+    "labels": [
+     {
+      "text": "ONLY $80!",
+      "x": 0.5,
+      "y": 0.12,
+      "style": "burst",
+      "size": 48,
+      "at": 0
+     }
+    ],
+    "at": [
+     "lowest"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      {
+       "t0": 0,
+       "dur": 2.6,
+       "zoom": 1.5,
+       "x": 0.5,
+       "y": 0.6
+      }
+     ]
+    }
+   },
+   "source": "illustrative numbers"
+  },
+  {
+   "id": "s03",
+   "text": "Then at checkout, a service fee shows up.",
+   "visual": {
+    "type": "illo",
+    "set": "boxoffice",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "receipt",
+      "x": 0.62,
+      "y": 0.95,
+      "live": true,
+      "s": 1.25,
+      "items": [
+       [
+        "TICKET",
+        80
+       ],
+       [
+        "SERVICE FEE",
+        20
+       ],
+       [
+        "FACILITY FEE",
+        7
+       ],
+       [
+        "PROCESSING",
+        5
+       ]
+      ],
+      "n": 1,
+      "anim": [
+       {
+        "at": 0,
+        "to": {
+         "n": 2
+        },
+        "dur": 0.6
+       }
+      ]
+     }
+    ],
+    "people": [],
+    "labels": [],
+    "at": [
+     "service"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.8,
+       "x": 0.62,
+       "y": 0.5
+      },
+      {
+       "t0": 0,
+       "dur": 2.2,
+       "zoom": 1.3,
+       "x": 0.62,
+       "y": 0.6
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s04",
+   "text": "Then a facility fee.",
+   "visual": {
+    "type": "illo",
+    "set": "boxoffice",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "receipt",
+      "x": 0.62,
+      "y": 0.95,
+      "live": true,
+      "s": 1.25,
+      "items": [
+       [
+        "TICKET",
+        80
+       ],
+       [
+        "SERVICE FEE",
+        20
+       ],
+       [
+        "FACILITY FEE",
+        7
+       ],
+       [
+        "PROCESSING",
+        5
+       ]
+      ],
+      "n": 2,
+      "anim": [
+       {
+        "at": 0,
+        "to": {
+         "n": 3
+        },
+        "dur": 0.6
+       }
+      ]
+     }
+    ],
+    "people": [],
+    "labels": [],
+    "at": [
+     "facility"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.3,
+       "x": 0.62,
+       "y": 0.6
+      },
+      {
+       "t0": 0,
+       "dur": 1.6,
+       "zoom": 1.6,
+       "x": 0.62,
+       "y": 0.62
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s05",
+   "text": "Then a processing fee.",
+   "visual": {
+    "type": "illo",
+    "set": "boxoffice",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "receipt",
+      "x": 0.62,
+      "y": 0.95,
+      "live": true,
+      "s": 1.25,
+      "items": [
+       [
+        "TICKET",
+        80
+       ],
+       [
+        "SERVICE FEE",
+        20
+       ],
+       [
+        "FACILITY FEE",
+        7
+       ],
+       [
+        "PROCESSING",
+        5
+       ]
+      ],
+      "n": 3,
+      "anim": [
+       {
+        "at": 0,
+        "to": {
+         "n": 4
+        },
+        "dur": 0.6
+       }
+      ]
+     }
+    ],
+    "people": [],
+    "labels": [],
+    "at": [
+     "processing"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.6,
+       "x": 0.62,
+       "y": 0.62
+      },
+      {
+       "t0": 0,
+       "dur": 1.6,
+       "zoom": 1.9,
+       "x": 0.62,
+       "y": 0.7
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s06",
+   "text": "Eighty dollars just became a hundred and twelve.",
+   "visual": {
+    "type": "illo",
+    "set": "boxoffice",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "pricetag",
+      "x": 0.3,
+      "y": 0.7,
+      "live": true,
+      "s": 1.3,
+      "val": 80,
+      "label": "TICKET",
+      "vc": [
+       220,
+       50,
+       50
+      ],
+      "anim": [
+       {
+        "at": 0,
+        "to": {
+         "val": 112
+        },
+        "dur": 1.2
+       }
+      ]
+     },
+     {
+      "kind": "receipt",
+      "x": 0.74,
+      "y": 0.95,
+      "live": true,
+      "s": 1.0,
+      "items": [
+       [
+        "TICKET",
+        80
+       ],
+       [
+        "SERVICE FEE",
+        20
+       ],
+       [
+        "FACILITY FEE",
+        7
+       ],
+       [
+        "PROCESSING",
+        5
+       ]
+      ],
+      "n": 4
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "+40%",
+      "x": 0.3,
+      "y": 0.18,
+      "style": "red",
+      "size": 56,
+      "at": 0
+     }
+    ],
+    "at": [
+     "became"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.9,
+       "x": 0.74,
+       "y": 0.85
+      },
+      {
+       "t0": 0,
+       "dur": 2.4,
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   },
+   "source": "illustrative; our math 112/80"
+  },
+  {
+   "id": "s07",
+   "text": "That trick has a name: drip pricing.",
+   "visual": {
+    "type": "illo",
+    "set": "whiteboard",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "receipt",
+      "x": 0.15,
+      "y": 0.98,
+      "live": true,
+      "s": 0.7,
+      "items": [
+       [
+        "TICKET",
+        80
+       ],
+       [
+        "SERVICE FEE",
+        20
+       ],
+       [
+        "FACILITY FEE",
+        7
+       ],
+       [
+        "PROCESSING",
+        5
+       ]
+      ],
+      "n": 4
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "DRIP PRICING",
+      "x": 0.5,
+      "y": 0.42,
+      "style": "burst",
+      "size": 84,
+      "at": null
+     }
+    ],
+    "at": [
+     "drip"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.4,
+       "x": 0.5,
+       "y": 0.45
+      },
+      {
+       "t0": 0,
+       "dur": 2.0,
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   },
+   "source": "confirmed: FTC"
+  },
+  {
+   "id": "s08",
+   "text": "Hidden fees make prices hard to compare, so honest sellers lose the click.",
+   "visual": {
+    "type": "illo",
+    "set": "boxoffice",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "pricetag",
+      "x": 0.3,
+      "y": 0.7,
+      "live": true,
+      "s": 1.3,
+      "val": 80,
+      "label": "SITE A"
+     },
+     {
+      "kind": "pricetag",
+      "x": 0.72,
+      "y": 0.7,
+      "live": true,
+      "s": 1.3,
+      "val": 105,
+      "label": "SITE B",
+      "color": [
+       200,
+       210,
+       230
+      ]
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "CLICK!",
+      "x": 0.3,
+      "y": 0.18,
+      "style": "burst",
+      "size": 48,
+      "at": 0
+     }
+    ],
+    "at": [
+     "honest"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      {
+       "t0": 0,
+       "dur": 2.4,
+       "zoom": 1.4,
+       "x": 0.35,
+       "y": 0.6
+      }
+     ]
+    }
+   },
+   "source": "confirmed: FTC / Federal Register (reasoning)"
+  },
+  {
+   "id": "s09",
+   "text": "So the government stepped in.",
+   "visual": {
+    "type": "illo",
+    "set": "whiteboard",
+    "zoom": 1.0,
+    "props": [],
+    "people": [],
+    "labels": [
+     {
+      "text": "FTC",
+      "x": 0.5,
+      "y": 0.42,
+      "style": "sign",
+      "size": 110,
+      "at": null
+     }
+    ],
+    "at": [
+     "government"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.6,
+       "x": 0.5,
+       "y": 0.42
+      },
+      {
+       "t0": 0,
+       "dur": 1.8,
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s10",
+   "text": "Since May twelfth, twenty twenty-five, there's a rule for tickets.",
+   "visual": {
+    "type": "illo",
+    "set": "whiteboard",
+    "zoom": 1.0,
+    "props": [],
+    "people": [],
+    "labels": [
+     {
+      "text": "MAY 12, 2025",
+      "x": 0.5,
+      "y": 0.36,
+      "style": "sign",
+      "size": 80,
+      "at": null
+     },
+     {
+      "text": "NEW FTC RULE",
+      "x": 0.5,
+      "y": 0.6,
+      "style": "tag",
+      "size": 50,
+      "at": 0
+     }
+    ],
+    "at": [
+     "rule"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      {
+       "t0": 0,
+       "dur": 2.6,
+       "zoom": 1.3,
+       "x": 0.5,
+       "y": 0.46
+      }
+     ]
+    }
+   },
+   "source": "confirmed: FTC, Federal Register"
+  },
+  {
+   "id": "s11",
+   "text": "The total price, with every required fee, must be shown up front.",
+   "visual": {
+    "type": "illo",
+    "set": "boxoffice",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "pricetag",
+      "x": 0.5,
+      "y": 0.7,
+      "live": true,
+      "s": 1.3,
+      "val": 112,
+      "label": "TOTAL PRICE",
+      "sub": "all required fees in"
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "UP FRONT",
+      "x": 0.5,
+      "y": 0.12,
+      "style": "burst",
+      "size": 50,
+      "at": 0
+     }
+    ],
+    "at": [
+     "total"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.8,
+       "x": 0.5,
+       "y": 0.62
+      },
+      {
+       "t0": 0,
+       "dur": 2.6,
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   },
+   "source": "confirmed: FTC"
+  },
+  {
+   "id": "s12",
+   "text": "But the fees didn't vanish. The rule doesn't cap them.",
+   "visual": {
+    "type": "illo",
+    "set": "boxoffice",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "receipt",
+      "x": 0.5,
+      "y": 0.95,
+      "live": true,
+      "s": 1.25,
+      "items": [
+       [
+        "TICKET",
+        80
+       ],
+       [
+        "SERVICE FEE",
+        20
+       ],
+       [
+        "FACILITY FEE",
+        7
+       ],
+       [
+        "PROCESSING",
+        5
+       ]
+      ],
+      "n": 4
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "NO CAP",
+      "x": 0.82,
+      "y": 0.16,
+      "style": "red",
+      "size": 48,
+      "at": 0
+     }
+    ],
+    "at": [
+     "cap"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      {
+       "t0": 0,
+       "dur": 2.4,
+       "zoom": 1.6,
+       "x": 0.5,
+       "y": 0.62
+      }
+     ]
+    }
+   },
+   "source": "confirmed: FTC FAQ"
+  },
+  {
+   "id": "s13",
+   "text": "So when the first price you see looks higher, that's the real one.",
+   "visual": {
+    "type": "illo",
+    "set": "boxoffice",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "pricetag",
+      "x": 0.58,
+      "y": 0.7,
+      "live": true,
+      "s": 1.3,
+      "val": 112,
+      "label": "TICKET"
+     }
+    ],
+    "people": [
+     {
+      "x": 0.18,
+      "look": "host",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.5,
+      "base": 0.97,
+      "live": true
+     }
+    ],
+    "labels": [
+     {
+      "text": "THE REAL PRICE",
+      "x": 0.55,
+      "y": 0.12,
+      "style": "burst",
+      "size": 46,
+      "at": 0
+     }
+    ],
+    "at": [
+     "real"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.6,
+       "x": 0.58,
+       "y": 0.65
+      },
+      {
+       "t0": 0,
+       "dur": 2.6,
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

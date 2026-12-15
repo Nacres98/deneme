@@ -32,6 +32,13 @@ His own pages could not be opened from this container. These points come from pu
   - keep the same diagram across scenes and continue its state, so the cut feels like one continuous shot;
   - people are `live` (they breathe).
   Reference: `runway-logic/shorts/09-window-hole/edit.json`.
+- **Escalation story format (user feedback 2026-12-15, ref `knowledge/videos/finleyfinn_secure_bank.md`):** tell the
+  explainer as "You are building X": problem → your fix → a new problem (or a rival's smarter trick) → better fix, 4–6 rounds,
+  then the payoff line that loops back to the first shot. Each fix is one sourced fact. Rules:
+  - a new shot every ~2 s (one scene per clause; `pad` ≤ 0.08); same world, new camera angle, camera always moving;
+  - narration fast and deadpan (target 190–215 wpm), 2nd person from the first word;
+  - one recurring character per channel (the narrator, or a rival) with a fixed look;
+  - only tiny labels/counters on screen; the props carry the information.
 - **No outro**, no "subscribe" at the end; subscribing goes in the pinned comment. The last frame cuts straight into the first.
 - **Captions** are big and centred low. On-screen text is at most 6 words at a time.
 - **Series names** make each channel recognisable:

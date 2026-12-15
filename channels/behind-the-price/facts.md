@@ -143,3 +143,19 @@ All CPI series are BLS CPI-U, US city average. FRED pages are copies of the BLS 
 |---|---|---|
 | Under 21 CFR 100.100 a food is misbranded if its container is filled so as to be misleading; empty space with no function is "nonfunctional slack-fill" | confirmed (federal regulation; text read via search results, eCFR/Cornell not reachable from here) | https://www.law.cornell.edu/cfr/text/21/100.100 |
 | Slack-fill is allowed when it has a reason, e.g. protecting the contents, the needs of the filling machines, and unavoidable product settling during shipping and handling | confirmed (same rule's exceptions) | https://www.law.cornell.edu/cfr/text/21/100.100 ; https://www.packworld.com/home/blog/13373614/usually-packages-are-filled-that-way-for-good-and-lawful-reasons |
+
+## Shrinkflation (Short 09)
+| Fact | Label | Source |
+|---|---|---|
+| BLS computes an effective price per ounce (price ÷ size), so a smaller package at the same price counts as a price increase in the CPI (BLS example: 64 oz → 60 oz at the same price = +6.7% per ounce) | confirmed (BLS) | https://www.bls.gov/opub/btn/volume-12/measuring-shrinkflation-and-its-impact-on-inflation.htm |
+| Snacks, candy, paper goods and cleaning products are among the most downsized categories | reported (NPR citing BLS) | https://www.npr.org/2022/06/08/1103766334/shrinkflation-globally-manufacturers-shrink-package-sizes |
+| Shrinking the package lets a higher price "hide in plain sight" because shoppers notice price tags more than sizes; check unit prices | reported (NPR) | https://www.npr.org/2022/06/08/1103766334/shrinkflation-globally-manufacturers-shrink-package-sizes ; https://www.wusf.org/2024-07-09/how-to-fight-shrinkflation-pay-attention-to-unit-prices-at-grocery-stores |
+| Example: 10 oz → 9 oz at the same price = 10/9 − 1 ≈ +11% per ounce | our math (illustrative numbers) | — |
+
+## Ticket fees (Short 10)
+| Fact | Label | Source |
+|---|---|---|
+| FTC Rule on Unfair or Deceptive Fees (16 CFR Part 464), effective May 12, 2025: live-event tickets and short-term lodging must show the total price (all mandatory fees) up front; it covers resellers and platforms | confirmed (FTC / Federal Register) | https://www.govinfo.gov/content/pkg/FR-2025-01-10/html/2024-30293.htm ; https://www.ftc.gov/business-guidance/resources/rule-unfair-or-deceptive-fees-frequently-asked-questions |
+| The rule does not ban or cap fees; optional add-ons can be left out of the total | confirmed (FTC FAQ) | https://www.ftc.gov/business-guidance/resources/rule-unfair-or-deceptive-fees-frequently-asked-questions |
+| FTC reasoning: hidden (drip) fees stop consumers comparing prices and undercut businesses that quote honest total prices; the rule does not ban any fee or pricing strategy | confirmed (FTC / Federal Register) | https://www.govinfo.gov/content/pkg/FR-2025-01-10/html/2024-30293.htm ; https://www.ftc.gov/news-events/news/press-releases/2024/12/federal-trade-commission-announces-bipartisan-rule-banning-junk-ticket-hotel-fees ; https://www.ftc.gov/news-events/news/press-releases/2025/05/ftc-rule-unfair-or-deceptive-fees-take-effect-may-12-2025 |
+| $80 ticket → $112 at checkout | illustrative example | — |

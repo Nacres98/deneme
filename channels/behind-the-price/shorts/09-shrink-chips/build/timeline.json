@@ -1,0 +1,1064 @@
+{
+ "total": 39.364999999999995,
+ "scenes": [
+  {
+   "id": "s01",
+   "t0": 0.0,
+   "dur": 3.71,
+   "voice_at": 0.1,
+   "callouts": [],
+   "voice_dur": 3.65,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "grocery",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "chips",
+        "x": 0.42,
+        "y": 0.92,
+        "live": true,
+        "s": 1.6,
+        "oz": 10,
+        "fill": 0.85,
+        "size": 1.0
+       },
+       {
+        "kind": "pricetag",
+        "x": 0.8,
+        "y": 0.55,
+        "live": true,
+        "s": 0.9,
+        "val": 4,
+        "label": "PRICE"
+       }
+      ],
+      "people": [
+       {
+        "x": 0.14,
+        "look": "host",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.5,
+        "base": 0.97,
+        "live": true
+       }
+      ],
+      "labels": [],
+      "at": [
+       "four"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.7,
+         "x": 0.42,
+         "y": 0.6
+        },
+        {
+         "t0": 0,
+         "dur": 2.6,
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        }
+       ]
+      },
+      "_t": [
+       null
+      ]
+     },
+     "end": 3.71
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "t0": 3.71,
+   "dur": 2.935,
+   "voice_at": 3.81,
+   "callouts": [],
+   "voice_dur": 2.875,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "grocery",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "chips",
+        "x": 0.42,
+        "y": 0.92,
+        "live": true,
+        "s": 1.6,
+        "oz": 10,
+        "fill": 0.85,
+        "size": 1.0
+       },
+       {
+        "kind": "pricetag",
+        "x": 0.8,
+        "y": 0.55,
+        "live": true,
+        "s": 0.9,
+        "val": 4,
+        "label": "PRICE"
+       },
+       {
+        "kind": "pricetag",
+        "x": 0.8,
+        "y": 0.95,
+        "live": true,
+        "s": 0.9,
+        "val": 2,
+        "label": "YOUR COST",
+        "vc": [
+         220,
+         50,
+         50
+        ],
+        "anim": [
+         {
+          "t0": 0.2,
+          "at": null,
+          "to": {
+           "val": 3
+          },
+          "dur": 1.6
+         }
+        ]
+       }
+      ],
+      "people": [],
+      "labels": [
+       {
+        "text": "COSTS UP",
+        "x": 0.5,
+        "y": 0.1,
+        "style": "red",
+        "size": 44,
+        "at": 0
+       }
+      ],
+      "at": [
+       "cost"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        },
+        {
+         "t0": 0,
+         "dur": 2.4,
+         "zoom": 1.3,
+         "x": 0.6,
+         "y": 0.6
+        }
+       ]
+      },
+      "_t": [
+       1.7000000000000002
+      ]
+     },
+     "end": 2.935
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "t0": 6.645,
+   "dur": 2.985,
+   "voice_at": 6.745,
+   "callouts": [],
+   "voice_dur": 2.925,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "grocery",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "chips",
+        "x": 0.42,
+        "y": 0.92,
+        "live": true,
+        "s": 1.6,
+        "oz": 10,
+        "fill": 0.85,
+        "size": 1.0
+       },
+       {
+        "kind": "pricetag",
+        "x": 0.8,
+        "y": 0.55,
+        "live": true,
+        "s": 0.9,
+        "val": 4,
+        "label": "PRICE",
+        "anim": [
+         {
+          "t0": 0.2,
+          "at": null,
+          "to": {
+           "val": 5
+          },
+          "dur": 0.8
+         }
+        ]
+       }
+      ],
+      "people": [],
+      "labels": [
+       {
+        "text": "THEY NOTICE",
+        "x": 0.8,
+        "y": 0.12,
+        "style": "burst",
+        "size": 42,
+        "at": 0
+       }
+      ],
+      "at": [
+       "notice"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.3,
+         "x": 0.65,
+         "y": 0.55
+        },
+        {
+         "t0": 0,
+         "dur": 2.2,
+         "zoom": 1.9,
+         "x": 0.8,
+         "y": 0.45
+        }
+       ]
+      },
+      "_t": [
+       1.44
+      ]
+     },
+     "end": 2.985
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "t0": 9.63,
+   "dur": 2.385,
+   "voice_at": 9.73,
+   "callouts": [],
+   "voice_dur": 2.325,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "grocery",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "chips",
+        "x": 0.42,
+        "y": 0.92,
+        "live": true,
+        "s": 1.6,
+        "oz": 10,
+        "fill": 0.85,
+        "size": 1.0,
+        "anim": [
+         {
+          "at": 0,
+          "to": {
+           "size": 0.88,
+           "fill": 0.7
+          },
+          "dur": 1.4
+         }
+        ]
+       },
+       {
+        "kind": "pricetag",
+        "x": 0.8,
+        "y": 0.55,
+        "live": true,
+        "s": 0.9,
+        "val": 4,
+        "label": "PRICE"
+       }
+      ],
+      "people": [],
+      "labels": [],
+      "at": [
+       "shrink"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.9,
+         "x": 0.8,
+         "y": 0.45
+        },
+        {
+         "t0": 0,
+         "dur": 1.6,
+         "zoom": 1.2,
+         "x": 0.5,
+         "y": 0.6
+        }
+       ]
+      },
+      "_t": [
+       1.1
+      ]
+     },
+     "end": 2.3850000000000002
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "t0": 12.015,
+   "dur": 1.96,
+   "voice_at": 12.115,
+   "callouts": [],
+   "voice_dur": 1.9,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "grocery",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "chips",
+        "x": 0.5,
+        "y": 0.92,
+        "live": true,
+        "s": 1.6,
+        "oz": 10,
+        "fill": 0.7,
+        "size": 0.88,
+        "anim": [
+         {
+          "at": 0,
+          "to": {
+           "oz": 9
+          },
+          "dur": 0.8
+         }
+        ]
+       }
+      ],
+      "people": [],
+      "labels": [],
+      "at": [
+       "nine"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.4,
+         "x": 0.5,
+         "y": 0.7
+        },
+        {
+         "t0": 0,
+         "dur": 2.0,
+         "zoom": 2.4,
+         "x": 0.5,
+         "y": 0.86
+        }
+       ]
+      },
+      "_t": [
+       null
+      ]
+     },
+     "end": 1.96
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "t0": 13.975,
+   "dur": 2.36,
+   "voice_at": 14.075,
+   "callouts": [],
+   "voice_dur": 2.3,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "grocery",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "chips",
+        "x": 0.36,
+        "y": 0.92,
+        "live": true,
+        "s": 1.6,
+        "oz": 9,
+        "fill": 0.7,
+        "size": 0.88
+       },
+       {
+        "kind": "pricetag",
+        "x": 0.74,
+        "y": 0.55,
+        "live": true,
+        "s": 0.9,
+        "val": 4,
+        "label": "PRICE"
+       }
+      ],
+      "people": [],
+      "labels": [
+       {
+        "text": "SAME PRICE",
+        "x": 0.74,
+        "y": 0.14,
+        "style": "sign",
+        "size": 40,
+        "at": 0
+       }
+      ],
+      "at": [
+       "Fewer"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 2.0,
+         "x": 0.4,
+         "y": 0.8
+        },
+        {
+         "t0": 0,
+         "dur": 2.2,
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        }
+       ]
+      },
+      "_t": [
+       0.7999999999999999
+      ]
+     },
+     "end": 2.36
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "t0": 16.335,
+   "dur": 1.96,
+   "voice_at": 16.435,
+   "callouts": [],
+   "voice_dur": 1.9,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "grocery",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "chips",
+        "x": 0.5,
+        "y": 0.92,
+        "live": true,
+        "s": 1.6,
+        "oz": 9,
+        "fill": 0.7,
+        "size": 0.88
+       }
+      ],
+      "people": [],
+      "labels": [
+       {
+        "text": "SHRINKFLATION",
+        "x": 0.5,
+        "y": 0.14,
+        "style": "burst",
+        "size": 52,
+        "at": 0
+       }
+      ],
+      "at": [
+       "shrinkflation"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        },
+        {
+         "t0": 0,
+         "dur": 2.0,
+         "zoom": 1.3,
+         "x": 0.5,
+         "y": 0.45
+        }
+       ]
+      },
+      "_t": [
+       0.64
+      ]
+     },
+     "end": 1.96
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "t0": 18.295,
+   "dur": 2.86,
+   "voice_at": 18.395,
+   "callouts": [],
+   "voice_dur": 2.8,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "grocery",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "chips",
+        "x": 0.25,
+        "y": 0.92,
+        "live": true,
+        "s": 1.6,
+        "oz": 9,
+        "fill": 0.85,
+        "size": 0.88
+       },
+       {
+        "kind": "chips",
+        "x": 0.5,
+        "y": 0.92,
+        "live": true,
+        "s": 1.6,
+        "oz": 7,
+        "fill": 0.85,
+        "size": 0.8,
+        "color": [
+         60,
+         120,
+         210
+        ],
+        "name": "WAVY"
+       },
+       {
+        "kind": "chips",
+        "x": 0.75,
+        "y": 0.92,
+        "live": true,
+        "s": 1.6,
+        "oz": 8,
+        "fill": 0.85,
+        "size": 0.84,
+        "color": [
+         60,
+         170,
+         90
+        ],
+        "name": "SALTY"
+       }
+      ],
+      "people": [],
+      "labels": [],
+      "at": [
+       "Snacks"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.6,
+         "x": 0.25,
+         "y": 0.65
+        },
+        {
+         "t0": 0,
+         "dur": 2.6,
+         "zoom": 1.3,
+         "x": 0.7,
+         "y": 0.65
+        }
+       ]
+      },
+      "_t": [
+       0.0
+      ]
+     },
+     "end": 2.86
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "t0": 21.155,
+   "dur": 2.06,
+   "voice_at": 21.255,
+   "callouts": [],
+   "voice_dur": 2.0,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "whiteboard",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "chips",
+        "x": 0.2,
+        "y": 0.95,
+        "live": true,
+        "s": 1.6,
+        "oz": 9,
+        "fill": 0.85,
+        "size": 0.7
+       }
+      ],
+      "people": [],
+      "labels": [
+       {
+        "text": "BUREAU OF LABOR STATISTICS",
+        "x": 0.5,
+        "y": 0.4,
+        "style": "sign",
+        "size": 54,
+        "at": 0
+       }
+      ],
+      "at": [
+       "fooled"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.5,
+         "x": 0.5,
+         "y": 0.6
+        },
+        {
+         "t0": 0,
+         "dur": 2.0,
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        }
+       ]
+      },
+      "_t": [
+       1.08
+      ]
+     },
+     "end": 2.06
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "t0": 23.215,
+   "dur": 2.935,
+   "voice_at": 23.315,
+   "callouts": [],
+   "voice_dur": 2.875,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "whiteboard",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "chips",
+        "x": 0.2,
+        "y": 0.95,
+        "live": true,
+        "s": 1.6,
+        "oz": 9,
+        "fill": 0.85,
+        "size": 0.7
+       }
+      ],
+      "people": [],
+      "labels": [
+       {
+        "text": "PRICE \u00f7 OUNCES",
+        "x": 0.5,
+        "y": 0.42,
+        "style": "sign",
+        "size": 84,
+        "at": 0
+       }
+      ],
+      "at": [
+       "divides"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        },
+        {
+         "t0": 0,
+         "dur": 2.4,
+         "zoom": 1.35,
+         "x": 0.5,
+         "y": 0.45
+        }
+       ]
+      },
+      "_t": [
+       0.92
+      ]
+     },
+     "end": 2.935
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "t0": 26.15,
+   "dur": 4.41,
+   "voice_at": 26.25,
+   "callouts": [],
+   "voice_dur": 4.35,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "whiteboard",
+      "zoom": 1.0,
+      "props": [],
+      "people": [],
+      "labels": [
+       {
+        "text": "+11% PER OUNCE",
+        "x": 0.5,
+        "y": 0.42,
+        "style": "burst",
+        "size": 80,
+        "at": 0
+       },
+       {
+        "text": "our math: 10 \u00f7 9",
+        "x": 0.5,
+        "y": 0.7,
+        "style": "tag",
+        "size": 40,
+        "at": 0
+       }
+      ],
+      "at": [
+       "same"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.35,
+         "x": 0.5,
+         "y": 0.45
+        },
+        {
+         "t0": 0,
+         "dur": 2.6,
+         "zoom": 1.7,
+         "x": 0.5,
+         "y": 0.5
+        }
+       ]
+      },
+      "_t": [
+       1.1800000000000002
+      ]
+     },
+     "end": 4.409999999999999
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "t0": 30.56,
+   "dur": 2.51,
+   "voice_at": 30.66,
+   "callouts": [],
+   "voice_dur": 2.45,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "grocery",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "unittag",
+        "x": 0.5,
+        "y": 0.8,
+        "live": true,
+        "s": 1.8,
+        "price": "4.00",
+        "per": 0.444,
+        "hl": 0
+       }
+      ],
+      "people": [
+       {
+        "x": 0.16,
+        "look": "host",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.5,
+        "base": 0.97,
+        "live": true
+       }
+      ],
+      "labels": [],
+      "at": [
+       "two"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        },
+        {
+         "t0": 0,
+         "dur": 2.2,
+         "zoom": 1.4,
+         "x": 0.5,
+         "y": 0.65
+        }
+       ]
+      },
+      "_t": [
+       1.2800000000000002
+      ]
+     },
+     "end": 2.5100000000000002
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "t0": 33.07,
+   "dur": 3.485,
+   "voice_at": 33.17,
+   "callouts": [],
+   "voice_dur": 3.425,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "grocery",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "unittag",
+        "x": 0.5,
+        "y": 0.8,
+        "live": true,
+        "s": 1.8,
+        "price": "4.00",
+        "per": 0.444,
+        "hl": 0,
+        "anim": [
+         {
+          "at": 0,
+          "to": {
+           "hl": 1
+          },
+          "dur": 0.6
+         }
+        ]
+       }
+      ],
+      "people": [],
+      "labels": [],
+      "at": [
+       "unit"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.4,
+         "x": 0.5,
+         "y": 0.65
+        },
+        {
+         "t0": 0,
+         "dur": 2.4,
+         "zoom": 1.9,
+         "x": 0.5,
+         "y": 0.72
+        }
+       ]
+      },
+      "_t": [
+       2.26
+      ]
+     },
+     "end": 3.485
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "t0": 36.555,
+   "dur": 2.81,
+   "voice_at": 36.655,
+   "callouts": [],
+   "voice_dur": 2.75,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "grocery",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "chips",
+        "x": 0.42,
+        "y": 0.92,
+        "live": true,
+        "s": 1.6,
+        "oz": 9,
+        "fill": 0.7,
+        "size": 0.88
+       },
+       {
+        "kind": "pricetag",
+        "x": 0.8,
+        "y": 0.55,
+        "live": true,
+        "s": 0.9,
+        "val": 4,
+        "label": "PRICE"
+       }
+      ],
+      "people": [
+       {
+        "x": 0.14,
+        "look": "host",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.5,
+        "base": 0.97,
+        "live": true
+       }
+      ],
+      "labels": [
+       {
+        "text": "CHECK THE OUNCES",
+        "x": 0.5,
+        "y": 0.1,
+        "style": "burst",
+        "size": 44,
+        "at": 0
+       }
+      ],
+      "at": [
+       "ounces"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.6,
+         "x": 0.45,
+         "y": 0.75
+        },
+        {
+         "t0": 0,
+         "dur": 2.2,
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        }
+       ]
+      },
+      "_t": [
+       1.7400000000000002
+      ]
+     },
+     "end": 2.81
+    }
+   ]
+  }
+ ]
+}

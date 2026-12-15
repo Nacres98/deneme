@@ -1,0 +1,75 @@
+1
+00:00:00,100 --> 00:00:01,700
+You sell concert tickets online.
+
+2
+00:00:02,384 --> 00:00:04,144
+So you show the lowest number you can,
+
+3
+00:00:04,365 --> 00:00:04,644
+$80.
+
+4
+00:00:05,644 --> 00:00:07,604
+Then at checkout a service fee shows up.
+
+5
+00:00:08,130 --> 00:00:09,170
+Than a facility fee.
+
+6
+00:00:09,839 --> 00:00:10,900
+Than a processing fee.
+
+7
+00:00:11,550 --> 00:00:13,610
+$80 just became $112.
+
+8
+00:00:14,435 --> 00:00:16,234
+That trick has a name drip pricing.
+
+9
+00:00:16,969 --> 00:00:19,149
+It and fees make prices hard to compare,
+
+10
+00:00:19,509 --> 00:00:21,169
+so honest sellers lose the click.
+
+11
+00:00:21,829 --> 00:00:23,250
+So the government stepped in.
+
+12
+00:00:23,765 --> 00:00:26,565
+Since May 12, 2025, there's a rule for
+
+13
+00:00:26,565 --> 00:00:26,885
+tickets.
+
+14
+00:00:27,600 --> 00:00:30,120
+The total price with every required fee must
+
+15
+00:00:30,120 --> 00:00:31,000
+be shown up front.
+
+16
+00:00:31,660 --> 00:00:33,020
+But the fees didn't vanish.
+
+17
+00:00:33,280 --> 00:00:34,420
+The rule doesn't cap them.
+
+18
+00:00:34,994 --> 00:00:36,695
+So when the first price you see looks
+
+19
+00:00:36,695 --> 00:00:38,134
+higher, that's the real one.

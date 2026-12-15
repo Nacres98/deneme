@@ -1,0 +1,562 @@
+{
+ "theme": "story",
+ "brand": "PLOT TWIST YOU",
+ "format": "short",
+ "fps": 30,
+ "voice_draft": {
+  "engine": "kokoro",
+  "voice": "af_heart",
+  "speed": 1.08
+ },
+ "music": {
+  "on": true,
+  "db": -26
+ },
+ "pad": 0.08,
+ "subtitles": true,
+ "ambient": false,
+ "max_still": 2.5,
+ "mascot": {
+  "on": false
+ },
+ "series": "What If YOU\u2026",
+ "length_target": [
+  0.4,
+  0.98
+ ],
+ "callouts_numeric": false,
+ "callouts": false,
+ "brand_mark": false,
+ "callout_skip": [],
+ "title": "What If a New Door Appeared in Your House?",
+ "headline": [
+  [
+   "A NEW DOOR.",
+   "w"
+  ],
+  [
+   "IT WASN'T THERE YESTERDAY.",
+   "y"
+  ]
+ ],
+ "scenes": [
+  {
+   "id": "s1",
+   "text": "What if you woke up, and there was a new door in your bedroom?",
+   "visual": {
+    "type": "shot",
+    "set": "bedroom",
+    "style": "box",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.25,
+      "expr": "surprised",
+      "pose": "idle",
+      "from": 0.05
+     }
+    ],
+    "props": [
+     {
+      "kind": "door",
+      "x": 0.8,
+      "y": 0.9,
+      "s": 3.2
+     }
+    ],
+    "at": [
+     "door"
+    ],
+    "cam": {
+     "zoom": 1.3,
+     "move": "push",
+     "x": 0.6
+    },
+    "fx": [
+     "gasp"
+    ]
+   }
+  },
+  {
+   "id": "s2",
+   "text": "It was not there yesterday. You checked.",
+   "visual": {
+    "type": "shot",
+    "set": "bedroom",
+    "style": "box",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.3,
+      "expr": "worried",
+      "pose": "think"
+     }
+    ],
+    "props": [
+     {
+      "kind": "door",
+      "x": 0.8,
+      "y": 0.9,
+      "s": 3.2
+     }
+    ],
+    "bubble": {
+     "who": 0,
+     "text": "Was it?",
+     "kind": "think",
+     "at": 0
+    },
+    "at": [
+     "yesterday"
+    ],
+    "cam": {
+     "zoom": 1.2,
+     "move": "pan",
+     "x0": 0.3,
+     "x": 0.6
+    }
+   }
+  },
+  {
+   "id": "s3",
+   "text": "You tell your mom. She says it's always been there.",
+   "visual": {
+    "type": "shot",
+    "set": "kitchen",
+    "style": "box",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.3,
+      "expr": "shock",
+      "pose": "point"
+     },
+     {
+      "who": "mom",
+      "x": 0.68,
+      "expr": "happy",
+      "pose": "idle",
+      "face": -1
+     }
+    ],
+    "props": [],
+    "bubble": {
+     "who": 1,
+     "text": "It's always been there, honey.",
+     "kind": "say",
+     "at": 1
+    },
+    "at": [
+     "mom",
+     "always"
+    ],
+    "cam": {
+     "zoom": 1.15,
+     "move": "pan",
+     "x0": 0.3,
+     "x": 0.65
+    }
+   }
+  },
+  {
+   "id": "s4",
+   "text": "That night, you hear a knock. From the other side.",
+   "visual": {
+    "type": "shot",
+    "set": "bedroom",
+    "style": "box",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.25,
+      "expr": "scared",
+      "pose": "idle"
+     }
+    ],
+    "props": [
+     {
+      "kind": "door",
+      "x": 0.8,
+      "y": 0.9,
+      "s": 3.2,
+      "knock": [
+       0.6,
+       1.2,
+       1.8
+      ]
+     }
+    ],
+    "bubble": {
+     "bx": 0.7,
+     "by": 0.25,
+     "text": "KNOCK KNOCK",
+     "kind": "shout",
+     "at": 0
+    },
+    "at": [
+     "knock"
+    ],
+    "cam": {
+     "zoom": 1.4,
+     "move": "snap",
+     "x": 0.62
+    },
+    "fx": [
+     "exclaim"
+    ],
+    "tint": "night"
+   }
+  },
+  {
+   "id": "s5",
+   "text": "You put your ear to the door.",
+   "visual": {
+    "type": "shot",
+    "set": "bedroom",
+    "style": "box",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.6,
+      "expr": "scared",
+      "pose": "idle",
+      "face": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "door",
+      "x": 0.8,
+      "y": 0.9,
+      "s": 3.2
+     }
+    ],
+    "at": [
+     "ear"
+    ],
+    "cam": {
+     "zoom": 1.6,
+     "move": "push",
+     "x": 0.55,
+     "y": 0.5
+    },
+    "tint": "night"
+   }
+  },
+  {
+   "id": "s6",
+   "text": "Someone whispers your name. In your own voice.",
+   "visual": {
+    "type": "shot",
+    "set": "bedroom",
+    "style": "box",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.6,
+      "expr": "shock",
+      "pose": "up"
+     }
+    ],
+    "props": [
+     {
+      "kind": "door",
+      "x": 0.8,
+      "y": 0.9,
+      "s": 3.2,
+      "knock": [
+       0.4
+      ]
+     }
+    ],
+    "bubble": {
+     "bx": 0.68,
+     "by": 0.28,
+     "text": "...it's me.",
+     "kind": "say",
+     "at": 0
+    },
+    "at": [
+     "whispers"
+    ],
+    "cam": {
+     "zoom": 1.7,
+     "move": "snap",
+     "x": 0.55
+    },
+    "fx": [
+     "gasp"
+    ],
+    "tint": "night"
+   }
+  },
+  {
+   "id": "s7",
+   "text": "You open it.",
+   "visual": {
+    "type": "shot",
+    "set": "bedroom",
+    "style": "box",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.3,
+      "expr": "determined",
+      "pose": "idle"
+     }
+    ],
+    "props": [
+     {
+      "kind": "door",
+      "x": 0.8,
+      "y": 0.9,
+      "s": 3.2,
+      "open_t": 0.3
+     }
+    ],
+    "at": [
+     "open"
+    ],
+    "cam": {
+     "zoom": 1.25,
+     "move": "push",
+     "x": 0.6
+    },
+    "fx": [
+     "sparkle"
+    ],
+    "tint": "night"
+   }
+  },
+  {
+   "id": "s8",
+   "text": "On the other side is your bedroom. And you. One day older.",
+   "visual": {
+    "type": "shot",
+    "set": "bedroom",
+    "style": "box",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.3,
+      "expr": "shock",
+      "pose": "idle"
+     },
+     {
+      "who": "kai",
+      "x": 0.72,
+      "expr": "smirk",
+      "pose": "wave",
+      "face": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "door",
+      "x": 0.56,
+      "y": 0.9,
+      "s": 3.2,
+      "open": 1.0
+     }
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "Hey. It's tomorrow.",
+     "kind": "say",
+     "at": 1
+    },
+    "at": [
+     "bedroom",
+     "older"
+    ],
+    "cam": {
+     "zoom": 1.2,
+     "move": "pan",
+     "x0": 0.35,
+     "x": 0.65
+    },
+    "fx": [
+     "sparkle"
+    ]
+   }
+  },
+  {
+   "id": "s9",
+   "text": "Tomorrow-you says just one thing: Don't let Mom close the door.",
+   "visual": {
+    "type": "shot",
+    "set": "bedroom",
+    "style": "box",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.3,
+      "expr": "worried",
+      "pose": "idle"
+     },
+     {
+      "who": "kai",
+      "x": 0.72,
+      "expr": "determined",
+      "pose": "point",
+      "face": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "door",
+      "x": 0.56,
+      "y": 0.9,
+      "s": 3.2,
+      "open": 1.0
+     }
+    ],
+    "bubble": {
+     "who": 1,
+     "text": "Don't let Mom close it.",
+     "kind": "shout",
+     "at": 1
+    },
+    "at": [
+     "one",
+     "close"
+    ],
+    "cam": {
+     "zoom": 1.35,
+     "move": "push",
+     "x": 0.65
+    }
+   }
+  },
+  {
+   "id": "s10",
+   "text": "Then, behind you, footsteps.",
+   "visual": {
+    "type": "shot",
+    "set": "bedroom",
+    "style": "box",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.45,
+      "expr": "scared",
+      "pose": "idle",
+      "face": -1
+     },
+     {
+      "who": "mom",
+      "x": 0.16,
+      "from": -0.1,
+      "walk_at": 0,
+      "expr": "normal",
+      "pose": "idle"
+     }
+    ],
+    "props": [
+     {
+      "kind": "door",
+      "x": 0.8,
+      "y": 0.9,
+      "s": 3.2,
+      "open": 1.0
+     }
+    ],
+    "at": [
+     "footsteps"
+    ],
+    "cam": {
+     "zoom": 1.2,
+     "move": "pan",
+     "x0": 0.6,
+     "x": 0.3
+    },
+    "fx": [
+     "exclaim"
+    ],
+    "tint": "night"
+   }
+  },
+  {
+   "id": "s11",
+   "text": "And you hear the door click shut.",
+   "visual": {
+    "type": "shot",
+    "set": "bedroom",
+    "style": "box",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.3,
+      "expr": "shock",
+      "pose": "up"
+     }
+    ],
+    "props": [
+     {
+      "kind": "door",
+      "x": 0.8,
+      "y": 0.9,
+      "s": 3.2,
+      "open": 0.0,
+      "knock": [
+       0.8
+      ]
+     }
+    ],
+    "bubble": {
+     "bx": 0.8,
+     "by": 0.25,
+     "text": "CLICK",
+     "kind": "shout",
+     "at": 0
+    },
+    "at": [
+     "click"
+    ],
+    "cam": {
+     "zoom": 1.5,
+     "move": "snap",
+     "x": 0.62
+    },
+    "tint": "night"
+   }
+  },
+  {
+   "id": "s12",
+   "text": "Next morning, there's a new door in your bedroom.",
+   "visual": {
+    "type": "shot",
+    "set": "bedroom",
+    "style": "box",
+    "chars": [
+     {
+      "who": "kai",
+      "x": 0.25,
+      "expr": "surprised",
+      "pose": "idle",
+      "from": 0.05
+     }
+    ],
+    "props": [
+     {
+      "kind": "door",
+      "x": 0.8,
+      "y": 0.9,
+      "s": 3.2
+     }
+    ],
+    "at": [
+     "new"
+    ],
+    "cam": {
+     "zoom": 1.3,
+     "move": "push",
+     "x": 0.6
+    },
+    "fx": [
+     "gasp"
+    ]
+   }
+  }
+ ]
+}

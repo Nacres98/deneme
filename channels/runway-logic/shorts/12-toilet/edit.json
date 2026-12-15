@@ -1,0 +1,919 @@
+{
+ "theme": "aviation",
+ "brand": "RUNWAY LOGIC",
+ "format": "short",
+ "fps": 30,
+ "voice_draft": {
+  "engine": "kokoro",
+  "voice": "am_michael",
+  "speed": 1.1
+ },
+ "music": {
+  "on": true,
+  "db": -26
+ },
+ "pad": 0.06,
+ "subtitles": true,
+ "ambient": true,
+ "max_still": 2.5,
+ "mascot": {
+  "on": false
+ },
+ "sfx_pack": "aviation",
+ "title": "Where Does It Go When You Flush on a Plane?",
+ "series": "Plane Secrets",
+ "length_target": [
+  0.4,
+  0.98
+ ],
+ "headline": [
+  [
+   "THAT WHOOSH",
+   "w"
+  ],
+  [
+   "ISN'T WATER",
+   "g"
+  ]
+ ],
+ "callout_skip": [
+  "toilet",
+  "plane"
+ ],
+ "pad_overrides": {},
+ "callouts_numeric": false,
+ "callouts": false,
+ "brand_mark": false,
+ "voice_final_override": {
+  "tempo": 1.0,
+  "gap": 0.08
+ },
+ "sub_fix": {},
+ "scenes": [
+  {
+   "id": "s01",
+   "text": "You're designing the toilet for a plane.",
+   "visual": {
+    "type": "illo",
+    "set": "cabin",
+    "zoom": 1.0,
+    "props": [],
+    "people": [
+     {
+      "x": 0.5,
+      "look": "juno",
+      "pose": "wave",
+      "expr": "happy",
+      "h": 0.7,
+      "base": 0.98,
+      "live": true
+     }
+    ],
+    "labels": [],
+    "at": [
+     "designing"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      {
+       "t0": 0,
+       "dur": 2.2,
+       "zoom": 1.35,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s02",
+   "text": "Problem one: water is heavy.",
+   "visual": {
+    "type": "illo",
+    "set": "sky",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "lav",
+      "x": 0.5,
+      "y": 0.5,
+      "live": true,
+      "valve": 0,
+      "flush": 0,
+      "rinse": 1,
+      "level": 0.15
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "WATER = WEIGHT",
+      "x": 0.32,
+      "y": 0.08,
+      "style": "red",
+      "size": 40,
+      "at": 0
+     }
+    ],
+    "at": [
+     "heavy"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 2.0,
+       "x": 0.32,
+       "y": 0.35
+      },
+      {
+       "t0": 0,
+       "dur": 2.0,
+       "zoom": 1.6,
+       "x": 0.35,
+       "y": 0.35
+      }
+     ]
+    }
+   },
+   "source": "physics; reported: The Points Guy"
+  },
+  {
+   "id": "s03",
+   "text": "You can't carry tanks of it for every flush.",
+   "visual": {
+    "type": "illo",
+    "set": "sky",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "lav",
+      "x": 0.5,
+      "y": 0.5,
+      "live": true,
+      "valve": 0,
+      "flush": 0,
+      "rinse": 1,
+      "level": 0.9
+     }
+    ],
+    "people": [],
+    "labels": [],
+    "at": [
+     "every"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.6,
+       "x": 0.35,
+       "y": 0.35
+      },
+      {
+       "t0": 0,
+       "dur": 2.2,
+       "zoom": 1.4,
+       "x": 0.65,
+       "y": 0.7
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s04",
+   "text": "So older planes reused a blue liquid instead,",
+   "visual": {
+    "type": "illo",
+    "set": "sky",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "lav",
+      "x": 0.5,
+      "y": 0.5,
+      "live": true,
+      "valve": 0,
+      "flush": 1,
+      "rinse": 0,
+      "level": 0.6,
+      "tankc": [
+       60,
+       140,
+       240
+      ]
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "BLUE LIQUID",
+      "x": 0.74,
+      "y": 0.6,
+      "style": "tag",
+      "size": 36,
+      "at": 0
+     }
+    ],
+    "at": [
+     "blue"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.8,
+       "x": 0.72,
+       "y": 0.76
+      },
+      {
+       "t0": 0,
+       "dur": 2.4,
+       "zoom": 1.3,
+       "x": 0.6,
+       "y": 0.65
+      }
+     ]
+    }
+   },
+   "source": "reported: Gizmodo"
+  },
+  {
+   "id": "s05",
+   "text": "pumped around and around the bowl.",
+   "visual": {
+    "type": "illo",
+    "set": "sky",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "lav",
+      "x": 0.5,
+      "y": 0.5,
+      "live": true,
+      "valve": 0,
+      "flush": 1,
+      "rinse": 1,
+      "level": 0.6,
+      "tankc": [
+       60,
+       140,
+       240
+      ]
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "PUMPS",
+      "x": 0.5,
+      "y": 0.08,
+      "style": "sign",
+      "size": 40,
+      "at": 0
+     }
+    ],
+    "at": [
+     "pumped"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.3,
+       "x": 0.6,
+       "y": 0.65
+      },
+      {
+       "t0": 0,
+       "dur": 2.2,
+       "zoom": 1.8,
+       "x": 0.35,
+       "y": 0.45
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s06",
+   "text": "Then someone had a smarter idea: use the air.",
+   "visual": {
+    "type": "illo",
+    "set": "sky",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "jet",
+      "x": 0.2,
+      "y": 0.5,
+      "s": 1.2,
+      "live": true,
+      "anim": [
+       {
+        "t0": 0,
+        "at": null,
+        "to": {
+         "x": 0.7
+        },
+        "dur": 2.6
+       }
+      ]
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "USE THE AIR",
+      "x": 0.5,
+      "y": 0.14,
+      "style": "burst",
+      "size": 48,
+      "at": 0
+     }
+    ],
+    "at": [
+     "smarter"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.4,
+       "x": 0.3,
+       "y": 0.5
+      },
+      {
+       "t0": 0,
+       "dur": 2.4,
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   },
+   "source": "reported: Gizmodo (vacuum toilets from 1982)"
+  },
+  {
+   "id": "s07",
+   "text": "Up high, the air outside is thinner than in the cabin.",
+   "visual": {
+    "type": "illo",
+    "set": "sky",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "lav",
+      "x": 0.5,
+      "y": 0.5,
+      "live": true,
+      "valve": 0,
+      "flush": 0,
+      "rinse": 0,
+      "level": 0.15,
+      "vent": 0,
+      "anim": [
+       {
+        "t0": 0.2,
+        "at": null,
+        "to": {
+         "vent": 1
+        },
+        "dur": 1.0
+       }
+      ]
+     }
+    ],
+    "people": [],
+    "labels": [],
+    "at": [
+     "thinner"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      {
+       "t0": 0,
+       "dur": 2.4,
+       "zoom": 1.7,
+       "x": 0.82,
+       "y": 0.55
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s08",
+   "text": "Connect the waste tank to it,",
+   "visual": {
+    "type": "illo",
+    "set": "sky",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "lav",
+      "x": 0.5,
+      "y": 0.5,
+      "live": true,
+      "valve": 0,
+      "flush": 0,
+      "rinse": 0,
+      "level": 0.15,
+      "vent": 1,
+      "lowp": 0,
+      "anim": [
+       {
+        "at": 0,
+        "to": {
+         "lowp": 1
+        },
+        "dur": 0.8
+       }
+      ]
+     }
+    ],
+    "people": [],
+    "labels": [],
+    "at": [
+     "Connect"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.7,
+       "x": 0.82,
+       "y": 0.55
+      },
+      {
+       "t0": 0,
+       "dur": 1.8,
+       "zoom": 1.6,
+       "x": 0.72,
+       "y": 0.72
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s09",
+   "text": "and the tank's pressure drops below the cabin's.",
+   "visual": {
+    "type": "illo",
+    "set": "sky",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "lav",
+      "x": 0.5,
+      "y": 0.5,
+      "live": true,
+      "valve": 0,
+      "flush": 0,
+      "rinse": 0,
+      "level": 0.15,
+      "vent": 1,
+      "lowp": 1
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "LOWER PRESSURE",
+      "x": 0.72,
+      "y": 0.95,
+      "style": "red",
+      "size": 36,
+      "at": 0
+     }
+    ],
+    "at": [
+     "drops"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.6,
+       "x": 0.72,
+       "y": 0.72
+      },
+      {
+       "t0": 0,
+       "dur": 2.4,
+       "zoom": 1.1,
+       "x": 0.55,
+       "y": 0.55
+      }
+     ]
+    }
+   },
+   "source": "reported: aerocorner, HAW Hamburg ATA38"
+  },
+  {
+   "id": "s10",
+   "text": "Press flush, and a valve opens.",
+   "visual": {
+    "type": "illo",
+    "set": "sky",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "lav",
+      "x": 0.5,
+      "y": 0.5,
+      "live": true,
+      "valve": 0,
+      "flush": 0,
+      "rinse": 0,
+      "level": 0.15,
+      "vent": 1,
+      "lowp": 1,
+      "anim": [
+       {
+        "at": 0,
+        "to": {
+         "valve": 1
+        },
+        "dur": 0.4
+       }
+      ]
+     }
+    ],
+    "people": [],
+    "labels": [],
+    "at": [
+     "valve"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 2.4,
+       "x": 0.3,
+       "y": 0.58
+      },
+      {
+       "t0": 0,
+       "dur": 2.0,
+       "zoom": 2.0,
+       "x": 0.3,
+       "y": 0.5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s11",
+   "text": "Cabin air rushes in and yanks everything down the pipe.",
+   "visual": {
+    "type": "illo",
+    "set": "sky",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "lav",
+      "x": 0.5,
+      "y": 0.5,
+      "live": true,
+      "valve": 1,
+      "flush": 0,
+      "rinse": 0,
+      "level": 0.15,
+      "vent": 1,
+      "lowp": 1,
+      "anim": [
+       {
+        "at": 0,
+        "to": {
+         "flush": 1
+        },
+        "dur": 0.3
+       }
+      ]
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "WHOOSH",
+      "x": 0.5,
+      "y": 0.12,
+      "style": "burst",
+      "size": 52,
+      "at": 0
+     }
+    ],
+    "at": [
+     "rushes"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 2.0,
+       "x": 0.32,
+       "y": 0.4
+      },
+      {
+       "t0": 0,
+       "dur": 2.6,
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s12",
+   "text": "Just a splash of water rinses the bowl.",
+   "visual": {
+    "type": "illo",
+    "set": "sky",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "lav",
+      "x": 0.5,
+      "y": 0.5,
+      "live": true,
+      "valve": 0,
+      "flush": 0,
+      "rinse": 1,
+      "level": 0.15,
+      "vent": 1
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "A FEW SIPS",
+      "x": 0.32,
+      "y": 0.08,
+      "style": "tag",
+      "size": 38,
+      "at": 0
+     }
+    ],
+    "at": [
+     "splash"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 2.0,
+       "x": 0.32,
+       "y": 0.35
+      },
+      {
+       "t0": 0,
+       "dur": 2.0,
+       "zoom": 2.4,
+       "x": 0.3,
+       "y": 0.33
+      }
+     ]
+    }
+   },
+   "source": "reported: The Points Guy"
+  },
+  {
+   "id": "s13",
+   "text": "It all lands in a sealed tank under the floor.",
+   "visual": {
+    "type": "illo",
+    "set": "sky",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "lav",
+      "x": 0.5,
+      "y": 0.5,
+      "live": true,
+      "valve": 0,
+      "flush": 0,
+      "rinse": 0,
+      "level": 0.3,
+      "vent": 1,
+      "anim": [
+       {
+        "t0": 0,
+        "at": null,
+        "to": {
+         "level": 0.5
+        },
+        "dur": 2.0
+       }
+      ]
+     }
+    ],
+    "people": [],
+    "labels": [],
+    "at": [
+     "sealed"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.2,
+       "x": 0.5,
+       "y": 0.6
+      },
+      {
+       "t0": 0,
+       "dur": 2.4,
+       "zoom": 1.8,
+       "x": 0.72,
+       "y": 0.76
+      }
+     ]
+    }
+   },
+   "source": "reported: HAW Hamburg ATA38"
+  },
+  {
+   "id": "s14",
+   "text": "On the ground there's no thin air, so a blower does the pulling.",
+   "visual": {
+    "type": "illo",
+    "set": "sky",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "lav",
+      "x": 0.5,
+      "y": 0.5,
+      "live": true,
+      "valve": 0,
+      "flush": 1,
+      "rinse": 0,
+      "level": 0.5,
+      "vent": 1,
+      "blower": 0,
+      "anim": [
+       {
+        "at": 0,
+        "to": {
+         "blower": 1
+        },
+        "dur": 0.5
+       }
+      ]
+     }
+    ],
+    "people": [],
+    "labels": [],
+    "at": [
+     "blower"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.8,
+       "x": 0.75,
+       "y": 0.6
+      },
+      {
+       "t0": 0,
+       "dur": 2.6,
+       "zoom": 1.2,
+       "x": 0.6,
+       "y": 0.6
+      }
+     ]
+    }
+   },
+   "source": "reported: aerocorner"
+  },
+  {
+   "id": "s15",
+   "text": "After landing, a service truck empties the tank at the gate.",
+   "visual": {
+    "type": "illo",
+    "set": "sky",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "lav",
+      "x": 0.5,
+      "y": 0.5,
+      "live": true,
+      "valve": 0,
+      "flush": 0,
+      "rinse": 0,
+      "level": 0.6,
+      "vent": 1,
+      "hose": 0,
+      "anim": [
+       {
+        "at": 0,
+        "to": {
+         "hose": 1
+        },
+        "dur": 0.8
+       },
+       {
+        "t0": 1.4,
+        "at": null,
+        "to": {
+         "level": 0.05
+        },
+        "dur": 1.4
+       }
+      ]
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "SERVICE TRUCK \u2192",
+      "x": 0.8,
+      "y": 0.5,
+      "style": "sign",
+      "size": 34,
+      "at": 0
+     }
+    ],
+    "at": [
+     "truck"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.4,
+       "x": 0.7,
+       "y": 0.72
+      },
+      {
+       "t0": 0,
+       "dur": 2.6,
+       "zoom": 1.8,
+       "x": 0.8,
+       "y": 0.78
+      }
+     ]
+    }
+   },
+   "source": "reported: Flightradar24, KLM"
+  },
+  {
+   "id": "s16",
+   "text": "So that loud whoosh on your next flight? That's air doing the work.",
+   "visual": {
+    "type": "illo",
+    "set": "cabin",
+    "zoom": 1.0,
+    "props": [],
+    "people": [
+     {
+      "x": 0.5,
+      "look": "juno",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.7,
+      "base": 0.98,
+      "live": true
+     }
+    ],
+    "labels": [
+     {
+      "text": "WHOOSH = AIR",
+      "x": 0.5,
+      "y": 0.14,
+      "style": "burst",
+      "size": 48,
+      "at": 1
+     }
+    ],
+    "at": [
+     "whoosh",
+     "air"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.5,
+       "x": 0.5,
+       "y": 0.5
+      },
+      {
+       "t0": 0,
+       "dur": 2.4,
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

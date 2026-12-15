@@ -1,0 +1,1002 @@
+{
+ "total": 38.67999999999999,
+ "scenes": [
+  {
+   "id": "s01",
+   "t0": 0.0,
+   "dur": 2.285,
+   "voice_at": 0.1,
+   "callouts": [],
+   "voice_dur": 2.225,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "boxoffice",
+      "zoom": 1.0,
+      "props": [],
+      "people": [
+       {
+        "x": 0.5,
+        "look": "host",
+        "pose": "wave",
+        "expr": "happy",
+        "h": 0.62,
+        "base": 0.97,
+        "live": true
+       }
+      ],
+      "labels": [],
+      "at": [
+       "concert"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.5,
+         "x": 0.5,
+         "y": 0.55
+        },
+        {
+         "t0": 0,
+         "dur": 2.2,
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        }
+       ]
+      },
+      "_t": [
+       0.48
+      ]
+     },
+     "end": 2.285
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "t0": 2.285,
+   "dur": 3.26,
+   "voice_at": 2.385,
+   "callouts": [],
+   "voice_dur": 3.2,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "boxoffice",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "pricetag",
+        "x": 0.5,
+        "y": 0.7,
+        "live": true,
+        "s": 1.3,
+        "val": 80,
+        "label": "TICKET"
+       }
+      ],
+      "people": [
+       {
+        "x": 0.16,
+        "look": "host",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.5,
+        "base": 0.97,
+        "live": true
+       }
+      ],
+      "labels": [
+       {
+        "text": "ONLY $80!",
+        "x": 0.5,
+        "y": 0.12,
+        "style": "burst",
+        "size": 48,
+        "at": 0
+       }
+      ],
+      "at": [
+       "lowest"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        },
+        {
+         "t0": 0,
+         "dur": 2.6,
+         "zoom": 1.5,
+         "x": 0.5,
+         "y": 0.6
+        }
+       ]
+      },
+      "_t": [
+       0.78
+      ]
+     },
+     "end": 3.2600000000000002
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "t0": 5.545,
+   "dur": 2.485,
+   "voice_at": 5.645,
+   "callouts": [],
+   "voice_dur": 2.425,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "boxoffice",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "receipt",
+        "x": 0.62,
+        "y": 0.95,
+        "live": true,
+        "s": 1.25,
+        "items": [
+         [
+          "TICKET",
+          80
+         ],
+         [
+          "SERVICE FEE",
+          20
+         ],
+         [
+          "FACILITY FEE",
+          7
+         ],
+         [
+          "PROCESSING",
+          5
+         ]
+        ],
+        "n": 1,
+        "anim": [
+         {
+          "at": 0,
+          "to": {
+           "n": 2
+          },
+          "dur": 0.6
+         }
+        ]
+       }
+      ],
+      "people": [],
+      "labels": [],
+      "at": [
+       "service"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.8,
+         "x": 0.62,
+         "y": 0.5
+        },
+        {
+         "t0": 0,
+         "dur": 2.2,
+         "zoom": 1.3,
+         "x": 0.62,
+         "y": 0.6
+        }
+       ]
+      },
+      "_t": [
+       0.88
+      ]
+     },
+     "end": 2.485
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "t0": 8.03,
+   "dur": 1.71,
+   "voice_at": 8.13,
+   "callouts": [],
+   "voice_dur": 1.65,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "boxoffice",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "receipt",
+        "x": 0.62,
+        "y": 0.95,
+        "live": true,
+        "s": 1.25,
+        "items": [
+         [
+          "TICKET",
+          80
+         ],
+         [
+          "SERVICE FEE",
+          20
+         ],
+         [
+          "FACILITY FEE",
+          7
+         ],
+         [
+          "PROCESSING",
+          5
+         ]
+        ],
+        "n": 2,
+        "anim": [
+         {
+          "at": 0,
+          "to": {
+           "n": 3
+          },
+          "dur": 0.6
+         }
+        ]
+       }
+      ],
+      "people": [],
+      "labels": [],
+      "at": [
+       "facility"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.3,
+         "x": 0.62,
+         "y": 0.6
+        },
+        {
+         "t0": 0,
+         "dur": 1.6,
+         "zoom": 1.6,
+         "x": 0.62,
+         "y": 0.62
+        }
+       ]
+      },
+      "_t": [
+       0.36
+      ]
+     },
+     "end": 1.71
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "t0": 9.74,
+   "dur": 1.71,
+   "voice_at": 9.84,
+   "callouts": [],
+   "voice_dur": 1.65,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "boxoffice",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "receipt",
+        "x": 0.62,
+        "y": 0.95,
+        "live": true,
+        "s": 1.25,
+        "items": [
+         [
+          "TICKET",
+          80
+         ],
+         [
+          "SERVICE FEE",
+          20
+         ],
+         [
+          "FACILITY FEE",
+          7
+         ],
+         [
+          "PROCESSING",
+          5
+         ]
+        ],
+        "n": 3,
+        "anim": [
+         {
+          "at": 0,
+          "to": {
+           "n": 4
+          },
+          "dur": 0.6
+         }
+        ]
+       }
+      ],
+      "people": [],
+      "labels": [],
+      "at": [
+       "processing"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.6,
+         "x": 0.62,
+         "y": 0.62
+        },
+        {
+         "t0": 0,
+         "dur": 1.6,
+         "zoom": 1.9,
+         "x": 0.62,
+         "y": 0.7
+        }
+       ]
+      },
+      "_t": [
+       0.38
+      ]
+     },
+     "end": 1.71
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "t0": 11.45,
+   "dur": 2.885,
+   "voice_at": 11.55,
+   "callouts": [],
+   "voice_dur": 2.825,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "boxoffice",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "pricetag",
+        "x": 0.3,
+        "y": 0.7,
+        "live": true,
+        "s": 1.3,
+        "val": 80,
+        "label": "TICKET",
+        "vc": [
+         220,
+         50,
+         50
+        ],
+        "anim": [
+         {
+          "at": 0,
+          "to": {
+           "val": 112
+          },
+          "dur": 1.2
+         }
+        ]
+       },
+       {
+        "kind": "receipt",
+        "x": 0.74,
+        "y": 0.95,
+        "live": true,
+        "s": 1.0,
+        "items": [
+         [
+          "TICKET",
+          80
+         ],
+         [
+          "SERVICE FEE",
+          20
+         ],
+         [
+          "FACILITY FEE",
+          7
+         ],
+         [
+          "PROCESSING",
+          5
+         ]
+        ],
+        "n": 4
+       }
+      ],
+      "people": [],
+      "labels": [
+       {
+        "text": "+40%",
+        "x": 0.3,
+        "y": 0.18,
+        "style": "red",
+        "size": 56,
+        "at": 0
+       }
+      ],
+      "at": [
+       "became"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.9,
+         "x": 0.74,
+         "y": 0.85
+        },
+        {
+         "t0": 0,
+         "dur": 2.4,
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        }
+       ]
+      },
+      "_t": [
+       0.92
+      ]
+     },
+     "end": 2.8850000000000002
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "t0": 14.335,
+   "dur": 2.535,
+   "voice_at": 14.435,
+   "callouts": [],
+   "voice_dur": 2.475,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "whiteboard",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "receipt",
+        "x": 0.15,
+        "y": 0.98,
+        "live": true,
+        "s": 0.7,
+        "items": [
+         [
+          "TICKET",
+          80
+         ],
+         [
+          "SERVICE FEE",
+          20
+         ],
+         [
+          "FACILITY FEE",
+          7
+         ],
+         [
+          "PROCESSING",
+          5
+         ]
+        ],
+        "n": 4
+       }
+      ],
+      "people": [],
+      "labels": [
+       {
+        "text": "DRIP PRICING",
+        "x": 0.5,
+        "y": 0.42,
+        "style": "burst",
+        "size": 84,
+        "at": 0
+       }
+      ],
+      "at": [
+       "drip"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.4,
+         "x": 0.5,
+         "y": 0.45
+        },
+        {
+         "t0": 0,
+         "dur": 2.0,
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        }
+       ]
+      },
+      "_t": [
+       1.08
+      ]
+     },
+     "end": 2.535
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "t0": 16.87,
+   "dur": 4.86,
+   "voice_at": 16.97,
+   "callouts": [],
+   "voice_dur": 4.8,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "boxoffice",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "pricetag",
+        "x": 0.3,
+        "y": 0.7,
+        "live": true,
+        "s": 1.3,
+        "val": 80,
+        "label": "SITE A"
+       },
+       {
+        "kind": "pricetag",
+        "x": 0.72,
+        "y": 0.7,
+        "live": true,
+        "s": 1.3,
+        "val": 105,
+        "label": "SITE B",
+        "color": [
+         200,
+         210,
+         230
+        ]
+       }
+      ],
+      "people": [],
+      "labels": [
+       {
+        "text": "CLICK!",
+        "x": 0.3,
+        "y": 0.18,
+        "style": "burst",
+        "size": 48,
+        "at": 0
+       }
+      ],
+      "at": [
+       "honest"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        },
+        {
+         "t0": 0,
+         "dur": 2.4,
+         "zoom": 1.4,
+         "x": 0.35,
+         "y": 0.6
+        }
+       ]
+      },
+      "_t": [
+       2.64
+      ]
+     },
+     "end": 4.859999999999999
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "t0": 21.73,
+   "dur": 1.935,
+   "voice_at": 21.83,
+   "callouts": [],
+   "voice_dur": 1.875,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "whiteboard",
+      "zoom": 1.0,
+      "props": [],
+      "people": [],
+      "labels": [
+       {
+        "text": "FTC",
+        "x": 0.5,
+        "y": 0.42,
+        "style": "sign",
+        "size": 110,
+        "at": 0
+       }
+      ],
+      "at": [
+       "government"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.6,
+         "x": 0.5,
+         "y": 0.42
+        },
+        {
+         "t0": 0,
+         "dur": 1.8,
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        }
+       ]
+      },
+      "_t": [
+       0.4
+      ]
+     },
+     "end": 1.935
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "t0": 23.665,
+   "dur": 3.835,
+   "voice_at": 23.765,
+   "callouts": [],
+   "voice_dur": 3.775,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "whiteboard",
+      "zoom": 1.0,
+      "props": [],
+      "people": [],
+      "labels": [
+       {
+        "text": "MAY 12, 2025",
+        "x": 0.5,
+        "y": 0.36,
+        "style": "sign",
+        "size": 80,
+        "at": null
+       },
+       {
+        "text": "NEW FTC RULE",
+        "x": 0.5,
+        "y": 0.6,
+        "style": "tag",
+        "size": 50,
+        "at": 0
+       }
+      ],
+      "at": [
+       "rule"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        },
+        {
+         "t0": 0,
+         "dur": 2.6,
+         "zoom": 1.3,
+         "x": 0.5,
+         "y": 0.46
+        }
+       ]
+      },
+      "_t": [
+       2.36
+      ]
+     },
+     "end": 3.835
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "t0": 27.5,
+   "dur": 4.06,
+   "voice_at": 27.6,
+   "callouts": [],
+   "voice_dur": 4.0,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "boxoffice",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "pricetag",
+        "x": 0.5,
+        "y": 0.7,
+        "live": true,
+        "s": 1.3,
+        "val": 112,
+        "label": "TOTAL PRICE",
+        "sub": "all required fees in"
+       }
+      ],
+      "people": [],
+      "labels": [
+       {
+        "text": "UP FRONT",
+        "x": 0.5,
+        "y": 0.12,
+        "style": "burst",
+        "size": 50,
+        "at": 0
+       }
+      ],
+      "at": [
+       "total"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.8,
+         "x": 0.5,
+         "y": 0.62
+        },
+        {
+         "t0": 0,
+         "dur": 2.6,
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        }
+       ]
+      },
+      "_t": [
+       0.26
+      ]
+     },
+     "end": 4.06
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "t0": 31.56,
+   "dur": 3.335,
+   "voice_at": 31.66,
+   "callouts": [],
+   "voice_dur": 3.275,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "boxoffice",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "receipt",
+        "x": 0.5,
+        "y": 0.95,
+        "live": true,
+        "s": 1.25,
+        "items": [
+         [
+          "TICKET",
+          80
+         ],
+         [
+          "SERVICE FEE",
+          20
+         ],
+         [
+          "FACILITY FEE",
+          7
+         ],
+         [
+          "PROCESSING",
+          5
+         ]
+        ],
+        "n": 4
+       }
+      ],
+      "people": [],
+      "labels": [
+       {
+        "text": "NO CAP",
+        "x": 0.82,
+        "y": 0.16,
+        "style": "red",
+        "size": 48,
+        "at": 0
+       }
+      ],
+      "at": [
+       "cap"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        },
+        {
+         "t0": 0,
+         "dur": 2.4,
+         "zoom": 1.6,
+         "x": 0.5,
+         "y": 0.62
+        }
+       ]
+      },
+      "_t": [
+       2.28
+      ]
+     },
+     "end": 3.335
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "t0": 34.895,
+   "dur": 3.785,
+   "voice_at": 34.995,
+   "callouts": [],
+   "voice_dur": 3.725,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "boxoffice",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "pricetag",
+        "x": 0.58,
+        "y": 0.7,
+        "live": true,
+        "s": 1.3,
+        "val": 112,
+        "label": "TICKET"
+       }
+      ],
+      "people": [
+       {
+        "x": 0.18,
+        "look": "host",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.5,
+        "base": 0.97,
+        "live": true
+       }
+      ],
+      "labels": [
+       {
+        "text": "THE REAL PRICE",
+        "x": 0.55,
+        "y": 0.12,
+        "style": "burst",
+        "size": 46,
+        "at": 0
+       }
+      ],
+      "at": [
+       "real"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.6,
+         "x": 0.58,
+         "y": 0.65
+        },
+        {
+         "t0": 0,
+         "dur": 2.6,
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        }
+       ]
+      },
+      "_t": [
+       2.64
+      ]
+     },
+     "end": 3.785
+    }
+   ]
+  }
+ ]
+}

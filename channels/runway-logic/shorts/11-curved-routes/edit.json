@@ -1,0 +1,1019 @@
+{
+ "theme": "aviation",
+ "brand": "RUNWAY LOGIC",
+ "format": "short",
+ "fps": 30,
+ "voice_draft": {
+  "engine": "kokoro",
+  "voice": "am_michael",
+  "speed": 1.1
+ },
+ "music": {
+  "on": true,
+  "db": -26
+ },
+ "pad": 0.06,
+ "subtitles": true,
+ "ambient": true,
+ "max_still": 2.5,
+ "mascot": {
+  "on": false
+ },
+ "sfx_pack": "aviation",
+ "title": "Why Do Flights Look Curved on the Map?",
+ "series": "Plane Secrets",
+ "length_target": [
+  0.4,
+  0.98
+ ],
+ "headline": [
+  [
+   "WHY IS THE STRAIGHT LINE",
+   "w"
+  ],
+  [
+   "THE LONG WAY?",
+   "g"
+  ]
+ ],
+ "callout_skip": [
+  "map",
+  "flight"
+ ],
+ "pad_overrides": {},
+ "callouts_numeric": false,
+ "callouts": false,
+ "brand_mark": false,
+ "voice_final_override": {
+  "tempo": 1.0,
+  "gap": 0.08
+ },
+ "sub_fix": {
+  "roots": "routes",
+  "Roots": "routes",
+  "root": "route",
+  "Root": "route"
+ },
+ "scenes": [
+  {
+   "id": "s01",
+   "text": "You're flying from Tokyo to New York.",
+   "visual": {
+    "type": "illo",
+    "set": "cockpit",
+    "zoom": 1.0,
+    "props": [],
+    "people": [
+     {
+      "x": 0.5,
+      "look": "juno",
+      "pose": "wave",
+      "expr": "happy",
+      "h": 0.7,
+      "base": 0.98,
+      "live": true
+     }
+    ],
+    "labels": [],
+    "at": [
+     "Tokyo"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      {
+       "t0": 0,
+       "dur": 2.2,
+       "zoom": 1.35,
+       "x": 0.5,
+       "y": 0.55
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s02",
+   "text": "Easy. Draw a straight line on the map.",
+   "visual": {
+    "type": "illo",
+    "set": "sky",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "mapgrid",
+      "x": 0.5,
+      "y": 0.5,
+      "live": true,
+      "w": 0.9,
+      "h": 0.66,
+      "draw": 0,
+      "plane": -1,
+      "straight": 0,
+      "stretch": 1,
+      "anim": [
+       {
+        "at": 0,
+        "to": {
+         "straight": 1
+        },
+        "dur": 0.8
+       }
+      ]
+     }
+    ],
+    "people": [],
+    "labels": [],
+    "at": [
+     "straight"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.5,
+       "x": 0.3,
+       "y": 0.45
+      },
+      {
+       "t0": 0,
+       "dur": 2.2,
+       "zoom": 1.1,
+       "x": 0.55,
+       "y": 0.45
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s03",
+   "text": "But that straight line is the long way.",
+   "visual": {
+    "type": "illo",
+    "set": "sky",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "mapgrid",
+      "x": 0.5,
+      "y": 0.5,
+      "live": true,
+      "w": 0.9,
+      "h": 0.66,
+      "draw": 0,
+      "plane": 0,
+      "straight": 1,
+      "stretch": 1,
+      "anim": [
+       {
+        "t0": 0,
+        "at": null,
+        "to": {
+         "plane": 0.01
+        },
+        "dur": 0.1
+       }
+      ]
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "LONG WAY",
+      "x": 0.5,
+      "y": 0.2,
+      "style": "red",
+      "size": 44,
+      "at": 0
+     }
+    ],
+    "at": [
+     "long"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.1,
+       "x": 0.5,
+       "y": 0.45
+      },
+      {
+       "t0": 0,
+       "dur": 2.2,
+       "zoom": 1.8,
+       "x": 0.5,
+       "y": 0.4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s04",
+   "text": "Because the Earth isn't flat.",
+   "visual": {
+    "type": "illo",
+    "set": "sky",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "globe",
+      "x": 0.5,
+      "y": 0.5,
+      "live": true,
+      "r": 0.42,
+      "draw": 0,
+      "plane": -1
+     }
+    ],
+    "people": [],
+    "labels": [],
+    "at": [
+     "flat"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 2.4,
+       "x": 0.5,
+       "y": 0.5
+      },
+      {
+       "t0": 0,
+       "dur": 1.8,
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s05",
+   "text": "Flat maps stretch everything near the poles.",
+   "visual": {
+    "type": "illo",
+    "set": "sky",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "mapgrid",
+      "x": 0.5,
+      "y": 0.5,
+      "live": true,
+      "w": 0.9,
+      "h": 0.66,
+      "draw": 0,
+      "plane": -1,
+      "straight": 0,
+      "stretch": 0,
+      "anim": [
+       {
+        "at": 0,
+        "to": {
+         "stretch": 1
+        },
+        "dur": 1.6
+       }
+      ]
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "STRETCHED",
+      "x": 0.5,
+      "y": 0.08,
+      "style": "burst",
+      "size": 44,
+      "at": 0
+     }
+    ],
+    "at": [
+     "stretch"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      {
+       "at": 0,
+       "dur": 1.8,
+       "zoom": 1.6,
+       "x": 0.5,
+       "y": 0.32
+      }
+     ]
+    }
+   },
+   "source": "confirmed: GISGeography"
+  },
+  {
+   "id": "s06",
+   "text": "So you grab a globe and a piece of string.",
+   "visual": {
+    "type": "illo",
+    "set": "sky",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "globe",
+      "x": 0.5,
+      "y": 0.5,
+      "live": true,
+      "r": 0.42,
+      "draw": 0,
+      "plane": -1
+     }
+    ],
+    "people": [
+     {
+      "x": 0.13,
+      "look": "juno",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.55,
+      "base": 0.98,
+      "live": true
+     }
+    ],
+    "labels": [],
+    "at": [
+     "globe"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.3,
+       "x": 0.35,
+       "y": 0.55
+      },
+      {
+       "t0": 0,
+       "dur": 2.4,
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s07",
+   "text": "Stretch it tight between the two cities,",
+   "visual": {
+    "type": "illo",
+    "set": "sky",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "globe",
+      "x": 0.5,
+      "y": 0.5,
+      "live": true,
+      "r": 0.42,
+      "draw": 0,
+      "plane": -1,
+      "anim": [
+       {
+        "t0": 0.2,
+        "at": null,
+        "to": {
+         "draw": 1
+        },
+        "dur": 2.0
+       }
+      ]
+     }
+    ],
+    "people": [],
+    "labels": [],
+    "at": [
+     "tight"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      {
+       "t0": 0,
+       "dur": 2.4,
+       "zoom": 1.3,
+       "x": 0.5,
+       "y": 0.45
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s08",
+   "text": "and it bends up toward the North Pole.",
+   "visual": {
+    "type": "illo",
+    "set": "sky",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "globe",
+      "x": 0.5,
+      "y": 0.5,
+      "live": true,
+      "r": 0.42,
+      "draw": 1,
+      "plane": -1
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "NORTH POLE",
+      "x": 0.5,
+      "y": 0.06,
+      "style": "burst",
+      "size": 44,
+      "at": 0
+     }
+    ],
+    "at": [
+     "Pole"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.3,
+       "x": 0.5,
+       "y": 0.45
+      },
+      {
+       "t0": 0,
+       "dur": 2.0,
+       "zoom": 1.8,
+       "x": 0.5,
+       "y": 0.3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s09",
+   "text": "That's a great circle: the shortest path on a ball.",
+   "visual": {
+    "type": "illo",
+    "set": "sky",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "globe",
+      "x": 0.5,
+      "y": 0.5,
+      "live": true,
+      "r": 0.42,
+      "draw": 1,
+      "plane": 0,
+      "ring": 0,
+      "anim": [
+       {
+        "at": 0,
+        "to": {
+         "ring": 1
+        },
+        "dur": 1.2
+       },
+       {
+        "at": 1,
+        "to": {
+         "plane": 1
+        },
+        "dur": 1.6
+       }
+      ]
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "GREAT CIRCLE",
+      "x": 0.5,
+      "y": 0.93,
+      "style": "tag",
+      "size": 44,
+      "at": 0
+     },
+     {
+      "text": "SHORTEST",
+      "x": 0.82,
+      "y": 0.12,
+      "style": "burst",
+      "size": 42,
+      "at": 1
+     }
+    ],
+    "at": [
+     "great",
+     "shortest"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.8,
+       "x": 0.5,
+       "y": 0.3
+      },
+      {
+       "t0": 0,
+       "dur": 1.4,
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   },
+   "source": "confirmed: Smithsonian"
+  },
+  {
+   "id": "s10",
+   "text": "Put it back on the flat map,",
+   "visual": {
+    "type": "illo",
+    "set": "sky",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "mapgrid",
+      "x": 0.5,
+      "y": 0.5,
+      "live": true,
+      "w": 0.9,
+      "h": 0.66,
+      "draw": 0,
+      "plane": -1,
+      "straight": 1,
+      "stretch": 1,
+      "anim": [
+       {
+        "t0": 0.1,
+        "at": null,
+        "to": {
+         "draw": 1
+        },
+        "dur": 1.4
+       }
+      ]
+     }
+    ],
+    "people": [],
+    "labels": [],
+    "at": [
+     "flat"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.4,
+       "x": 0.5,
+       "y": 0.35
+      },
+      {
+       "t0": 0,
+       "dur": 1.8,
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s11",
+   "text": "and the shortest path looks like a giant curve.",
+   "visual": {
+    "type": "illo",
+    "set": "sky",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "mapgrid",
+      "x": 0.5,
+      "y": 0.5,
+      "live": true,
+      "w": 0.9,
+      "h": 0.66,
+      "draw": 1,
+      "plane": 0,
+      "straight": 1,
+      "stretch": 1,
+      "anim": [
+       {
+        "t0": 0,
+        "at": null,
+        "to": {
+         "plane": 1
+        },
+        "dur": 2.6
+       }
+      ]
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "CURVED = SHORTER",
+      "x": 0.5,
+      "y": 0.92,
+      "style": "sign",
+      "size": 40,
+      "at": 0
+     }
+    ],
+    "at": [
+     "shortest"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      {
+       "t0": 0,
+       "dur": 2.6,
+       "zoom": 1.25,
+       "x": 0.5,
+       "y": 0.42
+      }
+     ]
+    }
+   },
+   "source": "confirmed: Flightradar24"
+  },
+  {
+   "id": "s12",
+   "text": "Then the jet stream shows up.",
+   "visual": {
+    "type": "illo",
+    "set": "sky",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "wind",
+      "x": 0.5,
+      "y": 0.42,
+      "w": 1.05,
+      "dir": 1,
+      "th": 0.1,
+      "text": "JET STREAM",
+      "live": true
+     }
+    ],
+    "people": [],
+    "labels": [],
+    "at": [
+     "jet"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.5,
+       "x": 0.3,
+       "y": 0.42
+      },
+      {
+       "t0": 0,
+       "dur": 2.0,
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s13",
+   "text": "Flying east, you bend the route to ride it.",
+   "visual": {
+    "type": "illo",
+    "set": "sky",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "wind",
+      "x": 0.5,
+      "y": 0.42,
+      "w": 1.05,
+      "dir": 1,
+      "th": 0.1,
+      "live": true
+     },
+     {
+      "kind": "jet",
+      "x": 0.1,
+      "y": 0.5,
+      "s": 1.0,
+      "live": true,
+      "anim": [
+       {
+        "t0": 0,
+        "at": null,
+        "to": {
+         "x": 0.55,
+         "y": 0.42
+        },
+        "dur": 2.4
+       }
+      ]
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "TAILWIND \u2192",
+      "x": 0.72,
+      "y": 0.18,
+      "style": "sign",
+      "size": 40,
+      "at": 0
+     }
+    ],
+    "at": [
+     "east"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      {
+       "t0": 0,
+       "dur": 2.4,
+       "zoom": 1.3,
+       "x": 0.55,
+       "y": 0.45
+      }
+     ]
+    }
+   },
+   "source": "confirmed: NOAA (jet stream); reported: Flightradar24 (routes)"
+  },
+  {
+   "id": "s14",
+   "text": "Some airspace is closed, so you bend around that too.",
+   "visual": {
+    "type": "illo",
+    "set": "sky",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "mapgrid",
+      "x": 0.5,
+      "y": 0.5,
+      "live": true,
+      "w": 0.9,
+      "h": 0.66,
+      "draw": 1,
+      "plane": 0.3,
+      "straight": 0,
+      "stretch": 1,
+      "anim": [
+       {
+        "t0": 0,
+        "at": null,
+        "to": {
+         "plane": 0.7
+        },
+        "dur": 2.8
+       }
+      ]
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "CLOSED AIRSPACE",
+      "x": 0.62,
+      "y": 0.32,
+      "style": "red",
+      "size": 34,
+      "at": 0
+     }
+    ],
+    "at": [
+     "closed"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      {
+       "t0": 0,
+       "dur": 2.6,
+       "zoom": 1.4,
+       "x": 0.55,
+       "y": 0.4
+      }
+     ]
+    }
+   },
+   "source": "reported: Flightradar24"
+  },
+  {
+   "id": "s15",
+   "text": "Now your route looks nothing like a straight line.",
+   "visual": {
+    "type": "illo",
+    "set": "sky",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "mapgrid",
+      "x": 0.5,
+      "y": 0.5,
+      "live": true,
+      "w": 0.9,
+      "h": 0.66,
+      "draw": 1,
+      "plane": 0.7,
+      "straight": 1,
+      "stretch": 1,
+      "anim": [
+       {
+        "t0": 0,
+        "at": null,
+        "to": {
+         "plane": 1
+        },
+        "dur": 2.4
+       }
+      ]
+     }
+    ],
+    "people": [],
+    "labels": [],
+    "at": [
+     "nothing"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.4,
+       "x": 0.55,
+       "y": 0.4
+      },
+      {
+       "t0": 0,
+       "dur": 2.4,
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s16",
+   "text": "But it's the fastest way there.",
+   "visual": {
+    "type": "illo",
+    "set": "cockpit",
+    "zoom": 1.0,
+    "props": [],
+    "people": [
+     {
+      "x": 0.5,
+      "look": "juno",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.7,
+      "base": 0.98,
+      "live": true
+     }
+    ],
+    "labels": [
+     {
+      "text": "FASTEST",
+      "x": 0.5,
+      "y": 0.14,
+      "style": "burst",
+      "size": 48,
+      "at": 0
+     }
+    ],
+    "at": [
+     "fastest"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.4,
+       "x": 0.5,
+       "y": 0.55
+      },
+      {
+       "t0": 0,
+       "dur": 2.0,
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s17",
+   "text": "Next flight, watch the map.",
+   "visual": {
+    "type": "illo",
+    "set": "cabin",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "mapgrid",
+      "x": 0.7,
+      "y": 0.45,
+      "live": true,
+      "w": 0.5,
+      "h": 0.45,
+      "draw": 1,
+      "plane": 0,
+      "straight": 0,
+      "stretch": 1,
+      "anim": [
+       {
+        "t0": 0,
+        "at": null,
+        "to": {
+         "plane": 1
+        },
+        "dur": 2.4
+       }
+      ]
+     }
+    ],
+    "people": [
+     {
+      "x": 0.3,
+      "look": "juno",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.62,
+      "base": 0.98,
+      "live": true
+     }
+    ],
+    "labels": [
+     {
+      "text": "WATCH THE MAP",
+      "x": 0.7,
+      "y": 0.86,
+      "style": "burst",
+      "size": 42,
+      "at": 0
+     }
+    ],
+    "at": [
+     "watch"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.6,
+       "x": 0.7,
+       "y": 0.45
+      },
+      {
+       "t0": 0,
+       "dur": 2.0,
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

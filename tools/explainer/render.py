@@ -757,7 +757,7 @@ def make_voice(proj, spec, draft):
         if vc.get("engine") == "kokoro":  # free channels: the final uses the same local voice as the draft
             return make_voice(proj, dict(spec, voice_draft={"engine": "kokoro", "voice": vc["voice"], "speed": vc.get("speed", 1.0)}), True)
         if vc.get("engine") == "chatterbox":  # local clone of the channel narrator (see tools/shorts/voice.py)
-            vc = dict(vc, ref=str(chan.parent / vc["ref"]))
+            vc = dict(vc, ref=str(chan.parent / vc["ref"]), **spec.get("voice_final_override", {}))  # e.g. faster tempo for escalation Shorts
             vdir = proj / "audio" / "chatterbox"
             sig = lambda s: s["text"] + "|cb|" + "|".join(str(vc.get(k)) for k in ("ref", "exaggeration", "cfg_weight", "gap", "tempo", "seed"))
         else:

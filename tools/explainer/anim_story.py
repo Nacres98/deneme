@@ -430,6 +430,52 @@ def draw_prop(d, kind, x, y, s, t=0.0, a=1.0, **kw):
     elif kind == "medal":
         d.polygon([(x - s * 0.2, y - s * 0.8), (x + s * 0.2, y - s * 0.8), (x + s * 0.1, y - s * 0.2), (x - s * 0.1, y - s * 0.2)], fill=c(RED, a))
         d.ellipse((x - s * 0.3, y - s * 0.3, x + s * 0.3, y + s * 0.3), fill=c(YEL, a))
+    elif kind == "dog":  # sitting dog, facing right (face=-1 flips); tail wags with t; "talk": mouth moves; y = ground
+        fc = kw.get("face", 1); col = c(tuple(kw.get("col", (214, 160, 90))), a); dk = c(_dark(tuple(kw.get("col", (214, 160, 90))), 0.3), a)
+        X = lambda u: x + fc * u * s
+        wag = math.sin(t * 14) * 0.35 * kw.get("wag", 1.0)
+        tx, ty = X(-0.75), y - s * 0.45
+        d.line([(X(-0.55), y - s * 0.35), (tx, ty), (tx + fc * math.sin(wag) * s * 0.4 - fc * s * 0.1, ty - math.cos(wag) * s * 0.45)], fill=dk, width=max(4, int(s * 0.14)), joint="curve")
+        d.ellipse((X(-0.7) if fc > 0 else X(0.3), y - s * 1.0, X(0.3) if fc > 0 else X(-0.7), y), fill=col, outline=ink, width=max(3, int(s * 0.06)))
+        bob = math.sin(t * 3) * s * 0.03
+        hx, hy = X(0.35), y - s * 1.15 + bob; R = s * 0.42
+        d.ellipse((hx - R, hy - R, hx + R, hy + R), fill=col, outline=ink, width=max(3, int(s * 0.06)))
+        for ex in (-0.32, 0.22):
+            ox = hx + fc * ex * s
+            d.ellipse((ox - s * 0.14, hy - s * 0.42, ox + s * 0.14, hy + s * 0.05), fill=dk, outline=ink, width=max(2, int(s * 0.04)))
+        sx_ = hx + fc * R * 0.75
+        d.ellipse((sx_ - s * 0.22, hy - s * 0.02, sx_ + s * 0.22, hy + s * 0.3), fill=c((240, 220, 190), a), outline=ink, width=max(2, int(s * 0.04)))
+        d.ellipse((sx_ + fc * s * 0.1 - s * 0.07, hy, sx_ + fc * s * 0.1 + s * 0.07, hy + s * 0.1), fill=ink)
+        for ex in (-0.05, 0.2):
+            ox = hx + fc * ex * s
+            d.ellipse((ox - s * 0.06, hy - s * 0.16, ox + s * 0.06, hy - s * 0.02), fill=ink)
+        mo = abs(math.sin(t * 9)) * s * 0.1 if kw.get("talk") else s * 0.02
+        d.ellipse((sx_ - s * 0.1, hy + s * 0.2, sx_ + s * 0.1, hy + s * 0.22 + mo), fill=c((120, 40, 50), a))
+        if kw.get("collar", True):
+            d.line([(hx - s * 0.3, hy + R * 0.85), (hx + s * 0.3, hy + R * 0.85)], fill=c(RED, a), width=max(4, int(s * 0.09)))
+    elif kind == "door":  # standalone door; opens from t >= "open_t" over 1.5 s (or fixed "open" 0-1); glow behind; "knock" list of times shakes it
+        w, h = s * 1.4, s * 2.8
+        op = kw.get("open", 0.0)
+        if kw.get("open_t") is not None:
+            op = max(op, clamp((t - kw["open_t"]) / 1.5))
+        sh = 0.0
+        for kt in kw.get("knock", []):
+            if 0 <= t - kt < 0.45:
+                sh = math.sin((t - kt) * 60) * s * 0.04
+        x0, y0 = x - w / 2 + sh, y - h
+        d.rectangle((x0 - s * 0.12, y0 - s * 0.12, x0 + w + s * 0.12, y), fill=c((120, 84, 60), a), outline=ink, width=max(3, int(s * 0.06)))
+        gl = tuple(kw.get("glow", (255, 236, 150)))
+        d.rectangle((x0, y0, x0 + w, y), fill=c(gl, a))
+        for i in range(6):  # light rays leaking out
+            if op > 0 and (t * 2 + i) % 3 < 2:
+                yy = y0 + h * (i + 0.5) / 6
+                d.line([(x0 + w, yy), (x0 + w + s * 0.8 * op, yy + (i - 2.5) * s * 0.12)], fill=c(_light(gl, 0.4), a * 0.8 * op), width=max(2, int(s * 0.05)))
+        pw = w * (1 - 0.85 * op)  # door panel swings open (gets narrower)
+        d.rectangle((x0, y0, x0 + pw, y), fill=c(tuple(kw.get("col", (170, 70, 70))), a), outline=ink, width=max(3, int(s * 0.06)))
+        if pw > w * 0.4:
+            for py0, py1 in ((0.08, 0.45), (0.55, 0.92)):
+                _rr(d, (x0 + pw * 0.15, y0 + h * py0, x0 + pw * 0.85, y0 + h * py1), s * 0.05, None, outline=c(_dark(tuple(kw.get("col", (170, 70, 70))), 0.3), a), width=max(2, int(s * 0.05)))
+            d.ellipse((x0 + pw * 0.78, y0 + h * 0.5, x0 + pw * 0.9, y0 + h * 0.56), fill=c(YEL, a), outline=ink, width=2)
     elif kind == "bigscreen":
         _rr(d, (x - s * 2.2, y - s * 1.3, x + s * 2.2, y + s * 1.1), s * 0.1, c((30, 30, 44), a))
         _rr(d, (x - s * 2.05, y - s * 1.15, x + s * 2.05, y + s * 0.95), s * 0.06, c((70, 40, 140), a))
@@ -955,7 +1001,9 @@ def v_shot(img, d, T, W, H, t, dur, v):
         for b in (bubbles if isinstance(bubbles, list) else [bubbles]):
             st = ET(v, b["at"], 0.3) if b.get("at") is not None else 0.3
             k = appear(t, st, 0.25)
-            if k > 0 and b.get("who") is not None and b["who"] < len(heads):
+            if k > 0 and "bx" in b:  # free position (e.g. a talking pet prop)
+                bubble(cd, W * b["bx"], H * b.get("by", 0.3), b["text"], k, b.get("kind", "say"), b.get("side", 1), b.get("size", 46))
+            elif k > 0 and b.get("who") is not None and b["who"] < len(heads):
                 hx, hy, r = heads[b["who"]]
                 side = -1 if hx > W / 2 else 1
                 bubble(cd, hx + side * r * 0.4, hy - r * 1.15, b["text"], k, b.get("kind", "say"), side, b.get("size", 46))

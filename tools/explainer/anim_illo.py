@@ -989,6 +989,220 @@ def prop(p, kind, x, y, s=1.0, **kw):
             if fl < 0.9:
                 p.d.line((x0 + w + 24 * k, yy, x0 + w + 24 * k, lvl), fill=RED, width=int(6 * k))
                 p.d.polygon([(x0 + w + 24 * k, lvl + 4 * k), (x0 + w + 12 * k, lvl - 16 * k), (x0 + w + 36 * k, lvl - 16 * k)], fill=RED)
+    elif kind in ("mapgrid", "globe"):  # flat map vs globe for great-circle routes (live: draw, plane, stretch, ring, straight, t)
+        T_ = kw.get("t", 0.0)
+        RED_ = (230, 60, 60)
+        def _route(pts, draw, plane, width=7):
+            n = max(2, int(len(pts) * clamp(draw)))
+            if draw > 0:
+                p.d.line(pts[:n], fill=INK, width=int((width + 5) * p.k), joint="curve")
+                p.d.line(pts[:n], fill=RED_, width=int(width * p.k), joint="curve")
+            if plane is not None and plane >= 0:
+                i = min(len(pts) - 2, int(clamp(plane) * (len(pts) - 1)))
+                (ax, ay), (bx, by_) = pts[i], pts[i + 1]
+                ang = math.atan2(by_ - ay, bx - ax); L = 26 * p.k
+                tri = [(ax + math.cos(ang) * L, ay + math.sin(ang) * L), (ax + math.cos(ang + 2.5) * L * 0.8, ay + math.sin(ang + 2.5) * L * 0.8), (ax + math.cos(ang - 2.5) * L * 0.8, ay + math.sin(ang - 2.5) * L * 0.8)]
+                p.d.polygon(tri, fill=WHITE, outline=INK, width=max(2, p.ow // 2))
+        def _city(px, py, name, below=True):
+            R = 11 * p.k
+            p.d.ellipse((px - R, py - R, px + R, py + R), fill=YELLOW, outline=INK, width=max(2, p.ow // 2))
+            p.d.text((px, py + (34 if below else -30) * p.k), name, font=F(28 * p.k, "Black"), fill=WHITE, anchor="mm", stroke_width=int(5 * p.k), stroke_fill=INK)
+        if kind == "mapgrid":
+            w, h = kw.get("w", 0.86) * p.W, kw.get("h", 0.62) * p.H; cy = p.Y(y)
+            x0, y0 = cx - w / 2, cy - h / 2
+            p.pbox(x0, y0, x0 + w, y0 + h, (70, 130, 200), r=10 * p.k)
+            st = clamp(kw.get("stretch", 1.0))
+            def LY(lat):  # equal spacing (st=0) -> Mercator-like stretch (st=1); lat in -75..75
+                eq = lat / 80
+                me = math.log(math.tan(math.pi / 4 + math.radians(lat) / 2)) / math.log(math.tan(math.pi / 4 + math.radians(80) / 2))
+                return cy - (eq + (me - eq) * st) * h / 2
+            pole = LY(66)
+            p.d.rectangle((x0 + p.ow, y0 + p.ow, x0 + w - p.ow, pole), fill=(236, 244, 250))
+            for lat in range(-60, 80, 20):
+                yy = LY(lat)
+                p.d.line((x0, yy, x0 + w, yy), fill=(150, 190, 230), width=max(1, int(2 * p.k)))
+            for i in range(1, 12):
+                xx = x0 + w * i / 12
+                p.d.line((xx, y0, xx, y0 + h), fill=(150, 190, 230), width=max(1, int(2 * p.k)))
+            p.d.text((cx, y0 + 26 * p.k), "NORTH", font=F(26 * p.k, "Black"), fill=(120, 150, 180), anchor="mm")
+            A = (x0 + w * 0.16, LY(38)); B = (x0 + w * 0.84, LY(38))
+            if kw.get("straight", 1.0) > 0:
+                n = 24; a_ = clamp(kw.get("straight", 1.0))
+                for i in range(n):
+                    if i % 2: continue
+                    u0, u1 = i / n, (i + 1) / n
+                    p.d.line((A[0] + (B[0] - A[0]) * u0, A[1], A[0] + (B[0] - A[0]) * u1, A[1]), fill=(255, 236, 110, int(255 * a_)), width=int(9 * p.k))
+            ctl = A[1] - (A[1] - LY(68)) * 2.4 * (0.3 + 0.7 * st)
+            pts = [((1 - u) ** 2 * A[0] + 2 * (1 - u) * u * cx + u * u * B[0], (1 - u) ** 2 * A[1] + 2 * (1 - u) * u * ctl + u * u * B[1]) for u in (i / 60 for i in range(61))]
+            _route(pts, kw.get("draw", 1.0), kw.get("plane"))
+            _city(*A, kw.get("a", "TOKYO")); _city(*B, kw.get("b", "NEW YORK"))
+        else:
+            R = kw.get("r", 0.32) * p.H; cy = p.Y(y)
+            p.d.ellipse((cx - R, cy - R, cx + R, cy + R), fill=(60, 120, 200), outline=INK, width=p.ow)
+            lay = Image.new("RGBA", (int(2 * R) + 4, int(2 * R) + 4), (0, 0, 0, 0)); ld = ImageDraw.Draw(lay); o = 2
+            for i in range(12):  # meridians turning with the Earth
+                lam = (i / 12 * math.pi + T_ * 0.25) % math.pi
+                hw = abs(math.cos(lam)) * R
+                ld.ellipse((o + R - hw, o, o + R + hw, o + 2 * R), outline=(140, 190, 240, 255), width=max(1, int(2 * p.k)))
+            for lat in (-60, -30, 0, 30, 60):
+                yy = o + R - math.sin(math.radians(lat)) * R; hw = math.cos(math.radians(lat)) * R
+                ld.line((o + R - hw, yy, o + R + hw, yy), fill=(140, 190, 240, 255), width=max(1, int(2 * p.k)))
+            ld.ellipse((o + R - R * 0.5, o + 2, o + R + R * 0.5, o + R * 0.28), fill=(236, 244, 250, 255))
+            m = Image.new("L", lay.size, 0); ImageDraw.Draw(m).ellipse((o, o, o + 2 * R, o + 2 * R), fill=255)
+            lay.putalpha(Image.composite(lay.getchannel("A"), Image.new("L", lay.size, 0), m))
+            p.img.alpha_composite(lay, (int(cx - R - o), int(cy - R - o)))
+            p.d.ellipse((cx - R, cy - R, cx + R, cy + R), outline=INK, width=p.ow)
+            p.d.text((cx, cy - R - 24 * p.k), "N", font=F(34 * p.k, "Black"), fill=WHITE, anchor="mm", stroke_width=int(5 * p.k), stroke_fill=INK)
+            ea, eb = 0.6 * R, 0.62 * R
+            A = (cx - 0.55 * R, cy + 0.08 * R); B = (cx + 0.55 * R, cy + 0.08 * R)
+            a0 = math.atan2(-(A[1] - cy) / eb, (A[0] - cx) / ea); a1 = math.atan2(-(B[1] - cy) / eb, (B[0] - cx) / ea)
+            if kw.get("ring", 0) > 0:
+                rk = clamp(kw["ring"])
+                pts = [(cx + ea * math.cos(a), cy - eb * math.sin(a)) for a in (2 * math.pi * i / 90 * rk for i in range(91))]
+                p.d.line(pts, fill=(255, 230, 120), width=int(5 * p.k), joint="curve")
+            pts = [(cx + ea * math.cos(a), cy - eb * math.sin(a)) for a in (a0 + (a1 - a0 - 2 * math.pi * (a1 < a0)) * i / 60 for i in range(61))]
+            if a1 > a0:
+                pts = [(cx + ea * math.cos(a), cy - eb * math.sin(a)) for a in (a0 - (a0 + 2 * math.pi - a1) * i / 60 for i in range(61))]
+            _route(pts, kw.get("draw", 1.0), kw.get("plane"))
+            _city(*A, kw.get("a", "TOKYO")); _city(*B, kw.get("b", "NEW YORK"))
+    elif kind == "lav":  # airliner toilet cross-section. live: valve (0-1), flush (air/waste particles), rinse, level (tank), hose, t
+        T_ = kw.get("t", 0.0)
+        w, h = kw.get("w", 0.92) * p.W, kw.get("h", 0.86) * p.H; cy = p.Y(y)
+        Lp = lambda u, v: (cx + (u - 0.5) * w, cy + (v - 0.5) * h)
+        p.d.rectangle((*Lp(0, 0), *Lp(1, 0.5)), fill=(240, 232, 216))
+        p.d.rectangle((*Lp(0, 0.5), *Lp(1, 1)), fill=(170, 176, 190))
+        p.d.line((*Lp(0, 0.5), *Lp(1, 0.5)), fill=INK, width=p.ow * 2)
+        p.d.text(Lp(0.04, 0.05), "CABIN", font=F(30 * p.k, "Black"), fill=(150, 110, 70), anchor="lt")
+        p.d.text(Lp(0.04, 0.55), "UNDER THE FLOOR", font=F(26 * p.k, "Black"), fill=(70, 76, 96), anchor="lt")
+        # bowl
+        bx, byy = Lp(0.28, 0.33)
+        bw = 0.16 * w
+        p.d.chord((bx - bw / 2, byy - bw * 0.45, bx + bw / 2, byy + bw * 0.55), 0, 180, fill=(250, 250, 252), outline=INK, width=p.ow)
+        p.pbox(bx - bw * 0.55, byy - bw * 0.12, bx + bw * 0.55, byy + bw * 0.02, (230, 230, 236), r=6 * p.k)
+        p.pbox(bx - bw * 0.35, byy - bw * 0.9, bx + bw * 0.25, byy - bw * 0.12, (236, 236, 242), r=8 * p.k)
+        p.pbox(bx - bw * 0.05, byy + bw * 0.5, bx + bw * 0.12, Lp(0.3, 0.5)[1], (236, 236, 242), r=4 * p.k)
+        # pipe: bowl -> down -> valve -> right -> tank
+        path = [Lp(0.29, 0.43), Lp(0.29, 0.66), Lp(0.5, 0.66), Lp(0.6, 0.72)]
+        p.d.line(path, fill=INK, width=int(34 * p.k), joint="curve")
+        p.d.line(path, fill=(200, 204, 214), width=int(24 * p.k), joint="curve")
+        vx, vy = Lp(0.29, 0.58); vo = clamp(kw.get("valve", 0.0)); R = 26 * p.k
+        p.d.ellipse((vx - R, vy - R, vx + R, vy + R), fill=(250, 200, 70), outline=INK, width=p.ow)
+        ang = vo * math.pi / 2
+        p.d.line((vx - math.cos(ang) * R * 0.8, vy - math.sin(ang) * R * 0.8, vx + math.cos(ang) * R * 0.8, vy + math.sin(ang) * R * 0.8), fill=INK, width=int(6 * p.k))
+        p.d.text((vx + R + 10 * p.k, vy), "VALVE", font=F(24 * p.k, "Black"), fill=INK, anchor="lm")
+        # tank
+        t0, t1 = Lp(0.58, 0.64), Lp(0.9, 0.92)
+        p.pbox(t0[0], t0[1], t1[0], t1[1], (120, 126, 140), r=18 * p.k)
+        lv = clamp(kw.get("level", 0.2))
+        if lv > 0:
+            p.d.rounded_rectangle((t0[0] + p.ow, t1[1] - (t1[1] - t0[1] - 2 * p.ow) * lv - p.ow, t1[0] - p.ow, t1[1] - p.ow), radius=14 * p.k, fill=tuple(kw.get("tankc", (60, 110, 170))))
+        vt = clamp(kw.get("vent", 0.0))
+        if vt > 0:  # vent line from the tank to the thin outside air
+            a_, b_ = (t1[0] - 0.06 * w, t0[1]), Lp(0.985, 0.58)
+            q = [a_, (a_[0], b_[1]), b_]
+            p.d.line(q, fill=INK, width=int(22 * p.k), joint="curve"); p.d.line(q, fill=(210, 214, 224), width=int(14 * p.k), joint="curve")
+            for i in range(4):
+                u = (T_ * 1.2 + i / 4) % 1.0
+                xx = a_[0] + (b_[0] - a_[0]) * u
+                p.d.polygon([(xx + 12 * p.k, b_[1]), (xx - 6 * p.k, b_[1] - 9 * p.k), (xx - 6 * p.k, b_[1] + 9 * p.k)], fill=(120, 200, 255, int(255 * vt)))
+            p.d.text(Lp(0.86, 0.53), kw.get("vtext", "THIN AIR OUTSIDE"), font=F(24 * p.k, "Black"), fill=(40, 60, 120, int(255 * vt)), anchor="mm")
+        bl = clamp(kw.get("blower", 0.0))
+        if bl > 0:  # ground blower: spinning fan on the vent line
+            fx_, fy_ = Lp(0.94, 0.66); R2 = 30 * p.k
+            p.d.ellipse((fx_ - R2, fy_ - R2, fx_ + R2, fy_ + R2), fill=(250, 200, 70), outline=INK, width=p.ow)
+            for j in range(3):
+                an = T_ * 9 + j * 2.094
+                p.d.line((fx_, fy_, fx_ + math.cos(an) * R2 * 0.85, fy_ + math.sin(an) * R2 * 0.85), fill=INK, width=int(7 * p.k))
+            p.d.text((fx_, fy_ + R2 + 18 * p.k), "BLOWER", font=F(22 * p.k, "Black"), fill=INK, anchor="mm")
+        p.d.text(((t0[0] + t1[0]) / 2, t0[1] + 24 * p.k), "WASTE TANK", font=F(26 * p.k, "Black"), fill=WHITE, anchor="mm", stroke_width=int(4 * p.k), stroke_fill=INK)
+        if kw.get("lowp", 0) > 0:
+            p.d.text(((t0[0] + t1[0]) / 2, (t0[1] + t1[1]) / 2 + 10 * p.k), "LOW PRESSURE", font=F(24 * p.k, "Black"), fill=(255, 230, 120, int(255 * clamp(kw["lowp"]))), anchor="mm")
+        hz = clamp(kw.get("hose", 0.0))
+        if hz > 0:
+            px0, py0 = Lp(0.9, 0.86); px1, py1 = Lp(1.02, 1.0)
+            q = [(px0 + (px1 - px0) * u, py0 + (py1 - py0) * u + math.sin(u * 3) * 10 * p.k) for u in (i / 20 * hz for i in range(21))]
+            p.d.line(q, fill=INK, width=int(26 * p.k), joint="curve"); p.d.line(q, fill=(60, 140, 90), width=int(18 * p.k), joint="curve")
+        fl = clamp(kw.get("flush", 0.0))
+        if fl > 0:
+            full = [Lp(0.29, 0.36)] + path + [Lp(0.7, 0.82)]
+            segs = [(a, b, math.dist(a, b)) for a, b in zip(full, full[1:])]; tot = sum(s_[2] for s_ in segs)
+            rnd = random.Random(5)
+            for i in range(36):
+                u = (T_ * 0.9 + rnd.random()) % 1.0; dd = u * tot
+                for a, b, L in segs:
+                    if dd <= L:
+                        px, py = a[0] + (b[0] - a[0]) * dd / L, a[1] + (b[1] - a[1]) * dd / L; break
+                    dd -= L
+                r = (7 + rnd.random() * 5) * p.k; jit = (rnd.random() - 0.5) * 12 * p.k
+                p.d.ellipse((px - r + jit, py - r + jit, px + r + jit, py + r + jit), fill=(255, 255, 255, int(230 * fl)), outline=(90, 140, 200, int(255 * fl)), width=max(1, int(2 * p.k)))
+            for i in range(5):  # cabin air rushing into the bowl
+                u = (T_ * 1.4 + i / 5) % 1.0
+                ax_, ay_ = bx + (i - 2) * 0.05 * w, byy - 0.18 * h + u * 0.14 * h
+                p.d.line((ax_, ay_ - 26 * p.k, ax_ + (bx - ax_) * u * 0.6, ay_), fill=(120, 200, 255, int(255 * fl * (1 - u))), width=int(7 * p.k))
+        rn = clamp(kw.get("rinse", 0.0))
+        if rn > 0:
+            for i in range(8):
+                u = (T_ * 2 + i / 8) % 1.0
+                dx = (i - 3.5) * bw * 0.09; dy = u * bw * 0.4
+                r = 6 * p.k
+                p.d.ellipse((bx + dx - r, byy + dy - r, bx + dx + r, byy + dy + r), fill=(120, 190, 255, int(255 * rn * (1 - u))))
+    elif kind == "chips":  # generic chip bag; x = centre, y = bottom. live: size (bag scale), fill (chips in the window), oz (number), price
+        sz = kw.get("size", 1.0); k2 = k * sz
+        w, h = 230 * k2, 320 * k2; x0, y0 = cx - w / 2, by - h
+        crimp = lambda yy: [(x0 + w * i / 12, yy + (6 * k2 if i % 2 else -6 * k2)) for i in range(13)]
+        body = [(x0, y0 + 14 * k2)] + crimp(y0 + 8 * k2)[1:-1] + [(x0 + w, y0 + 14 * k2), (x0 + w - 8 * k2, by - 14 * k2)] + crimp(by - 8 * k2)[::-1][1:-1] + [(x0 + 8 * k2, by - 14 * k2)]
+        p.d.polygon(body, fill=tuple(kw.get("color", (230, 70, 50))), outline=INK, width=p.ow)
+        p.d.text((cx, y0 + 62 * k2), kw.get("name", "CRUNCH"), font=F(46 * k2, "Black"), fill=YELLOW, anchor="mm", stroke_width=int(4 * k2), stroke_fill=INK)
+        wx0, wy0, wx1, wy1 = x0 + 34 * k2, y0 + 100 * k2, x0 + w - 34 * k2, by - 70 * k2
+        p.d.rounded_rectangle((wx0, wy0, wx1, wy1), radius=30 * k2, fill=(255, 246, 220), outline=INK, width=max(2, p.ow // 2))
+        fl = clamp(kw.get("fill", 0.85)); lvl = wy1 - (wy1 - wy0) * fl
+        rnd = random.Random(9)
+        for i in range(40):
+            u, xr = rnd.random(), rnd.random()
+            fx_, fy = wx0 + 14 * k2 + xr * (wx1 - wx0 - 28 * k2), wy1 - 12 * k2 - u * max(1, wy1 - lvl - 16 * k2)
+            r = (16 + i % 6) * k2
+            p.d.ellipse((fx_ - r, fy - r * 0.55, fx_ + r, fy + r * 0.55), fill=(245, 200, 90), outline=(170, 120, 40), width=max(1, int(2 * k2)))
+        oz = kw.get("oz")
+        if oz is not None:
+            txt = ("%d OZ" % round(oz)) if abs(oz - round(oz)) < 0.05 else ("%.1f OZ" % oz)
+            p.d.text((cx, by - 38 * k2), txt, font=F(34 * k2, "Black"), fill=WHITE, anchor="mm", stroke_width=int(4 * k2), stroke_fill=INK)
+    elif kind in ("unittag", "pricetag", "receipt"):  # shelf tag with unit price / big price tag / itemised receipt (live counters)
+        if kind == "unittag":
+            w, h = 380 * k, 200 * k; x0, y0 = cx - w / 2, by - h
+            p.pbox(x0, y0, x0 + w, by, (255, 250, 230), r=10 * k)
+            p.d.text((x0 + 24 * k, y0 + 60 * k), "$" + kw.get("price", "4.29"), font=F(76 * k, "Black"), fill=INK, anchor="lm")
+            per = kw.get("per", 0.43)
+            hl = clamp(kw.get("hl", 0.0))
+            if hl > 0:
+                p.d.rounded_rectangle((x0 + 14 * k, y0 + 116 * k, x0 + w - 14 * k, by - 14 * k), radius=10 * k, fill=tuple(int(a + (b - a) * hl) for a, b in zip((255, 250, 230), (255, 220, 80))), outline=RED, width=max(1, int(5 * k * hl)))
+            p.d.text((cx, y0 + 150 * k), "UNIT PRICE  $%.3f / OZ" % per, font=F(26 * k, "Black"), fill=RED if hl > 0.5 else INK, anchor="mm")
+        elif kind == "pricetag":
+            w, h = 340 * k, 220 * k; x0, y0 = cx - w / 2, by - h
+            p.d.polygon([(x0, y0 + h / 2), (x0 + 50 * k, y0), (x0 + w, y0), (x0 + w, by), (x0 + 50 * k, by)], fill=tuple(kw.get("color", (255, 214, 80))), outline=INK)
+            p.d.line([(x0, y0 + h / 2), (x0 + 50 * k, y0), (x0 + w, y0), (x0 + w, by), (x0 + 50 * k, by), (x0, y0 + h / 2)], fill=INK, width=p.ow)
+            p.d.ellipse((x0 + 34 * k, y0 + h / 2 - 12 * k, x0 + 58 * k, y0 + h / 2 + 12 * k), fill=WHITE, outline=INK, width=max(2, p.ow // 2))
+            p.d.text((cx + 25 * k, y0 + 50 * k), kw.get("label", "TICKET"), font=F(34 * k, "Black"), fill=INK, anchor="mm")
+            p.d.text((cx + 25 * k, y0 + 135 * k), "$%d" % round(kw.get("val", 80)), font=F(92 * k, "Black"), fill=tuple(kw.get("vc", INK)), anchor="mm")
+            if kw.get("sub"):
+                p.d.text((cx + 25 * k, by - 22 * k), kw["sub"], font=F(24 * k, "Black"), fill=INK, anchor="mm")
+        else:
+            items = kw.get("items", [["TICKET", 80]]); n = kw.get("n", len(items))
+            w = 420 * k; lh = 56 * k; h = (len(items) + 2.6) * lh; x0, y0 = cx - w / 2, by - h
+            p.pbox(x0, y0, x0 + w, by, (252, 252, 248), r=6 * k)
+            tot = 0.0
+            for i, (lab, amt) in enumerate(items):
+                a = clamp(n - i)
+                if a <= 0:
+                    continue
+                tot += amt * a
+                yy = y0 + lh * (i + 0.8) + (1 - a) * 20 * k
+                col = (INK if i == 0 else RED)
+                p.d.text((x0 + 24 * k, yy), lab, font=F(32 * k, "Black"), fill=col + (int(255 * a),), anchor="lm")
+                p.d.text((x0 + w - 24 * k, yy), "$%d" % amt, font=F(32 * k, "Black"), fill=col + (int(255 * a),), anchor="rm")
+            yl = by - lh * 1.4
+            p.d.line((x0 + 20 * k, yl, x0 + w - 20 * k, yl), fill=INK, width=int(3 * k))
+            p.d.text((x0 + 24 * k, by - lh * 0.7), "TOTAL", font=F(40 * k, "Black"), fill=INK, anchor="lm")
+            p.d.text((x0 + w - 24 * k, by - lh * 0.7), "$%d" % round(tot), font=F(46 * k, "Black"), fill=INK, anchor="rm")
     elif kind == "bubble":  # dashed safety bubble (centre x, y = centre, r = radius as a fraction of height)
         R = kw.get("r", 0.12) * p.H; cy = p.Y(y)
         col = tuple(kw.get("color", (230, 80, 80)))

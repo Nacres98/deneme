@@ -1,0 +1,718 @@
+{
+ "total": 34.21,
+ "scenes": [
+  {
+   "id": "s1",
+   "t0": 0.0,
+   "dur": 3.455,
+   "voice_at": 0.1,
+   "callouts": [],
+   "voice_dur": 3.375,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "bedroom",
+      "style": "box",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.25,
+        "expr": "surprised",
+        "pose": "idle",
+        "from": 0.05
+       }
+      ],
+      "props": [
+       {
+        "kind": "door",
+        "x": 0.8,
+        "y": 0.9,
+        "s": 3.2
+       }
+      ],
+      "at": [
+       "door"
+      ],
+      "cam": {
+       "zoom": 1.3,
+       "move": "push",
+       "x": 0.6
+      },
+      "fx": [
+       "gasp"
+      ],
+      "_t": [
+       1.92
+      ]
+     },
+     "end": 3.455
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "t0": 3.455,
+   "dur": 2.83,
+   "voice_at": 3.555,
+   "callouts": [],
+   "voice_dur": 2.75,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "bedroom",
+      "style": "box",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.3,
+        "expr": "worried",
+        "pose": "think"
+       }
+      ],
+      "props": [
+       {
+        "kind": "door",
+        "x": 0.8,
+        "y": 0.9,
+        "s": 3.2
+       }
+      ],
+      "bubble": {
+       "who": 0,
+       "text": "Was it?",
+       "kind": "think",
+       "at": 0
+      },
+      "at": [
+       "yesterday"
+      ],
+      "cam": {
+       "zoom": 1.2,
+       "move": "pan",
+       "x0": 0.3,
+       "x": 0.6
+      },
+      "_t": [
+       0.92
+      ]
+     },
+     "end": 2.83
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "t0": 6.285,
+   "dur": 3.08,
+   "voice_at": 6.385,
+   "callouts": [],
+   "voice_dur": 3.0,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "kitchen",
+      "style": "box",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.3,
+        "expr": "shock",
+        "pose": "point"
+       },
+       {
+        "who": "mom",
+        "x": 0.68,
+        "expr": "happy",
+        "pose": "idle",
+        "face": -1
+       }
+      ],
+      "props": [],
+      "bubble": {
+       "who": 1,
+       "text": "It's always been there, honey.",
+       "kind": "say",
+       "at": 1
+      },
+      "at": [
+       "mom",
+       "always"
+      ],
+      "cam": {
+       "zoom": 1.15,
+       "move": "pan",
+       "x0": 0.3,
+       "x": 0.65
+      },
+      "_t": [
+       0.6799999999999999,
+       1.7600000000000002
+      ]
+     },
+     "end": 3.08
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "t0": 9.365,
+   "dur": 3.005,
+   "voice_at": 9.465,
+   "callouts": [],
+   "voice_dur": 2.925,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "bedroom",
+      "style": "box",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.25,
+        "expr": "scared",
+        "pose": "idle"
+       }
+      ],
+      "props": [
+       {
+        "kind": "door",
+        "x": 0.8,
+        "y": 0.9,
+        "s": 3.2,
+        "knock": [
+         0.6,
+         1.2,
+         1.8
+        ]
+       }
+      ],
+      "bubble": {
+       "bx": 0.8,
+       "by": 0.25,
+       "text": "KNOCK KNOCK",
+       "kind": "shout",
+       "at": 0
+      },
+      "at": [
+       "knock"
+      ],
+      "cam": {
+       "zoom": 1.4,
+       "move": "snap",
+       "x": 0.62
+      },
+      "fx": [
+       "exclaim"
+      ],
+      "tint": "night",
+      "_t": [
+       1.1400000000000001
+      ]
+     },
+     "end": 3.005
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "t0": 12.37,
+   "dur": 1.905,
+   "voice_at": 12.47,
+   "callouts": [],
+   "voice_dur": 1.825,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "bedroom",
+      "style": "box",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.6,
+        "expr": "scared",
+        "pose": "idle",
+        "face": 1
+       }
+      ],
+      "props": [
+       {
+        "kind": "door",
+        "x": 0.8,
+        "y": 0.9,
+        "s": 3.2
+       }
+      ],
+      "at": [
+       "ear"
+      ],
+      "cam": {
+       "zoom": 1.6,
+       "move": "push",
+       "x": 0.55,
+       "y": 0.5
+      },
+      "tint": "night",
+      "_t": [
+       0.64
+      ]
+     },
+     "end": 1.905
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "t0": 14.275,
+   "dur": 3.005,
+   "voice_at": 14.375,
+   "callouts": [],
+   "voice_dur": 2.925,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "bedroom",
+      "style": "box",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.6,
+        "expr": "shock",
+        "pose": "up"
+       }
+      ],
+      "props": [
+       {
+        "kind": "door",
+        "x": 0.8,
+        "y": 0.9,
+        "s": 3.2,
+        "knock": [
+         0.4
+        ]
+       }
+      ],
+      "bubble": {
+       "bx": 0.8,
+       "by": 0.28,
+       "text": "...it's me.",
+       "kind": "say",
+       "at": 0
+      },
+      "at": [
+       "whispers"
+      ],
+      "cam": {
+       "zoom": 1.7,
+       "move": "snap",
+       "x": 0.55
+      },
+      "fx": [
+       "gasp"
+      ],
+      "tint": "night",
+      "_t": [
+       0.5
+      ]
+     },
+     "end": 3.005
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "t0": 17.28,
+   "dur": 1.555,
+   "voice_at": 17.38,
+   "callouts": [],
+   "voice_dur": 1.475,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "bedroom",
+      "style": "box",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.3,
+        "expr": "determined",
+        "pose": "idle"
+       }
+      ],
+      "props": [
+       {
+        "kind": "door",
+        "x": 0.8,
+        "y": 0.9,
+        "s": 3.2,
+        "open_t": 0.3
+       }
+      ],
+      "at": [
+       "open"
+      ],
+      "cam": {
+       "zoom": 1.25,
+       "move": "push",
+       "x": 0.6
+      },
+      "fx": [
+       "sparkle"
+      ],
+      "tint": "night",
+      "_t": [
+       0.48
+      ]
+     },
+     "end": 1.5550000000000002
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "t0": 18.835,
+   "dur": 3.88,
+   "voice_at": 18.935,
+   "callouts": [],
+   "voice_dur": 3.8,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "bedroom",
+      "style": "box",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.3,
+        "expr": "shock",
+        "pose": "idle"
+       },
+       {
+        "who": "kai",
+        "x": 0.72,
+        "expr": "smirk",
+        "pose": "wave",
+        "face": -1
+       }
+      ],
+      "props": [
+       {
+        "kind": "door",
+        "x": 0.56,
+        "y": 0.9,
+        "s": 3.2,
+        "open": 1.0
+       }
+      ],
+      "bubble": {
+       "who": 1,
+       "text": "Hey. It's tomorrow.",
+       "kind": "say",
+       "at": 1
+      },
+      "at": [
+       "bedroom",
+       "older"
+      ],
+      "cam": {
+       "zoom": 1.2,
+       "move": "pan",
+       "x0": 0.35,
+       "x": 0.65
+      },
+      "fx": [
+       "sparkle"
+      ],
+      "_t": [
+       1.1,
+       2.92
+      ]
+     },
+     "end": 3.88
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "t0": 22.715,
+   "dur": 3.98,
+   "voice_at": 22.815,
+   "callouts": [],
+   "voice_dur": 3.9,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "bedroom",
+      "style": "box",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.3,
+        "expr": "worried",
+        "pose": "idle"
+       },
+       {
+        "who": "kai",
+        "x": 0.72,
+        "expr": "determined",
+        "pose": "point",
+        "face": -1
+       }
+      ],
+      "props": [
+       {
+        "kind": "door",
+        "x": 0.56,
+        "y": 0.9,
+        "s": 3.2,
+        "open": 1.0
+       }
+      ],
+      "bubble": {
+       "who": 1,
+       "text": "Don't let Mom close it.",
+       "kind": "shout",
+       "at": 1
+      },
+      "at": [
+       "one",
+       "close"
+      ],
+      "cam": {
+       "zoom": 1.35,
+       "move": "push",
+       "x": 0.65
+      },
+      "_t": [
+       1.2600000000000002,
+       2.6
+      ]
+     },
+     "end": 3.98
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "t0": 26.695,
+   "dur": 2.205,
+   "voice_at": 26.795,
+   "callouts": [],
+   "voice_dur": 2.125,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "bedroom",
+      "style": "box",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.45,
+        "expr": "scared",
+        "pose": "idle",
+        "face": -1
+       },
+       {
+        "who": "mom",
+        "x": 0.16,
+        "from": -0.1,
+        "walk_at": 0,
+        "expr": "normal",
+        "pose": "idle"
+       }
+      ],
+      "props": [
+       {
+        "kind": "door",
+        "x": 0.8,
+        "y": 0.9,
+        "s": 3.2,
+        "open": 1.0
+       }
+      ],
+      "at": [
+       "footsteps"
+      ],
+      "cam": {
+       "zoom": 1.2,
+       "move": "pan",
+       "x0": 0.6,
+       "x": 0.3
+      },
+      "fx": [
+       "exclaim"
+      ],
+      "tint": "night",
+      "_t": [
+       1.1600000000000001
+      ]
+     },
+     "end": 2.205
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "t0": 28.9,
+   "dur": 2.18,
+   "voice_at": 29.0,
+   "callouts": [],
+   "voice_dur": 2.1,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "bedroom",
+      "style": "box",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.3,
+        "expr": "shock",
+        "pose": "up"
+       }
+      ],
+      "props": [
+       {
+        "kind": "door",
+        "x": 0.8,
+        "y": 0.9,
+        "s": 3.2,
+        "open": 0.0,
+        "knock": [
+         0.8
+        ]
+       }
+      ],
+      "bubble": {
+       "bx": 0.8,
+       "by": 0.25,
+       "text": "CLICK",
+       "kind": "shout",
+       "at": 0
+      },
+      "at": [
+       "click"
+      ],
+      "cam": {
+       "zoom": 1.5,
+       "move": "snap",
+       "x": 0.62
+      },
+      "tint": "night",
+      "_t": [
+       1.02
+      ]
+     },
+     "end": 2.18
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "t0": 31.08,
+   "dur": 3.13,
+   "voice_at": 31.18,
+   "callouts": [],
+   "voice_dur": 3.05,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "bedroom",
+      "style": "box",
+      "chars": [
+       {
+        "who": "kai",
+        "x": 0.25,
+        "expr": "surprised",
+        "pose": "idle",
+        "from": 0.05
+       }
+      ],
+      "props": [
+       {
+        "kind": "door",
+        "x": 0.8,
+        "y": 0.9,
+        "s": 3.2
+       }
+      ],
+      "at": [
+       "new"
+      ],
+      "cam": {
+       "zoom": 1.3,
+       "move": "push",
+       "x": 0.6
+      },
+      "fx": [
+       "gasp"
+      ],
+      "_t": [
+       1.46
+      ]
+     },
+     "end": 3.13
+    }
+   ]
+  }
+ ]
+}

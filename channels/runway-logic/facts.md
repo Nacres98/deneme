@@ -137,3 +137,18 @@ No official Boeing/Airbus page was reachable from here, so every line is *report
 | The jet stream is a band of fast wind high in the atmosphere that blows mainly from west to east | confirmed (NOAA) | https://scijinks.gov/jet-stream/ ; https://www.noaa.gov/node/10335 |
 | Jet stream winds average about 110 mph and can exceed 200 mph | reported (NOAA figure as cited by Fox Weather) | https://foxweather.com/learn/what-is-the-jet-stream |
 | Eastbound flights use it as a tailwind; westbound flights plan around the headwind, so the same route is usually faster eastbound (e.g. New York → London vs London → New York) | reported | https://theconversation.com/why-does-it-take-longer-to-fly-from-east-to-west-on-an-airplane-151180 ; https://www.slashgear.com/1925985/why-atlantic-crossings-are-faster-from-north-america-to-europe ; https://thepointsguy.com/guide/planes-fly-faster-east-than-west-jet-stream/ |
+
+## Curved flight routes (Short 11, "Plane Secrets")
+| Fact | Label | Source |
+|---|---|---|
+| The shortest path between two points on a sphere is a great circle | confirmed (geometry; Smithsonian explainer) | https://timeandnavigation.si.edu/node/525 ; https://www.flightradar24.com/blog/aviation-explainer-series/flight-paths-and-great-circles-why-are-great-circles-the-shortest-flight-path/ |
+| Flat (Mercator-style) maps stretch areas near the poles, so great-circle routes look curved on them | confirmed (cartography) | https://gisgeography.com/great-circle-geodesic-line-shortest-flight-path/ |
+| Real routes also deviate from the great circle for winds, airspace and rules | reported | https://www.flightradar24.com/blog/aviation-explainer-series/flight-paths-and-great-circles-why-are-great-circles-the-shortest-flight-path/ |
+
+## Airplane toilets (Short 12)
+| Fact | Label | Source |
+|---|---|---|
+| Airliner vacuum toilets: flushing opens a valve to the waste tank, which is at lower pressure than the cabin, so air pulls the waste through; a small rinse of water is used (on the ground a vacuum blower provides the suction) | reported | https://aerocorner.com/blog/how-airplane-toilets-work/ ; https://www.popsci.com/science/how-do-airplane-toilets-work/ ; https://www.fzt.haw-hamburg.de/pers/Scholz/materialFS/FS-Notes-ATA38.pdf |
+| Waste stays in a sealed tank under the floor (e.g. A321: 170 l); after landing a lavatory service truck connects to the waste port and drains it | reported | https://www.fzt.haw-hamburg.de/pers/Scholz/materialFS/FS-Notes-ATA38.pdf ; https://www.flightradar24.com/blog/aviation-explainer-series/airplane-toilets/ ; https://blog.klm.com/this-is-what-happens-to-your-number-two/ |
+| Until about the mid-1980s airliner toilets recirculated a blue deodorising liquid with electric pumps; vacuum toilets were first installed by Boeing in 1982 (James Kemper patent US 3,922,730, 1975) | reported | https://gizmodo.com/what-happens-when-you-flush-a-toilet-on-an-airplane-5953877 ; https://patentimages.storage.googleapis.com/d8/19/cc/5d2c609687370f/US3922730.pdf |
+| Vacuum toilets use only a small rinse of water per flush (a fraction of a gallon); water is heavy (about 8.3 lb per US gallon) | reported / physics | https://thepointsguy.com/news/how-airplane-toilets-work/ |

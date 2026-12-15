@@ -1,0 +1,1233 @@
+{
+ "total": 33.89983333333333,
+ "scenes": [
+  {
+   "id": "s01",
+   "t0": 0.0,
+   "dur": 1.834,
+   "voice_at": 0.1,
+   "callouts": [],
+   "voice_dur": 1.774,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "cockpit",
+      "zoom": 1.0,
+      "props": [],
+      "people": [
+       {
+        "x": 0.5,
+        "look": "juno",
+        "pose": "wave",
+        "expr": "happy",
+        "h": 0.7,
+        "base": 0.98,
+        "live": true
+       }
+      ],
+      "labels": [],
+      "at": [
+       "Tokyo"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        },
+        {
+         "t0": 0,
+         "dur": 2.2,
+         "zoom": 1.35,
+         "x": 0.5,
+         "y": 0.55
+        }
+       ]
+      },
+      "_t": [
+       0.6
+      ]
+     },
+     "end": 1.8335833333333333
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "t0": 1.834,
+   "dur": 2.143,
+   "voice_at": 1.934,
+   "callouts": [],
+   "voice_dur": 2.083,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "sky",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "mapgrid",
+        "x": 0.5,
+        "y": 0.5,
+        "live": true,
+        "w": 0.9,
+        "h": 0.66,
+        "draw": 0,
+        "plane": -1,
+        "straight": 0,
+        "stretch": 1,
+        "anim": [
+         {
+          "at": 0,
+          "to": {
+           "straight": 1
+          },
+          "dur": 0.8
+         }
+        ]
+       }
+      ],
+      "people": [],
+      "labels": [],
+      "at": [
+       "straight"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.5,
+         "x": 0.3,
+         "y": 0.45
+        },
+        {
+         "t0": 0,
+         "dur": 2.2,
+         "zoom": 1.1,
+         "x": 0.55,
+         "y": 0.45
+        }
+       ]
+      },
+      "_t": [
+       0.9400000000000001
+      ]
+     },
+     "end": 2.1427916666666667
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "t0": 3.976,
+   "dur": 1.679,
+   "voice_at": 4.076,
+   "callouts": [],
+   "voice_dur": 1.619,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "sky",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "mapgrid",
+        "x": 0.5,
+        "y": 0.5,
+        "live": true,
+        "w": 0.9,
+        "h": 0.66,
+        "draw": 0,
+        "plane": 0,
+        "straight": 1,
+        "stretch": 1,
+        "anim": [
+         {
+          "t0": 0,
+          "at": null,
+          "to": {
+           "plane": 0.01
+          },
+          "dur": 0.1
+         }
+        ]
+       }
+      ],
+      "people": [],
+      "labels": [
+       {
+        "text": "LONG WAY",
+        "x": 0.5,
+        "y": 0.2,
+        "style": "red",
+        "size": 44,
+        "at": 0
+       }
+      ],
+      "at": [
+       "long"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.1,
+         "x": 0.5,
+         "y": 0.45
+        },
+        {
+         "t0": 0,
+         "dur": 2.2,
+         "zoom": 1.8,
+         "x": 0.5,
+         "y": 0.4
+        }
+       ]
+      },
+      "_t": [
+       1.06
+      ]
+     },
+     "end": 1.6793333333333333
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "t0": 5.656,
+   "dur": 1.443,
+   "voice_at": 5.756,
+   "callouts": [],
+   "voice_dur": 1.383,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "sky",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "globe",
+        "x": 0.5,
+        "y": 0.5,
+        "live": true,
+        "r": 0.42,
+        "draw": 0,
+        "plane": -1
+       }
+      ],
+      "people": [],
+      "labels": [],
+      "at": [
+       "flat"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 2.4,
+         "x": 0.5,
+         "y": 0.5
+        },
+        {
+         "t0": 0,
+         "dur": 1.8,
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        }
+       ]
+      },
+      "_t": [
+       0.9400000000000001
+      ]
+     },
+     "end": 1.443125
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "t0": 7.099,
+   "dur": 2.363,
+   "voice_at": 7.199,
+   "callouts": [],
+   "voice_dur": 2.303,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "sky",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "mapgrid",
+        "x": 0.5,
+        "y": 0.5,
+        "live": true,
+        "w": 0.9,
+        "h": 0.66,
+        "draw": 0,
+        "plane": -1,
+        "straight": 0,
+        "stretch": 0,
+        "anim": [
+         {
+          "at": 0,
+          "to": {
+           "stretch": 1
+          },
+          "dur": 1.6
+         }
+        ]
+       }
+      ],
+      "people": [],
+      "labels": [
+       {
+        "text": "STRETCHED",
+        "x": 0.5,
+        "y": 0.08,
+        "style": "burst",
+        "size": 44,
+        "at": 0
+       }
+      ],
+      "at": [
+       "stretch"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        },
+        {
+         "at": 0,
+         "dur": 1.8,
+         "zoom": 1.6,
+         "x": 0.5,
+         "y": 0.32
+        }
+       ]
+      },
+      "_t": [
+       0.5599999999999999
+      ]
+     },
+     "end": 2.363
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "t0": 9.462,
+   "dur": 2.177,
+   "voice_at": 9.562,
+   "callouts": [],
+   "voice_dur": 2.117,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "sky",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "globe",
+        "x": 0.5,
+        "y": 0.5,
+        "live": true,
+        "r": 0.42,
+        "draw": 0,
+        "plane": -1
+       }
+      ],
+      "people": [
+       {
+        "x": 0.13,
+        "look": "juno",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.55,
+        "base": 0.98,
+        "live": true
+       }
+      ],
+      "labels": [],
+      "at": [
+       "string"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.3,
+         "x": 0.35,
+         "y": 0.55
+        },
+        {
+         "t0": 0,
+         "dur": 2.4,
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        }
+       ]
+      },
+      "_t": [
+       1.62
+      ]
+     },
+     "end": 2.176875
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "t0": 11.639,
+   "dur": 2.071,
+   "voice_at": 11.739,
+   "callouts": [],
+   "voice_dur": 2.011,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "sky",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "globe",
+        "x": 0.5,
+        "y": 0.5,
+        "live": true,
+        "r": 0.42,
+        "draw": 0,
+        "plane": -1,
+        "anim": [
+         {
+          "t0": 0.2,
+          "at": null,
+          "to": {
+           "draw": 1
+          },
+          "dur": 2.0
+         }
+        ]
+       }
+      ],
+      "people": [],
+      "labels": [],
+      "at": [
+       "tight"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        },
+        {
+         "t0": 0,
+         "dur": 2.4,
+         "zoom": 1.3,
+         "x": 0.5,
+         "y": 0.45
+        }
+       ]
+      },
+      "_t": [
+       0.54
+      ]
+     },
+     "end": 2.07075
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "t0": 13.709,
+   "dur": 1.813,
+   "voice_at": 13.809,
+   "callouts": [],
+   "voice_dur": 1.753,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "sky",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "globe",
+        "x": 0.5,
+        "y": 0.5,
+        "live": true,
+        "r": 0.42,
+        "draw": 1,
+        "plane": -1
+       }
+      ],
+      "people": [],
+      "labels": [
+       {
+        "text": "NORTH POLE",
+        "x": 0.5,
+        "y": 0.06,
+        "style": "burst",
+        "size": 44,
+        "at": 0
+       }
+      ],
+      "at": [
+       "Pole"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.3,
+         "x": 0.5,
+         "y": 0.45
+        },
+        {
+         "t0": 0,
+         "dur": 2.0,
+         "zoom": 1.8,
+         "x": 0.5,
+         "y": 0.3
+        }
+       ]
+      },
+      "_t": [
+       1.3000000000000003
+      ]
+     },
+     "end": 1.813
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "t0": 15.522,
+   "dur": 2.464,
+   "voice_at": 15.622,
+   "callouts": [],
+   "voice_dur": 2.404,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "sky",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "globe",
+        "x": 0.5,
+        "y": 0.5,
+        "live": true,
+        "r": 0.42,
+        "draw": 1,
+        "plane": 0,
+        "ring": 0,
+        "anim": [
+         {
+          "at": 0,
+          "to": {
+           "ring": 1
+          },
+          "dur": 1.2
+         },
+         {
+          "at": 1,
+          "to": {
+           "plane": 1
+          },
+          "dur": 1.6
+         }
+        ]
+       }
+      ],
+      "people": [],
+      "labels": [
+       {
+        "text": "GREAT CIRCLE",
+        "x": 0.5,
+        "y": 0.93,
+        "style": "tag",
+        "size": 44,
+        "at": 0
+       },
+       {
+        "text": "SHORTEST",
+        "x": 0.82,
+        "y": 0.12,
+        "style": "burst",
+        "size": 42,
+        "at": 1
+       }
+      ],
+      "at": [
+       "great",
+       "shortest"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.8,
+         "x": 0.5,
+         "y": 0.3
+        },
+        {
+         "t0": 0,
+         "dur": 1.4,
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        }
+       ]
+      },
+      "_t": [
+       0.32000000000000006,
+       1.2000000000000002
+      ]
+     },
+     "end": 2.4635833333333332
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "t0": 17.986,
+   "dur": 1.389,
+   "voice_at": 18.086,
+   "callouts": [],
+   "voice_dur": 1.329,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "sky",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "mapgrid",
+        "x": 0.5,
+        "y": 0.5,
+        "live": true,
+        "w": 0.9,
+        "h": 0.66,
+        "draw": 0,
+        "plane": -1,
+        "straight": 1,
+        "stretch": 1,
+        "anim": [
+         {
+          "t0": 0.1,
+          "at": null,
+          "to": {
+           "draw": 1
+          },
+          "dur": 1.4
+         }
+        ]
+       }
+      ],
+      "people": [],
+      "labels": [],
+      "at": [
+       "flat"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.4,
+         "x": 0.5,
+         "y": 0.35
+        },
+        {
+         "t0": 0,
+         "dur": 1.8,
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        }
+       ]
+      },
+      "_t": [
+       0.7
+      ]
+     },
+     "end": 1.3892083333333334
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "t0": 19.375,
+   "dur": 2.224,
+   "voice_at": 19.475,
+   "callouts": [],
+   "voice_dur": 2.164,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "sky",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "mapgrid",
+        "x": 0.5,
+        "y": 0.5,
+        "live": true,
+        "w": 0.9,
+        "h": 0.66,
+        "draw": 1,
+        "plane": 0,
+        "straight": 1,
+        "stretch": 1,
+        "anim": [
+         {
+          "t0": 0,
+          "at": null,
+          "to": {
+           "plane": 1
+          },
+          "dur": 2.6
+         }
+        ]
+       }
+      ],
+      "people": [],
+      "labels": [
+       {
+        "text": "CURVED = SHORTER",
+        "x": 0.5,
+        "y": 0.92,
+        "style": "sign",
+        "size": 40,
+        "at": 0
+       }
+      ],
+      "at": [
+       "curve"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        },
+        {
+         "t0": 0,
+         "dur": 2.6,
+         "zoom": 1.25,
+         "x": 0.5,
+         "y": 0.42
+        }
+       ]
+      },
+      "_t": [
+       1.54
+      ]
+     },
+     "end": 2.2239583333333335
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "t0": 21.599,
+   "dur": 1.401,
+   "voice_at": 21.699,
+   "callouts": [],
+   "voice_dur": 1.341,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "sky",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "wind",
+        "x": 0.5,
+        "y": 0.42,
+        "w": 1.05,
+        "dir": 1,
+        "th": 0.1,
+        "text": "JET STREAM",
+        "live": true
+       }
+      ],
+      "people": [],
+      "labels": [],
+      "at": [
+       "jet"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.5,
+         "x": 0.3,
+         "y": 0.42
+        },
+        {
+         "t0": 0,
+         "dur": 2.0,
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        }
+       ]
+      },
+      "_t": [
+       0.24
+      ]
+     },
+     "end": 1.400875
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "t0": 23.0,
+   "dur": 2.438,
+   "voice_at": 23.1,
+   "callouts": [],
+   "voice_dur": 2.378,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "sky",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "wind",
+        "x": 0.5,
+        "y": 0.42,
+        "w": 1.05,
+        "dir": 1,
+        "th": 0.1,
+        "live": true
+       },
+       {
+        "kind": "jet",
+        "x": 0.1,
+        "y": 0.5,
+        "s": 1.0,
+        "live": true,
+        "anim": [
+         {
+          "t0": 0,
+          "at": null,
+          "to": {
+           "x": 0.55,
+           "y": 0.42
+          },
+          "dur": 2.4
+         }
+        ]
+       }
+      ],
+      "people": [],
+      "labels": [
+       {
+        "text": "TAILWIND \u2192",
+        "x": 0.72,
+        "y": 0.18,
+        "style": "sign",
+        "size": 40,
+        "at": 0
+       }
+      ],
+      "at": [
+       "ride"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        },
+        {
+         "t0": 0,
+         "dur": 2.4,
+         "zoom": 1.3,
+         "x": 0.55,
+         "y": 0.45
+        }
+       ]
+      },
+      "_t": [
+       1.8599999999999999
+      ]
+     },
+     "end": 2.4382916666666667
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "t0": 25.438,
+   "dur": 2.94,
+   "voice_at": 25.538,
+   "callouts": [],
+   "voice_dur": 2.88,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "sky",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "mapgrid",
+        "x": 0.5,
+        "y": 0.5,
+        "live": true,
+        "w": 0.9,
+        "h": 0.66,
+        "draw": 1,
+        "plane": 0.3,
+        "straight": 0,
+        "stretch": 1,
+        "anim": [
+         {
+          "t0": 0,
+          "at": null,
+          "to": {
+           "plane": 0.7
+          },
+          "dur": 2.8
+         }
+        ]
+       }
+      ],
+      "people": [],
+      "labels": [
+       {
+        "text": "CLOSED AIRSPACE",
+        "x": 0.62,
+        "y": 0.32,
+        "style": "red",
+        "size": 34,
+        "at": 0
+       }
+      ],
+      "at": [
+       "closed"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        },
+        {
+         "t0": 0,
+         "dur": 2.6,
+         "zoom": 1.4,
+         "x": 0.55,
+         "y": 0.4
+        }
+       ]
+      },
+      "_t": [
+       0.86
+      ]
+     },
+     "end": 2.940166666666667
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "t0": 28.379,
+   "dur": 2.131,
+   "voice_at": 28.479,
+   "callouts": [],
+   "voice_dur": 2.071,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "sky",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "mapgrid",
+        "x": 0.5,
+        "y": 0.5,
+        "live": true,
+        "w": 0.9,
+        "h": 0.66,
+        "draw": 1,
+        "plane": 0.7,
+        "straight": 1,
+        "stretch": 1,
+        "anim": [
+         {
+          "t0": 0,
+          "at": null,
+          "to": {
+           "plane": 1
+          },
+          "dur": 2.4
+         }
+        ]
+       }
+      ],
+      "people": [],
+      "labels": [],
+      "at": [
+       "nothing"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.4,
+         "x": 0.55,
+         "y": 0.4
+        },
+        {
+         "t0": 0,
+         "dur": 2.4,
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        }
+       ]
+      },
+      "_t": [
+       0.7999999999999999
+      ]
+     },
+     "end": 2.1308333333333334
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "t0": 30.509,
+   "dur": 1.592,
+   "voice_at": 30.609,
+   "callouts": [],
+   "voice_dur": 1.532,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "cockpit",
+      "zoom": 1.0,
+      "props": [],
+      "people": [
+       {
+        "x": 0.5,
+        "look": "juno",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.7,
+        "base": 0.98,
+        "live": true
+       }
+      ],
+      "labels": [
+       {
+        "text": "FASTEST",
+        "x": 0.5,
+        "y": 0.14,
+        "style": "burst",
+        "size": 48,
+        "at": 0
+       }
+      ],
+      "at": [
+       "fastest"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.4,
+         "x": 0.5,
+         "y": 0.55
+        },
+        {
+         "t0": 0,
+         "dur": 2.0,
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        }
+       ]
+      },
+      "_t": [
+       0.38
+      ]
+     },
+     "end": 1.5918333333333334
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "t0": 32.101,
+   "dur": 1.799,
+   "voice_at": 32.201,
+   "callouts": [],
+   "voice_dur": 1.739,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "cabin",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "mapgrid",
+        "x": 0.7,
+        "y": 0.45,
+        "live": true,
+        "w": 0.5,
+        "h": 0.45,
+        "draw": 1,
+        "plane": 0,
+        "straight": 0,
+        "stretch": 1,
+        "anim": [
+         {
+          "t0": 0,
+          "at": null,
+          "to": {
+           "plane": 1
+          },
+          "dur": 2.4
+         }
+        ]
+       }
+      ],
+      "people": [
+       {
+        "x": 0.3,
+        "look": "juno",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.62,
+        "base": 0.98,
+        "live": true
+       }
+      ],
+      "labels": [
+       {
+        "text": "WATCH THE MAP",
+        "x": 0.7,
+        "y": 0.86,
+        "style": "burst",
+        "size": 42,
+        "at": 0
+       }
+      ],
+      "at": [
+       "watch"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.6,
+         "x": 0.7,
+         "y": 0.45
+        },
+        {
+         "t0": 0,
+         "dur": 2.0,
+         "zoom": 1.05,
+         "x": 0.5,
+         "y": 0.5
+        }
+       ]
+      },
+      "_t": [
+       0.9600000000000001
+      ]
+     },
+     "end": 1.7986250000000001
+    }
+   ]
+  }
+ ]
+}
