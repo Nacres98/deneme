@@ -16,7 +16,8 @@
 - Shorts (9:16): `python3 -m tools.explainer.short channels/<slug>/shorts/<id> [--draft] [--still]`; write a fresh short script
   (not a cut of the long video), same scene schema + `headline`; hard cuts, no empty frames, under 60 s.
 - Upload panel for both channels (encrypted, claude.ai artifact): after every finished video/Short, refresh it as described in `channels/README.md` ("Yükleme paneli");
-  every new video/Short must land in the upload calendar (`channels/schedule.json` rules: 2 long videos a week per channel, Shorts one a day after them).
+  every new video/Short must land in the upload calendar (`channels/schedule.json`). Since 2026-12-15 all three channels are
+  Shorts-only (one Short a day per channel): follow `channels/shorts_playbook.md` and pick ideas from `channels/<slug>/shorts_ideas.json`.
 - Explainer videos/Shorts: follow `channels/retention_playbook.md` (consistent script, never boring, no empty frames); run
   `python3 -m tools.explainer.qa <proj>` after every final render and fix every FAIL before sending or publishing.
 - New explainer topics start from proven demand: `python3 -m tools.research.outliers channels/<slug>` and

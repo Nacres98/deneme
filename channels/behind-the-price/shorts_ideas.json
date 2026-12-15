@@ -1,0 +1,201 @@
+{
+ "series": "Why It Costs That",
+ "note": "Shorts idea bank (2026-12-15). Make only ideas with a filter total ≥ 12/15 (shorts_playbook.md §1). RL/BTP facts marked (verify) must be sourced in facts.md first.",
+ "ideas": [
+  {
+   "slug": "gas-nine-tenths",
+   "title": "Why Do Gas Prices End in 9/10 of a Cent?",
+   "hook": "Every gas sign ends in nine tenths of a cent. It started in the 1930s.",
+   "payoff": "History + the .99 effect (verify)",
+   "filters": {
+    "relatable": 5,
+    "completion": 4,
+    "open_loop": 5,
+    "total": 14
+   },
+   "note": "Why It Costs That · filtre 14/15"
+  },
+  {
+   "slug": "price-99",
+   "title": "Why Does Everything Cost $X.99?",
+   "hook": "Nobody is fooled by $4.99. Or are we?",
+   "payoff": "Left-digit effect research (verify, reported)",
+   "filters": {
+    "relatable": 5,
+    "completion": 4,
+    "open_loop": 5,
+    "total": 14
+   },
+   "note": "Why It Costs That · filtre 14/15"
+  },
+  {
+   "slug": "milk-back",
+   "title": "Why Is the Milk Always at the Back?",
+   "hook": "You came in for milk. Now walk all the way to the back.",
+   "payoff": "Store layout + cold storage (both theories, labelled)",
+   "filters": {
+    "relatable": 5,
+    "completion": 4,
+    "open_loop": 5,
+    "total": 14
+   },
+   "note": "Why It Costs That · filtre 14/15"
+  },
+  {
+   "slug": "stadium-water",
+   "title": "Why Is Water $6 at the Stadium?",
+   "hook": "Same bottle. Outside: $1. Inside: $6. Here's the trick.",
+   "payoff": "Captive market + concession contracts (verify)",
+   "filters": {
+    "relatable": 5,
+    "completion": 4,
+    "open_loop": 5,
+    "total": 14
+   },
+   "note": "Why It Costs That · filtre 14/15"
+  },
+  {
+   "slug": "free-shipping",
+   "title": "Is Free Shipping Ever Actually Free?",
+   "hook": "Free shipping. Somebody is paying for that truck. Guess who.",
+   "payoff": "Priced into the item / membership (examples labelled)",
+   "filters": {
+    "relatable": 5,
+    "completion": 4,
+    "open_loop": 5,
+    "total": 14
+   },
+   "note": "Why It Costs That · filtre 14/15"
+  },
+  {
+   "slug": "cereal-air",
+   "title": "Why Is Your Cereal Box Half Air?",
+   "hook": "Open a cereal box. A third of it is air. Is that legal?",
+   "payoff": "Settling + slack-fill rules (verify FDA 21 CFR 100.100)",
+   "filters": {
+    "relatable": 5,
+    "completion": 4,
+    "open_loop": 5,
+    "total": 14
+   },
+   "note": "Why It Costs That · filtre 14/15"
+  },
+  {
+   "slug": "ink",
+   "title": "Why Is Printer Ink So Expensive?",
+   "hook": "Per drop, printer ink costs more than fancy perfume.",
+   "payoff": "Razor-and-blades model (our math from list prices, labelled)",
+   "filters": {
+    "relatable": 5,
+    "completion": 4,
+    "open_loop": 5,
+    "total": 14
+   },
+   "note": "Why It Costs That · filtre 14/15"
+  },
+  {
+   "slug": "menu-no-dollar",
+   "title": "Why Do Fancy Menus Have No Dollar Signs?",
+   "hook": "Look at a fancy menu. No dollar signs. That's on purpose.",
+   "payoff": "Menu study (verify Cornell, reported)",
+   "filters": {
+    "relatable": 4,
+    "completion": 4,
+    "open_loop": 5,
+    "total": 13
+   },
+   "note": "Why It Costs That · filtre 13/15"
+  },
+  {
+   "slug": "ticket-fees",
+   "title": "Why Are Concert Ticket Fees So High?",
+   "hook": "The ticket says $80. You pay $112. Where does $32 go?",
+   "payoff": "Fee breakdown (verify FTC fee rule 2025)",
+   "filters": {
+    "relatable": 5,
+    "completion": 4,
+    "open_loop": 5,
+    "total": 14
+   },
+   "note": "Why It Costs That · filtre 14/15"
+  },
+  {
+   "slug": "bottom-shelf",
+   "title": "Why Are the Cheapest Things on the Bottom Shelf?",
+   "hook": "The best deal in the aisle is always near your feet.",
+   "payoff": "Eye level is sold (slotting fees, verify FTC)",
+   "filters": {
+    "relatable": 5,
+    "completion": 4,
+    "open_loop": 5,
+    "total": 14
+   },
+   "note": "Why It Costs That · filtre 14/15"
+  },
+  {
+   "slug": "subscription-cancel",
+   "title": "Why Is It So Hard to Cancel a Subscription?",
+   "hook": "Signing up took 1 click. Cancelling takes 12. Why?",
+   "payoff": "Retention design + FTC actions (verify)",
+   "filters": {
+    "relatable": 5,
+    "completion": 4,
+    "open_loop": 5,
+    "total": 14
+   },
+   "note": "Why It Costs That · filtre 14/15"
+  },
+  {
+   "slug": "hotel-minibar",
+   "title": "Why Is a Minibar Snack $9?",
+   "hook": "The same candy bar costs $1.50 downstairs.",
+   "payoff": "Convenience pricing + stocking labour (labelled example)",
+   "filters": {
+    "relatable": 4,
+    "completion": 4,
+    "open_loop": 5,
+    "total": 13
+   },
+   "note": "Why It Costs That · filtre 13/15"
+  },
+  {
+   "slug": "eggs-dozen",
+   "title": "Why Do Eggs Come in 12?",
+   "hook": "Why twelve? Not ten. Not twenty. It's older than you think.",
+   "payoff": "Historical dozen (verify)",
+   "filters": {
+    "relatable": 5,
+    "completion": 5,
+    "open_loop": 5,
+    "total": 15
+   },
+   "note": "Why It Costs That · filtre 15/15"
+  },
+  {
+   "slug": "costco-hotdog",
+   "title": "Why Is the Costco Hot Dog Still $1.50?",
+   "hook": "Since 1985. Same price. How?",
+   "payoff": "Loss leader + membership (verify company statements)",
+   "filters": {
+    "relatable": 5,
+    "completion": 4,
+    "open_loop": 5,
+    "total": 14
+   },
+   "note": "Why It Costs That · filtre 14/15"
+  },
+  {
+   "slug": "shrink-chips",
+   "title": "Why Do Chip Bags Get Smaller But Not Cheaper?",
+   "hook": "Same price. Fewer chips. There's a name for this.",
+   "payoff": "Shrinkflation (verify BLS)",
+   "filters": {
+    "relatable": 5,
+    "completion": 4,
+    "open_loop": 5,
+    "total": 14
+   },
+   "note": "Why It Costs That · filtre 14/15"
+  }
+ ]
+}

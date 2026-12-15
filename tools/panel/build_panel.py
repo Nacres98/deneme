@@ -176,7 +176,12 @@ def channel_entry(cdir, V):
             v["shorts"] = [s["titles"][0] if s["titles"] else s["id"] for s in videos if s["kind"] == "short" and s.get("parent") == v["id"]]
     done = {d.name.split("-")[0].zfill(2) for d in vdirs}
     upcoming = []
-    for p in sorted((cdir / "ideas").glob("*.md")) if (cdir / "ideas").exists() else []:
+    sq = cdir / "shorts_ideas.json"  # Shorts-only channels (2026-12-15): the queue is the Shorts idea bank, not long-video ideas
+    if sq.exists():
+        made = {d.name.split("-", 1)[1] for d in sdirs if "-" in d.name}
+        upcoming = [{"title": i["title"], "note": i.get("note", "Shorts fikri"), "kind": "short"}
+                    for i in json.loads(sq.read_text())["ideas"] if i.get("slug") not in made]
+    for p in (sorted((cdir / "ideas").glob("*.md")) if (cdir / "ideas").exists() and not sq.exists() else []):
         n = p.stem.split("_")[0].zfill(2)
         if n in done:
             continue
@@ -215,7 +220,7 @@ def schedule(chans):
             continue
         pend = lambda v: v["status"] != "uploaded"
         longs = [v for v in c["videos"] if v["kind"] == "long" and pend(v)]
-        wds = r.get("long_weekdays") or [r["long_weekday"]]
+        wds = r["long_weekdays"] if "long_weekdays" in r else [r["long_weekday"]]  # [] = Shorts-only channel
         cstart = max(start, date.fromisoformat(r["start"])) if r.get("start") else start  # a channel can launch later
         slots, d = [], cstart
         while len(slots) < len(longs):  # next free long-video days, in order
@@ -241,7 +246,7 @@ def schedule(chans):
             s_["plan"] = at(free_day(cstart), r["short_et"])
             events.append({"ch": c["slug"], "name": c["name"], "uid": s_["uid"], "kind": "short", "title": s_["titles"][0] if s_["titles"] else s_["id"], **s_["plan"]})
         days = ["Pazartesi", "Salı", "Çarşamba", "Perşembe", "Cuma", "Cumartesi", "Pazar"]
-        rules.append({"name": c["name"], "long_day": " ve ".join(days[w] for w in wds), "long_et": r["long_et"], "short_et": r["short_et"],
+        rules.append({"name": c["name"], "long_day": " ve ".join(days[w] for w in wds) or "yok (yalnız Shorts, her gün 1 Short)", "long_et": r["long_et"], "short_et": r["short_et"],
                       "long_tr_winter": at(date(2027, 1, 5), r["long_et"])["tr"][11:16], "long_tr_summer": at(date(2027, 6, 1), r["long_et"])["tr"][11:16],
                       "short_tr_winter": at(date(2027, 1, 5), r["short_et"])["tr"][11:16], "short_tr_summer": at(date(2027, 6, 1), r["short_et"])["tr"][11:16]})
     events.sort(key=lambda e: e["tr"])

@@ -1,3 +1,5 @@
+> **Superseded 2026-12-15:** the channels are Shorts-only now (`shorts_playbook.md`). The topics below are raw material for Shorts.
+
 # Long-form plan: Behind The Price + Runway Logic (8–12 min videos)
 
 Decided 2026-12-11. The 06 videos ran about 3.5 min; from now on long videos target **8–12 min**.

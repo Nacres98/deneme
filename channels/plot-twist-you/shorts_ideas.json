@@ -1,0 +1,201 @@
+{
+ "series": "What If YOU…",
+ "note": "Shorts idea bank (2026-12-15). Make only ideas with a filter total ≥ 12/15 (shorts_playbook.md §1). RL/BTP facts marked (verify) must be sourced in facts.md first.",
+ "ideas": [
+  {
+   "slug": "shadow",
+   "title": "What If Your Shadow Started Moving on Its Own?",
+   "hook": "Your shadow just waved. You didn't.",
+   "payoff": "Twist: the shadow is warning you about something",
+   "filters": {
+    "relatable": 5,
+    "completion": 5,
+    "open_loop": 5,
+    "total": 15
+   },
+   "note": "What If YOU… · filtre 15/15"
+  },
+  {
+   "slug": "pet-thoughts",
+   "title": "What If You Could Hear Your Dog's Thoughts for One Day?",
+   "hook": "At 7:00 a.m. you hear a voice. It's your dog.",
+   "payoff": "Twist: what your dog really worries about",
+   "filters": {
+    "relatable": 5,
+    "completion": 5,
+    "open_loop": 5,
+    "total": 15
+   },
+   "note": "What If YOU… · filtre 15/15"
+  },
+  {
+   "slug": "lie-forehead",
+   "title": "What If Every Lie Appeared on Your Forehead?",
+   "hook": "You say 'I did my homework.' Everyone stares at your forehead.",
+   "payoff": "Twist: the one person with no words on their forehead",
+   "filters": {
+    "relatable": 5,
+    "completion": 5,
+    "open_loop": 5,
+    "total": 15
+   },
+   "note": "What If YOU… · filtre 15/15"
+  },
+  {
+   "slug": "forgot-name",
+   "title": "What If Everyone Forgot Your Name Except Your Dog?",
+   "hook": "You wake up. Your mom asks who you are.",
+   "payoff": "Twist ending, loops to the morning",
+   "filters": {
+    "relatable": 5,
+    "completion": 5,
+    "open_loop": 5,
+    "total": 15
+   },
+   "note": "What If YOU… · filtre 15/15"
+  },
+  {
+   "slug": "future-texts",
+   "title": "What If Your Phone Showed Tomorrow's Texts?",
+   "hook": "A text arrives from tomorrow. It's from you.",
+   "payoff": "Twist: the last text (from idea 03)",
+   "filters": {
+    "relatable": 5,
+    "completion": 5,
+    "open_loop": 5,
+    "total": 15
+   },
+   "note": "What If YOU… · filtre 15/15"
+  },
+  {
+   "slug": "brother-swap",
+   "title": "What If You Swapped Bodies With Your Little Brother?",
+   "hook": "You open your eyes. Your feet don't touch the floor.",
+   "payoff": "Twist: what you learn about him",
+   "filters": {
+    "relatable": 5,
+    "completion": 5,
+    "open_loop": 5,
+    "total": 15
+   },
+   "note": "What If YOU… · filtre 15/15"
+  },
+  {
+   "slug": "drawings-alive",
+   "title": "What If Your Drawings Came Alive at Midnight?",
+   "hook": "At midnight your notebook starts to move.",
+   "payoff": "Twist: the one drawing you erased",
+   "filters": {
+    "relatable": 5,
+    "completion": 5,
+    "open_loop": 5,
+    "total": 15
+   },
+   "note": "What If YOU… · filtre 15/15"
+  },
+  {
+   "slug": "new-door",
+   "title": "What If a New Door Appeared in Your House?",
+   "hook": "There's a door in your hallway. It wasn't there yesterday.",
+   "payoff": "Twist: who knocks from the other side",
+   "filters": {
+    "relatable": 5,
+    "completion": 5,
+    "open_loop": 5,
+    "total": 15
+   },
+   "note": "What If YOU… · filtre 15/15"
+  },
+  {
+   "slug": "rival-double",
+   "title": "What If You Got One Wish, But Your Rival Got Double?",
+   "hook": "You wish for a dog. Your rival gets two.",
+   "payoff": "Twist: you wish for something clever",
+   "filters": {
+    "relatable": 5,
+    "completion": 5,
+    "open_loop": 5,
+    "total": 15
+   },
+   "note": "What If YOU… · filtre 15/15"
+  },
+  {
+   "slug": "future-new-kid",
+   "title": "What If the New Kid Was You From the Future?",
+   "hook": "The new kid knows your locker code.",
+   "payoff": "Twist: why future-you came back",
+   "filters": {
+    "relatable": 5,
+    "completion": 5,
+    "open_loop": 5,
+    "total": 15
+   },
+   "note": "What If YOU… · filtre 15/15"
+  },
+  {
+   "slug": "dollar-name",
+   "title": "What If You Got $1 Every Time Someone Said Your Name?",
+   "hook": "Your phone buzzes. $1. Someone said your name.",
+   "payoff": "Twist: the name you didn't expect to hear",
+   "filters": {
+    "relatable": 5,
+    "completion": 5,
+    "open_loop": 5,
+    "total": 15
+   },
+   "note": "What If YOU… · filtre 15/15"
+  },
+  {
+   "slug": "lunchbox-portal",
+   "title": "What If Your Lunchbox Was a Portal?",
+   "hook": "You open your lunchbox. There's wind coming out.",
+   "payoff": "Twist: who's been eating your sandwiches",
+   "filters": {
+    "relatable": 5,
+    "completion": 5,
+    "open_loop": 5,
+    "total": 15
+   },
+   "note": "What If YOU… · filtre 15/15"
+  },
+  {
+   "slug": "teacher-twin",
+   "title": "What If Your Teacher Had a Secret Twin?",
+   "hook": "Monday your teacher is strict. Tuesday she's the nicest person alive.",
+   "payoff": "Twist: both are true",
+   "filters": {
+    "relatable": 5,
+    "completion": 5,
+    "open_loop": 5,
+    "total": 15
+   },
+   "note": "What If YOU… · filtre 15/15"
+  },
+  {
+   "slug": "gravity-room",
+   "title": "What If Gravity Stopped Only in Your Room?",
+   "hook": "Your bed floats. Your homework floats. Your mom is knocking.",
+   "payoff": "Twist: how you hide it",
+   "filters": {
+    "relatable": 5,
+    "completion": 5,
+    "open_loop": 5,
+    "total": 15
+   },
+   "note": "What If YOU… · filtre 15/15"
+  },
+  {
+   "slug": "time-pause",
+   "title": "What If You Could Pause Time for 10 Seconds?",
+   "hook": "You snap your fingers. The whole school freezes.",
+   "payoff": "Twist: someone else is not frozen",
+   "filters": {
+    "relatable": 5,
+    "completion": 5,
+    "open_loop": 5,
+    "total": 15
+   },
+   "note": "What If YOU… · filtre 15/15"
+  }
+ ]
+}

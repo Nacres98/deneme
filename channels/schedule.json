@@ -1,39 +1,29 @@
 {
- "_note": "Upload plan shown in the panel (Takvim). Times are US Eastern (audience); the panel shows Turkey time (DST handled). weekday: 0=Mon ... 6=Sun. Shorts go on the days after their long video, one per day, never on a long-video day.",
+ "_note": "Upload plan shown in the panel (Takvim). Since 2026-12-15 all three channels are Shorts-only: long_weekdays is empty, one Short a day per channel at short_et (US Eastern; the panel shows Turkey time, DST handled). weekday: 0=Mon ... 6=Sun.",
  "start": "2026-12-08",
  "channels": {
   "behind-the-price": {
-   "long_weekdays": [
-    1,
-    4
-   ],
+   "long_weekdays": [],
    "long_et": "15:00",
    "short_et": "12:00"
   },
   "runway-logic": {
-   "long_weekdays": [
-    3,
-    6
-   ],
+   "long_weekdays": [],
    "long_et": "15:00",
    "short_et": "13:00"
   },
   "plot-twist-you": {
-   "long_weekdays": [
-    2,
-    5
-   ],
+   "long_weekdays": [],
    "long_et": "16:00",
    "short_et": "11:00",
    "start": "2026-12-14"
   }
  },
  "why": [
-  "Uzun videolar ABD'de iş/okul çıkışı (Doğu saati 15:00) yayına girer; ilk saatlerde izlenme toplanır, akşam en yoğun saatte öne çıkar.",
-  "Her kanal haftada 2 uzun video: Behind The Price Salı + Cuma, Runway Logic Perşembe + Pazar. Aralar 3-4 gün; her video ilk 48 saatini rakipsiz geçirir.",
-  "Shorts uzun videodan sonraki günlerde, günde en fazla 1 tane, ABD öğle arasında (Doğu 12:00/13:00) çıkar; her Short uzun videoya izleyici taşır.",
-  "Haftada 2 uzun video için stokta en az 2 hazır video olmalı; stok biterse takvim kendiliğinden kısalır, kalite düşürülmez.",
-  "YouTube Studio'da videoyu önceden yükleyip 'Planla' (Schedule) ile bu saate kurabilirsin; Studio saati kendi saat diliminde (TR) gösterir.",
-  "Plot Twist You (hikâye kanalı) 14 Aralık haftasında başlar (kanal adı bu hafta kararlaştırılıyor); Çarşamba + Cumartesi, Doğu 16:00: hedef kitle okul sonrası ve hafta sonu izliyor; diğer iki kanalın günleriyle çakışmıyor."
+  "2026-12-15: üç kanal da yalnız Shorts kanalı. Her kanal her gün 1 Short; düzenli günlük yükleme, kanalın Shorts akışında sürekli test edilmesini sağlar.",
+  "Saatler ABD öğle arası (Doğu 11:00–13:00): ABD izleyicisi telefonda en aktifken yayına girer, ilk saatlerdeki Shorts akışı testi bu kitleyle yapılır.",
+  "Üç kanal farklı saatlerde yayınlar (Plot Twist You 11:00, Behind The Price 12:00, Runway Logic 13:00 ET), böylece aynı anda çakışmazlar.",
+  "İlk 1–2 saatte 'Görüntülendi / Kaydırıp geçti' oranına bak (YouTube Studio → Shorts). Oran düşükse kanca kötüdür: aynı fikri yeni bir ilk saniyeyle yeniden yap.",
+  "YouTube Studio'da Short'u önceden yükleyip 'Planla' ile bu saate kurabilirsin; Studio saati kendi saat diliminde (TR) gösterir."
  ]
 }

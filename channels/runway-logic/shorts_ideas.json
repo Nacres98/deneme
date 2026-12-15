@@ -1,0 +1,201 @@
+{
+ "series": "Plane Secrets",
+ "note": "Shorts idea bank (2026-12-15). Make only ideas with a filter total ≥ 12/15 (shorts_playbook.md §1). RL/BTP facts marked (verify) must be sourced in facts.md first.",
+ "ideas": [
+  {
+   "slug": "window-shade",
+   "title": "Why Must the Window Shade Be Up for Landing?",
+   "hook": "The crew asks you to open the shade. It's not about the view.",
+   "payoff": "Your eyes and the exits; loop: 'so next time they ask…'",
+   "filters": {
+    "relatable": 5,
+    "completion": 4,
+    "open_loop": 5,
+    "total": 14
+   },
+   "note": "Plane Secrets · filtre 14/15"
+  },
+  {
+   "slug": "airplane-mode",
+   "title": "What Really Happens If You Don't Use Airplane Mode?",
+   "hook": "Your phone won't crash the plane. So why do they still ask?",
+   "payoff": "Radio interference in pilots' headsets (verify FCC/FAA)",
+   "filters": {
+    "relatable": 5,
+    "completion": 4,
+    "open_loop": 5,
+    "total": 14
+   },
+   "note": "Plane Secrets · filtre 14/15"
+  },
+  {
+   "slug": "lights-dim",
+   "title": "Why Do Cabin Lights Dim Before Landing?",
+   "hook": "Right before landing, the lights go down. Here's who that's for.",
+   "payoff": "Your eyes adjust for an evacuation (verify)",
+   "filters": {
+    "relatable": 5,
+    "completion": 4,
+    "open_loop": 5,
+    "total": 14
+   },
+   "note": "Plane Secrets · filtre 14/15"
+  },
+  {
+   "slug": "window-hole",
+   "title": "What's the Tiny Hole in the Airplane Window?",
+   "hook": "Look at your window. There's a tiny hole. It's supposed to be there.",
+   "payoff": "Pressure on the outer pane (verify manufacturer/FAA)",
+   "filters": {
+    "relatable": 5,
+    "completion": 5,
+    "open_loop": 5,
+    "total": 15
+   },
+   "note": "Plane Secrets · filtre 15/15"
+  },
+  {
+   "slug": "board-left",
+   "title": "Why Do You Always Board on the Left?",
+   "hook": "You've boarded hundreds of planes. Always the left door. Why?",
+   "payoff": "Ships' 'port side' tradition + service on the right (verify, reported)",
+   "filters": {
+    "relatable": 5,
+    "completion": 4,
+    "open_loop": 5,
+    "total": 14
+   },
+   "note": "Plane Secrets · filtre 14/15"
+  },
+  {
+   "slug": "ears-pop",
+   "title": "Why Do Your Ears Pop on a Plane?",
+   "hook": "Your ears pop on every flight. The plane is doing it on purpose.",
+   "payoff": "Cabin pressure ~6,000–8,000 ft equivalent (verify FAA)",
+   "filters": {
+    "relatable": 5,
+    "completion": 4,
+    "open_loop": 4,
+    "total": 13
+   },
+   "note": "Plane Secrets · filtre 13/15"
+  },
+  {
+   "slug": "bland-food",
+   "title": "Why Does Airplane Food Taste So Bland?",
+   "hook": "It's not the cook. Your tongue changes at 35,000 feet.",
+   "payoff": "Dry air + low pressure dull taste (verify, reported study)",
+   "filters": {
+    "relatable": 5,
+    "completion": 4,
+    "open_loop": 5,
+    "total": 14
+   },
+   "note": "Plane Secrets · filtre 14/15"
+  },
+  {
+   "slug": "upright-seats",
+   "title": "Why Must Your Seat Be Upright for Landing?",
+   "hook": "One small button. Why does it matter so much for landing?",
+   "payoff": "The row behind you needs a clear path out (verify FAA)",
+   "filters": {
+    "relatable": 5,
+    "completion": 4,
+    "open_loop": 4,
+    "total": 13
+   },
+   "note": "Plane Secrets · filtre 13/15"
+  },
+  {
+   "slug": "dings",
+   "title": "What Do the Ding Sounds on a Plane Mean?",
+   "hook": "Ding. Ding-ding. They're not random. They're a code.",
+   "payoff": "Crew chime codes vary by airline (label as example)",
+   "filters": {
+    "relatable": 4,
+    "completion": 5,
+    "open_loop": 5,
+    "total": 14
+   },
+   "note": "Plane Secrets · filtre 14/15"
+  },
+  {
+   "slug": "curved-routes",
+   "title": "Why Do Planes Fly in a Curve on the Map?",
+   "hook": "On the map, your flight looks curved. It's actually the straightest line.",
+   "payoff": "Great circle on a globe",
+   "filters": {
+    "relatable": 4,
+    "completion": 5,
+    "open_loop": 5,
+    "total": 14
+   },
+   "note": "Plane Secrets · filtre 14/15"
+  },
+  {
+   "slug": "wings-bend",
+   "title": "Why Do Airplane Wings Bend So Much?",
+   "hook": "If the wing bends in turbulence, should you worry?",
+   "payoff": "Designed flex; certification wing-bend test (verify)",
+   "filters": {
+    "relatable": 4,
+    "completion": 4,
+    "open_loop": 5,
+    "total": 13
+   },
+   "note": "Plane Secrets · filtre 13/15"
+  },
+  {
+   "slug": "east-faster",
+   "title": "Why Is Your Flight Home Faster Than the Flight Out?",
+   "hook": "Same airports, same plane. One way is an hour shorter. Why?",
+   "payoff": "Jet stream tailwind (verify NOAA/NWS)",
+   "filters": {
+    "relatable": 5,
+    "completion": 5,
+    "open_loop": 5,
+    "total": 15
+   },
+   "note": "Plane Secrets · filtre 15/15"
+  },
+  {
+   "slug": "toilet",
+   "title": "Where Does the Airplane Toilet Waste Go?",
+   "hook": "When you flush on a plane, where does it go? Not outside.",
+   "payoff": "Vacuum toilet tank emptied at the gate (verify)",
+   "filters": {
+    "relatable": 5,
+    "completion": 4,
+    "open_loop": 5,
+    "total": 14
+   },
+   "note": "Plane Secrets · filtre 14/15"
+  },
+  {
+   "slug": "seat-11",
+   "title": "Which Seat Is Actually the Safest?",
+   "hook": "Everyone has a theory about the safest seat. Here's what the data says.",
+   "payoff": "Only official/peer-reviewed data, careful wording (verify)",
+   "filters": {
+    "relatable": 5,
+    "completion": 4,
+    "open_loop": 5,
+    "total": 14
+   },
+   "note": "Plane Secrets · filtre 14/15"
+  },
+  {
+   "slug": "brace-position",
+   "title": "Why Does the Brace Position Look Like That?",
+   "hook": "It looks strange. Every part of it has a reason.",
+   "payoff": "FAA/CAMI research basis (verify)",
+   "filters": {
+    "relatable": 4,
+    "completion": 4,
+    "open_loop": 5,
+    "total": 13
+   },
+   "note": "Plane Secrets · filtre 13/15"
+  }
+ ]
+}
