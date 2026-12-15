@@ -726,6 +726,86 @@ def prop(p, kind, x, y, s=1.0, **kw):
         a = kw.get("alpha", 200)
         lay.putalpha(lay.getchannel("A").point(lambda v: v * a // 255))
         p.img.alpha_composite(lay)
+    elif kind == "window":  # cabin window close-up (x, y = centre; h = height fraction); kw hole, ring, fog (0-1), shade
+        hh = kw.get("h", 0.62) * p.H; ww = hh * 0.7; cy = p.Y(y)
+        sur = 0.16 * hh
+        p.d.rounded_rectangle((cx - ww / 2 - sur, cy - hh / 2 - sur, cx + ww / 2 + sur, cy + hh / 2 + sur), radius=ww * 0.5 + sur, fill=(236, 232, 224), outline=INK, width=p.ow)
+        p.d.rounded_rectangle((cx - ww / 2 - sur * 0.35, cy - hh / 2 - sur * 0.35, cx + ww / 2 + sur * 0.35, cy + hh / 2 + sur * 0.35), radius=ww * 0.5 + sur * 0.35, fill=(206, 200, 190), outline=INK, width=max(2, p.ow // 2))
+        win = Image.new("RGBA", p.img.size, (0, 0, 0, 0)); wd = ImageDraw.Draw(win)
+        box = (cx - ww / 2, cy - hh / 2, cx + ww / 2, cy + hh / 2)
+        for i in range(30):  # sky gradient inside the pane
+            a = i / 29
+            c = (int(70 + 100 * a), int(140 + 80 * a), int(225 + 25 * a), 255)
+            wd.rectangle((box[0], box[1] + a * hh - hh / 29, box[2], box[1] + a * hh + 2), fill=c)
+        for dx, dy, r in [(-0.15, 0.62, 0.16), (0.05, 0.6, 0.2), (0.25, 0.63, 0.14), (-0.3, 0.7, 0.12), (0.3, 0.72, 0.16)]:
+            R = r * ww
+            wd.ellipse((cx + dx * ww - R * 1.4, box[1] + dy * hh - R, cx + dx * ww + R * 1.4, box[1] + dy * hh + R), fill=(255, 255, 255, 235))
+        wd.rectangle((box[0], box[1] + 0.8 * hh, box[2], box[3]), fill=(150, 190, 130, 255))
+        if kw.get("fog"):
+            a = int(225 * kw["fog"])
+            wd.rectangle(box, fill=(236, 240, 246, a))
+            rnd = random.Random(7)
+            for i in range(40):
+                px, py = box[0] + rnd.random() * ww, box[1] + rnd.random() * hh; r = (3 + rnd.random() * 6) * p.k
+                wd.ellipse((px - r, py - r, px + r, py + r), fill=(200, 214, 230, a))
+        mask = Image.new("L", p.img.size, 0)
+        ImageDraw.Draw(mask).rounded_rectangle(box, radius=ww * 0.5, fill=255)
+        win.putalpha(Image.composite(win.getchannel("A"), Image.new("L", p.img.size, 0), mask))
+        p.img.alpha_composite(win)
+        p.d.rounded_rectangle(box, radius=ww * 0.5, outline=INK, width=p.ow)
+        p.d.line((box[0] + ww * 0.2, box[1] + hh * 0.18, box[0] + ww * 0.38, box[1] + hh * 0.1), fill=(255, 255, 255), width=int(6 * p.k))  # glint
+        if kw.get("shade"):
+            p.d.rounded_rectangle((box[0] - sur * 0.35, box[1] - sur * 0.35, box[2] + sur * 0.35, box[1] + hh * 0.12), radius=10 * p.k, fill=(244, 242, 236), outline=INK, width=max(2, p.ow // 2))
+        if kw.get("hole", True):
+            hx, hy, r = cx, box[1] + hh * 0.88, max(4, 0.012 * p.H * kw.get("hs", 1))
+            p.d.ellipse((hx - r, hy - r, hx + r, hy + r), fill=(40, 44, 60), outline=(230, 236, 246), width=max(1, int(1.5 * p.k)))
+            if kw.get("ring"):
+                R = r * 5
+                p.d.ellipse((hx - R, hy - R, hx + R, hy + R), outline=RED, width=int(7 * p.k))
+    elif kind in ("panes", "panearrows"):  # window cross-section: cabin | inner | middle (hole) | gap | outer | sky. x, y = centre, h = height
+        hh = kw.get("h", 0.62) * p.H; cy = p.Y(y); top, bot = cy - hh / 2, cy + hh / 2
+        xi, xm, xo = cx - 0.25 * p.W, cx - 0.04 * p.W, cx + 0.16 * p.W  # left faces of the panes
+        ti, tm, to = 0.03 * p.W, 0.05 * p.W, 0.085 * p.W
+        hole_y = top + hh * 0.82; hr = 0.03 * p.H
+        if kind == "panes":
+            p.d.rectangle((cx - 0.42 * p.W, top - 0.05 * p.H, xo + to / 2, bot + 0.05 * p.H), fill=(246, 230, 206))
+            p.d.rectangle((xo + to / 2, top - 0.05 * p.H, cx + 0.42 * p.W, bot + 0.05 * p.H), fill=(120, 180, 236))
+            glass = (196, 226, 248)
+            p.pbox(xi, top + hh * 0.06, xi + ti, bot - hh * 0.06, glass, r=4 * p.k)
+            p.pbox(xm, top, xm + tm, hole_y - hr, glass, r=4 * p.k)
+            p.pbox(xm, hole_y + hr, xm + tm, bot, glass, r=4 * p.k)
+            p.pbox(xo, top - hh * 0.03, xo + to, bot + hh * 0.03, (170, 210, 240), r=6 * p.k)
+            if kw.get("mist"):
+                rnd = random.Random(11)
+                for i in range(26):
+                    px = xm + tm + 6 * p.k + rnd.random() * (xo - xm - tm - 12 * p.k); py = top + rnd.random() * hh
+                    r = (5 + rnd.random() * 6) * p.k
+                    p.d.ellipse((px - r, py - r, px + r, py + r), fill=(250, 252, 255), outline=(120, 150, 190), width=max(1, int(2 * p.k)))
+            if kw.get("crack"):
+                for pts in ([(0.2, 0.15), (0.6, 0.3), (0.3, 0.45), (0.7, 0.6)], [(0.6, 0.3), (0.9, 0.38)], [(0.3, 0.45), (0.1, 0.55)]):
+                    p.d.line([(xo + a * to, top + b * hh) for a, b in pts], fill=INK, width=int(4 * p.k))
+            if kw.get("ring"):
+                R = hr * 2.6
+                p.d.ellipse((xm + tm / 2 - R, hole_y - R, xm + tm / 2 + R, hole_y + R), outline=RED, width=int(7 * p.k))
+        else:  # pressure arrows; push = "outer" | "middle"; flow = air through the hole; dry = moisture out
+            col = tuple(kw.get("color", RED))
+            def arr(x0, y0, x1, y1, w=10):
+                w = w * p.k
+                p.d.line((x0, y0, x1, y1), fill=INK, width=int(w + 2 * p.ow))
+                p.d.line((x0, y0, x1, y1), fill=col, width=int(w))
+                a = math.atan2(y1 - y0, x1 - x0); L = w * 2.6
+                pts = [(x1 + math.cos(a) * L * 0.5, y1 + math.sin(a) * L * 0.5), (x1 + math.cos(a + 2.3) * L, y1 + math.sin(a + 2.3) * L), (x1 + math.cos(a - 2.3) * L, y1 + math.sin(a - 2.3) * L)]
+                p.d.polygon(pts, fill=col, outline=INK, width=max(2, p.ow // 2))
+            if kw.get("flow"):
+                arr(xi + ti + 10 * p.k, hole_y, xm + tm + 0.04 * p.W, hole_y, 9)
+            push = kw.get("push")
+            if push:
+                tx = (xo if push == "outer" else xm) - 22 * p.k
+                x0 = (xm + tm + 14 * p.k) if push == "outer" else (xi + ti + 14 * p.k)
+                for f in (0.2, 0.42, 0.64):
+                    arr(x0, top + f * hh, tx, top + f * hh, 12)
+            if kw.get("dry"):
+                arr(xm + tm + 0.06 * p.W, hole_y, xi + ti + 14 * p.k, hole_y, 9)
     elif kind == "bubble":  # dashed safety bubble (centre x, y = centre, r = radius as a fraction of height)
         R = kw.get("r", 0.12) * p.H; cy = p.Y(y)
         col = tuple(kw.get("color", (230, 80, 80)))

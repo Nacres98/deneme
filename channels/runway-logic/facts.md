@@ -120,3 +120,13 @@ Official pages (faa.gov) are not reachable from the build container; figures com
 | → up to ~half the landings per hour (22 vs 44) | estimate | our math |
 | A 3° glide path descends ~318 ft per nautical mile (tan 3° × 6,076 ft) | estimate | our math |
 | 50 m ≈ 165 ft (CAT IIIB minimum RVR) | estimate | unit conversion |
+
+## The tiny hole in the window (Short 09, "Plane Secrets")
+No official Boeing/Airbus page was reachable from here, so every line is *reported* (consistent across independent outlets).
+| Fact | Label | Source |
+|---|---|---|
+| A cabin window is a stack of panes: an outer pane, a middle pane and an inner (scratch) pane on the cabin side | reported | https://fortune.com/2015/06/01/airplane-window-holes/ ; https://time.com/4725944/tiny-hole-airplane-windows-travel |
+| The tiny "breather" / "bleed" hole is in the middle pane, near the bottom | reported | https://fortune.com/2015/06/01/airplane-window-holes/ ; https://www.globalair.com/articles/why-do-airplane-windows-have-tiny-holes/11063 |
+| It equalizes pressure between the cabin and the gap between the panes, so the outer pane carries the cabin pressure load | reported | https://time.com/4725944/tiny-hole-airplane-windows-travel ; https://gizmodo.com/why-is-there-a-hole-in-airplane-windows-1703660371 |
+| The middle pane is a fail-safe: it holds the pressure if the outer pane fails | reported | https://fortune.com/2015/06/01/airplane-window-holes/ ; https://gizmodo.com/why-is-there-a-hole-in-airplane-windows-1703660371 |
+| The hole lets moisture out of the gap, so the window does not fog or frost up | reported | https://time.com/4725944/tiny-hole-airplane-windows-travel ; https://www.globalair.com/articles/why-do-airplane-windows-have-tiny-holes/11063 |
