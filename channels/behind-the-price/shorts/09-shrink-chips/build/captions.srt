@@ -1,79 +1,79 @@
 1
-00:00:00,100 --> 00:00:02,240
-You run a chip company, your bag sells
+00:00:00,100 --> 00:00:00,919
+You run a chip company.
 
 2
-00:00:02,240 --> 00:00:02,879
-for $4.
+00:00:01,200 --> 00:00:02,220
+Your bag sells for $4.
 
 3
-00:00:03,810 --> 00:00:06,109
-In potatoes, oil and shipping all cost more.
+00:00:02,746 --> 00:00:05,786
+Then potatoes, oil, and shipping all cost more.
 
 4
-00:00:06,745 --> 00:00:09,064
-Raise the Price Shopper's Notice Price Tags.
+00:00:05,961 --> 00:00:08,480
+Raise the price, shoppers notice price tags.
 
 5
-00:00:09,730 --> 00:00:11,230
+00:00:08,775 --> 00:00:10,695
 So you keep the price and shrink the
 
 6
-00:00:11,230 --> 00:00:11,550
+00:00:10,695 --> 00:00:10,955
 bag.
 
 7
-00:00:12,115 --> 00:00:13,394
+00:00:11,118 --> 00:00:12,637
 10 ounces becomes 9.
 
 8
-00:00:14,074 --> 00:00:15,794
-Same $4 fewer chips
+00:00:12,894 --> 00:00:14,894
+Same for dollars, fewer chips.
 
 9
-00:00:16,434 --> 00:00:17,714
-That's called shrinkflation.
+00:00:15,287 --> 00:00:16,487
+That's called Shrinkflation.
 
 10
-00:00:18,394 --> 00:00:20,114
-Snacks are one of the most shrunk aisles
+00:00:16,846 --> 00:00:17,885
+The Knacks are one of the most shrunk
 
 11
-00:00:20,114 --> 00:00:20,594
-in the store.
+00:00:17,885 --> 00:00:18,725
+aisles in the store.
 
 12
-00:00:21,254 --> 00:00:22,594
+00:00:18,957 --> 00:00:20,157
 But the government isn't fooled.
 
 13
-00:00:23,315 --> 00:00:25,615
+00:00:20,400 --> 00:00:22,580
 Inflation math divides the price by the size.
 
 14
-00:00:26,250 --> 00:00:28,530
+00:00:22,853 --> 00:00:24,793
 9 ounces for the same price is about
 
 15
-00:00:28,530 --> 00:00:29,990
+00:00:24,793 --> 00:00:26,213
 11% more per ounce.
 
 16
-00:00:30,660 --> 00:00:32,140
+00:00:26,522 --> 00:00:28,042
 You can do the same math in two
 
 17
-00:00:32,140 --> 00:00:32,579
+00:00:28,042 --> 00:00:28,402
 seconds.
 
 18
-00:00:33,170 --> 00:00:34,770
+00:00:28,711 --> 00:00:30,131
 Look at the small number on the shelf
 
 19
-00:00:34,770 --> 00:00:35,929
+00:00:30,131 --> 00:00:31,411
 tag, the unit price.
 
 20
-00:00:36,655 --> 00:00:38,715
+00:00:31,736 --> 00:00:34,256
 Same bag, same price, check the ounces.

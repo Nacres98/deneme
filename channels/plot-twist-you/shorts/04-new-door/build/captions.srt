@@ -1,75 +1,71 @@
 1
-00:00:00,100 --> 00:00:01,720
+00:00:00,100 --> 00:00:01,800
 What if you woke up and there was
 
 2
-00:00:01,720 --> 00:00:02,740
-a new door in your hallway?
+00:00:01,800 --> 00:00:02,940
+a new door in your bedroom?
 
 3
-00:00:03,404 --> 00:00:04,724
-It was not there yesterday.
+00:00:03,654 --> 00:00:05,875
+It was not there yesterday, you checked.
 
 4
-00:00:05,165 --> 00:00:05,564
-You checked.
+00:00:06,559 --> 00:00:07,580
+You tell your mom.
 
 5
-00:00:06,235 --> 00:00:08,234
-You tell your mom, she says it's always
+00:00:07,979 --> 00:00:09,240
+She says it's always been there.
 
 6
-00:00:08,234 --> 00:00:08,755
-been there.
+00:00:09,814 --> 00:00:11,875
+That night you hear a knock from the
 
 7
-00:00:09,314 --> 00:00:11,254
-That night, you hear a knock from the
-
-8
-00:00:11,254 --> 00:00:11,734
+00:00:11,875 --> 00:00:12,414
 other side.
 
-9
-00:00:12,320 --> 00:00:13,599
+8
+00:00:13,070 --> 00:00:14,390
 You put your ear to the door.
 
-10
-00:00:14,224 --> 00:00:16,585
+9
+00:00:15,074 --> 00:00:17,614
 Someone whispers your name in your own voice.
 
-11
-00:00:17,230 --> 00:00:18,230
+10
+00:00:18,304 --> 00:00:19,344
 You open it.
 
+11
+00:00:19,960 --> 00:00:22,380
+The other side is your bedroom and you
+
 12
-00:00:18,785 --> 00:00:20,725
-On the other side is your hallway, and
+00:00:22,380 --> 00:00:23,420
+one day older
 
 13
-00:00:20,725 --> 00:00:21,945
-you, one day older.
+00:00:24,089 --> 00:00:25,989
+Tomorrow, you says just one thing.
 
 14
-00:00:22,614 --> 00:00:25,034
-Tomorrow, you says just one thing, don't let
+00:00:26,390 --> 00:00:27,589
+Don't let mom close the door.
 
 15
-00:00:25,034 --> 00:00:25,954
-mom close the door.
-
-16
-00:00:26,594 --> 00:00:27,994
+00:00:28,295 --> 00:00:29,775
 Then, behind you, footsteps.
 
-17
-00:00:28,800 --> 00:00:30,359
+16
+00:00:30,600 --> 00:00:32,219
 And you hear the door click shut.
 
-18
-00:00:30,980 --> 00:00:33,100
+17
+00:00:32,880 --> 00:00:35,080
 Next morning, there's a new door in your
 
-19
-00:00:33,100 --> 00:00:33,399
-hallway.
+18
+00:00:35,080 --> 00:00:35,420
+bedroom.

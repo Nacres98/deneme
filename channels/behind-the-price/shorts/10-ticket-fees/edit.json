@@ -220,7 +220,7 @@
   },
   {
    "id": "s04",
-   "text": "Then a facility fee.",
+   "text": "Then comes a facility fee.",
    "visual": {
     "type": "illo",
     "set": "boxoffice",
@@ -265,7 +265,7 @@
     "people": [],
     "labels": [],
     "at": [
-     "facility"
+     "comes"
     ],
     "cam": {
      "keys": [
@@ -287,7 +287,7 @@
   },
   {
    "id": "s05",
-   "text": "Then a processing fee.",
+   "text": "Then comes a processing fee.",
    "visual": {
     "type": "illo",
     "set": "boxoffice",
@@ -332,7 +332,7 @@
     "people": [],
     "labels": [],
     "at": [
-     "processing"
+     "comes"
     ],
     "cam": {
      "keys": [
@@ -825,7 +825,7 @@
      }
     ],
     "at": [
-     "real"
+     "first"
     ],
     "cam": {
      "keys": [

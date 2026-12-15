@@ -90,7 +90,7 @@
     ],
     "labels": [],
     "at": [
-     "four"
+     "company"
     ],
     "cam": {
      "keys": [
@@ -358,7 +358,7 @@
     "people": [],
     "labels": [],
     "at": [
-     "nine"
+     "becomes"
     ],
     "cam": {
      "keys": [
@@ -492,7 +492,7 @@
   },
   {
    "id": "s08",
-   "text": "Snacks are one of the most shrunk aisles in the store.",
+   "text": "Chips and snacks are some of the most shrunk aisles in the store.",
    "visual": {
     "type": "illo",
     "set": "grocery",
@@ -544,7 +544,7 @@
     "people": [],
     "labels": [],
     "at": [
-     "Snacks"
+     "aisles"
     ],
     "cam": {
      "keys": [

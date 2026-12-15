@@ -1,75 +1,75 @@
 1
-00:00:00,100 --> 00:00:01,700
-You sell concert tickets online.
+00:00:00,100 --> 00:00:01,320
+You sell concert tickets online?
 
 2
-00:00:02,384 --> 00:00:04,144
+00:00:01,728 --> 00:00:03,147
 So you show the lowest number you can,
 
 3
-00:00:04,365 --> 00:00:04,644
+00:00:03,548 --> 00:00:03,788
 $80.
 
 4
-00:00:05,644 --> 00:00:07,604
-Then at checkout a service fee shows up.
+00:00:04,354 --> 00:00:06,653
+Then, at checkout, a service fee shows up.
 
 5
-00:00:08,130 --> 00:00:09,170
-Than a facility fee.
+00:00:06,745 --> 00:00:07,845
+Than of a solely fee.
 
 6
-00:00:09,839 --> 00:00:10,900
+00:00:08,032 --> 00:00:09,012
 Than a processing fee.
 
 7
-00:00:11,550 --> 00:00:13,610
+00:00:09,202 --> 00:00:10,802
 $80 just became $112.
 
 8
-00:00:14,435 --> 00:00:16,234
-That trick has a name drip pricing.
+00:00:11,266 --> 00:00:13,487
+That trick has a name, drip pricing.
 
 9
-00:00:16,969 --> 00:00:19,149
-It and fees make prices hard to compare,
+00:00:13,839 --> 00:00:16,298
+Hidden fees make prices hard to compare, so
 
 10
-00:00:19,509 --> 00:00:21,169
-so honest sellers lose the click.
+00:00:16,298 --> 00:00:17,618
+honest sellers lose the click.
 
 11
-00:00:21,829 --> 00:00:23,250
+00:00:17,844 --> 00:00:18,964
 So the government stepped in.
 
 12
-00:00:23,765 --> 00:00:26,565
+00:00:19,108 --> 00:00:22,027
 Since May 12, 2025, there's a rule for
 
 13
-00:00:26,565 --> 00:00:26,885
+00:00:22,027 --> 00:00:22,268
 tickets.
 
 14
-00:00:27,600 --> 00:00:30,120
-The total price with every required fee must
+00:00:22,684 --> 00:00:25,265
+The total price, with every required fee, must
 
 15
-00:00:30,120 --> 00:00:31,000
+00:00:25,265 --> 00:00:25,945
 be shown up front.
 
 16
-00:00:31,660 --> 00:00:33,020
+00:00:26,172 --> 00:00:27,432
 But the fees didn't vanish.
 
 17
-00:00:33,280 --> 00:00:34,420
+00:00:27,732 --> 00:00:28,992
 The rule doesn't cap them.
 
 18
-00:00:34,994 --> 00:00:36,695
+00:00:29,138 --> 00:00:30,557
 So when the first price you see looks
 
 19
-00:00:36,695 --> 00:00:38,134
+00:00:30,557 --> 00:00:32,057
 higher, that's the real one.
