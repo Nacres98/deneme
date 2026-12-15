@@ -47,7 +47,9 @@
   "tempo": 1.0,
   "gap": 0.08
  },
- "sub_fix": {},
+ "sub_fix": {
+  "were": "are"
+ },
  "scenes": [
   {
    "id": "s01",

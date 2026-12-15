@@ -1,5 +1,5 @@
 {
- "total": 34.48275,
+ "total": 35.219458333333336,
  "scenes": [
   {
    "id": "s01",
@@ -52,7 +52,7 @@
       ],
       "labels": [],
       "at": [
-       "four"
+       "company"
       ],
       "cam": {
        "keys": [
@@ -71,7 +71,7 @@
        ]
       },
       "_t": [
-       null
+       0.45999999999999996
       ]
      },
      "end": 2.6473750000000003
@@ -382,7 +382,7 @@
       "people": [],
       "labels": [],
       "at": [
-       "nine"
+       "becomes"
       ],
       "cam": {
        "keys": [
@@ -401,7 +401,7 @@
        ]
       },
       "_t": [
-       null
+       0.58
       ]
      },
      "end": 1.7762916666666668
@@ -554,10 +554,10 @@
   {
    "id": "s08",
    "t0": 16.746,
-   "dur": 2.112,
+   "dur": 2.849,
    "voice_at": 16.846,
    "callouts": [],
-   "voice_dur": 2.052,
+   "voice_dur": 2.789,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -615,7 +615,7 @@
       "people": [],
       "labels": [],
       "at": [
-       "Snacks"
+       "aisles"
       ],
       "cam": {
        "keys": [
@@ -634,18 +634,18 @@
        ]
       },
       "_t": [
-       null
+       1.7800000000000002
       ]
      },
-     "end": 2.1118333333333332
+     "end": 2.8485416666666667
     }
    ]
   },
   {
    "id": "s09",
-   "t0": 18.858,
+   "t0": 19.595,
    "dur": 1.443,
-   "voice_at": 18.958,
+   "voice_at": 19.695,
    "callouts": [],
    "voice_dur": 1.383,
    "chapter": null,
@@ -710,9 +710,9 @@
   },
   {
    "id": "s10",
-   "t0": 20.301,
+   "t0": 21.038,
    "dur": 2.452,
-   "voice_at": 20.401,
+   "voice_at": 21.138,
    "callouts": [],
    "voice_dur": 2.392,
    "chapter": null,
@@ -777,9 +777,9 @@
   },
   {
    "id": "s11",
-   "t0": 22.753,
+   "t0": 23.489,
    "dur": 3.671,
-   "voice_at": 22.853,
+   "voice_at": 23.589,
    "callouts": [],
    "voice_dur": 3.611,
    "chapter": null,
@@ -841,9 +841,9 @@
   },
   {
    "id": "s12",
-   "t0": 26.423,
+   "t0": 27.16,
    "dur": 2.189,
-   "voice_at": 26.523,
+   "voice_at": 27.26,
    "callouts": [],
    "voice_dur": 2.129,
    "chapter": null,
@@ -909,9 +909,9 @@
   },
   {
    "id": "s13",
-   "t0": 28.612,
+   "t0": 29.349,
    "dur": 3.024,
-   "voice_at": 28.712,
+   "voice_at": 29.449,
    "callouts": [],
    "voice_dur": 2.964,
    "chapter": null,
@@ -976,9 +976,9 @@
   },
   {
    "id": "s14",
-   "t0": 31.636,
+   "t0": 32.372,
    "dur": 2.847,
-   "voice_at": 31.736,
+   "voice_at": 32.472,
    "callouts": [],
    "voice_dur": 2.787,
    "chapter": null,

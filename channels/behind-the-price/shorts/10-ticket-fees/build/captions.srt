@@ -15,61 +15,61 @@ $80.
 Then, at checkout, a service fee shows up.
 
 5
-00:00:06,745 --> 00:00:07,845
-Than of a solely fee.
+00:00:06,745 --> 00:00:08,205
+Then comes a facility fee.
 
 6
-00:00:08,032 --> 00:00:09,012
-Than a processing fee.
+00:00:08,387 --> 00:00:09,746
+Then comes a processing fee.
 
 7
-00:00:09,202 --> 00:00:10,802
+00:00:09,951 --> 00:00:11,551
 $80 just became $112.
 
 8
-00:00:11,266 --> 00:00:13,487
+00:00:12,013 --> 00:00:14,234
 That trick has a name, drip pricing.
 
 9
-00:00:13,839 --> 00:00:16,298
+00:00:14,586 --> 00:00:17,047
 Hidden fees make prices hard to compare, so
 
 10
-00:00:16,298 --> 00:00:17,618
+00:00:17,047 --> 00:00:18,367
 honest sellers lose the click.
 
 11
-00:00:17,844 --> 00:00:18,964
+00:00:18,593 --> 00:00:19,713
 So the government stepped in.
 
 12
-00:00:19,108 --> 00:00:22,027
+00:00:19,856 --> 00:00:22,776
 Since May 12, 2025, there's a rule for
 
 13
-00:00:22,027 --> 00:00:22,268
+00:00:22,776 --> 00:00:23,016
 tickets.
 
 14
-00:00:22,684 --> 00:00:25,265
+00:00:23,432 --> 00:00:26,012
 The total price, with every required fee, must
 
 15
-00:00:25,265 --> 00:00:25,945
+00:00:26,012 --> 00:00:26,692
 be shown up front.
 
 16
-00:00:26,172 --> 00:00:27,432
+00:00:26,920 --> 00:00:28,180
 But the fees didn't vanish.
 
 17
-00:00:27,732 --> 00:00:28,992
+00:00:28,480 --> 00:00:29,740
 The rule doesn't cap them.
 
 18
-00:00:29,138 --> 00:00:30,557
+00:00:29,885 --> 00:00:31,305
 So when the first price you see looks
 
 19
-00:00:30,557 --> 00:00:32,057
+00:00:31,305 --> 00:00:32,805
 higher, that's the real one.

@@ -1,5 +1,5 @@
 {
- "total": 32.142625,
+ "total": 32.890458333333335,
  "scenes": [
   {
    "id": "s01",
@@ -220,10 +220,10 @@
   {
    "id": "s04",
    "t0": 6.645,
-   "dur": 1.287,
+   "dur": 1.643,
    "voice_at": 6.745,
    "callouts": [],
-   "voice_dur": 1.227,
+   "voice_dur": 1.583,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -274,7 +274,7 @@
       "people": [],
       "labels": [],
       "at": [
-       "facility"
+       "comes"
       ],
       "cam": {
        "keys": [
@@ -293,20 +293,20 @@
        ]
       },
       "_t": [
-       null
+       0.32000000000000006
       ]
      },
-     "end": 1.2870000000000001
+     "end": 1.6425416666666668
     }
    ]
   },
   {
    "id": "s05",
-   "t0": 7.932,
-   "dur": 1.171,
-   "voice_at": 8.032,
+   "t0": 8.287,
+   "dur": 1.563,
+   "voice_at": 8.387,
    "callouts": [],
-   "voice_dur": 1.111,
+   "voice_dur": 1.503,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -357,7 +357,7 @@
       "people": [],
       "labels": [],
       "at": [
-       "processing"
+       "comes"
       ],
       "cam": {
        "keys": [
@@ -376,18 +376,18 @@
        ]
       },
       "_t": [
-       0.32000000000000006
+       0.2
       ]
      },
-     "end": 1.1710416666666668
+     "end": 1.5633333333333335
     }
    ]
   },
   {
    "id": "s06",
-   "t0": 9.103,
+   "t0": 9.851,
    "dur": 2.064,
-   "voice_at": 9.203,
+   "voice_at": 9.951,
    "callouts": [],
    "voice_dur": 2.004,
    "chapter": null,
@@ -491,9 +491,9 @@
   },
   {
    "id": "s07",
-   "t0": 11.167,
+   "t0": 11.914,
    "dur": 2.573,
-   "voice_at": 11.267,
+   "voice_at": 12.014,
    "callouts": [],
    "voice_dur": 2.513,
    "chapter": null,
@@ -574,9 +574,9 @@
   },
   {
    "id": "s08",
-   "t0": 13.739,
+   "t0": 14.487,
    "dur": 4.006,
-   "voice_at": 13.839,
+   "voice_at": 14.587,
    "callouts": [],
    "voice_dur": 3.946,
    "chapter": null,
@@ -654,9 +654,9 @@
   },
   {
    "id": "s09",
-   "t0": 17.745,
+   "t0": 18.493,
    "dur": 1.263,
-   "voice_at": 17.845,
+   "voice_at": 18.593,
    "callouts": [],
    "voice_dur": 1.203,
    "chapter": null,
@@ -710,9 +710,9 @@
   },
   {
    "id": "s10",
-   "t0": 19.008,
+   "t0": 19.756,
    "dur": 3.577,
-   "voice_at": 19.108,
+   "voice_at": 19.856,
    "callouts": [],
    "voice_dur": 3.517,
    "chapter": null,
@@ -774,9 +774,9 @@
   },
   {
    "id": "s11",
-   "t0": 22.585,
+   "t0": 23.333,
    "dur": 3.488,
-   "voice_at": 22.685,
+   "voice_at": 23.433,
    "callouts": [],
    "voice_dur": 3.428,
    "chapter": null,
@@ -841,9 +841,9 @@
   },
   {
    "id": "s12",
-   "t0": 26.073,
+   "t0": 26.82,
    "dur": 2.966,
-   "voice_at": 26.173,
+   "voice_at": 26.92,
    "callouts": [],
    "voice_dur": 2.906,
    "chapter": null,
@@ -924,9 +924,9 @@
   },
   {
    "id": "s13",
-   "t0": 29.038,
+   "t0": 29.786,
    "dur": 3.104,
-   "voice_at": 29.138,
+   "voice_at": 29.886,
    "callouts": [],
    "voice_dur": 3.044,
    "chapter": null,
@@ -972,7 +972,7 @@
        }
       ],
       "at": [
-       "real"
+       "first"
       ],
       "cam": {
        "keys": [
@@ -991,7 +991,7 @@
        ]
       },
       "_t": [
-       2.54
+       0.33999999999999997
       ]
      },
      "end": 3.1043333333333334
