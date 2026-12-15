@@ -2,6 +2,12 @@
 (store, office, street...), blocky box-head people and labelled props, like an editorial comic panel.
 Motion = slow camera push/pan + elements that pop in on narration anchors. Static layers are drawn once per scene
 at 2x and cached, so frames are cheap.
+Continuous motion (Shorts, since 2026-12-15): give a prop or person "live": true and/or "anim": [moves] and it is redrawn
+every frame with its parameters interpolated (see _anim_kw: x, y, s and each prop's own knobs, e.g. xsec explode/air/crack,
+window fog/ring, cereal fill/shake, wind th/speed, coins drop); live props also get t (clouds drift, wind flows, jets bob).
+"cam": {"keys": [{"zoom", "x", "y"}, {"at": i | "t0": s, "dur": s, "zoom", "x", "y"}, ...]} is a smooth camera path; scenes with
+live elements or camera keys render on the 2x world, so deep zooms stay sharp, and labels stay in screen space
+(a label's "until": anchor index makes it leave).
 
 visual = {"type": "illo", "set": "lobby", "tint": None,
           "people": [{"x": 0.3, "h": 0.55, "base": 0.93, "look": "host", "pose": "point", "expr": "happy", "hold": "popcorn",
@@ -483,7 +489,8 @@ def prop(p, kind, x, y, s=1.0, **kw):
     elif kind == "money":
         money_stack(p, x, y, s, kw.get("n", 4))
     elif kind == "coins":
-        for i in range(kw.get("n", 3)):
+        y -= (1 - kw.get("drop", 1.0)) * 0.35
+        for i in range(int(kw.get("n", 3))):
             coin(p, x + (i - 1) * 0.022 * s, y - 0.02 * s - i * 0.006, 0.026 * s)
     elif kind == "laptop":
         w = 150 * k
@@ -625,6 +632,8 @@ def prop(p, kind, x, y, s=1.0, **kw):
         p.d.rectangle((cx - w / 2 + 4 * k, cy - h / 3, cx - w / 2 + 18 * k, cy + h / 3), fill=WHITE)
     elif kind == "truck":  # box truck, cab on the right
         w, h = 280 * k, 120 * k
+        if kw.get("bump"):
+            by -= abs(math.sin(kw.get("t", 0.0) * 9)) * 6 * k * kw["bump"]
         p.pbox(cx - w / 2, by - h - 16 * k, cx + w * 0.22, by - 16 * k, kw.get("color", (240, 240, 236)), r=6 * k)
         if kw.get("label"):
             p.d.text((cx - w * 0.14, by - h / 2 - 16 * k), kw["label"], font=F(28 * k, "Black"), fill=kw.get("textc", GREEN), anchor="mm")
@@ -697,6 +706,8 @@ def prop(p, kind, x, y, s=1.0, **kw):
         p.d.rounded_rectangle((cx - w / 2, by - 28 * k, cx + w / 2, by), radius=10 * k, fill=(230, 160, 70), outline=INK, width=p.ow)
     elif kind == "jet":  # airliner seen from the side; s=1 is ~0.15 of the frame wide; flip=True faces left
         sz = 0.6 * s
+        if "t" in kw:  # live: gentle bob
+            y += 0.006 * math.sin(kw["t"] * 2.2 + x * 9)
         if kw.get("flip"):
             tmp = Image.new("RGBA", p.img.size, (0, 0, 0, 0))
             tp = Pen(tmp, p.k)
@@ -726,32 +737,42 @@ def prop(p, kind, x, y, s=1.0, **kw):
         a = kw.get("alpha", 200)
         lay.putalpha(lay.getchannel("A").point(lambda v: v * a // 255))
         p.img.alpha_composite(lay)
-    elif kind == "window":  # cabin window close-up (x, y = centre; h = height fraction); kw hole, ring, fog (0-1), shade
+    elif kind == "window":  # cabin window close-up (x, y = centre; h = height fraction). Live-friendly: t (clouds drift), fog 0-1,
+        # ring 0-1 (pulsing red ring round the hole), glow 0-1 (hole glints), hole, shade
+        T_ = kw.get("t", 0.0)
         hh = kw.get("h", 0.62) * p.H; ww = hh * 0.7; cy = p.Y(y)
         sur = 0.16 * hh
         p.d.rounded_rectangle((cx - ww / 2 - sur, cy - hh / 2 - sur, cx + ww / 2 + sur, cy + hh / 2 + sur), radius=ww * 0.5 + sur, fill=(236, 232, 224), outline=INK, width=p.ow)
         p.d.rounded_rectangle((cx - ww / 2 - sur * 0.35, cy - hh / 2 - sur * 0.35, cx + ww / 2 + sur * 0.35, cy + hh / 2 + sur * 0.35), radius=ww * 0.5 + sur * 0.35, fill=(206, 200, 190), outline=INK, width=max(2, p.ow // 2))
-        win = Image.new("RGBA", p.img.size, (0, 0, 0, 0)); wd = ImageDraw.Draw(win)
         box = (cx - ww / 2, cy - hh / 2, cx + ww / 2, cy + hh / 2)
+        bx0, by0, bx1, by1 = (int(b) for b in box)
+        win = Image.new("RGBA", (bx1 - bx0, by1 - by0), (0, 0, 0, 0)); wd = ImageDraw.Draw(win)
+        Wb, Hb = win.size
         for i in range(30):  # sky gradient inside the pane
             a = i / 29
-            c = (int(70 + 100 * a), int(140 + 80 * a), int(225 + 25 * a), 255)
-            wd.rectangle((box[0], box[1] + a * hh - hh / 29, box[2], box[1] + a * hh + 2), fill=c)
-        for dx, dy, r in [(-0.15, 0.62, 0.16), (0.05, 0.6, 0.2), (0.25, 0.63, 0.14), (-0.3, 0.7, 0.12), (0.3, 0.72, 0.16)]:
-            R = r * ww
-            wd.ellipse((cx + dx * ww - R * 1.4, box[1] + dy * hh - R, cx + dx * ww + R * 1.4, box[1] + dy * hh + R), fill=(255, 255, 255, 235))
-        wd.rectangle((box[0], box[1] + 0.8 * hh, box[2], box[3]), fill=(150, 190, 130, 255))
-        if kw.get("fog"):
-            a = int(225 * kw["fog"])
-            wd.rectangle(box, fill=(236, 240, 246, a))
+            c_ = (int(70 + 100 * a), int(140 + 80 * a), int(225 + 25 * a), 255)
+            wd.rectangle((0, a * Hb - Hb / 29, Wb, a * Hb + 2), fill=c_)
+        drift = (T_ * 0.05) % 1.6
+        for dx, dy, r in [(-0.15, 0.62, 0.16), (0.05, 0.6, 0.2), (0.25, 0.63, 0.14), (-0.3, 0.7, 0.12), (0.3, 0.72, 0.16), (-0.95, 0.64, 0.18), (-0.7, 0.58, 0.13)]:
+            R = r * Wb
+            xx = ((0.5 + dx + drift + 0.8) % 1.6 - 0.8) * Wb
+            wd.ellipse((xx - R * 1.4, dy * Hb - R, xx + R * 1.4, dy * Hb + R), fill=(255, 255, 255, 235))
+        wd.rectangle((0, 0.8 * Hb, Wb, Hb), fill=(150, 190, 130, 255))
+        for i in range(8):  # fields far below slide by slowly too
+            xx = ((i / 8 + T_ * 0.03) % 1.0) * Wb
+            wd.rectangle((xx, 0.84 * Hb, xx + Wb * 0.06, 0.86 * Hb), fill=(120, 160, 100, 255))
+        fog = kw.get("fog", 0.0)
+        if fog:
+            a = int(225 * clamp(fog))
+            wd.rectangle((0, 0, Wb, Hb), fill=(236, 240, 246, a))
             rnd = random.Random(7)
             for i in range(40):
-                px, py = box[0] + rnd.random() * ww, box[1] + rnd.random() * hh; r = (3 + rnd.random() * 6) * p.k
+                px, py = rnd.random() * Wb, rnd.random() * Hb; r = (3 + rnd.random() * 6) * p.k
                 wd.ellipse((px - r, py - r, px + r, py + r), fill=(200, 214, 230, a))
-        mask = Image.new("L", p.img.size, 0)
-        ImageDraw.Draw(mask).rounded_rectangle(box, radius=ww * 0.5, fill=255)
-        win.putalpha(Image.composite(win.getchannel("A"), Image.new("L", p.img.size, 0), mask))
-        p.img.alpha_composite(win)
+        mask = Image.new("L", win.size, 0)
+        ImageDraw.Draw(mask).rounded_rectangle((0, 0, Wb - 1, Hb - 1), radius=ww * 0.5, fill=255)
+        win.putalpha(Image.composite(win.getchannel("A"), Image.new("L", win.size, 0), mask))
+        p.img.alpha_composite(win, (bx0, by0))
         p.d.rounded_rectangle(box, radius=ww * 0.5, outline=INK, width=p.ow)
         p.d.line((box[0] + ww * 0.2, box[1] + hh * 0.18, box[0] + ww * 0.38, box[1] + hh * 0.1), fill=(255, 255, 255), width=int(6 * p.k))  # glint
         if kw.get("shade"):
@@ -759,9 +780,106 @@ def prop(p, kind, x, y, s=1.0, **kw):
         if kw.get("hole", True):
             hx, hy, r = cx, box[1] + hh * 0.88, max(4, 0.012 * p.H * kw.get("hs", 1))
             p.d.ellipse((hx - r, hy - r, hx + r, hy + r), fill=(40, 44, 60), outline=(230, 236, 246), width=max(1, int(1.5 * p.k)))
-            if kw.get("ring"):
-                R = r * 5
-                p.d.ellipse((hx - R, hy - R, hx + R, hy + R), outline=RED, width=int(7 * p.k))
+            g = float(kw.get("glow", 0.0))
+            if g > 0:
+                gr = r * (1.6 + 0.4 * math.sin(T_ * 6))
+                p.d.ellipse((hx - gr, hy - gr, hx + gr, hy + gr), outline=(255, 240, 150), width=max(2, int(3 * p.k * g)))
+            rk = float(kw.get("ring", 0.0))
+            if rk > 0:
+                R = r * (5 + 0.5 * math.sin(T_ * 5)) * (0.6 + 0.4 * rk)
+                p.d.ellipse((hx - R, hy - R, hx + R, hy + R), outline=RED, width=max(2, int(7 * p.k * min(1, rk * 1.5))))
+    elif kind == "xsec":  # animated window cross-section: cabin | inner | middle (hole) | gap | outer | sky. x, y = centre, h = height.
+        # params (0-1 unless noted, all animatable): explode (panes slide apart), names (pane name tags), ring (hole), air (pressure
+        # particles through the hole onto the outer pane), load (outer pane glows), crack (crack grows), backup (middle pane takes
+        # the push, air leaks out of the crack), mist (droplets in the gap), dry (droplets leave through the hole), t (seconds)
+        T_ = kw.get("t", 0.0)
+        hh = kw.get("h", 0.62) * p.H; cy = p.Y(y); top, bot = cy - hh / 2, cy + hh / 2
+        e = clamp(kw.get("explode", 1.0))
+        L_ = lambda a, b: a + (b - a) * e
+        xi, xm, xo = L_(cx + 0.0 * p.W, cx - 0.25 * p.W), L_(cx + 0.045 * p.W, cx - 0.04 * p.W), L_(cx + 0.1 * p.W, cx + 0.16 * p.W)
+        ti, tm, to = 0.03 * p.W, 0.05 * p.W, 0.085 * p.W
+        hole_y = top + hh * 0.82; hr = 0.03 * p.H
+        p.d.rectangle((cx - 0.42 * p.W, top - 0.05 * p.H, xo + to / 2, bot + 0.05 * p.H), fill=(246, 230, 206))
+        p.d.rectangle((xo + to / 2, top - 0.05 * p.H, cx + 0.42 * p.W, bot + 0.05 * p.H), fill=(120, 180, 236))
+        f9 = F(30 * p.k, "Black")
+        p.d.text((cx - 0.4 * p.W, top - 0.02 * p.H), "CABIN", font=f9, fill=(150, 110, 70), anchor="ls")
+        p.d.text((cx + 0.4 * p.W, top - 0.02 * p.H), "OUTSIDE", font=f9, fill=WHITE, anchor="rs", stroke_width=int(3 * p.k), stroke_fill=(60, 110, 170))
+        glass = (196, 226, 248)
+        p.pbox(xi, top + hh * 0.06, xi + ti, bot - hh * 0.06, glass, r=4 * p.k)
+        bk = clamp(kw.get("backup", 0.0))
+        mcol = tuple(int(glass[j] + ((150, 235, 160)[j] - glass[j]) * bk) for j in range(3))
+        p.pbox(xm, top, xm + tm, hole_y - hr, mcol, r=4 * p.k)
+        p.pbox(xm, hole_y + hr, xm + tm, bot, mcol, r=4 * p.k)
+        ld = clamp(kw.get("load", 0.0)) * (0.8 + 0.2 * math.sin(T_ * 5))
+        ocol = tuple(int((170, 210, 240)[j] + ((250, 150, 140)[j] - (170, 210, 240)[j]) * ld) for j in range(3))
+        p.pbox(xo, top - hh * 0.03, xo + to, bot + hh * 0.03, ocol, r=6 * p.k)
+        ck = clamp(kw.get("crack", 0.0))
+        if ck > 0:
+            for pts in ([(0.2, 0.12), (0.62, 0.3), (0.3, 0.46), (0.72, 0.62), (0.4, 0.78)], [(0.62, 0.3), (0.92, 0.4)], [(0.3, 0.46), (0.08, 0.56)]):
+                seg = [(xo + a * to, top + b * hh) for a, b in pts]
+                n = (len(seg) - 1) * ck
+                part = seg[:int(n) + 1]
+                if int(n) < len(seg) - 1:
+                    a_, b_ = seg[int(n)], seg[int(n) + 1]; fr = n - int(n)
+                    part.append((a_[0] + (b_[0] - a_[0]) * fr, a_[1] + (b_[1] - a_[1]) * fr))
+                if len(part) > 1:
+                    p.d.line(part, fill=INK, width=int(5 * p.k), joint="curve")
+        air = clamp(kw.get("air", 0.0))
+        if air > 0:  # pressure particles
+            rnd = random.Random(21)
+            for i in range(46):
+                y0_, y2_, ph = top + rnd.random() * hh, top + 0.05 * hh + rnd.random() * hh * 0.9, rnd.random()
+                u = (T_ * 0.32 + ph) % 1.0
+                R = (7 + 3 * rnd.random()) * p.k
+                if bk < 0.5:
+                    if u < 0.55:  # gather towards the hole
+                        w_ = u / 0.55
+                        px = xi + ti + 10 * p.k + (xm - xi - ti - 10 * p.k) * w_
+                        py = y0_ + (hole_y - y0_) * (w_ ** 1.6)
+                    else:  # through the hole, spread out and press on the outer pane
+                        w_ = (u - 0.55) / 0.45
+                        px = xm + tm * 0.5 + (xo - 10 * p.k - xm - tm * 0.5) * min(1, w_ * 1.4)
+                        py = hole_y + (y2_ - hole_y) * ease(min(1, w_ * 1.2))
+                else:  # backup: the push stops on the middle pane; the gap air leaks out through the crack
+                    w_ = u
+                    px = xi + ti + 10 * p.k + (xm - 12 * p.k - xi - ti - 10 * p.k) * min(1, w_ * 1.3)
+                    py = y0_
+                a = air * min(1, u * 6, (1 - u) * 6 + 0.4)
+                p.d.ellipse((px - R, py - R, px + R, py + R), fill=(235, 70, 70, int(255 * clamp(a))), outline=(120, 20, 20, int(255 * clamp(a))), width=max(1, int(2 * p.k)))
+            if bk >= 0.5 and ck > 0.5:
+                for i in range(10):
+                    u = (T_ * 0.5 + i / 10) % 1.0
+                    px = xo + to * 0.5 + u * 0.2 * p.W; py = top + hh * (0.3 + 0.4 * ((i * 37) % 10) / 10)
+                    R = 6 * p.k
+                    p.d.ellipse((px - R, py - R, px + R, py + R), fill=(235, 70, 70, int(200 * (1 - u))))
+        mist, dry = clamp(kw.get("mist", 0.0)), clamp(kw.get("dry", 0.0))
+        if mist > 0:
+            rnd = random.Random(11)
+            for i in range(26):
+                px = xm + tm + 8 * p.k + rnd.random() * (xo - xm - tm - 16 * p.k); py = top + rnd.random() * hh
+                dl = clamp(dry * 1.6 - rnd.random() * 0.6)
+                px += (xm + tm * 0.5 - px) * ease(dl); py += (hole_y - py) * ease(dl)
+                if dl > 0.95:
+                    px -= (dl - 0.95) * 20 * 0.1 * p.W
+                r = (5 + rnd.random() * 6) * p.k
+                a = int(255 * mist * (1 - max(0, dl - 0.9) * 10))
+                if a > 0:
+                    p.d.ellipse((px - r, py - r, px + r, py + r), fill=(170, 210, 250, a), outline=(60, 100, 160, a), width=max(2, int(3 * p.k)))
+        rk = clamp(kw.get("ring", 0.0))
+        if rk > 0:
+            R = hr * (2.4 + 0.25 * math.sin(T_ * 5)) * (0.6 + 0.4 * rk)
+            p.d.ellipse((xm + tm / 2 - R, hole_y - R, xm + tm / 2 + R, hole_y + R), outline=RED, width=max(2, int(7 * p.k * min(1, rk * 1.5))))
+        nm = kw.get("names", 0.0)
+        nms = nm if isinstance(nm, (list, tuple)) else [nm, nm, nm]
+        nms = [kw.get("ni", nms[0]), kw.get("nm", nms[1]), kw.get("no", nms[2])]
+        for (nx, nt), a in zip(((xi + ti / 2, "INNER"), (xm + tm / 2, "MIDDLE"), (xo + to / 2, "OUTER")), nms):
+            a = clamp(a)
+            if a <= 0:
+                continue
+            f = F(32 * p.k * (0.7 + 0.3 * a), "Black"); tw = f.getlength(nt)
+            yy = bot + 0.07 * p.H - (1 - a) * 0.03 * p.H
+            p.d.rounded_rectangle((nx - tw / 2 - 12 * p.k, yy - 24 * p.k, nx + tw / 2 + 12 * p.k, yy + 24 * p.k), radius=10 * p.k, fill=(255, 255, 255, int(255 * a)), outline=(28, 26, 34, int(255 * a)), width=max(2, int(3 * p.k)))
+            p.d.text((nx, yy), nt, font=f, fill=(28, 26, 34, int(255 * a)), anchor="mm")
     elif kind in ("panes", "panearrows"):  # window cross-section: cabin | inner | middle (hole) | gap | outer | sky. x, y = centre, h = height
         hh = kw.get("h", 0.62) * p.H; cy = p.Y(y); top, bot = cy - hh / 2, cy + hh / 2
         xi, xm, xo = cx - 0.25 * p.W, cx - 0.04 * p.W, cx + 0.16 * p.W  # left faces of the panes
@@ -810,12 +928,13 @@ def prop(p, kind, x, y, s=1.0, **kw):
         w = kw.get("w", 1.0) * p.W; cy = p.Y(y); amp = kw.get("amp", 0.03) * p.H; th = kw.get("th", 0.05) * p.H
         col = tuple(kw.get("color", (120, 220, 255)))
         lay = Image.new("RGBA", p.img.size, (0, 0, 0, 0)); ld = ImageDraw.Draw(lay)
-        pts = [(cx - w / 2 + i / 80 * w, cy + math.sin(i / 80 * math.pi * 3) * amp) for i in range(81)]
+        T_ = kw.get("t", 0.0)
+        pts = [(cx - w / 2 + i / 80 * w, cy + math.sin(i / 80 * math.pi * 3 - T_ * 0.9) * amp) for i in range(81)]
         ld.line(pts, fill=col + (120,), width=int(th), joint="curve")
         p.img.alpha_composite(lay)
         dr = kw.get("dir", 1)
         for j in range(kw.get("n", 6)):
-            i = int((j + 0.5) / kw.get("n", 6) * 80); x0, y0 = pts[i]
+            i = int((((j + 0.5) / kw.get("n", 6) + dr * T_ * kw.get("speed", 0.12)) % 1.0) * 80); x0, y0 = pts[i]
             a = math.atan2(pts[min(i + 1, 80)][1] - pts[max(i - 1, 0)][1], pts[min(i + 1, 80)][0] - pts[max(i - 1, 0)][0]) + (0 if dr > 0 else math.pi)
             L = th * 0.55
             tri = [(x0 + math.cos(a) * L, y0 + math.sin(a) * L), (x0 + math.cos(a + 2.5) * L, y0 + math.sin(a + 2.5) * L), (x0 + math.cos(a - 2.5) * L, y0 + math.sin(a - 2.5) * L)]
@@ -846,7 +965,7 @@ def prop(p, kind, x, y, s=1.0, **kw):
           p.d.line((fx0 + 6 * k, top + h * 0.22, fx0 + 38 * k, top + h * 0.22), fill=(255, 214, 80), width=int(4 * k))
           p.d.text((fx0 + 22 * k, top + h * 0.3), "10", font=f2, fill=(255, 214, 80), anchor="mm")
         if kw.get("ring"):
-            R = 40 * k
+            R = 40 * k * (1 + 0.08 * math.sin(kw.get("t", 0.0) * 5)) * (0.6 + 0.4 * min(1.0, float(kw["ring"])))
             p.d.ellipse((fx0 + 22 * k - R, top + h * 0.22 - R * 1.25, fx0 + 22 * k + R, top + h * 0.22 + R * 1.25), outline=RED, width=int(7 * k))
     elif kind == "cereal":  # generic cereal box in cut-away: flakes up to `fill` (0-1); x = centre, y = bottom; kw fill, line, name
         w, h = 210 * k, 320 * k; x0, y0 = cx - w / 2, by - h
@@ -855,9 +974,12 @@ def prop(p, kind, x, y, s=1.0, **kw):
         fl = kw.get("fill", 0.95); iy0 = y0 + 16 * k; ih = h - 32 * k
         lvl = by - 16 * k - ih * fl
         rnd = random.Random(4)
-        for i in range(int(90 * fl) + 10):
-            fx_ = x0 + 26 * k + rnd.random() * (w - 52 * k); fy = lvl + 10 * k + rnd.random() * (by - 26 * k - lvl - 10 * k)
-            r = (9 + rnd.random() * 6) * k
+        T_ = kw.get("t", 0.0); sh = kw.get("shake", 0.0)
+        for i in range(170):  # the same flakes at every fill level, so settling reads as the pile sinking
+            u, xr = rnd.random(), rnd.random()
+            fx_ = x0 + 26 * k + xr * (w - 52 * k) + sh * math.sin(T_ * 31 + i) * 5 * k
+            fy = by - 28 * k - u * max(1, by - 28 * k - lvl - 10 * k) + sh * math.cos(T_ * 27 + i) * 4 * k
+            r = (9 + (i % 7)) * k
             p.d.ellipse((fx_ - r, fy - r * 0.7, fx_ + r, fy + r * 0.7), fill=(230, 160, 60), outline=(150, 90, 30), width=max(1, int(2 * k)))
         p.d.text((cx, y0 + 46 * k), kw.get("name", "FLAKES"), font=F(40 * k, "Black"), fill=RED, anchor="mm", stroke_width=int(4 * k), stroke_fill=WHITE)
         if kw.get("line"):  # dashed "filled to" line at the top + arrow down to the current level
@@ -1782,23 +1904,25 @@ def _static(v, W, H):
     img = build_set(v.get("set", "studio"), W * SS, H * SS, k, rects)
     p = Pen(img, k, rects)
     for pr in v.get("props", []):
-        if pr.get("at") is None:
+        if pr.get("at") is None and not _is_live(pr):
             prop(p, pr["kind"], pr["x"], pr["y"], pr.get("s", 1.0), **{a: b for a, b in pr.items() if a not in ("kind", "x", "y", "s", "at")})
     draw = lambda pe: person(p, pe["x"], pe.get("base", 0.93), pe.get("h", 0.5), pe.get("look", "host"), pe.get("pose", "idle"),
                              pe.get("expr", "happy"), pe.get("hold"), pe.get("face", 1))
     for pe in v.get("people", []):
-        if pe.get("at") is None and pe.get("behind"):
+        if pe.get("at") is None and pe.get("behind") and not _is_live(pe):
             draw(pe)
     set_fg(p, v.get("set", "studio"))
     for pr in v.get("fgprops", []):
         prop(p, pr["kind"], pr["x"], pr["y"], pr.get("s", 1.0), **{a: b for a, b in pr.items() if a not in ("kind", "x", "y", "s", "at")})
     for pe in v.get("people", []):
-        if pe.get("at") is None and not pe.get("behind"):
+        if pe.get("at") is None and not pe.get("behind") and not _is_live(pe):
             draw(pe)
     img = _apply_tint(img, v.get("tint"))
     if v.get("headline"):
         headline(Pen(img, k, rects), v["headline"])
+    big = img
     img = img.resize((W, H), Image.LANCZOS)
+    img.info["ss"] = big
     img.info["rects"] = rects + [h for h in p.heads]
     img.info["settext"] = list(rects); img.info["heads"] = list(p.heads)
     if len(_CACHE) > 6:
@@ -1879,9 +2003,44 @@ def check_overlaps(v, base, W, H, sid=""):
     return probs
 
 
-def _pop_layer(kind, spec, W, H):
-    """Layer (full frame, transparent) for one pop-in element, drawn at 2x and cached."""
-    key = (kind, repr(spec), W, H)
+def _is_live(spec):
+    """Live elements are redrawn every frame (continuous motion) instead of being baked into the cached set."""
+    return bool(spec.get("live") or spec.get("anim"))
+
+
+def _anim_kw(v, spec, t):
+    """Resolve a live element's parameters at time t. spec["anim"] = list of moves, applied in order:
+    {"at": anchor index | None, "t0": seconds (used when at is None or the anchor is missing), "delay": s, "dur": s,
+     "to": {"param": value, ...}, "from": {...} (optional; default = the value before this move)}.
+    Every numeric keyword (x, y, s, and the prop's own ones like explode, fog, crack) can be animated; t is passed too."""
+    vals = {a: b for a, b in spec.items() if a not in ("kind", "at", "anim", "live")}
+    vals.setdefault("s", 1.0)
+    for mv in spec.get("anim") or []:
+        st = (ET(v, mv["at"], mv.get("t0", 0.0)) if mv.get("at") is not None else mv.get("t0", 0.0)) + mv.get("delay", 0.0)
+        u = ease(clamp((t - st) / max(mv.get("dur", 1.0), 0.01)))
+        for key, to in mv["to"].items():
+            fr = mv.get("from", {}).get(key, vals.get(key, 0.0))
+            fr = 1.0 if fr is True else (0.0 if fr is False else fr)
+            vals[key] = fr + (to - fr) * u
+    vals["t"] = t
+    return vals
+
+
+def _cam_keys(v, keys, t):
+    """Camera path: keys = [{"at": i | None, "t0": s, "dur": s, "zoom": z, "x": fx, "y": fy}, ...]; the first key is the start."""
+    z, x, y = keys[0].get("zoom", 1.0), keys[0].get("x", 0.5), keys[0].get("y", 0.5)
+    for k_ in keys[1:]:
+        st = (ET(v, k_["at"], k_.get("t0", 0.0)) if k_.get("at") is not None else k_.get("t0", 0.0)) + k_.get("delay", 0.0)
+        u = ease(clamp((t - st) / max(k_.get("dur", 1.2), 0.01)))
+        # zoom moves in log space so a push-in feels even
+        z = math.exp(math.log(z) + (math.log(k_.get("zoom", z)) - math.log(z)) * u)
+        x += (k_.get("x", x) - x) * u; y += (k_.get("y", y) - y) * u
+    return z, x, y
+
+
+def _pop_layer(kind, spec, W, H, ss=False):
+    """Layer (full frame, transparent) for one pop-in element, drawn at 2x and cached (kept at 2x when ss)."""
+    key = (kind, repr(spec), W, H, ss)
     if key in _CACHE:
         return _CACHE[key]
     k = H / 1080 * SS
@@ -1893,7 +2052,8 @@ def _pop_layer(kind, spec, W, H):
         prop(p, spec["kind"], spec["x"], spec["y"], spec.get("s", 1.0), **{a: b for a, b in spec.items() if a not in ("kind", "x", "y", "s", "at")})
     elif kind == "person":
         person(p, spec["x"], spec.get("base", 0.93), spec.get("h", 0.5), spec.get("look", "host"), spec.get("pose", "idle"), spec.get("expr", "happy"), spec.get("hold"), spec.get("face", 1))
-    lay = lay.resize((W, H), Image.LANCZOS)
+    if not ss:
+        lay = lay.resize((W, H), Image.LANCZOS)
     bb = lay.getbbox() or (0, 0, 1, 1)
     out = (lay.crop(bb), bb)
     _CACHE[key] = out
@@ -1914,10 +2074,63 @@ def _paste_pop(frame, layer, bb, k):
     frame.alpha_composite(L, (int(cx - w / 2), int(cy - h / 2)))
 
 
+def _v_world(img, base, W, H, t, dur, v):
+    """Motion path: the set is kept at 2x, live elements are drawn on it every frame, the camera (optionally a key path)
+    crops the 2x world, and labels are pasted afterwards in screen space so they stay sharp and readable."""
+    world = base.info["ss"].copy()
+    k = H / 1080 * SS
+    pw = Pen(world, k)
+    pops = [("person", pe) for pe in v.get("people", []) if pe.get("at") is not None] + \
+           [("prop", pr) for pr in v.get("props", []) if pr.get("at") is not None and not _is_live(pr)]
+    for kind, spec in pops:
+        st = ET(v, spec["at"], 0.25)
+        kk = clamp((t - st) / 0.35)
+        if kk > 0:
+            layer, bb = _pop_layer(kind, spec, W, H, ss=True)
+            _paste_pop(world, layer, bb, kk)
+    for pe in v.get("people", []):
+        if _is_live(pe) and pe.get("at") is None:
+            a = _anim_kw(v, pe, t)
+            ph = pe.get("x", 0.5) * 7
+            bob = 0.005 * math.sin(t * 2.6 + ph)  # breathing
+            person(pw, a.get("x", 0.5), a.get("base", 0.93) + bob, a.get("h", 0.5) * (1 + 0.004 * math.sin(t * 2.6 + ph + 1)), pe.get("look", "host"),
+                   pe.get("pose", "idle"), pe.get("expr", "happy"), pe.get("hold"), pe.get("face", 1))
+    for pr in v.get("props", []):
+        if _is_live(pr):
+            a = _anim_kw(v, pr, t)
+            if a.get("show", 1.0) <= 0:
+                continue
+            prop(pw, pr["kind"], a.pop("x"), a.pop("y"), a.pop("s"), **a)
+    cam = v.get("cam", {})
+    if cam.get("keys"):
+        z, fx, fy = _cam_keys(v, cam["keys"], t)
+    else:
+        z0, z1 = 1.0, cam.get("zoom", 1.07)
+        mv = cam.get("move", "push")
+        u = ease(clamp(t / max(dur, 0.1)))
+        z = {"pull": z1 + (z0 - z1) * u, "still": z1}.get(mv, z0 + (z1 - z0) * u)
+        fx, fy = cam.get("x", 0.5), cam.get("y", 0.5)
+    WW, HH = world.size
+    cw, ch = WW / max(z, 1.0), HH / max(z, 1.0)
+    x0 = clamp(fx * WW - cw / 2, 0, WW - cw); y0 = clamp(fy * HH - ch / 2, 0, HH - ch)
+    canvas = world.resize((W, H), Image.BILINEAR, box=(x0, y0, x0 + cw, y0 + ch), reducing_gap=2.0)
+    for lb in lift_labels(v, W, H):
+        st = ET(v, lb["at"], 0.25) if lb.get("at") is not None else 0.25
+        kk = clamp((t - st) / 0.35)
+        if lb.get("until") is not None:
+            kk = min(kk, clamp((ET(v, lb["until"], 1e9) - t) / 0.25))
+        if kk > 0:
+            layer, bb = _pop_layer("label", lb, W, H)
+            _paste_pop(canvas, layer, bb, kk)
+    img.alpha_composite(canvas)
+
+
 def v_illo(img, d, T, W, H, t, dur, v):
     base = _static(v, W, H)
     if t == 0 or v.get("_check"):
         check_overlaps(v, base, W, H, v.get("_sid", ""))
+    if v.get("cam", {}).get("keys") or any(_is_live(pr) for pr in v.get("props", []) + v.get("people", [])):
+        return _v_world(img, base, W, H, t, dur, v)
     canvas = base.copy()
     if v.get("board"):
         bx = BOARD_BOX.get(v.get("set"), (0.3, 0.1, 0.9, 0.6))

@@ -25,6 +25,13 @@ His own pages could not be opened from this container. These points come from pu
   3. 2–3 fast proof beats, a hard cut every 2–4 s
   4. payoff (the answer)
   5. loop line that leads back into the first frame
+- **Motion, not slides (user feedback 2026-12-15):** every scene moves the whole time. Explain with an animated diagram, not a
+  sequence of still pictures:
+  - make props `live` and animate them with `anim` (panes slide apart, air flows, cracks grow, flakes settle, planes fly);
+  - move the camera with a `cam.keys` path (fly into the detail, then pull back out of the next scene: match cuts);
+  - keep the same diagram across scenes and continue its state, so the cut feels like one continuous shot;
+  - people are `live` (they breathe).
+  Reference: `runway-logic/shorts/09-window-hole/edit.json`.
 - **No outro**, no "subscribe" at the end; subscribing goes in the pinned comment. The last frame cuts straight into the first.
 - **Captions** are big and centred low. On-screen text is at most 6 words at a time.
 - **Series names** make each channel recognisable:
