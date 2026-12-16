@@ -118,25 +118,15 @@
     "props": [
      {
       "kind": "gassign",
-      "x": 0.6,
+      "x": 0.5,
       "y": 0.9,
       "live": true,
-      "s": 1.3,
+      "s": 1.5,
       "price": "0.18",
       "frac": ""
      }
     ],
-    "people": [
-     {
-      "x": 0.42,
-      "look": "host",
-      "pose": "point",
-      "expr": "happy",
-      "h": 0.6,
-      "base": 0.97,
-      "live": true
-     }
-    ],
+    "people": [],
     "labels": [],
     "at": [
      "station"
@@ -348,10 +338,10 @@
     "props": [
      {
       "kind": "gassign",
-      "x": 0.56,
+      "x": 0.5,
       "y": 0.9,
       "live": true,
-      "s": 1.1,
+      "s": 1.4,
       "price": "0.18",
       "frac": "9",
       "anim": [
@@ -365,17 +355,7 @@
       ]
      }
     ],
-    "people": [
-     {
-      "x": 0.4,
-      "look": "host",
-      "pose": "up",
-      "expr": "surprised",
-      "h": 0.5,
-      "base": 0.97,
-      "live": true
-     }
-    ],
+    "people": [],
     "labels": [],
     "at": [
      "expensive"
@@ -406,35 +386,45 @@
     "type": "illo",
     "set": "station",
     "zoom": 1.0,
-    "props": [],
-    "people": [
+    "props": [
      {
+      "kind": "gassign",
       "x": 0.5,
-      "look": "host",
-      "pose": "think",
-      "expr": "smirk",
-      "h": 0.6,
-      "base": 0.97,
-      "live": true
+      "y": 0.9,
+      "live": true,
+      "s": 1.4,
+      "price": "3.49",
+      "frac": "9"
      }
     ],
-    "labels": [],
+    "people": [],
+    "labels": [
+     {
+      "text": "hmm...",
+      "x": 0.5,
+      "y": 0.2,
+      "style": "item",
+      "size": 64,
+      "at": 0,
+      "rot": -5
+     }
+    ],
     "at": [
      "notice"
     ],
     "cam": {
      "keys": [
       {
-       "zoom": 1.6,
+       "zoom": 1.0,
        "x": 0.5,
-       "y": 0.45
+       "y": 0.5
       },
       {
        "t0": 0,
        "dur": 1.8,
-       "zoom": 1.2,
+       "zoom": 1.5,
        "x": 0.5,
-       "y": 0.5
+       "y": 0.62
       }
      ]
     }
@@ -453,7 +443,7 @@
       "x": 0.5,
       "y": 0.9,
       "live": true,
-      "s": 1.4,
+      "s": 1.2,
       "price": "3.49",
       "frac": "9",
       "label": "FEELS CHEAPER"
@@ -467,14 +457,14 @@
     "cam": {
      "keys": [
       {
-       "zoom": 1.3,
+       "zoom": 1.1,
        "x": 0.5,
        "y": 0.6
       },
       {
        "t0": 0,
        "dur": 2.8,
-       "zoom": 1.7,
+       "zoom": 1.45,
        "x": 0.5,
        "y": 0.62
       }
@@ -493,25 +483,15 @@
     "props": [
      {
       "kind": "gassign",
-      "x": 0.56,
+      "x": 0.5,
       "y": 0.9,
       "live": true,
-      "s": 1.0,
+      "s": 1.3,
       "price": "3.49",
       "frac": "9"
      }
     ],
-    "people": [
-     {
-      "x": 0.4,
-      "look": "host",
-      "pose": "hips",
-      "expr": "happy",
-      "h": 0.5,
-      "base": 0.97,
-      "live": true
-     }
-    ],
+    "people": [],
     "labels": [
      {
       "text": "everyone",

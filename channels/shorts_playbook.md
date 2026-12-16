@@ -37,16 +37,20 @@ His own pages could not be opened from this container. These points come from pu
   then the payoff line that loops back to the first shot. Each fix is one sourced fact. Rules:
   - a new shot every ~2 s (one scene per clause; `pad` ≤ 0.08); same world, new camera angle, camera always moving;
   - narration fast and deadpan (target 190–215 wpm), 2nd person from the first word;
-  - one recurring character per channel (the narrator, or a rival) with a fixed look;
+  - a narrator character is optional (user feedback 2026-12-16): in the full-bleed format Max/Juno are left out, because the
+    subject (window, sign, product) needs the whole frame and the story is told in 2nd person; use a character only when it is
+    the protagonist of the story (PTY's Kai) or does something the plot needs;
   - only tiny labels/counters on screen; the props carry the information.
 - **Setup-fails format (user feedback 2026-12-16, ref `knowledge/videos/blueprintoon_channel.md`):** the escalation story is told as
   "the usual setup fails, then we fix it": show the common setup, its concrete failure, one fix (a sourced fact), the next failure,
   the next fix, until the finished setup. On screen:
   - `"layout": "full"` (art fills the 9:16 frame; the headline shows only in the first 1.5 s and as the cover);
   - `"sub_style": "word"` (small white one-word captions);
-  - time chips per scene `"chip": "days later"` / `"chip": "rewind"` (⏩/⏪ top-left);
-  - in-world item labels (label style `"item"`, with `"angle"`), named after the part that was just added;
+  - time chips per scene `"skip": "days later"` / `"skip": "rewind: 1930s"` (⏩/⏪ top-left);
+  - in-world item labels (label style `"item"`, angle via `"rot"`), named after the part that was just added;
   - cover/first frame: 2 big words, yellow + white, over the subject;
+  - past scenes: `"tint": "sepia"` (works on live/camera scenes too);
+  - story-engine (PTY) shots in full layout: character `"scale"` ≈ 0.68, two characters at x 0.405 / 0.595, cam zoom ≤ 1.2;
   - title: a correction with a trigger word (NEVER / NOT / NEEDS / ACTUALLY) and one specific visual detail.
 - **No outro**, no "subscribe" at the end; subscribing goes in the pinned comment. The last frame cuts straight into the first.
 - **Captions** are big and centred low. On-screen text is at most 6 words at a time.

@@ -1,10 +1,10 @@
 # Short 09-window-hole: upload sheet (YouTube Studio / mobile app)
-Series: **Plane Secrets** · idea score 15/15 (`../../shorts_ideas.json`)
+Series: **Plane Secrets** · idea score 15/15 (`../../shorts_ideas.json`) · format: setup-fails, full-bleed (see `../../shorts_playbook.md` §2)
 
-## Title (≤ 60 chars, the question itself)
-- A: Why Is There a Tiny Hole in Airplane Windows?
-- B: The Tiny Hole in Your Plane Window Is On Purpose
-- C: What That Little Hole in the Airplane Window Does
+## Title (≤ 60 chars, correction hook)
+- A: Your Plane Window Has a Hole. It's NOT Broken.
+- B: That Tiny Hole in Your Plane Window Is NOT a Defect
+- C: Why Plane Windows NEED a Tiny Hole
 
 ## Thumbnail
 Cover frame: `build/cover.jpg` (Shorts: pick it in the YouTube app when uploading).

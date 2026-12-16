@@ -1,10 +1,10 @@
 # Short 07-gas-nine-tenths: upload sheet (YouTube Studio / mobile app)
-Series: **Why It Costs That** · idea from `../../shorts_ideas.json`
+Series: **Why It Costs That** · idea from `../../shorts_ideas.json` · format: setup-fails, full-bleed (see `../../shorts_playbook.md` §2)
 
-## Title (≤ 60 chars, the question itself)
-- A: Why Gas Prices End in 9/10 of a Cent
-- B: The Tiny 9 on Every Gas Sign, Explained
-- C: Why Is There a 9/10 on Gas Prices?
+## Title (≤ 60 chars, correction hook)
+- A: That Tiny 9 on Gas Prices Is NOT a Typo
+- B: Gas Prices NEVER Round Up. Here's Why.
+- C: Why Every Gas Price Ends in a Tiny 9
 
 ## Thumbnail
 Cover frame: `build/cover.jpg` (Shorts: pick it in the YouTube app when uploading).

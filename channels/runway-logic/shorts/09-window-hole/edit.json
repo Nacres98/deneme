@@ -689,10 +689,10 @@
     "props": [
      {
       "kind": "window",
-      "x": 0.6,
+      "x": 0.5,
       "y": 0.42,
       "live": true,
-      "h": 0.52,
+      "h": 0.6,
       "anim": [
        {
         "at": 0,
@@ -704,21 +704,11 @@
       ]
      }
     ],
-    "people": [
-     {
-      "x": 0.38,
-      "look": "juno",
-      "pose": "point",
-      "expr": "happy",
-      "h": 0.62,
-      "base": 0.98,
-      "live": true
-     }
-    ],
+    "people": [],
     "labels": [
      {
       "text": "look for it",
-      "x": 0.56,
+      "x": 0.5,
       "y": 0.16,
       "style": "item",
       "size": 44,

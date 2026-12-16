@@ -1,10 +1,10 @@
 # Short 01-shadow: upload sheet (YouTube Studio / mobile app)
-Series: **What If YOU…** · idea from `../../shorts_ideas.json`
+Series: **What If YOU…** · idea from `../../shorts_ideas.json` · format: setup-fails, full-bleed (see `../../shorts_playbook.md` §2)
 
-## Title (≤ 60 chars, the question itself)
-- A: What If Your Shadow Waved at You?
-- B: Your Shadow Waved. You Didn't.
-- C: What If Your Shadow Tried to Warn You?
+## Title (≤ 60 chars, correction hook)
+- A: Your Shadow Waved at You. Do NOT Ignore It.
+- B: What If Your Shadow Waved at You?
+- C: Your Shadow Knows Something You Forgot
 
 ## Thumbnail
 Cover frame: `build/cover.jpg` (Shorts: pick it in the YouTube app when uploading).
@@ -13,7 +13,7 @@ Cover frame: `build/cover.jpg` (Shorts: pick it in the YouTube app when uploadin
 ```
 What if your shadow waved at you... and you didn't move? All day it keeps pointing, and the twist is sweeter than you think. An original animated "What If YOU…" story; every character is made up.
 
-Plot Twist You: a 45-second story where YOU are the main character, with a twist at the end.
+Plot Twist You: a short story where YOU are the main character, with a twist at the end.
 
 #whatif #story #animation
 ```
