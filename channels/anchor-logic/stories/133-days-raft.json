@@ -1,0 +1,96 @@
+{
+ "id": "133-days-raft",
+ "title": "Alone on a Raft for 133 Days",
+ "format": "story",
+ "signal": [
+  "https://www.guinnessworldrecords.com/world-records/longest-time-adrift-at-sea-alone"
+ ],
+ "character": "Poon Lim, a ship's steward (simple drawn figure, no likeness)",
+ "hook": "In 1942, a ship's steward ended up alone on a raft in the Atlantic.",
+ "beats": [
+  {
+   "text": "In 1942, a ship's steward ended up alone on a raft in the Atlantic.",
+   "visual": "ocean: tiny raft, one figure | METER DAY 1",
+   "fact": 0
+  },
+  {
+   "text": "His ship had been sunk in the war, and his food and water wouldn't last.",
+   "visual": "rewind: ship silhouette sinks (no gore); raft tin empties",
+   "fact": 0
+  },
+  {
+   "text": "So how long can one man last out there?",
+   "visual": "ASK HOW LONG? | raft alone, sun"
+  },
+  {
+   "text": "First, when the food ran out, he made a hook and caught fish.",
+   "visual": "STEP 1 fish | line from raft",
+   "fact": 1
+  },
+  {
+   "text": "Then he caught rainwater in the canvas of his life jacket.",
+   "visual": "STEP 2 rain | rain cloud over raft",
+   "fact": 1
+  },
+  {
+   "text": "But ships passed him, and none of them stopped.",
+   "visual": "ship crosses horizon, keeps going",
+   "fact": 1
+  },
+  {
+   "text": "Still, he kept counting the days.",
+   "visual": "STEP 3 count | tally marks | METER DAY 100"
+  },
+  {
+   "text": "Then, after 133 days, three fishermen found him off Brazil.",
+   "visual": "small boat reaches raft | METER DAY 133",
+   "fact": 0
+  },
+  {
+   "text": "That's still the record for the longest time adrift alone on a raft.",
+   "visual": "record stamp",
+   "fact": 2
+  },
+  {
+   "text": "And he did it on a raft about eight feet wide.",
+   "visual": "pull back to the same tiny raft = first picture",
+   "fact": 3
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Poon Lim, steward on SS Benlomond (sunk by U-172, 23 Nov 1942), adrift alone 133 days; rescued by three Brazilian fishermen on 5 Apr 1943",
+   "label": "confirmed",
+   "url": "https://www.guinnessworldrecords.com/world-records/longest-time-adrift-at-sea-alone"
+  },
+  {
+   "claim": "Made a fishing hook, caught rainwater with his life-jacket canvas; ships and a patrol plane passed without picking him up",
+   "label": "reported",
+   "url": "https://en.wikipedia.org/wiki/Poon_Lim"
+  },
+  {
+   "claim": "Guinness: longest time adrift at sea alone on a raft, 133 days",
+   "label": "confirmed",
+   "url": "https://www.guinnessworldrecords.com/world-records/longest-time-adrift-at-sea-alone"
+  },
+  {
+   "claim": "Raft about 8 ft square",
+   "label": "reported",
+   "url": "https://en.wikipedia.org/wiki/Poon_Lim"
+  }
+ ],
+ "payoff": "That's still the record for the longest time adrift alone on a raft.",
+ "loop": "And he did it on a raft about eight feet wide.",
+ "loops": [
+  "how long can he last? -> food/water tricks",
+  "will someone see him? -> ships pass",
+  "will he be found? -> day 133"
+ ],
+ "score": {
+  "curiosity": 5,
+  "visual": 4,
+  "facts": 4,
+  "us": 3
+ },
+ "skeleton": "2026-12-16: dopamine loop chain (risk -> big question -> twist -> re-hook), knowledge/videos/ig_dopamin_reel.md"
+}

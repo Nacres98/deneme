@@ -1,0 +1,98 @@
+{
+ "id": "gimli-glider",
+ "title": "This Jet Ran Out of Fuel at 41,000 Feet",
+ "format": "story",
+ "signal": [
+  "https://www.faa.gov/lessonslearned/transportairplane/accidents/CGAUN"
+ ],
+ "character": "the captain who flew gliders for fun (simple drawn pilot) + the jet with a face",
+ "hook": "In 1983, a brand-new jet ran out of fuel at forty-one thousand feet.",
+ "beats": [
+  {
+   "text": "In 1983, a brand-new jet ran out of fuel at forty-one thousand feet.",
+   "visual": "high sky: jet(shock), fuel gauge drops | METER FUEL 0",
+   "fact": 0
+  },
+  {
+   "text": "Both engines stopped, over Canada, with the nearest big airport too far away.",
+   "visual": "map: jet, big airport out of glide circle",
+   "fact": 1
+  },
+  {
+   "text": "So can a jet airliner glide all the way to a landing?",
+   "visual": "ASK CAN IT GLIDE? | silent jet"
+  },
+  {
+   "text": "Here's the twist: the captain flew gliders for fun.",
+   "visual": "STEP 1 glider pilot | pilot(happy), little glider",
+   "fact": 1
+  },
+  {
+   "text": "And the first officer knew an old air force base nearby, at Gimli.",
+   "visual": "STEP 2 old base | map pin",
+   "fact": 1
+  },
+  {
+   "text": "But the base was closed, and that day, it was hosting drag races.",
+   "visual": "runway with race cars, people",
+   "fact": 1
+  },
+  {
+   "text": "So the captain slipped the jet sideways to lose height fast.",
+   "visual": "STEP 3 slip | jet tilts, descends",
+   "fact": 2
+  },
+  {
+   "text": "It landed, and no one on board died.",
+   "visual": "jet stops near the cars; people run clear",
+   "fact": 1
+  },
+  {
+   "text": "And the cause? The fuel was worked out in pounds instead of kilograms.",
+   "visual": "fuel slip: lb vs kg",
+   "fact": 3
+  },
+  {
+   "text": "So the jet took off with about half the fuel it needed.",
+   "visual": "gauge half, back up to cruise = first picture",
+   "fact": 3
+  }
+ ],
+ "facts": [
+  {
+   "claim": "23 Jul 1983, Boeing 767 C-GAUN: fuel exhaustion at 41,000 ft; power-off landing at decommissioned RCAF Gimli",
+   "label": "confirmed",
+   "url": "https://www.faa.gov/lessonslearned/transportairplane/accidents/CGAUN"
+  },
+  {
+   "claim": "Captain an experienced glider pilot; first officer had served at Gimli; base hosting drag races that day; nobody killed",
+   "label": "reported",
+   "url": "https://www.cbc.ca/archives/when-a-metric-mix-up-led-to-the-gimli-glider-emergency-1.4754039"
+  },
+  {
+   "claim": "Captain used a sideslip to lose height on final",
+   "label": "reported",
+   "url": "https://www.aopa.org/news-and-media/all-news/2000/july/pilot/the-gimli-glider"
+  },
+  {
+   "claim": "Fuel worked out with 1.77 lb/L instead of 0.8 kg/L, so about half the fuel needed",
+   "label": "reported",
+   "url": "https://www.cbc.ca/archives/when-a-metric-mix-up-led-to-the-gimli-glider-emergency-1.4754039"
+  }
+ ],
+ "payoff": "And the cause? The fuel was worked out in pounds instead of kilograms.",
+ "loop": "So the jet took off with about half the fuel it needed.",
+ "loops": [
+  "can it glide? -> glider pilot",
+  "where? -> old base",
+  "drag races on the runway! -> landed",
+  "why no fuel? -> pounds vs kilograms"
+ ],
+ "score": {
+  "curiosity": 5,
+  "visual": 5,
+  "facts": 4,
+  "us": 4
+ },
+ "skeleton": "2026-12-16: dopamine loop chain (risk -> big question -> twist -> re-hook), knowledge/videos/ig_dopamin_reel.md"
+}

@@ -1,0 +1,96 @@
+{
+ "id": "rubber-ducks",
+ "title": "29,000 Bath Toys Fell Into the Ocean",
+ "format": "story",
+ "signal": [
+  "https://hub.jhu.edu/magazine/2021/summer/rubber-duckies-ocean/"
+ ],
+ "character": "one yellow bath duck (face), followed across the Pacific",
+ "hook": "In 1992, a storm knocked a shipping container into the Pacific.",
+ "beats": [
+  {
+   "text": "In 1992, a storm knocked a shipping container into the Pacific.",
+   "visual": "night storm: container ship, one box falls",
+   "fact": 0
+  },
+  {
+   "text": "Inside were about twenty-nine thousand bath toys, like this little duck.",
+   "visual": "box bursts: toys pour out; zoom on one duck(shock) | METER ADRIFT ~29,000",
+   "fact": 0
+  },
+  {
+   "text": "So where does a bath duck go when the whole ocean is its bathtub?",
+   "visual": "ASK WHERE WILL IT GO? | duck alone on big swell"
+  },
+  {
+   "text": "You'd think it sinks, or washes up nearby.",
+   "visual": "duck bobs; ghost arrow to a near shore"
+  },
+  {
+   "text": "But an oceanographer asked beachcombers to report every toy they found.",
+   "visual": "map: dots appear along coasts",
+   "fact": 1
+  },
+  {
+   "text": "About ten months later, the first ones hit the beaches of Alaska.",
+   "visual": "STEP 1 Alaska | duck(happy) on a beach",
+   "fact": 1
+  },
+  {
+   "text": "That's what made them useful: they showed how the surface currents really move.",
+   "visual": "map: arrows of a big current loop light up",
+   "fact": 2
+  },
+  {
+   "text": "Some kept riding a giant loop of current around the North Pacific.",
+   "visual": "STEP 2 loop | duck circles the map",
+   "fact": 2
+  },
+  {
+   "text": "And for years, people kept finding them, far from where they fell.",
+   "visual": "STEP 3 years | faded duck, calendar pages fly",
+   "fact": 3
+  },
+  {
+   "text": "So a little bath duck helped scientists map the ocean.",
+   "visual": "duck(happy) on the map = first picture's sea",
+   "fact": 2
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Jan 1992: a container lost in a North Pacific storm released ~28,800 plastic bath toys (Friendly Floatees)",
+   "label": "reported",
+   "url": "https://hub.jhu.edu/magazine/2021/summer/rubber-duckies-ocean/"
+  },
+  {
+   "claim": "Oceanographer Curtis Ebbesmeyer asked beachcombers to report finds; first toys reached Alaska about 10 months later",
+   "label": "reported",
+   "url": "https://hub.jhu.edu/magazine/2021/summer/rubber-duckies-ocean/"
+  },
+  {
+   "claim": "NOAA's surface-current model (James Ingraham, NOAA Alaska Fisheries Science Center) predicted their drift; some circled the Subarctic Gyre",
+   "label": "reported",
+   "url": "https://www.cbsnews.com/news/rubber-duckies-map-the-world"
+  },
+  {
+   "claim": "Toys kept being found for years afterwards (some reported in Europe later; counts disputed)",
+   "label": "reported",
+   "url": "https://en.wikipedia.org/wiki/Friendly_Floatees_spill"
+  }
+ ],
+ "payoff": "And for years, people kept finding them, far from where they fell.",
+ "loop": "So a little bath duck helped scientists map the ocean.",
+ "loops": [
+  "where will it go? -> Alaska",
+  "why does that matter? -> currents",
+  "where did the rest go? -> years later"
+ ],
+ "score": {
+  "curiosity": 5,
+  "visual": 5,
+  "facts": 3,
+  "us": 4
+ },
+ "skeleton": "2026-12-16: dopamine loop chain (risk -> big question -> twist -> re-hook), knowledge/videos/ig_dopamin_reel.md"
+}

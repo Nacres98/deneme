@@ -1,0 +1,101 @@
+{
+ "id": "hudson",
+ "title": "No Engines Over New York. 3 Minutes.",
+ "format": "story",
+ "signal": [
+  "https://www.ntsb.gov/investigations/pages/DCA09MA026.aspx"
+ ],
+ "character": "the captain (simple drawn pilot, no likeness) + the jet with a face",
+ "hook": "Right after takeoff from New York, a flock of birds hit both engines.",
+ "beats": [
+  {
+   "text": "Right after takeoff from New York, a flock of birds hit both engines.",
+   "visual": "sky: jet(shock), geese, puffs | METER ENGINES 2 -> 0",
+   "fact": 0
+  },
+  {
+   "text": "Now 155 people were on board, and the jet was less than three thousand feet up.",
+   "visual": "cabin rows / altimeter 2,800 ft",
+   "fact": 0
+  },
+  {
+   "text": "So where do you land a jet with no engines over New York City?",
+   "visual": "ASK WHERE DO YOU LAND? | city below"
+  },
+  {
+   "text": "The captain had only minutes to choose.",
+   "visual": "cockpit: pilot(worried), clock ticks",
+   "fact": 1
+  },
+  {
+   "text": "First, back to the airport? He judged they couldn't reach it.",
+   "visual": "STEP 1 airport | route line falls short",
+   "fact": 2
+  },
+  {
+   "text": "Then another airport? Also too far.",
+   "visual": "STEP 2 airport | second line falls short",
+   "fact": 2
+  },
+  {
+   "text": "So he picked the only open stretch left: the Hudson River.",
+   "visual": "STEP 3 river | river lights up",
+   "fact": 2
+  },
+  {
+   "text": "About three and a half minutes after the birds, the jet touched the water.",
+   "visual": "jet(worried) skims onto river, spray",
+   "fact": 1
+  },
+  {
+   "text": "Then ferries reached them within minutes.",
+   "visual": "ferries arrive, people on the wings",
+   "fact": 3
+  },
+  {
+   "text": "And all 155 people survived.",
+   "visual": "METER ON BOARD 155 SAFE | jet(happy) floating",
+   "fact": 0
+  },
+  {
+   "text": "That's why it's still called the Miracle on the Hudson.",
+   "visual": "pull back: same city skyline = first picture"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "15 Jan 2009: ingestion of large birds into both engines, almost total loss of thrust, ditching on the Hudson; all 155 survived",
+   "label": "confirmed",
+   "url": "https://www.ntsb.gov/investigations/pages/DCA09MA026.aspx"
+  },
+  {
+   "claim": "Touched down about 3.5 minutes after the bird encounter",
+   "label": "confirmed",
+   "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/N160US"
+  },
+  {
+   "claim": "Captain judged LaGuardia and Teterboro out of reach; NTSB affirmed ditching as the right choice given real-world factors",
+   "label": "confirmed",
+   "url": "https://www.ntsb.gov/investigations/pages/DCA09MA026.aspx"
+  },
+  {
+   "claim": "First ferry reached the plane within about 3 minutes",
+   "label": "confirmed",
+   "url": "https://www.ntsb.gov/investigations/pages/DCA09MA026.aspx"
+  }
+ ],
+ "payoff": "And all 155 people survived.",
+ "loop": "That's why it's still called the Miracle on the Hudson.",
+ "loops": [
+  "where do you land? -> airports ruled out",
+  "the river? -> touchdown",
+  "will they get out? -> ferries, 155 safe"
+ ],
+ "score": {
+  "curiosity": 5,
+  "visual": 5,
+  "facts": 5,
+  "us": 5
+ },
+ "skeleton": "2026-12-16: dopamine loop chain (risk -> big question -> twist -> re-hook), knowledge/videos/ig_dopamin_reel.md"
+}

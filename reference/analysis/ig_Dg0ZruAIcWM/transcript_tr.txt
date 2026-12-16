@@ -1,0 +1,21 @@
+[  0.0-  3.6] Cloud artık senin yerine, izleyicine videonu sonuna kadar izletiyor.
+[  3.6-  4.8] Sonuna kadar mı?
+[  4.8-  6.2] Adı Dopamin Döngüsü
+[  6.2-  9.8] Beyin sonucu belirsiz olan şeyde en çok dopamini salgılıyor.
+[  9.8- 11.6] Kumarhaneler de bunu kullanıyor.
+[ 11.6- 12.6] 1. Rizk
+[ 12.6- 14.1] Tutulacak bir karakter
+[ 14.1- 16.3] Kaybedilecek bir şey ve aciliyet.
+[ 16.3- 17.7] 2. Büyük soru
+[ 17.7- 20.0] İzleyicinin kafasına tek bir soru bırak.
+[ 20.0- 21.0] Başaracak mı?
+[ 21.0- 22.3] Beğendin bile değil mi?
+[ 22.3- 23.6] 3. Ters köşe
+[ 23.6- 24.6] A'yı beklet
+[ 24.6- 25.6] B'yi göster
+[ 25.6- 27.2] 4. Yeniden kanca
+[ 27.2- 29.4] Bir döngü kapanırken yenisini aç
+[ 29.5- 31.6] İyi hikayeler, tek döngü kurar.
+[ 31.6- 34.0] Harikaları, döngüleri ardarda dizer.
+[ 34.0- 37.4] Bu 4 adımı her senaryoya uygulayan sikili istiyorsan
+[ 37.4- 41.5] takip et, beğen, yorumlara loop, yaz, bildirimle gelsin.

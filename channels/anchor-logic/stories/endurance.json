@@ -1,0 +1,108 @@
+{
+ "id": "endurance",
+ "title": "28 Men, No Ship, 800 Miles of Ocean",
+ "format": "story",
+ "signal": [
+  "https://www.nationalgeographic.com/magazine/article/endurance-shackleton-ship-found-off-antarctic-coast"
+ ],
+ "character": "Shackleton's crew (28 men), told as one group; the ship has a face",
+ "hook": "In 1915, twenty-eight men watched the ice crush their ship.",
+ "beats": [
+  {
+   "text": "In 1915, twenty-eight men watched the ice crush their ship.",
+   "visual": "ocean ice: ship(shock) squeezed by ice floes | METER MEN 28",
+   "fact": 0
+  },
+  {
+   "text": "Now they were stranded in Antarctica, with no way to call for help.",
+   "visual": "pan out: tiny tents on endless ice",
+   "fact": 0
+  },
+  {
+   "text": "So could all twenty-eight make it home?",
+   "visual": "ASK WILL THEY MAKE IT? | tents on ice"
+  },
+  {
+   "text": "First, the ice broke up, and they rowed their lifeboats to a tiny island.",
+   "visual": "STEP 1 island | 3 lifeboats to a rock",
+   "fact": 1
+  },
+  {
+   "text": "But the nearest help was about eight hundred miles away, across open ocean.",
+   "visual": "map pan: island -> far whaling station, dotted line",
+   "fact": 1
+  },
+  {
+   "text": "So their leader, Shackleton, and five men sailed there in a 22-foot boat.",
+   "visual": "STEP 2 boat | tiny boat on huge waves",
+   "fact": 1
+  },
+  {
+   "text": "They made it, but on the wrong side of the island.",
+   "visual": "boat lands; mountains between it and the station",
+   "fact": 2
+  },
+  {
+   "text": "Then they crossed its mountains on foot to a whaling station.",
+   "visual": "STEP 3 mountains | 3 figures over a ridge",
+   "fact": 2
+  },
+  {
+   "text": "And it still took four tries to reach the men left behind.",
+   "visual": "rescue ship vs pack ice x3, 4th gets through",
+   "fact": 3
+  },
+  {
+   "text": "In August 1916, every one of the twenty-eight was alive.",
+   "visual": "METER MEN 28 | crowd waves from the island",
+   "fact": 3
+  },
+  {
+   "text": "And their ship? Found in 2022, almost two miles deep, still upright.",
+   "visual": "dive to seabed: same ship(sleepy) upright = first picture",
+   "fact": 4
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Endurance trapped and crushed by Weddell Sea ice (1915); 28 men",
+   "label": "reported",
+   "url": "https://noc.ac.uk/news/sir-ernest-shackletons-ship-endurance-discovered"
+  },
+  {
+   "claim": "Shackleton and 5 men sailed the 22-ft James Caird ~800 miles from Elephant Island to South Georgia (24 Apr - 10 May 1916)",
+   "label": "reported",
+   "url": "https://www.amnh.org/learn-teach/curriculum-collections/antarctica/exploration/the-voyage-of-the-james-caird"
+  },
+  {
+   "claim": "Landed on South Georgia's south coast, crossed the island's mountains to the whaling station",
+   "label": "reported",
+   "url": "https://www.amnh.org/learn-teach/curriculum-collections/antarctica/exploration/the-voyage-of-the-james-caird"
+  },
+  {
+   "claim": "Three rescue attempts failed in pack ice; the Yelcho reached Elephant Island on 30 Aug 1916; no lives lost from the Endurance party",
+   "label": "reported",
+   "url": "https://en.wikipedia.org/wiki/Voyage_of_the_James_Caird"
+  },
+  {
+   "claim": "Wreck found March 2022 at 3,008 m (9,869 ft, ~1.9 mi), upright and intact (Falklands Maritime Heritage Trust)",
+   "label": "reported",
+   "url": "https://www.nationalgeographic.com/magazine/article/endurance-shackleton-ship-found-off-antarctic-coast"
+  }
+ ],
+ "payoff": "In August 1916, every one of the twenty-eight was alive.",
+ "loop": "And their ship? Found in 2022, almost two miles deep, still upright.",
+ "loops": [
+  "will they get off the ice? -> island",
+  "can 6 men cross 800 miles? -> wrong side",
+  "will the rescue reach them? -> 4th try",
+  "what happened to the ship? -> found 2022"
+ ],
+ "score": {
+  "curiosity": 5,
+  "visual": 5,
+  "facts": 4,
+  "us": 4
+ },
+ "skeleton": "2026-12-16: dopamine loop chain (risk -> big question -> twist -> re-hook), knowledge/videos/ig_dopamin_reel.md"
+}

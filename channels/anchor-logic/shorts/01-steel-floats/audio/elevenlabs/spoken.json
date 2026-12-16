@@ -1,10 +1,12 @@
 {
- "s01": "How does a ship made of steel float?|el|ZnK8QixO3gwLqbwIh5NX|eleven_multilingual_v2|1.08",
- "s02": "Drop a steel block in the water, and it sinks.|el|ZnK8QixO3gwLqbwIh5NX|eleven_multilingual_v2|1.08",
- "s03": "Because steel is about eight times heavier than water.|el|ZnK8QixO3gwLqbwIh5NX|eleven_multilingual_v2|1.08",
- "s04": "So the trick is the shape: a hollow hull, full of air.|el|ZnK8QixO3gwLqbwIh5NX|eleven_multilingual_v2|1.08",
- "s05": "It pushes water aside, and that water pushes back up.|el|ZnK8QixO3gwLqbwIh5NX|eleven_multilingual_v2|1.08",
- "s06": "So it sinks only until that push equals its weight.|el|ZnK8QixO3gwLqbwIh5NX|eleven_multilingual_v2|1.08",
- "s07": "That's why cargo just makes it sit lower.|el|ZnK8QixO3gwLqbwIh5NX|eleven_multilingual_v2|1.08",
- "s08": "But fill the hull with water, and it's a steel block again.|el|ZnK8QixO3gwLqbwIh5NX|eleven_multilingual_v2|1.08"
+ "s01": "This ship is built from steel, and steel sinks.|el|ZnK8QixO3gwLqbwIh5NX|eleven_multilingual_v2|1.08",
+ "s02": "So when it hits the water, will it float?|el|ZnK8QixO3gwLqbwIh5NX|eleven_multilingual_v2|1.08",
+ "s03": "You'd think no: drop a steel block in, and it goes straight down.|el|ZnK8QixO3gwLqbwIh5NX|eleven_multilingual_v2|1.08",
+ "s04": "Because steel is about eight times heavier than water.|el|ZnK8QixO3gwLqbwIh5NX|eleven_multilingual_v2|1.08",
+ "s05": "But the ship floats, and the trick takes three steps.|el|ZnK8QixO3gwLqbwIh5NX|eleven_multilingual_v2|1.08",
+ "s06": "One: the hull is hollow, so it's mostly air.|el|ZnK8QixO3gwLqbwIh5NX|eleven_multilingual_v2|1.08",
+ "s07": "Two: it pushes water aside, and that water pushes back up.|el|ZnK8QixO3gwLqbwIh5NX|eleven_multilingual_v2|1.08",
+ "s08": "Three: it sinks only until that push equals its weight.|el|ZnK8QixO3gwLqbwIh5NX|eleven_multilingual_v2|1.08",
+ "s09": "That's why cargo just makes it sit lower.|el|ZnK8QixO3gwLqbwIh5NX|eleven_multilingual_v2|1.08",
+ "s10": "But fill the hull with water, and it's a steel block again.|el|ZnK8QixO3gwLqbwIh5NX|eleven_multilingual_v2|1.08"
 }

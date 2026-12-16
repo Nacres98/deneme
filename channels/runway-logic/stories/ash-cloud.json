@@ -1,0 +1,92 @@
+{
+ "id": "ash-cloud",
+ "title": "All Four Engines Failed. Then They Came Back.",
+ "format": "story",
+ "signal": [
+  "https://geolsoc.org.uk/flight9"
+ ],
+ "character": "the captain (simple drawn pilot) + a four-engine jet with a face",
+ "hook": "In 1982, a jumbo jet was flying at night over Indonesia.",
+ "beats": [
+  {
+   "text": "In 1982, a jumbo jet was flying at night over Indonesia.",
+   "visual": "night sky: 4-engine jet(happy) | METER ENGINES 4",
+   "fact": 0
+  },
+  {
+   "text": "Then, one after another, all four engines failed.",
+   "visual": "engines go dark one by one | METER ENGINES 0",
+   "fact": 0
+  },
+  {
+   "text": "And the captain calmly told passengers they had a small problem.",
+   "visual": "cabin speaker, worried faces",
+   "fact": 1
+  },
+  {
+   "text": "So could they get even one engine back?",
+   "visual": "ASK WILL THEY RESTART? | silent jet gliding"
+  },
+  {
+   "text": "But nobody knew why they'd stopped: the weather radar showed nothing.",
+   "visual": "radar screen, empty",
+   "fact": 2
+  },
+  {
+   "text": "Because it was volcanic ash, from an eruption nearby.",
+   "visual": "STEP 1 ash | volcano far below, dark cloud",
+   "fact": 0
+  },
+  {
+   "text": "The ash melted inside the engines and choked them.",
+   "visual": "STEP 2 melt | cutaway: glowing glass in engine",
+   "fact": 2
+  },
+  {
+   "text": "Then, as they glided down into colder air, it hardened and broke away.",
+   "visual": "STEP 3 cool | crust cracks off",
+   "fact": 2
+  },
+  {
+   "text": "So, one by one, all four engines came back.",
+   "visual": "engines light up | METER ENGINES 4",
+   "fact": 0
+  },
+  {
+   "text": "And the jet landed safely, with no one hurt.",
+   "visual": "landing at night, same jet(happy) = first picture",
+   "fact": 0
+  }
+ ],
+ "facts": [
+  {
+   "claim": "24 Jun 1982, a 747 flew into ash from Mount Galunggung; all four engines failed, later restarted; landed safely, no injuries",
+   "label": "reported",
+   "url": "https://geolsoc.org.uk/flight9"
+  },
+  {
+   "claim": "Captain Eric Moody's 'small problem' announcement (passenger recollection)",
+   "label": "reported",
+   "url": "https://www.rnz.co.nz/news/national/469560/forty-years-on-passengers-remember-aviation-miracle-after-mt-galunggung-eruption"
+  },
+  {
+   "claim": "Ash not seen on weather radar; ash melted in the hot engines and solidified, then broke away as the jet descended into colder air",
+   "label": "reported",
+   "url": "https://geolsoc.org.uk/flight9"
+  }
+ ],
+ "payoff": "So, one by one, all four engines came back.",
+ "loop": "And the jet landed safely, with no one hurt.",
+ "loops": [
+  "will they restart? -> why did they stop",
+  "ash! -> how do they get rid of it",
+  "engines back -> landed"
+ ],
+ "score": {
+  "curiosity": 5,
+  "visual": 5,
+  "facts": 4,
+  "us": 3
+ },
+ "skeleton": "2026-12-16: dopamine loop chain (risk -> big question -> twist -> re-hook), knowledge/videos/ig_dopamin_reel.md"
+}
