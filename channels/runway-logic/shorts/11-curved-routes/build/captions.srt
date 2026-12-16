@@ -1,91 +1,91 @@
 1
-00:00:00,100 --> 00:00:01,720
+00:00:00,100 --> 00:00:02,280
 You're flying from Tokyo to New York.
 
 2
-00:00:01,933 --> 00:00:03,854
+00:00:02,668 --> 00:00:05,067
 Easy, draw a straight line on the map.
 
 3
-00:00:04,075 --> 00:00:05,575
+00:00:05,514 --> 00:00:07,594
 But that straight line is the long way.
 
 4
-00:00:05,756 --> 00:00:06,916
+00:00:07,988 --> 00:00:09,408
 Because the Earth isn't flat.
 
 5
-00:00:07,198 --> 00:00:09,239
-Flat maps stretch everything near the poles.
+00:00:09,907 --> 00:00:12,666
+Flat maps, stretch everything near the poles.
 
 6
-00:00:09,561 --> 00:00:11,041
+00:00:13,217 --> 00:00:14,676
 So you grab a globe and a piece
 
 7
-00:00:11,041 --> 00:00:11,521
+00:00:14,676 --> 00:00:15,197
 of string.
 
 8
-00:00:11,739 --> 00:00:13,499
+00:00:15,646 --> 00:00:17,525
 Stretch it tight between the two cities.
 
 9
-00:00:13,808 --> 00:00:15,388
+00:00:18,027 --> 00:00:19,647
 and it bends up toward the North Pole.
 
 10
-00:00:15,621 --> 00:00:17,602
+00:00:20,085 --> 00:00:22,425
 That's a great circle, the shortest path on
 
 11
-00:00:17,602 --> 00:00:17,902
+00:00:22,425 --> 00:00:22,765
 a ball.
 
 12
-00:00:18,085 --> 00:00:19,225
-Put it back on the flat map
+00:00:23,489 --> 00:00:24,728
+Put it back on the flat map.
 
 13
-00:00:19,475 --> 00:00:21,035
-and the shortest path looks like a giant
+00:00:25,266 --> 00:00:27,146
+And the shortest path looks like a giant
 
 14
-00:00:21,035 --> 00:00:21,375
+00:00:27,146 --> 00:00:27,567
 curve.
 
 15
-00:00:21,699 --> 00:00:22,939
+00:00:28,067 --> 00:00:29,487
 Then the jet stream shows up.
 
 16
-00:00:23,100 --> 00:00:25,179
+00:00:29,844 --> 00:00:31,904
 Flying east, you bend the route to ride
 
 17
-00:00:25,179 --> 00:00:25,380
+00:00:31,904 --> 00:00:32,144
 it.
 
 18
-00:00:25,538 --> 00:00:27,757
-Some airspace is closed, so you bend around
+00:00:32,506 --> 00:00:33,846
+Some airspace is closed.
 
 19
-00:00:27,757 --> 00:00:28,257
-that too.
+00:00:34,625 --> 00:00:36,346
+So you bend around that too.
 
 20
-00:00:28,478 --> 00:00:30,118
-Now your route looks nothing like a straight
+00:00:36,792 --> 00:00:39,572
+And now, your route looks nothing like a
 
 21
-00:00:30,118 --> 00:00:30,419
-line
+00:00:39,572 --> 00:00:40,212
+straight line.
 
 22
-00:00:30,609 --> 00:00:31,849
+00:00:40,706 --> 00:00:42,146
 But it's the fastest way there.
 
 23
-00:00:32,201 --> 00:00:33,780
+00:00:42,576 --> 00:00:44,317
 Next flight, watch the map.

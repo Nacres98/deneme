@@ -75,7 +75,7 @@
      {
       "kind": "jet",
       "x": 0.47,
-      "y": 0.66,
+      "y": 0.55,
       "live": true,
       "s": 1.1,
       "face": "worried",
@@ -129,7 +129,7 @@
      {
       "kind": "jet",
       "x": 0.47,
-      "y": 0.66,
+      "y": 0.55,
       "live": true,
       "s": 1.1,
       "face": "worried",
@@ -143,7 +143,7 @@
      {
       "text": "~1x a year",
       "x": 0.5,
-      "y": 0.5,
+      "y": 0.64,
       "style": "item",
       "size": 56,
       "at": 1,
@@ -199,7 +199,7 @@
      {
       "kind": "jet",
       "x": 0.4,
-      "y": 0.66,
+      "y": 0.55,
       "live": true,
       "s": 1.1,
       "face": "shock",
@@ -512,7 +512,7 @@
      {
       "kind": "jet",
       "x": 0.47,
-      "y": 0.72,
+      "y": 0.58,
       "live": true,
       "s": 0.9,
       "face": "happy",

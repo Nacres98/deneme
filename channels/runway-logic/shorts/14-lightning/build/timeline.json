@@ -1,13 +1,13 @@
 {
- "total": 28.03,
+ "total": 25.743416666666665,
  "scenes": [
   {
    "id": "s01",
    "t0": 0.0,
-   "dur": 2.51,
+   "dur": 1.964,
    "voice_at": 0.1,
    "callouts": [],
-   "voice_dur": 2.45,
+   "voice_dur": 1.904,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -33,7 +33,7 @@
        {
         "kind": "jet",
         "x": 0.47,
-        "y": 0.66,
+        "y": 0.55,
         "live": true,
         "s": 1.1,
         "face": "worried",
@@ -64,20 +64,20 @@
        ]
       },
       "_t": [
-       0.45999999999999996
+       0.30000000000000004
       ]
      },
-     "end": 2.5100000000000002
+     "end": 1.9640416666666667
     }
    ]
   },
   {
    "id": "s02",
-   "t0": 2.51,
-   "dur": 4.235,
-   "voice_at": 2.61,
+   "t0": 1.964,
+   "dur": 4.565,
+   "voice_at": 2.064,
    "callouts": [],
-   "voice_dur": 4.175,
+   "voice_dur": 4.505,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -103,7 +103,7 @@
        {
         "kind": "jet",
         "x": 0.47,
-        "y": 0.66,
+        "y": 0.55,
         "live": true,
         "s": 1.1,
         "face": "worried",
@@ -117,7 +117,7 @@
        {
         "text": "~1x a year",
         "x": 0.5,
-        "y": 0.5,
+        "y": 0.64,
         "style": "item",
         "size": 56,
         "at": 1,
@@ -142,17 +142,17 @@
        1.7000000000000002
       ]
      },
-     "end": 4.234999999999999
+     "end": 4.5646875
     }
    ]
   },
   {
    "id": "s03",
-   "t0": 6.745,
-   "dur": 2.46,
-   "voice_at": 6.845,
+   "t0": 6.529,
+   "dur": 1.685,
+   "voice_at": 6.629,
    "callouts": [],
-   "voice_dur": 2.4,
+   "voice_dur": 1.625,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -188,7 +188,7 @@
        {
         "kind": "jet",
         "x": 0.4,
-        "y": 0.66,
+        "y": 0.55,
         "live": true,
         "s": 1.1,
         "face": "shock",
@@ -238,20 +238,20 @@
        ]
       },
       "_t": [
-       0.64
+       0.32000000000000006
       ]
      },
-     "end": 2.46
+     "end": 1.6854166666666668
     }
    ]
   },
   {
    "id": "s04",
-   "t0": 9.205,
-   "dur": 4.535,
-   "voice_at": 9.305,
+   "t0": 8.214,
+   "dur": 4.193,
+   "voice_at": 8.314,
    "callouts": [],
-   "voice_dur": 4.475,
+   "voice_dur": 4.133,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -311,21 +311,21 @@
        ]
       },
       "_t": [
-       0.6,
-       3.34
+       0.30000000000000004,
+       3.2399999999999998
       ]
      },
-     "end": 4.534999999999999
+     "end": 4.1931666666666665
     }
    ]
   },
   {
    "id": "s05",
-   "t0": 13.74,
-   "dur": 3.46,
-   "voice_at": 13.84,
+   "t0": 12.407,
+   "dur": 3.45,
+   "voice_at": 12.507,
    "callouts": [],
-   "voice_dur": 3.4,
+   "voice_dur": 3.39,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -391,20 +391,20 @@
        ]
       },
       "_t": [
-       0.54
+       0.28
       ]
      },
-     "end": 3.46
+     "end": 3.450125
     }
    ]
   },
   {
    "id": "s06",
-   "t0": 17.2,
-   "dur": 3.685,
-   "voice_at": 17.3,
+   "t0": 15.857,
+   "dur": 3.915,
+   "voice_at": 15.957,
    "callouts": [],
-   "voice_dur": 3.625,
+   "voice_dur": 3.855,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -469,21 +469,21 @@
        ]
       },
       "_t": [
-       1.2200000000000002,
-       1.94
+       0.9400000000000001,
+       1.98
       ]
      },
-     "end": 3.685
+     "end": 3.9145208333333334
     }
    ]
   },
   {
    "id": "s07",
-   "t0": 20.885,
-   "dur": 2.635,
-   "voice_at": 20.985,
+   "t0": 19.772,
+   "dur": 2.243,
+   "voice_at": 19.872,
    "callouts": [],
-   "voice_dur": 2.575,
+   "voice_dur": 2.183,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -532,20 +532,20 @@
        ]
       },
       "_t": [
-       0.78
+       0.5
       ]
      },
-     "end": 2.6350000000000002
+     "end": 2.2426875
     }
    ]
   },
   {
    "id": "s08",
-   "t0": 23.52,
-   "dur": 4.51,
-   "voice_at": 23.62,
+   "t0": 22.015,
+   "dur": 3.729,
+   "voice_at": 22.115,
    "callouts": [],
-   "voice_dur": 4.45,
+   "voice_dur": 3.669,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -581,7 +581,7 @@
        {
         "kind": "jet",
         "x": 0.47,
-        "y": 0.72,
+        "y": 0.58,
         "live": true,
         "s": 0.9,
         "face": "happy",
@@ -615,10 +615,10 @@
        ]
       },
       "_t": [
-       2.44
+       2.08
       ]
      },
-     "end": 4.51
+     "end": 3.7287708333333334
     }
    ]
   }

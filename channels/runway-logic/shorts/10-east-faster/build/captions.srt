@@ -1,63 +1,63 @@
 1
-00:00:00,100 --> 00:00:01,720
+00:00:00,100 --> 00:00:01,980
 The flight home always takes longer.
 
 2
-00:00:02,100 --> 00:00:03,459
+00:00:02,640 --> 00:00:04,059
 Same plane, same distance.
 
 3
-00:00:03,729 --> 00:00:05,009
-Let's fly New York to London.
+00:00:04,572 --> 00:00:05,952
+Let's fly New York to London!
 
 4
-00:00:05,331 --> 00:00:07,251
+00:00:06,442 --> 00:00:09,022
 Up high, there's a river of wind, the
 
 5
-00:00:07,251 --> 00:00:07,711
+00:00:09,022 --> 00:00:09,722
 jet stream.
 
 6
-00:00:07,903 --> 00:00:10,743
+00:00:10,217 --> 00:00:13,397
 It blows west to east, around 110 miles
 
 7
-00:00:10,743 --> 00:00:11,243
+00:00:13,397 --> 00:00:13,958
 an hour.
 
 8
-00:00:11,449 --> 00:00:13,429
-Heading east, it pushes you.
+00:00:14,365 --> 00:00:17,184
+Heading east, it pushes you, free speed.
 
 9
-00:00:14,109 --> 00:00:14,750
-Free speed.
-
-10
-00:00:15,034 --> 00:00:15,734
+00:00:17,629 --> 00:00:18,469
 Now fly home.
 
+10
+00:00:18,850 --> 00:00:19,290
+Problem.
+
 11
-00:00:15,936 --> 00:00:17,756
+00:00:20,089 --> 00:00:21,609
 That wind is now in your face.
 
 12
-00:00:18,036 --> 00:00:19,476
+00:00:22,161 --> 00:00:24,081
 Like walking up a down escalator.
 
 13
-00:00:19,631 --> 00:00:19,931
-Fix.
+00:00:24,449 --> 00:00:27,410
+Fix, pilots plan a route around the strongest
 
 14
-00:00:20,451 --> 00:00:22,251
-Pilots plan a route around the strongest part.
+00:00:27,410 --> 00:00:27,910
+part.
 
 15
-00:00:22,379 --> 00:00:24,140
-Still slower, just less slow.
+00:00:28,318 --> 00:00:30,118
+It's still slower, just less slow.
 
 16
-00:00:24,320 --> 00:00:26,320
+00:00:30,561 --> 00:00:32,881
 Next flight, check the times both ways.

@@ -1,43 +1,47 @@
 1
-00:00:00,100 --> 00:00:02,480
+00:00:00,100 --> 00:00:01,820
 What happens if you leave airplane mode off?
 
 2
-00:00:03,134 --> 00:00:05,875
-So someone tried it phone on wheels up
+00:00:02,202 --> 00:00:03,662
+So someone tried it.
 
 3
-00:00:06,394 --> 00:00:08,774
-The phone panics and shouts for a cell
+00:00:04,102 --> 00:00:05,122
+Phone on, wheels up.
 
 4
-00:00:08,774 --> 00:00:09,894
-tower miles below.
+00:00:05,514 --> 00:00:07,913
+The phone panics and shouts for a cell
 
 5
-00:00:10,605 --> 00:00:12,405
-Up front, the pilots hear it in their
+00:00:07,913 --> 00:00:09,013
+tower miles below.
 
 6
-00:00:12,405 --> 00:00:14,205
-headsets, BZZZ.
+00:00:09,474 --> 00:00:11,195
+Up front, the pilots hear it in their
 
 7
-00:00:14,865 --> 00:00:16,865
-The plane won't fall out of the sky.
+00:00:11,195 --> 00:00:11,675
+headsets.
 
 8
-00:00:17,600 --> 00:00:20,300
-But the pilots basically said, please stop.
+00:00:13,435 --> 00:00:15,375
+The plane won't fall out of the sky.
 
 9
-00:00:20,984 --> 00:00:23,544
-And in the U.S., it's still against FCC
+00:00:15,817 --> 00:00:18,637
+But the pilots basically said, please stop.
 
 10
-00:00:23,544 --> 00:00:24,125
-rules.
+00:00:19,408 --> 00:00:21,307
+And in the U.S., it's still against FCC
 
 11
-00:00:24,894 --> 00:00:26,155
-So flip the switch.
+00:00:21,307 --> 00:00:21,768
+rules.
+
+12
+00:00:22,300 --> 00:00:24,400
+So, flip the switch.
