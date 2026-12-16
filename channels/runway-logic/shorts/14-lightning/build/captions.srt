@@ -1,59 +1,71 @@
 1
-00:00:00,100 --> 00:00:01,640
-Can lightning take down a plane?
+00:00:00,100 --> 00:00:02,120
+Lightning is about to hit your plane.
 
 2
-00:00:02,064 --> 00:00:04,484
-It happens a lot, about once a year
+00:00:02,621 --> 00:00:04,221
+So can it take the plane down?
 
 3
-00:00:04,484 --> 00:00:05,403
-for every airliner.
+00:00:04,724 --> 00:00:07,184
+It happens a lot, about once a year
 
 4
-00:00:05,886 --> 00:00:07,006
-So where does it hit?
+00:00:07,184 --> 00:00:08,084
+for every airliner.
 
 5
-00:00:08,246 --> 00:00:10,166
-Usually a tip, like the nose.
+00:00:08,593 --> 00:00:10,952
+But the bolt goes right around you in
 
 6
-00:00:10,682 --> 00:00:13,222
-Then it runs along the metal skin, like
+00:00:10,952 --> 00:00:11,632
+three steps.
 
 7
-00:00:13,222 --> 00:00:14,442
-water on a raincoat.
+00:00:12,135 --> 00:00:12,375
+Button.
 
 8
-00:00:14,875 --> 00:00:17,155
-And it leaves from another tip, like the
+00:00:12,775 --> 00:00:14,975
+It usually hits a tip, like the nose.
 
 9
-00:00:17,155 --> 00:00:17,435
-tail.
+00:00:15,446 --> 00:00:15,706
+Too.
 
 10
-00:00:17,908 --> 00:00:19,968
-That's why inside, you only see a flash
+00:00:16,387 --> 00:00:18,387
+It runs along the metal skin like water
 
 11
-00:00:19,968 --> 00:00:20,948
-and hear a bang.
+00:00:18,387 --> 00:00:19,186
+on a raincoat.
 
 12
-00:00:21,451 --> 00:00:24,830
-Because airliners are built and tested to take
+00:00:19,640 --> 00:00:22,880
+It leaves from another tip like the tail.
 
 13
-00:00:24,830 --> 00:00:25,310
-the hit.
+00:00:23,368 --> 00:00:26,509
+That's why, inside, you only see a flash
 
 14
-00:00:25,736 --> 00:00:28,376
-So the plane flies on, and the storm
+00:00:26,509 --> 00:00:27,408
+and hear a bang.
 
 15
-00:00:28,376 --> 00:00:29,317
+00:00:27,932 --> 00:00:30,292
+Because airliners are built and tested to take
+
+16
+00:00:30,292 --> 00:00:30,733
+the hit.
+
+17
+00:00:31,150 --> 00:00:33,850
+So the plane flies on and the storm
+
+18
+00:00:33,850 --> 00:00:34,790
 is left behind.

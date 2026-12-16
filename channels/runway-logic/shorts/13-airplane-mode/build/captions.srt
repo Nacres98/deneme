@@ -1,43 +1,55 @@
 1
-00:00:00,100 --> 00:00:01,820
-What happens if you leave airplane mode off?
+00:00:00,100 --> 00:00:02,419
+You forgot airplane mode, and the plane is
 
 2
-00:00:02,202 --> 00:00:04,022
-Your phone keeps searching for a signal from
+00:00:02,419 --> 00:00:03,080
+taking off.
 
 3
-00:00:04,022 --> 00:00:04,462
-the ground.
+00:00:03,504 --> 00:00:04,923
+So is your phone a danger to the
 
 4
-00:00:04,956 --> 00:00:07,276
-And up front, pilots can hear that search
+00:00:04,923 --> 00:00:05,124
+flight?
 
 5
-00:00:07,276 --> 00:00:08,957
-in their headsets as a buzz.
+00:00:05,514 --> 00:00:08,234
+First, your phone keeps searching for a signal
 
 6
-00:00:09,522 --> 00:00:11,022
-It won't bring the plane down.
+00:00:08,234 --> 00:00:09,013
+from the ground.
 
 7
-00:00:11,670 --> 00:00:14,090
-But it's noise in the same headsets they
+00:00:09,522 --> 00:00:12,422
+Then, up front, pilots can hear that search
 
 8
-00:00:14,090 --> 00:00:15,391
-use to talk to the tower.
+00:00:12,422 --> 00:00:13,961
+in their headsets as a buzz.
 
 9
-00:00:15,865 --> 00:00:18,625
-That's also why U.S. rules ban using cell
+00:00:14,503 --> 00:00:15,903
+But it won't bring the plane down.
 
 10
-00:00:18,625 --> 00:00:19,524
-service in the air.
+00:00:16,422 --> 00:00:19,301
+The problem is, noise in the same headsets
 
 11
-00:00:19,917 --> 00:00:22,097
-So when the crew asks, flip the switch.
+00:00:19,301 --> 00:00:20,961
+they use to talk to the tower.
+
+12
+00:00:21,451 --> 00:00:24,010
+That's also why U.S. rules ban using cell
+
+13
+00:00:24,010 --> 00:00:24,971
+service in the air.
+
+14
+00:00:25,411 --> 00:00:28,451
+So, when the crew asks, flip the switch.
