@@ -7,7 +7,8 @@
 - Pipeline: `python3 -m tools.shorts.build projects/<slug> [--draft]`; footage index: `tools/index_footage.py`.
 - Voice: channel defaults live in `config/channel.json`. Omit `voice` in edit.json and drafts use Kokoro (free), finals use
   the ElevenLabs "Channel Narrator (design_3)" voice. The key is injected by the proxy. Starter plan: max output mp3_44100_128.
-  Explainer channels override this in `channels/<slug>/channel.json`: Behind The Price and Runway Logic finals use a local
+  Explainer channels override this in `channels/<slug>/channel.json`: Anchor Logic (ex Behind The Price, renamed 2026-12-16; old
+  work in `channels/_archive/behind-the-price`) and Runway Logic finals use a local
   Chatterbox clone of their old ElevenLabs narrator (since 2026-12-11; `.venv-cb`, reference `channels/<slug>/voice/narrator_ref.flac`,
   per-sentence + atempo + whisper check, PerTh watermark kept); Plot Twist You uses Kokoro af_heart.
 - Facts: every claim gets a source; label confirmed / reported / rumour. Never present speculation as confirmed,

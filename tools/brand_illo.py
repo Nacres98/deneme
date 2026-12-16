@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Channel avatars (800x800) and banners (2560x1440) in the illustrated style, with each channel's narrator.
 
-    python3 -m tools.brand_illo [behind-the-price runway-logic plot-twist-you]
+    python3 -m tools.brand_illo [anchor-logic runway-logic plot-twist-you]
 
 Banner text and narrator stay inside YouTube's safe area (1235x338 centred); previews of the desktop strip
 (2560x423) and the mobile crop (1546x423) are written next to the banner. Everything is drawn in code."""
@@ -19,6 +19,9 @@ WB, HB = 2560, 1440
 SAFE = (WB / 2 - 1235 / 2, HB / 2 - 338 / 2, WB / 2 + 1235 / 2, HB / 2 + 338 / 2)
 
 CH = {
+    "anchor-logic": dict(set="ocean", ship=True, words=[("ANCHOR ", (255, 255, 255)), ("LOGIC", (255, 196, 0))],
+                         tagline="THE HIDDEN PHYSICS OF THE SEA & THE SHIPS ON IT", sub="NEW SHORTS 4x A WEEK", accent=(255, 196, 0),
+                         bg=(30, 110, 180)),
     "behind-the-price": dict(set="warehouse", look="host", words=[("BEHIND THE ", (255, 255, 255)), ("PRICE", (110, 220, 120))],
                              tagline="THE REAL ECONOMICS BEHIND WHAT YOU PAY", sub="NEW VIDEOS WEEKLY", accent=(110, 220, 120),
                              bg=(36, 150, 150), expr="smirk", pose="point", hold=None),
@@ -45,6 +48,13 @@ def avatar(slug, c, out):
         ST.draw_char_box(img, "mira", 760, 1330, 1150, 1.3, "smirk", "idle", -1)
         d = ImageDraw.Draw(img)
         d.text((545, 250), "?!", font=I.F(150, "Black"), fill=(255, 212, 70), anchor="mm", stroke_width=12, stroke_fill=I.INK)
+    elif c.get("ship"):
+        img = I.build_set("ocean", S, S, 1.0).convert("RGBA")
+        p = I.Pen(img, 1.0)
+        I.prop(p, "wave", 0.5, 0.7, 1.0, h=0.08, w=1.2, t=0)
+        I.prop(p, "ship", 0.5, 0.64, 1.55, draft=0.35, cargo=4, t=0)
+        I.prop(p, "water", 0.5, 0.64, 1.0, w=1.2, alpha=110, t=0, chop=0.6)
+        I.obj_face(p, 0.5 * S + 0.12 * S, 0.64 * S - 0.045 * S, 0.034 * S, "happy", 1.0, (0.0, 0.0), False)
     else:
         p = I.Pen(img, S / 1080 * 1.9)
         I.person(p, 0.5, 1.22, 1.02, c["look"], "idle", c["expr"])
@@ -71,6 +81,10 @@ def banner(slug, c, out):
     if c.get("story"):
         ST.draw_char_box(img, "kai", x0 + 90, y1 + 6, 330, 1.3, "surprised", "idle", 1)
         ST.draw_char_box(img, "mira", x0 + 205, y1 + 6, 330, 1.3, "smirk", "idle", -1)
+    elif c.get("ship"):
+        p = I.Pen(img, HB / 1080)
+        I.prop(p, "ship", (x0 + 150) / WB, (y1 - 40) / HB, 0.62, draft=0.4, cargo=3, t=0)
+        I.obj_face(p, x0 + 150 + 75, y1 - 40 - 14, 13, "happy", 1.0, (0.0, 0.0), False)
     else:
         p = I.Pen(img, HB / 1080 * 0.62)
         I.person(p, (x0 + 130) / WB, (y1 + 4) / HB, 340 / HB, c["look"], c["pose"], c["expr"])

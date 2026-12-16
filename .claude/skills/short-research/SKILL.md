@@ -1,6 +1,6 @@
 ---
 name: short-research
-description: Find and score the next Shorts ideas for a channel (Behind The Price, Runway Logic, Plot Twist You). Use when the user asks for new Short ideas, topics, "what next", or before making a new Short when shorts_ideas.json has no unused, scored idea.
+description: Find and score the next Shorts ideas for a channel (Anchor Logic, Runway Logic, Plot Twist You). Use when the user asks for new Short ideas, topics, "what next", or before making a new Short when shorts_ideas.json has no unused, scored idea.
 ---
 
 # Short research (step 1 of 2)

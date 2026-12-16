@@ -2,7 +2,7 @@
 
 | Kanal | Niş | Klasör | Durum |
 |---|---|---|---|
-| A: Behind The Price (`@BehindThePrice`) | Ekonomi açıklayıcı, ABD kitlesi, uzun format + Shorts | `channels/behind-the-price/` | hesap açılıyor (3 gün ısınma) |
+| A: Anchor Logic (`@AnchorLogic`, eski adı Behind The Price; 2026-12-16'da yeniden adlandırıldı) | Okyanus ve gemiler, ABD kitlesi, yalnızca Shorts | `channels/anchor-logic/` | eski BTP işleri `channels/_archive/behind-the-price/` (panelde/takvimde yok) |
 | B: Runway Logic (`@RunwayLogic`) | Havacılık ve ulaşım sistemleri, uzun format + Shorts | `channels/runway-logic/` | hesap açılıyor (3 gün ısınma) |
 
 GTA ViceRushX (kök dizindeki `branding/`, `projects/gta6-*`) bu planın dışında.

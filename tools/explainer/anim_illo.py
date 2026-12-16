@@ -1297,6 +1297,98 @@ def prop(p, kind, x, y, s=1.0, **kw):
             bl = kw.get("blen", 1.0)
             bolt = [(0, 0), (-0.25, 0.9 * bl), (0.05, 0.9 * bl), (-0.2, 1.8 * bl), (0.4, 0.6 * bl), (0.1, 0.6 * bl), (0.3, 0)]
             p.d.polygon([(cx + a * R, by - 0.6 * R + b * R) for a, b in bolt], fill=YELLOW, outline=INK, width=max(2, p.ow // 2))
+    elif kind == "ship":  # cargo ship from the side, bow to the right; y = waterline, "draft" = share of the hull below it
+        w, h = 420 * k, 90 * k
+        dr = kw.get("draft", 0.45); top, bot = by - h * (1 - dr), by + h * dr
+        hull = [(cx - w / 2, top), (cx + w / 2 + 20 * k, top - 12 * k), (cx + w / 2 - 30 * k, bot), (cx - w / 2 + 14 * k, bot)]
+        p.d.polygon(hull, fill=tuple(kw.get("color", (200, 60, 50))), outline=INK)
+        p.d.line(hull + [hull[0]], fill=INK, width=p.ow)
+        p.d.polygon([(cx - w / 2 + 14 * k, bot - 12 * k), (cx + w / 2 - 24 * k, bot - 12 * k), (cx + w / 2 - 30 * k, bot), (cx - w / 2 + 14 * k, bot)], fill=(120, 40, 40))
+        p.d.line((cx - w / 2, top + 16 * k, cx + w / 2 + 14 * k, top + 4 * k), fill=WHITE, width=max(2, int(4 * k)))
+        cols = [(60, 120, 200), (240, 180, 40), (60, 160, 90), (220, 90, 60), (150, 150, 160)]
+        for i in range(int(kw.get("cargo", 5))):  # container stacks
+            x0 = cx - w / 2 + 110 * k + i * 52 * k
+            for j in range(2):
+                p.pbox(x0, top - (j + 1) * 26 * k, x0 + 48 * k, top - j * 26 * k, cols[(i + j) % 5], ow=max(2, p.ow // 2))
+        p.pbox(cx - w / 2 + 16 * k, top - 92 * k, cx - w / 2 + 92 * k, top, WHITE)
+        for i in range(3):
+            p.pbox(cx - w / 2 + 24 * k + i * 22 * k, top - 82 * k, cx - w / 2 + 38 * k + i * 22 * k, top - 68 * k, (170, 210, 240), ow=max(2, p.ow // 2))
+        p.pbox(cx - w / 2 + 40 * k, top - 120 * k, cx - w / 2 + 60 * k, top - 92 * k, (60, 60, 70))
+    elif kind == "cube":  # solid steel block; bottom at y
+        a = 110 * k * kw.get("size", 1.0)
+        p.pbox(cx - a / 2, by - a, cx + a / 2, by, tuple(kw.get("color", (150, 156, 168))), r=6 * k)
+        p.d.polygon([(cx - a / 2 + 8 * k, by - a + 8 * k), (cx + a / 2 - 8 * k, by - a + 8 * k), (cx + a / 2 - 22 * k, by - a + 22 * k), (cx - a / 2 + 22 * k, by - a + 22 * k)], fill=(200, 206, 216))
+        if kw.get("label"):
+            p.d.text((cx, by - a / 2 + 8 * k), kw["label"], font=F(30 * k * kw.get("size", 1.0), "Black"), fill=WHITE, anchor="mm", stroke_width=int(3 * k), stroke_fill=INK)
+    elif kind == "water":  # see-through water from y down: put it AFTER the props it should cover
+        t = kw.get("t", 0.0)
+        col = tuple(kw.get("color", (30, 110, 190))) + (int(kw.get("alpha", 140)),)
+        x0, x1 = cx - p.W * kw.get("w", 1.0) / 2, cx + p.W * kw.get("w", 1.0) / 2
+        n = 40; amp = 8 * k * kw.get("chop", 1.0)
+        pts = [(x0 + (x1 - x0) * i / n, by + amp * math.sin(i * 0.9 + t * 4)) for i in range(n + 1)]
+        top = max(0, int(by - amp - 4))
+        lay = Image.new("RGBA", (int(p.W), int(p.H) - top), (0, 0, 0, 0))
+        ImageDraw.Draw(lay).polygon([(x_, y_ - top) for x_, y_ in pts] + [(x1, p.H - top), (x0, p.H - top)], fill=col)
+        if p.img.mode == "RGBA":
+            p.img.alpha_composite(lay, (0, top))
+        else:
+            p.img.paste(lay, (0, top), lay)
+        p.d.line(pts, fill=(200, 236, 250), width=max(2, int(5 * k)))
+    elif kind == "wave":  # one big breaking wave, its base at y, "h" = height in screen fractions, crest curls left
+        t = kw.get("t", 0.0)
+        hh = kw.get("h", 0.3) * p.H; w = kw.get("w", 0.7) * p.W
+        n = 48; pts = []
+        for i in range(n + 1):
+            u = i / n; xx = cx - w / 2 + w * u
+            yy = by - hh * math.exp(-((u - 0.6) / 0.2) ** 2) - 6 * k * math.sin(u * 20 + t * 5)
+            pts.append((xx, yy))
+        tipx, tipy = cx - w / 2 + w * 0.6, by - hh
+        curl = [(tipx, tipy), (tipx - hh * 0.32, tipy + hh * 0.08), (tipx - hh * 0.38, tipy + hh * 0.26), (tipx - hh * 0.24, tipy + hh * 0.2), (tipx - hh * 0.1, tipy + hh * 0.06)]
+        p.d.polygon(pts + [(cx + w / 2, p.H), (cx - w / 2, p.H)], fill=tuple(kw.get("color", (40, 100, 170))))
+        p.d.line(pts, fill=INK, width=p.ow)
+        p.d.polygon(curl, fill=(236, 248, 252), outline=INK)
+        p.d.line(curl + [curl[0]], fill=INK, width=max(2, p.ow // 2))
+        rnd = random.Random(7)
+        for i in range(10):  # foam along the face
+            u = 0.42 + rnd.random() * 0.16; yy = by - hh * math.exp(-((u - 0.6) / 0.2) ** 2) * (0.4 + rnd.random() * 0.5)
+            r = (6 + rnd.random() * 8) * k
+            p.d.ellipse((cx - w / 2 + w * u - r, yy - r, cx - w / 2 + w * u + r, yy + r), fill=(220, 240, 250))
+    elif kind == "bucket":
+        w, h = 60 * k, 64 * k
+        p.d.polygon([(cx - w / 2, by - h), (cx + w / 2, by - h), (cx + w * 0.38, by), (cx - w * 0.38, by)], fill=tuple(kw.get("color", (230, 90, 60))), outline=INK)
+        p.d.line([(cx - w / 2, by - h), (cx + w / 2, by - h), (cx + w * 0.38, by), (cx - w * 0.38, by), (cx - w / 2, by - h)], fill=INK, width=p.ow)
+        p.d.ellipse((cx - w / 2, by - h - 8 * k, cx + w / 2, by - h + 8 * k), fill=(60, 140, 210), outline=INK, width=max(2, p.ow // 2))
+        p.d.arc((cx - w / 2, by - h - 40 * k, cx + w / 2, by - h + 20 * k), 180, 360, fill=INK, width=max(2, p.ow // 2))
+    elif kind == "rig":  # offshore platform: legs from below the waterline (y = deck bottom), deck, derrick
+        w = 200 * k; legs = kw.get("legs", 0.25) * p.H
+        for dx in (-0.4, -0.13, 0.13, 0.4):
+            p.pbox(cx + dx * w - 7 * k, by, cx + dx * w + 7 * k, by + legs, (230, 190, 60), ow=max(2, p.ow // 2))
+        p.pbox(cx - w / 2, by - 30 * k, cx + w / 2, by, (200, 200, 206))
+        p.pbox(cx - w * 0.45, by - 80 * k, cx - w * 0.1, by - 30 * k, WHITE)
+        p.d.polygon([(cx + w * 0.1, by - 30 * k), (cx + w * 0.4, by - 30 * k), (cx + w * 0.25, by - 150 * k)], outline=INK, fill=None)
+        p.d.line([(cx + w * 0.1, by - 30 * k), (cx + w * 0.25, by - 150 * k), (cx + w * 0.4, by - 30 * k)], fill=(220, 60, 50), width=p.ow)
+        if kw.get("laser", 0) > 0:  # downward laser gauge from the deck edge (on: 1)
+            lx = cx - w * 0.5 - 20 * k
+            p.pbox(lx - 12 * k, by - 16 * k, lx + 12 * k, by + 4 * k, (60, 60, 70), ow=max(2, p.ow // 2))
+            yy = by + 6 * k; L_ = legs * kw.get("laser", 1.0); step = 18 * k
+            while yy < by + L_:
+                p.d.line((lx, yy, lx, min(yy + step * 0.6, by + L_)), fill=(255, 60, 60), width=max(2, int(5 * k)))
+                yy += step
+    elif kind == "building":  # plain apartment block with "floors" storeys, bottom at y
+        fl = int(kw.get("floors", 8)); fh = 26 * k; w = 90 * k
+        p.pbox(cx - w / 2, by - fl * fh, cx + w / 2, by, tuple(kw.get("color", (226, 200, 160))))
+        for i in range(fl):
+            for j in range(3):
+                x0 = cx - w / 2 + 12 * k + j * 26 * k
+                p.pbox(x0, by - (i + 1) * fh + 6 * k, x0 + 16 * k, by - i * fh - 6 * k, (170, 210, 240), ow=max(1, p.ow // 3))
+    elif kind == "seabed":  # sea floor cross-section from y down, with one deep trench at x
+        rnd = random.Random(2); n = 30; pts = []
+        for i in range(n + 1):
+            u = i / n; xx = u * p.W
+            d = math.exp(-((u - kw.get("tx", 0.5)) / 0.025) ** 2) * kw.get("depth", 0.35) * p.H
+            pts.append((xx, by + d + 10 * k * math.sin(u * 17)))
+        p.d.polygon(pts + [(p.W, p.H), (0, p.H)], fill=(150, 110, 80), outline=INK)
+        p.d.line(pts, fill=INK, width=p.ow)
     elif kind == "satellite":
         w = 50 * k
         p.pbox(cx - w * 0.4, by - w * 1.2, cx + w * 0.4, by - w * 0.4, (220, 220, 230), r=4 * k)
@@ -2041,6 +2133,15 @@ def build_set(name, W, H, k, rects=None):
         rnd = random.Random(9)
         for i in range(26):
             xx, yy = rnd.random(), 0.64 + rnd.random() * 0.34
+            p.d.arc((p.X(xx) - 30 * p.k, p.Y(yy) - 10 * p.k, p.X(xx) + 30 * p.k, p.Y(yy) + 10 * p.k), 200, 340, fill=(140, 200, 240), width=max(2, int(4 * p.k)))
+    elif name == "beach":  # sea on top, sand below: buckets and people stand at y ~0.8
+        _sky(p, 0.5, (110, 180, 236), (200, 230, 250))
+        p.d.rectangle((0, p.Y(0.5), W, p.Y(0.72)), fill=(40, 100, 170)); p.d.line((0, p.Y(0.5), W, p.Y(0.5)), fill=INK, width=p.ow)
+        p.d.polygon([(0, p.Y(0.7)), (W, p.Y(0.68)), (W, H), (0, H)], fill=(238, 214, 160))
+        p.d.line([(0, p.Y(0.7)), (W, p.Y(0.68))], fill=(250, 250, 250), width=int(8 * p.k))
+        rnd = random.Random(4)
+        for i in range(18):
+            xx, yy = rnd.random(), 0.54 + rnd.random() * 0.12
             p.d.arc((p.X(xx) - 30 * p.k, p.Y(yy) - 10 * p.k, p.X(xx) + 30 * p.k, p.Y(yy) + 10 * p.k), 200, 340, fill=(140, 200, 240), width=max(2, int(4 * p.k)))
     elif name == "tower":  # inside a control tower cab: slanted windows over the airfield, consoles
         p.d.rectangle((0, 0, W, H), fill=(70, 76, 92))

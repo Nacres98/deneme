@@ -1,0 +1,86 @@
+{
+ "series": "Sea Secrets",
+ "note": "Anchor Logic Shorts idea bank (2026-12-16, ocean & ships niche, see research/ocean*.md). Facts only from facts.md.",
+ "ideas": [
+  {
+   "slug": "steel-floats",
+   "title": "Steel Sinks. So Why Doesn't a Steel Ship?",
+   "hook": "Steel sinks. So how does a steel ship float?",
+   "payoff": "hollow shell of air, displacement",
+   "filters": {
+    "total": 14
+   },
+   "note": "Sea Secrets \u00b7 story card ready"
+  },
+  {
+   "slug": "rogue-wave",
+   "title": "The Wave Scientists Said Couldn't Exist",
+   "hook": "Sailors' giant waves were called myths.",
+   "payoff": "Draupner 1995, 84 ft",
+   "filters": {
+    "total": 14
+   },
+   "note": "Sea Secrets \u00b7 story card ready"
+  },
+  {
+   "slug": "drain-ocean",
+   "title": "Could All of Us Drain the Ocean With Buckets?",
+   "hook": "Everyone on Earth, one bucket each.",
+   "payoff": "~516 years, then it flows back",
+   "filters": {
+    "total": 13
+   },
+   "note": "Sea Secrets \u00b7 story card ready"
+  },
+  {
+   "slug": "cruise-tip",
+   "title": "Why Don't Cruise Ships Tip Over?",
+   "hook": "They're taller than a building and still don't flip.",
+   "payoff": "low centre of gravity, ballast (verify)",
+   "filters": {
+    "total": 14
+   },
+   "note": "Sea Secrets \u00b7 1.46M signal"
+  },
+  {
+   "slug": "mariana",
+   "title": "What's at the Bottom of the Mariana Trench?",
+   "hook": "Drop Everest in. It still disappears.",
+   "payoff": "depth vs Everest (verify NOAA)",
+   "filters": {
+    "total": 13
+   },
+   "note": "Sea Secrets \u00b7 423K signal"
+  },
+  {
+   "slug": "sea-water",
+   "title": "Why Can't You Drink Sea Water?",
+   "hook": "You're surrounded by water and dying of thirst.",
+   "payoff": "salt makes kidneys use more water (verify NOAA)",
+   "filters": {
+    "total": 13
+   },
+   "note": "Sea Secrets \u00b7 "
+  },
+  {
+   "slug": "anchor-hold",
+   "title": "How Does a Tiny Anchor Hold a Giant Ship?",
+   "hook": "The anchor is tiny. The ship is huge.",
+   "payoff": "chain weight + digging in (verify)",
+   "filters": {
+    "total": 13
+   },
+   "note": "Sea Secrets \u00b7 channel name"
+  },
+  {
+   "slug": "sunken-ships",
+   "title": "What Happens to a Ship After It Sinks?",
+   "hook": "It's not the end. It becomes a city.",
+   "payoff": "artificial reef (verify NOAA)",
+   "filters": {
+    "total": 12
+   },
+   "note": "Sea Secrets \u00b7 "
+  }
+ ]
+}

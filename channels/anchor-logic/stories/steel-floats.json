@@ -1,0 +1,63 @@
+{
+ "id": "steel-floats",
+ "title": "Steel Sinks. So Why Doesn't a Steel Ship?",
+ "format": "can-we",
+ "signal": [
+  "https://www.youtube.com/shorts/xniW3_afO-0",
+  "https://www.youtube.com/shorts/PQBQN1zUm24"
+ ],
+ "hook": "Steel sinks. So how does a steel ship float?",
+ "beats": [
+  {
+   "text": "Steel sinks. So how does a ship made of steel float?",
+   "visual": "steel cube drops into the sea and sinks, ship floats beside it"
+  },
+  {
+   "text": "Steel is about eight times heavier than water.",
+   "visual": "cube with face sinking, label 8x",
+   "fact": 1
+  },
+  {
+   "text": "So someone squashed the block flat, and bent it into a bowl.",
+   "visual": "cube morphs into a hull shape"
+  },
+  {
+   "text": "Same steel. But now it's full of air.",
+   "visual": "hull floats with air inside, label 'air'",
+   "fact": 1
+  },
+  {
+   "text": "It sinks until the water it pushes aside weighs as much as the ship.",
+   "visual": "hull lowers into water, displaced water arrows",
+   "fact": 0
+  },
+  {
+   "text": "Load it up, and it just sits a bit lower.",
+   "visual": "containers stack on, waterline rises on the hull"
+  },
+  {
+   "text": "The ocean basically said: fine, I'll hold it.",
+   "visual": "water with a grumpy face under a smug ship; loop"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "floats when displaced water weighs as much as the ship",
+   "label": "reported",
+   "url": "https://van.physics.illinois.edu/ask/listing/2174"
+  },
+  {
+   "claim": "steel ~8x denser than water; ship is a hollow shell of air",
+   "label": "reported",
+   "url": "https://www.acs.org/content/dam/acsorg/msc/downloads/chapter-3/lesson-4/ch3-l4-teacher-background.pdf"
+  }
+ ],
+ "payoff": "the ocean grudgingly holds the ship up",
+ "loop": "ocean face -> 'Steel sinks...'",
+ "score": {
+  "curiosity": 5,
+  "visual": 5,
+  "facts": 4,
+  "us": 4
+ }
+}

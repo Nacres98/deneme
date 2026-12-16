@@ -1,0 +1,821 @@
+{
+ "total": 31.94,
+ "scenes": [
+  {
+   "id": "s01",
+   "t0": 0.0,
+   "dur": 3.735,
+   "voice_at": 0.1,
+   "callouts": [],
+   "voice_dur": 3.675,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "ocean",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "wave",
+        "x": 0.5,
+        "y": 0.6,
+        "live": true,
+        "h": 0.08,
+        "w": 0.6,
+        "anim": [
+         {
+          "at": 1,
+          "dur": 1.0,
+          "to": {
+           "h": 0.42
+          }
+         }
+        ]
+       },
+       {
+        "kind": "ship",
+        "x": 0.47,
+        "y": 0.6,
+        "live": true,
+        "s": 0.5,
+        "draft": 0.45,
+        "cargo": 3,
+        "face": "shock",
+        "fdx": 0.0375,
+        "fdy": 0.008,
+        "fr": 0.012
+       },
+       {
+        "kind": "water",
+        "x": 0.5,
+        "y": 0.6,
+        "live": true,
+        "w": 1.2,
+        "alpha": 90
+       }
+      ],
+      "people": [],
+      "labels": [
+       {
+        "text": "out of nowhere",
+        "x": 0.5,
+        "y": 0.16,
+        "style": "item",
+        "size": 56,
+        "at": 1,
+        "rot": -4
+       }
+      ],
+      "at": [
+       "Sailors",
+       "giant"
+      ],
+      "tint": "sepia",
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        },
+        {
+         "t0": 0,
+         "dur": 3.0,
+         "zoom": 1.15,
+         "x": 0.5,
+         "y": 0.5
+        }
+       ]
+      },
+      "_t": [
+       0.0,
+       1.6400000000000001
+      ]
+     },
+     "end": 3.735
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "t0": 3.735,
+   "dur": 3.335,
+   "voice_at": 3.835,
+   "callouts": [],
+   "voice_dur": 3.275,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "ocean",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "wave",
+        "x": 0.5,
+        "y": 0.6,
+        "live": true,
+        "h": 0.08,
+        "w": 0.6,
+        "face": "sleepy",
+        "fdx": 0.07666666666666666,
+        "fdy": 0.044000000000000004,
+        "fr": 0.02
+       },
+       {
+        "kind": "clipboard",
+        "x": 0.5,
+        "y": 0.42,
+        "live": true,
+        "s": 1.6,
+        "face": "smug",
+        "fdy": 0.12,
+        "fr": 0.012
+       }
+      ],
+      "people": [],
+      "labels": [
+       {
+        "text": "myth?",
+        "x": 0.5,
+        "y": 0.14,
+        "style": "item",
+        "size": 70,
+        "at": 1,
+        "rot": -6
+       }
+      ],
+      "at": [
+       "Scientists",
+       "Nice"
+      ],
+      "tint": "sepia",
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        }
+       ]
+      },
+      "_t": [
+       0.0,
+       2.2399999999999998
+      ]
+     },
+     "end": 3.335
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "t0": 7.07,
+   "dur": 4.71,
+   "voice_at": 7.17,
+   "callouts": [],
+   "voice_dur": 4.65,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "ocean",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "wave",
+        "x": 0.5,
+        "y": 0.6,
+        "live": true,
+        "h": 0.05,
+        "w": 0.9
+       },
+       {
+        "kind": "rig",
+        "x": 0.5,
+        "y": 0.5,
+        "live": true,
+        "s": 0.9,
+        "legs": 0.2
+       },
+       {
+        "kind": "water",
+        "x": 0.5,
+        "y": 0.6,
+        "live": true,
+        "w": 1.2,
+        "alpha": 90
+       }
+      ],
+      "people": [],
+      "labels": [
+       {
+        "text": "Jan 1, 1995",
+        "x": 0.5,
+        "y": 0.18,
+        "style": "item",
+        "size": 56,
+        "at": 0,
+        "rot": -4
+       },
+       {
+        "text": "North Sea",
+        "x": 0.5,
+        "y": 0.8,
+        "style": "item",
+        "size": 48,
+        "at": 1,
+        "rot": 0
+       }
+      ],
+      "at": [
+       "1995",
+       "platform"
+      ],
+      "tint": null,
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.3,
+         "x": 0.5,
+         "y": 0.45
+        },
+        {
+         "t0": 0,
+         "dur": 2.5,
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        }
+       ]
+      },
+      "_t": [
+       1.06,
+       2.78
+      ]
+     },
+     "end": 4.71
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "t0": 11.78,
+   "dur": 3.36,
+   "voice_at": 11.88,
+   "callouts": [],
+   "voice_dur": 3.3,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "ocean",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "wave",
+        "x": 0.5,
+        "y": 0.6,
+        "live": true,
+        "h": 0.05,
+        "w": 0.9
+       },
+       {
+        "kind": "rig",
+        "x": 0.5,
+        "y": 0.5,
+        "live": true,
+        "s": 0.9,
+        "legs": 0.2,
+        "laser": 0,
+        "anim": [
+         {
+          "at": 0,
+          "dur": 0.6,
+          "to": {
+           "laser": 1.0
+          }
+         }
+        ]
+       },
+       {
+        "kind": "water",
+        "x": 0.5,
+        "y": 0.6,
+        "live": true,
+        "w": 1.2,
+        "alpha": 90
+       }
+      ],
+      "people": [],
+      "labels": [
+       {
+        "text": "laser",
+        "x": 0.4,
+        "y": 0.42,
+        "style": "item",
+        "size": 56,
+        "at": 0,
+        "rot": -6
+       }
+      ],
+      "at": [
+       "laser",
+       "every"
+      ],
+      "tint": null,
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        },
+        {
+         "t0": 0,
+         "dur": 2.0,
+         "zoom": 1.4,
+         "x": 0.44,
+         "y": 0.55
+        }
+       ]
+      },
+      "_t": [
+       0.28,
+       1.94
+      ]
+     },
+     "end": 3.36
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "t0": 15.14,
+   "dur": 2.86,
+   "voice_at": 15.24,
+   "callouts": [],
+   "voice_dur": 2.8,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "ocean",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "wave",
+        "x": 0.75,
+        "y": 0.6,
+        "live": true,
+        "h": 0.1,
+        "w": 0.5,
+        "anim": [
+         {
+          "t0": 0,
+          "dur": 3.0,
+          "to": {
+           "x": 0.3
+          }
+         }
+        ]
+       },
+       {
+        "kind": "rig",
+        "x": 0.5,
+        "y": 0.5,
+        "live": true,
+        "s": 0.9,
+        "legs": 0.2,
+        "laser": 1
+       },
+       {
+        "kind": "water",
+        "x": 0.5,
+        "y": 0.6,
+        "live": true,
+        "w": 1.2,
+        "alpha": 90
+       }
+      ],
+      "people": [],
+      "labels": [
+       {
+        "text": "~40 ft",
+        "x": 0.5,
+        "y": 0.2,
+        "style": "item",
+        "size": 64,
+        "at": 1,
+        "rot": -4
+       }
+      ],
+      "at": [
+       "rough",
+       "feet"
+      ],
+      "tint": null,
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        }
+       ]
+      },
+      "_t": [
+       0.62,
+       1.92
+      ]
+     },
+     "end": 2.86
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "t0": 18.0,
+   "dur": 3.66,
+   "voice_at": 18.1,
+   "callouts": [],
+   "voice_dur": 3.6,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "ocean",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "wave",
+        "x": 0.36,
+        "y": 0.6,
+        "live": true,
+        "h": 0.1,
+        "w": 0.9,
+        "face": "angry",
+        "fdx": 0.13,
+        "fdy": 0.05500000000000001,
+        "fr": 0.02,
+        "anim": [
+         {
+          "at": 0,
+          "dur": 0.9,
+          "to": {
+           "h": 0.36
+          }
+         }
+        ]
+       },
+       {
+        "kind": "building",
+        "x": 0.6,
+        "y": 0.62,
+        "live": true,
+        "s": 1.7,
+        "floors": 8,
+        "show": 0,
+        "anim": [
+         {
+          "at": 1,
+          "dur": 0.05,
+          "to": {
+           "show": 1
+          }
+         }
+        ]
+       }
+      ],
+      "people": [],
+      "labels": [
+       {
+        "text": "84 ft",
+        "x": 0.4,
+        "y": 0.16,
+        "style": "item",
+        "size": 80,
+        "at": 0,
+        "rot": -5
+       }
+      ],
+      "at": [
+       "hit",
+       "building"
+      ],
+      "tint": null,
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        }
+       ]
+      },
+      "_t": [
+       0.7999999999999999,
+       2.52
+      ]
+     },
+     "end": 3.66
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "t0": 21.66,
+   "dur": 3.335,
+   "voice_at": 21.76,
+   "callouts": [],
+   "voice_dur": 3.275,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "ocean",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "wave",
+        "x": 0.8,
+        "y": 0.6,
+        "live": true,
+        "h": 0.36,
+        "w": 0.6,
+        "face": "angry",
+        "fdx": 0.07666666666666666,
+        "fdy": 0.198,
+        "fr": 0.02,
+        "anim": [
+         {
+          "t0": 0,
+          "dur": 0.8,
+          "to": {
+           "x": 0.45
+          }
+         }
+        ]
+       },
+       {
+        "kind": "rig",
+        "x": 0.5,
+        "y": 0.5,
+        "live": true,
+        "s": 0.9,
+        "legs": 0.2,
+        "laser": 1
+       },
+       {
+        "kind": "water",
+        "x": 0.5,
+        "y": 0.6,
+        "live": true,
+        "w": 1.2,
+        "alpha": 90
+       }
+      ],
+      "people": [],
+      "labels": [
+       {
+        "text": "RECORDED",
+        "x": 0.5,
+        "y": 0.16,
+        "style": "item",
+        "size": 72,
+        "at": 1,
+        "rot": -6
+       }
+      ],
+      "at": [
+       "hit",
+       "record"
+      ],
+      "tint": null,
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        },
+        {
+         "t0": 0.5,
+         "dur": 0.3,
+         "zoom": 1.12,
+         "x": 0.5,
+         "y": 0.48
+        }
+       ]
+      },
+      "_t": [
+       0.28,
+       2.28
+      ]
+     },
+     "end": 3.335
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "t0": 24.995,
+   "dur": 4.385,
+   "voice_at": 25.095,
+   "callouts": [],
+   "voice_dur": 4.325,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "ocean",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "wave",
+        "x": 0.4,
+        "y": 0.6,
+        "live": true,
+        "h": 0.12,
+        "w": 0.32
+       },
+       {
+        "kind": "wave",
+        "x": 0.6,
+        "y": 0.6,
+        "live": true,
+        "h": 0.12,
+        "w": 0.32,
+        "anim": [
+         {
+          "at": 1,
+          "dur": 0.6,
+          "to": {
+           "h": 0.3
+          }
+         }
+        ]
+       }
+      ],
+      "people": [],
+      "labels": [
+       {
+        "text": "1x",
+        "x": 0.37,
+        "y": 0.45,
+        "style": "item",
+        "size": 56,
+        "at": 0,
+        "rot": 0
+       },
+       {
+        "text": "2x+",
+        "x": 0.6,
+        "y": 0.18,
+        "style": "item",
+        "size": 72,
+        "at": 1,
+        "rot": 0
+       }
+      ],
+      "at": [
+       "rogue",
+       "twice"
+      ],
+      "tint": null,
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        }
+       ]
+      },
+      "_t": [
+       1.2400000000000002,
+       2.5
+      ]
+     },
+     "end": 4.385
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "t0": 29.38,
+   "dur": 2.56,
+   "voice_at": 29.48,
+   "callouts": [],
+   "voice_dur": 2.5,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "ocean",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "wave",
+        "x": 0.5,
+        "y": 0.6,
+        "live": true,
+        "h": 0.34,
+        "w": 0.6,
+        "face": "smug",
+        "fdx": 0.07666666666666666,
+        "fdy": 0.18700000000000003,
+        "fr": 0.02
+       },
+       {
+        "kind": "ship",
+        "x": 0.3,
+        "y": 0.6,
+        "live": true,
+        "s": 0.35,
+        "draft": 0.45,
+        "cargo": 3,
+        "face": "shock",
+        "fdx": 0.02625,
+        "fdy": 0.0056,
+        "fr": 0.012
+       }
+      ],
+      "people": [],
+      "labels": [
+       {
+        "text": "told you.",
+        "x": 0.5,
+        "y": 0.12,
+        "style": "item",
+        "size": 70,
+        "at": 0,
+        "rot": -6
+       }
+      ],
+      "at": [
+       "told"
+      ],
+      "tint": null,
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        },
+        {
+         "t0": 0,
+         "dur": 2.4,
+         "zoom": 1.12,
+         "x": 0.5,
+         "y": 0.45
+        }
+       ]
+      },
+      "_t": [
+       1.38
+      ]
+     },
+     "end": 2.56
+    }
+   ]
+  }
+ ]
+}

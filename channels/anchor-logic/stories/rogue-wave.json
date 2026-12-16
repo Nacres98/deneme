@@ -1,0 +1,74 @@
+{
+ "id": "rogue-wave",
+ "title": "The Wave Scientists Said Couldn't Exist",
+ "format": "setup-fails",
+ "signal": [
+  "https://www.youtube.com/shorts/m8hyFOnn62g",
+  "https://www.youtube.com/shorts/8rGN3byd56k"
+ ],
+ "hook": "For years, sailors' stories of giant waves were called myths.",
+ "beats": [
+  {
+   "text": "Sailors kept telling stories of giant waves out of nowhere.",
+   "visual": "ship at night, huge wave silhouette"
+  },
+  {
+   "text": "Scientists said: waves don't get that big. Nice story.",
+   "visual": "ship small in calm sea, label 'myth?'"
+  },
+  {
+   "text": "Then, New Year's Day, 1995. An oil platform in the North Sea.",
+   "visual": "rig on ocean, chip 1995",
+   "fact": 1
+  },
+  {
+   "text": "A laser on the platform was measuring every wave.",
+   "visual": "rig with beam down to the water",
+   "fact": 1
+  },
+  {
+   "text": "The sea was rough. Waves around forty feet.",
+   "visual": "rig, medium waves, label 40 ft",
+   "fact": 1
+  },
+  {
+   "text": "Then one wave hit eighty-four feet. An eight-story building.",
+   "visual": "wave rises, building beside it",
+   "fact": 1
+  },
+  {
+   "text": "It hit the platform. And this time, it was on record.",
+   "visual": "wave slams rig, label 'recorded'",
+   "fact": 1
+  },
+  {
+   "text": "NOAA calls them rogue waves: more than twice the waves around them.",
+   "visual": "two waves side by side 2x",
+   "fact": 0
+  },
+  {
+   "text": "The myth basically said: told you so.",
+   "visual": "wave with smug face; loop"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "rogue = more than twice the surrounding waves",
+   "label": "confirmed",
+   "url": "https://oceanservice.noaa.gov/facts/roguewaves.html"
+  },
+  {
+   "claim": "Draupner 1 Jan 1995, 84 ft (25.6 m), significant wave height ~12 m (~40 ft), laser on platform",
+   "label": "reported",
+   "url": "https://www.ecmwf.int/sites/default/files/elibrary/2016/18039-what-conditions-led-draupner-freak-wave.pdf"
+  }
+ ],
+ "payoff": "the 'myth' wave is proven real",
+ "loop": "wave smug -> sailors' story again",
+ "score": {
+  "curiosity": 5,
+  "visual": 5,
+  "facts": 4,
+  "us": 4
+ }
+}

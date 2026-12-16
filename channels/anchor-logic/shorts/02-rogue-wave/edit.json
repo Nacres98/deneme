@@ -1,0 +1,727 @@
+{
+ "theme": "ocean",
+ "brand": "ANCHOR LOGIC",
+ "format": "short",
+ "fps": 30,
+ "voice_draft": {
+  "engine": "kokoro",
+  "voice": "am_fenrir",
+  "speed": 1.1
+ },
+ "music": {
+  "on": true,
+  "db": -26
+ },
+ "pad": 0.06,
+ "subtitles": true,
+ "ambient": true,
+ "max_still": 2.5,
+ "mascot": {
+  "on": false
+ },
+ "title": "The Wave Scientists Said Couldn't Exist",
+ "series": "Sea Secrets",
+ "length_target": [
+  0.4,
+  0.98
+ ],
+ "headline": [
+  [
+   "ROGUE",
+   "y"
+  ],
+  [
+   "WAVE",
+   "w"
+  ]
+ ],
+ "callout_skip": [
+  "wave",
+  "waves"
+ ],
+ "pad_overrides": {},
+ "callouts_numeric": false,
+ "callouts": false,
+ "brand_mark": false,
+ "voice_final_override": {
+  "tempo": 1.0,
+  "gap": 0.08
+ },
+ "sub_fix": {},
+ "layout": "full",
+ "sub_style": "word",
+ "cover_at": 0.6,
+ "scenes": [
+  {
+   "id": "s01",
+   "text": "Sailors kept telling stories of giant waves out of nowhere.",
+   "visual": {
+    "type": "illo",
+    "set": "ocean",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "wave",
+      "x": 0.5,
+      "y": 0.6,
+      "live": true,
+      "h": 0.08,
+      "w": 0.6,
+      "anim": [
+       {
+        "at": 1,
+        "dur": 1.0,
+        "to": {
+         "h": 0.42
+        }
+       }
+      ]
+     },
+     {
+      "kind": "ship",
+      "x": 0.47,
+      "y": 0.6,
+      "live": true,
+      "s": 0.5,
+      "draft": 0.45,
+      "cargo": 3,
+      "face": "shock",
+      "fdx": 0.0375,
+      "fdy": 0.008,
+      "fr": 0.012
+     },
+     {
+      "kind": "water",
+      "x": 0.5,
+      "y": 0.6,
+      "live": true,
+      "w": 1.2,
+      "alpha": 90
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "out of nowhere",
+      "x": 0.5,
+      "y": 0.16,
+      "style": "item",
+      "size": 56,
+      "at": 1,
+      "rot": -4
+     }
+    ],
+    "at": [
+     "Sailors",
+     "giant"
+    ],
+    "tint": "sepia",
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      {
+       "t0": 0,
+       "dur": 3.0,
+       "zoom": 1.15,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   },
+   "skip": "rewind: sailors' stories"
+  },
+  {
+   "id": "s02",
+   "text": "Scientists said: waves don't get that big. Nice story.",
+   "visual": {
+    "type": "illo",
+    "set": "ocean",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "wave",
+      "x": 0.5,
+      "y": 0.6,
+      "live": true,
+      "h": 0.08,
+      "w": 0.6,
+      "face": "sleepy",
+      "fdx": 0.07666666666666666,
+      "fdy": 0.044000000000000004,
+      "fr": 0.02
+     },
+     {
+      "kind": "clipboard",
+      "x": 0.5,
+      "y": 0.42,
+      "live": true,
+      "s": 1.6,
+      "face": "smug",
+      "fdy": 0.12,
+      "fr": 0.012
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "myth?",
+      "x": 0.5,
+      "y": 0.14,
+      "style": "item",
+      "size": 70,
+      "at": 1,
+      "rot": -6
+     }
+    ],
+    "at": [
+     "Scientists",
+     "Nice"
+    ],
+    "tint": "sepia",
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s03",
+   "text": "Then, New Year's Day, 1995. An oil platform in the North Sea.",
+   "visual": {
+    "type": "illo",
+    "set": "ocean",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "wave",
+      "x": 0.5,
+      "y": 0.6,
+      "live": true,
+      "h": 0.05,
+      "w": 0.9
+     },
+     {
+      "kind": "rig",
+      "x": 0.5,
+      "y": 0.5,
+      "live": true,
+      "s": 0.9,
+      "legs": 0.2
+     },
+     {
+      "kind": "water",
+      "x": 0.5,
+      "y": 0.6,
+      "live": true,
+      "w": 1.2,
+      "alpha": 90
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "Jan 1, 1995",
+      "x": 0.5,
+      "y": 0.18,
+      "style": "item",
+      "size": 56,
+      "at": 0,
+      "rot": -4
+     },
+     {
+      "text": "North Sea",
+      "x": 0.5,
+      "y": 0.8,
+      "style": "item",
+      "size": 48,
+      "at": 1,
+      "rot": 0
+     }
+    ],
+    "at": [
+     "1995",
+     "platform"
+    ],
+    "tint": null,
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.3,
+       "x": 0.5,
+       "y": 0.45
+      },
+      {
+       "t0": 0,
+       "dur": 2.5,
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   },
+   "source": "reported: ECMWF"
+  },
+  {
+   "id": "s04",
+   "text": "A laser on the platform was measuring every wave.",
+   "visual": {
+    "type": "illo",
+    "set": "ocean",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "wave",
+      "x": 0.5,
+      "y": 0.6,
+      "live": true,
+      "h": 0.05,
+      "w": 0.9
+     },
+     {
+      "kind": "rig",
+      "x": 0.5,
+      "y": 0.5,
+      "live": true,
+      "s": 0.9,
+      "legs": 0.2,
+      "laser": 0,
+      "anim": [
+       {
+        "at": 0,
+        "dur": 0.6,
+        "to": {
+         "laser": 1.0
+        }
+       }
+      ]
+     },
+     {
+      "kind": "water",
+      "x": 0.5,
+      "y": 0.6,
+      "live": true,
+      "w": 1.2,
+      "alpha": 90
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "laser",
+      "x": 0.4,
+      "y": 0.42,
+      "style": "item",
+      "size": 56,
+      "at": 0,
+      "rot": -6
+     }
+    ],
+    "at": [
+     "laser",
+     "every"
+    ],
+    "tint": null,
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      {
+       "t0": 0,
+       "dur": 2.0,
+       "zoom": 1.4,
+       "x": 0.44,
+       "y": 0.55
+      }
+     ]
+    }
+   },
+   "source": "reported: ECMWF"
+  },
+  {
+   "id": "s05",
+   "text": "The sea was rough. Waves around forty feet.",
+   "visual": {
+    "type": "illo",
+    "set": "ocean",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "wave",
+      "x": 0.75,
+      "y": 0.6,
+      "live": true,
+      "h": 0.1,
+      "w": 0.5,
+      "anim": [
+       {
+        "t0": 0,
+        "dur": 3.0,
+        "to": {
+         "x": 0.3
+        }
+       }
+      ]
+     },
+     {
+      "kind": "rig",
+      "x": 0.5,
+      "y": 0.5,
+      "live": true,
+      "s": 0.9,
+      "legs": 0.2,
+      "laser": 1
+     },
+     {
+      "kind": "water",
+      "x": 0.5,
+      "y": 0.6,
+      "live": true,
+      "w": 1.2,
+      "alpha": 90
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "~40 ft",
+      "x": 0.5,
+      "y": 0.2,
+      "style": "item",
+      "size": 64,
+      "at": 1,
+      "rot": -4
+     }
+    ],
+    "at": [
+     "rough",
+     "feet"
+    ],
+    "tint": null,
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   },
+   "source": "reported: ECMWF"
+  },
+  {
+   "id": "s06",
+   "text": "Then one wave hit eighty-four feet. An eight-story building.",
+   "visual": {
+    "type": "illo",
+    "set": "ocean",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "wave",
+      "x": 0.36,
+      "y": 0.6,
+      "live": true,
+      "h": 0.1,
+      "w": 0.9,
+      "face": "angry",
+      "fdx": 0.13,
+      "fdy": 0.05500000000000001,
+      "fr": 0.02,
+      "anim": [
+       {
+        "at": 0,
+        "dur": 0.9,
+        "to": {
+         "h": 0.36
+        }
+       }
+      ]
+     },
+     {
+      "kind": "building",
+      "x": 0.6,
+      "y": 0.62,
+      "live": true,
+      "s": 1.7,
+      "floors": 8,
+      "show": 0,
+      "anim": [
+       {
+        "at": 1,
+        "dur": 0.05,
+        "to": {
+         "show": 1
+        }
+       }
+      ]
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "84 ft",
+      "x": 0.4,
+      "y": 0.16,
+      "style": "item",
+      "size": 80,
+      "at": 0,
+      "rot": -5
+     }
+    ],
+    "at": [
+     "hit",
+     "building"
+    ],
+    "tint": null,
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   },
+   "source": "reported: ECMWF"
+  },
+  {
+   "id": "s07",
+   "text": "It hit the platform. And this time, it was on record.",
+   "visual": {
+    "type": "illo",
+    "set": "ocean",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "wave",
+      "x": 0.8,
+      "y": 0.6,
+      "live": true,
+      "h": 0.36,
+      "w": 0.6,
+      "face": "angry",
+      "fdx": 0.07666666666666666,
+      "fdy": 0.198,
+      "fr": 0.02,
+      "anim": [
+       {
+        "t0": 0,
+        "dur": 0.8,
+        "to": {
+         "x": 0.45
+        }
+       }
+      ]
+     },
+     {
+      "kind": "rig",
+      "x": 0.5,
+      "y": 0.5,
+      "live": true,
+      "s": 0.9,
+      "legs": 0.2,
+      "laser": 1
+     },
+     {
+      "kind": "water",
+      "x": 0.5,
+      "y": 0.6,
+      "live": true,
+      "w": 1.2,
+      "alpha": 90
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "RECORDED",
+      "x": 0.5,
+      "y": 0.16,
+      "style": "item",
+      "size": 72,
+      "at": 1,
+      "rot": -6
+     }
+    ],
+    "at": [
+     "hit",
+     "record"
+    ],
+    "tint": null,
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      {
+       "t0": 0.5,
+       "dur": 0.3,
+       "zoom": 1.12,
+       "x": 0.5,
+       "y": 0.48
+      }
+     ]
+    }
+   },
+   "source": "reported: ECMWF"
+  },
+  {
+   "id": "s08",
+   "text": "NOAA calls them rogue waves: more than twice the waves around them.",
+   "visual": {
+    "type": "illo",
+    "set": "ocean",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "wave",
+      "x": 0.4,
+      "y": 0.6,
+      "live": true,
+      "h": 0.12,
+      "w": 0.32
+     },
+     {
+      "kind": "wave",
+      "x": 0.6,
+      "y": 0.6,
+      "live": true,
+      "h": 0.12,
+      "w": 0.32,
+      "anim": [
+       {
+        "at": 1,
+        "dur": 0.6,
+        "to": {
+         "h": 0.3
+        }
+       }
+      ]
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "1x",
+      "x": 0.37,
+      "y": 0.45,
+      "style": "item",
+      "size": 56,
+      "at": 0,
+      "rot": 0
+     },
+     {
+      "text": "2x+",
+      "x": 0.6,
+      "y": 0.18,
+      "style": "item",
+      "size": 72,
+      "at": 1,
+      "rot": 0
+     }
+    ],
+    "at": [
+     "rogue",
+     "twice"
+    ],
+    "tint": null,
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   },
+   "source": "confirmed: NOAA"
+  },
+  {
+   "id": "s09",
+   "text": "The myth basically said: told you so.",
+   "visual": {
+    "type": "illo",
+    "set": "ocean",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "wave",
+      "x": 0.5,
+      "y": 0.6,
+      "live": true,
+      "h": 0.34,
+      "w": 0.6,
+      "face": "smug",
+      "fdx": 0.07666666666666666,
+      "fdy": 0.18700000000000003,
+      "fr": 0.02
+     },
+     {
+      "kind": "ship",
+      "x": 0.3,
+      "y": 0.6,
+      "live": true,
+      "s": 0.35,
+      "draft": 0.45,
+      "cargo": 3,
+      "face": "shock",
+      "fdx": 0.02625,
+      "fdy": 0.0056,
+      "fr": 0.012
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "told you.",
+      "x": 0.5,
+      "y": 0.12,
+      "style": "item",
+      "size": 70,
+      "at": 0,
+      "rot": -6
+     }
+    ],
+    "at": [
+     "told"
+    ],
+    "tint": null,
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      {
+       "t0": 0,
+       "dur": 2.4,
+       "zoom": 1.12,
+       "x": 0.5,
+       "y": 0.45
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

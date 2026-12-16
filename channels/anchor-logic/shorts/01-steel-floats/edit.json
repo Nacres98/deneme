@@ -1,0 +1,556 @@
+{
+ "theme": "ocean",
+ "brand": "ANCHOR LOGIC",
+ "format": "short",
+ "fps": 30,
+ "voice_draft": {
+  "engine": "kokoro",
+  "voice": "am_fenrir",
+  "speed": 1.1
+ },
+ "music": {
+  "on": true,
+  "db": -26
+ },
+ "pad": 0.06,
+ "subtitles": true,
+ "ambient": true,
+ "max_still": 2.5,
+ "mascot": {
+  "on": false
+ },
+ "title": "Steel Sinks. So Why Doesn't a Steel Ship?",
+ "series": "Sea Secrets",
+ "length_target": [
+  0.4,
+  0.98
+ ],
+ "headline": [
+  [
+   "STEEL",
+   "y"
+  ],
+  [
+   "FLOATS?",
+   "w"
+  ]
+ ],
+ "callout_skip": [
+  "steel",
+  "ship"
+ ],
+ "pad_overrides": {},
+ "callouts_numeric": false,
+ "callouts": false,
+ "brand_mark": false,
+ "voice_final_override": {
+  "tempo": 1.0,
+  "gap": 0.08
+ },
+ "sub_fix": {
+  "sideways": "aside"
+ },
+ "layout": "full",
+ "sub_style": "word",
+ "cover_at": 0.6,
+ "scenes": [
+  {
+   "id": "s01",
+   "text": "Steel sinks. So how does a ship made of steel float?",
+   "visual": {
+    "type": "illo",
+    "set": "ocean",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "cube",
+      "x": 0.5,
+      "y": 0.58,
+      "live": true,
+      "s": 1.0,
+      "face": "shock",
+      "fdx": 0.0,
+      "fdy": 0.05,
+      "fr": 0.018,
+      "anim": [
+       {
+        "t0": 0.2,
+        "dur": 1.2,
+        "to": {
+         "y": 0.8
+        }
+       }
+      ]
+     },
+     {
+      "kind": "water",
+      "x": 0.5,
+      "y": 0.6,
+      "live": true,
+      "w": 1.2
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "steel",
+      "x": 0.5,
+      "y": 0.3,
+      "style": "item",
+      "size": 56,
+      "at": 0,
+      "rot": -4
+     }
+    ],
+    "at": [
+     "sinks",
+     "float"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.55
+      },
+      {
+       "t0": 0,
+       "dur": 2.0,
+       "zoom": 1.15,
+       "x": 0.5,
+       "y": 0.62
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s02",
+   "text": "Steel is about eight times heavier than water.",
+   "visual": {
+    "type": "illo",
+    "set": "ocean",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "cube",
+      "x": 0.5,
+      "y": 0.8,
+      "live": true,
+      "s": 1.0,
+      "face": "worried",
+      "fdx": 0.0,
+      "fdy": 0.05,
+      "fr": 0.018
+     },
+     {
+      "kind": "water",
+      "x": 0.5,
+      "y": 0.6,
+      "live": true,
+      "w": 1.2
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "8x heavier",
+      "x": 0.5,
+      "y": 0.4,
+      "style": "item",
+      "size": 70,
+      "at": 0,
+      "rot": -5
+     }
+    ],
+    "at": [
+     "eight"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.15,
+       "x": 0.5,
+       "y": 0.62
+      }
+     ]
+    }
+   },
+   "source": "reported: ACS"
+  },
+  {
+   "id": "s03",
+   "text": "So someone squashed the block flat, and bent it into a bowl.",
+   "visual": {
+    "type": "illo",
+    "set": "ocean",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "cube",
+      "x": 0.5,
+      "y": 0.58,
+      "live": true,
+      "s": 1.0,
+      "face": "shock",
+      "fdx": 0.0,
+      "fdy": 0.05,
+      "fr": 0.018,
+      "anim": [
+       {
+        "at": 0,
+        "dur": 0.6,
+        "to": {
+         "s": 0.3
+        }
+       },
+       {
+        "at": 0,
+        "delay": 0.6,
+        "dur": 0.05,
+        "to": {
+         "show": 0
+        }
+       }
+      ]
+     },
+     {
+      "kind": "ship",
+      "x": 0.48,
+      "y": 0.6,
+      "live": true,
+      "s": 0.9,
+      "draft": 0.2,
+      "cargo": 0,
+      "face": "shock",
+      "fdx": 0.0675,
+      "fdy": 0.014400000000000001,
+      "fr": 0.016,
+      "show": 0,
+      "anim": [
+       {
+        "at": 0,
+        "delay": 0.6,
+        "dur": 0.05,
+        "to": {
+         "show": 1
+        }
+       }
+      ]
+     },
+     {
+      "kind": "water",
+      "x": 0.5,
+      "y": 0.6,
+      "live": true,
+      "w": 1.2
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "same steel",
+      "x": 0.5,
+      "y": 0.3,
+      "style": "item",
+      "size": 56,
+      "at": 1,
+      "rot": -4
+     }
+    ],
+    "at": [
+     "squashed",
+     "bowl"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s04",
+   "text": "Same steel. But now it's full of air.",
+   "visual": {
+    "type": "illo",
+    "set": "ocean",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "ship",
+      "x": 0.48,
+      "y": 0.6,
+      "live": true,
+      "s": 0.9,
+      "draft": 0.2,
+      "cargo": 0,
+      "face": "happy",
+      "fdx": 0.0675,
+      "fdy": 0.014400000000000001,
+      "fr": 0.016
+     },
+     {
+      "kind": "water",
+      "x": 0.5,
+      "y": 0.6,
+      "live": true,
+      "w": 1.2
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "air",
+      "x": 0.43,
+      "y": 0.53,
+      "style": "item",
+      "size": 64,
+      "at": 1,
+      "rot": 0
+     }
+    ],
+    "at": [
+     "Same",
+     "air"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      {
+       "t0": 0,
+       "dur": 2.0,
+       "zoom": 1.25,
+       "x": 0.5,
+       "y": 0.56
+      }
+     ]
+    }
+   },
+   "source": "reported: ACS"
+  },
+  {
+   "id": "s05",
+   "text": "It sinks until the water it pushes aside weighs as much as the ship.",
+   "visual": {
+    "type": "illo",
+    "set": "ocean",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "ship",
+      "x": 0.48,
+      "y": 0.6,
+      "live": true,
+      "s": 0.9,
+      "draft": 0.0,
+      "cargo": 0,
+      "face": "worried",
+      "fdx": 0.0675,
+      "fdy": 0.014400000000000001,
+      "fr": 0.016,
+      "anim": [
+       {
+        "t0": 0,
+        "dur": 2.5,
+        "to": {
+         "draft": 0.4
+        }
+       }
+      ]
+     },
+     {
+      "kind": "water",
+      "x": 0.5,
+      "y": 0.6,
+      "live": true,
+      "w": 1.2
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "water pushed aside",
+      "x": 0.5,
+      "y": 0.7,
+      "style": "item",
+      "size": 48,
+      "at": 0,
+      "rot": -3
+     },
+     {
+      "text": "= ship's weight",
+      "x": 0.5,
+      "y": 0.76,
+      "style": "item",
+      "size": 48,
+      "at": 1,
+      "rot": -3
+     }
+    ],
+    "at": [
+     "sinks",
+     "much"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   },
+   "source": "reported: U. Illinois physics"
+  },
+  {
+   "id": "s06",
+   "text": "Load it up, and it just sits a bit lower.",
+   "visual": {
+    "type": "illo",
+    "set": "ocean",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "ship",
+      "x": 0.48,
+      "y": 0.6,
+      "live": true,
+      "s": 0.9,
+      "draft": 0.4,
+      "cargo": 0,
+      "face": "smug",
+      "fdx": 0.0675,
+      "fdy": 0.014400000000000001,
+      "fr": 0.016,
+      "anim": [
+       {
+        "t0": 0,
+        "dur": 1.6,
+        "to": {
+         "cargo": 5.9,
+         "draft": 0.6
+        }
+       }
+      ]
+     },
+     {
+      "kind": "water",
+      "x": 0.5,
+      "y": 0.6,
+      "live": true,
+      "w": 1.2
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "lower",
+      "x": 0.62,
+      "y": 0.64,
+      "style": "item",
+      "size": 56,
+      "at": 1,
+      "rot": 6
+     }
+    ],
+    "at": [
+     "Load",
+     "lower"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      {
+       "t0": 0,
+       "dur": 2.2,
+       "zoom": 1.2,
+       "x": 0.5,
+       "y": 0.55
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s07",
+   "text": "The ocean basically said: fine, I'll hold it.",
+   "visual": {
+    "type": "illo",
+    "set": "ocean",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "ship",
+      "x": 0.48,
+      "y": 0.6,
+      "live": true,
+      "s": 0.9,
+      "draft": 0.6,
+      "cargo": 5,
+      "face": "smug",
+      "fdx": 0.0675,
+      "fdy": 0.014400000000000001,
+      "fr": 0.016
+     },
+     {
+      "kind": "water",
+      "x": 0.5,
+      "y": 0.6,
+      "live": true,
+      "w": 1.2,
+      "face": "angry",
+      "fdx": 0.0,
+      "fdy": -0.12,
+      "fr": 0.016
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "fine.",
+      "x": 0.5,
+      "y": 0.28,
+      "style": "item",
+      "size": 70,
+      "at": 1,
+      "rot": -6
+     }
+    ],
+    "at": [
+     "ocean",
+     "fine"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.55
+      },
+      {
+       "t0": 0,
+       "dur": 2.4,
+       "zoom": 1.15,
+       "x": 0.5,
+       "y": 0.62
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -15,7 +15,7 @@ Always read first: `CLAUDE.md`, `channels/shorts_playbook.md`, `channels/retenti
 
 ## 2. edit.json (`channels/<slug>/shorts/<NN-slug>/edit.json`)
 - `"layout": "full"`, `"sub_style": "word"` (captions sit low, y 1600), `pad` 0.06–0.08, `max_still` 2.5,
-  `headline` = 2 words (yellow + white), `cover_at` 0.6, `voice_final_override {"tempo":1.0,"gap":0.08}` (RL/BTP).
+  `headline` = 2 words (yellow + white), `cover_at` 0.6, `voice_final_override {"tempo":1.0,"gap":0.08}` (RL/Anchor Logic).
 - No narrator characters (Max/Juno). Characters only when they are in the story (pilot, Kai…).
 - The subject fills the frame. Visible width in full layout is about x 0.34–0.66: keep props, faces and labels there.
 - Objects can react: live prop + `"face": "worried|shock|angry|smug|happy|sleepy"` (`fdy`, `fr`, `flook`, `ftalk`).
@@ -30,7 +30,7 @@ Always read first: `CLAUDE.md`, `channels/shorts_playbook.md`, `channels/retenti
    Misheard caption word → `"sub_fix": {"heard": "meant"}` or rephrase the line.
 
 ## 4. Final
-- `python3 -m tools.explainer.short <proj>` (RL/BTP: Chatterbox voice, ~20–40 min; run in the background, one at a time),
+- `python3 -m tools.explainer.short <proj>` (RL/Anchor Logic: Chatterbox voice, ~20–40 min; run in the background, one at a time),
   then `python3 -m tools.explainer.qa <proj>` → fix every FAIL.
 - Write `youtube_upload.md` (3 titles ≤ 60 chars, description with sources, pinned comment, tags, settings).
 - The calendar fills itself from folder order (`channels/schedule.json`); verify the date.

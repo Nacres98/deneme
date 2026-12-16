@@ -61,13 +61,13 @@ His own pages could not be opened from this container. These points come from pu
 - **Captions** are big and centred low. On-screen text is at most 6 words at a time.
 - **Series names** make each channel recognisable:
   - Runway Logic: **"Plane Secrets"**
-  - Behind The Price: **"Why It Costs That"**
+  - Anchor Logic: **"Sea Secrets"** (Behind The Price archived 2026-12-16)
   - Plot Twist You: **"What If YOU…"**
 - **Titles** are ≤ 60 characters: the question itself, plus one hashtag in the description (`#shorts` is not needed).
-- **Facts (RL and BTP):** only from the channel's `facts.md` with an official link, labelled confirmed / reported / our math. Every idea marked *(verify)* is sourced before it is scripted.
+- **Facts (RL and Anchor Logic):** only from the channel's `facts.md` with an official link, labelled confirmed / reported / our math. Every idea marked *(verify)* is sourced before it is scripted.
 - **Production:**
   - render with `python3 -m tools.explainer.short channels/<slug>/shorts/<NN-slug> [--draft] [--still]`;
-  - voice: Chatterbox clone (RL, BTP), Kokoro af_heart (PTY);
+  - voice: Chatterbox clone (RL, Anchor Logic), Kokoro af_heart (PTY);
   - QA 0 FAIL, then a contact sheet, then the panel refresh.
 
 ## 3. The feedback loop (every day)
@@ -80,7 +80,7 @@ His own pages could not be opened from this container. These points come from pu
 | Channel | Promise in one line | Series | Audience |
 |---|---|---|---|
 | Runway Logic | "The hidden reason behind everything you notice on a plane." | Plane Secrets | US travellers, 18–45; not made for kids |
-| Behind The Price | "The real reason everyday things cost what they cost." | Why It Costs That | US shoppers, 18–45; not made for kids |
+| Anchor Logic | "The hidden physics and stories of the ocean and the ships on it." | Sea Secrets | US viewers 18–45 curious about the sea; not made for kids |
 | Plot Twist You | "A 45-second story where YOU are the main character, with a twist at the end." | What If YOU… | children and families; **made for kids decision is the user's** (see `plot-twist-you/channel_setup.md`) |
 
 The idea banks are in `channels/<slug>/shorts_ideas.json`. The panel's "Sırada" list reads them.

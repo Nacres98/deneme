@@ -29,3 +29,13 @@ channels/*/shorts/*/audio/*/job.json
 channels/*/voice_previews/*.mp3
 .venv-cb/
 channels/*/*/*/audio/*/cb_job.json
+# archived channels keep the same ignores
+channels/_archive/*/videos/*/build/stills/
+channels/_archive/*/videos/*/audio/*/_kokoro.py
+channels/_archive/*/videos/*/audio/*/job.json
+channels/_archive/*/voice_previews/*.mp3
+channels/_archive/*/shorts/*/build/stills/
+channels/_archive/*/shorts/*/audio/*/_kokoro.py
+channels/_archive/*/shorts/*/audio/*/job.json
+channels/_archive/*/voice_previews/*.mp3
+channels/_archive/*/*/*/audio/*/cb_job.json

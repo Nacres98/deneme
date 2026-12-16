@@ -1,0 +1,23 @@
+{
+ "channel_name": "Anchor Logic",
+ "handle": "@AnchorLogic",
+ "niche": "Ocean & ships: why ships float, waves, the deep sea, life at sea",
+ "theme": "ocean",
+ "previous_name": "Behind The Price (renamed 2026-12-16, old Shorts in channels/_archive/behind-the-price)",
+ "voice_final": {
+  "engine": "chatterbox",
+  "ref": "voice/narrator_ref.flac",
+  "exaggeration": 0.5,
+  "cfg_weight": 0.5,
+  "gap": 0.25,
+  "tempo": 0.84,
+  "seed": 0,
+  "min_ratio": 0.93,
+  "note": "Same Chatterbox narrator as the old Behind The Price channel (kept for continuity on the renamed channel). Spoken per sentence, whisper-checked per scene. Watermarked (PerTh)."
+ },
+ "voice_draft": {
+  "engine": "kokoro",
+  "voice": "am_fenrir",
+  "speed": 0.95
+ }
+}

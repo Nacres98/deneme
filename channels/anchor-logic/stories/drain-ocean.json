@@ -1,0 +1,77 @@
+{
+ "id": "drain-ocean",
+ "title": "Could All of Us Drain the Ocean With Buckets?",
+ "format": "can-we",
+ "signal": [
+  "https://www.youtube.com/shorts/oIkQ3qcszxE"
+ ],
+ "hook": "Could everyone on Earth drain the ocean with buckets?",
+ "beats": [
+  {
+   "text": "Could everyone on Earth drain the ocean with buckets?",
+   "visual": "bucket with a face at the shore, huge ocean"
+  },
+  {
+   "text": "So all 8.2 billion of us grab one.",
+   "visual": "many buckets along the beach",
+   "fact": 1
+  },
+  {
+   "text": "One bucket a second. No breaks. No sleep.",
+   "visual": "buckets bobbing fast"
+  },
+  {
+   "text": "The ocean holds over three hundred twenty million cubic miles of water.",
+   "visual": "ocean with smug face, label",
+   "fact": 0
+  },
+  {
+   "text": "It would take about five hundred years.",
+   "visual": "label 516 years, calendar",
+   "fact": 2
+  },
+  {
+   "text": "And the deep trenches would still be full.",
+   "visual": "sea level drops, trench left",
+   "fact": 3
+  },
+  {
+   "text": "Plus, where do you pour it? It runs right back to the sea.",
+   "visual": "water flowing downhill back into ocean"
+  },
+  {
+   "text": "The ocean basically said: you're just moving me around.",
+   "visual": "ocean face smug; loop"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "321 million cubic miles",
+   "label": "confirmed",
+   "url": "https://oceanservice.noaa.gov/facts/oceanwater.html"
+  },
+  {
+   "claim": "8.2 billion people mid-2026",
+   "label": "confirmed",
+   "url": "https://www.census.gov/newsroom/stories/world-population-day.html"
+  },
+  {
+   "claim": "~516 years at one 10 L bucket per person per second",
+   "label": "our math",
+   "url": "https://oceanservice.noaa.gov/facts/oceanwater.html"
+  },
+  {
+   "claim": "trenches stay after a 6,000 m drop",
+   "label": "confirmed",
+   "url": "https://svs.gsfc.nasa.gov/4823"
+  }
+ ],
+ "payoff": "the water ends up right back in the ocean",
+ "loop": "ocean smug -> bucket question",
+ "score": {
+  "curiosity": 5,
+  "visual": 4,
+  "facts": 4,
+  "us": 4
+ }
+}
