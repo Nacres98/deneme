@@ -6,20 +6,20 @@
  "voice_draft": {
   "engine": "kokoro",
   "voice": "af_heart",
-  "speed": 1.0
+  "speed": 1.08
  },
  "music": {
   "on": true,
   "db": -26
  },
- "pad": 0.25,
+ "pad": 0.08,
  "subtitles": true,
  "ambient": false,
- "max_still": 3.5,
+ "max_still": 2.5,
  "mascot": {
   "on": false
  },
- "series": "What If YOU…",
+ "series": "What If YOU\u2026",
  "length_target": [
   0.4,
   0.98
@@ -28,280 +28,483 @@
  "callouts": false,
  "brand_mark": false,
  "callout_skip": [],
- "title": "What If You Could Freeze Your Whole School?",
+ "title": "You Froze the Whole School. You're NOT Alone.",
  "headline": [
   [
-   "YOU SNAP.",
-   "w"
+   "SCHOOL",
+   "y"
   ],
   [
-   "THE SCHOOL FREEZES.",
-   "y"
+   "FROZEN?",
+   "w"
   ]
  ],
+ "layout": "full",
+ "sub_style": "word",
+ "cover_at": 0.6,
  "scenes": [
   {
    "id": "s1",
-   "text": "What if you snapped your fingers... and the whole school froze?",
+   "text": "You snap your fingers, and the whole school freezes.",
    "visual": {
     "type": "shot",
     "set": "classroom",
+    "style": "box",
     "chars": [
      {
       "who": "kai",
-      "x": 0.28,
+      "scale": 0.68,
+      "x": 0.405,
       "expr": "determined",
       "pose": "up"
      },
      {
       "who": "teacher",
-      "x": 0.62,
+      "scale": 0.68,
+      "x": 0.595,
       "expr": "talk",
       "pose": "point",
       "face": -1
-     },
-     {
-      "who": "kid2",
-      "x": 0.84,
-      "expr": "surprised",
-      "pose": "idle",
-      "face": -1,
-      "scale": 0.8
      }
     ],
-    "style": "box",
-    "fx": [
-     "speed"
+    "props": [
+     {
+      "kind": "sign",
+      "x": 0.5,
+      "y": 0.36,
+      "s": 1.7,
+      "text": "FROZEN",
+      "at": 1
+     }
+    ],
+    "at": [
+     "snap",
+     "freezes"
     ],
     "cam": {
-     "zoom": 1.08
-    }
+     "zoom": 1.15,
+     "move": "snap",
+     "at": 1
+    },
+    "fx": [
+     "speed"
+    ]
    }
   },
   {
    "id": "s2",
-   "text": "Your teacher stops mid-sentence. Nobody blinks. Total silence.",
+   "text": "Your teacher stops mid-sentence. Nobody blinks.",
    "visual": {
     "type": "shot",
     "set": "classroom",
+    "style": "box",
     "chars": [
      {
       "who": "teacher",
-      "x": 0.4,
+      "scale": 0.68,
+      "x": 0.405,
       "expr": "talk",
       "pose": "point"
      },
      {
       "who": "kid1",
-      "x": 0.7,
+      "scale": 0.68,
+      "x": 0.595,
       "expr": "sleepy",
       "pose": "idle",
-      "scale": 0.8
-     },
-     {
-      "who": "kai",
-      "x": 0.88,
-      "expr": "smirk",
-      "pose": "hips",
-      "face": -1,
-      "scale": 0.85
+      "face": -1
      }
     ],
-    "style": "box",
-    "props": [
-     {
-      "kind": "sign",
-      "x": 0.5,
-      "y": 0.16,
-      "s": 1.1,
-      "text": "SILENCE",
-      "at": 0
-     }
-    ],
+    "props": [],
     "at": [
      "stops"
     ],
     "cam": {
-     "zoom": 1.1,
-     "move": "pan",
-     "x0": 0.4,
-     "x": 0.65
+     "zoom": 1.12,
+     "move": "push"
     }
    }
   },
   {
    "id": "s3",
-   "text": "So you do what anyone would do. You take the last slice of pizza.",
+   "text": "Plan one: the last slice of pizza.",
    "visual": {
     "type": "shot",
     "set": "cafeteria",
+    "style": "box",
     "chars": [
      {
       "who": "kai",
-      "x": 0.36,
+      "scale": 0.68,
+      "x": 0.44,
+      "expr": "smirk",
+      "pose": "hold"
+     }
+    ],
+    "props": [
+     {
+      "kind": "pizza",
+      "x": 0.58,
+      "y": 0.5,
+      "s": 1.6
+     }
+    ],
+    "at": [
+     "Plan"
+    ],
+    "cam": {
+     "zoom": 1.15,
+     "move": "push"
+    },
+    "fx": [
+     "sparkle"
+    ]
+   },
+   "skip": "plan one"
+  },
+  {
+   "id": "s4",
+   "text": "Free. Nobody saw a thing.",
+   "visual": {
+    "type": "shot",
+    "set": "cafeteria",
+    "style": "box",
+    "chars": [
+     {
+      "who": "kai",
+      "scale": 0.68,
+      "x": 0.405,
       "expr": "happy",
-      "pose": "idle"
+      "pose": "hips"
      },
      {
       "who": "brick",
-      "x": 0.72,
+      "scale": 0.68,
+      "x": 0.595,
       "expr": "angry",
       "pose": "point",
       "face": -1
      }
     ],
-    "style": "box",
-    "props": [
-     {
-      "kind": "pizza",
-      "x": 0.52,
-      "y": 0.6,
-      "s": 2.6,
-      "at": 0
-     }
-    ],
+    "props": [],
     "at": [
-     "take"
+     "Nobody"
     ],
     "cam": {
-     "zoom": 1.05
-    }
-   }
-  },
-  {
-   "id": "s4",
-   "text": "Then you hear it. Footsteps. Someone else is moving.",
-   "visual": {
-    "type": "shot",
-    "set": "hallway",
-    "chars": [
-     {
-      "who": "kai",
-      "x": 0.32,
-      "expr": "scared",
-      "pose": "idle",
-      "fx": [
-       "exclaim"
-      ]
-     },
-     {
-      "who": "zara",
-      "x": 0.72,
-      "expr": "normal",
-      "pose": "idle",
-      "face": -1,
-      "from": 1.15,
-      "walk_at": 0
-     }
-    ],
-    "style": "box",
-    "at": [
-     "Footsteps"
-    ],
-    "fx": [
-     "gasp"
-    ],
-    "cam": {
-     "zoom": 1.08
+     "zoom": 1.1,
+     "move": "pull"
     }
    }
   },
   {
    "id": "s5",
-   "text": "It's the new kid, Zara. She's not frozen either. And she's smiling.",
+   "text": "Problem. Footsteps. Someone else is moving.",
    "visual": {
     "type": "shot",
     "set": "hallway",
+    "style": "box",
     "chars": [
      {
       "who": "kai",
-      "x": 0.3,
+      "scale": 0.68,
+      "x": 0.405,
+      "expr": "scared",
+      "pose": "idle"
+     },
+     {
+      "who": "zara",
+      "scale": 0.68,
+      "x": 0.595,
+      "expr": "normal",
+      "pose": "idle",
+      "face": -1,
+      "walk_at": 0,
+      "from": 1.045
+     }
+    ],
+    "props": [],
+    "at": [
+     "Footsteps"
+    ],
+    "cam": {
+     "zoom": 1.12,
+     "move": "snap",
+     "at": 0
+    },
+    "fx": [
+     "gasp"
+    ]
+   }
+  },
+  {
+   "id": "s6",
+   "text": "It's the new kid, Zara. And she's smiling.",
+   "visual": {
+    "type": "shot",
+    "set": "hallway",
+    "style": "box",
+    "chars": [
+     {
+      "who": "kai",
+      "scale": 0.68,
+      "x": 0.405,
       "expr": "shock",
       "pose": "idle"
      },
      {
       "who": "zara",
-      "x": 0.66,
+      "scale": 0.68,
+      "x": 0.595,
       "expr": "smirk",
       "pose": "hips",
       "face": -1
      }
     ],
-    "style": "box",
+    "props": [],
+    "at": [
+     "Zara"
+    ],
     "cam": {
-     "zoom": 1.12,
-     "x": 0.6
+     "zoom": 1.18,
+     "move": "push",
+     "x": 0.55
     }
    }
   },
   {
-   "id": "s6",
-   "text": "Took you long enough, she says. I've been snapping since Monday.",
+   "id": "s7",
+   "text": "Took you long enough, she says.",
    "visual": {
     "type": "shot",
     "set": "hallway",
+    "style": "box",
     "chars": [
      {
       "who": "kai",
-      "x": 0.3,
+      "scale": 0.68,
+      "x": 0.405,
       "expr": "surprised",
       "pose": "idle"
      },
      {
       "who": "zara",
-      "x": 0.66,
+      "scale": 0.68,
+      "x": 0.595,
       "expr": "smirk",
       "pose": "point",
       "face": -1,
       "talk": true
      }
     ],
-    "style": "box",
+    "props": [],
     "bubble": {
-     "who": 1,
+     "bx": 0.56,
+     "by": 0.4,
      "text": "Took you long enough!",
-     "at": null,
-     "kind": "say"
+     "kind": "say",
+     "at": 0,
+     "size": 40
     },
+    "at": [
+     "Took"
+    ],
     "cam": {
-     "zoom": 1.06
+     "zoom": 1.1,
+     "move": "push"
     }
    }
   },
   {
-   "id": "s7",
-   "text": "She snaps. The noise comes back. And tomorrow morning... she snaps first.",
+   "id": "s8",
+   "text": "I've been snapping since Monday.",
    "visual": {
     "type": "shot",
     "set": "classroom",
+    "style": "box",
+    "chars": [
+     {
+      "who": "zara",
+      "scale": 0.68,
+      "x": 0.5,
+      "expr": "happy",
+      "pose": "up",
+      "face": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "sign",
+      "x": 0.5,
+      "y": 0.34,
+      "s": 1.7,
+      "text": "MONDAY",
+      "at": 0
+     }
+    ],
+    "at": [
+     "snapping"
+    ],
+    "cam": {
+     "zoom": 1.15,
+     "move": "push"
+    },
+    "tint": "dream"
+   },
+   "skip": "rewind: Monday"
+  },
+  {
+   "id": "s9",
+   "text": "Fix: you snap to unfreeze everyone.",
+   "visual": {
+    "type": "shot",
+    "set": "hallway",
+    "style": "box",
     "chars": [
      {
       "who": "kai",
-      "x": 0.3,
-      "expr": "surprised",
-      "pose": "idle"
+      "scale": 0.68,
+      "x": 0.405,
+      "expr": "determined",
+      "pose": "up"
      },
      {
       "who": "zara",
-      "x": 0.62,
+      "scale": 0.68,
+      "x": 0.595,
       "expr": "smirk",
-      "pose": "up",
-      "face": -1,
-      "fx": [
-       "sparkle"
-      ]
+      "pose": "cross",
+      "face": -1
      }
     ],
-    "style": "box",
+    "props": [],
     "at": [
-     "tomorrow"
+     "snap"
+    ],
+    "cam": {
+     "zoom": 1.15,
+     "move": "snap",
+     "at": 0
+    },
+    "fx": [
+     "speed"
+    ]
+   }
+  },
+  {
+   "id": "s10",
+   "text": "Nothing happens.",
+   "visual": {
+    "type": "shot",
+    "set": "hallway",
+    "style": "box",
+    "chars": [
+     {
+      "who": "kai",
+      "scale": 0.68,
+      "x": 0.405,
+      "expr": "shock",
+      "pose": "facepalm"
+     },
+     {
+      "who": "zara",
+      "scale": 0.68,
+      "x": 0.595,
+      "expr": "smirk",
+      "pose": "cross",
+      "face": -1
+     }
+    ],
+    "props": [],
+    "at": [
+     "Nothing"
+    ],
+    "cam": {
+     "zoom": 1.18,
+     "move": "push",
+     "x": 0.5
+    },
+    "fx": [
+     "gloom"
+    ]
+   }
+  },
+  {
+   "id": "s11",
+   "text": "She snaps. The noise comes back.",
+   "visual": {
+    "type": "shot",
+    "set": "classroom",
+    "style": "box",
+    "chars": [
+     {
+      "who": "zara",
+      "scale": 0.68,
+      "x": 0.405,
+      "expr": "happy",
+      "pose": "up",
+      "face": -1
+     },
+     {
+      "who": "teacher",
+      "scale": 0.68,
+      "x": 0.595,
+      "expr": "talk",
+      "pose": "point",
+      "face": -1
+     }
+    ],
+    "props": [],
+    "at": [
+     "snaps"
     ],
     "cam": {
      "zoom": 1.12,
      "move": "snap",
      "at": 0
-    }
+    },
+    "fx": [
+     "confetti"
+    ]
    }
+  },
+  {
+   "id": "s12",
+   "text": "And tomorrow morning... she snaps first.",
+   "visual": {
+    "type": "shot",
+    "set": "classroom",
+    "style": "box",
+    "chars": [
+     {
+      "who": "kai",
+      "scale": 0.68,
+      "x": 0.405,
+      "expr": "shock",
+      "pose": "idle"
+     },
+     {
+      "who": "zara",
+      "scale": 0.68,
+      "x": 0.595,
+      "expr": "smirk",
+      "pose": "up",
+      "face": -1
+     }
+    ],
+    "props": [],
+    "at": [
+     "tomorrow"
+    ],
+    "cam": {
+     "zoom": 1.2,
+     "move": "snap",
+     "at": 0
+    },
+    "fx": [
+     "exclaim"
+    ]
+   },
+   "skip": "next morning"
   }
  ]
 }

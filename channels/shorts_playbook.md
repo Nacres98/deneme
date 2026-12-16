@@ -45,7 +45,7 @@ His own pages could not be opened from this container. These points come from pu
   "the usual setup fails, then we fix it": show the common setup, its concrete failure, one fix (a sourced fact), the next failure,
   the next fix, until the finished setup. On screen:
   - `"layout": "full"` (art fills the 9:16 frame; the headline shows only in the first 1.5 s and as the cover);
-  - `"sub_style": "word"` (small white one-word captions);
+  - `"sub_style": "word"` (small white one-word captions, low at y 1600 so they never cover faces; `"sub_y"` overrides — user feedback 2026-12-16);
   - time chips per scene `"skip": "days later"` / `"skip": "rewind: 1930s"` (⏩/⏪ top-left);
   - in-world item labels (label style `"item"`, angle via `"rot"`), named after the part that was just added;
   - cover/first frame: 2 big words, yellow + white, over the subject;

@@ -1,13 +1,13 @@
 {
- "total": 30.5,
+ "total": 31.735,
  "scenes": [
   {
    "id": "s1",
    "t0": 0.0,
-   "dur": 3.825,
+   "dur": 3.28,
    "voice_at": 0.1,
    "callouts": [],
-   "voice_dur": 3.575,
+   "voice_dur": 3.2,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -17,48 +17,62 @@
      "visual": {
       "type": "shot",
       "set": "classroom",
+      "style": "box",
       "chars": [
        {
         "who": "kai",
-        "x": 0.28,
+        "scale": 0.68,
+        "x": 0.405,
         "expr": "determined",
         "pose": "up"
        },
        {
         "who": "teacher",
-        "x": 0.62,
+        "scale": 0.68,
+        "x": 0.595,
         "expr": "talk",
         "pose": "point",
         "face": -1
-       },
-       {
-        "who": "kid2",
-        "x": 0.84,
-        "expr": "surprised",
-        "pose": "idle",
-        "face": -1,
-        "scale": 0.8
        }
       ],
-      "style": "box",
+      "props": [
+       {
+        "kind": "sign",
+        "x": 0.5,
+        "y": 0.36,
+        "s": 1.7,
+        "text": "FROZEN",
+        "at": 1
+       }
+      ],
+      "at": [
+       "snap",
+       "freezes"
+      ],
+      "cam": {
+       "zoom": 1.15,
+       "move": "snap",
+       "at": 1
+      },
       "fx": [
        "speed"
       ],
-      "cam": {
-       "zoom": 1.08
-      }
+      "_t": [
+       0.36,
+       2.12
+      ]
      },
-     "end": 3.825
+     "end": 3.2800000000000002
     }
    ]
   },
   {
    "id": "s2",
-   "t0": 3.825,
-   "dur": 4.775,
-   "voice_at": 3.925,
+   "t0": 3.28,
+   "dur": 3.33,
+   "voice_at": 3.38,
    "callouts": [],
-   "voice_dur": 4.525,
+   "voice_dur": 3.25,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -68,64 +82,47 @@
      "visual": {
       "type": "shot",
       "set": "classroom",
+      "style": "box",
       "chars": [
        {
         "who": "teacher",
-        "x": 0.4,
+        "scale": 0.68,
+        "x": 0.405,
         "expr": "talk",
         "pose": "point"
        },
        {
         "who": "kid1",
-        "x": 0.7,
+        "scale": 0.68,
+        "x": 0.595,
         "expr": "sleepy",
         "pose": "idle",
-        "scale": 0.8
-       },
-       {
-        "who": "kai",
-        "x": 0.88,
-        "expr": "smirk",
-        "pose": "hips",
-        "face": -1,
-        "scale": 0.85
+        "face": -1
        }
       ],
-      "style": "box",
-      "props": [
-       {
-        "kind": "sign",
-        "x": 0.5,
-        "y": 0.16,
-        "s": 1.1,
-        "text": "SILENCE",
-        "at": 0
-       }
-      ],
+      "props": [],
       "at": [
        "stops"
       ],
       "cam": {
-       "zoom": 1.1,
-       "move": "pan",
-       "x0": 0.4,
-       "x": 0.65
+       "zoom": 1.12,
+       "move": "push"
       },
       "_t": [
-       0.6799999999999999
+       0.66
       ]
      },
-     "end": 4.775
+     "end": 3.33
     }
    ]
   },
   {
    "id": "s3",
-   "t0": 8.6,
-   "dur": 4.375,
-   "voice_at": 8.7,
+   "t0": 6.61,
+   "dur": 2.73,
+   "voice_at": 6.71,
    "callouts": [],
-   "voice_dur": 4.125,
+   "voice_dur": 2.65,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -135,52 +132,49 @@
      "visual": {
       "type": "shot",
       "set": "cafeteria",
+      "style": "box",
       "chars": [
        {
         "who": "kai",
-        "x": 0.36,
-        "expr": "happy",
-        "pose": "idle"
-       },
-       {
-        "who": "brick",
-        "x": 0.72,
-        "expr": "angry",
-        "pose": "point",
-        "face": -1
+        "scale": 0.68,
+        "x": 0.44,
+        "expr": "smirk",
+        "pose": "hold"
        }
       ],
-      "style": "box",
       "props": [
        {
         "kind": "pizza",
-        "x": 0.52,
-        "y": 0.6,
-        "s": 2.6,
-        "at": 0
+        "x": 0.58,
+        "y": 0.5,
+        "s": 1.6
        }
       ],
       "at": [
-       "take"
+       "Plan"
       ],
       "cam": {
-       "zoom": 1.05
+       "zoom": 1.15,
+       "move": "push"
       },
+      "fx": [
+       "sparkle"
+      ],
       "_t": [
-       2.0
+       0.0
       ]
      },
-     "end": 4.375
+     "end": 2.73
     }
    ]
   },
   {
    "id": "s4",
-   "t0": 12.975,
-   "dur": 3.7,
-   "voice_at": 13.075,
+   "t0": 9.34,
+   "dur": 2.155,
+   "voice_at": 9.44,
    "callouts": [],
-   "voice_dur": 3.45,
+   "voice_dur": 2.075,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -189,52 +183,48 @@
      "start": 0.0,
      "visual": {
       "type": "shot",
-      "set": "hallway",
+      "set": "cafeteria",
+      "style": "box",
       "chars": [
        {
         "who": "kai",
-        "x": 0.32,
-        "expr": "scared",
-        "pose": "idle",
-        "fx": [
-         "exclaim"
-        ]
+        "scale": 0.68,
+        "x": 0.405,
+        "expr": "happy",
+        "pose": "hips"
        },
        {
-        "who": "zara",
-        "x": 0.72,
-        "expr": "normal",
-        "pose": "idle",
-        "face": -1,
-        "from": 1.15,
-        "walk_at": 0
+        "who": "brick",
+        "scale": 0.68,
+        "x": 0.595,
+        "expr": "angry",
+        "pose": "point",
+        "face": -1
        }
       ],
-      "style": "box",
+      "props": [],
       "at": [
-       "Footsteps"
-      ],
-      "fx": [
-       "gasp"
+       "Nobody"
       ],
       "cam": {
-       "zoom": 1.08
+       "zoom": 1.1,
+       "move": "pull"
       },
       "_t": [
-       1.2800000000000002
+       0.52
       ]
      },
-     "end": 3.7
+     "end": 2.1550000000000002
     }
    ]
   },
   {
    "id": "s5",
-   "t0": 16.675,
-   "dur": 4.6,
-   "voice_at": 16.775,
+   "t0": 11.495,
+   "dur": 3.03,
+   "voice_at": 11.595,
    "callouts": [],
-   "voice_dur": 4.35,
+   "voice_dur": 2.95,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -244,38 +234,53 @@
      "visual": {
       "type": "shot",
       "set": "hallway",
+      "style": "box",
       "chars": [
        {
         "who": "kai",
-        "x": 0.3,
-        "expr": "shock",
+        "scale": 0.68,
+        "x": 0.405,
+        "expr": "scared",
         "pose": "idle"
        },
        {
         "who": "zara",
-        "x": 0.66,
-        "expr": "smirk",
-        "pose": "hips",
-        "face": -1
+        "scale": 0.68,
+        "x": 0.595,
+        "expr": "normal",
+        "pose": "idle",
+        "face": -1,
+        "walk_at": 0,
+        "from": 1.045
        }
       ],
-      "style": "box",
+      "props": [],
+      "at": [
+       "Footsteps"
+      ],
       "cam": {
        "zoom": 1.12,
-       "x": 0.6
-      }
+       "move": "snap",
+       "at": 0
+      },
+      "fx": [
+       "gasp"
+      ],
+      "_t": [
+       0.62
+      ]
      },
-     "end": 4.6
+     "end": 3.0300000000000002
     }
    ]
   },
   {
    "id": "s6",
-   "t0": 21.275,
-   "dur": 4.125,
-   "voice_at": 21.375,
+   "t0": 14.525,
+   "dur": 2.88,
+   "voice_at": 14.625,
    "callouts": [],
-   "voice_dur": 3.875,
+   "voice_dur": 2.8,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -285,44 +290,107 @@
      "visual": {
       "type": "shot",
       "set": "hallway",
+      "style": "box",
       "chars": [
        {
         "who": "kai",
-        "x": 0.3,
+        "scale": 0.68,
+        "x": 0.405,
+        "expr": "shock",
+        "pose": "idle"
+       },
+       {
+        "who": "zara",
+        "scale": 0.68,
+        "x": 0.595,
+        "expr": "smirk",
+        "pose": "hips",
+        "face": -1
+       }
+      ],
+      "props": [],
+      "at": [
+       "Zara"
+      ],
+      "cam": {
+       "zoom": 1.18,
+       "move": "push",
+       "x": 0.55
+      },
+      "_t": [
+       0.9
+      ]
+     },
+     "end": 2.88
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "t0": 17.405,
+   "dur": 2.055,
+   "voice_at": 17.505,
+   "callouts": [],
+   "voice_dur": 1.975,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "hallway",
+      "style": "box",
+      "chars": [
+       {
+        "who": "kai",
+        "scale": 0.68,
+        "x": 0.405,
         "expr": "surprised",
         "pose": "idle"
        },
        {
         "who": "zara",
-        "x": 0.66,
+        "scale": 0.68,
+        "x": 0.595,
         "expr": "smirk",
         "pose": "point",
         "face": -1,
         "talk": true
        }
       ],
-      "style": "box",
+      "props": [],
       "bubble": {
-       "who": 1,
+       "bx": 0.56,
+       "by": 0.4,
        "text": "Took you long enough!",
-       "at": null,
-       "kind": "say"
+       "kind": "say",
+       "at": 0,
+       "size": 40
       },
+      "at": [
+       "Took"
+      ],
       "cam": {
-       "zoom": 1.06
-      }
+       "zoom": 1.1,
+       "move": "push"
+      },
+      "_t": [
+       0.0
+      ]
      },
-     "end": 4.125
+     "end": 2.055
     }
    ]
   },
   {
-   "id": "s7",
-   "t0": 25.4,
-   "dur": 5.1,
-   "voice_at": 25.5,
+   "id": "s8",
+   "t0": 19.46,
+   "dur": 2.255,
+   "voice_at": 19.56,
    "callouts": [],
-   "voice_dur": 4.85,
+   "voice_dur": 2.175,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -332,38 +400,257 @@
      "visual": {
       "type": "shot",
       "set": "classroom",
+      "style": "box",
+      "chars": [
+       {
+        "who": "zara",
+        "scale": 0.68,
+        "x": 0.5,
+        "expr": "happy",
+        "pose": "up",
+        "face": 1
+       }
+      ],
+      "props": [
+       {
+        "kind": "sign",
+        "x": 0.5,
+        "y": 0.34,
+        "s": 1.7,
+        "text": "MONDAY",
+        "at": 0
+       }
+      ],
+      "at": [
+       "snapping"
+      ],
+      "cam": {
+       "zoom": 1.15,
+       "move": "push"
+      },
+      "tint": "dream",
+      "_t": [
+       0.5599999999999999
+      ]
+     },
+     "end": 2.255
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "t0": 21.715,
+   "dur": 2.755,
+   "voice_at": 21.815,
+   "callouts": [],
+   "voice_dur": 2.675,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "hallway",
+      "style": "box",
       "chars": [
        {
         "who": "kai",
-        "x": 0.3,
-        "expr": "surprised",
-        "pose": "idle"
+        "scale": 0.68,
+        "x": 0.405,
+        "expr": "determined",
+        "pose": "up"
        },
        {
         "who": "zara",
-        "x": 0.62,
+        "scale": 0.68,
+        "x": 0.595,
         "expr": "smirk",
-        "pose": "up",
-        "face": -1,
-        "fx": [
-         "sparkle"
-        ]
+        "pose": "cross",
+        "face": -1
        }
       ],
-      "style": "box",
+      "props": [],
       "at": [
-       "tomorrow"
+       "snap"
+      ],
+      "cam": {
+       "zoom": 1.15,
+       "move": "snap",
+       "at": 0
+      },
+      "fx": [
+       "speed"
+      ],
+      "_t": [
+       0.86
+      ]
+     },
+     "end": 2.755
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "t0": 24.47,
+   "dur": 1.805,
+   "voice_at": 24.57,
+   "callouts": [],
+   "voice_dur": 1.725,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "hallway",
+      "style": "box",
+      "chars": [
+       {
+        "who": "kai",
+        "scale": 0.68,
+        "x": 0.405,
+        "expr": "shock",
+        "pose": "facepalm"
+       },
+       {
+        "who": "zara",
+        "scale": 0.68,
+        "x": 0.595,
+        "expr": "smirk",
+        "pose": "cross",
+        "face": -1
+       }
+      ],
+      "props": [],
+      "at": [
+       "Nothing"
+      ],
+      "cam": {
+       "zoom": 1.18,
+       "move": "push",
+       "x": 0.5
+      },
+      "fx": [
+       "gloom"
+      ],
+      "_t": [
+       0.0
+      ]
+     },
+     "end": 1.8050000000000002
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "t0": 26.275,
+   "dur": 2.53,
+   "voice_at": 26.375,
+   "callouts": [],
+   "voice_dur": 2.45,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "classroom",
+      "style": "box",
+      "chars": [
+       {
+        "who": "zara",
+        "scale": 0.68,
+        "x": 0.405,
+        "expr": "happy",
+        "pose": "up",
+        "face": -1
+       },
+       {
+        "who": "teacher",
+        "scale": 0.68,
+        "x": 0.595,
+        "expr": "talk",
+        "pose": "point",
+        "face": -1
+       }
+      ],
+      "props": [],
+      "at": [
+       "snaps"
       ],
       "cam": {
        "zoom": 1.12,
        "move": "snap",
        "at": 0
       },
+      "fx": [
+       "confetti"
+      ],
       "_t": [
-       2.32
+       0.4
       ]
      },
-     "end": 5.1
+     "end": 2.5300000000000002
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "t0": 28.805,
+   "dur": 2.93,
+   "voice_at": 28.905,
+   "callouts": [],
+   "voice_dur": 2.85,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "shot",
+      "set": "classroom",
+      "style": "box",
+      "chars": [
+       {
+        "who": "kai",
+        "scale": 0.68,
+        "x": 0.405,
+        "expr": "shock",
+        "pose": "idle"
+       },
+       {
+        "who": "zara",
+        "scale": 0.68,
+        "x": 0.595,
+        "expr": "smirk",
+        "pose": "up",
+        "face": -1
+       }
+      ],
+      "props": [],
+      "at": [
+       "tomorrow"
+      ],
+      "cam": {
+       "zoom": 1.2,
+       "move": "snap",
+       "at": 0
+      },
+      "fx": [
+       "exclaim"
+      ],
+      "_t": [
+       0.4
+      ]
+     },
+     "end": 2.93
     }
    ]
   }

@@ -1,10 +1,10 @@
 # Short 02-time-pause: upload sheet (YouTube Studio / mobile app)
-Series: **What If YOU…** · idea from `../../shorts_ideas.json`
+Series: **What If YOU…** · idea from `../../shorts_ideas.json` · format: setup-fails, full-bleed (see `../../shorts_playbook.md` §2)
 
-## Title (≤ 60 chars, the question itself)
-- A: What If You Could Freeze Your Whole School?
-- B: You Snap. The School Freezes.
-- C: What If You Could Pause Time?
+## Title (≤ 60 chars, correction hook)
+- A: You Froze the Whole School. You're NOT Alone.
+- B: What If You Could Freeze Your Whole School?
+- C: You Froze Time. Someone Else Didn't Freeze.
 
 ## Thumbnail
 Cover frame: `build/cover.jpg` (Shorts: pick it in the YouTube app when uploading).
@@ -13,7 +13,7 @@ Cover frame: `build/cover.jpg` (Shorts: pick it in the YouTube app when uploadin
 ```
 What if you snapped your fingers and the whole school froze? You take the last slice of pizza... then you hear footsteps. An original animated "What If YOU…" story; every character is made up.
 
-Plot Twist You: a 45-second story where YOU are the main character, with a twist at the end.
+Plot Twist You: a short story where YOU are the main character, with a twist at the end.
 
 #whatif #story #animation
 ```

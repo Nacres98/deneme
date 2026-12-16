@@ -108,7 +108,7 @@ def subtitle(img, T, words, gt):
         x += f.getlength(t + " ")
 
 
-def subtitle_word(img, words, gt):
+def subtitle_word(img, words, gt, y=1600):
     """Small one-word captions (layout "full", sub_style "word"): white, lowercase, dark outline, no box."""
     cur = None
     for i, w in enumerate(words or []):
@@ -119,7 +119,7 @@ def subtitle_word(img, words, gt):
     toks = glue_text([words[cur]["w"]])
     txt = " ".join(t for t, _ in toks).strip().lower()
     d = ImageDraw.Draw(img); f = F(62, "Black")
-    d.text((W / 2, 1385), txt, font=f, fill=(255, 255, 255, 255), anchor="mm", stroke_width=7, stroke_fill=(20, 16, 34, 255))
+    d.text((W / 2, y), txt, font=f, fill=(255, 255, 255, 255), anchor="mm", stroke_width=7, stroke_fill=(20, 16, 34, 255))
 
 
 def skip_chip(img, text, t):
@@ -216,7 +216,7 @@ def main():
         if sc.get("skip"):
             skip_chip(img, sc["skip"], t)
         if spec.get("sub_style", "word") == "word":
-            subtitle_word(img, seg.get("words"), gt)
+            subtitle_word(img, seg.get("words"), gt, spec.get("sub_y", 1600))
         else:
             subtitle(img, T, seg.get("words"), gt)
         src = sc.get("source")
