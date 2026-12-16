@@ -23,49 +23,49 @@ But the bolt goes right around you in
 three steps.
 
 7
-00:00:12,135 --> 00:00:12,375
-Button.
+00:00:12,135 --> 00:00:15,235
+First, it usually hits a tip, like the
 
 8
-00:00:12,775 --> 00:00:14,975
-It usually hits a tip, like the nose.
+00:00:15,235 --> 00:00:15,535
+nose.
 
 9
-00:00:15,446 --> 00:00:15,706
-Too.
+00:00:16,050 --> 00:00:17,969
+Then it runs along the metal skin like
 
 10
-00:00:16,387 --> 00:00:18,387
-It runs along the metal skin like water
+00:00:17,969 --> 00:00:19,109
+water on a raincoat.
 
 11
-00:00:18,387 --> 00:00:19,186
-on a raincoat.
+00:00:19,547 --> 00:00:21,946
+And it leaves from another tip, like the
 
 12
-00:00:19,640 --> 00:00:22,880
-It leaves from another tip like the tail.
+00:00:21,946 --> 00:00:22,246
+tail.
 
 13
-00:00:23,368 --> 00:00:26,509
+00:00:22,718 --> 00:00:25,858
 That's why, inside, you only see a flash
 
 14
-00:00:26,509 --> 00:00:27,408
+00:00:25,858 --> 00:00:26,757
 and hear a bang.
 
 15
-00:00:27,932 --> 00:00:30,292
+00:00:27,283 --> 00:00:29,643
 Because airliners are built and tested to take
 
 16
-00:00:30,292 --> 00:00:30,733
+00:00:29,643 --> 00:00:30,083
 the hit.
 
 17
-00:00:31,150 --> 00:00:33,850
+00:00:30,501 --> 00:00:33,201
 So the plane flies on and the storm
 
 18
-00:00:33,850 --> 00:00:34,790
+00:00:33,201 --> 00:00:34,140
 is left behind.

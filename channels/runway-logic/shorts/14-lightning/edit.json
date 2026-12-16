@@ -300,7 +300,7 @@
   },
   {
    "id": "s05",
-   "text": "One: it usually hits a tip, like the nose.",
+   "text": "First, it usually hits a tip, like the nose.",
    "visual": {
     "type": "illo",
     "set": "nightsky",
@@ -387,7 +387,7 @@
   },
   {
    "id": "s06",
-   "text": "Two: it runs along the metal skin, like water on a raincoat.",
+   "text": "Then it runs along the metal skin, like water on a raincoat.",
    "visual": {
     "type": "illo",
     "set": "nightsky",
@@ -447,7 +447,7 @@
   },
   {
    "id": "s07",
-   "text": "Three: it leaves from another tip, like the tail.",
+   "text": "And it leaves from another tip, like the tail.",
    "visual": {
     "type": "illo",
     "set": "nightsky",

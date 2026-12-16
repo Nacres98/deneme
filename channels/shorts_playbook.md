@@ -72,7 +72,7 @@ His own pages could not be opened from this container. These points come from pu
   1. **Stake** in the first 3 s: a thing, a risk, now ("Lightning is about to hit your plane.").
   2. **Big question** right after: a scene with `"ask": "WILL IT …?"` (orange card, impact SFX). Keep it to 3–4 words.
   3. **Expectation A, then twist B**: say what you'd think, then what really happens ("You'd think no… But the ship floats").
-  4. **Three numbered steps** for the mechanism: lines start "One: / Two: / Three:" (or First / Then / The problem),
+  4. **Three numbered steps** for the mechanism: lines start "First / Then / And" (never a bare "One:" / "Two:": the TTS swallows it and captions mishear it),
      scenes carry `"step": 1, "step_label": "hollow"` (yellow chip top-left, pop SFX). Story topics may skip steps.
   5. **Re-hook** every ~8–10 s: a "but / here's the catch" line that opens the next small question.
   6. **Persistent element**: `"progress": true` (top bar) and a `"meter": "WAVE HEIGHT"` chip; scenes set `"meter": "40 ft"`
