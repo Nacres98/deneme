@@ -19,21 +19,21 @@ sc.append(dict(dur=2.6, set="kitchen", table=TABLE, ticks=[T, 0],
          dict(kind="splat", x=hx + 30, y=TABLE - 10, s=1.0, k=0.6, flavor="straw", show=0, keys=[{"t": 1.45, "show": 1}])],
   emotes=[dict(kind="sweat", x=BX - 200, y=700, t0=1.8)],
   cam=[{"t": 0, "zoom": 1.0}, {"t": 1.2, "dur": 0.5, "zoom": 1.15, "x": 0.45, "y": 0.6}],
-  sfx=[[0.05, "pop", -6], [1.42, "plop", -2]]))
+  sfx=[[0.05, "pop", -6], [1.42, "plop", -2]], say=[[0.1, "One dollar."]]))
 # 2) $100: three scoops, happy lick
 sc.append(dict(dur=2.4, set="kitchen", table=TABLE, ticks=[T, 1],
   actors=[B(ar=108, expr="smug", hold=["cone", {"scoops": ["vanilla", "straw", "choc"], "k": 1.0}],
            keys=[{"t": 0.9, "dur": 0.3, "ar": 118, "expr": "eat"}, {"t": 1.5, "dur": 0.25, "ar": 108, "expr": "content"}])],
   emotes=[dict(kind="sparkle", x=BX + 330, y=520, t0=1.6)],
   cam=[{"t": 0, "zoom": 1.1, "x": 0.45, "y": 0.55}, {"t": 0.2, "dur": 2.0, "zoom": 1.2}],
-  sfx=[[0.05, "pop", -6], [1.0, "swish", -10], [1.6, "chime", -10]]))
+  sfx=[[0.05, "pop", -6], [1.0, "swish", -10], [1.6, "chime", -10]], say=[[0.1, "One hundred dollars."]]))
 # 3) $1K: gold cone, cherry, glitter
 sc.append(dict(dur=2.4, set="kitchen", table=TABLE, ticks=[T, 2],
   actors=[B(ar=108, expr="shock", hold=["cone", {"scoops": ["gold", "vanilla", "gold"], "k": 1.1, "gold": True, "cherry": True}],
            keys=[{"t": 1.0, "expr": "content"}])],
   emotes=[dict(kind="sparkle", x=BX + 360, y=460, t0=0.2), dict(kind="sparkle", x=BX - 220, y=620, t0=0.6)],
   cam=[{"t": 0, "zoom": 1.0}, {"t": 0.1, "dur": 2.0, "zoom": 1.12, "x": 0.45, "y": 0.5}],
-  sfx=[[0.05, "coin", -4], [0.6, "ding", -8]]))
+  sfx=[[0.05, "coin", -4], [0.9, "ding", -8]], say=[[0.1, "One thousand dollars!"]]))
 # 4) $1M: a giant cone drops in, the frog is already on top eating it
 CX, CY, K, N = 770, 1380, 3.0, 3
 r = 40 * K; frog_base = CY - 50 * K - (N - 1) * r * 1.3 - r * 0.9
@@ -48,7 +48,7 @@ sc.append(dict(dur=4.4, set="kitchen", table=TABLE, ticks=[T, 3],
                      {"t": 2.3, "dur": 0.1, "mouth": 1.3}, {"t": 2.8, "dur": 0.2, "mouth": 0}])],
   emotes=[dict(kind="!", x=330, y=520, t0=1.0, t1=2.6), dict(kind="anger", x=500, y=600, t0=2.95)],
   cam=[{"t": 0, "zoom": 1.0}, {"t": 1.2, "dur": 0.4, "zoom": 1.25, "x": 0.68, "y": 0.42}, {"t": 2.85, "dur": 0.25, "zoom": 1.1, "x": 0.45, "y": 0.45}],
-  sfx=[[0.05, "whoosh", -6], [0.95, "impact", -3], [1.45, "pop", -8], [1.8, "pop", -8], [2.3, "burp", 0], [2.95, "impact", -10]]))
+  sfx=[[0.05, "whoosh", -6], [0.95, "impact", -3], [1.45, "pop", -8], [1.8, "pop", -8], [2.3, "burp", 0], [2.95, "impact", -10]], say=[[0.1, "One... MILLION dollars!"]]))
 spec = dict(title="Ice Cream: $1 vs $1M", series="Buddy vs Grump", fps=30, music={"on": True, "db": -21, "bpm": 118, "seed": 4},
             cover_at=[3, 0.45], scenes=sc)
 Path(__file__).with_name("skit.json").write_text(json.dumps(spec, indent=1))

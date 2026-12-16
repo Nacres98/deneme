@@ -8,5 +8,19 @@
   "buddy": "Buddy: our own blocky hero, cube head (warm white), orange hoodie, navy pants, big brows. Original design, NOT Roblox's Noob or Minecraft's Steve.",
   "grump": "Grump: a small blocky green frog with heavy lids; steals food, never smiles."
  },
- "replaces": "anchor-logic (user choice 2026-12-16; Anchor Logic files kept as they are, nothing produced)"
+ "replaces": "anchor-logic (user choice 2026-12-16; Anchor Logic files kept as they are, nothing produced)",
+ "voice": {
+  "engine": "elevenlabs",
+  "voice_id": "ZnK8QixO3gwLqbwIh5NX",
+  "name": "ex Behind The Price / Anchor Logic narrator, reused as the skit announcer (2026-12-16)",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.55,
+   "use_speaker_boost": true
+  },
+  "speed": 1.05,
+  "note": "Only short announcer lines at comparison beats ($1 / $100 / $1K / $1M), ~60 characters a Short (user request 2026-12-16)."
+ }
 }

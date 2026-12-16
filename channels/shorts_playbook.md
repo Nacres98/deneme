@@ -129,7 +129,8 @@ The idea banks are in `channels/<slug>/shorts_ideas.json`. The panel's "Sırada"
 
 
 ## Skits (Boxhead Buddy, user choice 2026-12-16, style reference: @capybluh, studied only)
-- **Wordless** 10–20 s comedy: no narration, the joke is in poses, faces, timing and SFX. Renderer `tools/skit/` (skit.json).
+- **Wordless** 10–20 s comedy: no narration, the joke is in poses, faces, timing and SFX. **Except comparison beats** (user rule
+  2026-12-16): an announcer says each rung ("One dollar… One MILLION dollars!") via scene `say` (ElevenLabs, channel.json `voice`). Renderer `tools/skit/` (skit.json).
 - **Own characters only:** Buddy (cube head, orange hoodie, navy pants) and Grump (blocky green frog). Never Roblox's Noob,
   Minecraft's Steve, GTA or any game's characters, logos or names; no "GTA 6" bait titles. Never copy another channel's skit;
   use common formats ($1 vs $1M, expectation vs reality, kid vs adult, then vs now) with our own jokes.

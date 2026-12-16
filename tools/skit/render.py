@@ -9,7 +9,8 @@ skit.json: {"title", "music": {"on", "db"}, "scenes": [{"dur": s, "set": "kitche
   "actors": [{"kind": "buddy|frog", "x", "base", "s", <param>..., "keys": [{"t": s, "dur": s, <param>: v}]}],
   "items": [{"kind": "cone|scoop|splat|price", "x", "y", "s", ..., "keys": [...] }],
   "emotes": [{"kind": "sweat|anger|sparkle|!|?", "x", "y", "t0", "t1"}],
-  "sfx": [[t, "pop|whoosh|impact|coin|chime|plop|burp|ding", gain_db]]}]}
+  "sfx": [[t, "pop|whoosh|impact|coin|chime|plop|burp|ding", gain_db]],
+  "say": [[t, "One dollar."]]}]}   announcer lines (channel.json "voice", ElevenLabs; cached per text in audio/say/)
 Numeric params ease between keys; any other value (expr, hold) switches at the key's t. "on": actor attached to item."""
 import argparse, json, math, subprocess, sys
 from pathlib import Path
@@ -78,6 +79,31 @@ def cam_at(cam, t):
     return st["zoom"], st["x"], st["y"]
 
 
+def says(scenes):
+    t0 = 0.0
+    for sc in scenes:
+        for t, txt in sc.get("say", []):
+            yield t0 + t, txt
+        t0 += sc["dur"]
+
+
+def announce(proj, lines, total):
+    """ElevenLabs announcer lines, cached by text + voice in <proj>/audio/say/; returns the voice track."""
+    import hashlib
+    from tools.shorts.voice import tts_elevenlabs
+    vc = json.loads((proj.parents[1] / "channel.json").read_text())["voice"]
+    d = proj / "audio" / "say"; d.mkdir(parents=True, exist_ok=True)
+    vo = np.zeros(int(total * audio.SR), np.float32)
+    for t, txt in lines:
+        key = hashlib.sha1(f"{txt}|{vc['voice_id']}|{vc['settings']}|{vc.get('speed', 1)}".encode()).hexdigest()[:12]
+        wav = d / f"{key}.wav"
+        if not wav.exists():
+            tts_elevenlabs([(key, txt)], vc["voice_id"], d, vc["model"], vc["settings"], vc.get("speed", 1.0))
+        w = audio.load_wav(wav); i = int(t * audio.SR); j = min(len(vo), i + len(w))
+        vo[i:j] += w[:j - i]
+    return vo
+
+
 def frame(sc, t, cache):
     key = (id(sc), "bg")
     if key not in cache:
@@ -137,9 +163,13 @@ def main():
             sfx.append((t0 + 0.01, "swish", -14))
         sfx += [(t0 + e[0], e[1], e[2] if len(e) > 2 else -8) for e in sc.get("sfx", [])]
         t0 += sc["dur"]
+    vo = np.zeros(int(total * audio.SR), np.float32)
+    lines = [(t_, txt) for t_, txt in says(scenes)]
+    if lines:
+        vo = announce(proj, lines, total)
     m = spec.get("music", {})
     bed = audio.music_bed(total, bpm=m.get("bpm", 120), seed=m.get("seed", 7)) if m.get("on", True) else None
-    mixed = audio.mix(total, np.zeros(int(total * audio.SR), np.float32), sfx, bed, music_db=m.get("db", -20), sfx_db=-6, duck_db=0)
+    mixed = audio.mix(total, vo, sfx, bed, music_db=m.get("db", -20), sfx_db=-6, duck_db=-8 if lines else 0)
     wav = proj / "build" / "mix.wav"; audio.write_wav(wav, mixed)
     out = proj / "build" / "short.mp4"
     ff = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(fps), "-i", "-",
