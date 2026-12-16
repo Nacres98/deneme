@@ -68,9 +68,10 @@ def banner(out):
         T -= 2
     text(d, (x0, ycen), "BOXHEAD", T, (255, 255, 255))
     text(d, (x0 + F(T).getlength("BOXHEAD "), ycen), "BUDDY", T, ACC)
-    text(d, (x0 + 4, ycen + 92), "$1 VS $1M • THEN VS NOW • SNACK FAILS", 36, (255, 220, 90))
-    d.rounded_rectangle((x0, ycen + 128, x0 + 440, ycen + 178), 25, fill=SUP, outline=INK, width=5)
-    text(d, (x0 + 220, ycen + 153), "NEW SHORTS 4x A WEEK", 28, (255, 255, 255), anchor="mm", sw=4)
+    text(d, (x0 + 4, ycen + 92), "$1 VS $1M • THEN VS NOW • SNACK FAILS", 36, (255, 255, 255))
+    bw = F(28).getlength("NEW SHORTS DAILY") + 70
+    d.rounded_rectangle((x0, ycen + 128, x0 + bw, ycen + 178), 25, fill=SUP, outline=INK, width=5)
+    text(d, (x0 + bw / 2, ycen + 153), "NEW SHORTS DAILY", 28, (255, 255, 255), anchor="mm", sw=4)
     img.convert("RGB").save(out / "banner_2560x1440.jpg", quality=92)
     img.crop((0, (HB - 423) // 2, WB, (HB + 423) // 2)).resize((1280, 212)).convert("RGB").save(out / "banner_preview_desktop.jpg", quality=90)
     img.crop(((WB - 1546) // 2, (HB - 423) // 2, (WB + 1546) // 2, (HB + 423) // 2)).convert("RGB").save(out / "banner_preview_mobile.jpg", quality=90)

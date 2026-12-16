@@ -18,7 +18,7 @@ Handle 14 gün içinde en fazla 2 kez değiştirilebilir; bu yüzden ilk denemed
 | `avatar_800.jpg` | Profil resmi + video filigranı | Buddy'nin küp kafası; 98 px'te de okunuyor (`avatar_preview_98px.png`) |
 | `banner_2560x1440.jpg` | Banner | Yazı ve karakterler 1235×338 güvenli alanda; önizlemeler `banner_preview_desktop.jpg`, `banner_preview_mobile.jpg` |
 
-Banner yazısı: **BOXHEAD BUDDY** · "$1 VS $1M • THEN VS NOW • SNACK FAILS" · "NEW SHORTS 4x A WEEK". Solda el sallayan Buddy,
+Banner yazısı: **BOXHEAD BUDDY** · "$1 VS $1M • THEN VS NOW • SNACK FAILS" · "NEW SHORTS DAILY" (kullanıcı tercihi 2026-12-16; alt satır beyaz, sarı değil). Solda el sallayan Buddy,
 sağda çaldığı cipsle Grump. Tüm çizimler bizim (Roblox/Minecraft karakteri, logo ya da gerçek marka yok).
 
 ## Açıklama
