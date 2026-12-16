@@ -48,7 +48,10 @@
   "tempo": 1.0,
   "gap": 0.08
  },
- "sub_fix": {},
+ "sub_fix": {
+  "pain": "pane",
+  "pains": "panes"
+ },
  "layout": "full",
  "sub_style": "word",
  "cover_at": 0.6,

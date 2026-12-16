@@ -6,21 +6,21 @@
  "voice_draft": {
   "engine": "kokoro",
   "voice": "am_michael",
-  "speed": 0.95
+  "speed": 1.1
  },
  "music": {
   "on": true,
   "db": -26
  },
- "pad": 0.25,
+ "pad": 0.06,
  "subtitles": true,
  "ambient": true,
- "max_still": 3.5,
+ "max_still": 2.5,
  "mascot": {
   "on": false
  },
  "sfx_pack": "aviation",
- "title": "Why Is the Flight Home Always Longer?",
+ "title": "The Flight Home Is NOT Longer. The Wind Is.",
  "series": "Plane Secrets",
  "length_target": [
   0.4,
@@ -28,38 +28,394 @@
  ],
  "headline": [
   [
-   "SAME PLANE.",
-   "w"
+   "SLOWER",
+   "y"
   ],
   [
-   "WHY IS HOME SLOWER?",
-   "g"
+   "HOME?",
+   "w"
   ]
  ],
  "callout_skip": [
-  "plane",
-  "flight"
+  "wind",
+  "home"
  ],
- "pad_overrides": {
-  "a1": 0.1
- },
+ "pad_overrides": {},
  "callouts_numeric": false,
  "callouts": false,
  "brand_mark": false,
+ "voice_final_override": {
+  "tempo": 1.0,
+  "gap": 0.08
+ },
+ "sub_fix": {},
+ "layout": "full",
+ "sub_style": "word",
+ "cover_at": 0.6,
  "scenes": [
   {
-   "id": "a1",
-   "text": "Fly from New York to London, and the trip home takes longer. Same plane. Same distance. Why?",
+   "id": "s01",
+   "text": "The flight home always takes longer. Same plane, same distance.",
    "visual": {
     "type": "illo",
     "set": "ocean",
+    "zoom": 1.0,
     "props": [
      {
       "kind": "jet",
-      "x": 0.12,
-      "y": 0.42,
-      "s": 1.0,
+      "x": 0.56,
+      "y": 0.4,
       "live": true,
+      "s": 0.85,
+      "flip": true,
+      "anim": [
+       {
+        "at": null,
+        "t0": 0,
+        "to": {
+         "x": 0.47
+        },
+        "dur": 4.0
+       }
+      ]
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "+1 hour?",
+      "x": 0.5,
+      "y": 0.22,
+      "style": "item",
+      "size": 52,
+      "at": 0,
+      "rot": -5
+     }
+    ],
+    "at": [
+     "home",
+     "same"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      {
+       "t0": 0,
+       "dur": 3.0,
+       "zoom": 1.25,
+       "x": 0.5,
+       "y": 0.45
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s02",
+   "text": "Let's fly New York to London.",
+   "visual": {
+    "type": "illo",
+    "set": "sky",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "jet",
+      "x": 0.42,
+      "y": 0.5,
+      "live": true,
+      "s": 0.85,
+      "anim": [
+       {
+        "at": null,
+        "t0": 0,
+        "to": {
+         "x": 0.56
+        },
+        "dur": 2.4
+       }
+      ]
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "NYC \u2192 London",
+      "x": 0.5,
+      "y": 0.25,
+      "style": "item",
+      "size": 52,
+      "at": null,
+      "rot": -3
+     }
+    ],
+    "at": [
+     "fly"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   },
+   "skip": "day one"
+  },
+  {
+   "id": "s03",
+   "text": "Up high, there's a river of wind: the jet stream.",
+   "visual": {
+    "type": "illo",
+    "set": "sky",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "wind",
+      "x": 0.5,
+      "y": 0.42,
+      "live": true,
+      "w": 1.05,
+      "dir": 1,
+      "th": 0.1,
+      "text": "JET STREAM",
+      "anim": [
+       {
+        "at": 0,
+        "from": {
+         "th": 0.0
+        },
+        "to": {
+         "th": 0.1
+        },
+        "dur": 0.8
+       }
+      ]
+     },
+     {
+      "kind": "jet",
+      "x": 0.5,
+      "y": 0.6,
+      "live": true,
+      "s": 0.85
+     }
+    ],
+    "people": [],
+    "labels": [],
+    "at": [
+     "river"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.3,
+       "x": 0.5,
+       "y": 0.5
+      },
+      {
+       "t0": 0,
+       "dur": 3.0,
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   },
+   "source": "confirmed: NOAA"
+  },
+  {
+   "id": "s04",
+   "text": "It blows west to east, around a hundred and ten miles an hour.",
+   "visual": {
+    "type": "illo",
+    "set": "sky",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "wind",
+      "x": 0.5,
+      "y": 0.42,
+      "live": true,
+      "w": 1.05,
+      "dir": 1,
+      "th": 0.14
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "west \u2192 east",
+      "x": 0.5,
+      "y": 0.22,
+      "style": "item",
+      "size": 52,
+      "at": 0,
+      "rot": -4
+     },
+     {
+      "text": "~110 mph",
+      "x": 0.5,
+      "y": 0.66,
+      "style": "item",
+      "size": 64,
+      "at": null,
+      "rot": 4
+     }
+    ],
+    "at": [
+     "blows"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      {
+       "t0": 0,
+       "dur": 3.2,
+       "zoom": 1.3,
+       "x": 0.5,
+       "y": 0.45
+      }
+     ]
+    }
+   },
+   "source": "reported: NOAA via Fox Weather"
+  },
+  {
+   "id": "s05",
+   "text": "Heading east, it pushes you. Free speed.",
+   "visual": {
+    "type": "illo",
+    "set": "sky",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "wind",
+      "x": 0.5,
+      "y": 0.42,
+      "live": true,
+      "w": 1.05,
+      "dir": 1,
+      "th": 0.12
+     },
+     {
+      "kind": "jet",
+      "x": 0.38,
+      "y": 0.42,
+      "live": true,
+      "s": 0.85,
+      "anim": [
+       {
+        "at": 0,
+        "to": {
+         "x": 0.56
+        },
+        "dur": 1.4
+       }
+      ]
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "tailwind",
+      "x": 0.5,
+      "y": 0.22,
+      "style": "item",
+      "size": 52,
+      "at": 0,
+      "rot": -5
+     }
+    ],
+    "at": [
+     "pushes"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   },
+   "source": "reported: The Conversation"
+  },
+  {
+   "id": "s06",
+   "text": "Now fly home.",
+   "visual": {
+    "type": "illo",
+    "set": "ocean",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "jet",
+      "x": 0.5,
+      "y": 0.42,
+      "live": true,
+      "s": 0.85,
+      "flip": true
+     }
+    ],
+    "people": [],
+    "labels": [],
+    "at": [
+     "home"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      {
+       "t0": 0,
+       "dur": 1.4,
+       "zoom": 1.2,
+       "x": 0.5,
+       "y": 0.45
+      }
+     ]
+    }
+   },
+   "skip": "a week later"
+  },
+  {
+   "id": "s07",
+   "text": "Problem. That wind is now in your face.",
+   "visual": {
+    "type": "illo",
+    "set": "sky",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "wind",
+      "x": 0.5,
+      "y": 0.42,
+      "live": true,
+      "w": 1.05,
+      "dir": 1,
+      "th": 0.12
+     },
+     {
+      "kind": "jet",
+      "x": 0.56,
+      "y": 0.42,
+      "live": true,
+      "s": 0.85,
+      "flip": true,
       "anim": [
        {
         "at": null,
@@ -67,367 +423,162 @@
         "to": {
          "x": 0.5
         },
-        "dur": 4.5
-       }
-      ]
-     },
-     {
-      "kind": "jet",
-      "x": 1.2,
-      "y": 0.52,
-      "s": 1.0,
-      "flip": true,
-      "live": true,
-      "anim": [
-       {
-        "at": 1,
-        "to": {
-         "x": 0.72
-        },
-        "dur": 2.5
+        "dur": 3.0
        }
       ]
      }
     ],
+    "people": [],
     "labels": [
      {
-      "text": "NEW YORK",
-      "x": 0.12,
-      "y": 0.92,
-      "style": "tag",
-      "size": 34,
-      "at": null
-     },
-     {
-      "text": "LONDON",
-      "x": 0.88,
-      "y": 0.92,
-      "style": "tag",
-      "size": 34,
-      "at": null
-     },
-     {
-      "text": "FASTER →",
-      "x": 0.3,
-      "y": 0.14,
-      "style": "sign",
-      "size": 38,
-      "at": 0
-     },
-     {
-      "text": "← SLOWER",
-      "x": 0.7,
-      "y": 0.24,
-      "style": "burst",
-      "size": 40,
-      "at": 1
+      "text": "headwind",
+      "x": 0.5,
+      "y": 0.22,
+      "style": "item",
+      "size": 52,
+      "at": 0,
+      "rot": 5
      }
+    ],
+    "at": [
+     "face"
     ],
     "cam": {
      "keys": [
       {
-       "zoom": 1.15,
-       "x": 0.3,
+       "zoom": 1.0,
+       "x": 0.5,
        "y": 0.5
       },
       {
-       "t0": 0.2,
-       "dur": 4.0,
-       "zoom": 1.05,
+       "t0": 0,
+       "dur": 2.6,
+       "zoom": 1.3,
        "x": 0.5,
-       "y": 0.5
+       "y": 0.45
       }
      ]
-    },
-    "at": [
-     "London",
-     "home"
-    ]
+    }
    }
   },
   {
-   "id": "a2",
-   "text": "High up where planes cruise, there's a river of wind called the jet stream. It blows from west to east.",
+   "id": "s08",
+   "text": "Like walking up a down escalator.",
    "visual": {
     "type": "illo",
     "set": "sky",
+    "zoom": 1.0,
     "props": [
      {
       "kind": "wind",
       "x": 0.5,
       "y": 0.42,
+      "live": true,
       "w": 1.05,
       "dir": 1,
-      "th": 0.08,
-      "text": "JET STREAM",
-      "live": true
+      "th": 0.16
      },
      {
       "kind": "jet",
-      "x": -0.15,
-      "y": 0.44,
-      "s": 0.85,
+      "x": 0.53,
+      "y": 0.42,
       "live": true,
+      "s": 0.85,
+      "flip": true,
+      "anim": [
+       {
+        "at": null,
+        "t0": 0,
+        "to": {
+         "x": 0.49
+        },
+        "dur": 2.6
+       }
+      ]
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "so slow",
+      "x": 0.5,
+      "y": 0.7,
+      "style": "item",
+      "size": 52,
+      "at": 0,
+      "rot": -4
+     }
+    ],
+    "at": [
+     "escalator"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.4,
+       "x": 0.5,
+       "y": 0.45
+      },
+      {
+       "t0": 0,
+       "dur": 2.4,
+       "zoom": 1.15,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s09",
+   "text": "Fix: pilots plan a route around the strongest part.",
+   "visual": {
+    "type": "illo",
+    "set": "sky",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "wind",
+      "x": 0.5,
+      "y": 0.3,
+      "live": true,
+      "w": 1.05,
+      "dir": 1,
+      "th": 0.12
+     },
+     {
+      "kind": "jet",
+      "x": 0.62,
+      "y": 0.7,
+      "live": true,
+      "s": 0.85,
+      "flip": true,
       "anim": [
        {
         "at": 0,
         "to": {
-         "x": 0.8
+         "x": 0.45
         },
-        "dur": 4.0
+        "dur": 2.4
        }
       ]
      }
     ],
+    "people": [],
     "labels": [
      {
-      "text": "WEST → EAST",
-      "x": 0.5,
-      "y": 0.8,
-      "style": "burst",
-      "size": 46,
-      "at": 1
-     }
-    ],
-    "cam": {
-     "keys": [
-      {
-       "zoom": 1.2,
-       "x": 0.4,
-       "y": 0.45
-      },
-      {
-       "t0": 0.1,
-       "dur": 4.5,
-       "zoom": 1.04,
-       "x": 0.55,
-       "y": 0.5
-      }
-     ]
-    },
-    "at": [
-     "river",
-     "blows"
-    ],
-    "zoom": 1.0
-   },
-   "source": "NOAA"
-  },
-  {
-   "id": "a3",
-   "text": "Its winds average around a hundred and ten miles an hour. And over the Atlantic, they can top two hundred.",
-   "visual": {
-    "type": "illo",
-    "set": "sky",
-    "props": [
-     {
-      "kind": "wind",
-      "x": 0.5,
-      "y": 0.3,
-      "w": 1.05,
-      "dir": 1,
-      "th": 0.06,
-      "live": true
-     },
-     {
-      "kind": "wind",
-      "x": 0.5,
-      "y": 0.55,
-      "w": 1.05,
-      "dir": 1,
-      "th": 0.05,
-      "live": true,
-      "speed": 0.12,
-      "anim": [
-       {
-        "at": 1,
-        "to": {
-         "th": 0.13,
-         "amp": 0.045,
-         "speed": 0.3
-        },
-        "dur": 1.2
-       }
-      ]
-     }
-    ],
-    "labels": [
-     {
-      "text": "≈ 110 MPH AVERAGE",
-      "x": 0.5,
-      "y": 0.12,
-      "style": "sign",
-      "size": 42,
-      "at": 0
-     },
-     {
-      "text": "200+ MPH",
-      "x": 0.5,
-      "y": 0.82,
-      "style": "burst",
-      "size": 52,
-      "at": 1
-     }
-    ],
-    "cam": {
-     "keys": [
-      {
-       "zoom": 1.0,
-       "x": 0.5,
-       "y": 0.5
-      },
-      {
-       "at": 1,
-       "dur": 1.5,
-       "zoom": 1.2,
-       "x": 0.5,
-       "y": 0.55
-      }
-     ]
-    },
-    "at": [
-     "average",
-     "Atlantic"
-    ],
-    "zoom": 1.0
-   },
-   "source": "reported: NOAA via Fox Weather"
-  },
-  {
-   "id": "a4",
-   "text": "Heading east, the plane rides it like a free push from behind.",
-   "visual": {
-    "type": "illo",
-    "set": "sky",
-    "props": [
-     {
-      "kind": "wind",
-      "x": 0.5,
-      "y": 0.5,
-      "w": 1.05,
-      "dir": 1,
-      "th": 0.14,
-      "live": true,
-      "speed": 0.3
-     },
-     {
-      "kind": "jet",
-      "x": 0.2,
-      "y": 0.56,
-      "s": 1.1,
-      "live": true,
-      "anim": [
-       {
-        "at": null,
-        "t0": 0,
-        "to": {
-         "x": 0.82
-        },
-        "dur": 3.6
-       }
-      ]
-     }
-    ],
-    "labels": [
-     {
-      "text": "TAILWIND",
-      "x": 0.5,
-      "y": 0.14,
-      "style": "burst",
-      "size": 52,
-      "at": 0
-     },
-     {
-      "text": "EAST",
-      "x": 0.88,
-      "y": 0.86,
-      "style": "tag",
-      "size": 34,
-      "at": null
-     }
-    ],
-    "cam": {
-     "keys": [
-      {
-       "zoom": 1.25,
-       "x": 0.3,
-       "y": 0.5
-      },
-      {
-       "t0": 0.1,
-       "dur": 3.4,
-       "zoom": 1.25,
-       "x": 0.7,
-       "y": 0.5
-      }
-     ]
-    },
-    "at": [
-     "rides"
-    ],
-    "zoom": 1.0
-   }
-  },
-  {
-   "id": "a5",
-   "text": "Heading west, pilots try to fly around it, because flying into it is like walking up a down escalator.",
-   "visual": {
-    "type": "illo",
-    "set": "sky",
-    "props": [
-     {
-      "kind": "wind",
-      "x": 0.5,
-      "y": 0.3,
-      "w": 1.05,
-      "dir": 1,
-      "th": 0.1,
-      "live": true
-     },
-     {
-      "kind": "jet",
-      "x": 0.9,
-      "y": 0.72,
-      "s": 1.0,
-      "flip": true,
-      "live": true,
-      "anim": [
-       {
-        "at": null,
-        "t0": 0,
-        "to": {
-         "x": 0.35
-        },
-        "dur": 6.0
-       }
-      ]
-     }
-    ],
-    "labels": [
-     {
-      "text": "FLY AROUND IT",
+      "text": "around it",
       "x": 0.5,
       "y": 0.52,
-      "style": "sign",
-      "size": 40,
-      "at": 0
-     },
-     {
-      "text": "HEADWIND = SLOWER",
-      "x": 0.5,
-      "y": 0.1,
-      "style": "burst",
-      "size": 42,
-      "at": 1
-     },
-     {
-      "text": "WEST",
-      "x": 0.12,
-      "y": 0.86,
-      "style": "tag",
-      "size": 34,
-      "at": null
+      "style": "item",
+      "size": 52,
+      "at": 0,
+      "rot": -3
      }
+    ],
+    "at": [
+     "around"
     ],
     "cam": {
      "keys": [
@@ -435,117 +586,147 @@
        "zoom": 1.0,
        "x": 0.5,
        "y": 0.5
-      },
-      {
-       "at": 1,
-       "dur": 1.5,
-       "zoom": 1.15,
-       "x": 0.5,
-       "y": 0.45
       }
      ]
-    },
-    "at": [
-     "around",
-     "escalator"
-    ],
-    "zoom": 1.0
+    }
    },
    "source": "reported: The Conversation"
   },
   {
-   "id": "a6",
-   "text": "That's why the flight home feels longer. Next time, check the times both ways.",
+   "id": "s10",
+   "text": "Still slower, just less slow.",
    "visual": {
     "type": "illo",
     "set": "ocean",
-    "people": [
-     {
-      "x": 0.2,
-      "look": "juno",
-      "pose": "point",
-      "expr": "happy",
-      "h": 0.6,
-      "base": 0.98,
-      "live": true
-     }
-    ],
+    "zoom": 1.0,
     "props": [
      {
-      "kind": "wind",
-      "x": 0.5,
-      "y": 0.25,
-      "w": 1.05,
-      "dir": 1,
-      "th": 0.07,
-      "live": true
-     },
-     {
       "kind": "jet",
-      "x": 0.45,
+      "x": 0.56,
       "y": 0.42,
-      "s": 0.9,
       "live": true,
-      "anim": [
-       {
-        "at": null,
-        "t0": 0,
-        "to": {
-         "x": 0.85
-        },
-        "dur": 5
-       }
-      ]
-     },
-     {
-      "kind": "jet",
-      "x": 0.95,
-      "y": 0.62,
-      "s": 0.9,
+      "s": 0.85,
       "flip": true,
-      "live": true,
       "anim": [
        {
         "at": null,
         "t0": 0,
         "to": {
-         "x": 0.6
+         "x": 0.46
         },
-        "dur": 5
+        "dur": 2.4
        }
       ]
      }
     ],
+    "people": [],
     "labels": [
      {
-      "text": "CHECK BOTH WAYS",
-      "x": 0.62,
-      "y": 0.88,
-      "style": "burst",
-      "size": 44,
-      "at": 0
+      "text": "less slow",
+      "x": 0.5,
+      "y": 0.24,
+      "style": "item",
+      "size": 52,
+      "at": 0,
+      "rot": 4
      }
+    ],
+    "at": [
+     "slower"
     ],
     "cam": {
      "keys": [
       {
-       "zoom": 1.12,
-       "x": 0.4,
-       "y": 0.5
+       "zoom": 1.2,
+       "x": 0.5,
+       "y": 0.45
       },
       {
-       "at": 0,
-       "dur": 1.2,
-       "zoom": 1.04,
+       "t0": 0,
+       "dur": 2.0,
+       "zoom": 1.0,
        "x": 0.5,
        "y": 0.5
       }
      ]
-    },
+    }
+   }
+  },
+  {
+   "id": "s11",
+   "text": "Next flight, check the times both ways.",
+   "visual": {
+    "type": "illo",
+    "set": "ocean",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "jet",
+      "x": 0.44,
+      "y": 0.38,
+      "live": true,
+      "s": 0.75,
+      "anim": [
+       {
+        "at": null,
+        "t0": 0,
+        "to": {
+         "x": 0.54
+        },
+        "dur": 3
+       }
+      ]
+     },
+     {
+      "kind": "jet",
+      "x": 0.56,
+      "y": 0.6,
+      "live": true,
+      "s": 0.75,
+      "flip": true,
+      "anim": [
+       {
+        "at": null,
+        "t0": 0,
+        "to": {
+         "x": 0.46
+        },
+        "dur": 3
+       }
+      ]
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "both ways",
+      "x": 0.5,
+      "y": 0.22,
+      "style": "item",
+      "size": 52,
+      "at": 0,
+      "rot": -4
+     }
+    ],
     "at": [
      "check"
     ],
-    "zoom": 1.0
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      {
+       "at": 0,
+       "dur": 1.6,
+       "zoom": 1.2,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
    }
   }
  ]

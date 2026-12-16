@@ -4,5 +4,16 @@
  "a3": "Its winds average around a hundred and ten miles an hour. And over the Atlantic, they can top two hundred.|am_michael|0.95",
  "a4": "Heading east, the plane rides it like a free push from behind.|am_michael|0.95",
  "a5": "Heading west, pilots try to fly around it, because flying into it is like walking up a down escalator.|am_michael|0.95",
- "a6": "That's why the flight home feels longer. Next time, check the times both ways.|am_michael|0.95"
+ "a6": "That's why the flight home feels longer. Next time, check the times both ways.|am_michael|0.95",
+ "s01": "The flight home always takes longer. Same plane, same distance.|am_michael|1.1",
+ "s02": "Let's fly New York to London.|am_michael|1.1",
+ "s03": "Up high, there's a river of wind: the jet stream.|am_michael|1.1",
+ "s04": "It blows west to east, around a hundred and ten miles an hour.|am_michael|1.1",
+ "s05": "Heading east, it pushes you. Free speed.|am_michael|1.1",
+ "s06": "Now fly home.|am_michael|1.1",
+ "s07": "Problem. That wind is now in your face.|am_michael|1.1",
+ "s08": "Like walking up a down escalator.|am_michael|1.1",
+ "s09": "Fix: pilots plan a route around the strongest part.|am_michael|1.1",
+ "s10": "Still slower, just less slow.|am_michael|1.1",
+ "s11": "Next flight, check the times both ways.|am_michael|1.1"
 }

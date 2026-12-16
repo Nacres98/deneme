@@ -1,59 +1,63 @@
 1
-00:00:00,000 --> 00:00:02,140
-Fly from New York to London, and the
+00:00:00,100 --> 00:00:02,180
+The flight home always takes longer.
 
 2
-00:00:02,140 --> 00:00:05,320
-trip home takes longer, same plane, same distance.
+00:00:02,740 --> 00:00:04,059
+Same plane, same distance.
 
 3
-00:00:05,980 --> 00:00:06,259
-Why?
+00:00:04,785 --> 00:00:06,645
+Let's fly New York to London.
 
 4
-00:00:06,679 --> 00:00:09,298
-High up where planes cruise, there's a river
+00:00:07,370 --> 00:00:09,710
+Up high there's a river of wind, the
 
 5
-00:00:09,298 --> 00:00:11,079
-of wind called the jet stream.
+00:00:09,710 --> 00:00:10,310
+jet stream.
 
 6
-00:00:11,618 --> 00:00:13,359
-It blows from west to east.
+00:00:11,080 --> 00:00:14,419
+It blows west to east, around 110 miles
 
 7
-00:00:13,897 --> 00:00:17,216
-Its winds average around 110 miles an hour,
+00:00:14,419 --> 00:00:15,000
+an hour.
 
 8
-00:00:17,577 --> 00:00:20,196
-and over the Atlantic, they can top 200.
+00:00:15,664 --> 00:00:18,064
+Heading east it pushes you, free speed.
 
 9
-00:00:20,881 --> 00:00:23,400
-Heading east, the plane rides it like a
+00:00:18,774 --> 00:00:19,974
+Now fly home.
 
 10
-00:00:23,400 --> 00:00:24,760
-free push from behind.
+00:00:20,609 --> 00:00:21,309
+Problem?
 
 11
-00:00:25,266 --> 00:00:28,306
-Heading west, pilots try to fly around it,
+00:00:21,609 --> 00:00:22,890
+That wind is now in your face.
 
 12
-00:00:28,426 --> 00:00:30,646
-because flying into it is like walking up
+00:00:23,594 --> 00:00:25,695
+Like walking up a down escalator.
 
 13
-00:00:30,646 --> 00:00:31,786
-a down escalator.
+00:00:26,329 --> 00:00:26,949
+Fix.
 
 14
-00:00:32,195 --> 00:00:34,314
-That's why the flight home feels longer.
+00:00:27,349 --> 00:00:29,369
+Pilots plan a route around the strongest part.
 
 15
-00:00:34,875 --> 00:00:37,155
-Next time, check the times both ways.
+00:00:30,015 --> 00:00:31,734
+Still slower, just less slow.
+
+16
+00:00:32,424 --> 00:00:34,744
+Next flight, check the times both ways.

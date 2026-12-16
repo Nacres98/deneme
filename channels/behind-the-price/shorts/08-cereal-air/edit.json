@@ -6,20 +6,20 @@
  "voice_draft": {
   "engine": "kokoro",
   "voice": "am_fenrir",
-  "speed": 0.95
+  "speed": 1.08
  },
  "music": {
   "on": true,
   "db": -26
  },
- "pad": 0.25,
+ "pad": 0.06,
  "subtitles": true,
  "ambient": true,
- "max_still": 3.5,
+ "max_still": 2.5,
  "mascot": {
   "on": false
  },
- "title": "Why Is Your Cereal Box Half Air?",
+ "title": "Your Cereal Box Is Half Air. It's NOT a Scam.",
  "series": "Why It Costs That",
  "length_target": [
   0.4,
@@ -27,222 +27,177 @@
  ],
  "headline": [
   [
-   "WHY IS YOUR",
-   "w"
+   "HALF",
+   "y"
   ],
   [
-   "CEREAL BOX HALF AIR?",
-   "g"
+   "AIR?",
+   "w"
   ]
  ],
  "callout_skip": [
   "cereal",
-  "box"
+  "air"
  ],
- "pad_overrides": {
-  "a1": 0.1
- },
+ "pad_overrides": {},
  "callouts_numeric": false,
  "callouts": false,
  "brand_mark": false,
+ "voice_final_override": {
+  "tempo": 1.0,
+  "gap": 0.08
+ },
+ "sub_fix": {},
+ "layout": "full",
+ "sub_style": "word",
+ "cover_at": 0.6,
  "scenes": [
   {
-   "id": "a1",
-   "text": "Open a box of cereal. Why is so much of it just air? Is that even legal?",
+   "id": "s01",
+   "text": "Your cereal box is half air. And no, it's not a scam.",
    "visual": {
     "type": "illo",
     "set": "grocery",
-    "people": [
-     {
-      "x": 0.24,
-      "look": "host",
-      "pose": "think",
-      "expr": "surprised",
-      "h": 0.55,
-      "base": 0.97,
-      "live": true
-     }
-    ],
+    "zoom": 1.0,
     "props": [
      {
       "kind": "cereal",
-      "x": 0.66,
-      "y": 0.96,
-      "s": 1.75,
-      "fill": 0.95,
+      "x": 0.5,
+      "y": 0.92,
       "live": true,
-      "anim": [
-       {
-        "at": 0,
-        "to": {
-         "fill": 0.6,
-         "shake": 1
-        },
-        "dur": 1.6
-       },
-       {
-        "at": 0,
-        "to": {
-         "shake": 0
-        },
-        "dur": 0.5,
-        "delay": 1.6
-       }
-      ],
+      "s": 1.9,
+      "fill": 0.6,
       "line": true
      }
     ],
+    "people": [],
     "labels": [
      {
-      "text": "SO MUCH AIR?",
-      "x": 0.66,
-      "y": 0.12,
-      "style": "burst",
-      "size": 46,
-      "at": 0
-     },
-     {
-      "text": "LEGAL?",
-      "x": 0.24,
-      "y": 0.12,
-      "style": "sign",
-      "size": 44,
-      "at": 1
+      "text": "air",
+      "x": 0.5,
+      "y": 0.5,
+      "style": "item",
+      "size": 64,
+      "at": null,
+      "rot": -6
      }
+    ],
+    "at": [
+     "air",
+     "scam"
     ],
     "cam": {
      "keys": [
       {
        "zoom": 1.0,
        "x": 0.5,
-       "y": 0.5
+       "y": 0.55
       },
       {
        "at": 0,
-       "dur": 1.8,
-       "zoom": 1.45,
-       "x": 0.66,
-       "y": 0.6
+       "dur": 1.6,
+       "zoom": 1.35,
+       "x": 0.5,
+       "y": 0.5
       }
      ]
-    },
-    "at": [
-     "air",
-     "legal"
-    ],
-    "zoom": 1.0
+    }
    }
   },
   {
-   "id": "a2",
-   "text": "In America, a package can't be filled to mislead you. Empty space with no purpose even has a name: non-functional slack fill.",
+   "id": "s02",
+   "text": "Let's fill a box. Right to the top.",
    "visual": {
     "type": "illo",
-    "set": "grocery",
+    "set": "warehouse",
+    "zoom": 1.0,
     "props": [
      {
       "kind": "cereal",
       "x": 0.5,
-      "y": 0.96,
-      "s": 1.75,
-      "fill": 0.55,
-      "live": true
+      "y": 0.92,
+      "live": true,
+      "s": 1.9,
+      "fill": 0.0,
+      "line": true,
+      "anim": [
+       {
+        "at": 0,
+        "to": {
+         "fill": 1.0
+        },
+        "dur": 1.4
+       }
+      ]
      }
     ],
+    "people": [],
     "labels": [
      {
-      "text": "NO FILLING TO MISLEAD",
+      "text": "full!",
       "x": 0.5,
-      "y": 0.1,
-      "style": "sign",
-      "size": 40,
-      "at": 0
-     },
-     {
-      "text": "NONFUNCTIONAL SLACK FILL",
-      "x": 0.5,
-      "y": 0.95,
-      "style": "burst",
-      "size": 40,
-      "at": 1
+      "y": 0.2,
+      "style": "item",
+      "size": 52,
+      "at": 1,
+      "rot": 5
      }
+    ],
+    "at": [
+     "fill",
+     "top"
     ],
     "cam": {
      "keys": [
       {
        "zoom": 1.3,
        "x": 0.5,
-       "y": 0.62
+       "y": 0.6
       },
       {
-       "t0": 0.1,
-       "dur": 5,
-       "zoom": 1.04,
+       "t0": 0,
+       "dur": 2.4,
+       "zoom": 1.05,
        "x": 0.5,
-       "y": 0.5
+       "y": 0.55
       }
      ]
-    },
-    "at": [
-     "mislead",
-     "slack"
-    ],
-    "zoom": 1.0
+    }
    },
-   "source": "21 CFR 100.100"
+   "skip": "the factory"
   },
   {
-   "id": "a3",
-   "text": "But the same rule allows empty space when it has a job. And for cereal, the big job is settling.",
+   "id": "s03",
+   "text": "Problem. Flakes are light and lumpy.",
    "visual": {
     "type": "illo",
-    "set": "grocery",
+    "set": "warehouse",
+    "zoom": 1.0,
     "props": [
      {
       "kind": "cereal",
       "x": 0.5,
-      "y": 0.96,
-      "s": 1.75,
-      "fill": 0.95,
-      "line": true,
+      "y": 0.92,
       "live": true,
-      "anim": [
-       {
-        "at": 1,
-        "to": {
-         "fill": 0.6,
-         "shake": 1
-        },
-        "dur": 1.8
-       },
-       {
-        "at": 1,
-        "to": {
-         "shake": 0
-        },
-        "dur": 0.4,
-        "delay": 1.8
-       }
-      ]
+      "s": 1.9,
+      "fill": 1.0,
+      "line": true
      }
     ],
+    "people": [],
     "labels": [
      {
-      "text": "ALLOWED IF IT HAS A JOB",
+      "text": "lumpy",
       "x": 0.5,
-      "y": 0.1,
-      "style": "sign",
-      "size": 40,
-      "at": 0
-     },
-     {
-      "text": "SETTLING",
-      "x": 0.78,
-      "y": 0.6,
-      "style": "burst",
-      "size": 46,
-      "at": 1
+      "y": 0.3,
+      "style": "item",
+      "size": 52,
+      "at": 0,
+      "rot": -4
      }
+    ],
+    "at": [
+     "lumpy"
     ],
     "cam": {
      "keys": [
@@ -252,239 +207,520 @@
        "y": 0.5
       },
       {
-       "at": 1,
-       "dur": 1.6,
-       "zoom": 1.35,
-       "x": 0.55,
-       "y": 0.6
+       "t0": 0,
+       "dur": 2.0,
+       "zoom": 1.7,
+       "x": 0.5,
+       "y": 0.45
       }
      ]
-    },
-    "at": [
-     "job",
-     "settling"
-    ],
-    "zoom": 1.0
-   },
-   "source": "21 CFR 100.100"
+    }
+   }
   },
   {
-   "id": "a4",
-   "text": "Flakes are light and lumpy. Trucks, shelves and every bump on the way pack them down.",
+   "id": "s04",
+   "text": "Every truck ride shakes them down.",
    "visual": {
     "type": "illo",
     "set": "street",
+    "zoom": 1.0,
     "props": [
      {
       "kind": "truck",
-      "x": -0.2,
+      "x": 0.2,
       "y": 0.92,
-      "s": 2.1,
       "live": true,
+      "s": 1.6,
       "bump": 1,
       "anim": [
        {
         "at": null,
         "t0": 0,
         "to": {
-         "x": 1.2
+         "x": 0.8
         },
-        "dur": 5.5
+        "dur": 3.0
        }
       ]
      }
     ],
+    "people": [],
     "labels": [
      {
-      "text": "BUMP. BUMP. BUMP.",
+      "text": "bump",
       "x": 0.5,
-      "y": 0.14,
-      "style": "burst",
-      "size": 46,
-      "at": 1
+      "y": 0.22,
+      "style": "item",
+      "size": 52,
+      "at": 1,
+      "rot": -8
      }
     ],
-    "cam": {
-     "keys": [
-      {
-       "zoom": 1.1,
-       "x": 0.3,
-       "y": 0.6
-      },
-      {
-       "t0": 0.1,
-       "dur": 5,
-       "zoom": 1.1,
-       "x": 0.7,
-       "y": 0.6
-      }
-     ]
-    },
     "at": [
-     "Trucks",
-     "bump"
-    ],
-    "zoom": 1.0
-   }
-  },
-  {
-   "id": "a5",
-   "text": "Some space also keeps the flakes from crushing, and gives the filling machines room to work.",
-   "visual": {
-    "type": "illo",
-    "set": "warehouse",
-    "props": [
-     {
-      "kind": "cereal",
-      "x": 0.32,
-      "y": 0.96,
-      "s": 1.4,
-      "fill": 0.92,
-      "live": true
-     },
-     {
-      "kind": "cereal",
-      "x": 0.68,
-      "y": 0.96,
-      "s": 1.4,
-      "fill": 0.7,
-      "at": 0
-     }
-    ],
-    "labels": [
-     {
-      "text": "NO CRUSHED FLAKES",
-      "x": 0.32,
-      "y": 0.12,
-      "style": "sign",
-      "size": 36,
-      "at": 0
-     },
-     {
-      "text": "MACHINE ROOM",
-      "x": 0.68,
-      "y": 0.12,
-      "style": "sign",
-      "size": 36,
-      "at": 1
-     }
-    ],
-    "cam": {
-     "keys": [
-      {
-       "zoom": 1.3,
-       "x": 0.32,
-       "y": 0.6
-      },
-      {
-       "at": 1,
-       "dur": 1.2,
-       "zoom": 1.3,
-       "x": 0.68,
-       "y": 0.6
-      }
-     ]
-    },
-    "at": [
-     "crushing",
-     "machines"
-    ],
-    "zoom": 1.0
-   },
-   "source": "21 CFR 100.100"
-  },
-  {
-   "id": "a6",
-   "text": "So that air usually has a reason. The flakes settled on the way. Next time you open a box, give it a shake.",
-   "visual": {
-    "type": "illo",
-    "set": "grocery",
-    "people": [
-     {
-      "x": 0.26,
-      "look": "host",
-      "pose": "point",
-      "expr": "happy",
-      "h": 0.55,
-      "base": 0.97,
-      "live": true
-     }
-    ],
-    "props": [
-     {
-      "kind": "cereal",
-      "x": 0.68,
-      "y": 0.96,
-      "s": 1.75,
-      "fill": 0.95,
-      "line": true,
-      "live": true,
-      "anim": [
-       {
-        "at": 0,
-        "to": {
-         "fill": 0.6,
-         "shake": 1
-        },
-        "dur": 1.4
-       },
-       {
-        "at": 0,
-        "to": {
-         "shake": 0
-        },
-        "dur": 0.3,
-        "delay": 1.4
-       },
-       {
-        "at": 1,
-        "to": {
-         "shake": 1
-        },
-        "dur": 0.3
-       },
-       {
-        "at": 1,
-        "to": {
-         "shake": 0
-        },
-        "dur": 0.3,
-        "delay": 0.9
-       }
-      ]
-     }
-    ],
-    "labels": [
-     {
-      "text": "GIVE IT A SHAKE",
-      "x": 0.5,
-      "y": 0.1,
-      "style": "burst",
-      "size": 44,
-      "at": 1
-     }
+     "truck",
+     "shakes"
     ],
     "cam": {
      "keys": [
       {
        "zoom": 1.0,
        "x": 0.5,
+       "y": 0.55
+      }
+     ]
+    }
+   },
+   "skip": "days later"
+  },
+  {
+   "id": "s05",
+   "text": "Now the top of the box is empty.",
+   "visual": {
+    "type": "illo",
+    "set": "grocery",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "cereal",
+      "x": 0.5,
+      "y": 0.92,
+      "live": true,
+      "s": 1.9,
+      "fill": 1.0,
+      "line": true,
+      "anim": [
+       {
+        "at": null,
+        "t0": 0,
+        "to": {
+         "fill": 0.62,
+         "shake": 1
+        },
+        "dur": 1.4
+       },
+       {
+        "at": null,
+        "t0": 1.4,
+        "to": {
+         "shake": 0
+        },
+        "dur": 0.3
+       }
+      ]
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "air",
+      "x": 0.5,
+      "y": 0.5,
+      "style": "item",
+      "size": 64,
+      "at": null,
+      "rot": -6
+     }
+    ],
+    "at": [
+     "empty"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.1,
+       "x": 0.5,
+       "y": 0.55
+      },
+      {
+       "t0": 0,
+       "dur": 2.4,
+       "zoom": 1.4,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   },
+   "source": "confirmed: 21 CFR 100.100"
+  },
+  {
+   "id": "s06",
+   "text": "Fix one: pack in more flakes.",
+   "visual": {
+    "type": "illo",
+    "set": "warehouse",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "cereal",
+      "x": 0.5,
+      "y": 0.92,
+      "live": true,
+      "s": 1.9,
+      "fill": 0.62,
+      "line": true,
+      "anim": [
+       {
+        "at": 0,
+        "to": {
+         "fill": 1.0
+        },
+        "dur": 1.0
+       }
+      ]
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "more flakes",
+      "x": 0.5,
+      "y": 0.2,
+      "style": "item",
+      "size": 52,
+      "at": 0,
+      "rot": 4
+     }
+    ],
+    "at": [
+     "pack"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.3,
+       "x": 0.5,
        "y": 0.5
       },
       {
-       "at": 0,
-       "dur": 1.6,
-       "zoom": 1.3,
-       "x": 0.62,
-       "y": 0.6
+       "t0": 0,
+       "dur": 2.0,
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.55
       }
      ]
-    },
+    }
+   }
+  },
+  {
+   "id": "s07",
+   "text": "Problem. The bottom flakes get crushed to dust.",
+   "visual": {
+    "type": "illo",
+    "set": "warehouse",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "cereal",
+      "x": 0.5,
+      "y": 0.92,
+      "live": true,
+      "s": 1.9,
+      "fill": 1.0,
+      "line": true,
+      "shake": 0.6
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "crushed",
+      "x": 0.5,
+      "y": 0.82,
+      "style": "item",
+      "size": 52,
+      "at": 0,
+      "rot": -5
+     }
+    ],
     "at": [
-     "settled",
+     "crushed"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.55
+      },
+      {
+       "t0": 0,
+       "dur": 2.2,
+       "zoom": 1.6,
+       "x": 0.5,
+       "y": 0.72
+      }
+     ]
+    }
+   },
+   "source": "confirmed: 21 CFR 100.100"
+  },
+  {
+   "id": "s08",
+   "text": "And the filling machine needs room to work.",
+   "visual": {
+    "type": "illo",
+    "set": "warehouse",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "cereal",
+      "x": 0.5,
+      "y": 0.92,
+      "live": true,
+      "s": 1.9,
+      "fill": 0.8,
+      "line": true
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "machine room",
+      "x": 0.5,
+      "y": 0.26,
+      "style": "item",
+      "size": 52,
+      "at": 0,
+      "rot": -3
+     }
+    ],
+    "at": [
+     "machine"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.5,
+       "x": 0.5,
+       "y": 0.4
+      },
+      {
+       "t0": 0,
+       "dur": 2.4,
+       "zoom": 1.1,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   },
+   "source": "confirmed: 21 CFR 100.100"
+  },
+  {
+   "id": "s09",
+   "text": "So the empty space has a job.",
+   "visual": {
+    "type": "illo",
+    "set": "grocery",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "cereal",
+      "x": 0.5,
+      "y": 0.92,
+      "live": true,
+      "s": 1.9,
+      "fill": 0.65,
+      "line": true
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "it has a job",
+      "x": 0.5,
+      "y": 0.3,
+      "style": "item",
+      "size": 52,
+      "at": 0,
+      "rot": -4
+     }
+    ],
+    "at": [
+     "job"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.55
+      },
+      {
+       "t0": 0,
+       "dur": 2.0,
+       "zoom": 1.3,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s10",
+   "text": "The law even has a name for it: functional slack fill.",
+   "visual": {
+    "type": "illo",
+    "set": "grocery",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "cereal",
+      "x": 0.5,
+      "y": 0.92,
+      "live": true,
+      "s": 1.9,
+      "fill": 0.65,
+      "line": true
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "functional slack fill",
+      "x": 0.5,
+      "y": 0.3,
+      "style": "item",
+      "size": 44,
+      "at": 0,
+      "rot": -3
+     }
+    ],
+    "at": [
+     "name"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.3,
+       "x": 0.5,
+       "y": 0.5
+      },
+      {
+       "t0": 0,
+       "dur": 2.6,
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.55
+      }
+     ]
+    }
+   },
+   "source": "confirmed: 21 CFR 100.100"
+  },
+  {
+   "id": "s11",
+   "text": "Empty space with no job? That's not allowed.",
+   "visual": {
+    "type": "illo",
+    "set": "grocery",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "cereal",
+      "x": 0.5,
+      "y": 0.92,
+      "live": true,
+      "s": 1.9,
+      "fill": 0.3,
+      "line": true
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "not allowed",
+      "x": 0.5,
+      "y": 0.4,
+      "style": "item",
+      "size": 52,
+      "at": null,
+      "rot": 6
+     }
+    ],
+    "at": [
+     "allowed"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.55
+      },
+      {
+       "t0": 0,
+       "dur": 2.2,
+       "zoom": 1.4,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   },
+   "source": "confirmed: 21 CFR 100.100"
+  },
+  {
+   "id": "s12",
+   "text": "So before you complain, give the box a shake.",
+   "visual": {
+    "type": "illo",
+    "set": "grocery",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "cereal",
+      "x": 0.5,
+      "y": 0.92,
+      "live": true,
+      "s": 1.9,
+      "fill": 0.6,
+      "line": true,
+      "anim": [
+       {
+        "at": 0,
+        "to": {
+         "shake": 1
+        },
+        "dur": 0.3
+       }
+      ]
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "shake it",
+      "x": 0.5,
+      "y": 0.25,
+      "style": "item",
+      "size": 52,
+      "at": null,
+      "rot": -5
+     }
+    ],
+    "at": [
      "shake"
     ],
-    "zoom": 1.0
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.55
+      },
+      {
+       "at": 0,
+       "dur": 1.5,
+       "zoom": 1.35,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
    }
   }
  ]

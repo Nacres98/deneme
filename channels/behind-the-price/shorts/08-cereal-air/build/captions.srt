@@ -1,75 +1,59 @@
 1
-00:00:00,679 --> 00:00:02,160
-Open a box of cereal.
+00:00:00,100 --> 00:00:02,320
+Your cereal box is half -air, and no,
 
 2
-00:00:02,819 --> 00:00:04,679
-Why is so much of it just air?
+00:00:02,439 --> 00:00:03,160
+it's not a scam.
 
 3
-00:00:05,200 --> 00:00:06,099
-Is that even legal?
+00:00:03,859 --> 00:00:05,639
+Let's fill a box right to the top.
 
 4
-00:00:06,586 --> 00:00:09,045
-In America, a package can't be filled to
+00:00:06,269 --> 00:00:08,089
+Problem flakes are light and lumpy.
 
 5
-00:00:09,045 --> 00:00:09,806
-mislead you.
+00:00:08,679 --> 00:00:10,339
+Every truck ride shakes them down.
 
 6
-00:00:10,185 --> 00:00:12,426
-Empty space with no purpose even has a
+00:00:10,914 --> 00:00:12,614
+Now the top of the box is empty.
 
 7
-00:00:12,426 --> 00:00:12,725
-name.
+00:00:13,300 --> 00:00:14,820
+Fix one pack and more flakes.
 
 8
-00:00:13,326 --> 00:00:14,906
-Non -functional slack fill.
+00:00:15,484 --> 00:00:17,864
+Problem, the bottom flakes get crushed to dust.
 
 9
-00:00:15,365 --> 00:00:17,765
-But the same rule allows empty space when
+00:00:18,445 --> 00:00:20,464
+And the filling machine needs room to work.
 
 10
-00:00:17,765 --> 00:00:20,326
-it has a job, and for cereal, the
+00:00:21,054 --> 00:00:22,655
+So the empty space has a job.
 
 11
-00:00:20,326 --> 00:00:21,365
-big job is settling.
+00:00:23,289 --> 00:00:24,869
+The law even has a name for it
 
 12
-00:00:21,922 --> 00:00:23,481
-Flakes are light and lumpy.
+00:00:24,869 --> 00:00:26,089
+— functional slack fill.
 
 13
-00:00:23,981 --> 00:00:26,362
-Trucks, shelves, and every bump on the way,
+00:00:26,774 --> 00:00:29,174
+Empty space with no job, that's not allowed.
 
 14
-00:00:26,481 --> 00:00:27,202
-pack them down.
+00:00:29,835 --> 00:00:31,714
+So before you complain, give the box a
 
 15
-00:00:27,620 --> 00:00:30,080
-Some space also keeps the flakes from crushing
-
-16
-00:00:30,080 --> 00:00:32,680
-and gives the filling machines room to work.
-
-17
-00:00:33,113 --> 00:00:35,873
-So that air usually has a reason, the
-
-18
-00:00:35,873 --> 00:00:38,333
-flakes settled on the way, next time you
-
-19
-00:00:38,333 --> 00:00:40,013
-open a box give it a shake.
+00:00:31,714 --> 00:00:31,975
+shake.

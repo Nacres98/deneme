@@ -1,29 +1,471 @@
 {
- "total": 37.59129166666666,
+ "total": 35.410000000000004,
  "scenes": [
   {
-   "id": "a1",
+   "id": "s01",
    "t0": 0.0,
-   "dur": 6.579,
-   "voice_at": 0.0,
+   "dur": 4.685,
+   "voice_at": 0.1,
    "callouts": [],
-   "voice_dur": 6.479,
+   "voice_dur": 4.625,
    "chapter": null,
    "chapter_new": false,
-   "cut": true,
+   "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
       "type": "illo",
       "set": "ocean",
+      "zoom": 1.0,
       "props": [
        {
         "kind": "jet",
-        "x": 0.12,
-        "y": 0.42,
-        "s": 1.0,
+        "x": 0.56,
+        "y": 0.4,
         "live": true,
+        "s": 0.85,
+        "flip": true,
+        "anim": [
+         {
+          "at": null,
+          "t0": 0,
+          "to": {
+           "x": 0.47
+          },
+          "dur": 4.0
+         }
+        ]
+       }
+      ],
+      "people": [],
+      "labels": [
+       {
+        "text": "+1 hour?",
+        "x": 0.5,
+        "y": 0.22,
+        "style": "item",
+        "size": 52,
+        "at": 0,
+        "rot": -5
+       }
+      ],
+      "at": [
+       "home",
+       "same"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        },
+        {
+         "t0": 0,
+         "dur": 3.0,
+         "zoom": 1.25,
+         "x": 0.5,
+         "y": 0.45
+        }
+       ]
+      },
+      "_t": [
+       0.64,
+       2.62
+      ]
+     },
+     "end": 4.685
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "t0": 4.685,
+   "dur": 2.585,
+   "voice_at": 4.785,
+   "callouts": [],
+   "voice_dur": 2.525,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "sky",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "jet",
+        "x": 0.42,
+        "y": 0.5,
+        "live": true,
+        "s": 0.85,
+        "anim": [
+         {
+          "at": null,
+          "t0": 0,
+          "to": {
+           "x": 0.56
+          },
+          "dur": 2.4
+         }
+        ]
+       }
+      ],
+      "people": [],
+      "labels": [
+       {
+        "text": "NYC \u2192 London",
+        "x": 0.5,
+        "y": 0.25,
+        "style": "item",
+        "size": 52,
+        "at": null,
+        "rot": -3
+       }
+      ],
+      "at": [
+       "fly"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        }
+       ]
+      },
+      "_t": [
+       0.64
+      ]
+     },
+     "end": 2.585
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "t0": 7.27,
+   "dur": 3.71,
+   "voice_at": 7.37,
+   "callouts": [],
+   "voice_dur": 3.65,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "sky",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "wind",
+        "x": 0.5,
+        "y": 0.42,
+        "live": true,
+        "w": 1.05,
+        "dir": 1,
+        "th": 0.1,
+        "text": "JET STREAM",
+        "anim": [
+         {
+          "at": 0,
+          "from": {
+           "th": 0.0
+          },
+          "to": {
+           "th": 0.1
+          },
+          "dur": 0.8
+         }
+        ]
+       },
+       {
+        "kind": "jet",
+        "x": 0.5,
+        "y": 0.6,
+        "live": true,
+        "s": 0.85
+       }
+      ],
+      "people": [],
+      "labels": [],
+      "at": [
+       "river"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.3,
+         "x": 0.5,
+         "y": 0.5
+        },
+        {
+         "t0": 0,
+         "dur": 3.0,
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        }
+       ]
+      },
+      "_t": [
+       1.06
+      ]
+     },
+     "end": 3.71
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "t0": 10.98,
+   "dur": 4.585,
+   "voice_at": 11.08,
+   "callouts": [],
+   "voice_dur": 4.525,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "sky",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "wind",
+        "x": 0.5,
+        "y": 0.42,
+        "live": true,
+        "w": 1.05,
+        "dir": 1,
+        "th": 0.14
+       }
+      ],
+      "people": [],
+      "labels": [
+       {
+        "text": "west \u2192 east",
+        "x": 0.5,
+        "y": 0.22,
+        "style": "item",
+        "size": 52,
+        "at": 0,
+        "rot": -4
+       },
+       {
+        "text": "~110 mph",
+        "x": 0.5,
+        "y": 0.66,
+        "style": "item",
+        "size": 64,
+        "at": null,
+        "rot": 4
+       }
+      ],
+      "at": [
+       "blows"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        },
+        {
+         "t0": 0,
+         "dur": 3.2,
+         "zoom": 1.3,
+         "x": 0.5,
+         "y": 0.45
+        }
+       ]
+      },
+      "_t": [
+       0.42000000000000004
+      ]
+     },
+     "end": 4.585
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "t0": 15.565,
+   "dur": 3.11,
+   "voice_at": 15.665,
+   "callouts": [],
+   "voice_dur": 3.05,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "sky",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "wind",
+        "x": 0.5,
+        "y": 0.42,
+        "live": true,
+        "w": 1.05,
+        "dir": 1,
+        "th": 0.12
+       },
+       {
+        "kind": "jet",
+        "x": 0.38,
+        "y": 0.42,
+        "live": true,
+        "s": 0.85,
+        "anim": [
+         {
+          "at": 0,
+          "to": {
+           "x": 0.56
+          },
+          "dur": 1.4
+         }
+        ]
+       }
+      ],
+      "people": [],
+      "labels": [
+       {
+        "text": "tailwind",
+        "x": 0.5,
+        "y": 0.22,
+        "style": "item",
+        "size": 52,
+        "at": 0,
+        "rot": -5
+       }
+      ],
+      "at": [
+       "pushes"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        }
+       ]
+      },
+      "_t": [
+       1.06
+      ]
+     },
+     "end": 3.11
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "t0": 18.675,
+   "dur": 1.835,
+   "voice_at": 18.775,
+   "callouts": [],
+   "voice_dur": 1.775,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "ocean",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "jet",
+        "x": 0.5,
+        "y": 0.42,
+        "live": true,
+        "s": 0.85,
+        "flip": true
+       }
+      ],
+      "people": [],
+      "labels": [],
+      "at": [
+       "home"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        },
+        {
+         "t0": 0,
+         "dur": 1.4,
+         "zoom": 1.2,
+         "x": 0.5,
+         "y": 0.45
+        }
+       ]
+      },
+      "_t": [
+       0.82
+      ]
+     },
+     "end": 1.835
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "t0": 20.51,
+   "dur": 2.985,
+   "voice_at": 20.61,
+   "callouts": [],
+   "voice_dur": 2.925,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "sky",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "wind",
+        "x": 0.5,
+        "y": 0.42,
+        "live": true,
+        "w": 1.05,
+        "dir": 1,
+        "th": 0.12
+       },
+       {
+        "kind": "jet",
+        "x": 0.56,
+        "y": 0.42,
+        "live": true,
+        "s": 0.85,
+        "flip": true,
         "anim": [
          {
           "at": null,
@@ -31,98 +473,57 @@
           "to": {
            "x": 0.5
           },
-          "dur": 4.5
-         }
-        ]
-       },
-       {
-        "kind": "jet",
-        "x": 1.2,
-        "y": 0.52,
-        "s": 1.0,
-        "flip": true,
-        "live": true,
-        "anim": [
-         {
-          "at": 1,
-          "to": {
-           "x": 0.72
-          },
-          "dur": 2.5
+          "dur": 3.0
          }
         ]
        }
       ],
+      "people": [],
       "labels": [
        {
-        "text": "NEW YORK",
-        "x": 0.12,
-        "y": 0.92,
-        "style": "tag",
-        "size": 34,
-        "at": null
-       },
-       {
-        "text": "LONDON",
-        "x": 0.88,
-        "y": 0.92,
-        "style": "tag",
-        "size": 34,
-        "at": null
-       },
-       {
-        "text": "FASTER \u2192",
-        "x": 0.3,
-        "y": 0.14,
-        "style": "sign",
-        "size": 38,
-        "at": 0
-       },
-       {
-        "text": "\u2190 SLOWER",
-        "x": 0.7,
-        "y": 0.24,
-        "style": "burst",
-        "size": 40,
-        "at": 1
+        "text": "headwind",
+        "x": 0.5,
+        "y": 0.22,
+        "style": "item",
+        "size": 52,
+        "at": 0,
+        "rot": 5
        }
+      ],
+      "at": [
+       "face"
       ],
       "cam": {
        "keys": [
         {
-         "zoom": 1.15,
-         "x": 0.3,
+         "zoom": 1.0,
+         "x": 0.5,
          "y": 0.5
         },
         {
-         "t0": 0.2,
-         "dur": 4.0,
-         "zoom": 1.05,
+         "t0": 0,
+         "dur": 2.6,
+         "zoom": 1.3,
          "x": 0.5,
-         "y": 0.5
+         "y": 0.45
         }
        ]
       },
-      "at": [
-       "London",
-       "home"
-      ],
       "_t": [
-       0.9800000000000001,
-       2.2199999999999998
+       2.0
       ]
      },
-     "end": 6.578708333333333
+     "end": 2.985
     }
    ]
   },
   {
-   "id": "a2",
-   "t0": 6.579,
-   "dur": 7.218,
-   "voice_at": 6.679,
+   "id": "s08",
+   "t0": 23.495,
+   "dur": 2.735,
+   "voice_at": 23.595,
    "callouts": [],
-   "voice_dur": 6.968,
+   "voice_dur": 2.675,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -132,331 +533,134 @@
      "visual": {
       "type": "illo",
       "set": "sky",
+      "zoom": 1.0,
       "props": [
        {
         "kind": "wind",
         "x": 0.5,
         "y": 0.42,
+        "live": true,
         "w": 1.05,
         "dir": 1,
-        "th": 0.08,
-        "text": "JET STREAM",
-        "live": true
+        "th": 0.16
        },
        {
         "kind": "jet",
-        "x": -0.15,
-        "y": 0.44,
-        "s": 0.85,
+        "x": 0.53,
+        "y": 0.42,
         "live": true,
+        "s": 0.85,
+        "flip": true,
+        "anim": [
+         {
+          "at": null,
+          "t0": 0,
+          "to": {
+           "x": 0.49
+          },
+          "dur": 2.6
+         }
+        ]
+       }
+      ],
+      "people": [],
+      "labels": [
+       {
+        "text": "so slow",
+        "x": 0.5,
+        "y": 0.7,
+        "style": "item",
+        "size": 52,
+        "at": 0,
+        "rot": -4
+       }
+      ],
+      "at": [
+       "escalator"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.4,
+         "x": 0.5,
+         "y": 0.45
+        },
+        {
+         "t0": 0,
+         "dur": 2.4,
+         "zoom": 1.15,
+         "x": 0.5,
+         "y": 0.5
+        }
+       ]
+      },
+      "_t": [
+       1.4
+      ]
+     },
+     "end": 2.735
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "t0": 26.23,
+   "dur": 3.685,
+   "voice_at": 26.33,
+   "callouts": [],
+   "voice_dur": 3.625,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "sky",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "wind",
+        "x": 0.5,
+        "y": 0.3,
+        "live": true,
+        "w": 1.05,
+        "dir": 1,
+        "th": 0.12
+       },
+       {
+        "kind": "jet",
+        "x": 0.62,
+        "y": 0.7,
+        "live": true,
+        "s": 0.85,
+        "flip": true,
         "anim": [
          {
           "at": 0,
           "to": {
-           "x": 0.8
+           "x": 0.45
           },
-          "dur": 4.0
+          "dur": 2.4
          }
         ]
        }
       ],
+      "people": [],
       "labels": [
        {
-        "text": "WEST \u2192 EAST",
-        "x": 0.5,
-        "y": 0.8,
-        "style": "burst",
-        "size": 46,
-        "at": 1
-       }
-      ],
-      "cam": {
-       "keys": [
-        {
-         "zoom": 1.2,
-         "x": 0.4,
-         "y": 0.45
-        },
-        {
-         "t0": 0.1,
-         "dur": 4.5,
-         "zoom": 1.04,
-         "x": 0.55,
-         "y": 0.5
-        }
-       ]
-      },
-      "at": [
-       "river",
-       "blows"
-      ],
-      "zoom": 1.0,
-      "_t": [
-       2.42,
-       5.06
-      ]
-     },
-     "end": 7.217958333333334
-    }
-   ]
-  },
-  {
-   "id": "a3",
-   "t0": 13.797,
-   "dur": 6.985,
-   "voice_at": 13.897,
-   "callouts": [],
-   "voice_dur": 6.735,
-   "chapter": null,
-   "chapter_new": false,
-   "cut": false,
-   "beats": [
-    {
-     "start": 0.0,
-     "visual": {
-      "type": "illo",
-      "set": "sky",
-      "props": [
-       {
-        "kind": "wind",
-        "x": 0.5,
-        "y": 0.3,
-        "w": 1.05,
-        "dir": 1,
-        "th": 0.06,
-        "live": true
-       },
-       {
-        "kind": "wind",
-        "x": 0.5,
-        "y": 0.55,
-        "w": 1.05,
-        "dir": 1,
-        "th": 0.05,
-        "live": true,
-        "speed": 0.12,
-        "anim": [
-         {
-          "at": 1,
-          "to": {
-           "th": 0.13,
-           "amp": 0.045,
-           "speed": 0.3
-          },
-          "dur": 1.2
-         }
-        ]
-       }
-      ],
-      "labels": [
-       {
-        "text": "\u2248 110 MPH AVERAGE",
-        "x": 0.5,
-        "y": 0.12,
-        "style": "sign",
-        "size": 42,
-        "at": 0
-       },
-       {
-        "text": "200+ MPH",
-        "x": 0.5,
-        "y": 0.82,
-        "style": "burst",
-        "size": 52,
-        "at": 1
-       }
-      ],
-      "cam": {
-       "keys": [
-        {
-         "zoom": 1.0,
-         "x": 0.5,
-         "y": 0.5
-        },
-        {
-         "at": 1,
-         "dur": 1.5,
-         "zoom": 1.2,
-         "x": 0.5,
-         "y": 0.55
-        }
-       ]
-      },
-      "at": [
-       "average",
-       "Atlantic"
-      ],
-      "zoom": 1.0,
-      "_t": [
-       0.5,
-       4.18
-      ]
-     },
-     "end": 6.98475
-    }
-   ]
-  },
-  {
-   "id": "a4",
-   "t0": 20.781,
-   "dur": 4.386,
-   "voice_at": 20.881,
-   "callouts": [],
-   "voice_dur": 4.136,
-   "chapter": null,
-   "chapter_new": false,
-   "cut": false,
-   "beats": [
-    {
-     "start": 0.0,
-     "visual": {
-      "type": "illo",
-      "set": "sky",
-      "props": [
-       {
-        "kind": "wind",
-        "x": 0.5,
-        "y": 0.5,
-        "w": 1.05,
-        "dir": 1,
-        "th": 0.14,
-        "live": true,
-        "speed": 0.3
-       },
-       {
-        "kind": "jet",
-        "x": 0.2,
-        "y": 0.56,
-        "s": 1.1,
-        "live": true,
-        "anim": [
-         {
-          "at": null,
-          "t0": 0,
-          "to": {
-           "x": 0.82
-          },
-          "dur": 3.6
-         }
-        ]
-       }
-      ],
-      "labels": [
-       {
-        "text": "TAILWIND",
-        "x": 0.5,
-        "y": 0.14,
-        "style": "burst",
-        "size": 52,
-        "at": 0
-       },
-       {
-        "text": "EAST",
-        "x": 0.88,
-        "y": 0.86,
-        "style": "tag",
-        "size": 34,
-        "at": null
-       }
-      ],
-      "cam": {
-       "keys": [
-        {
-         "zoom": 1.25,
-         "x": 0.3,
-         "y": 0.5
-        },
-        {
-         "t0": 0.1,
-         "dur": 3.4,
-         "zoom": 1.25,
-         "x": 0.7,
-         "y": 0.5
-        }
-       ]
-      },
-      "at": [
-       "rides"
-      ],
-      "zoom": 1.0,
-      "_t": [
-       1.56
-      ]
-     },
-     "end": 4.385541666666667
-    }
-   ]
-  },
-  {
-   "id": "a5",
-   "t0": 25.167,
-   "dur": 6.928,
-   "voice_at": 25.267,
-   "callouts": [],
-   "voice_dur": 6.678,
-   "chapter": null,
-   "chapter_new": false,
-   "cut": false,
-   "beats": [
-    {
-     "start": 0.0,
-     "visual": {
-      "type": "illo",
-      "set": "sky",
-      "props": [
-       {
-        "kind": "wind",
-        "x": 0.5,
-        "y": 0.3,
-        "w": 1.05,
-        "dir": 1,
-        "th": 0.1,
-        "live": true
-       },
-       {
-        "kind": "jet",
-        "x": 0.9,
-        "y": 0.72,
-        "s": 1.0,
-        "flip": true,
-        "live": true,
-        "anim": [
-         {
-          "at": null,
-          "t0": 0,
-          "to": {
-           "x": 0.35
-          },
-          "dur": 6.0
-         }
-        ]
-       }
-      ],
-      "labels": [
-       {
-        "text": "FLY AROUND IT",
+        "text": "around it",
         "x": 0.5,
         "y": 0.52,
-        "style": "sign",
-        "size": 40,
-        "at": 0
-       },
-       {
-        "text": "HEADWIND = SLOWER",
-        "x": 0.5,
-        "y": 0.1,
-        "style": "burst",
-        "size": 42,
-        "at": 1
-       },
-       {
-        "text": "WEST",
-        "x": 0.12,
-        "y": 0.86,
-        "style": "tag",
-        "size": 34,
-        "at": null
+        "style": "item",
+        "size": 52,
+        "at": 0,
+        "rot": -3
        }
+      ],
+      "at": [
+       "around"
       ],
       "cam": {
        "keys": [
@@ -464,37 +668,24 @@
          "zoom": 1.0,
          "x": 0.5,
          "y": 0.5
-        },
-        {
-         "at": 1,
-         "dur": 1.5,
-         "zoom": 1.15,
-         "x": 0.5,
-         "y": 0.45
         }
        ]
       },
-      "at": [
-       "around",
-       "escalator"
-      ],
-      "zoom": 1.0,
       "_t": [
-       2.2399999999999998,
-       5.779999999999999
+       1.8000000000000003
       ]
      },
-     "end": 6.9285
+     "end": 3.685
     }
    ]
   },
   {
-   "id": "a6",
-   "t0": 32.095,
-   "dur": 5.496,
-   "voice_at": 32.195,
+   "id": "s10",
+   "t0": 29.915,
+   "dur": 2.41,
+   "voice_at": 30.015,
    "callouts": [],
-   "voice_dur": 5.246,
+   "voice_dur": 2.35,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -504,98 +695,156 @@
      "visual": {
       "type": "illo",
       "set": "ocean",
-      "people": [
-       {
-        "x": 0.2,
-        "look": "juno",
-        "pose": "point",
-        "expr": "happy",
-        "h": 0.6,
-        "base": 0.98,
-        "live": true
-       }
-      ],
+      "zoom": 1.0,
       "props": [
        {
-        "kind": "wind",
-        "x": 0.5,
-        "y": 0.25,
-        "w": 1.05,
-        "dir": 1,
-        "th": 0.07,
-        "live": true
-       },
-       {
         "kind": "jet",
-        "x": 0.45,
+        "x": 0.56,
         "y": 0.42,
-        "s": 0.9,
         "live": true,
-        "anim": [
-         {
-          "at": null,
-          "t0": 0,
-          "to": {
-           "x": 0.85
-          },
-          "dur": 5
-         }
-        ]
-       },
-       {
-        "kind": "jet",
-        "x": 0.95,
-        "y": 0.62,
-        "s": 0.9,
+        "s": 0.85,
         "flip": true,
-        "live": true,
         "anim": [
          {
           "at": null,
           "t0": 0,
           "to": {
-           "x": 0.6
+           "x": 0.46
           },
-          "dur": 5
+          "dur": 2.4
          }
         ]
        }
       ],
+      "people": [],
       "labels": [
        {
-        "text": "CHECK BOTH WAYS",
-        "x": 0.62,
-        "y": 0.88,
-        "style": "burst",
-        "size": 44,
-        "at": 0
+        "text": "less slow",
+        "x": 0.5,
+        "y": 0.24,
+        "style": "item",
+        "size": 52,
+        "at": 0,
+        "rot": 4
        }
+      ],
+      "at": [
+       "slower"
       ],
       "cam": {
        "keys": [
         {
-         "zoom": 1.12,
-         "x": 0.4,
-         "y": 0.5
+         "zoom": 1.2,
+         "x": 0.5,
+         "y": 0.45
         },
         {
-         "at": 0,
-         "dur": 1.2,
-         "zoom": 1.04,
+         "t0": 0,
+         "dur": 2.0,
+         "zoom": 1.0,
          "x": 0.5,
          "y": 0.5
         }
        ]
       },
+      "_t": [
+       0.52
+      ]
+     },
+     "end": 2.41
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "t0": 32.325,
+   "dur": 3.085,
+   "voice_at": 32.425,
+   "callouts": [],
+   "voice_dur": 3.025,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "ocean",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "jet",
+        "x": 0.44,
+        "y": 0.38,
+        "live": true,
+        "s": 0.75,
+        "anim": [
+         {
+          "at": null,
+          "t0": 0,
+          "to": {
+           "x": 0.54
+          },
+          "dur": 3
+         }
+        ]
+       },
+       {
+        "kind": "jet",
+        "x": 0.56,
+        "y": 0.6,
+        "live": true,
+        "s": 0.75,
+        "flip": true,
+        "anim": [
+         {
+          "at": null,
+          "t0": 0,
+          "to": {
+           "x": 0.46
+          },
+          "dur": 3
+         }
+        ]
+       }
+      ],
+      "people": [],
+      "labels": [
+       {
+        "text": "both ways",
+        "x": 0.5,
+        "y": 0.22,
+        "style": "item",
+        "size": 52,
+        "at": 0,
+        "rot": -4
+       }
+      ],
       "at": [
        "check"
       ],
-      "zoom": 1.0,
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        },
+        {
+         "at": 0,
+         "dur": 1.6,
+         "zoom": 1.2,
+         "x": 0.5,
+         "y": 0.5
+        }
+       ]
+      },
       "_t": [
-       3.64
+       1.1400000000000001
       ]
      },
-     "end": 5.495833333333334
+     "end": 3.085
     }
    ]
   }

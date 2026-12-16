@@ -1,10 +1,10 @@
 # Short 10-east-faster: upload sheet (YouTube Studio / mobile app)
-Series: **Plane Secrets** · idea from `../../shorts_ideas.json`
+Series: **Plane Secrets** · idea from `../../shorts_ideas.json` · format: setup-fails, full-bleed (see `../../shorts_playbook.md` §2)
 
-## Title (≤ 60 chars, the question itself)
-- A: Why Is the Flight Home Always Longer?
-- B: Why Flying East Is Faster Than Flying West
-- C: Same Plane, Same Distance, Different Time. Why?
+## Title (≤ 60 chars, correction hook)
+- A: The Flight Home Is NOT Longer. The Wind Is.
+- B: Why Flying East Is ACTUALLY Faster
+- C: Same Plane, Same Distance. Why Is Home Slower?
 
 ## Thumbnail
 Cover frame: `build/cover.jpg` (Shorts: pick it in the YouTube app when uploading).

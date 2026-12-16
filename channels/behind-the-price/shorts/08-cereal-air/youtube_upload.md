@@ -1,10 +1,10 @@
 # Short 08-cereal-air: upload sheet (YouTube Studio / mobile app)
-Series: **Why It Costs That** · idea from `../../shorts_ideas.json`
+Series: **Why It Costs That** · idea from `../../shorts_ideas.json` · format: setup-fails, full-bleed (see `../../shorts_playbook.md` §2)
 
-## Title (≤ 60 chars, the question itself)
-- A: Why Is Your Cereal Box Half Air?
-- B: Is All That Air in Cereal Boxes Legal?
-- C: Why Cereal Boxes Are Never Full
+## Title (≤ 60 chars, correction hook)
+- A: Your Cereal Box Is Half Air. It's NOT a Scam.
+- B: Cereal Boxes Are NEVER Filled to the Top. Here's Why.
+- C: The Air in Your Cereal Box Has a Job
 
 ## Thumbnail
 Cover frame: `build/cover.jpg` (Shorts: pick it in the YouTube app when uploading).

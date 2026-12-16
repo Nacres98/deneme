@@ -1,360 +1,82 @@
 {
- "total": 40.34345833333333,
+ "total": 32.495,
  "scenes": [
   {
-   "id": "a1",
+   "id": "s01",
    "t0": 0.0,
-   "dur": 6.486,
-   "voice_at": 0.0,
+   "dur": 3.76,
+   "voice_at": 0.1,
    "callouts": [],
-   "voice_dur": 6.386,
+   "voice_dur": 3.7,
    "chapter": null,
    "chapter_new": false,
-   "cut": true,
+   "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
       "type": "illo",
       "set": "grocery",
-      "people": [
-       {
-        "x": 0.24,
-        "look": "host",
-        "pose": "think",
-        "expr": "surprised",
-        "h": 0.55,
-        "base": 0.97,
-        "live": true
-       }
-      ],
+      "zoom": 1.0,
       "props": [
        {
         "kind": "cereal",
-        "x": 0.66,
-        "y": 0.96,
-        "s": 1.75,
-        "fill": 0.95,
+        "x": 0.5,
+        "y": 0.92,
         "live": true,
-        "anim": [
-         {
-          "at": 0,
-          "to": {
-           "fill": 0.6,
-           "shake": 1
-          },
-          "dur": 1.6
-         },
-         {
-          "at": 0,
-          "to": {
-           "shake": 0
-          },
-          "dur": 0.5,
-          "delay": 1.6
-         }
-        ],
+        "s": 1.9,
+        "fill": 0.6,
         "line": true
        }
       ],
+      "people": [],
       "labels": [
        {
-        "text": "SO MUCH AIR?",
-        "x": 0.66,
-        "y": 0.12,
-        "style": "burst",
-        "size": 46,
-        "at": 0
-       },
-       {
-        "text": "LEGAL?",
-        "x": 0.24,
-        "y": 0.12,
-        "style": "sign",
-        "size": 44,
-        "at": 1
+        "text": "air",
+        "x": 0.5,
+        "y": 0.5,
+        "style": "item",
+        "size": 64,
+        "at": null,
+        "rot": -6
        }
+      ],
+      "at": [
+       "air",
+       "scam"
       ],
       "cam": {
        "keys": [
         {
          "zoom": 1.0,
          "x": 0.5,
-         "y": 0.5
+         "y": 0.55
         },
         {
          "at": 0,
-         "dur": 1.8,
-         "zoom": 1.45,
-         "x": 0.66,
-         "y": 0.6
-        }
-       ]
-      },
-      "at": [
-       "air",
-       "legal"
-      ],
-      "zoom": 1.0,
-      "_t": [
-       4.18,
-       5.66
-      ]
-     },
-     "end": 6.485666666666666
-    }
-   ]
-  },
-  {
-   "id": "a2",
-   "t0": 6.486,
-   "dur": 8.78,
-   "voice_at": 6.586,
-   "callouts": [],
-   "voice_dur": 8.53,
-   "chapter": null,
-   "chapter_new": false,
-   "cut": false,
-   "beats": [
-    {
-     "start": 0.0,
-     "visual": {
-      "type": "illo",
-      "set": "grocery",
-      "props": [
-       {
-        "kind": "cereal",
-        "x": 0.5,
-        "y": 0.96,
-        "s": 1.75,
-        "fill": 0.55,
-        "live": true
-       }
-      ],
-      "labels": [
-       {
-        "text": "NO FILLING TO MISLEAD",
-        "x": 0.5,
-        "y": 0.1,
-        "style": "sign",
-        "size": 40,
-        "at": 0
-       },
-       {
-        "text": "NONFUNCTIONAL SLACK FILL",
-        "x": 0.5,
-        "y": 0.95,
-        "style": "burst",
-        "size": 40,
-        "at": 1
-       }
-      ],
-      "cam": {
-       "keys": [
-        {
-         "zoom": 1.3,
-         "x": 0.5,
-         "y": 0.62
-        },
-        {
-         "t0": 0.1,
-         "dur": 5,
-         "zoom": 1.04,
-         "x": 0.5,
-         "y": 0.5
-        }
-       ]
-      },
-      "at": [
-       "mislead",
-       "slack"
-      ],
-      "zoom": 1.0,
-      "_t": [
-       2.44,
-       7.4799999999999995
-      ]
-     },
-     "end": 8.780125
-    }
-   ]
-  },
-  {
-   "id": "a3",
-   "t0": 15.266,
-   "dur": 6.557,
-   "voice_at": 15.366,
-   "callouts": [],
-   "voice_dur": 6.307,
-   "chapter": null,
-   "chapter_new": false,
-   "cut": false,
-   "beats": [
-    {
-     "start": 0.0,
-     "visual": {
-      "type": "illo",
-      "set": "grocery",
-      "props": [
-       {
-        "kind": "cereal",
-        "x": 0.5,
-        "y": 0.96,
-        "s": 1.75,
-        "fill": 0.95,
-        "line": true,
-        "live": true,
-        "anim": [
-         {
-          "at": 1,
-          "to": {
-           "fill": 0.6,
-           "shake": 1
-          },
-          "dur": 1.8
-         },
-         {
-          "at": 1,
-          "to": {
-           "shake": 0
-          },
-          "dur": 0.4,
-          "delay": 1.8
-         }
-        ]
-       }
-      ],
-      "labels": [
-       {
-        "text": "ALLOWED IF IT HAS A JOB",
-        "x": 0.5,
-        "y": 0.1,
-        "style": "sign",
-        "size": 40,
-        "at": 0
-       },
-       {
-        "text": "SETTLING",
-        "x": 0.78,
-        "y": 0.6,
-        "style": "burst",
-        "size": 46,
-        "at": 1
-       }
-      ],
-      "cam": {
-       "keys": [
-        {
-         "zoom": 1.0,
-         "x": 0.5,
-         "y": 0.5
-        },
-        {
-         "at": 1,
          "dur": 1.6,
          "zoom": 1.35,
-         "x": 0.55,
-         "y": 0.6
+         "x": 0.5,
+         "y": 0.5
         }
        ]
       },
-      "at": [
-       "job",
-       "settling"
-      ],
-      "zoom": 1.0,
       "_t": [
-       2.8,
-       5.659999999999999
+       1.3599999999999999,
+       2.8
       ]
      },
-     "end": 6.556625
+     "end": 3.7600000000000002
     }
    ]
   },
   {
-   "id": "a4",
-   "t0": 21.822,
-   "dur": 5.699,
-   "voice_at": 21.922,
+   "id": "s02",
+   "t0": 3.76,
+   "dur": 2.41,
+   "voice_at": 3.86,
    "callouts": [],
-   "voice_dur": 5.449,
-   "chapter": null,
-   "chapter_new": false,
-   "cut": false,
-   "beats": [
-    {
-     "start": 0.0,
-     "visual": {
-      "type": "illo",
-      "set": "street",
-      "props": [
-       {
-        "kind": "truck",
-        "x": -0.2,
-        "y": 0.92,
-        "s": 2.1,
-        "live": true,
-        "bump": 1,
-        "anim": [
-         {
-          "at": null,
-          "t0": 0,
-          "to": {
-           "x": 1.2
-          },
-          "dur": 5.5
-         }
-        ]
-       }
-      ],
-      "labels": [
-       {
-        "text": "BUMP. BUMP. BUMP.",
-        "x": 0.5,
-        "y": 0.14,
-        "style": "burst",
-        "size": 46,
-        "at": 1
-       }
-      ],
-      "cam": {
-       "keys": [
-        {
-         "zoom": 1.1,
-         "x": 0.3,
-         "y": 0.6
-        },
-        {
-         "t0": 0.1,
-         "dur": 5,
-         "zoom": 1.1,
-         "x": 0.7,
-         "y": 0.6
-        }
-       ]
-      },
-      "at": [
-       "Trucks",
-       "bump"
-      ],
-      "zoom": 1.0,
-      "_t": [
-       2.04,
-       3.64
-      ]
-     },
-     "end": 5.698875
-    }
-   ]
-  },
-  {
-   "id": "a5",
-   "t0": 27.521,
-   "dur": 5.492,
-   "voice_at": 27.621,
-   "callouts": [],
-   "voice_dur": 5.242,
+   "voice_dur": 2.35,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -364,79 +86,75 @@
      "visual": {
       "type": "illo",
       "set": "warehouse",
+      "zoom": 1.0,
       "props": [
        {
         "kind": "cereal",
-        "x": 0.32,
-        "y": 0.96,
-        "s": 1.4,
-        "fill": 0.92,
-        "live": true
-       },
-       {
-        "kind": "cereal",
-        "x": 0.68,
-        "y": 0.96,
-        "s": 1.4,
-        "fill": 0.7,
-        "at": 0
+        "x": 0.5,
+        "y": 0.92,
+        "live": true,
+        "s": 1.9,
+        "fill": 0.0,
+        "line": true,
+        "anim": [
+         {
+          "at": 0,
+          "to": {
+           "fill": 1.0
+          },
+          "dur": 1.4
+         }
+        ]
        }
       ],
+      "people": [],
       "labels": [
        {
-        "text": "NO CRUSHED FLAKES",
-        "x": 0.32,
-        "y": 0.12,
-        "style": "sign",
-        "size": 36,
-        "at": 0
-       },
-       {
-        "text": "MACHINE ROOM",
-        "x": 0.68,
-        "y": 0.12,
-        "style": "sign",
-        "size": 36,
-        "at": 1
+        "text": "full!",
+        "x": 0.5,
+        "y": 0.2,
+        "style": "item",
+        "size": 52,
+        "at": 1,
+        "rot": 5
        }
+      ],
+      "at": [
+       "fill",
+       "top"
       ],
       "cam": {
        "keys": [
         {
          "zoom": 1.3,
-         "x": 0.32,
+         "x": 0.5,
          "y": 0.6
         },
         {
-         "at": 1,
-         "dur": 1.2,
-         "zoom": 1.3,
-         "x": 0.68,
-         "y": 0.6
+         "t0": 0,
+         "dur": 2.4,
+         "zoom": 1.05,
+         "x": 0.5,
+         "y": 0.55
         }
        ]
       },
-      "at": [
-       "crushing",
-       "machines"
-      ],
-      "zoom": 1.0,
       "_t": [
-       2.06,
-       3.86
+       0.44000000000000006,
+       1.5
       ]
      },
-     "end": 5.4925
+     "end": 2.41
     }
    ]
   },
   {
-   "id": "a6",
-   "t0": 33.014,
-   "dur": 7.33,
-   "voice_at": 33.114,
+   "id": "s03",
+   "t0": 6.17,
+   "dur": 2.41,
+   "voice_at": 6.27,
    "callouts": [],
-   "voice_dur": 7.08,
+   "voice_dur": 2.35,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -445,71 +163,33 @@
      "start": 0.0,
      "visual": {
       "type": "illo",
-      "set": "grocery",
-      "people": [
-       {
-        "x": 0.26,
-        "look": "host",
-        "pose": "point",
-        "expr": "happy",
-        "h": 0.55,
-        "base": 0.97,
-        "live": true
-       }
-      ],
+      "set": "warehouse",
+      "zoom": 1.0,
       "props": [
        {
         "kind": "cereal",
-        "x": 0.68,
-        "y": 0.96,
-        "s": 1.75,
-        "fill": 0.95,
-        "line": true,
+        "x": 0.5,
+        "y": 0.92,
         "live": true,
-        "anim": [
-         {
-          "at": 0,
-          "to": {
-           "fill": 0.6,
-           "shake": 1
-          },
-          "dur": 1.4
-         },
-         {
-          "at": 0,
-          "to": {
-           "shake": 0
-          },
-          "dur": 0.3,
-          "delay": 1.4
-         },
-         {
-          "at": 1,
-          "to": {
-           "shake": 1
-          },
-          "dur": 0.3
-         },
-         {
-          "at": 1,
-          "to": {
-           "shake": 0
-          },
-          "dur": 0.3,
-          "delay": 0.9
-         }
-        ]
+        "s": 1.9,
+        "fill": 1.0,
+        "line": true
        }
       ],
+      "people": [],
       "labels": [
        {
-        "text": "GIVE IT A SHAKE",
+        "text": "lumpy",
         "x": 0.5,
-        "y": 0.1,
-        "style": "burst",
-        "size": 44,
-        "at": 1
+        "y": 0.3,
+        "style": "item",
+        "size": 52,
+        "at": 0,
+        "rot": -4
        }
+      ],
+      "at": [
+       "lumpy"
       ],
       "cam": {
        "keys": [
@@ -519,25 +199,664 @@
          "y": 0.5
         },
         {
-         "at": 0,
-         "dur": 1.6,
-         "zoom": 1.3,
-         "x": 0.62,
-         "y": 0.6
+         "t0": 0,
+         "dur": 2.0,
+         "zoom": 1.7,
+         "x": 0.5,
+         "y": 0.45
         }
        ]
       },
-      "at": [
-       "settled",
-       "shake"
-      ],
-      "zoom": 1.0,
       "_t": [
-       3.0,
-       6.64
+       1.4
       ]
      },
-     "end": 7.329666666666666
+     "end": 2.41
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "t0": 8.58,
+   "dur": 2.235,
+   "voice_at": 8.68,
+   "callouts": [],
+   "voice_dur": 2.175,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "street",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "truck",
+        "x": 0.2,
+        "y": 0.92,
+        "live": true,
+        "s": 1.6,
+        "bump": 1,
+        "anim": [
+         {
+          "at": null,
+          "t0": 0,
+          "to": {
+           "x": 0.8
+          },
+          "dur": 3.0
+         }
+        ]
+       }
+      ],
+      "people": [],
+      "labels": [
+       {
+        "text": "bump",
+        "x": 0.5,
+        "y": 0.22,
+        "style": "item",
+        "size": 52,
+        "at": 1,
+        "rot": -8
+       }
+      ],
+      "at": [
+       "truck",
+       "shakes"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.55
+        }
+       ]
+      },
+      "_t": [
+       0.38,
+       0.88
+      ]
+     },
+     "end": 2.235
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "t0": 10.815,
+   "dur": 2.385,
+   "voice_at": 10.915,
+   "callouts": [],
+   "voice_dur": 2.325,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "grocery",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "cereal",
+        "x": 0.5,
+        "y": 0.92,
+        "live": true,
+        "s": 1.9,
+        "fill": 1.0,
+        "line": true,
+        "anim": [
+         {
+          "at": null,
+          "t0": 0,
+          "to": {
+           "fill": 0.62,
+           "shake": 1
+          },
+          "dur": 1.4
+         },
+         {
+          "at": null,
+          "t0": 1.4,
+          "to": {
+           "shake": 0
+          },
+          "dur": 0.3
+         }
+        ]
+       }
+      ],
+      "people": [],
+      "labels": [
+       {
+        "text": "air",
+        "x": 0.5,
+        "y": 0.5,
+        "style": "item",
+        "size": 64,
+        "at": null,
+        "rot": -6
+       }
+      ],
+      "at": [
+       "empty"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.1,
+         "x": 0.5,
+         "y": 0.55
+        },
+        {
+         "t0": 0,
+         "dur": 2.4,
+         "zoom": 1.4,
+         "x": 0.5,
+         "y": 0.5
+        }
+       ]
+      },
+      "_t": [
+       1.2800000000000002
+      ]
+     },
+     "end": 2.3850000000000002
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "t0": 13.2,
+   "dur": 2.185,
+   "voice_at": 13.3,
+   "callouts": [],
+   "voice_dur": 2.125,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "warehouse",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "cereal",
+        "x": 0.5,
+        "y": 0.92,
+        "live": true,
+        "s": 1.9,
+        "fill": 0.62,
+        "line": true,
+        "anim": [
+         {
+          "at": 0,
+          "to": {
+           "fill": 1.0
+          },
+          "dur": 1.0
+         }
+        ]
+       }
+      ],
+      "people": [],
+      "labels": [
+       {
+        "text": "more flakes",
+        "x": 0.5,
+        "y": 0.2,
+        "style": "item",
+        "size": 52,
+        "at": 0,
+        "rot": 4
+       }
+      ],
+      "at": [
+       "pack"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.3,
+         "x": 0.5,
+         "y": 0.5
+        },
+        {
+         "t0": 0,
+         "dur": 2.0,
+         "zoom": 1.05,
+         "x": 0.5,
+         "y": 0.55
+        }
+       ]
+      },
+      "_t": [
+       0.62
+      ]
+     },
+     "end": 2.185
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "t0": 15.385,
+   "dur": 2.96,
+   "voice_at": 15.485,
+   "callouts": [],
+   "voice_dur": 2.9,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "warehouse",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "cereal",
+        "x": 0.5,
+        "y": 0.92,
+        "live": true,
+        "s": 1.9,
+        "fill": 1.0,
+        "line": true,
+        "shake": 0.6
+       }
+      ],
+      "people": [],
+      "labels": [
+       {
+        "text": "crushed",
+        "x": 0.5,
+        "y": 0.82,
+        "style": "item",
+        "size": 52,
+        "at": 0,
+        "rot": -5
+       }
+      ],
+      "at": [
+       "crushed"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.55
+        },
+        {
+         "t0": 0,
+         "dur": 2.2,
+         "zoom": 1.6,
+         "x": 0.5,
+         "y": 0.72
+        }
+       ]
+      },
+      "_t": [
+       1.58
+      ]
+     },
+     "end": 2.96
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "t0": 18.345,
+   "dur": 2.61,
+   "voice_at": 18.445,
+   "callouts": [],
+   "voice_dur": 2.55,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "warehouse",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "cereal",
+        "x": 0.5,
+        "y": 0.92,
+        "live": true,
+        "s": 1.9,
+        "fill": 0.8,
+        "line": true
+       }
+      ],
+      "people": [],
+      "labels": [
+       {
+        "text": "machine room",
+        "x": 0.5,
+        "y": 0.26,
+        "style": "item",
+        "size": 52,
+        "at": 0,
+        "rot": -3
+       }
+      ],
+      "at": [
+       "machine"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.5,
+         "x": 0.5,
+         "y": 0.4
+        },
+        {
+         "t0": 0,
+         "dur": 2.4,
+         "zoom": 1.1,
+         "x": 0.5,
+         "y": 0.5
+        }
+       ]
+      },
+      "_t": [
+       0.66
+      ]
+     },
+     "end": 2.61
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "t0": 20.955,
+   "dur": 2.235,
+   "voice_at": 21.055,
+   "callouts": [],
+   "voice_dur": 2.175,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "grocery",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "cereal",
+        "x": 0.5,
+        "y": 0.92,
+        "live": true,
+        "s": 1.9,
+        "fill": 0.65,
+        "line": true
+       }
+      ],
+      "people": [],
+      "labels": [
+       {
+        "text": "it has a job",
+        "x": 0.5,
+        "y": 0.3,
+        "style": "item",
+        "size": 52,
+        "at": 0,
+        "rot": -4
+       }
+      ],
+      "at": [
+       "job"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.55
+        },
+        {
+         "t0": 0,
+         "dur": 2.0,
+         "zoom": 1.3,
+         "x": 0.5,
+         "y": 0.5
+        }
+       ]
+      },
+      "_t": [
+       1.3000000000000003
+      ]
+     },
+     "end": 2.235
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "t0": 23.19,
+   "dur": 3.485,
+   "voice_at": 23.29,
+   "callouts": [],
+   "voice_dur": 3.425,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "grocery",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "cereal",
+        "x": 0.5,
+        "y": 0.92,
+        "live": true,
+        "s": 1.9,
+        "fill": 0.65,
+        "line": true
+       }
+      ],
+      "people": [],
+      "labels": [
+       {
+        "text": "functional slack fill",
+        "x": 0.5,
+        "y": 0.3,
+        "style": "item",
+        "size": 44,
+        "at": 0,
+        "rot": -3
+       }
+      ],
+      "at": [
+       "name"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.3,
+         "x": 0.5,
+         "y": 0.5
+        },
+        {
+         "t0": 0,
+         "dur": 2.6,
+         "zoom": 1.05,
+         "x": 0.5,
+         "y": 0.55
+        }
+       ]
+      },
+      "_t": [
+       1.06
+      ]
+     },
+     "end": 3.485
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "t0": 26.675,
+   "dur": 3.06,
+   "voice_at": 26.775,
+   "callouts": [],
+   "voice_dur": 3.0,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "grocery",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "cereal",
+        "x": 0.5,
+        "y": 0.92,
+        "live": true,
+        "s": 1.9,
+        "fill": 0.3,
+        "line": true
+       }
+      ],
+      "people": [],
+      "labels": [
+       {
+        "text": "not allowed",
+        "x": 0.5,
+        "y": 0.4,
+        "style": "item",
+        "size": 52,
+        "at": null,
+        "rot": 6
+       }
+      ],
+      "at": [
+       "allowed"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.55
+        },
+        {
+         "t0": 0,
+         "dur": 2.2,
+         "zoom": 1.4,
+         "x": 0.5,
+         "y": 0.5
+        }
+       ]
+      },
+      "_t": [
+       2.1
+      ]
+     },
+     "end": 3.06
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "t0": 29.735,
+   "dur": 2.76,
+   "voice_at": 29.835,
+   "callouts": [],
+   "voice_dur": 2.7,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "grocery",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "cereal",
+        "x": 0.5,
+        "y": 0.92,
+        "live": true,
+        "s": 1.9,
+        "fill": 0.6,
+        "line": true,
+        "anim": [
+         {
+          "at": 0,
+          "to": {
+           "shake": 1
+          },
+          "dur": 0.3
+         }
+        ]
+       }
+      ],
+      "people": [],
+      "labels": [
+       {
+        "text": "shake it",
+        "x": 0.5,
+        "y": 0.25,
+        "style": "item",
+        "size": 52,
+        "at": null,
+        "rot": -5
+       }
+      ],
+      "at": [
+       "shake"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.55
+        },
+        {
+         "at": 0,
+         "dur": 1.5,
+         "zoom": 1.35,
+         "x": 0.5,
+         "y": 0.5
+        }
+       ]
+      },
+      "_t": [
+       1.8599999999999999
+      ]
+     },
+     "end": 2.7600000000000002
     }
    ]
   }
