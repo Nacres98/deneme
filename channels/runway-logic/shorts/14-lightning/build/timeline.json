@@ -1,13 +1,13 @@
 {
- "total": 29.783666666666665,
+ "total": 36.45,
  "scenes": [
   {
    "id": "s01",
    "t0": 0.0,
-   "dur": 1.964,
+   "dur": 2.81,
    "voice_at": 0.1,
    "callouts": [],
-   "voice_dur": 1.904,
+   "voice_dur": 2.75,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -45,7 +45,8 @@
       "people": [],
       "labels": [],
       "at": [
-       "lightning"
+       "lightning",
+       "plane"
       ],
       "cam": {
        "keys": [
@@ -64,20 +65,93 @@
        ]
       },
       "_t": [
-       0.30000000000000004
+       0.0,
+       1.7800000000000002
       ]
      },
-     "end": 1.9640416666666667
+     "end": 2.81
     }
    ]
   },
   {
    "id": "s02",
-   "t0": 1.964,
-   "dur": 3.822,
-   "voice_at": 2.064,
+   "t0": 2.81,
+   "dur": 2.41,
+   "voice_at": 2.91,
    "callouts": [],
-   "voice_dur": 3.762,
+   "voice_dur": 2.35,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "nightsky",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "storm",
+        "x": 0.5,
+        "y": 0.42,
+        "live": true,
+        "s": 2.0,
+        "bolt": 0,
+        "face": "angry",
+        "fdy": 0.156,
+        "fr": 0.011
+       },
+       {
+        "kind": "jet",
+        "x": 0.47,
+        "y": 0.55,
+        "live": true,
+        "s": 1.1,
+        "face": "worried",
+        "fdx": 0.132,
+        "fdy": 0.046200000000000005,
+        "fr": 0.011
+       }
+      ],
+      "people": [],
+      "labels": [],
+      "at": [
+       "take",
+       "down"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        },
+        {
+         "t0": 0,
+         "dur": 2.0,
+         "zoom": 1.15,
+         "x": 0.5,
+         "y": 0.5
+        }
+       ]
+      },
+      "_t": [
+       0.7,
+       1.3000000000000003
+      ]
+     },
+     "end": 2.41
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "t0": 5.22,
+   "dur": 4.235,
+   "voice_at": 5.32,
+   "callouts": [],
+   "voice_dur": 4.175,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -138,21 +212,112 @@
        ]
       },
       "_t": [
-       0.7,
+       0.92,
        2.22
       ]
      },
-     "end": 3.821645833333333
+     "end": 4.234999999999999
     }
    ]
   },
   {
-   "id": "s03",
-   "t0": 5.786,
-   "dur": 4.797,
-   "voice_at": 5.886,
+   "id": "s04",
+   "t0": 9.455,
+   "dur": 3.485,
+   "voice_at": 9.555,
    "callouts": [],
-   "voice_dur": 4.737,
+   "voice_dur": 3.425,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "nightsky",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "storm",
+        "x": 0.5,
+        "y": 0.42,
+        "live": true,
+        "s": 2.0,
+        "bolt": 0,
+        "face": "angry",
+        "fdy": 0.156,
+        "fr": 0.011,
+        "blen": 2.0,
+        "anim": [
+         {
+          "at": 1,
+          "to": {
+           "bolt": 1
+          },
+          "dur": 0.05
+         }
+        ]
+       },
+       {
+        "kind": "jet",
+        "x": 0.4,
+        "y": 0.55,
+        "live": true,
+        "s": 1.1,
+        "face": "shock",
+        "fdx": 0.132,
+        "fdy": 0.046200000000000005,
+        "fr": 0.011,
+        "anim": [
+         {
+          "at": 1,
+          "to": {
+           "zap": 0.06
+          },
+          "dur": 0.1
+         }
+        ]
+       }
+      ],
+      "people": [],
+      "labels": [],
+      "at": [
+       "around",
+       "three"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        },
+        {
+         "at": 1,
+         "dur": 0.3,
+         "zoom": 1.3,
+         "x": 0.52,
+         "y": 0.5
+        }
+       ]
+      },
+      "_t": [
+       1.2800000000000002,
+       2.16
+      ]
+     },
+     "end": 3.485
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "t0": 12.94,
+   "dur": 3.335,
+   "voice_at": 13.04,
+   "callouts": [],
+   "voice_dur": 3.275,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -219,7 +384,7 @@
        }
       ],
       "at": [
-       "where",
+       "hits",
        "nose"
       ],
       "cam": {
@@ -239,21 +404,21 @@
        ]
       },
       "_t": [
-       0.21999999999999997,
-       3.9399999999999995
+       1.2400000000000002,
+       2.28
       ]
      },
-     "end": 4.796875
+     "end": 3.335
     }
    ]
   },
   {
-   "id": "s04",
-   "t0": 10.583,
-   "dur": 4.193,
-   "voice_at": 10.683,
+   "id": "s06",
+   "t0": 16.275,
+   "dur": 4.685,
+   "voice_at": 16.375,
    "callouts": [],
-   "voice_dur": 4.133,
+   "voice_dur": 4.625,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -313,21 +478,21 @@
        ]
       },
       "_t": [
-       0.30000000000000004,
-       3.2399999999999998
+       0.7999999999999999,
+       3.48
       ]
      },
-     "end": 4.1931666666666665
+     "end": 4.685
     }
    ]
   },
   {
-   "id": "s05",
-   "t0": 14.776,
-   "dur": 3.032,
-   "voice_at": 14.876,
+   "id": "s07",
+   "t0": 20.96,
+   "dur": 3.41,
+   "voice_at": 21.06,
    "callouts": [],
-   "voice_dur": 2.972,
+   "voice_dur": 3.35,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -394,21 +559,21 @@
        ]
       },
       "_t": [
-       0.26,
-       2.26
+       0.9600000000000001,
+       2.38
       ]
      },
-     "end": 3.032166666666667
+     "end": 3.41
     }
    ]
   },
   {
-   "id": "s06",
-   "t0": 17.808,
-   "dur": 3.543,
-   "voice_at": 17.908,
+   "id": "s08",
+   "t0": 24.37,
+   "dur": 4.11,
+   "voice_at": 24.47,
    "callouts": [],
-   "voice_dur": 3.483,
+   "voice_dur": 4.05,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -473,21 +638,21 @@
        ]
       },
       "_t": [
-       1.7200000000000002,
-       2.76
+       2.42,
+       3.16
       ]
      },
-     "end": 3.543
+     "end": 4.109999999999999
     }
    ]
   },
   {
-   "id": "s07",
-   "t0": 21.351,
-   "dur": 4.286,
-   "voice_at": 21.451,
+   "id": "s09",
+   "t0": 28.48,
+   "dur": 3.91,
+   "voice_at": 28.58,
    "callouts": [],
-   "voice_dur": 4.226,
+   "voice_dur": 3.85,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -537,21 +702,21 @@
        ]
       },
       "_t": [
-       1.2800000000000002,
-       2.4
+       1.38,
+       2.0
       ]
      },
-     "end": 4.286041666666666
+     "end": 3.91
     }
    ]
   },
   {
-   "id": "s08",
-   "t0": 25.637,
-   "dur": 4.147,
-   "voice_at": 25.737,
+   "id": "s10",
+   "t0": 32.39,
+   "dur": 4.06,
+   "voice_at": 32.49,
    "callouts": [],
-   "voice_dur": 4.087,
+   "voice_dur": 4.0,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -627,11 +792,11 @@
        ]
       },
       "_t": [
-       0.62,
-       3.04
+       0.7999999999999999,
+       2.8
       ]
      },
-     "end": 4.146729166666666
+     "end": 4.06
     }
    ]
   }

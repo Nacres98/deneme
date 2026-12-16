@@ -1,10 +1,12 @@
 {
- "s01": "Can lightning take down a plane?|am_michael|1.1",
- "s02": "It happens a lot: about once a year for every airliner.|am_michael|1.1",
- "s03": "So where does it hit? Usually a tip, like the nose.|am_michael|1.1",
- "s04": "Then it runs along the metal skin, like water on a raincoat.|am_michael|1.1",
- "s05": "And it leaves from another tip, like the tail.|am_michael|1.1",
- "s06": "That's why, inside, you only see a flash and hear a bang.|am_michael|1.1",
- "s07": "Because airliners are built and tested to take the hit.|am_michael|1.1",
- "s08": "So the plane flies on, and the storm is left behind.|am_michael|1.1"
+ "s01": "Lightning is about to hit your plane.|am_michael|1.1",
+ "s02": "So can it take the plane down?|am_michael|1.1",
+ "s03": "It happens a lot: about once a year for every airliner.|am_michael|1.1",
+ "s04": "But the bolt goes right around you, in three steps.|am_michael|1.1",
+ "s05": "One: it usually hits a tip, like the nose.|am_michael|1.1",
+ "s06": "Two: it runs along the metal skin, like water on a raincoat.|am_michael|1.1",
+ "s07": "Three: it leaves from another tip, like the tail.|am_michael|1.1",
+ "s08": "That's why, inside, you only see a flash and hear a bang.|am_michael|1.1",
+ "s09": "Because airliners are built and tested to take the hit.|am_michael|1.1",
+ "s10": "So the plane flies on, and the storm is left behind.|am_michael|1.1"
 }

@@ -1,13 +1,13 @@
 {
- "total": 22.479041666666667,
+ "total": 30.105,
  "scenes": [
   {
    "id": "s01",
    "t0": 0.0,
-   "dur": 2.103,
+   "dur": 3.96,
    "voice_at": 0.1,
    "callouts": [],
-   "voice_dur": 2.043,
+   "voice_dur": 3.9,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -43,7 +43,8 @@
        }
       ],
       "at": [
-       "airplane"
+       "forgot",
+       "taking"
       ],
       "cam": {
        "keys": [
@@ -62,20 +63,81 @@
        ]
       },
       "_t": [
-       0.86
+       0.44000000000000006,
+       2.68
       ]
      },
-     "end": 2.103375
+     "end": 3.96
     }
    ]
   },
   {
    "id": "s02",
-   "t0": 2.103,
-   "dur": 2.754,
-   "voice_at": 2.203,
+   "t0": 3.96,
+   "dur": 2.81,
+   "voice_at": 4.06,
    "callouts": [],
-   "voice_dur": 2.694,
+   "voice_dur": 2.75,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "cabin",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "phone",
+        "x": 0.5,
+        "y": 0.8,
+        "live": true,
+        "s": 3.2,
+        "face": "happy",
+        "fdy": 0.24,
+        "fr": 0.009
+       }
+      ],
+      "people": [],
+      "labels": [],
+      "at": [
+       "danger",
+       "flight"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        },
+        {
+         "t0": 0,
+         "dur": 2.4,
+         "zoom": 1.25,
+         "x": 0.5,
+         "y": 0.5
+        }
+       ]
+      },
+      "_t": [
+       1.2800000000000002,
+       1.8599999999999999
+      ]
+     },
+     "end": 2.81
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "t0": 6.77,
+   "dur": 4.01,
+   "voice_at": 6.87,
+   "callouts": [],
+   "voice_dur": 3.95,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -152,21 +214,21 @@
        ]
       },
       "_t": [
-       0.64,
-       1.96
+       1.52,
+       2.94
       ]
      },
-     "end": 2.7535208333333334
+     "end": 4.01
     }
    ]
   },
   {
-   "id": "s03",
-   "t0": 4.857,
-   "dur": 4.565,
-   "voice_at": 4.957,
+   "id": "s04",
+   "t0": 10.78,
+   "dur": 4.835,
+   "voice_at": 10.88,
    "callouts": [],
-   "voice_dur": 4.505,
+   "voice_dur": 4.775,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -230,21 +292,21 @@
        ]
       },
       "_t": [
-       1.1400000000000001,
-       3.72
+       1.7800000000000002,
+       3.84
       ]
      },
-     "end": 4.5646875
+     "end": 4.835
     }
    ]
   },
   {
-   "id": "s04",
-   "t0": 9.422,
-   "dur": 2.15,
-   "voice_at": 9.522,
+   "id": "s05",
+   "t0": 15.615,
+   "dur": 2.385,
+   "voice_at": 15.715,
    "callouts": [],
-   "voice_dur": 2.09,
+   "voice_dur": 2.325,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -298,20 +360,20 @@
        ]
       },
       "_t": [
-       0.21999999999999997
+       0.5
       ]
      },
-     "end": 2.1498125
+     "end": 2.3850000000000002
     }
    ]
   },
   {
-   "id": "s05",
-   "t0": 11.571,
-   "dur": 4.193,
-   "voice_at": 11.671,
+   "id": "s06",
+   "t0": 18.0,
+   "dur": 4.86,
+   "voice_at": 18.1,
    "callouts": [],
-   "voice_dur": 4.133,
+   "voice_dur": 4.8,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -366,21 +428,21 @@
        ]
       },
       "_t": [
-       0.42000000000000004,
-       3.4
+       0.9600000000000001,
+       3.82
       ]
      },
-     "end": 4.1931666666666665
+     "end": 4.859999999999999
     }
    ]
   },
   {
-   "id": "s06",
-   "t0": 15.765,
-   "dur": 4.054,
-   "voice_at": 15.865,
+   "id": "s07",
+   "t0": 22.86,
+   "dur": 4.46,
+   "voice_at": 22.96,
    "callouts": [],
-   "voice_dur": 3.994,
+   "voice_dur": 4.4,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -435,20 +497,20 @@
        ]
       },
       "_t": [
-       1.54
+       1.8400000000000003
       ]
      },
-     "end": 4.053833333333333
+     "end": 4.46
     }
    ]
   },
   {
-   "id": "s07",
-   "t0": 19.818,
-   "dur": 2.661,
-   "voice_at": 19.918,
+   "id": "s08",
+   "t0": 27.32,
+   "dur": 2.785,
+   "voice_at": 27.42,
    "callouts": [],
-   "voice_dur": 2.601,
+   "voice_dur": 2.725,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -512,10 +574,10 @@
        ]
       },
       "_t": [
-       1.46
+       1.3599999999999999
       ]
      },
-     "end": 2.6606458333333336
+     "end": 2.785
     }
    ]
   }

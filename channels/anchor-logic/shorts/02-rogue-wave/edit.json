@@ -412,8 +412,7 @@
      ]
     }
    },
-   "source": "reported: ECMWF",
-   "meter": "0 ft"
+   "source": "reported: ECMWF"
   },
   {
    "id": "s06",
@@ -548,7 +547,7 @@
      {
       "text": "84 ft",
       "x": 0.4,
-      "y": 0.16,
+      "y": 0.2,
       "style": "item",
       "size": 80,
       "at": 0,

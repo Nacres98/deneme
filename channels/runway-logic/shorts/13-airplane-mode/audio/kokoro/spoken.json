@@ -1,10 +1,10 @@
 {
- "s01": "What happens if you leave airplane mode off?|am_michael|1.1",
- "s02": "Your phone keeps searching for a signal from the ground.|am_michael|1.1",
- "s03": "And up front, pilots can hear that search in their headsets as a buzz.|am_michael|1.1",
- "s04": "It won't bring the plane down.|am_michael|1.1",
- "s05": "But it's noise in the same headsets they use to talk to the tower.|am_michael|1.1",
- "s06": "That's also why US rules ban using cell service in the air.|am_michael|1.1",
- "s07": "So when the crew asks, flip the switch.|am_michael|1.1",
- "s08": "So flip the switch.|am_michael|1.1"
+ "s01": "You forgot airplane mode, and the plane is taking off.|am_michael|1.1",
+ "s02": "So is your phone a danger to the flight?|am_michael|1.1",
+ "s03": "First, your phone keeps searching for a signal from the ground.|am_michael|1.1",
+ "s04": "Then, up front, pilots can hear that search in their headsets as a buzz.|am_michael|1.1",
+ "s05": "But it won't bring the plane down.|am_michael|1.1",
+ "s06": "The problem is noise in the same headsets they use to talk to the tower.|am_michael|1.1",
+ "s07": "That's also why US rules ban using cell service in the air.|am_michael|1.1",
+ "s08": "So when the crew asks, flip the switch.|am_michael|1.1"
 }

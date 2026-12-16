@@ -1,10 +1,12 @@
 {
- "s01": "How does a ship made of steel float?|am_fenrir|1.1",
- "s02": "Drop a steel block in the water, and it sinks.|am_fenrir|1.1",
- "s03": "Because steel is about eight times heavier than water.|am_fenrir|1.1",
- "s04": "So the trick is the shape: a hollow hull, full of air.|am_fenrir|1.1",
- "s05": "It pushes water aside, and that water pushes back up.|am_fenrir|1.1",
- "s06": "So it sinks only until that push equals its weight.|am_fenrir|1.1",
- "s07": "That's why cargo just makes it sit lower.|am_fenrir|1.1",
- "s08": "But fill the hull with water, and it's a steel block again.|am_fenrir|1.1"
+ "s01": "This ship is built from steel, and steel sinks.|am_fenrir|1.1",
+ "s02": "So when it hits the water, will it float?|am_fenrir|1.1",
+ "s03": "You'd think no: drop a steel block in, and it goes straight down.|am_fenrir|1.1",
+ "s04": "Because steel is about eight times heavier than water.|am_fenrir|1.1",
+ "s05": "But the ship floats, and the trick takes three steps.|am_fenrir|1.1",
+ "s06": "One: the hull is hollow, so it's mostly air.|am_fenrir|1.1",
+ "s07": "Two: it pushes water aside, and that water pushes back up.|am_fenrir|1.1",
+ "s08": "Three: it sinks only until that push equals its weight.|am_fenrir|1.1",
+ "s09": "That's why cargo just makes it sit lower.|am_fenrir|1.1",
+ "s10": "But fill the hull with water, and it's a steel block again.|am_fenrir|1.1"
 }
