@@ -129,6 +129,11 @@ def check(chan):
         for b in c.get("beats", []):
             if b.get("fact") is not None and b["fact"] >= len(c.get("facts", [])): errs.append("beat points to a missing fact")
             if not b.get("visual"): errs.append("beat without a visual")
+        texts = [b.get("text", "") for b in c.get("beats", [])]
+        if texts and re.search(r"basically said|\bsaid:", texts[-1], re.I): errs.append("ending is an object quote (end on the answer + loop)")
+        link = re.compile(r"^(but|so|that's|thats|because|then|and|now|which|this|even|still|plus|it|the trick)\b", re.I)
+        loose = [i + 1 for i, t in enumerate(texts[1:], 1) if not link.search(t.strip())]
+        if len(loose) > len(texts) // 3: errs.append(f"weak flow: beats {loose} don't follow from the one before (start with but/so/that's why/then)")
         sc = c.get("score", {}); tot = sum(sc.values()) if sc else 0
         if tot < 15: errs.append(f"score {tot}/20 (< 15: rewrite or drop)")
         bad += bool(errs)

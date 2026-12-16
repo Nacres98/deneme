@@ -9,39 +9,39 @@
  "beats": [
   {
    "text": "Could everyone on Earth drain the ocean with buckets?",
-   "visual": "bucket with a face at the shore, huge ocean"
+   "visual": "beach: bucket(happy), bucket(happy), bucket(happy), bucket(happy), bucket(happy) | drain it?"
   },
   {
-   "text": "So all 8.2 billion of us grab one.",
-   "visual": "many buckets along the beach",
-   "fact": 1
+   "text": "Say all 8.2 billion of us scoop one bucket a second, nonstop.",
+   "visual": "beach: bucket(happy), bucket(happy), bucket(happy), bucket(happy), bucket(happy) | 8.2 billion, 1 per second",
+   "source": "confirmed: US Census Bureau"
   },
   {
-   "text": "One bucket a second. No breaks. No sleep.",
-   "visual": "buckets bobbing fast"
+   "text": "But the ocean holds over three hundred twenty million cubic miles of water.",
+   "visual": "beach: bucket(worried), bucket(worried), bucket(worried), bucket(worried), bucket(worried) | 321 million, cubic miles",
+   "source": "confirmed: NOAA"
   },
   {
-   "text": "The ocean holds over three hundred twenty million cubic miles of water.",
-   "visual": "ocean with smug face, label",
-   "fact": 0
+   "text": "So it would take around five hundred years.",
+   "visual": "beach: bucket(sleepy), bucket(sleepy), bucket(sleepy), bucket(sleepy), bucket(sleepy) | ~500 years",
+   "source": "our math: NOAA + Census"
   },
   {
-   "text": "It would take about five hundred years.",
-   "visual": "label 516 years, calendar",
-   "fact": 2
+   "text": "And the last drops would sit in trenches almost seven miles deep.",
+   "visual": "sky: seabed, water | ~7 miles",
+   "source": "confirmed: NASA (NOAA data)"
   },
   {
-   "text": "And the deep trenches would still be full.",
-   "visual": "sea level drops, trench left",
-   "fact": 3
+   "text": "And every bucket gets dumped on land.",
+   "visual": "beach: bucket(worried) | on land"
   },
   {
-   "text": "Plus, where do you pour it? It runs right back to the sea.",
-   "visual": "water flowing downhill back into ocean"
+   "text": "Then it all runs downhill, back to the sea.",
+   "visual": "beach: bucket(shock), water | downhill"
   },
   {
-   "text": "The ocean basically said: you're just moving me around.",
-   "visual": "ocean face smug; loop"
+   "text": "So after five hundred years, the ocean is right where it started.",
+   "visual": "beach: bucket(sleepy), bucket(sleepy), bucket(sleepy), bucket(sleepy), bucket(sleepy) | still full"
   }
  ],
  "facts": [
@@ -66,12 +66,13 @@
    "url": "https://svs.gsfc.nasa.gov/4823"
   }
  ],
- "payoff": "the water ends up right back in the ocean",
- "loop": "ocean smug -> bucket question",
+ "payoff": "Then it all runs downhill, back to the sea.",
+ "loop": "So after five hundred years, the ocean is right where it started. -> Could everyone on Earth drain the ocean with buckets?",
  "score": {
   "curiosity": 5,
   "visual": 4,
   "facts": 4,
   "us": 4
- }
+ },
+ "flow_rewrite": "2026-12-16: rewritten for causal flow (but/so/that's why) and a plain answer + loop ending"
 }

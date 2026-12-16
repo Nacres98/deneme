@@ -10,6 +10,10 @@ Always read first: `CLAUDE.md`, `channels/shorts_playbook.md`, `channels/retenti
 ## 1. Script (English, US)
 - 2nd person, fast and deadpan. One scene per clause (5–8 scenes for "Can we…?", 11–14 for setup-fails).
 - Hook in the first 2 s = the question; last line loops into the first.
+- **Flow (user rule 2026-12-16):** each line follows from the one before (but / so / that's why / because / then);
+  the ending answers the hook plainly and leads back to the first line. No "the X basically said…" jokes, objects
+  never talk. Stay in one world and move the camera; at most one set change per 3 scenes; last picture matches the first.
+  `python3 -m tools.research.story_engine check channels/<slug>` must pass before rendering.
 - Every factual scene gets `"source": "<label>: <who>"`; labels exactly as in facts.md.
 - Never put number words in `at` anchors; anchor on the first strong word so things appear early.
 

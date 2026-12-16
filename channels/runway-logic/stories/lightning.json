@@ -10,39 +10,39 @@
  "beats": [
   {
    "text": "Can lightning take down a plane?",
-   "visual": "jet in a dark storm sky, storm cloud with an angry face above it"
+   "visual": "nightsky: storm(angry), jet(worried)"
   },
   {
-   "text": "Nature tries it. Every plane gets hit about once a year.",
-   "visual": "cloud winds up, chip 'every year', bolt hits the nose",
-   "fact": 0
+   "text": "It happens a lot: about once a year for every airliner.",
+   "visual": "nightsky: storm(angry), jet(worried) | ~1x a year",
+   "source": "reported: NWS, FAA estimate"
   },
   {
-   "text": "The bolt slams into the nose.",
-   "visual": "flash, nose glows, jet face shock"
+   "text": "So where does it hit? Usually a tip, like the nose.",
+   "visual": "nightsky: storm(angry), jet(shock) | nose",
+   "source": "reported: NWS, Live Science"
   },
   {
    "text": "Then it runs along the metal skin, like water on a raincoat.",
-   "visual": "glowing line racing along the fuselage",
-   "fact": 1
+   "visual": "nightsky: jet(shock) | metal skin",
+   "source": "reported: NWS, Live Science"
   },
   {
-   "text": "And it jumps off the tail, back into the sky.",
-   "visual": "spark leaves the tail, label 'exit'",
-   "fact": 1
+   "text": "And it leaves from another tip, like the tail.",
+   "visual": "nightsky: jet(worried) | exit"
   },
   {
-   "text": "Inside, you see a flash and hear a bang. That's it.",
-   "visual": "cabin, passenger phone/drink still steady, label 'flash. bang.'"
+   "text": "That's why, inside, you only see a flash and hear a bang.",
+   "visual": "cabin: phone(happy) | flash., bang."
   },
   {
-   "text": "Planes are built and tested for it.",
-   "visual": "jet with label 'certified', source line",
-   "fact": 2
+   "text": "Because airliners are built and tested to take the hit.",
+   "visual": "nightsky: jet(happy) | certified",
+   "source": "confirmed: 14 CFR 25.581"
   },
   {
-   "text": "The storm cloud basically said: fine, I'll go hit a tree.",
-   "visual": "cloud with grumpy face drifts away, hits a tiny tree; loops to the storm"
+   "text": "So the plane flies on, and the storm is left behind.",
+   "visual": "nightsky: storm(worried), jet(happy)"
   }
  ],
  "facts": [
@@ -62,12 +62,13 @@
    "url": "https://www.ecfr.gov/current/title-14/section-25.581"
   }
  ],
- "payoff": "the storm cloud gives up and goes to hit a tree",
- "loop": "cloud floats back to a new plane -> 'Can lightning take down a plane?'",
+ "payoff": "Because airliners are built and tested to take the hit.",
+ "loop": "So the plane flies on, and the storm is left behind. -> Can lightning take down a plane?",
  "score": {
   "curiosity": 5,
   "visual": 5,
   "facts": 4,
   "us": 4
- }
+ },
+ "flow_rewrite": "2026-12-16: rewritten for causal flow (but/so/that's why) and a plain answer + loop ending"
 }

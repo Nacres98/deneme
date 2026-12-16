@@ -54,9 +54,19 @@ His own pages could not be opened from this container. These points come from pu
   - title: a correction with a trigger word (NEVER / NOT / NEEDS / ACTUALLY) and one specific visual detail.
 - **"Can we…?" backfire format (user feedback 2026-12-16, ref `knowledge/videos/twetsfyp_claude_method.md`):** 20–30 s,
   50–80 words, 5–8 scenes. Hook = a naive question ("Can we just…?" / "What happens if you…?"); then "so someone tried it";
-  then the backfire (the sourced fact); then the punchline where the object reacts ("the X basically said: no thanks").
+  then the backfire (the sourced fact); then the payoff. (The object-quote punchline "the X basically said: …" is dropped,
+  user feedback 2026-12-16: it felt silly; see "Flow" below.)
   Objects get faces (`"face"` on a live prop); no narrator character; same full-bleed layout, word captions and chips
   as the setup-fails format. Use it for single-fact topics; keep setup-fails for multi-step "how it's built" topics.
+- **Flow (user feedback 2026-12-16: "the story feels silly, the ending isn't smooth, transitions must be good"):**
+  - Every line follows from the one before: link beats with **but / so / that's why / because / then**, never a list of
+    unrelated "and then" facts. Read the script aloud: if a line could be swapped with its neighbour, rewrite it.
+  - The ending is the **answer to the hook**, said plainly, then a last line that naturally leads back into the first
+    (loop). No joke quotes from objects, no random gags, no "fine, I'll go hit a tree".
+  - Faces on objects only show feeling (worried, surprised, relieved); they never "talk".
+  - Visual continuity: stay in one world and move the camera (pan, zoom, dive) instead of jumping between unrelated
+    sets; at most one set change per 3 scenes, and the last scene matches the first scene's picture so the loop is seamless.
+  - `story_engine check` flags lines without connectors and object-quote endings.
 - **No outro**, no "subscribe" at the end; subscribing goes in the pinned comment. The last frame cuts straight into the first.
 - **Captions** are big and centred low. On-screen text is at most 6 words at a time.
 - **Series names** make each channel recognisable:

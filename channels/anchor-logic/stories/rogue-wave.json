@@ -6,49 +6,50 @@
   "https://www.youtube.com/shorts/m8hyFOnn62g",
   "https://www.youtube.com/shorts/8rGN3byd56k"
  ],
- "hook": "For years, sailors' stories of giant waves were called myths.",
+ "hook": "For centuries, sailors told stories of walls of water out of nowhere.",
  "beats": [
   {
-   "text": "Sailors kept telling stories of giant waves out of nowhere.",
-   "visual": "ship at night, huge wave silhouette"
+   "text": "For centuries, sailors told stories of walls of water out of nowhere.",
+   "visual": "ocean: wave, ship(shock), water | out of nowhere"
   },
   {
-   "text": "Scientists said: waves don't get that big. Nice story.",
-   "visual": "ship small in calm sea, label 'myth?'"
+   "text": "But the wave models scientists used said waves that big should almost never happen.",
+   "visual": "ocean: wave, ship(worried), clipboard(sleepy) | myth?",
+   "source": "reported: APS News"
   },
   {
-   "text": "Then, New Year's Day, 1995. An oil platform in the North Sea.",
-   "visual": "rig on ocean, chip 1995",
-   "fact": 1
+   "text": "Then, on New Year's Day 1995, a North Sea gas platform was watching.",
+   "visual": "ocean: wave, rig, water | Jan 1, 1995, North Sea",
+   "source": "reported: ECMWF"
   },
   {
-   "text": "A laser on the platform was measuring every wave.",
-   "visual": "rig with beam down to the water",
-   "fact": 1
+   "text": "A laser under its deck measured every wave that passed.",
+   "visual": "ocean: wave, rig, water | laser",
+   "source": "reported: ECMWF"
   },
   {
-   "text": "The sea was rough. Waves around forty feet.",
-   "visual": "rig, medium waves, label 40 ft",
-   "fact": 1
+   "text": "That afternoon, the waves were already around forty feet.",
+   "visual": "ocean: wave, rig, water | ~40 ft",
+   "source": "reported: ECMWF"
   },
   {
    "text": "Then one wave hit eighty-four feet. An eight-story building.",
-   "visual": "wave rises, building beside it",
-   "fact": 1
+   "visual": "ocean: wave(angry), building | 84 ft",
+   "source": "reported: ECMWF"
   },
   {
-   "text": "It hit the platform. And this time, it was on record.",
-   "visual": "wave slams rig, label 'recorded'",
-   "fact": 1
+   "text": "It slammed the platform, and this time, it was on record.",
+   "visual": "ocean: wave(angry), rig, water | RECORDED",
+   "source": "reported: ECMWF"
   },
   {
-   "text": "Ocean scientists call them rogue waves: more than twice the waves around them.",
-   "visual": "two waves side by side 2x",
-   "fact": 0
+   "text": "That's the first rogue wave ever measured: more than twice the waves around it.",
+   "visual": "ocean: wave, wave | 1x, 2x+",
+   "source": "confirmed: NOAA \u00b7 reported: ECMWF"
   },
   {
-   "text": "The myth basically said: told you so.",
-   "visual": "wave with smug face; loop"
+   "text": "So the next time a sailor talks about a wall of water, believe them.",
+   "visual": "ocean: wave, ship(worried), water | believe them"
   }
  ],
  "facts": [
@@ -63,12 +64,13 @@
    "url": "https://www.ecmwf.int/sites/default/files/elibrary/2016/18039-what-conditions-led-draupner-freak-wave.pdf"
   }
  ],
- "payoff": "the 'myth' wave is proven real",
- "loop": "wave smug -> sailors' story again",
+ "payoff": "That's the first rogue wave ever measured: more than twice the waves around it.",
+ "loop": "So the next time a sailor talks about a wall of water, believe them. -> For centuries, sailors told stories of walls of water out of nowhere.",
  "score": {
   "curiosity": 5,
   "visual": 5,
   "facts": 4,
   "us": 4
- }
+ },
+ "flow_rewrite": "2026-12-16: rewritten for causal flow (but/so/that's why) and a plain answer + loop ending"
 }

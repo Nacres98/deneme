@@ -15,7 +15,7 @@ Goal: 3–5 scored ideas for one channel, written to `channels/<slug>/shorts_ide
    Never copy another creator's script, title, thumbnail, characters or footage.
 3. Pick the format per idea:
    - **"Can we…?" backfire** (20–30 s): one naive question, someone tries it, a single fact makes it backfire,
-     the object reacts (object faces). Best for one-fact topics.
+     then the plain answer and a loop line (no object-quote punchlines). Best for one-fact topics.
    - **Setup-fails** (30–40 s): the usual setup, its failure, fix, next failure… Best for "how is X built / priced".
    - Plot Twist You: "What if YOU…" story with a twist and a loop ending.
 4. Facts: every claim needs an official or primary link. Add new facts to `channels/<slug>/facts.md` with a label
