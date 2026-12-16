@@ -749,10 +749,10 @@ def prop(p, kind, x, y, s=1.0, **kw):
         if kw.get("flip"):
             tmp = Image.new("RGBA", p.img.size, (0, 0, 0, 0))
             tp = Pen(tmp, p.k)
-            plane_side(tp, 1 - x, y, sz)
+            plane_side(tp, 1 - x, y, sz); _zap(tp, 1 - x, y, sz, kw.get("zap", 0.0))
             p.img.alpha_composite(tmp.transpose(Image.FLIP_LEFT_RIGHT))
         else:
-            plane_side(p, x, y, sz)
+            plane_side(p, x, y, sz); _zap(p, x, y, sz, kw.get("zap", 0.0))
     elif kind == "planetop":  # airliner seen from above, nose pointing right; y = centre
         L = 150 * k; cy = p.Y(y)
         p.d.polygon([(cx - 0.05 * L, cy), (cx + 0.12 * L, cy - 0.62 * L), (cx + 0.26 * L, cy - 0.62 * L), (cx + 0.2 * L, cy)], fill=(230, 232, 238), outline=INK, width=p.ow)
@@ -1293,8 +1293,10 @@ def prop(p, kind, x, y, s=1.0, **kw):
             p.d.ellipse((cx + dx * R - r * R * 1.3, by - 1.4 * R + dy * R - r * R, cx + dx * R + r * R * 1.3, by - 1.4 * R + dy * R + r * R), fill=(90, 96, 116), outline=INK, width=p.ow)
         for dx, dy, r in [(-1.1, 0.2, 0.8), (0, -0.3, 1.1), (1.1, 0.2, 0.8), (0.5, 0.4, 0.8), (-0.5, 0.4, 0.8)]:
             p.d.ellipse((cx + dx * R - r * R * 1.3 + p.ow, by - 1.4 * R + dy * R - r * R + p.ow, cx + dx * R + r * R * 1.3 - p.ow, by - 1.4 * R + dy * R + r * R - p.ow), fill=(90, 96, 116))
-        bolt = [(0, 0), (-0.25, 0.9), (0.05, 0.9), (-0.2, 1.8), (0.4, 0.6), (0.1, 0.6), (0.3, 0)]
-        p.d.polygon([(cx + a * R, by - 0.6 * R + b * R) for a, b in bolt], fill=YELLOW, outline=INK, width=max(2, p.ow // 2))
+        if kw.get("bolt", 1.0) > 0.5:  # "bolt": 0 hides it, "blen" stretches it down
+            bl = kw.get("blen", 1.0)
+            bolt = [(0, 0), (-0.25, 0.9 * bl), (0.05, 0.9 * bl), (-0.2, 1.8 * bl), (0.4, 0.6 * bl), (0.1, 0.6 * bl), (0.3, 0)]
+            p.d.polygon([(cx + a * R, by - 0.6 * R + b * R) for a, b in bolt], fill=YELLOW, outline=INK, width=max(2, p.ow // 2))
     elif kind == "satellite":
         w = 50 * k
         p.pbox(cx - w * 0.4, by - w * 1.2, cx + w * 0.4, by - w * 0.4, (220, 220, 230), r=4 * k)
@@ -2087,6 +2089,29 @@ def build_set(name, W, H, k, rects=None):
 
 
 SEAT_X = (0.2, 0.36, 0.52, 0.68, 0.84)
+
+
+def _zap(p, x, y, s, z):
+    """Lightning current running along a plane_side airliner: from the nose (z=0) to the tail fin tip (z=1), then a spark."""
+    if z <= 0:
+        return
+    k = s; L, Hh = 0.5 * k, 0.07 * k; x0, x1 = x - L / 2, x + L / 2; yb = y - 0.03 * k
+    path = [(x1, yb - Hh * 0.5), (x1 - 0.05 * k, yb - Hh * 1.05), (x0 + 0.03 * k, yb - Hh * 1.05), (x0 + 0.03 * k, yb - Hh * 2.3)]
+    segs = [math.dist((a[0] * p.W, a[1] * p.H), (b[0] * p.W, b[1] * p.H)) for a, b in zip(path, path[1:])]
+    goal, pts = min(z, 1.0) * sum(segs), [path[0]]
+    for (a, b), d in zip(zip(path, path[1:]), segs):
+        if goal <= 0:
+            break
+        u = min(1.0, goal / d); pts.append((a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u)); goal -= d
+    P = [(p.X(a), p.Y(b)) for a, b in pts]
+    p.d.line(P, fill=(255, 236, 120, 140), width=int(22 * p.k * k / 0.5), joint="curve")
+    p.d.line(P, fill=(255, 214, 40), width=int(9 * p.k * k / 0.5), joint="curve")
+    hx, hy = P[-1]; r = 26 * p.k * k / 0.5
+    p.d.ellipse((hx - r, hy - r, hx + r, hy + r), fill=(255, 250, 200))
+    if z >= 1.0:  # spark leaving the tail
+        for a in range(0, 360, 45):
+            ra = math.radians(a + 10)
+            p.d.line((hx, hy, hx + math.cos(ra) * r * 2.6, hy + math.sin(ra) * r * 2.6), fill=(255, 214, 40), width=max(3, int(r * 0.3)))
 
 
 def plane_side(p, x, y, s):
