@@ -54,7 +54,7 @@
  "scenes": [
   {
    "id": "s01",
-   "text": "Sailors kept telling stories of giant waves out of nowhere.",
+   "text": "For centuries, sailors told stories of walls of water out of nowhere.",
    "visual": {
     "type": "illo",
     "set": "ocean",
@@ -112,8 +112,8 @@
      }
     ],
     "at": [
-     "Sailors",
-     "giant"
+     "sailors",
+     "walls"
     ],
     "tint": "sepia",
     "cam": {
@@ -137,7 +137,7 @@
   },
   {
    "id": "s02",
-   "text": "Scientists said: waves don't get that big. Nice story.",
+   "text": "But the wave models scientists used said waves that big should almost never happen.",
    "visual": {
     "type": "illo",
     "set": "ocean",
@@ -149,21 +149,30 @@
       "y": 0.6,
       "live": true,
       "h": 0.08,
-      "w": 0.6,
-      "face": "sleepy",
-      "fdx": 0.07666666666666666,
-      "fdy": 0.044000000000000004,
-      "fr": 0.02
+      "w": 0.6
+     },
+     {
+      "kind": "ship",
+      "x": 0.47,
+      "y": 0.6,
+      "live": true,
+      "s": 0.5,
+      "draft": 0.45,
+      "cargo": 3,
+      "face": "worried",
+      "fdx": 0.0375,
+      "fdy": 0.008,
+      "fr": 0.012
      },
      {
       "kind": "clipboard",
       "x": 0.5,
-      "y": 0.42,
+      "y": 0.4,
       "live": true,
-      "s": 1.6,
-      "face": "smug",
-      "fdy": 0.12,
-      "fr": 0.012
+      "s": 1.4,
+      "face": "sleepy",
+      "fdy": 0.1,
+      "fr": 0.011
      }
     ],
     "people": [],
@@ -179,24 +188,32 @@
      }
     ],
     "at": [
-     "Scientists",
-     "Nice"
+     "wave",
+     "never"
     ],
     "tint": "sepia",
     "cam": {
      "keys": [
       {
+       "zoom": 1.15,
+       "x": 0.5,
+       "y": 0.5
+      },
+      {
+       "t0": 0,
+       "dur": 2.4,
        "zoom": 1.0,
        "x": 0.5,
        "y": 0.5
       }
      ]
     }
-   }
+   },
+   "source": "reported: APS News"
   },
   {
    "id": "s03",
-   "text": "Then, New Year's Day, 1995. An oil platform in the North Sea.",
+   "text": "Then, on New Year's Day 1995, a North Sea gas platform was watching.",
    "visual": {
     "type": "illo",
     "set": "ocean",
@@ -274,7 +291,7 @@
   },
   {
    "id": "s04",
-   "text": "A laser on the platform was measuring every wave.",
+   "text": "A laser under its deck measured every wave that passed.",
    "visual": {
     "type": "illo",
     "set": "ocean",
@@ -353,7 +370,7 @@
   },
   {
    "id": "s05",
-   "text": "The sea was rough. Waves around forty feet.",
+   "text": "That afternoon, the waves were already around forty feet.",
    "visual": {
     "type": "illo",
     "set": "ocean",
@@ -407,13 +424,20 @@
      }
     ],
     "at": [
-     "rough",
+     "afternoon",
      "feet"
     ],
     "tint": null,
     "cam": {
      "keys": [
       {
+       "zoom": 1.4,
+       "x": 0.44,
+       "y": 0.55
+      },
+      {
+       "t0": 0,
+       "dur": 1.6,
        "zoom": 1.0,
        "x": 0.5,
        "y": 0.5
@@ -502,7 +526,7 @@
   },
   {
    "id": "s07",
-   "text": "It hit the platform. And this time, it was on record.",
+   "text": "It slammed the platform, and this time, it was on record.",
    "visual": {
     "type": "illo",
     "set": "ocean",
@@ -560,7 +584,7 @@
      }
     ],
     "at": [
-     "hit",
+     "slammed",
      "record"
     ],
     "tint": null,
@@ -585,7 +609,7 @@
   },
   {
    "id": "s08",
-   "text": "Ocean scientists call them rogue waves: more than twice the waves around them.",
+   "text": "That's the first rogue wave ever measured: more than twice the waves around it.",
    "visual": {
     "type": "illo",
     "set": "ocean",
@@ -653,11 +677,11 @@
      ]
     }
    },
-   "source": "confirmed: NOAA"
+   "source": "confirmed: NOAA \u00b7 reported: ECMWF"
   },
   {
    "id": "s09",
-   "text": "The myth basically said: told you so.",
+   "text": "So the next time a sailor talks about a wall of water, believe them.",
    "visual": {
     "type": "illo",
     "set": "ocean",
@@ -668,56 +692,70 @@
       "x": 0.5,
       "y": 0.6,
       "live": true,
-      "h": 0.34,
+      "h": 0.08,
       "w": 0.6,
-      "face": "smug",
-      "fdx": 0.07666666666666666,
-      "fdy": 0.18700000000000003,
-      "fr": 0.02
+      "anim": [
+       {
+        "at": 0,
+        "dur": 1.4,
+        "to": {
+         "h": 0.4
+        }
+       }
+      ]
      },
      {
       "kind": "ship",
-      "x": 0.3,
+      "x": 0.47,
       "y": 0.6,
       "live": true,
-      "s": 0.35,
+      "s": 0.5,
       "draft": 0.45,
       "cargo": 3,
-      "face": "shock",
-      "fdx": 0.02625,
-      "fdy": 0.0056,
+      "face": "worried",
+      "fdx": 0.0375,
+      "fdy": 0.008,
       "fr": 0.012
+     },
+     {
+      "kind": "water",
+      "x": 0.5,
+      "y": 0.6,
+      "live": true,
+      "w": 1.2,
+      "alpha": 90
      }
     ],
     "people": [],
     "labels": [
      {
-      "text": "told you.",
+      "text": "believe them",
       "x": 0.5,
-      "y": 0.12,
+      "y": 0.16,
       "style": "item",
-      "size": 70,
-      "at": 0,
-      "rot": -6
+      "size": 56,
+      "at": 1,
+      "rot": -4
      }
     ],
     "at": [
-     "told"
+     "sailor",
+     "believe"
     ],
     "tint": null,
     "cam": {
      "keys": [
       {
-       "zoom": 1.0,
+       "zoom": 1.15,
        "x": 0.5,
        "y": 0.5
       },
       {
        "t0": 0,
-       "dur": 2.4,
-       "zoom": 1.12,
+       "dur": 2.6,
+       "zoom": 1.0,
        "x": 0.5,
-       "y": 0.45
+       "y": 0.5
       }
      ]
     }

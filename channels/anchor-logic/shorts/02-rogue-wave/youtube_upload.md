@@ -11,7 +11,7 @@ Cover frame: `build/cover.jpg` (Shorts: pick it in the YouTube app when uploadin
 
 ## Description
 ```
-For years, sailors' stories of giant waves out of nowhere were doubted. On 1 January 1995 a downward-pointing laser on the Draupner platform in the North Sea measured a wave 25.6 m (84 ft) high while the waves around it were about 12 m (40 ft): the first rogue wave recorded by an instrument. NOAA describes rogue waves as waves greater than twice the size of surrounding waves. The building comparison is approximate (about 10 ft a storey). Drawing is simplified, not to scale.
+For years, sailors' stories of giant waves out of nowhere were doubted: the standard wave models largely ruled them out. On 1 January 1995 a downward-pointing laser on the Draupner gas platform in the North Sea measured a wave 25.6 m (84 ft) high while the waves around it were about 12 m (40 ft): the first rogue wave recorded by an instrument. NOAA describes rogue waves as waves greater than twice the size of surrounding waves. The building comparison is approximate (about 10 ft a storey). Drawing is simplified, not to scale.
 
 Anchor Logic: the hidden physics and true stories of the sea and the ships on it.
 

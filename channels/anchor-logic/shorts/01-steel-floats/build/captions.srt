@@ -1,43 +1,55 @@
 1
-00:00:00,100 --> 00:00:02,140
-Steel sinks, so how does a ship made
+00:00:00,100 --> 00:00:01,620
+How does a ship made of steel float?
 
 2
-00:00:02,140 --> 00:00:02,820
-of steel float?
+00:00:02,017 --> 00:00:03,777
+Drop a steel block in the water and
 
 3
-00:00:03,270 --> 00:00:05,451
-Steel is about 8 times heavier than water.
+00:00:03,777 --> 00:00:04,118
+it sinks.
 
 4
-00:00:05,839 --> 00:00:07,919
-So someone squashed the block flat and bent
+00:00:04,585 --> 00:00:06,765
+Because steel is about 8 times heavier than
 
 5
-00:00:07,919 --> 00:00:08,698
-it into a bowl.
+00:00:06,765 --> 00:00:07,025
+water.
 
 6
-00:00:09,057 --> 00:00:11,016
-Same steel, but now it's full of air.
+00:00:07,432 --> 00:00:09,232
+So the trick is the shape, a hollow
 
 7
-00:00:11,393 --> 00:00:13,573
-It sinks until the water it pushes aside
+00:00:09,232 --> 00:00:10,172
+hull full of air.
 
 8
-00:00:13,573 --> 00:00:14,772
-weighs as much as the ship.
+00:00:10,557 --> 00:00:13,016
+It pushes water aside, and that water pushes
 
 9
-00:00:15,167 --> 00:00:16,588
-Load it up and it just sits a
+00:00:13,016 --> 00:00:13,537
+back up.
 
 10
-00:00:16,588 --> 00:00:16,948
-bit lower.
+00:00:13,868 --> 00:00:15,827
+So it sinks only until that push equals
 
 11
-00:00:17,364 --> 00:00:19,724
-The ocean basically said, fine, I'll hold it.
+00:00:15,827 --> 00:00:16,248
+its weight.
+
+12
+00:00:16,667 --> 00:00:18,407
+That's why cargo just makes it sit lower.
+
+13
+00:00:18,771 --> 00:00:20,531
+But fill the hull with water and it's
+
+14
+00:00:20,531 --> 00:00:21,411
+a steel block again.

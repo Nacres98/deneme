@@ -1,63 +1,71 @@
 1
-00:00:00,100 --> 00:00:02,419
-Sailors kept telling stories of giant waves out
+00:00:00,100 --> 00:00:02,700
+For centuries, sailors told stories of walls of
 
 2
-00:00:02,419 --> 00:00:02,820
-of nowhere.
+00:00:02,700 --> 00:00:03,700
+water out of nowhere.
 
 3
-00:00:03,225 --> 00:00:05,564
-Scientists said, waves don't get that big.
+00:00:04,107 --> 00:00:06,246
+But the wave models scientists used said waves
 
 4
-00:00:05,945 --> 00:00:06,325
-Nice story.
+00:00:06,246 --> 00:00:07,907
+that big should almost never happen.
 
 5
-00:00:06,722 --> 00:00:09,682
-The New Year's Day 1995, an oil platform
+00:00:08,346 --> 00:00:10,987
+Then on New Year's Day 1995, a North
 
 6
-00:00:09,682 --> 00:00:10,461
-in the North Sea.
+00:00:10,987 --> 00:00:12,466
+Sea gas platform was watching.
 
 7
-00:00:10,821 --> 00:00:13,021
-A laser on the platform was measuring every
+00:00:12,865 --> 00:00:15,044
+A laser under its deck measured every wave
 
 8
-00:00:13,021 --> 00:00:13,282
-wave.
+00:00:15,044 --> 00:00:15,525
+that passed.
 
 9
-00:00:13,714 --> 00:00:15,714
-The sea was rough, waves around 40 feet.
+00:00:15,990 --> 00:00:18,429
+That afternoon, the waves were already around 40
 
 10
-00:00:16,097 --> 00:00:18,157
-Then one wave hit 84 feet, an eight
+00:00:18,429 --> 00:00:18,670
+feet.
 
 11
-00:00:18,157 --> 00:00:18,837
--story building.
+00:00:19,021 --> 00:00:21,081
+Then one wave hit 84 feet, an eight
 
 12
-00:00:19,222 --> 00:00:21,282
-It hit the platform, and this time it
+00:00:21,081 --> 00:00:21,762
+-story building.
 
 13
-00:00:21,282 --> 00:00:21,782
-was on record.
+00:00:22,147 --> 00:00:24,268
+It slammed the platform and this time it
 
 14
-00:00:22,207 --> 00:00:24,948
-Ocean scientists call them rogue waves, more than
+00:00:24,268 --> 00:00:24,807
+was on record.
 
 15
-00:00:24,948 --> 00:00:26,227
-twice the waves around them.
+00:00:25,225 --> 00:00:27,646
+That's the first rogue wave ever measured, more
 
 16
-00:00:26,539 --> 00:00:28,500
-The myth basically said, told you so.
+00:00:27,646 --> 00:00:29,006
+than twice the waves around it.
+
+17
+00:00:29,326 --> 00:00:31,045
+So the next time a sailor talks about
+
+18
+00:00:31,045 --> 00:00:32,606
+a wall of water, believe them.

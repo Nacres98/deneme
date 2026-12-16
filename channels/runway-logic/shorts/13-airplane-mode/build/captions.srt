@@ -3,45 +3,41 @@
 What happens if you leave airplane mode off?
 
 2
-00:00:02,202 --> 00:00:03,662
-So someone tried it.
+00:00:02,202 --> 00:00:04,022
+Your phone keeps searching for a signal from
 
 3
-00:00:04,102 --> 00:00:05,122
-Phone on, wheels up.
+00:00:04,022 --> 00:00:04,462
+the ground.
 
 4
-00:00:05,514 --> 00:00:07,913
-The phone panics and shouts for a cell
+00:00:04,956 --> 00:00:07,276
+And up front, pilots can hear that search
 
 5
-00:00:07,913 --> 00:00:09,013
-tower miles below.
+00:00:07,276 --> 00:00:08,957
+in their headsets as a buzz.
 
 6
-00:00:09,474 --> 00:00:11,195
-Up front, the pilots hear it in their
+00:00:09,522 --> 00:00:11,022
+It won't bring the plane down.
 
 7
-00:00:11,195 --> 00:00:11,675
-headsets.
+00:00:11,670 --> 00:00:14,090
+But it's noise in the same headsets they
 
 8
-00:00:13,435 --> 00:00:15,375
-The plane won't fall out of the sky.
+00:00:14,090 --> 00:00:15,391
+use to talk to the tower.
 
 9
-00:00:15,817 --> 00:00:18,637
-But the pilots basically said, please stop.
+00:00:15,865 --> 00:00:18,625
+That's also why U.S. rules ban using cell
 
 10
-00:00:19,408 --> 00:00:21,307
-And in the U.S., it's still against FCC
+00:00:18,625 --> 00:00:19,524
+service in the air.
 
 11
-00:00:21,307 --> 00:00:21,768
-rules.
-
-12
-00:00:22,300 --> 00:00:24,400
-So, flip the switch.
+00:00:19,917 --> 00:00:22,097
+So when the crew asks, flip the switch.

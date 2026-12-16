@@ -109,7 +109,7 @@
   },
   {
    "id": "s02",
-   "text": "Nature tries it. Every plane gets hit about once a year.",
+   "text": "It happens a lot: about once a year for every airliner.",
    "visual": {
     "type": "illo",
     "set": "nightsky",
@@ -122,7 +122,7 @@
       "live": true,
       "s": 2.0,
       "bolt": 0,
-      "face": "smug",
+      "face": "angry",
       "fdy": 0.156,
       "fr": 0.011
      },
@@ -151,8 +151,8 @@
      }
     ],
     "at": [
-     "Nature",
-     "Every"
+     "lot",
+     "year"
     ],
     "cam": {
      "keys": [
@@ -164,12 +164,11 @@
      ]
     }
    },
-   "source": "reported: NWS, FAA estimate",
-   "skip": "storm season"
+   "source": "reported: NWS, FAA estimate"
   },
   {
    "id": "s03",
-   "text": "The bolt slams into the nose.",
+   "text": "So where does it hit? Usually a tip, like the nose.",
    "visual": {
     "type": "illo",
     "set": "nightsky",
@@ -188,7 +187,7 @@
       "blen": 2.0,
       "anim": [
        {
-        "at": 0,
+        "at": 1,
         "to": {
          "bolt": 1
         },
@@ -208,7 +207,7 @@
       "fr": 0.011,
       "anim": [
        {
-        "at": 0,
+        "at": 1,
         "to": {
          "zap": 0.06
         },
@@ -220,17 +219,18 @@
     "people": [],
     "labels": [
      {
-      "text": "ZAP",
+      "text": "nose",
       "x": 0.6,
       "y": 0.5,
       "style": "item",
-      "size": 90,
-      "at": 0,
+      "size": 80,
+      "at": 1,
       "rot": -8
      }
     ],
     "at": [
-     "slams"
+     "where",
+     "nose"
     ],
     "cam": {
      "keys": [
@@ -240,15 +240,16 @@
        "y": 0.5
       },
       {
-       "at": 0,
+       "at": 1,
        "dur": 0.3,
        "zoom": 1.3,
        "x": 0.52,
-       "y": 0.55
+       "y": 0.5
       }
      ]
     }
-   }
+   },
+   "source": "reported: NWS, Live Science"
   },
   {
    "id": "s04",
@@ -310,7 +311,7 @@
   },
   {
    "id": "s05",
-   "text": "And it jumps off the tail, back into the sky.",
+   "text": "And it leaves from another tip, like the tail.",
    "visual": {
     "type": "illo",
     "set": "nightsky",
@@ -329,7 +330,7 @@
       "zap": 0.92,
       "anim": [
        {
-        "at": 0,
+        "at": 1,
         "to": {
          "zap": 1.0
         },
@@ -346,12 +347,13 @@
       "y": 0.32,
       "style": "item",
       "size": 56,
-      "at": 0,
+      "at": 1,
       "rot": 6
      }
     ],
     "at": [
-     "jumps"
+     "leaves",
+     "tail"
     ],
     "cam": {
      "keys": [
@@ -373,7 +375,7 @@
   },
   {
    "id": "s06",
-   "text": "Inside, you see a flash and hear a bang. That's it.",
+   "text": "That's why, inside, you only see a flash and hear a bang.",
    "visual": {
     "type": "illo",
     "set": "cabin",
@@ -435,7 +437,7 @@
   },
   {
    "id": "s07",
-   "text": "Planes are built and tested for it.",
+   "text": "Because airliners are built and tested to take the hit.",
    "visual": {
     "type": "illo",
     "set": "nightsky",
@@ -447,7 +449,7 @@
       "y": 0.6,
       "live": true,
       "s": 1.5,
-      "face": "smug",
+      "face": "happy",
       "fdx": 0.18,
       "fdy": 0.063,
       "fr": 0.011
@@ -466,7 +468,8 @@
      }
     ],
     "at": [
-     "built"
+     "built",
+     "tested"
     ],
     "cam": {
      "keys": [
@@ -482,7 +485,7 @@
   },
   {
    "id": "s08",
-   "text": "The storm cloud basically said: fine, I'll go hit a tree.",
+   "text": "So the plane flies on, and the storm is left behind.",
    "visual": {
     "type": "illo",
     "set": "nightsky",
@@ -495,50 +498,56 @@
       "live": true,
       "s": 2.0,
       "bolt": 0,
-      "face": "angry",
+      "face": "worried",
       "fdy": 0.156,
       "fr": 0.011,
       "anim": [
        {
         "at": 0,
         "to": {
-         "x": 0.62,
-         "y": 0.3
+         "x": 0.3
         },
-        "dur": 2.0
+        "dur": 2.4
        }
       ]
      },
      {
       "kind": "jet",
       "x": 0.47,
-      "y": 0.58,
+      "y": 0.55,
       "live": true,
-      "s": 0.9,
+      "s": 1.1,
       "face": "happy",
-      "fdx": 0.108,
-      "fdy": 0.0378,
-      "fr": 0.011
+      "fdx": 0.132,
+      "fdy": 0.046200000000000005,
+      "fr": 0.011,
+      "anim": [
+       {
+        "at": 0,
+        "to": {
+         "x": 0.56
+        },
+        "dur": 2.4
+       }
+      ]
      }
     ],
     "people": [],
-    "labels": [
-     {
-      "text": "fine.",
-      "x": 0.42,
-      "y": 0.14,
-      "style": "item",
-      "size": 70,
-      "at": 0,
-      "rot": -6
-     }
-    ],
+    "labels": [],
     "at": [
-     "fine"
+     "flies",
+     "behind"
     ],
     "cam": {
      "keys": [
       {
+       "zoom": 1.15,
+       "x": 0.5,
+       "y": 0.5
+      },
+      {
+       "t0": 0,
+       "dur": 2.4,
        "zoom": 1.0,
        "x": 0.5,
        "y": 0.5

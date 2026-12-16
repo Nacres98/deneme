@@ -1,13 +1,93 @@
 {
- "total": 19.924833333333332,
+ "total": 21.703125,
  "scenes": [
   {
    "id": "s01",
    "t0": 0.0,
-   "dur": 3.171,
+   "dur": 1.918,
    "voice_at": 0.1,
    "callouts": [],
-   "voice_dur": 3.111,
+   "voice_dur": 1.858,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "ocean",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "ship",
+        "x": 0.48,
+        "y": 0.6,
+        "live": true,
+        "s": 0.9,
+        "draft": 0.45,
+        "cargo": 3,
+        "face": "happy",
+        "fdx": 0.0675,
+        "fdy": 0.014400000000000001,
+        "fr": 0.016
+       },
+       {
+        "kind": "water",
+        "x": 0.5,
+        "y": 0.6,
+        "live": true,
+        "w": 1.2
+       }
+      ],
+      "people": [],
+      "labels": [
+       {
+        "text": "steel?",
+        "x": 0.5,
+        "y": 0.42,
+        "style": "item",
+        "size": 56,
+        "at": 1,
+        "rot": -4
+       }
+      ],
+      "at": [
+       "ship",
+       "float"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.25,
+         "x": 0.5,
+         "y": 0.55
+        },
+        {
+         "t0": 0,
+         "dur": 2.4,
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        }
+       ]
+      },
+      "_t": [
+       0.45999999999999996,
+       1.1800000000000002
+      ]
+     },
+     "end": 1.9176041666666668
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "t0": 1.918,
+   "dur": 2.568,
+   "voice_at": 2.018,
+   "callouts": [],
+   "voice_dur": 2.508,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -25,13 +105,13 @@
         "y": 0.58,
         "live": true,
         "s": 1.0,
-        "face": "shock",
+        "face": "worried",
         "fdx": 0.0,
         "fdy": 0.05,
         "fr": 0.018,
         "anim": [
          {
-          "t0": 0.2,
+          "at": 1,
           "dur": 1.2,
           "to": {
            "y": 0.8
@@ -60,41 +140,41 @@
        }
       ],
       "at": [
-       "sinks",
-       "float"
+       "block",
+       "sinks"
       ],
       "cam": {
        "keys": [
         {
-         "zoom": 1.0,
+         "zoom": 1.1,
          "x": 0.5,
-         "y": 0.55
+         "y": 0.5
         },
         {
          "t0": 0,
-         "dur": 2.0,
-         "zoom": 1.15,
+         "dur": 2.2,
+         "zoom": 1.1,
          "x": 0.5,
          "y": 0.62
         }
        ]
       },
       "_t": [
-       0.42000000000000004,
-       2.4
+       0.6,
+       1.8599999999999999
       ]
      },
-     "end": 3.171479166666667
+     "end": 2.5677708333333333
     }
    ]
   },
   {
-   "id": "s02",
-   "t0": 3.171,
-   "dur": 2.568,
-   "voice_at": 3.271,
+   "id": "s03",
+   "t0": 4.485,
+   "dur": 2.846,
+   "voice_at": 4.585,
    "callouts": [],
-   "voice_dur": 2.508,
+   "voice_dur": 2.786,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -112,7 +192,7 @@
         "y": 0.8,
         "live": true,
         "s": 1.0,
-        "face": "worried",
+        "face": "shock",
         "fdx": 0.0,
         "fdy": 0.05,
         "fr": 0.018
@@ -143,7 +223,7 @@
       "cam": {
        "keys": [
         {
-         "zoom": 1.15,
+         "zoom": 1.1,
          "x": 0.5,
          "y": 0.62
         }
@@ -153,17 +233,17 @@
        null
       ]
      },
-     "end": 2.5677708333333333
+     "end": 2.8463958333333332
     }
    ]
   },
   {
-   "id": "s03",
-   "t0": 5.739,
-   "dur": 3.218,
-   "voice_at": 5.839,
+   "id": "s04",
+   "t0": 7.332,
+   "dur": 3.125,
+   "voice_at": 7.432,
    "callouts": [],
-   "voice_dur": 3.158,
+   "voice_dur": 3.065,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -178,24 +258,24 @@
        {
         "kind": "cube",
         "x": 0.5,
-        "y": 0.58,
+        "y": 0.6,
         "live": true,
         "s": 1.0,
-        "face": "shock",
+        "face": "worried",
         "fdx": 0.0,
         "fdy": 0.05,
         "fr": 0.018,
         "anim": [
          {
           "at": 0,
-          "dur": 0.6,
+          "dur": 0.5,
           "to": {
            "s": 0.3
           }
          },
          {
           "at": 0,
-          "delay": 0.6,
+          "delay": 0.5,
           "dur": 0.05,
           "to": {
            "show": 0
@@ -211,7 +291,7 @@
         "s": 0.9,
         "draft": 0.2,
         "cargo": 0,
-        "face": "shock",
+        "face": "happy",
         "fdx": 0.0675,
         "fdy": 0.014400000000000001,
         "fr": 0.016,
@@ -219,86 +299,13 @@
         "anim": [
          {
           "at": 0,
-          "delay": 0.6,
+          "delay": 0.5,
           "dur": 0.05,
           "to": {
            "show": 1
           }
          }
         ]
-       },
-       {
-        "kind": "water",
-        "x": 0.5,
-        "y": 0.6,
-        "live": true,
-        "w": 1.2
-       }
-      ],
-      "people": [],
-      "labels": [
-       {
-        "text": "same steel",
-        "x": 0.5,
-        "y": 0.3,
-        "style": "item",
-        "size": 56,
-        "at": 1,
-        "rot": -4
-       }
-      ],
-      "at": [
-       "squashed",
-       "bowl"
-      ],
-      "cam": {
-       "keys": [
-        {
-         "zoom": 1.0,
-         "x": 0.5,
-         "y": 0.5
-        }
-       ]
-      },
-      "_t": [
-       0.52,
-       2.62
-      ]
-     },
-     "end": 3.2179166666666665
-    }
-   ]
-  },
-  {
-   "id": "s04",
-   "t0": 8.957,
-   "dur": 2.336,
-   "voice_at": 9.057,
-   "callouts": [],
-   "voice_dur": 2.276,
-   "chapter": null,
-   "chapter_new": false,
-   "cut": false,
-   "beats": [
-    {
-     "start": 0.0,
-     "visual": {
-      "type": "illo",
-      "set": "ocean",
-      "zoom": 1.0,
-      "props": [
-       {
-        "kind": "ship",
-        "x": 0.48,
-        "y": 0.6,
-        "live": true,
-        "s": 0.9,
-        "draft": 0.2,
-        "cargo": 0,
-        "face": "happy",
-        "fdx": 0.0675,
-        "fdy": 0.014400000000000001,
-        "fr": 0.016
        },
        {
         "kind": "water",
@@ -321,41 +328,41 @@
        }
       ],
       "at": [
-       "Same",
+       "shape",
        "air"
       ],
       "cam": {
        "keys": [
         {
-         "zoom": 1.0,
+         "zoom": 1.1,
          "x": 0.5,
-         "y": 0.5
+         "y": 0.62
         },
         {
          "t0": 0,
-         "dur": 2.0,
-         "zoom": 1.25,
+         "dur": 2.2,
+         "zoom": 1.1,
          "x": 0.5,
-         "y": 0.56
+         "y": 0.52
         }
        ]
       },
       "_t": [
-       0.0,
-       1.7600000000000002
+       0.86,
+       2.52
       ]
      },
-     "end": 2.3355625
+     "end": 3.1250416666666667
     }
    ]
   },
   {
    "id": "s05",
-   "t0": 11.293,
-   "dur": 3.775,
-   "voice_at": 11.393,
+   "t0": 10.457,
+   "dur": 3.311,
+   "voice_at": 10.557,
    "callouts": [],
-   "voice_dur": 3.715,
+   "voice_dur": 3.251,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -382,7 +389,7 @@
         "anim": [
          {
           "t0": 0,
-          "dur": 2.5,
+          "dur": 2.0,
           "to": {
            "draft": 0.4
           }
@@ -400,7 +407,7 @@
       "people": [],
       "labels": [
        {
-        "text": "water pushed aside",
+        "text": "pushed aside",
         "x": 0.5,
         "y": 0.7,
         "style": "item",
@@ -409,44 +416,44 @@
         "rot": -3
        },
        {
-        "text": "= ship's weight",
+        "text": "pushes up",
         "x": 0.5,
-        "y": 0.76,
+        "y": 0.3,
         "style": "item",
-        "size": 48,
+        "size": 56,
         "at": 1,
-        "rot": -3
+        "rot": 3
        }
       ],
       "at": [
-       "sinks",
-       "much"
+       "aside",
+       "back"
       ],
       "cam": {
        "keys": [
         {
-         "zoom": 1.0,
+         "zoom": 1.05,
          "x": 0.5,
-         "y": 0.5
+         "y": 0.52
         }
        ]
       },
       "_t": [
-       0.24,
-       2.66
+       0.82,
+       2.44
       ]
      },
-     "end": 3.7752083333333335
+     "end": 3.3108125
     }
    ]
   },
   {
    "id": "s06",
-   "t0": 15.068,
-   "dur": 2.196,
-   "voice_at": 15.168,
+   "t0": 13.768,
+   "dur": 2.8,
+   "voice_at": 13.868,
    "callouts": [],
-   "voice_dur": 2.136,
+   "voice_dur": 2.74,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -466,14 +473,94 @@
         "s": 0.9,
         "draft": 0.4,
         "cargo": 0,
-        "face": "smug",
+        "face": "happy",
+        "fdx": 0.0675,
+        "fdy": 0.014400000000000001,
+        "fr": 0.016
+       },
+       {
+        "kind": "water",
+        "x": 0.5,
+        "y": 0.6,
+        "live": true,
+        "w": 1.2
+       }
+      ],
+      "people": [],
+      "labels": [
+       {
+        "text": "push = weight",
+        "x": 0.5,
+        "y": 0.3,
+        "style": "item",
+        "size": 60,
+        "at": 1,
+        "rot": -3
+       }
+      ],
+      "at": [
+       "until",
+       "weight"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.05,
+         "x": 0.5,
+         "y": 0.52
+        },
+        {
+         "t0": 0,
+         "dur": 2.2,
+         "zoom": 1.05,
+         "x": 0.5,
+         "y": 0.5
+        }
+       ]
+      },
+      "_t": [
+       0.82,
+       2.16
+      ]
+     },
+     "end": 2.7999583333333335
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "t0": 16.568,
+   "dur": 2.103,
+   "voice_at": 16.668,
+   "callouts": [],
+   "voice_dur": 2.043,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "ocean",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "ship",
+        "x": 0.48,
+        "y": 0.6,
+        "live": true,
+        "s": 0.9,
+        "draft": 0.4,
+        "cargo": 0,
+        "face": "happy",
         "fdx": 0.0675,
         "fdy": 0.014400000000000001,
         "fr": 0.016,
         "anim": [
          {
-          "t0": 0,
-          "dur": 1.6,
+          "at": 0,
+          "dur": 1.4,
           "to": {
            "cargo": 5.9,
            "draft": 0.6
@@ -502,7 +589,7 @@
        }
       ],
       "at": [
-       "Load",
+       "cargo",
        "lower"
       ],
       "cam": {
@@ -515,28 +602,28 @@
         {
          "t0": 0,
          "dur": 2.2,
-         "zoom": 1.2,
+         "zoom": 1.15,
          "x": 0.5,
          "y": 0.55
         }
        ]
       },
       "_t": [
-       0.0,
-       1.52
+       0.48,
+       1.48
       ]
      },
-     "end": 2.19625
+     "end": 2.103375
     }
    ]
   },
   {
-   "id": "s07",
-   "t0": 17.264,
-   "dur": 2.661,
-   "voice_at": 17.364,
+   "id": "s08",
+   "t0": 18.671,
+   "dur": 3.032,
+   "voice_at": 18.771,
    "callouts": [],
-   "voice_dur": 2.601,
+   "voice_dur": 2.972,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -555,62 +642,67 @@
         "live": true,
         "s": 0.9,
         "draft": 0.6,
-        "cargo": 5,
-        "face": "smug",
+        "cargo": 0,
+        "face": "shock",
         "fdx": 0.0675,
         "fdy": 0.014400000000000001,
-        "fr": 0.016
+        "fr": 0.016,
+        "anim": [
+         {
+          "at": 1,
+          "dur": 1.4,
+          "to": {
+           "y": 0.75
+          }
+         }
+        ]
        },
        {
         "kind": "water",
         "x": 0.5,
         "y": 0.6,
         "live": true,
-        "w": 1.2,
-        "face": "angry",
-        "fdx": 0.0,
-        "fdy": -0.12,
-        "fr": 0.016
+        "w": 1.2
        }
       ],
       "people": [],
       "labels": [
        {
-        "text": "fine.",
+        "text": "no air = sinks",
         "x": 0.5,
-        "y": 0.28,
+        "y": 0.3,
         "style": "item",
-        "size": 70,
+        "size": 56,
         "at": 1,
-        "rot": -6
+        "rot": -4
        }
       ],
       "at": [
-       "ocean",
-       "fine"
+       "fill",
+       "block"
       ],
       "cam": {
        "keys": [
         {
-         "zoom": 1.0,
+         "zoom": 1.05,
          "x": 0.5,
-         "y": 0.55
+         "y": 0.5
         },
         {
          "t0": 0,
-         "dur": 2.4,
-         "zoom": 1.15,
+         "dur": 2.2,
+         "zoom": 1.05,
          "x": 0.5,
-         "y": 0.62
+         "y": 0.6
         }
        ]
       },
       "_t": [
        0.24,
-       1.6
+       2.06
       ]
      },
-     "end": 2.6606458333333336
+     "end": 3.032166666666667
     }
    ]
   }

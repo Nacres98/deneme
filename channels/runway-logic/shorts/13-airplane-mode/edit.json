@@ -67,7 +67,7 @@
       "y": 0.8,
       "live": true,
       "s": 3.2,
-      "face": "smug",
+      "face": "happy",
       "fdy": 0.24,
       "fr": 0.009
      }
@@ -107,65 +107,10 @@
   },
   {
    "id": "s02",
-   "text": "So someone tried it. Phone on, wheels up.",
+   "text": "Your phone keeps searching for a signal from the ground.",
    "visual": {
     "type": "illo",
-    "set": "sky",
-    "zoom": 1.0,
-    "props": [
-     {
-      "kind": "jet",
-      "x": 0.42,
-      "y": 0.62,
-      "live": true,
-      "s": 0.85,
-      "anim": [
-       {
-        "at": null,
-        "t0": 0,
-        "to": {
-         "x": 0.56,
-         "y": 0.42
-        },
-        "dur": 2.6
-       }
-      ]
-     }
-    ],
-    "people": [],
-    "labels": [
-     {
-      "text": "phone: ON",
-      "x": 0.5,
-      "y": 0.22,
-      "style": "item",
-      "size": 56,
-      "at": 1,
-      "rot": 4
-     }
-    ],
-    "at": [
-     "tried",
-     "wheels"
-    ],
-    "cam": {
-     "keys": [
-      {
-       "zoom": 1.0,
-       "x": 0.5,
-       "y": 0.5
-      }
-     ]
-    }
-   },
-   "skip": "takeoff"
-  },
-  {
-   "id": "s03",
-   "text": "The phone panics, and shouts for a cell tower miles below.",
-   "visual": {
-    "type": "illo",
-    "set": "sky",
+    "set": "cabin",
     "zoom": 1.0,
     "props": [
      {
@@ -174,24 +119,23 @@
       "y": 0.8,
       "live": true,
       "s": 3.2,
-      "face": "shock",
+      "face": "worried",
       "fdy": 0.24,
       "fr": 0.009,
-      "ftalk": true,
       "flook": [
        0,
        1
       ],
       "anim": [
        {
-        "at": 1,
+        "at": 0,
         "to": {
          "y": 0.78
         },
         "dur": 0.15
        },
        {
-        "at": 1,
+        "at": 0,
         "delay": 0.15,
         "to": {
          "y": 0.8
@@ -204,40 +148,41 @@
     "people": [],
     "labels": [
      {
-      "text": "hello?? tower??",
+      "text": "searching...",
       "x": 0.5,
       "y": 0.2,
       "style": "item",
       "size": 56,
-      "at": 1,
+      "at": 0,
       "rot": -4
      }
     ],
     "at": [
-     "panics",
-     "shouts"
+     "searching",
+     "ground"
     ],
     "cam": {
      "keys": [
       {
-       "zoom": 1.0,
+       "zoom": 1.25,
        "x": 0.5,
        "y": 0.5
       },
       {
-       "at": 0,
-       "dur": 0.4,
-       "zoom": 1.3,
+       "t0": 0,
+       "dur": 2.4,
+       "zoom": 1.05,
        "x": 0.5,
        "y": 0.55
       }
      ]
     }
-   }
+   },
+   "source": "reported: pilots via CBS, Fox"
   },
   {
-   "id": "s04",
-   "text": "Up front, the pilots hear it in their headsets. Bzzz.",
+   "id": "s03",
+   "text": "And up front, pilots can hear that search in their headsets as a buzz.",
    "visual": {
     "type": "illo",
     "set": "cockpit",
@@ -276,7 +221,7 @@
     ],
     "at": [
      "pilots",
-     "Bzzz"
+     "buzz"
     ],
     "cam": {
      "keys": [
@@ -298,32 +243,24 @@
    "source": "reported: pilots via CBS, Fox"
   },
   {
-   "id": "s05",
-   "text": "The plane won't fall out of the sky.",
+   "id": "s04",
+   "text": "It won't bring the plane down.",
    "visual": {
     "type": "illo",
-    "set": "sky",
+    "set": "cockpit",
     "zoom": 1.0,
-    "props": [
+    "props": [],
+    "people": [
      {
-      "kind": "jet",
-      "x": 0.44,
-      "y": 0.45,
-      "live": true,
-      "s": 0.85,
-      "anim": [
-       {
-        "at": null,
-        "t0": 0,
-        "to": {
-         "x": 0.56
-        },
-        "dur": 2.4
-       }
-      ]
+      "x": 0.5,
+      "look": "pilot",
+      "pose": "idle",
+      "expr": "happy",
+      "h": 0.62,
+      "base": 1.02,
+      "live": true
      }
     ],
-    "people": [],
     "labels": [
      {
       "text": "still safe",
@@ -341,7 +278,14 @@
     "cam": {
      "keys": [
       {
-       "zoom": 1.0,
+       "zoom": 1.3,
+       "x": 0.5,
+       "y": 0.45
+      },
+      {
+       "t0": 0,
+       "dur": 2.0,
+       "zoom": 1.1,
        "x": 0.5,
        "y": 0.5
       }
@@ -351,8 +295,8 @@
    "source": "reported: experts via CBS, PopSci"
   },
   {
-   "id": "s06",
-   "text": "But the pilots basically said: please, stop.",
+   "id": "s05",
+   "text": "But it's noise in the same headsets they use to talk to the tower.",
    "visual": {
     "type": "illo",
     "set": "cockpit",
@@ -363,7 +307,7 @@
       "x": 0.5,
       "look": "pilot",
       "pose": "idle",
-      "expr": "angry",
+      "expr": "worried",
       "h": 0.62,
       "base": 1.02,
       "live": true
@@ -371,39 +315,41 @@
     ],
     "labels": [
      {
-      "text": "please. stop.",
+      "text": "tower radio",
       "x": 0.5,
-      "y": 0.3,
+      "y": 0.2,
       "style": "item",
-      "size": 70,
-      "at": 0,
+      "size": 56,
+      "at": 1,
       "rot": 4
      }
     ],
     "at": [
-     "please"
+     "noise",
+     "tower"
     ],
     "cam": {
      "keys": [
       {
-       "zoom": 1.25,
+       "zoom": 1.1,
        "x": 0.5,
-       "y": 0.45
+       "y": 0.5
       },
       {
        "t0": 0,
-       "dur": 2.4,
-       "zoom": 1.0,
+       "dur": 2.6,
+       "zoom": 1.3,
        "x": 0.5,
-       "y": 0.5
+       "y": 0.42
       }
      ]
     }
-   }
+   },
+   "source": "reported: pilots via CBS, Fox"
   },
   {
-   "id": "s07",
-   "text": "And in the US, it's still against FCC rules.",
+   "id": "s06",
+   "text": "That's also why US rules ban using cell service in the air.",
    "visual": {
     "type": "illo",
     "set": "cabin",
@@ -433,7 +379,7 @@
      }
     ],
     "at": [
-     "against"
+     "ban"
     ],
     "cam": {
      "keys": [
@@ -455,8 +401,8 @@
    "source": "confirmed: 47 CFR 22.925"
   },
   {
-   "id": "s08",
-   "text": "So flip the switch.",
+   "id": "s07",
+   "text": "So when the crew asks, flip the switch.",
    "visual": {
     "type": "illo",
     "set": "cabin",
