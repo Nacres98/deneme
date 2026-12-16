@@ -63,15 +63,14 @@ def banner(out):
     draw.frog(img, fx, ty + 4, 0.85, "grump", look=(-1, 0.2))
     draw.chip(img, fx - 30, ty - 165, 0.8, 30)
     d = ImageDraw.Draw(img)
-    x0 = SAFE[0] + 285; ycen = SAFE[1] + 92; T = 92
+    x0 = SAFE[0] + 285; ycen = SAFE[1] + 120; T = 92
     while F(T).getlength("BOXHEAD BUDDY") + x0 > SAFE[2] - 170:
         T -= 2
     text(d, (x0, ycen), "BOXHEAD", T, (255, 255, 255))
     text(d, (x0 + F(T).getlength("BOXHEAD "), ycen), "BUDDY", T, ACC)
-    text(d, (x0 + 4, ycen + 92), "$1 VS $1M • THEN VS NOW • SNACK FAILS", 36, (255, 255, 255))
-    bw = F(28).getlength("NEW SHORTS DAILY") + 70
-    d.rounded_rectangle((x0, ycen + 128, x0 + bw, ycen + 178), 25, fill=SUP, outline=INK, width=5)
-    text(d, (x0 + bw / 2, ycen + 153), "NEW SHORTS DAILY", 28, (255, 255, 255), anchor="mm", sw=4)
+    bw = F(30).getlength("NEW SHORTS DAILY") + 70
+    d.rounded_rectangle((x0, ycen + 70, x0 + bw, ycen + 124), 25, fill=SUP, outline=INK, width=5)
+    text(d, (x0 + bw / 2, ycen + 97), "NEW SHORTS DAILY", 30, (255, 255, 255), anchor="mm", sw=4)
     img.convert("RGB").save(out / "banner_2560x1440.jpg", quality=92)
     img.crop((0, (HB - 423) // 2, WB, (HB + 423) // 2)).resize((1280, 212)).convert("RGB").save(out / "banner_preview_desktop.jpg", quality=90)
     img.crop(((WB - 1546) // 2, (HB - 423) // 2, (WB + 1546) // 2, (HB + 423) // 2)).convert("RGB").save(out / "banner_preview_mobile.jpg", quality=90)
