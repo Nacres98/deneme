@@ -796,14 +796,16 @@ def prop(p, kind, x, y, s=1.0, **kw):
         hh = kw.get("h", 0.62) * p.H; cy = p.Y(y); top, bot = cy - hh / 2, cy + hh / 2
         e = clamp(kw.get("explode", 1.0))
         L_ = lambda a, b: a + (b - a) * e
-        xi, xm, xo = L_(cx + 0.0 * p.W, cx - 0.25 * p.W), L_(cx + 0.045 * p.W, cx - 0.04 * p.W), L_(cx + 0.1 * p.W, cx + 0.16 * p.W)
-        ti, tm, to = 0.03 * p.W, 0.05 * p.W, 0.085 * p.W
+        sp = kw.get("sp", 1.0)  # horizontal spread (0.7 fits a vertical 9:16 crop); stack stays centred when closed
+        c0 = cx - 0.09 * p.W * sp * (1 - e) if sp != 1.0 else cx
+        xi, xm, xo = (c0 + L_(0.0, -0.25) * p.W * sp, c0 + L_(0.045, -0.04) * p.W * sp, c0 + L_(0.1, 0.16) * p.W * sp)
+        ti, tm, to = 0.03 * p.W * sp, 0.05 * p.W * sp, 0.085 * p.W * sp
         hole_y = top + hh * 0.82; hr = 0.03 * p.H
         p.d.rectangle((cx - 0.42 * p.W, top - 0.05 * p.H, xo + to / 2, bot + 0.05 * p.H), fill=(246, 230, 206))
         p.d.rectangle((xo + to / 2, top - 0.05 * p.H, cx + 0.42 * p.W, bot + 0.05 * p.H), fill=(120, 180, 236))
         f9 = F(30 * p.k, "Black")
-        p.d.text((cx - 0.4 * p.W, top - 0.02 * p.H), "CABIN", font=f9, fill=(150, 110, 70), anchor="ls")
-        p.d.text((cx + 0.4 * p.W, top - 0.02 * p.H), "OUTSIDE", font=f9, fill=WHITE, anchor="rs", stroke_width=int(3 * p.k), stroke_fill=(60, 110, 170))
+        p.d.text((cx - 0.4 * p.W * min(1.0, sp * 0.62 if sp != 1.0 else 1.0), top - 0.02 * p.H), "CABIN", font=f9, fill=(150, 110, 70), anchor="ls")
+        p.d.text((cx + 0.4 * p.W * min(1.0, sp * 0.62 if sp != 1.0 else 1.0), top - 0.02 * p.H), "OUTSIDE", font=f9, fill=WHITE, anchor="rs", stroke_width=int(3 * p.k), stroke_fill=(60, 110, 170))
         glass = (196, 226, 248)
         p.pbox(xi, top + hh * 0.06, xi + ti, bot - hh * 0.06, glass, r=4 * p.k)
         bk = clamp(kw.get("backup", 0.0))
@@ -1325,11 +1327,16 @@ def label(p, text, x, y, style="tag", size=40, color=None, arrow=None, rot=0):
         lp.pbox(x0, y0, x1, y1, color or RED, r=8 * k); ink = WHITE
     elif style == "dark":
         lp.pbox(x0, y0, x1, y1, color or (40, 40, 52), r=8 * k); ink = WHITE
+    elif style == "item":  # in-world part name: bold coloured word with a dark outline, no box (use rot to lie along the object)
+        ink = color or (236, 84, 170)
     else:  # tag: price tag with a hole
         lp.pbox(x0, y0, x1, y1, color or WHITE, r=10 * k)
     yy = (y0 + y1) / 2 - th / 2 + lh / 2
     for l in lines:
-        lp.d.text(((x0 + x1) / 2, yy), l, font=f, fill=ink, anchor="mm")
+        if style == "item":
+            lp.d.text(((x0 + x1) / 2, yy), l, font=f, fill=ink, anchor="mm", stroke_width=max(3, int(size * k * 0.12)), stroke_fill=(52, 24, 70))
+        else:
+            lp.d.text(((x0 + x1) / 2, yy), l, font=f, fill=ink, anchor="mm")
         yy += lh
     if rot:
         lay = lay.rotate(rot, expand=True, resample=Image.BICUBIC)
@@ -2131,7 +2138,9 @@ def _static(v, W, H):
     for pe in v.get("people", []):
         if pe.get("at") is None and not pe.get("behind") and not _is_live(pe):
             draw(pe)
-    img = _apply_tint(img, v.get("tint"))
+    world_mode = bool(v.get("cam", {}).get("keys")) or any(_is_live(x) for x in v.get("props", []) + v.get("people", []))
+    if not world_mode:  # world mode tints each frame after the live layers (see _v_world)
+        img = _apply_tint(img, v.get("tint"))
     if v.get("headline"):
         headline(Pen(img, k, rects), v["headline"])
     big = img
@@ -2235,7 +2244,10 @@ def _anim_kw(v, spec, t):
         for key, to in mv["to"].items():
             fr = mv.get("from", {}).get(key, vals.get(key, 0.0))
             fr = 1.0 if fr is True else (0.0 if fr is False else fr)
-            vals[key] = fr + (to - fr) * u
+            if isinstance(to, (int, float)) and isinstance(fr, (int, float)):
+                vals[key] = fr + (to - fr) * u
+            else:  # text/colour values switch halfway through the move
+                vals[key] = to if u >= 0.5 else fr
     vals["t"] = t
     return vals
 
@@ -2328,6 +2340,8 @@ def _v_world(img, base, W, H, t, dur, v):
     cw, ch = WW / max(z, 1.0), HH / max(z, 1.0)
     x0 = clamp(fx * WW - cw / 2, 0, WW - cw); y0 = clamp(fy * HH - ch / 2, 0, HH - ch)
     canvas = world.resize((W, H), Image.BILINEAR, box=(x0, y0, x0 + cw, y0 + ch), reducing_gap=2.0)
+    if v.get("tint"):
+        canvas = _apply_tint(canvas, v["tint"])
     for lb in lift_labels(v, W, H):
         st = ET(v, lb["at"], 0.25) if lb.get("at") is not None else 0.25
         kk = clamp((t - st) / 0.35)

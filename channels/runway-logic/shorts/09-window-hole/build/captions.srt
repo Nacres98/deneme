@@ -1,67 +1,99 @@
 1
-00:00:00,000 --> 00:00:02,240
-There's a tiny hole in your airplane window,
+00:00:00,100 --> 00:00:02,379
+Your plane window has a tiny hole in
 
 2
-00:00:02,680 --> 00:00:03,940
-and it's supposed to be there.
+00:00:02,379 --> 00:00:04,259
+it, and no, it's not broken.
 
 3
-00:00:04,256 --> 00:00:07,156
-That window is really three panes stacked together.
+00:00:05,035 --> 00:00:06,334
+Let's build the window.
 
 4
-00:00:07,695 --> 00:00:09,475
-Inner, middle, outer.
+00:00:06,794 --> 00:00:07,995
+Start with one thick pane.
 
 5
-00:00:10,016 --> 00:00:11,676
-And the hole is in the middle one.
+00:00:08,769 --> 00:00:11,070
+Up high, the cabin air pushes on it,
 
 6
-00:00:12,054 --> 00:00:14,993
-At the cruising altitude, the cabin air pushes
+00:00:11,410 --> 00:00:12,189
+flight after flight.
 
 7
-00:00:14,993 --> 00:00:15,694
-out hard.
+00:00:12,880 --> 00:00:15,520
+One day a crack starts and there's nothing
 
 8
-00:00:16,153 --> 00:00:18,493
-That little hole lets the push pass through,
+00:00:15,520 --> 00:00:16,260
+behind it.
 
 9
-00:00:18,874 --> 00:00:21,114
-so the thick outer pane carries the load.
+00:00:16,839 --> 00:00:17,780
+Fix one.
 
 10
-00:00:21,571 --> 00:00:22,931
-The middle pane just waits.
+00:00:18,140 --> 00:00:19,859
+Add a second pane behind it as a
 
 11
-00:00:23,532 --> 00:00:25,711
-If the outer one ever cracks, the middle
+00:00:19,859 --> 00:00:20,179
+backup.
 
 12
-00:00:25,711 --> 00:00:26,311
-one holds.
+00:00:20,949 --> 00:00:23,890
+And a thin inner pain, so nobody scratches
 
 13
-00:00:26,855 --> 00:00:29,274
-Bonus, the hole lets moisture out, so your
+00:00:23,890 --> 00:00:24,629
+the real ones.
 
 14
-00:00:29,274 --> 00:00:30,455
-window doesn't fog up.
+00:00:25,385 --> 00:00:27,665
+But now the gap between the panes fogs
 
 15
-00:00:30,829 --> 00:00:33,929
-One tiny hole, a backup plan, and a
+00:00:27,665 --> 00:00:28,725
+up and frosts over.
 
 16
-00:00:33,929 --> 00:00:34,549
-clear view.
+00:00:29,445 --> 00:00:31,885
+Fix 2, drill one tiny hole in the
 
 17
-00:00:35,109 --> 00:00:36,570
-Next flight, look for it.
+00:00:31,885 --> 00:00:32,384
+middle pane.
+
+18
+00:00:33,130 --> 00:00:35,630
+Dry cabin air flows in and out, and
+
+19
+00:00:35,630 --> 00:00:36,450
+the fog clears.
+
+20
+00:00:37,215 --> 00:00:40,015
+Bonus, now the outer pain carries the push
+
+21
+00:00:40,015 --> 00:00:41,435
+and the back up stays fresh.
+
+22
+00:00:42,174 --> 00:00:44,714
+So, if the outer pane ever cracks, the
+
+23
+00:00:44,714 --> 00:00:45,454
+middle one holds.
+
+24
+00:00:46,159 --> 00:00:48,659
+One tiny hole no fog and a backup
+
+25
+00:00:48,659 --> 00:00:50,759
+ready next flight look for it

@@ -1,30 +1,32 @@
 {
- "total": 36.50933333333333,
+ "total": 41.61,
  "scenes": [
   {
-   "id": "a1",
+   "id": "s01",
    "t0": 0.0,
-   "dur": 7.18,
-   "voice_at": 0.0,
+   "dur": 4.91,
+   "voice_at": 0.1,
    "callouts": [],
-   "voice_dur": 7.08,
+   "voice_dur": 4.85,
    "chapter": null,
    "chapter_new": false,
-   "cut": true,
+   "cut": false,
    "beats": [
     {
      "start": 0.0,
      "visual": {
       "type": "illo",
       "set": "station",
+      "zoom": 1.0,
       "props": [
        {
         "kind": "gassign",
-        "x": 0.78,
-        "y": 0.92,
-        "s": 1.25,
+        "x": 0.5,
+        "y": 0.9,
         "live": true,
-        "ring": 0,
+        "s": 1.5,
+        "price": "3.49",
+        "frac": "9",
         "anim": [
          {
           "at": 0,
@@ -36,15 +38,11 @@
         ]
        }
       ],
-      "labels": [
-       {
-        "text": "WHY 9/10?",
-        "x": 0.3,
-        "y": 0.86,
-        "style": "burst",
-        "size": 50,
-        "at": 1
-       }
+      "people": [],
+      "labels": [],
+      "at": [
+       "tiny",
+       "typo"
       ],
       "cam": {
        "keys": [
@@ -55,34 +53,29 @@
         },
         {
          "at": 0,
-         "dur": 1.6,
+         "dur": 2.2,
          "zoom": 1.7,
-         "x": 0.8,
+         "x": 0.5,
          "y": 0.62
         }
        ]
       },
-      "at": [
-       "tiny",
-       "Why"
-      ],
-      "zoom": 1.0,
       "_t": [
-       2.1399999999999997,
-       5.64
+       2.34,
+       3.84
       ]
      },
-     "end": 7.180083333333333
+     "end": 4.909999999999999
     }
    ]
   },
   {
-   "id": "a2",
-   "t0": 7.18,
-   "dur": 6.824,
-   "voice_at": 7.28,
+   "id": "s02",
+   "t0": 4.91,
+   "dur": 4.91,
+   "voice_at": 5.01,
    "callouts": [],
-   "voice_dur": 6.574,
+   "voice_dur": 4.85,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -92,82 +85,133 @@
      "visual": {
       "type": "illo",
       "set": "oldstreet",
+      "zoom": 1.0,
       "props": [
        {
-        "kind": "coins",
-        "x": 0.5,
-        "y": 0.86,
-        "s": 1.2,
+        "kind": "gassign",
+        "x": 0.6,
+        "y": 0.9,
         "live": true,
-        "drop": 0,
-        "anim": [
-         {
-          "at": 1,
-          "to": {
-           "drop": 1
-          },
-          "dur": 0.6
-         }
-        ]
+        "s": 1.3,
+        "price": "0.18",
+        "frac": ""
        }
       ],
-      "labels": [
+      "people": [
        {
-        "text": "THE 1930s",
-        "x": 0.5,
-        "y": 0.12,
-        "style": "sign",
-        "size": 50,
-        "at": null
-       },
-       {
-        "text": "TAX IN FRACTIONS OF A CENT",
-        "x": 0.5,
-        "y": 0.7,
-        "style": "burst",
-        "size": 38,
-        "at": 2
+        "x": 0.42,
+        "look": "host",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.6,
+        "base": 0.97,
+        "live": true
        }
+      ],
+      "labels": [],
+      "at": [
+       "station"
       ],
       "cam": {
        "keys": [
         {
-         "zoom": 1.15,
-         "x": 0.5,
-         "y": 0.35
+         "zoom": 1.4,
+         "x": 0.55,
+         "y": 0.6
         },
         {
-         "t0": 0.1,
-         "dur": 5.0,
-         "zoom": 1.05,
+         "t0": 0,
+         "dur": 2.8,
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        }
+       ]
+      },
+      "tint": "sepia",
+      "_t": [
+       2.3
+      ]
+     },
+     "end": 4.909999999999999
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "t0": 9.82,
+   "dur": 3.91,
+   "voice_at": 9.92,
+   "callouts": [],
+   "voice_dur": 3.85,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "oldstreet",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "gassign",
+        "x": 0.5,
+        "y": 0.9,
+        "live": true,
+        "s": 1.4,
+        "price": "0.18",
+        "frac": ""
+       }
+      ],
+      "people": [],
+      "labels": [
+       {
+        "text": "+ a fraction of a cent",
+        "x": 0.5,
+        "y": 0.2,
+        "style": "item",
+        "size": 48,
+        "at": 0,
+        "rot": -4
+       }
+      ],
+      "at": [
+       "adds"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        },
+        {
+         "t0": 0,
+         "dur": 2.6,
+         "zoom": 1.7,
          "x": 0.5,
          "y": 0.6
         }
        ]
       },
-      "at": [
-       null,
-       "pennies",
-       "fractions"
-      ],
-      "zoom": 1.0,
+      "tint": "sepia",
       "_t": [
-       null,
-       3.16,
-       5.3999999999999995
+       0.7
       ]
      },
-     "end": 6.824083333333333
+     "end": 3.91
     }
    ]
   },
   {
-   "id": "a3",
-   "t0": 14.004,
-   "dur": 6.34,
-   "voice_at": 14.104,
+   "id": "s04",
+   "t0": 13.73,
+   "dur": 3.435,
+   "voice_at": 13.83,
    "callouts": [],
-   "voice_dur": 6.09,
+   "voice_dur": 3.375,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -177,80 +221,151 @@
      "visual": {
       "type": "illo",
       "set": "oldstreet",
+      "zoom": 1.0,
       "props": [
        {
-        "kind": "coins",
-        "x": 0.3,
-        "y": 0.86,
-        "s": 1.2,
+        "kind": "gassign",
+        "x": 0.5,
+        "y": 0.9,
         "live": true,
-        "n": 3,
+        "s": 1.4,
+        "price": "0.18",
+        "frac": "",
         "anim": [
          {
           "at": 0,
           "to": {
-           "n": 4
+           "ring": 1
+          },
+          "dur": 0.5
+         }
+        ]
+       }
+      ],
+      "people": [],
+      "labels": [
+       {
+        "text": "too much!",
+        "x": 0.5,
+        "y": 0.2,
+        "style": "item",
+        "size": 60,
+        "at": 0,
+        "rot": 6
+       }
+      ],
+      "at": [
+       "round"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.7,
+         "x": 0.5,
+         "y": 0.6
+        },
+        {
+         "t0": 0,
+         "dur": 2.2,
+         "zoom": 2.3,
+         "x": 0.5,
+         "y": 0.66
+        }
+       ]
+      },
+      "tint": "sepia",
+      "_t": [
+       0.0
+      ]
+     },
+     "end": 3.435
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "t0": 17.165,
+   "dur": 2.91,
+   "voice_at": 17.265,
+   "callouts": [],
+   "voice_dur": 2.85,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "oldstreet",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "gassign",
+        "x": 0.5,
+        "y": 0.9,
+        "live": true,
+        "s": 1.4,
+        "price": "0.18",
+        "frac": "",
+        "anim": [
+         {
+          "at": 0,
+          "to": {
+           "frac": "9"
           },
           "dur": 0.1
          }
         ]
        }
       ],
+      "people": [],
       "labels": [
        {
-        "text": "+1\u00a2 = BIG JUMP",
-        "x": 0.32,
+        "text": "tenths of a cent",
+        "x": 0.5,
         "y": 0.2,
-        "style": "burst",
-        "size": 46,
-        "at": 0
-       },
-       {
-        "text": "PRICED IN TENTHS",
-        "x": 0.68,
-        "y": 0.6,
-        "style": "sign",
-        "size": 42,
-        "at": 1
+        "style": "item",
+        "size": 48,
+        "at": 0,
+        "rot": -3
        }
+      ],
+      "at": [
+       "price"
       ],
       "cam": {
        "keys": [
         {
-         "zoom": 1.12,
-         "x": 0.35,
-         "y": 0.5
+         "zoom": 2.3,
+         "x": 0.5,
+         "y": 0.66
         },
         {
-         "t0": 0.1,
-         "dur": 5.0,
-         "zoom": 1.12,
-         "x": 0.65,
-         "y": 0.5
+         "t0": 0,
+         "dur": 2.4,
+         "zoom": 1.5,
+         "x": 0.5,
+         "y": 0.6
         }
        ]
       },
-      "at": [
-       "jump",
-       "tenths"
-      ],
-      "zoom": 1.0,
+      "tint": "sepia",
       "_t": [
-       3.04,
-       null
+       0.44000000000000006
       ]
      },
-     "end": 6.34025
+     "end": 2.91
     }
    ]
   },
   {
-   "id": "a4",
-   "t0": 20.344,
-   "dur": 7.737,
-   "voice_at": 20.444,
+   "id": "s06",
+   "t0": 20.075,
+   "dur": 4.285,
+   "voice_at": 20.175,
    "callouts": [],
-   "voice_dur": 7.487,
+   "voice_dur": 4.225,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -260,90 +375,73 @@
      "visual": {
       "type": "illo",
       "set": "station",
+      "zoom": 1.0,
       "props": [
        {
         "kind": "gassign",
-        "x": 0.3,
-        "y": 0.92,
-        "s": 1.0,
-        "live": true
-       },
-       {
-        "kind": "gassign",
-        "x": 1.25,
-        "y": 0.92,
-        "s": 1.0,
-        "price": "3.50",
-        "frac": "",
+        "x": 0.56,
+        "y": 0.9,
         "live": true,
+        "s": 1.1,
+        "price": "0.18",
+        "frac": "9",
         "anim": [
          {
-          "at": 1,
+          "at": 0,
           "to": {
-           "x": 0.7
+           "price": "3.49"
           },
-          "dur": 0.9
+          "dur": 0.1
          }
         ]
        }
       ],
-      "labels": [
+      "people": [
        {
-        "text": "THE HABIT STAYED",
-        "x": 0.5,
-        "y": 0.1,
-        "style": "sign",
-        "size": 40,
-        "at": 0
-       },
-       {
-        "text": "FEELS CHEAPER",
-        "x": 0.3,
-        "y": 0.36,
-        "style": "burst",
-        "size": 40,
-        "at": 2
+        "x": 0.4,
+        "look": "host",
+        "pose": "up",
+        "expr": "surprised",
+        "h": 0.5,
+        "base": 0.97,
+        "live": true
        }
+      ],
+      "labels": [],
+      "at": [
+       "expensive"
       ],
       "cam": {
        "keys": [
         {
-         "zoom": 1.2,
-         "x": 0.35,
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        },
+        {
+         "t0": 0,
+         "dur": 2.6,
+         "zoom": 1.15,
+         "x": 0.5,
          "y": 0.55
-        },
-        {
-         "at": 1,
-         "dur": 1.0,
-         "zoom": 1.0,
-         "x": 0.5,
-         "y": 0.5
         }
        ]
       },
-      "at": [
-       "habit",
-       "feels",
-       "cheaper"
-      ],
-      "zoom": 1.0,
       "_t": [
-       1.6800000000000002,
-       5.76,
-       6.06
+       1.44
       ]
      },
-     "end": 7.736833333333333
+     "end": 4.284999999999999
     }
    ]
   },
   {
-   "id": "a5",
-   "t0": 28.081,
-   "dur": 5.122,
-   "voice_at": 28.181,
+   "id": "s07",
+   "t0": 24.36,
+   "dur": 1.81,
+   "voice_at": 24.46,
    "callouts": [],
-   "voice_dur": 4.872,
+   "voice_dur": 1.75,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -353,79 +451,189 @@
      "visual": {
       "type": "illo",
       "set": "station",
+      "zoom": 1.0,
+      "props": [],
       "people": [
        {
-        "x": 0.3,
+        "x": 0.5,
         "look": "host",
-        "pose": "point",
+        "pose": "think",
         "expr": "smirk",
-        "h": 0.55,
+        "h": 0.6,
         "base": 0.97,
         "live": true
        }
       ],
+      "labels": [],
+      "at": [
+       "notice"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.6,
+         "x": 0.5,
+         "y": 0.45
+        },
+        {
+         "t0": 0,
+         "dur": 1.8,
+         "zoom": 1.2,
+         "x": 0.5,
+         "y": 0.5
+        }
+       ]
+      },
+      "_t": [
+       0.42000000000000004
+      ]
+     },
+     "end": 1.81
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "t0": 26.17,
+   "dur": 4.26,
+   "voice_at": 26.27,
+   "callouts": [],
+   "voice_dur": 4.2,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "station",
+      "zoom": 1.0,
       "props": [
        {
         "kind": "gassign",
-        "x": 0.78,
-        "y": 0.92,
+        "x": 0.5,
+        "y": 0.9,
+        "live": true,
+        "s": 1.4,
+        "price": "3.49",
+        "frac": "9",
+        "label": "FEELS CHEAPER"
+       }
+      ],
+      "people": [],
+      "labels": [],
+      "at": [
+       "feels"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.3,
+         "x": 0.5,
+         "y": 0.6
+        },
+        {
+         "t0": 0,
+         "dur": 2.8,
+         "zoom": 1.7,
+         "x": 0.5,
+         "y": 0.62
+        }
+       ]
+      },
+      "_t": [
+       1.96
+      ]
+     },
+     "end": 4.26
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "t0": 30.43,
+   "dur": 3.56,
+   "voice_at": 30.53,
+   "callouts": [],
+   "voice_dur": 3.5,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "station",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "gassign",
+        "x": 0.56,
+        "y": 0.9,
+        "live": true,
         "s": 1.0,
+        "price": "3.49",
+        "frac": "9"
+       }
+      ],
+      "people": [
+       {
+        "x": 0.4,
+        "look": "host",
+        "pose": "hips",
+        "expr": "happy",
+        "h": 0.5,
+        "base": 0.97,
         "live": true
        }
       ],
       "labels": [
        {
-        "text": "\u2248 13\u00a2 PER FILL-UP",
-        "x": 0.62,
-        "y": 0.14,
-        "style": "burst",
-        "size": 46,
-        "at": 0
-       },
-       {
-        "text": "OUR MATH: 15 GAL \u00d7 0.9\u00a2",
-        "x": 0.7,
-        "y": 0.97,
-        "style": "dark",
-        "size": 24,
-        "at": null
+        "text": "everyone",
+        "x": 0.5,
+        "y": 0.18,
+        "style": "item",
+        "size": 60,
+        "at": 0,
+        "rot": -5
        }
+      ],
+      "at": [
+       "every"
       ],
       "cam": {
        "keys": [
         {
+         "zoom": 2.0,
+         "x": 0.5,
+         "y": 0.66
+        },
+        {
+         "t0": 0,
+         "dur": 2.6,
          "zoom": 1.0,
          "x": 0.5,
          "y": 0.5
-        },
-        {
-         "at": 0,
-         "dur": 2.0,
-         "zoom": 1.3,
-         "x": 0.62,
-         "y": 0.45
         }
        ]
       },
-      "at": [
-       "tiny"
-      ],
-      "zoom": 1.0,
       "_t": [
-       2.08
+       1.52
       ]
      },
-     "end": 5.121791666666667
+     "end": 3.56
     }
    ]
   },
   {
-   "id": "a6",
-   "t0": 33.203,
-   "dur": 3.306,
-   "voice_at": 33.303,
+   "id": "s10",
+   "t0": 33.99,
+   "dur": 4.735,
+   "voice_at": 34.09,
    "callouts": [],
-   "voice_dur": 3.056,
+   "voice_dur": 4.675,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -435,25 +643,101 @@
      "visual": {
       "type": "illo",
       "set": "station",
-      "people": [
+      "zoom": 1.0,
+      "props": [
        {
-        "x": 0.28,
-        "look": "host",
-        "pose": "point",
-        "expr": "happy",
-        "h": 0.55,
-        "base": 0.97,
-        "live": true
+        "kind": "coins",
+        "x": 0.42,
+        "y": 0.9,
+        "live": true,
+        "s": 1.2,
+        "n": 13,
+        "drop": 0,
+        "anim": [
+         {
+          "at": 0,
+          "to": {
+           "drop": 1
+          },
+          "dur": 1.6
+         }
+        ]
        }
       ],
+      "people": [],
+      "labels": [
+       {
+        "text": "13\u00a2",
+        "x": 0.5,
+        "y": 0.25,
+        "style": "item",
+        "size": 110,
+        "at": 0,
+        "rot": -6
+       },
+       {
+        "text": "our math: 15 \u00d7 0.9\u00a2",
+        "x": 0.5,
+        "y": 0.42,
+        "style": "tag",
+        "size": 30,
+        "at": null,
+        "rot": 0
+       }
+      ],
+      "at": [
+       "gallon"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.4,
+         "x": 0.5,
+         "y": 0.6
+        },
+        {
+         "t0": 0,
+         "dur": 2.8,
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        }
+       ]
+      },
+      "_t": [
+       0.74
+      ]
+     },
+     "end": 4.734999999999999
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "t0": 38.725,
+   "dur": 2.885,
+   "voice_at": 38.825,
+   "callouts": [],
+   "voice_dur": 2.825,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "station",
+      "zoom": 1.0,
       "props": [
        {
         "kind": "gassign",
-        "x": 0.74,
-        "y": 0.92,
-        "s": 1.15,
+        "x": 0.5,
+        "y": 0.9,
         "live": true,
-        "ring": 0,
+        "s": 1.5,
+        "price": "3.49",
+        "frac": "9",
         "anim": [
          {
           "at": 0,
@@ -465,41 +749,32 @@
         ]
        }
       ],
-      "labels": [
-       {
-        "text": "LOOK FOR THE 9",
-        "x": 0.32,
-        "y": 0.12,
-        "style": "burst",
-        "size": 44,
-        "at": 0
-       }
+      "people": [],
+      "labels": [],
+      "at": [
+       "look"
       ],
       "cam": {
        "keys": [
         {
-         "zoom": 1.6,
-         "x": 0.74,
-         "y": 0.62
-        },
-        {
-         "t0": 0.1,
-         "dur": 1.6,
-         "zoom": 1.04,
+         "zoom": 1.0,
          "x": 0.5,
          "y": 0.5
+        },
+        {
+         "at": 0,
+         "dur": 1.8,
+         "zoom": 1.7,
+         "x": 0.5,
+         "y": 0.62
         }
        ]
       },
-      "at": [
-       "look"
-      ],
-      "zoom": 1.0,
       "_t": [
-       1.7200000000000002
+       1.2600000000000002
       ]
      },
-     "end": 3.3062916666666666
+     "end": 2.8850000000000002
     }
    ]
   }

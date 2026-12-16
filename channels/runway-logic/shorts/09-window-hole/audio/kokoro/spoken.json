@@ -4,5 +4,17 @@
  "a3": "Up at cruising altitude, the cabin air pushes out hard. That little hole lets the push pass through, so the thick outer pane carries the load.|am_michael|0.95",
  "a4": "The middle pane just waits. If the outer one ever cracks, the middle one holds.|am_michael|0.95",
  "a5": "Bonus: the hole lets moisture out, so your window doesn't fog up.|am_michael|0.95",
- "a6": "One tiny hole. A backup plan and a clear view. Next flight, look for it.|am_michael|0.95"
+ "a6": "One tiny hole. A backup plan and a clear view. Next flight, look for it.|am_michael|0.95",
+ "s01": "Your plane window has a tiny hole in it. And no, it's not broken.|am_michael|1.1",
+ "s02": "Let's build the window. Start with one thick pane.|am_michael|1.1",
+ "s03": "Up high, the cabin air pushes on it, flight after flight.|am_michael|1.1",
+ "s04": "One day, a crack starts. And there's nothing behind it.|am_michael|1.1",
+ "s05": "Fix one: add a second pane behind it, as a backup.|am_michael|1.1",
+ "s06": "And a thin inner pane, so nobody scratches the real ones.|am_michael|1.1",
+ "s07": "But now the gap between the panes fogs up and frosts over.|am_michael|1.1",
+ "s08": "Fix two: drill one tiny hole in the middle pane.|am_michael|1.1",
+ "s09": "Dry cabin air flows in and out, and the fog clears.|am_michael|1.1",
+ "s10": "So if the outer pane ever cracks, the middle one holds.|am_michael|1.1",
+ "s11": "One tiny hole: no fog, and a backup ready. Next flight, look for it.|am_michael|1.1",
+ "s12": "One tiny hole: no fog, and a backup ready. Next flight, look for it.|am_michael|1.1"
 }

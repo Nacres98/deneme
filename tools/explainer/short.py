@@ -33,8 +33,8 @@ TAG_BASE = 470                 # Tag stands on this line, top-right
 
 class ContentChrome:
     """Transparent chrome for the content canvas; remembers the source line for the vertical frame."""
-    def __init__(self):
-        self.bg = Image.new("RGBA", (CW, CH), (0, 0, 0, 0))
+    def __init__(self, size=(CW, CH)):
+        self.bg = Image.new("RGBA", size, (0, 0, 0, 0))
         self.source = None
 
     def frame(self, chapter=None, chapter_t=None, source=None, t=0.0):
@@ -108,6 +108,68 @@ def subtitle(img, T, words, gt):
         x += f.getlength(t + " ")
 
 
+def subtitle_word(img, words, gt):
+    """Small one-word captions (layout "full", sub_style "word"): white, lowercase, dark outline, no box."""
+    cur = None
+    for i, w in enumerate(words or []):
+        if w["s"] - 0.05 <= gt <= w["e"] + 0.15:
+            cur = i
+    if cur is None:
+        return
+    toks = glue_text([words[cur]["w"]])
+    txt = " ".join(t for t, _ in toks).strip().lower()
+    d = ImageDraw.Draw(img); f = F(62, "Black")
+    d.text((W / 2, 1385), txt, font=f, fill=(255, 255, 255, 255), anchor="mm", stroke_width=7, stroke_fill=(20, 16, 34, 255))
+
+
+def skip_chip(img, text, t):
+    """Time chip top-left: "days later" (fast-forward icon) or "rewind" (rewind icon)."""
+    a = appear(t, 0.05, 0.25)
+    if a <= 0:
+        return
+    d = ImageDraw.Draw(img); f = F(50, "Black"); x, y = 58, 168
+    rew = text.lower().startswith("rewind")
+    for j in range(2):  # two triangles
+        ox = x + j * 26
+        tri = [(ox + 30, y - 20), (ox + 30, y + 20), (ox, y)] if rew else [(ox, y - 20), (ox, y + 20), (ox + 30, y)]
+        d.polygon(tri, fill=(255, 210, 60, int(255 * a)), outline=(20, 16, 34, int(255 * a)), width=4)
+    d.text((x + 74, y), text, font=f, fill=(255, 255, 255, int(255 * a)), anchor="lm", stroke_width=6, stroke_fill=(20, 16, 34, int(255 * a)))
+
+
+def rewind_fx(img, t, seed=0):
+    """VHS-style rewind: horizontal band shifts for the first 0.45 s of a "rewind" scene."""
+    k = 1 - clamp(t / 0.45)
+    if k <= 0:
+        return img
+    import random as _r
+    rnd = _r.Random(int(t * 60) + seed)
+    out = img.copy()
+    for _ in range(9):
+        y0 = rnd.randint(0, H - 60); h = rnd.randint(14, 70); dx = int((rnd.random() - 0.5) * 120 * k)
+        band = img.crop((0, y0, W, y0 + h))
+        out.paste(band, (dx, y0))
+    tint = Image.new("RGBA", (W, H), (60, 120, 200, int(70 * k)))
+    out.alpha_composite(tint)
+    return out
+
+
+def cover_text(img, head, a=1.0):
+    """Thumbnail-style words: huge, centred in the top third, yellow + white with a thick outline."""
+    if not head or a <= 0:
+        return
+    d = ImageDraw.Draw(img)
+    size = 170
+    while size > 70 and max(F(size, "Black").getlength(t) for t, _ in head) > W - 120:
+        size -= 4
+    y = 250
+    for i, (txt, c) in enumerate(head):
+        fill = (255, 214, 64) if i == 0 else (255, 255, 255)
+        sc = 1 + 0.12 * (1 - a)
+        d.text((W / 2, y), txt, font=F(size * sc, "Black"), fill=fill + (int(255 * a),), anchor="mt",
+               stroke_width=12, stroke_fill=(20, 16, 34, int(255 * a)))
+        y += size * 1.02
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("project")
@@ -121,7 +183,10 @@ def main():
     (proj / "build").mkdir(exist_ok=True)
     T = THEMES[spec["theme"]]; fps = spec.get("fps", 30)
     scenes = {s["id"]: s for s in spec["scenes"]}
-    vert = Vertical(T, spec); cc = ContentChrome()
+    full = spec.get("layout") == "full"
+    FS = spec.get("full_scale", 1.5)                  # content render scale in "full" layout (sharper crop)
+    FCW, FCH = int(round(CW * FS)), int(round(CH * FS))
+    vert = Vertical(T, spec); cc = ContentChrome((FCW, FCH) if full else (CW, CH))
     ambient = Ambient(T, W, H) if spec.get("ambient", True) else None
 
     vdir = make_voice(proj, spec, a.draft)
@@ -135,7 +200,34 @@ def main():
     if total > 59:
         print("[warn] longer than 59 s")
 
+    def frame_full(seg, t):
+        gt = seg["t0"] + t
+        sc = scenes[seg["id"]]
+        content = render_scene_frame(cc, T, FCW, FCH, sc, dict(seg, words=None, cut=True), t, None, False)
+        bg = Image.new("RGBA", (FCW, FCH), tuple(T["bg"][-1][1]) + (255,))
+        bg.alpha_composite(content)
+        cw = FCH * W / H; vx = sc["visual"].get("vx", 0.5)
+        x0 = min(max(0, FCW * vx - cw / 2), FCW - cw)
+        img = bg.resize((W, H), Image.LANCZOS, box=(x0, 0, x0 + cw, FCH))
+        if sc.get("skip", "").lower().startswith("rewind"):
+            img = rewind_fx(img, t)
+        if gt < 1.9:
+            cover_text(img, spec.get("headline"), 1.0 if gt < 1.5 else 1 - (gt - 1.5) / 0.4)
+        if sc.get("skip"):
+            skip_chip(img, sc["skip"], t)
+        if spec.get("sub_style", "word") == "word":
+            subtitle_word(img, seg.get("words"), gt)
+        else:
+            subtitle(img, T, seg.get("words"), gt)
+        src = sc.get("source")
+        if src:
+            ImageDraw.Draw(img).text((58, 226), "source: " + src, font=F(24, "SemiBold"), fill=(255, 255, 255, 210),
+                                     anchor="lm", stroke_width=3, stroke_fill=(20, 16, 34, 200))
+        return img
+
     def frame(seg, t, director=None):
+        if full:
+            return frame_full(seg, t)
         gt = seg["t0"] + t
         img = vert.bg.copy()
         if ambient:
@@ -179,7 +271,7 @@ def main():
                            "-r", str(fps), "-i", "-", "-i", str(mix), "-c:v", "libx264", "-preset", "medium", "-crf", "19",
                            "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(out)],
                           stdin=subprocess.PIPE)
-    cover_at = spec.get("cover_at", tl[0]["dur"] * 0.8)
+    cover_at = spec.get("cover_at", min(1.0, tl[0]["dur"] * 0.5) if full else tl[0]["dur"] * 0.8)
     for seg in tl:
         for f in range(int(round(seg["dur"] * fps))):
             t = f / fps

@@ -39,6 +39,15 @@ His own pages could not be opened from this container. These points come from pu
   - narration fast and deadpan (target 190–215 wpm), 2nd person from the first word;
   - one recurring character per channel (the narrator, or a rival) with a fixed look;
   - only tiny labels/counters on screen; the props carry the information.
+- **Setup-fails format (user feedback 2026-12-16, ref `knowledge/videos/blueprintoon_channel.md`):** the escalation story is told as
+  "the usual setup fails, then we fix it": show the common setup, its concrete failure, one fix (a sourced fact), the next failure,
+  the next fix, until the finished setup. On screen:
+  - `"layout": "full"` (art fills the 9:16 frame; the headline shows only in the first 1.5 s and as the cover);
+  - `"sub_style": "word"` (small white one-word captions);
+  - time chips per scene `"chip": "days later"` / `"chip": "rewind"` (⏩/⏪ top-left);
+  - in-world item labels (label style `"item"`, with `"angle"`), named after the part that was just added;
+  - cover/first frame: 2 big words, yellow + white, over the subject;
+  - title: a correction with a trigger word (NEVER / NOT / NEEDS / ACTUALLY) and one specific visual detail.
 - **No outro**, no "subscribe" at the end; subscribing goes in the pinned comment. The last frame cuts straight into the first.
 - **Captions** are big and centred low. On-screen text is at most 6 words at a time.
 - **Series names** make each channel recognisable:

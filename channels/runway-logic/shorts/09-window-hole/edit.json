@@ -6,21 +6,21 @@
  "voice_draft": {
   "engine": "kokoro",
   "voice": "am_michael",
-  "speed": 0.95
+  "speed": 1.1
  },
  "music": {
   "on": true,
   "db": -26
  },
- "pad": 0.25,
+ "pad": 0.06,
  "subtitles": true,
  "ambient": true,
- "max_still": 3.5,
+ "max_still": 2.5,
  "mascot": {
   "on": false
  },
  "sfx_pack": "aviation",
- "title": "Why Is There a Tiny Hole in Airplane Windows?",
+ "title": "Your Plane Window Has a Hole. It's NOT Broken.",
  "series": "Plane Secrets",
  "length_target": [
   0.4,
@@ -28,28 +28,34 @@
  ],
  "headline": [
   [
-   "WHY IS THERE A",
-   "w"
+   "TINY",
+   "y"
   ],
   [
-   "HOLE IN YOUR WINDOW?",
-   "g"
+   "HOLE?",
+   "w"
   ]
  ],
  "callout_skip": [
   "window",
   "hole"
  ],
- "pad_overrides": {
-  "a1": 0.1
- },
+ "pad_overrides": {},
  "callouts_numeric": false,
  "callouts": false,
  "brand_mark": false,
+ "voice_final_override": {
+  "tempo": 1.0,
+  "gap": 0.08
+ },
+ "sub_fix": {},
+ "layout": "full",
+ "sub_style": "word",
+ "cover_at": 0.6,
  "scenes": [
   {
-   "id": "a1",
-   "text": "There's a tiny hole in your airplane window. And it's supposed to be there.",
+   "id": "s01",
+   "text": "Your plane window has a tiny hole in it. And no, it's not broken.",
    "visual": {
     "type": "illo",
     "set": "cabin",
@@ -59,8 +65,8 @@
       "kind": "window",
       "x": 0.5,
       "y": 0.47,
-      "h": 0.7,
       "live": true,
+      "h": 0.7,
       "anim": [
        {
         "at": 0,
@@ -79,15 +85,11 @@
       ]
      }
     ],
-    "labels": [
-     {
-      "text": "ON PURPOSE",
-      "x": 0.74,
-      "y": 0.86,
-      "style": "burst",
-      "size": 48,
-      "at": 1
-     }
+    "people": [],
+    "labels": [],
+    "at": [
+     "tiny",
+     "broken"
     ],
     "cam": {
      "keys": [
@@ -98,29 +100,18 @@
       },
       {
        "at": 0,
-       "dur": 2.4,
-       "zoom": 2.1,
+       "dur": 2.6,
+       "zoom": 2.4,
        "x": 0.5,
-       "y": 0.72
-      },
-      {
-       "at": 1,
-       "dur": 1.6,
-       "zoom": 2.6,
-       "x": 0.5,
-       "y": 0.735
+       "y": 0.73
       }
      ]
-    },
-    "at": [
-     "tiny",
-     "supposed"
-    ]
+    }
    }
   },
   {
-   "id": "a2",
-   "text": "That window is really three panes stacked together. Inner, middle, outer. And the hole is in the middle one.",
+   "id": "s02",
+   "text": "Let's build the window. Start with one thick pane.",
    "visual": {
     "type": "illo",
     "set": "sky",
@@ -130,159 +121,112 @@
       "kind": "xsec",
       "x": 0.5,
       "y": 0.47,
-      "h": 0.62,
       "live": true,
+      "h": 0.7,
+      "names": 0,
+      "sp": 0.78,
+      "explode": 0
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "one pane",
+      "x": 0.5,
+      "y": 0.22,
+      "style": "item",
+      "size": 44,
+      "at": 0,
+      "rot": 4
+     }
+    ],
+    "at": [
+     "thick"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.6,
+       "x": 0.5,
+       "y": 0.45
+      },
+      {
+       "t0": 0,
+       "dur": 2.6,
+       "zoom": 1.15,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s03",
+   "text": "Up high, the cabin air pushes on it, flight after flight.",
+   "visual": {
+    "type": "illo",
+    "set": "sky",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "xsec",
+      "x": 0.5,
+      "y": 0.47,
+      "live": true,
+      "h": 0.7,
+      "names": 0,
+      "sp": 0.78,
       "explode": 0,
       "anim": [
        {
         "at": 0,
         "to": {
-         "explode": 1
-        },
-        "dur": 1.8
-       },
-       {
-        "at": 1,
-        "to": {
-         "ni": 1
-        },
-        "dur": 0.4
-       },
-       {
-        "at": 2,
-        "to": {
-         "nm": 1
-        },
-        "dur": 0.4
-       },
-       {
-        "at": 3,
-        "to": {
-         "no": 1
-        },
-        "dur": 0.4
-       },
-       {
-        "at": 4,
-        "to": {
-         "ring": 1
-        },
-        "dur": 0.5
-       }
-      ]
-     }
-    ],
-    "cam": {
-     "keys": [
-      {
-       "zoom": 1.9,
-       "x": 0.545,
-       "y": 0.668
-      },
-      {
-       "t0": 0.0,
-       "dur": 1.6,
-       "zoom": 1.0,
-       "x": 0.5,
-       "y": 0.5
-      },
-      {
-       "at": 4,
-       "dur": 1.2,
-       "zoom": 1.35,
-       "x": 0.46,
-       "y": 0.64
-      }
-     ]
-    },
-    "at": [
-     "three",
-     "inner",
-     "middle",
-     "outer",
-     "hole"
-    ]
-   },
-   "source": "reported: Fortune, TIME"
-  },
-  {
-   "id": "a3",
-   "text": "Up at cruising altitude, the cabin air pushes out hard. That little hole lets the push pass through, so the thick outer pane carries the load.",
-   "visual": {
-    "type": "illo",
-    "set": "sky",
-    "zoom": 1.0,
-    "props": [
-     {
-      "kind": "xsec",
-      "x": 0.5,
-      "y": 0.47,
-      "h": 0.62,
-      "live": true,
-      "names": 1,
-      "ring": 0,
-      "anim": [
-       {
-        "at": 0,
-        "to": {
+         "load": 1,
          "air": 1
-        },
-        "dur": 1.0
-       },
-       {
-        "at": 2,
-        "to": {
-         "load": 1
         },
         "dur": 0.8
        }
       ]
      }
     ],
+    "people": [],
     "labels": [
      {
-      "text": "OUTER PANE TAKES THE LOAD",
+      "text": "cabin pressure",
       "x": 0.5,
-      "y": 0.06,
-      "style": "burst",
-      "size": 40,
-      "at": 2
+      "y": 0.12,
+      "style": "item",
+      "size": 44,
+      "at": 0,
+      "rot": -6
      }
+    ],
+    "at": [
+     "pushes"
     ],
     "cam": {
      "keys": [
       {
-       "zoom": 1.3,
-       "x": 0.46,
-       "y": 0.62
-      },
-      {
-       "t0": 0.2,
-       "dur": 2.0,
        "zoom": 1.0,
        "x": 0.5,
        "y": 0.5
       },
       {
-       "at": 2,
-       "dur": 1.4,
-       "zoom": 1.25,
-       "x": 0.64,
+       "t0": 0,
+       "dur": 2.8,
+       "zoom": 1.3,
+       "x": 0.52,
        "y": 0.5
       }
      ]
-    },
-    "at": [
-     "pushes",
-     "through",
-     "thick"
-    ]
+    }
    },
-   "source": "reported: TIME, Gizmodo"
+   "skip": "cruising altitude"
   },
   {
-   "id": "a4",
-   "text": "The middle pane just waits. If the outer one ever cracks, the middle one holds.",
+   "id": "s04",
+   "text": "One day, a crack starts. And there's nothing behind it.",
    "visual": {
     "type": "illo",
     "set": "sky",
@@ -292,29 +236,87 @@
       "kind": "xsec",
       "x": 0.5,
       "y": 0.47,
-      "h": 0.62,
       "live": true,
-      "names": 1,
-      "air": 1,
+      "h": 0.7,
+      "names": 0,
+      "sp": 0.78,
+      "explode": 0,
       "load": 1,
       "anim": [
        {
         "at": 0,
         "to": {
-         "nm": 1.0
+         "crack": 1
         },
-        "dur": 0.3
-       },
+        "dur": 1.4
+       }
+      ]
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "crack",
+      "x": 0.56,
+      "y": 0.3,
+      "style": "item",
+      "size": 56,
+      "at": 0,
+      "rot": -10
+     }
+    ],
+    "at": [
+     "crack",
+     "nothing"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.4,
+       "x": 0.55,
+       "y": 0.5
+      },
+      {
+       "at": 0,
+       "dur": 2.0,
+       "zoom": 1.6,
+       "x": 0.56,
+       "y": 0.45
+      }
+     ]
+    }
+   },
+   "source": "illustrative failure",
+   "skip": "years later"
+  },
+  {
+   "id": "s05",
+   "text": "Fix one: add a second pane behind it, as a backup.",
+   "visual": {
+    "type": "illo",
+    "set": "sky",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "xsec",
+      "x": 0.5,
+      "y": 0.47,
+      "live": true,
+      "h": 0.7,
+      "names": 0,
+      "sp": 0.78,
+      "explode": 0,
+      "anim": [
        {
-        "at": 1,
+        "at": 0,
         "to": {
-         "crack": 1,
-         "load": 0
+         "explode": 0.6
         },
-        "dur": 1.0
+        "dur": 1.4
        },
        {
-        "at": 2,
+        "t0": 1.6,
+        "at": null,
         "to": {
          "backup": 1
         },
@@ -323,66 +325,43 @@
       ]
      }
     ],
+    "people": [],
     "labels": [
      {
-      "text": "ON STANDBY",
-      "x": 0.27,
-      "y": 0.06,
-      "style": "tag",
-      "size": 36,
+      "text": "backup pane",
+      "x": 0.5,
+      "y": 0.2,
+      "style": "item",
+      "size": 44,
       "at": 0,
-      "until": 2
-     },
-     {
-      "text": "THE BACKUP",
-      "x": 0.46,
-      "y": 0.06,
-      "style": "burst",
-      "size": 42,
-      "at": 2
+      "rot": 3
      }
+    ],
+    "at": [
+     "second"
     ],
     "cam": {
      "keys": [
       {
-       "zoom": 1.25,
-       "x": 0.64,
-       "y": 0.5
-      },
-      {
-       "at": 0,
-       "dur": 1.0,
-       "zoom": 1.15,
-       "x": 0.46,
-       "y": 0.5
-      },
-      {
-       "at": 1,
-       "dur": 0.8,
-       "zoom": 1.35,
-       "x": 0.68,
+       "zoom": 1.6,
+       "x": 0.55,
        "y": 0.45
       },
       {
-       "at": 2,
-       "dur": 0.8,
-       "zoom": 1.3,
-       "x": 0.44,
+       "t0": 0,
+       "dur": 2.4,
+       "zoom": 1.0,
+       "x": 0.5,
        "y": 0.5
       }
      ]
-    },
-    "at": [
-     "waits",
-     "cracks",
-     "holds"
-    ]
+    }
    },
    "source": "reported: Fortune, Gizmodo"
   },
   {
-   "id": "a5",
-   "text": "Bonus: the hole lets moisture out, so your window doesn't fog up.",
+   "id": "s06",
+   "text": "And a thin inner pane, so nobody scratches the real ones.",
    "visual": {
     "type": "illo",
     "set": "sky",
@@ -392,45 +371,37 @@
       "kind": "xsec",
       "x": 0.5,
       "y": 0.47,
-      "h": 0.62,
       "live": true,
-      "names": 1,
-      "mist": 1,
+      "h": 0.7,
+      "names": 0,
+      "sp": 0.78,
+      "explode": 0.6,
       "anim": [
        {
         "at": 0,
         "to": {
-         "dry": 1
+         "explode": 1,
+         "ni": 1
         },
-        "dur": 2.4
-       },
-       {
-        "at": 1,
-        "to": {
-         "ring": 1
-        },
-        "dur": 0.4
+        "dur": 1.2
        }
       ]
      }
     ],
+    "people": [],
     "labels": [
      {
-      "text": "MOISTURE OUT",
-      "x": 0.5,
-      "y": 0.06,
-      "style": "burst",
-      "size": 42,
-      "at": 0
-     },
-     {
-      "text": "NO FOG",
-      "x": 0.75,
-      "y": 0.9,
-      "style": "sign",
-      "size": 40,
-      "at": 1
+      "text": "scratch pane",
+      "x": 0.45,
+      "y": 0.22,
+      "style": "item",
+      "size": 44,
+      "at": 0,
+      "rot": -4
      }
+    ],
+    "at": [
+     "inner"
     ],
     "cam": {
      "keys": [
@@ -440,46 +411,288 @@
        "y": 0.5
       },
       {
-       "at": 0,
-       "dur": 2.0,
-       "zoom": 1.3,
-       "x": 0.5,
-       "y": 0.62
+       "t0": 0,
+       "dur": 2.6,
+       "zoom": 1.25,
+       "x": 0.44,
+       "y": 0.5
       }
      ]
-    },
-    "at": [
-     "moisture",
-     "fog"
-    ]
+    }
    },
-   "source": "reported: TIME, GlobalAir"
+   "source": "reported: Fortune, TIME"
   },
   {
-   "id": "a6",
-   "text": "One tiny hole. A backup plan and a clear view. Next flight, look for it.",
+   "id": "s07",
+   "text": "But now the gap between the panes fogs up and frosts over.",
    "visual": {
     "type": "illo",
     "set": "cabin",
     "zoom": 1.0,
-    "people": [
-     {
-      "x": 0.3,
-      "look": "juno",
-      "pose": "point",
-      "expr": "happy",
-      "h": 0.62,
-      "base": 0.98,
-      "live": true
-     }
-    ],
     "props": [
      {
       "kind": "window",
-      "x": 0.74,
-      "y": 0.44,
-      "h": 0.6,
+      "x": 0.5,
+      "y": 0.47,
       "live": true,
+      "h": 0.7,
+      "fog": 0,
+      "anim": [
+       {
+        "at": 0,
+        "to": {
+         "fog": 1
+        },
+        "dur": 1.8
+       }
+      ]
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "fog",
+      "x": 0.5,
+      "y": 0.2,
+      "style": "item",
+      "size": 72,
+      "at": 0,
+      "rot": -8
+     }
+    ],
+    "at": [
+     "fogs"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      {
+       "t0": 0,
+       "dur": 2.8,
+       "zoom": 1.35,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   },
+   "skip": "next flight"
+  },
+  {
+   "id": "s08",
+   "text": "Fix two: drill one tiny hole in the middle pane.",
+   "visual": {
+    "type": "illo",
+    "set": "sky",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "xsec",
+      "x": 0.5,
+      "y": 0.47,
+      "live": true,
+      "h": 0.7,
+      "names": 1,
+      "sp": 0.78,
+      "explode": 1,
+      "mist": 1,
+      "anim": [
+       {
+        "at": 0,
+        "to": {
+         "ring": 1
+        },
+        "dur": 0.6
+       }
+      ]
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "breather hole",
+      "x": 0.5,
+      "y": 0.3,
+      "style": "item",
+      "size": 44,
+      "at": 0,
+      "rot": 2
+     }
+    ],
+    "at": [
+     "drill"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.6,
+       "x": 0.5,
+       "y": 0.5
+      },
+      {
+       "at": 0,
+       "dur": 1.6,
+       "zoom": 2.4,
+       "x": 0.47,
+       "y": 0.68
+      }
+     ]
+    }
+   },
+   "source": "reported: Fortune, GlobalAir"
+  },
+  {
+   "id": "s09",
+   "text": "Dry cabin air flows in and out, and the fog clears.",
+   "visual": {
+    "type": "illo",
+    "set": "cabin",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "window",
+      "x": 0.5,
+      "y": 0.47,
+      "live": true,
+      "h": 0.7,
+      "fog": 1,
+      "ring": 1,
+      "anim": [
+       {
+        "t0": 0.3,
+        "at": null,
+        "to": {
+         "fog": 0
+        },
+        "dur": 2.2
+       }
+      ]
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "clear view",
+      "x": 0.5,
+      "y": 0.2,
+      "style": "item",
+      "size": 60,
+      "at": 0,
+      "rot": 4
+     }
+    ],
+    "at": [
+     "clears"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 2.2,
+       "x": 0.5,
+       "y": 0.72
+      },
+      {
+       "t0": 0,
+       "dur": 2.6,
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   },
+   "source": "reported: TIME, GlobalAir"
+  },
+  {
+   "id": "s10",
+   "text": "So if the outer pane ever cracks, the middle one holds.",
+   "visual": {
+    "type": "illo",
+    "set": "sky",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "xsec",
+      "x": 0.5,
+      "y": 0.47,
+      "live": true,
+      "h": 0.7,
+      "names": 1,
+      "sp": 0.78,
+      "explode": 1,
+      "air": 1,
+      "dry": 1,
+      "load": 1,
+      "anim": [
+       {
+        "at": 0,
+        "to": {
+         "crack": 1,
+         "load": 0
+        },
+        "dur": 1.0
+       },
+       {
+        "at": 1,
+        "to": {
+         "backup": 1
+        },
+        "dur": 0.6
+       }
+      ]
+     }
+    ],
+    "people": [],
+    "labels": [],
+    "at": [
+     "cracks",
+     "holds"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.3,
+       "x": 0.64,
+       "y": 0.45
+      },
+      {
+       "at": 0,
+       "dur": 1.2,
+       "zoom": 1.7,
+       "x": 0.66,
+       "y": 0.45
+      },
+      {
+       "at": 1,
+       "dur": 1.0,
+       "zoom": 1.4,
+       "x": 0.45,
+       "y": 0.5
+      }
+     ]
+    }
+   },
+   "source": "reported: Fortune, Gizmodo",
+   "skip": "rewind"
+  },
+  {
+   "id": "s11",
+   "text": "One tiny hole: no fog, and a backup ready. Next flight, look for it.",
+   "visual": {
+    "type": "illo",
+    "set": "cabin",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "window",
+      "x": 0.6,
+      "y": 0.42,
+      "live": true,
+      "h": 0.52,
       "anim": [
        {
         "at": 0,
@@ -491,43 +704,55 @@
       ]
      }
     ],
+    "people": [
+     {
+      "x": 0.38,
+      "look": "juno",
+      "pose": "point",
+      "expr": "happy",
+      "h": 0.62,
+      "base": 0.98,
+      "live": true
+     }
+    ],
     "labels": [
      {
-      "text": "LOOK FOR IT",
-      "x": 0.74,
-      "y": 0.9,
-      "style": "burst",
-      "size": 46,
-      "at": 1
+      "text": "look for it",
+      "x": 0.56,
+      "y": 0.16,
+      "style": "item",
+      "size": 44,
+      "at": 1,
+      "rot": -3
      }
+    ],
+    "at": [
+     "hole",
+     "look"
     ],
     "cam": {
      "keys": [
       {
        "zoom": 2.2,
-       "x": 0.74,
-       "y": 0.62
+       "x": 0.6,
+       "y": 0.6
       },
       {
        "t0": 0.1,
-       "dur": 2.6,
-       "zoom": 1.04,
+       "dur": 2.2,
+       "zoom": 1.0,
        "x": 0.5,
        "y": 0.5
       },
       {
        "at": 1,
        "dur": 1.2,
-       "zoom": 1.5,
-       "x": 0.66,
-       "y": 0.6
+       "zoom": 1.15,
+       "x": 0.5,
+       "y": 0.52
       }
      ]
-    },
-    "at": [
-     "hole",
-     "look"
-    ]
+    }
    }
   }
  ]

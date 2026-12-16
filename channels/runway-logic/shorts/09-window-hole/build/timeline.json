@@ -1,16 +1,16 @@
 {
- "total": 36.74491666666666,
+ "total": 46.13499999999999,
  "scenes": [
   {
-   "id": "a1",
+   "id": "s01",
    "t0": 0.0,
-   "dur": 4.156,
-   "voice_at": 0.0,
+   "dur": 4.935,
+   "voice_at": 0.1,
    "callouts": [],
-   "voice_dur": 4.056,
+   "voice_dur": 4.875,
    "chapter": null,
    "chapter_new": false,
-   "cut": true,
+   "cut": false,
    "beats": [
     {
      "start": 0.0,
@@ -23,8 +23,8 @@
         "kind": "window",
         "x": 0.5,
         "y": 0.47,
-        "h": 0.7,
         "live": true,
+        "h": 0.7,
         "anim": [
          {
           "at": 0,
@@ -43,15 +43,11 @@
         ]
        }
       ],
-      "labels": [
-       {
-        "text": "ON PURPOSE",
-        "x": 0.74,
-        "y": 0.86,
-        "style": "burst",
-        "size": 48,
-        "at": 1
-       }
+      "people": [],
+      "labels": [],
+      "at": [
+       "tiny",
+       "broken"
       ],
       "cam": {
        "keys": [
@@ -62,40 +58,29 @@
         },
         {
          "at": 0,
-         "dur": 2.4,
-         "zoom": 2.1,
+         "dur": 2.6,
+         "zoom": 2.4,
          "x": 0.5,
-         "y": 0.72
-        },
-        {
-         "at": 1,
-         "dur": 1.6,
-         "zoom": 2.6,
-         "x": 0.5,
-         "y": 0.735
+         "y": 0.73
         }
        ]
       },
-      "at": [
-       "tiny",
-       "supposed"
-      ],
       "_t": [
-       0.2,
-       2.92
+       1.54,
+       3.76
       ]
      },
-     "end": 4.156416666666666
+     "end": 4.935
     }
    ]
   },
   {
-   "id": "a2",
-   "t0": 4.156,
-   "dur": 7.798,
-   "voice_at": 4.256,
+   "id": "s02",
+   "t0": 4.935,
+   "dur": 3.735,
+   "voice_at": 5.035,
    "callouts": [],
-   "voice_dur": 7.548,
+   "voice_dur": 3.675,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -111,189 +96,137 @@
         "kind": "xsec",
         "x": 0.5,
         "y": 0.47,
-        "h": 0.62,
         "live": true,
+        "h": 0.7,
+        "names": 0,
+        "sp": 0.78,
+        "explode": 0
+       }
+      ],
+      "people": [],
+      "labels": [
+       {
+        "text": "one pane",
+        "x": 0.5,
+        "y": 0.22,
+        "style": "item",
+        "size": 44,
+        "at": 0,
+        "rot": 4
+       }
+      ],
+      "at": [
+       "thick"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.6,
+         "x": 0.5,
+         "y": 0.45
+        },
+        {
+         "t0": 0,
+         "dur": 2.6,
+         "zoom": 1.15,
+         "x": 0.5,
+         "y": 0.5
+        }
+       ]
+      },
+      "_t": [
+       2.34
+      ]
+     },
+     "end": 3.735
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "t0": 8.67,
+   "dur": 4.11,
+   "voice_at": 8.77,
+   "callouts": [],
+   "voice_dur": 4.05,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "sky",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "xsec",
+        "x": 0.5,
+        "y": 0.47,
+        "live": true,
+        "h": 0.7,
+        "names": 0,
+        "sp": 0.78,
         "explode": 0,
         "anim": [
          {
           "at": 0,
           "to": {
-           "explode": 1
-          },
-          "dur": 1.8
-         },
-         {
-          "at": 1,
-          "to": {
-           "ni": 1
-          },
-          "dur": 0.4
-         },
-         {
-          "at": 2,
-          "to": {
-           "nm": 1
-          },
-          "dur": 0.4
-         },
-         {
-          "at": 3,
-          "to": {
-           "no": 1
-          },
-          "dur": 0.4
-         },
-         {
-          "at": 4,
-          "to": {
-           "ring": 1
-          },
-          "dur": 0.5
-         }
-        ]
-       }
-      ],
-      "cam": {
-       "keys": [
-        {
-         "zoom": 1.9,
-         "x": 0.545,
-         "y": 0.668
-        },
-        {
-         "t0": 0.0,
-         "dur": 1.6,
-         "zoom": 1.0,
-         "x": 0.5,
-         "y": 0.5
-        },
-        {
-         "at": 4,
-         "dur": 1.2,
-         "zoom": 1.35,
-         "x": 0.46,
-         "y": 0.64
-        }
-       ]
-      },
-      "at": [
-       "three",
-       "inner",
-       "middle",
-       "outer",
-       "hole"
-      ],
-      "_t": [
-       1.0,
-       3.42,
-       4.26,
-       4.9399999999999995,
-       5.9799999999999995
-      ]
-     },
-     "end": 7.797625
-    }
-   ]
-  },
-  {
-   "id": "a3",
-   "t0": 11.954,
-   "dur": 9.518,
-   "voice_at": 12.054,
-   "callouts": [],
-   "voice_dur": 9.268,
-   "chapter": null,
-   "chapter_new": false,
-   "cut": false,
-   "beats": [
-    {
-     "start": 0.0,
-     "visual": {
-      "type": "illo",
-      "set": "sky",
-      "zoom": 1.0,
-      "props": [
-       {
-        "kind": "xsec",
-        "x": 0.5,
-        "y": 0.47,
-        "h": 0.62,
-        "live": true,
-        "names": 1,
-        "ring": 0,
-        "anim": [
-         {
-          "at": 0,
-          "to": {
+           "load": 1,
            "air": 1
-          },
-          "dur": 1.0
-         },
-         {
-          "at": 2,
-          "to": {
-           "load": 1
           },
           "dur": 0.8
          }
         ]
        }
       ],
+      "people": [],
       "labels": [
        {
-        "text": "OUTER PANE TAKES THE LOAD",
+        "text": "cabin pressure",
         "x": 0.5,
-        "y": 0.06,
-        "style": "burst",
-        "size": 40,
-        "at": 2
+        "y": 0.12,
+        "style": "item",
+        "size": 44,
+        "at": 0,
+        "rot": -6
        }
+      ],
+      "at": [
+       "pushes"
       ],
       "cam": {
        "keys": [
         {
-         "zoom": 1.3,
-         "x": 0.46,
-         "y": 0.62
-        },
-        {
-         "t0": 0.2,
-         "dur": 2.0,
          "zoom": 1.0,
          "x": 0.5,
          "y": 0.5
         },
         {
-         "at": 2,
-         "dur": 1.4,
-         "zoom": 1.25,
-         "x": 0.64,
+         "t0": 0,
+         "dur": 2.8,
+         "zoom": 1.3,
+         "x": 0.52,
          "y": 0.5
         }
        ]
       },
-      "at": [
-       "pushes",
-       "through",
-       "thick"
-      ],
       "_t": [
-       2.52,
-       5.9799999999999995,
-       7.279999999999999
+       1.44
       ]
      },
-     "end": 9.51775
+     "end": 4.109999999999999
     }
    ]
   },
   {
-   "id": "a4",
-   "t0": 21.472,
-   "dur": 5.284,
-   "voice_at": 21.572,
+   "id": "s04",
+   "t0": 12.78,
+   "dur": 3.96,
+   "voice_at": 12.88,
    "callouts": [],
-   "voice_dur": 5.034,
+   "voice_dur": 3.9,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -309,29 +242,102 @@
         "kind": "xsec",
         "x": 0.5,
         "y": 0.47,
-        "h": 0.62,
         "live": true,
-        "names": 1,
-        "air": 1,
+        "h": 0.7,
+        "names": 0,
+        "sp": 0.78,
+        "explode": 0,
         "load": 1,
         "anim": [
          {
           "at": 0,
           "to": {
-           "nm": 1.0
+           "crack": 1
           },
-          "dur": 0.3
-         },
+          "dur": 1.4
+         }
+        ]
+       }
+      ],
+      "people": [],
+      "labels": [
+       {
+        "text": "crack",
+        "x": 0.56,
+        "y": 0.3,
+        "style": "item",
+        "size": 56,
+        "at": 0,
+        "rot": -10
+       }
+      ],
+      "at": [
+       "crack",
+       "nothing"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.4,
+         "x": 0.55,
+         "y": 0.5
+        },
+        {
+         "at": 0,
+         "dur": 2.0,
+         "zoom": 1.6,
+         "x": 0.56,
+         "y": 0.45
+        }
+       ]
+      },
+      "_t": [
+       0.9800000000000001,
+       2.42
+      ]
+     },
+     "end": 3.96
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "t0": 16.74,
+   "dur": 4.11,
+   "voice_at": 16.84,
+   "callouts": [],
+   "voice_dur": 4.05,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "sky",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "xsec",
+        "x": 0.5,
+        "y": 0.47,
+        "live": true,
+        "h": 0.7,
+        "names": 0,
+        "sp": 0.78,
+        "explode": 0,
+        "anim": [
          {
-          "at": 1,
+          "at": 0,
           "to": {
-           "crack": 1,
-           "load": 0
+           "explode": 0.6
           },
-          "dur": 1.0
+          "dur": 1.4
          },
          {
-          "at": 2,
+          "t0": 1.6,
+          "at": null,
           "to": {
            "backup": 1
           },
@@ -340,77 +346,52 @@
         ]
        }
       ],
+      "people": [],
       "labels": [
        {
-        "text": "ON STANDBY",
-        "x": 0.27,
-        "y": 0.06,
-        "style": "tag",
-        "size": 36,
+        "text": "backup pane",
+        "x": 0.5,
+        "y": 0.2,
+        "style": "item",
+        "size": 44,
         "at": 0,
-        "until": 2
-       },
-       {
-        "text": "THE BACKUP",
-        "x": 0.46,
-        "y": 0.06,
-        "style": "burst",
-        "size": 42,
-        "at": 2
+        "rot": 3
        }
+      ],
+      "at": [
+       "second"
       ],
       "cam": {
        "keys": [
         {
-         "zoom": 1.25,
-         "x": 0.64,
-         "y": 0.5
-        },
-        {
-         "at": 0,
-         "dur": 1.0,
-         "zoom": 1.15,
-         "x": 0.46,
-         "y": 0.5
-        },
-        {
-         "at": 1,
-         "dur": 0.8,
-         "zoom": 1.35,
-         "x": 0.68,
+         "zoom": 1.6,
+         "x": 0.55,
          "y": 0.45
         },
         {
-         "at": 2,
-         "dur": 0.8,
-         "zoom": 1.3,
-         "x": 0.44,
+         "t0": 0,
+         "dur": 2.4,
+         "zoom": 1.0,
+         "x": 0.5,
          "y": 0.5
         }
        ]
       },
-      "at": [
-       "waits",
-       "cracks",
-       "holds"
-      ],
       "_t": [
-       1.0,
-       3.06,
-       4.38
+       1.6
       ]
      },
-     "end": 5.2835833333333335
+     "end": 4.109999999999999
     }
    ]
   },
   {
-   "id": "a5",
-   "t0": 26.755,
-   "dur": 3.975,
-   "voice_at": 26.855,
+   "id": "s06",
+   "t0": 20.85,
+   "dur": 4.435,
+   "voice_at": 20.95,
    "callouts": [],
-   "voice_dur": 3.725,
+   "voice_dur": 4.375,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -426,45 +407,37 @@
         "kind": "xsec",
         "x": 0.5,
         "y": 0.47,
-        "h": 0.62,
         "live": true,
-        "names": 1,
-        "mist": 1,
+        "h": 0.7,
+        "names": 0,
+        "sp": 0.78,
+        "explode": 0.6,
         "anim": [
          {
           "at": 0,
           "to": {
-           "dry": 1
+           "explode": 1,
+           "ni": 1
           },
-          "dur": 2.4
-         },
-         {
-          "at": 1,
-          "to": {
-           "ring": 1
-          },
-          "dur": 0.4
+          "dur": 1.2
          }
         ]
        }
       ],
+      "people": [],
       "labels": [
        {
-        "text": "MOISTURE OUT",
-        "x": 0.5,
-        "y": 0.06,
-        "style": "burst",
-        "size": 42,
-        "at": 0
-       },
-       {
-        "text": "NO FOG",
-        "x": 0.75,
-        "y": 0.9,
-        "style": "sign",
-        "size": 40,
-        "at": 1
+        "text": "scratch pane",
+        "x": 0.45,
+        "y": 0.22,
+        "style": "item",
+        "size": 44,
+        "at": 0,
+        "rot": -4
        }
+      ],
+      "at": [
+       "inner"
       ],
       "cam": {
        "keys": [
@@ -474,34 +447,29 @@
          "y": 0.5
         },
         {
-         "at": 0,
-         "dur": 2.0,
-         "zoom": 1.3,
-         "x": 0.5,
-         "y": 0.62
+         "t0": 0,
+         "dur": 2.6,
+         "zoom": 1.25,
+         "x": 0.44,
+         "y": 0.5
         }
        ]
       },
-      "at": [
-       "moisture",
-       "fog"
-      ],
       "_t": [
-       1.2600000000000002,
-       3.08
+       0.82
       ]
      },
-     "end": 3.974625
+     "end": 4.435
     }
    ]
   },
   {
-   "id": "a6",
-   "t0": 30.73,
-   "dur": 6.015,
-   "voice_at": 30.83,
+   "id": "s07",
+   "t0": 25.285,
+   "dur": 4.06,
+   "voice_at": 25.385,
    "callouts": [],
-   "voice_dur": 5.765,
+   "voice_dur": 4.0,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -512,24 +480,330 @@
       "type": "illo",
       "set": "cabin",
       "zoom": 1.0,
-      "people": [
-       {
-        "x": 0.3,
-        "look": "juno",
-        "pose": "point",
-        "expr": "happy",
-        "h": 0.62,
-        "base": 0.98,
-        "live": true
-       }
-      ],
       "props": [
        {
         "kind": "window",
-        "x": 0.74,
-        "y": 0.44,
-        "h": 0.6,
+        "x": 0.5,
+        "y": 0.47,
         "live": true,
+        "h": 0.7,
+        "fog": 0,
+        "anim": [
+         {
+          "at": 0,
+          "to": {
+           "fog": 1
+          },
+          "dur": 1.8
+         }
+        ]
+       }
+      ],
+      "people": [],
+      "labels": [
+       {
+        "text": "fog",
+        "x": 0.5,
+        "y": 0.2,
+        "style": "item",
+        "size": 72,
+        "at": 0,
+        "rot": -8
+       }
+      ],
+      "at": [
+       "fogs"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        },
+        {
+         "t0": 0,
+         "dur": 2.8,
+         "zoom": 1.35,
+         "x": 0.5,
+         "y": 0.5
+        }
+       ]
+      },
+      "_t": [
+       1.98
+      ]
+     },
+     "end": 4.06
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "t0": 29.345,
+   "dur": 3.685,
+   "voice_at": 29.445,
+   "callouts": [],
+   "voice_dur": 3.625,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "sky",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "xsec",
+        "x": 0.5,
+        "y": 0.47,
+        "live": true,
+        "h": 0.7,
+        "names": 1,
+        "sp": 0.78,
+        "explode": 1,
+        "mist": 1,
+        "anim": [
+         {
+          "at": 0,
+          "to": {
+           "ring": 1
+          },
+          "dur": 0.6
+         }
+        ]
+       }
+      ],
+      "people": [],
+      "labels": [
+       {
+        "text": "breather hole",
+        "x": 0.5,
+        "y": 0.3,
+        "style": "item",
+        "size": 44,
+        "at": 0,
+        "rot": 2
+       }
+      ],
+      "at": [
+       "drill"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.6,
+         "x": 0.5,
+         "y": 0.5
+        },
+        {
+         "at": 0,
+         "dur": 1.6,
+         "zoom": 2.4,
+         "x": 0.47,
+         "y": 0.68
+        }
+       ]
+      },
+      "_t": [
+       1.2200000000000002
+      ]
+     },
+     "end": 3.685
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "t0": 33.03,
+   "dur": 4.085,
+   "voice_at": 33.13,
+   "callouts": [],
+   "voice_dur": 4.025,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "cabin",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "window",
+        "x": 0.5,
+        "y": 0.47,
+        "live": true,
+        "h": 0.7,
+        "fog": 1,
+        "ring": 1,
+        "anim": [
+         {
+          "t0": 0.3,
+          "at": null,
+          "to": {
+           "fog": 0
+          },
+          "dur": 2.2
+         }
+        ]
+       }
+      ],
+      "people": [],
+      "labels": [
+       {
+        "text": "clear view",
+        "x": 0.5,
+        "y": 0.2,
+        "style": "item",
+        "size": 60,
+        "at": 0,
+        "rot": 4
+       }
+      ],
+      "at": [
+       "clears"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 2.2,
+         "x": 0.5,
+         "y": 0.72
+        },
+        {
+         "t0": 0,
+         "dur": 2.6,
+         "zoom": 1.0,
+         "x": 0.5,
+         "y": 0.5
+        }
+       ]
+      },
+      "_t": [
+       2.86
+      ]
+     },
+     "end": 4.085
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "t0": 37.115,
+   "dur": 3.985,
+   "voice_at": 37.215,
+   "callouts": [],
+   "voice_dur": 3.925,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "sky",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "xsec",
+        "x": 0.5,
+        "y": 0.47,
+        "live": true,
+        "h": 0.7,
+        "names": 1,
+        "sp": 0.78,
+        "explode": 1,
+        "air": 1,
+        "dry": 1,
+        "load": 1,
+        "anim": [
+         {
+          "at": 0,
+          "to": {
+           "crack": 1,
+           "load": 0
+          },
+          "dur": 1.0
+         },
+         {
+          "at": 1,
+          "to": {
+           "backup": 1
+          },
+          "dur": 0.6
+         }
+        ]
+       }
+      ],
+      "people": [],
+      "labels": [],
+      "at": [
+       "cracks",
+       "holds"
+      ],
+      "cam": {
+       "keys": [
+        {
+         "zoom": 1.3,
+         "x": 0.64,
+         "y": 0.45
+        },
+        {
+         "at": 0,
+         "dur": 1.2,
+         "zoom": 1.7,
+         "x": 0.66,
+         "y": 0.45
+        },
+        {
+         "at": 1,
+         "dur": 1.0,
+         "zoom": 1.4,
+         "x": 0.45,
+         "y": 0.5
+        }
+       ]
+      },
+      "_t": [
+       1.62,
+       2.84
+      ]
+     },
+     "end": 3.985
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "t0": 41.1,
+   "dur": 5.035,
+   "voice_at": 41.2,
+   "callouts": [],
+   "voice_dur": 4.975,
+   "chapter": null,
+   "chapter_new": false,
+   "cut": false,
+   "beats": [
+    {
+     "start": 0.0,
+     "visual": {
+      "type": "illo",
+      "set": "cabin",
+      "zoom": 1.0,
+      "props": [
+       {
+        "kind": "window",
+        "x": 0.6,
+        "y": 0.42,
+        "live": true,
+        "h": 0.52,
         "anim": [
          {
           "at": 0,
@@ -541,49 +815,61 @@
         ]
        }
       ],
+      "people": [
+       {
+        "x": 0.38,
+        "look": "juno",
+        "pose": "point",
+        "expr": "happy",
+        "h": 0.62,
+        "base": 0.98,
+        "live": true
+       }
+      ],
       "labels": [
        {
-        "text": "LOOK FOR IT",
-        "x": 0.74,
-        "y": 0.9,
-        "style": "burst",
-        "size": 46,
-        "at": 1
+        "text": "look for it",
+        "x": 0.56,
+        "y": 0.16,
+        "style": "item",
+        "size": 44,
+        "at": 1,
+        "rot": -3
        }
+      ],
+      "at": [
+       "hole",
+       "look"
       ],
       "cam": {
        "keys": [
         {
          "zoom": 2.2,
-         "x": 0.74,
-         "y": 0.62
+         "x": 0.6,
+         "y": 0.6
         },
         {
          "t0": 0.1,
-         "dur": 2.6,
-         "zoom": 1.04,
+         "dur": 2.2,
+         "zoom": 1.0,
          "x": 0.5,
          "y": 0.5
         },
         {
          "at": 1,
          "dur": 1.2,
-         "zoom": 1.5,
-         "x": 0.66,
-         "y": 0.6
+         "zoom": 1.15,
+         "x": 0.5,
+         "y": 0.52
         }
        ]
       },
-      "at": [
-       "hole",
-       "look"
-      ],
       "_t": [
-       0.72,
-       5.159999999999999
+       0.82,
+       3.8
       ]
      },
-     "end": 6.014916666666666
+     "end": 5.034999999999999
     }
    ]
   }
