@@ -30,7 +30,7 @@ Always read first: `CLAUDE.md`, `channels/shorts_playbook.md`, `channels/retenti
    Misheard caption word → `"sub_fix": {"heard": "meant"}` or rephrase the line.
 
 ## 4. Final
-- `python3 -m tools.explainer.short <proj>` (RL/Anchor Logic: Chatterbox voice, ~20–40 min; run in the background, one at a time),
+- `python3 -m tools.explainer.short <proj>` (RL/Anchor Logic: ElevenLabs voice, a few minutes; ~450 characters of quota a Short),
   then `python3 -m tools.explainer.qa <proj>` → fix every FAIL.
 - Write `youtube_upload.md` (3 titles ≤ 60 chars, description with sources, pinned comment, tags, settings).
 - The calendar fills itself from folder order (`channels/schedule.json`); verify the date.

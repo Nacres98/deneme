@@ -8,9 +8,9 @@
 - Voice: channel defaults live in `config/channel.json`. Omit `voice` in edit.json and drafts use Kokoro (free), finals use
   the ElevenLabs "Channel Narrator (design_3)" voice. The key is injected by the proxy. Starter plan: max output mp3_44100_128.
   Explainer channels override this in `channels/<slug>/channel.json`: Anchor Logic (ex Behind The Price, renamed 2026-12-16; old
-  work in `channels/_archive/behind-the-price`) and Runway Logic finals use a local
-  Chatterbox clone of their old ElevenLabs narrator (since 2026-12-11; `.venv-cb`, reference `channels/<slug>/voice/narrator_ref.flac`,
-  per-sentence + atempo + whisper check, PerTh watermark kept); Plot Twist You uses Kokoro af_heart.
+  work in `channels/_archive/behind-the-price`) and Runway Logic finals use their ElevenLabs designed narrators again
+  (user choice 2026-12-16: the local voice sounded bad; ~450 characters a Short, check the quota at /v1/user/subscription).
+  The Chatterbox clone settings are kept as `voice_final_chatterbox` (fallback only). Plot Twist You uses Kokoro af_heart.
 - Facts: every claim gets a source; label confirmed / reported / rumour. Never present speculation as confirmed,
   never pass GTA V footage off as GTA VI, never generate fake gameplay. Other creators' videos are style references only.
 - The user writes in Turkish; reply in Turkish. Video narration and on-screen text are English (US audience).

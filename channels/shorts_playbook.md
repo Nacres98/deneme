@@ -67,7 +67,7 @@ His own pages could not be opened from this container. These points come from pu
 - **Facts (RL and Anchor Logic):** only from the channel's `facts.md` with an official link, labelled confirmed / reported / our math. Every idea marked *(verify)* is sourced before it is scripted.
 - **Production:**
   - render with `python3 -m tools.explainer.short channels/<slug>/shorts/<NN-slug> [--draft] [--still]`;
-  - voice: Chatterbox clone (RL, Anchor Logic), Kokoro af_heart (PTY);
+  - voice: ElevenLabs designed narrators (RL, Anchor Logic; since 2026-12-16), Kokoro af_heart (PTY);
   - QA 0 FAIL, then a contact sheet, then the panel refresh.
 
 ## 3. The feedback loop (every day)

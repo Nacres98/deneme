@@ -5,6 +5,25 @@
  "theme": "ocean",
  "previous_name": "Behind The Price (renamed 2026-12-16, old Shorts in channels/_archive/behind-the-price)",
  "voice_final": {
+  "engine": "elevenlabs",
+  "voice_id": "ZnK8QixO3gwLqbwIh5NX",
+  "name": "Behind The Price Narrator (Voice Design, 2026-12-02), now Anchor Logic",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.2,
+   "use_speaker_boost": true,
+   "speed": 1.08
+  },
+  "note": "Back to ElevenLabs for Shorts finals (user request 2026-12-16: the local voice sounded bad). Starter plan, ~450 characters a Short."
+ },
+ "voice_draft": {
+  "engine": "kokoro",
+  "voice": "am_fenrir",
+  "speed": 0.95
+ },
+ "voice_final_chatterbox": {
   "engine": "chatterbox",
   "ref": "voice/narrator_ref.flac",
   "exaggeration": 0.5,
@@ -14,10 +33,5 @@
   "seed": 0,
   "min_ratio": 0.93,
   "note": "Same Chatterbox narrator as the old Behind The Price channel (kept for continuity on the renamed channel). Spoken per sentence, whisper-checked per scene. Watermarked (PerTh)."
- },
- "voice_draft": {
-  "engine": "kokoro",
-  "voice": "am_fenrir",
-  "speed": 0.95
  }
 }

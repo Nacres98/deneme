@@ -1,0 +1,14 @@
+{
+ "A_captain": {
+  "generated_voice_id": "bJ3liz8c4S4UwuanmwHz",
+  "desc": "A deep, warm, slightly gravelly American male voice in his 50s, like a seasoned sea captain telling a gripping story by the fire. Calm but intense, clear diction, natural pauses. Studio quality."
+ },
+ "B_documentary": {
+  "generated_voice_id": "JWKheoQhdWsmLE3hg4bw",
+  "desc": "A rich, confident American male documentary narrator in his 40s, cinematic and suspenseful, medium-low pitch, crisp and energetic pacing for short videos. Studio quality."
+ },
+ "C_storyteller": {
+  "generated_voice_id": "Us1uF6547kaa5vJyfZ8g",
+  "desc": "A clear, expressive young American male storyteller in his late 20s, curious and punchy, slightly breathy excitement, fast engaging delivery made for short social videos. Studio quality."
+ }
+}

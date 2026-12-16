@@ -1,13 +1,13 @@
 {
- "total": 32.415,
+ "total": 28.7755625,
  "scenes": [
   {
    "id": "s01",
    "t0": 0.0,
-   "dur": 3.735,
+   "dur": 3.125,
    "voice_at": 0.1,
    "callouts": [],
-   "voice_dur": 3.675,
+   "voice_dur": 3.065,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -93,20 +93,20 @@
       },
       "_t": [
        0.0,
-       1.6400000000000001
+       1.54
       ]
      },
-     "end": 3.735
+     "end": 3.1250416666666667
     }
    ]
   },
   {
    "id": "s02",
-   "t0": 3.735,
-   "dur": 3.335,
-   "voice_at": 3.835,
+   "t0": 3.125,
+   "dur": 3.497,
+   "voice_at": 3.225,
    "callouts": [],
-   "voice_dur": 3.275,
+   "voice_dur": 3.437,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -169,20 +169,20 @@
       },
       "_t": [
        0.0,
-       2.2399999999999998
+       2.7
       ]
      },
-     "end": 3.335
+     "end": 3.4965625
     }
    ]
   },
   {
    "id": "s03",
-   "t0": 7.07,
-   "dur": 4.71,
-   "voice_at": 7.17,
+   "t0": 6.622,
+   "dur": 4.1,
+   "voice_at": 6.722,
    "callouts": [],
-   "voice_dur": 4.65,
+   "voice_dur": 4.04,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -262,21 +262,21 @@
        ]
       },
       "_t": [
-       1.06,
-       2.78
+       0.9600000000000001,
+       2.6
       ]
      },
-     "end": 4.71
+     "end": 4.100291666666666
     }
    ]
   },
   {
    "id": "s04",
-   "t0": 11.78,
-   "dur": 3.36,
-   "voice_at": 11.88,
+   "t0": 10.722,
+   "dur": 2.893,
+   "voice_at": 10.822,
    "callouts": [],
-   "voice_dur": 3.3,
+   "voice_dur": 2.833,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -357,21 +357,21 @@
        ]
       },
       "_t": [
-       0.28,
-       1.94
+       0.24,
+       1.7600000000000002
       ]
      },
-     "end": 3.36
+     "end": 2.8928541666666665
     }
    ]
   },
   {
    "id": "s05",
-   "t0": 15.14,
-   "dur": 2.86,
-   "voice_at": 15.24,
+   "t0": 13.615,
+   "dur": 2.382,
+   "voice_at": 13.715,
    "callouts": [],
-   "voice_dur": 2.8,
+   "voice_dur": 2.322,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -445,21 +445,21 @@
        ]
       },
       "_t": [
-       0.62,
-       1.92
+       0.52,
+       1.7800000000000002
       ]
      },
-     "end": 2.86
+     "end": 2.382
     }
    ]
   },
   {
    "id": "s06",
-   "t0": 18.0,
-   "dur": 3.66,
-   "voice_at": 18.1,
+   "t0": 15.997,
+   "dur": 3.125,
+   "voice_at": 16.097,
    "callouts": [],
-   "voice_dur": 3.6,
+   "voice_dur": 3.065,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -538,21 +538,21 @@
        ]
       },
       "_t": [
-       0.7999999999999999,
-       2.52
+       0.64,
+       2.3
       ]
      },
-     "end": 3.66
+     "end": 3.1250416666666667
     }
    ]
   },
   {
    "id": "s07",
-   "t0": 21.66,
-   "dur": 3.335,
-   "voice_at": 21.76,
+   "t0": 19.122,
+   "dur": 2.986,
+   "voice_at": 19.222,
    "callouts": [],
-   "voice_dur": 3.275,
+   "voice_dur": 2.926,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -637,21 +637,21 @@
        ]
       },
       "_t": [
-       0.28,
-       2.28
+       0.21999999999999997,
+       2.3
       ]
      },
-     "end": 3.335
+     "end": 2.9857291666666668
     }
    ]
   },
   {
    "id": "s08",
-   "t0": 24.995,
-   "dur": 4.86,
-   "voice_at": 25.095,
+   "t0": 22.108,
+   "dur": 4.332,
+   "voice_at": 22.208,
    "callouts": [],
-   "voice_dur": 4.8,
+   "voice_dur": 4.272,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -725,21 +725,21 @@
        ]
       },
       "_t": [
-       1.56,
-       2.9
+       1.3200000000000003,
+       2.72
       ]
      },
-     "end": 4.859999999999999
+     "end": 4.332479166666666
     }
    ]
   },
   {
    "id": "s09",
-   "t0": 29.855,
-   "dur": 2.56,
-   "voice_at": 29.955,
+   "t0": 26.44,
+   "dur": 2.336,
+   "voice_at": 26.54,
    "callouts": [],
-   "voice_dur": 2.5,
+   "voice_dur": 2.276,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -810,10 +810,10 @@
        ]
       },
       "_t": [
-       1.38
+       1.44
       ]
      },
-     "end": 2.56
+     "end": 2.3355625
     }
    ]
   }

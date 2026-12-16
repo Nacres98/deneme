@@ -4,5 +4,16 @@
  "a3": "Its winds average around a hundred and ten miles an hour. And over the Atlantic, they can top two hundred.|cb|/home/user/deneme/channels/runway-logic/voice/narrator_ref.flac|0.5|0.5|0.25|0.84|0",
  "a4": "Heading east, the plane rides it like a free push from behind.|cb|/home/user/deneme/channels/runway-logic/voice/narrator_ref.flac|0.5|0.5|0.25|0.84|0",
  "a5": "Heading west, pilots try to fly around it, because flying into it is like walking up a down escalator.|cb|/home/user/deneme/channels/runway-logic/voice/narrator_ref.flac|0.5|0.5|0.25|0.84|0",
- "a6": "That's why the flight home feels longer. Next time, check the times both ways.|cb|/home/user/deneme/channels/runway-logic/voice/narrator_ref.flac|0.5|0.5|0.25|0.84|0"
+ "a6": "That's why the flight home feels longer. Next time, check the times both ways.|cb|/home/user/deneme/channels/runway-logic/voice/narrator_ref.flac|0.5|0.5|0.25|0.84|0",
+ "s01": "The flight home always takes longer. Same plane, same distance.|cb|/home/user/deneme/channels/runway-logic/voice/narrator_ref.flac|0.5|0.5|0.08|1.0|0",
+ "s02": "Let's fly New York to London.|cb|/home/user/deneme/channels/runway-logic/voice/narrator_ref.flac|0.5|0.5|0.08|1.0|0",
+ "s03": "Up high, there's a river of wind: the jet stream.|cb|/home/user/deneme/channels/runway-logic/voice/narrator_ref.flac|0.5|0.5|0.08|1.0|0",
+ "s04": "It blows west to east, around a hundred and ten miles an hour.|cb|/home/user/deneme/channels/runway-logic/voice/narrator_ref.flac|0.5|0.5|0.08|1.0|0",
+ "s05": "Heading east, it pushes you. Free speed.|cb|/home/user/deneme/channels/runway-logic/voice/narrator_ref.flac|0.5|0.5|0.08|1.0|0",
+ "s06": "Now fly home.|cb|/home/user/deneme/channels/runway-logic/voice/narrator_ref.flac|0.5|0.5|0.08|1.0|0",
+ "s07": "Problem. That wind is now in your face.|cb|/home/user/deneme/channels/runway-logic/voice/narrator_ref.flac|0.5|0.5|0.08|1.0|0",
+ "s08": "Like walking up a down escalator.|cb|/home/user/deneme/channels/runway-logic/voice/narrator_ref.flac|0.5|0.5|0.08|1.0|0",
+ "s09": "Fix: pilots plan a route around the strongest part.|cb|/home/user/deneme/channels/runway-logic/voice/narrator_ref.flac|0.5|0.5|0.08|1.0|0",
+ "s10": "Still slower, just less slow.|cb|/home/user/deneme/channels/runway-logic/voice/narrator_ref.flac|0.5|0.5|0.08|1.0|0",
+ "s11": "Next flight, check the times both ways.|cb|/home/user/deneme/channels/runway-logic/voice/narrator_ref.flac|0.5|0.5|0.08|1.0|0"
 }

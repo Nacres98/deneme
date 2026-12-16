@@ -1,63 +1,63 @@
 1
-00:00:00,100 --> 00:00:02,660
+00:00:00,100 --> 00:00:02,419
 Sailors kept telling stories of giant waves out
 
 2
-00:00:02,660 --> 00:00:03,120
+00:00:02,419 --> 00:00:02,820
 of nowhere.
 
 3
-00:00:03,835 --> 00:00:05,855
-Scientists said waves don't get that big.
+00:00:03,225 --> 00:00:05,564
+Scientists said, waves don't get that big.
 
 4
-00:00:06,094 --> 00:00:06,515
+00:00:05,945 --> 00:00:06,325
 Nice story.
 
 5
-00:00:07,169 --> 00:00:10,449
-Then New Year's Day 1995, an oil platform
+00:00:06,722 --> 00:00:09,682
+The New Year's Day 1995, an oil platform
 
 6
-00:00:10,449 --> 00:00:11,210
+00:00:09,682 --> 00:00:10,461
 in the North Sea.
 
 7
-00:00:11,880 --> 00:00:14,260
+00:00:10,821 --> 00:00:13,021
 A laser on the platform was measuring every
 
 8
-00:00:14,260 --> 00:00:14,580
+00:00:13,021 --> 00:00:13,282
 wave.
 
 9
-00:00:15,240 --> 00:00:17,480
+00:00:13,714 --> 00:00:15,714
 The sea was rough, waves around 40 feet.
 
 10
-00:00:18,100 --> 00:00:20,420
+00:00:16,097 --> 00:00:18,157
 Then one wave hit 84 feet, an eight
 
 11
-00:00:20,420 --> 00:00:21,100
+00:00:18,157 --> 00:00:18,837
 -story building.
 
 12
-00:00:21,760 --> 00:00:23,760
-It hit the platform and this time it
+00:00:19,222 --> 00:00:21,282
+It hit the platform, and this time it
 
 13
-00:00:23,760 --> 00:00:24,380
+00:00:21,282 --> 00:00:21,782
 was on record.
 
 14
-00:00:25,094 --> 00:00:28,015
-Ocean scientists call them rogue waves more than
+00:00:22,207 --> 00:00:24,948
+Ocean scientists call them rogue waves, more than
 
 15
-00:00:28,015 --> 00:00:29,354
+00:00:24,948 --> 00:00:26,227
 twice the waves around them.
 
 16
-00:00:29,954 --> 00:00:31,894
+00:00:26,539 --> 00:00:28,500
 The myth basically said, told you so.
