@@ -137,6 +137,9 @@ The idea banks are in `channels/<slug>/shorts_ideas.json`. The panel's "Sırada"
 - **Each rung = say → try → goes wrong** (user rule 2026-12-16, ref Steak $1 vs $1M): the announcer says the price, Buddy
   tries to eat/use it, it goes wrong in a funny way (falls, brain freeze, hits gold, Grump steals it), with eating SFX behind
   (slurp, chomp, munch, crunch, gulp, clank, brrr, burp, sad trombone) and a comic SFX word (PLOP, CHOMP, CLANK!).
+- **Sound = clear but calm** (user rule 2026-12-16, after Chips v1 "crunch was tiring"): SFX are band-limited (`_band`,
+  ~150–3000 Hz; <10 % energy above 4 kHz), no piercing crackle or hiss; transitions use `soft_whoosh`/`soft_swish` and stay
+  ~12 dB over the bed so they are noticed, not harsh. Check with the >4 kHz share per SFX before sending.
 - **Shape:** a ladder or contrast the eye reads in 1 s (top caption ticks, the current one big and green) → each beat escalates
   → the last beat flips it (Grump wins, or the cheap one was better) → hard cut back to beat 1 (loop).
 - **Timing:** 2–3 s per beat, a reaction (face + emote + SFX) in every beat, camera punch-in on the payoff.

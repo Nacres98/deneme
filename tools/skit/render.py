@@ -51,15 +51,24 @@ def _noise(n, seed=1):
 
 def _chomp():   # bite: click + short low noise thump
     n = int(audio.SR * 0.16); t = np.arange(n) / audio.SR
-    x = audio.lowpass(_noise(n, 2), 1800) * np.exp(-t * 30) * 2.2 + np.sin(2 * np.pi * 140 * t) * np.exp(-t * 40)
+    x = _band(_noise(n, 2), 150, 1600) * np.exp(-t * 30) * 2.2 + np.sin(2 * np.pi * 140 * t) * np.exp(-t * 40)
     return (x * 0.8).astype(np.float32)
 
 
-def _crunch():  # crackly bite
-    n = int(audio.SR * 0.3); t = np.arange(n) / audio.SR; x = _noise(n, 3)
-    gate = (np.random.default_rng(4).random(n) > 0.985).astype(np.float32)
-    gate = np.convolve(gate, np.ones(int(audio.SR * 0.004)), "same")
-    return (audio.highpass(x, 900) * np.clip(gate, 0, 1) * np.exp(-t * 6) * 1.4).astype(np.float32)
+def _band(x, lo, hi, order=3):
+    """Steeper band-limit (cascaded one-pole filters): keeps SFX clear but calm, no piercing highs."""
+    for _ in range(order):
+        x = audio.lowpass(audio.highpass(x, lo), hi)
+    return x
+
+
+def _crunch():  # soft crisp bite: warm band-limited crackle + low thump (no harsh highs)
+    n = int(audio.SR * 0.28); t = np.arange(n) / audio.SR
+    x = _band(_noise(n, 3), 300, 2400)
+    gate = (np.random.default_rng(4).random(n) > 0.993).astype(np.float32)
+    gate = np.clip(np.convolve(gate, np.hanning(int(audio.SR * 0.012)), "same"), 0, 1)
+    thump = np.sin(2 * np.pi * 120 * t) * np.exp(-t * 35)
+    return ((x * (0.25 + gate) * np.exp(-t * 9) + thump * 0.6) * 0.8).astype(np.float32)
 
 
 def _munch():   # three quick chews
@@ -104,17 +113,17 @@ def _wahwah():  # sad trombone: four falling notes
 def _rip():     # bag tearing: crackly noise burst
     n = int(audio.SR * 0.35); t = np.arange(n) / audio.SR
     g = np.clip(np.convolve((np.random.default_rng(8).random(n) > 0.96).astype(np.float32), np.ones(60), "same"), 0, 1)
-    return (audio.highpass(_noise(n, 9), 1500) * (0.3 + g) * np.minimum(1, t * 80) * np.exp(-t * 5)).astype(np.float32)
+    return (_band(_noise(n, 9), 500, 3000) * (0.3 + g) * np.minimum(1, t * 60) * np.exp(-t * 6)).astype(np.float32)
 
 
 def _hiss():    # air escaping a bag
     n = int(audio.SR * 1.1); t = np.arange(n) / audio.SR
-    x = audio.highpass(_noise(n, 10), 2500) * np.minimum(1, t * 30) * np.exp(-t * 2.2)
+    x = _band(_noise(n, 10), 700, 3200) * np.minimum(1, t * 20) * np.exp(-t * 2.2)
     return (x * (1 + 0.3 * np.sin(2 * np.pi * 9 * t))).astype(np.float32)
 
 
 def _rattle():  # shaking a bag: a few soft rustles
-    out = np.zeros(int(audio.SR * 0.8), np.float32); c = audio.highpass(_noise(int(audio.SR * 0.07), 11), 1200)
+    out = np.zeros(int(audio.SR * 0.8), np.float32); c = _band(_noise(int(audio.SR * 0.07), 11), 400, 2600)
     c = c * np.exp(-np.arange(len(c)) / audio.SR * 40)
     for i in range(5):
         j = int(i * audio.SR * 0.15); out[j:j + len(c)] += c * (1 - i * 0.12)
@@ -128,6 +137,8 @@ def _norm(f):
 for _f in ("_chomp", "_crunch", "_slurp", "_clank", "_brrr", "_rip", "_hiss", "_rattle"):
     globals()[_f] = _norm(globals()[_f])
 _munch = _norm(_munch)
+_soft = lambda name: (lambda: _norm(lambda: _band(audio.SFX[name](), 120, 2800))())
+audio.SFX.update({"soft_whoosh": _soft("whoosh"), "soft_swish": _soft("swish")})
 audio.SFX.update({"plop": _plop, "burp": _burp, "ding": _ding, "chomp": _chomp, "crunch": _crunch, "munch": _munch,
                   "slurp": _slurp, "gulp": _gulp, "rip": _rip, "hiss": _hiss, "rattle": _rattle, "clank": _clank, "brrr": _brrr, "wahwah": _wahwah})
 

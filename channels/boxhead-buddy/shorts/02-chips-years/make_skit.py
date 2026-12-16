@@ -68,8 +68,8 @@ sc.append(dict(dur=5.0, set="kitchen", table=TABLE, ticks=[Y, 0], say=[[0.1, "Tw
           dict(kind="crumbs", x=MOUTH[0], y=MOUTH[1], t0=4.0, t1=4.45), dict(kind="sparkle", x=BX + 330, y=620, t0=4.2, t1=5.0)],
   cam=[{"t": 0, "zoom": 1.08, "x": 0.5, "y": 0.55}, {"t": 0.9, "dur": 0.3, "zoom": 1.15, "x": 0.58, "y": 0.45},
        {"t": 1.4, "dur": 0.4, "zoom": 1.05, "x": 0.55, "y": 0.6}, {"t": 2.5, "dur": 0.4, "zoom": 1.2, "x": 0.45, "y": 0.45}],
-  sfx=[[0.05, "pop", -8], [1.0, "rip", 0], [1.15, "whoosh", -6], [1.55, "crunch", -10], [1.75, "crunch", -12],
-       [2.95, "crunch", 0], [3.1, "munch", -6], [4.0, "crunch", 0], [4.15, "munch", -6], [4.3, "ding", -12]]))
+  sfx=[[0.05, "pop", -8], [1.0, "rip", -2], [1.15, "soft_whoosh", -6], [1.55, "crunch", -10], [1.75, "crunch", -12],
+       [2.95, "crunch", -3], [3.1, "munch", -6], [4.0, "crunch", -3], [4.15, "munch", -6], [4.3, "ding", -12]]))
 
 # 2) 2026: same bag, bigger -- it's mostly air; flip and shake, one small chip falls
 k2, p2 = 1.15, 1.0
@@ -93,8 +93,8 @@ sc.append(dict(dur=5.0, set="kitchen", table=TABLE, ticks=[Y, 1], tick_col=[255,
   emotes=[dict(kind="?", x=BX - 150, y=540, t0=3.2, t1=3.7), dict(kind="sweat", x=BX - 190, y=680, t0=4.3)],
   cam=[{"t": 0, "zoom": 1.08, "x": 0.5, "y": 0.55}, {"t": 1.1, "dur": 0.3, "zoom": 1.15, "x": 0.58, "y": 0.45},
        {"t": 1.9, "dur": 0.4, "zoom": 1.1, "x": 0.55, "y": 0.5}, {"t": 3.6, "dur": 0.4, "zoom": 1.2, "x": 0.45, "y": 0.45}],
-  sfx=[[0.05, "pop", -8], [0.9, "rip", 0], [1.15, "hiss", 0], [2.3, "rattle", -2], [3.2, "pop", -10],
-       [4.1, "crunch", -10], [4.35, "wahwah", -8]]))
+  sfx=[[0.05, "pop", -8], [0.9, "rip", 0], [1.15, "hiss", -4], [2.3, "rattle", -2], [3.2, "pop", -10],
+       [4.1, "crunch", -8], [4.35, "wahwah", -8]]))
 
 # 3) 2050: a giant bag -- all air; flip it, one crumb falls, Grump leaps up and eats it
 k3, p3 = 1.45, 1.25
@@ -124,11 +124,11 @@ sc.append(dict(dur=6.0, set="kitchen", table=TABLE, ticks=[Y, 2], tick_col=[240,
   cam=[{"t": 0, "zoom": 1.0, "x": 0.5, "y": 0.5}, {"t": 1.1, "dur": 0.3, "zoom": 1.12, "x": 0.57, "y": 0.45},
        {"t": 2.2, "dur": 0.4, "zoom": 1.08, "x": 0.55, "y": 0.5}, {"t": 3.3, "dur": 0.2, "zoom": 1.2, "x": 0.6, "y": 0.58},
        {"t": 4.2, "dur": 0.3, "zoom": 1.15, "x": 0.52, "y": 0.45}],
-  sfx=[[0.05, "pop", -8], [1.0, "rip", 0], [1.2, "hiss", 2], [1.75, "hiss", -4], [2.6, "rattle", -2],
-       [3.35, "whoosh", -6], [3.58, "chomp", -2], [4.0, "munch", -4], [4.35, "gulp", -2], [4.3, "impact", -12], [4.7, "wahwah", -4]]))
+  sfx=[[0.05, "pop", -8], [1.0, "rip", -2], [1.2, "hiss", -5], [1.75, "hiss", -8], [2.6, "rattle", -2],
+       [3.35, "soft_whoosh", -6], [3.58, "chomp", -2], [4.0, "munch", -4], [4.35, "gulp", -2], [4.3, "impact", -12], [4.7, "wahwah", -4]]))
 
 spec = dict(title="Chips: 2000 vs 2026 vs 2050", series="Buddy vs Grump", fps=30, music={"on": True, "db": -22, "bpm": 116, "seed": 9},
-            cover_at=[2, 0.3], transition=[["whoosh", -2, -0.12], ["swish", -4, 0.0], ["impact", -14, 0.02]], scenes=sc)
+            cover_at=[2, 0.3], transition=[["soft_whoosh", -3, -0.12], ["soft_swish", -6, 0.0], ["impact", -16, 0.02]], scenes=sc)
 for s_ in sc:
     for it in s_["items"]:
         it.pop("layer", None)
