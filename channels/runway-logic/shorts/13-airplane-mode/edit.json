@@ -1,0 +1,519 @@
+{
+ "theme": "aviation",
+ "brand": "RUNWAY LOGIC",
+ "format": "short",
+ "fps": 30,
+ "voice_draft": {
+  "engine": "kokoro",
+  "voice": "am_michael",
+  "speed": 1.1
+ },
+ "music": {
+  "on": true,
+  "db": -26
+ },
+ "pad": 0.06,
+ "subtitles": true,
+ "ambient": true,
+ "max_still": 2.5,
+ "mascot": {
+  "on": false
+ },
+ "sfx_pack": "aviation",
+ "title": "Airplane Mode Is NOT Optional. Here's What Pilots Hear.",
+ "series": "Plane Secrets",
+ "length_target": [
+  0.4,
+  0.98
+ ],
+ "headline": [
+  [
+   "MODE",
+   "y"
+  ],
+  [
+   "OFF?",
+   "w"
+  ]
+ ],
+ "callout_skip": [
+  "airplane",
+  "mode"
+ ],
+ "pad_overrides": {},
+ "callouts_numeric": false,
+ "callouts": false,
+ "brand_mark": false,
+ "voice_final_override": {
+  "tempo": 1.0,
+  "gap": 0.08
+ },
+ "sub_fix": {},
+ "layout": "full",
+ "sub_style": "word",
+ "cover_at": 0.6,
+ "scenes": [
+  {
+   "id": "s01",
+   "text": "What happens if you leave airplane mode off?",
+   "visual": {
+    "type": "illo",
+    "set": "cabin",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "phone",
+      "x": 0.5,
+      "y": 0.8,
+      "live": true,
+      "s": 3.2,
+      "face": "smug",
+      "fdy": 0.24,
+      "fr": 0.009
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "mode: OFF",
+      "x": 0.5,
+      "y": 0.2,
+      "style": "item",
+      "size": 56,
+      "at": 0,
+      "rot": -5
+     }
+    ],
+    "at": [
+     "airplane"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      {
+       "t0": 0,
+       "dur": 2.4,
+       "zoom": 1.25,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s02",
+   "text": "So someone tried it. Phone on, wheels up.",
+   "visual": {
+    "type": "illo",
+    "set": "sky",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "jet",
+      "x": 0.42,
+      "y": 0.62,
+      "live": true,
+      "s": 0.85,
+      "anim": [
+       {
+        "at": null,
+        "t0": 0,
+        "to": {
+         "x": 0.56,
+         "y": 0.42
+        },
+        "dur": 2.6
+       }
+      ]
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "phone: ON",
+      "x": 0.5,
+      "y": 0.22,
+      "style": "item",
+      "size": 56,
+      "at": 1,
+      "rot": 4
+     }
+    ],
+    "at": [
+     "tried",
+     "wheels"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   },
+   "skip": "takeoff"
+  },
+  {
+   "id": "s03",
+   "text": "The phone panics, and shouts for a cell tower miles below.",
+   "visual": {
+    "type": "illo",
+    "set": "sky",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "phone",
+      "x": 0.5,
+      "y": 0.8,
+      "live": true,
+      "s": 3.2,
+      "face": "shock",
+      "fdy": 0.24,
+      "fr": 0.009,
+      "ftalk": true,
+      "flook": [
+       0,
+       1
+      ],
+      "anim": [
+       {
+        "at": 1,
+        "to": {
+         "y": 0.78
+        },
+        "dur": 0.15
+       },
+       {
+        "at": 1,
+        "delay": 0.15,
+        "to": {
+         "y": 0.8
+        },
+        "dur": 0.15
+       }
+      ]
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "hello?? tower??",
+      "x": 0.5,
+      "y": 0.2,
+      "style": "item",
+      "size": 56,
+      "at": 1,
+      "rot": -4
+     }
+    ],
+    "at": [
+     "panics",
+     "shouts"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      {
+       "at": 0,
+       "dur": 0.4,
+       "zoom": 1.3,
+       "x": 0.5,
+       "y": 0.55
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s04",
+   "text": "Up front, the pilots hear it in their headsets. Bzzz.",
+   "visual": {
+    "type": "illo",
+    "set": "cockpit",
+    "zoom": 1.0,
+    "props": [],
+    "people": [
+     {
+      "x": 0.5,
+      "look": "pilot",
+      "pose": "idle",
+      "expr": "worried",
+      "h": 0.62,
+      "base": 1.02,
+      "live": true
+     }
+    ],
+    "labels": [
+     {
+      "text": "bzzz",
+      "x": 0.42,
+      "y": 0.16,
+      "style": "item",
+      "size": 90,
+      "at": 1,
+      "rot": -8
+     },
+     {
+      "text": "bzzz",
+      "x": 0.6,
+      "y": 0.26,
+      "style": "item",
+      "size": 70,
+      "at": 1,
+      "rot": 7
+     }
+    ],
+    "at": [
+     "pilots",
+     "Bzzz"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      {
+       "t0": 0,
+       "dur": 3.0,
+       "zoom": 1.3,
+       "x": 0.5,
+       "y": 0.45
+      }
+     ]
+    }
+   },
+   "source": "reported: pilots via CBS, Fox"
+  },
+  {
+   "id": "s05",
+   "text": "The plane won't fall out of the sky.",
+   "visual": {
+    "type": "illo",
+    "set": "sky",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "jet",
+      "x": 0.44,
+      "y": 0.45,
+      "live": true,
+      "s": 0.85,
+      "anim": [
+       {
+        "at": null,
+        "t0": 0,
+        "to": {
+         "x": 0.56
+        },
+        "dur": 2.4
+       }
+      ]
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "still safe",
+      "x": 0.5,
+      "y": 0.24,
+      "style": "item",
+      "size": 56,
+      "at": 0,
+      "rot": -3
+     }
+    ],
+    "at": [
+     "won't"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   },
+   "source": "reported: experts via CBS, PopSci"
+  },
+  {
+   "id": "s06",
+   "text": "But the pilots basically said: please, stop.",
+   "visual": {
+    "type": "illo",
+    "set": "cockpit",
+    "zoom": 1.0,
+    "props": [],
+    "people": [
+     {
+      "x": 0.5,
+      "look": "pilot",
+      "pose": "idle",
+      "expr": "angry",
+      "h": 0.62,
+      "base": 1.02,
+      "live": true
+     }
+    ],
+    "labels": [
+     {
+      "text": "please. stop.",
+      "x": 0.5,
+      "y": 0.3,
+      "style": "item",
+      "size": 70,
+      "at": 0,
+      "rot": 4
+     }
+    ],
+    "at": [
+     "please"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.25,
+       "x": 0.5,
+       "y": 0.45
+      },
+      {
+       "t0": 0,
+       "dur": 2.4,
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s07",
+   "text": "And in the US, it's still against FCC rules.",
+   "visual": {
+    "type": "illo",
+    "set": "cabin",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "phone",
+      "x": 0.5,
+      "y": 0.8,
+      "live": true,
+      "s": 3.2,
+      "face": "worried",
+      "fdy": 0.24,
+      "fr": 0.009
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "FCC rule",
+      "x": 0.5,
+      "y": 0.2,
+      "style": "item",
+      "size": 56,
+      "at": 0,
+      "rot": -5
+     }
+    ],
+    "at": [
+     "against"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      {
+       "t0": 0,
+       "dur": 2.4,
+       "zoom": 1.25,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   },
+   "source": "confirmed: 47 CFR 22.925"
+  },
+  {
+   "id": "s08",
+   "text": "So flip the switch.",
+   "visual": {
+    "type": "illo",
+    "set": "cabin",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "phone",
+      "x": 0.5,
+      "y": 0.8,
+      "live": true,
+      "s": 3.2,
+      "face": "worried",
+      "fdy": 0.24,
+      "fr": 0.009,
+      "anim": [
+       {
+        "at": 0,
+        "to": {
+         "face": "happy"
+        },
+        "dur": 0.2
+       }
+      ]
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "airplane mode: ON",
+      "x": 0.5,
+      "y": 0.2,
+      "style": "item",
+      "size": 50,
+      "at": 0,
+      "rot": 3
+     }
+    ],
+    "at": [
+     "flip"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.3,
+       "x": 0.5,
+       "y": 0.55
+      },
+      {
+       "at": 0,
+       "dur": 0.8,
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

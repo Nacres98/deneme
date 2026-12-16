@@ -1,59 +1,71 @@
 1
-00:00:00,100 --> 00:00:02,320
-Your cereal box is half -air, and no,
+00:00:00,100 --> 00:00:02,060
+Your cereal box is half air, and no,
 
 2
-00:00:02,439 --> 00:00:03,160
+00:00:02,340 --> 00:00:02,960
 it's not a scam.
 
 3
-00:00:03,859 --> 00:00:05,639
-Let's fill a box right to the top.
+00:00:03,165 --> 00:00:04,945
+Let's fill a box, right to the top.
 
 4
-00:00:06,269 --> 00:00:08,089
-Problem flakes are light and lumpy.
+00:00:05,121 --> 00:00:05,621
+Problem.
 
 5
-00:00:08,679 --> 00:00:10,339
-Every truck ride shakes them down.
+00:00:05,921 --> 00:00:07,101
+Flakes are light and lumpy.
 
 6
-00:00:10,914 --> 00:00:12,614
-Now the top of the box is empty.
+00:00:07,232 --> 00:00:08,652
+Every truck ride shakes them down.
 
 7
-00:00:13,300 --> 00:00:14,820
-Fix one pack and more flakes.
+00:00:08,903 --> 00:00:10,124
+Now the top of the box is empty.
 
 8
-00:00:15,484 --> 00:00:17,864
-Problem, the bottom flakes get crushed to dust.
+00:00:10,349 --> 00:00:10,929
+Fix One.
 
 9
-00:00:18,445 --> 00:00:20,464
-And the filling machine needs room to work.
+00:00:11,329 --> 00:00:12,048
+Pack in more flakes.
 
 10
-00:00:21,054 --> 00:00:22,655
-So the empty space has a job.
+00:00:12,413 --> 00:00:12,853
+Problem.
 
 11
-00:00:23,289 --> 00:00:24,869
-The law even has a name for it
+00:00:13,113 --> 00:00:14,634
+The bottom flakes get crushed to dust.
 
 12
-00:00:24,869 --> 00:00:26,089
-— functional slack fill.
+00:00:14,897 --> 00:00:16,556
+And the filling machine needs room to work.
 
 13
-00:00:26,774 --> 00:00:29,174
-Empty space with no job, that's not allowed.
+00:00:16,730 --> 00:00:18,250
+So the empty space has a job.
 
 14
-00:00:29,835 --> 00:00:31,714
-So before you complain, give the box a
+00:00:18,416 --> 00:00:19,856
+The law even has a name for it,
 
 15
-00:00:31,714 --> 00:00:31,975
+00:00:20,155 --> 00:00:21,196
+functional slack fill.
+
+16
+00:00:21,390 --> 00:00:23,610
+Empty space with no job, that's not allowed.
+
+17
+00:00:23,801 --> 00:00:25,861
+So before you complain, give the box a
+
+18
+00:00:25,861 --> 00:00:26,061
 shake.

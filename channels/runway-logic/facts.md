@@ -152,3 +152,11 @@ No official Boeing/Airbus page was reachable from here, so every line is *report
 | Waste stays in a sealed tank under the floor (e.g. A321: 170 l); after landing a lavatory service truck connects to the waste port and drains it | reported | https://www.fzt.haw-hamburg.de/pers/Scholz/materialFS/FS-Notes-ATA38.pdf ; https://www.flightradar24.com/blog/aviation-explainer-series/airplane-toilets/ ; https://blog.klm.com/this-is-what-happens-to-your-number-two/ |
 | Until about the mid-1980s airliner toilets recirculated a blue deodorising liquid with electric pumps; vacuum toilets were first installed by Boeing in 1982 (James Kemper patent US 3,922,730, 1975) | reported | https://gizmodo.com/what-happens-when-you-flush-a-toilet-on-an-airplane-5953877 ; https://patentimages.storage.googleapis.com/d8/19/cc/5d2c609687370f/US3922730.pdf |
 | Vacuum toilets use only a small rinse of water per flush (a fraction of a gallon); water is heavy (about 8.3 lb per US gallon) | reported / physics | https://thepointsguy.com/news/how-airplane-toilets-work/ |
+
+## Airplane mode (Short 13, "Can we…?" format)
+| Fact | Label | Source |
+|---|---|---|
+| FCC rule 47 CFR 22.925: cellular phones carried aboard aircraft must not be operated while the aircraft is airborne; adopted 1991 to protect ground cellular networks from interference | confirmed (federal regulation) | https://www.ecfr.gov/current/title-47/chapter-I/subchapter-B/part-22/subpart-H/section-22.925 ; https://www.law.cornell.edu/cfr/text/47/22.925 |
+| FAA: PED use (14 CFR 91.21) is restricted so devices don't interfere with the aircraft's communication and navigation equipment | confirmed (DOT testimony) | https://www.transportation.gov/testimony/cell-phones-aircraft-nuisance-or-necessity |
+| Pilots report a buzzing/static sound in their headsets from phones searching for a signal, mostly near the runway | reported (pilot accounts) | https://www.cbsnews.com/minnesota/news/what-happens-dont-put-phone-airplane-mode ; https://www.foxnews.com/travel/pilot-goes-viral-revealing-real-reason-why-you-need-set-your-phone-airplane-mode-before-flying |
+| Experts: one phone will not bring a plane down; no known case of a phone disrupting navigation | reported | https://www.cbsnews.com/minnesota/news/what-happens-dont-put-phone-airplane-mode ; https://www.popsci.com/science/is-airplane-mode-necessary/ |

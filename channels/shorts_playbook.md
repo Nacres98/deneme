@@ -52,6 +52,11 @@ His own pages could not be opened from this container. These points come from pu
   - past scenes: `"tint": "sepia"` (works on live/camera scenes too);
   - story-engine (PTY) shots in full layout: character `"scale"` ≈ 0.68, two characters at x 0.405 / 0.595, cam zoom ≤ 1.2;
   - title: a correction with a trigger word (NEVER / NOT / NEEDS / ACTUALLY) and one specific visual detail.
+- **"Can we…?" backfire format (user feedback 2026-12-16, ref `knowledge/videos/twetsfyp_claude_method.md`):** 20–30 s,
+  50–80 words, 5–8 scenes. Hook = a naive question ("Can we just…?" / "What happens if you…?"); then "so someone tried it";
+  then the backfire (the sourced fact); then the punchline where the object reacts ("the X basically said: no thanks").
+  Objects get faces (`"face"` on a live prop); no narrator character; same full-bleed layout, word captions and chips
+  as the setup-fails format. Use it for single-fact topics; keep setup-fails for multi-step "how it's built" topics.
 - **No outro**, no "subscribe" at the end; subscribing goes in the pinned comment. The last frame cuts straight into the first.
 - **Captions** are big and centred low. On-screen text is at most 6 words at a time.
 - **Series names** make each channel recognisable:

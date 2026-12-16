@@ -450,6 +450,44 @@ def coin(p, x, y, r, label="", fill=(240, 190, 60)):
         p.d.text((cx, cy), label, font=f, fill=shade(fill, 0.45), anchor="mm")
 
 
+def obj_face(p, cx, cy, r, expr="happy", t=0.0, look=(0.0, 0.0), talk=False):
+    """Cartoon face for any object (cx, cy = face centre in px, r = eye radius in px): big white eyes, brows by mood,
+    mouth by mood; blinks every ~3 s; "talk" moves the mouth. Moods: happy, worried, shock, angry, smug, sleepy."""
+    d, ow = p.d, max(2, int(r * 0.22))
+    blink = (t % 3.1) < 0.12
+    gap = r * 1.25
+    for sx in (-1, 1):
+        ex = cx + sx * gap
+        if blink or expr == "sleepy":
+            d.line((ex - r, cy, ex + r, cy), fill=INK, width=ow)
+        else:
+            d.ellipse((ex - r, cy - r * 1.15, ex + r, cy + r * 1.15), fill=(255, 255, 255), outline=INK, width=ow)
+            pr = r * (0.32 if expr == "shock" else 0.45)
+            px, py = ex + look[0] * r * 0.4, cy + look[1] * r * 0.4
+            d.ellipse((px - pr, py - pr, px + pr, py + pr), fill=INK)
+        by_ = cy - r * 1.55
+        if expr == "angry":
+            d.line((ex + sx * r, by_ - r * 0.25, ex - sx * r * 0.7, by_ + r * 0.35), fill=INK, width=ow + 2)
+        elif expr in ("worried", "shock"):
+            d.line((ex + sx * r * 0.9, by_ + r * 0.1, ex - sx * r * 0.6, by_ - r * 0.35), fill=INK, width=ow + 2)
+        elif expr == "smug":
+            d.line((ex - r * 0.8, by_ + (r * 0.2 if sx < 0 else -r * 0.2), ex + r * 0.8, by_), fill=INK, width=ow + 2)
+    my = cy + r * 2.0
+    open_ = talk and (t * 7) % 2 < 1
+    if expr == "shock" or open_:
+        d.ellipse((cx - r * 0.55, my - r * 0.5, cx + r * 0.55, my + r * 0.7), fill=(120, 30, 40), outline=INK, width=ow)
+    elif expr in ("worried", "angry"):
+        d.arc((cx - r * 0.8, my, cx + r * 0.8, my + r * 1.1), 200, 340, fill=INK, width=ow)
+    elif expr == "smug":
+        d.arc((cx - r * 0.9, my - r * 0.8, cx + r * 0.5, my + r * 0.3), 20, 120, fill=INK, width=ow)
+    else:
+        d.arc((cx - r * 0.8, my - r * 0.9, cx + r * 0.8, my + r * 0.4), 20, 160, fill=INK, width=ow)
+    if expr == "worried":  # sweat drop
+        sx_, sy_ = cx + gap + r * 1.6, cy - r * 1.2
+        d.polygon([(sx_, sy_ - r * 0.8), (sx_ - r * 0.45, sy_ + r * 0.2), (sx_ + r * 0.45, sy_ + r * 0.2)], fill=(120, 200, 255))
+        d.ellipse((sx_ - r * 0.45, sy_ - r * 0.25, sx_ + r * 0.45, sy_ + r * 0.6), fill=(120, 200, 255))
+
+
 def prop(p, kind, x, y, s=1.0, **kw):
     """Draw a prop centred horizontally at x with its bottom at y (fractions)."""
     k = p.k * s
@@ -2326,7 +2364,12 @@ def _v_world(img, base, W, H, t, dur, v):
             a = _anim_kw(v, pr, t)
             if a.get("show", 1.0) <= 0:
                 continue
-            prop(pw, pr["kind"], a.pop("x"), a.pop("y"), a.pop("s"), **a)
+            fc = a.pop("face", None)
+            px_, py_, ps_ = a.pop("x"), a.pop("y"), a.pop("s")
+            prop(pw, pr["kind"], px_, py_, ps_, **{q: w for q, w in a.items() if q not in ("fdx", "fdy", "fr", "flook", "ftalk")})
+            if fc:  # a cartoon face on the object; fdx/fdy = offset from the prop's x/bottom (fractions of H), fr = eye size
+                obj_face(pw, pw.X(px_) + a.get("fdx", 0.0) * pw.H, pw.Y(py_) - a.get("fdy", 0.1) * pw.H, a.get("fr", 0.018) * pw.H * ps_,
+                         fc, t, tuple(a.get("flook", (0.0, 0.0))), a.get("ftalk", False))
     cam = v.get("cam", {})
     if cam.get("keys"):
         z, fx, fy = _cam_keys(v, cam["keys"], t)
