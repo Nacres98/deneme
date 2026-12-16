@@ -54,6 +54,17 @@ def face(d, cx, cy, s, expr, look=(0, 0), blink=False):
             o = -sx   # left eye points right (>), right eye points left (<)
             d.line([(x - o * er, ey - er * 0.7), (x + o * er * 0.6, ey), (x - o * er, ey + er * 0.7)], fill=INK, width=int(6 * s), joint="curve")
             continue
+        if expr == "lucky":   # half-lidded smug eyes: lower half of the eye, lid line on top, pupils to the side
+            hh = er * (1.0 if sx < 0 else 0.8)
+            d.chord((x - er, ey - hh, x + er, ey + hh), 0, 180, fill="white", outline=INK, width=int(4 * s))
+            p = 7 * s; px = x + lx; py = ey + hh * 0.45
+            d.ellipse((px - p, py - p * 0.8, px + p, py + p * 0.8), fill=INK)
+            d.line((x - er * 1.1, ey, x + er * 1.1, ey + (2 if sx < 0 else -3) * s), fill=INK, width=int(7 * s))
+            if sx < 0:   # raised, arched brow
+                d.arc((x - er * 1.2, ey - er * 3.0, x + er * 1.2, ey - er * 1.2), 200, 340, fill=INK, width=int(7 * s))
+            else:        # low brow slanting to the centre
+                d.line((x - er, ey - er * 1.0, x + er, ey - er * 1.6), fill=INK, width=int(7 * s))
+            continue
         if expr in ("sleepy", "content") or blink:
             if expr == "content":
                 d.arc((x - er, ey - er * 0.6, x + er, ey + er), 200, 340, fill=INK, width=int(6 * s))
@@ -64,6 +75,10 @@ def face(d, cx, cy, s, expr, look=(0, 0), blink=False):
             d.ellipse((x - rr, ey - rr * 1.15, x + rr, ey + rr * 1.15), fill="white", outline=INK, width=int(4 * s))
             p = (6 if expr == "shock" else 8) * s
             d.ellipse((x - p + lx, ey - p + 3 * s + ly, x + p + lx, ey + p + 3 * s + ly), fill=INK)
+        if expr == "whistle":
+            by = ey - er * 2.0
+            d.line((x - er, by, x + er, by - 2 * s), fill=INK, width=int(7 * s))
+            continue
         tilt = {"angry": -1, "smug": 0.4, "worried": 1, "sad": 1}.get(expr, 0) * sx
         by = ey - er * (1.9 if expr == "shock" else 1.6)
         d.line((x - er, by - tilt * 8 * s, x + er, by + tilt * 8 * s), fill=INK, width=int(7 * s))
@@ -74,6 +89,14 @@ def face(d, cx, cy, s, expr, look=(0, 0), blink=False):
         d.ellipse((cx - 14 * s, my - 12 * s, cx + 14 * s, my + 22 * s), fill=(120, 40, 50), outline=INK, width=int(4 * s))
     elif expr == "smug":
         d.arc((cx - 10 * s, my - 18 * s, cx + 34 * s, my + 8 * s), 20, 140, fill=INK, width=int(6 * s))
+    elif expr == "lucky":   # lopsided smirk rising to the right, with a dimple
+        pts = [(cx - 30 * s + u * 76 * s, my + 2 * s + 10 * s * math.sin(math.pi * min(1, u * 1.4)) - 30 * s * max(0, u - 0.55) ** 1.5 * 3)
+               for u in [i / 14 for i in range(15)]]
+        d.line(pts, fill=INK, width=int(7 * s), joint="curve")
+        ex_, ey_ = pts[-1]
+        d.line((ex_ - 2 * s, ey_ + 8 * s, ex_ + 8 * s, ey_ - 6 * s), fill=INK, width=int(6 * s))
+    elif expr == "whistle":  # small puckered "o", off to one side
+        d.ellipse((cx + 4 * s, my - 6 * s, cx + 24 * s, my + 14 * s), fill=(120, 40, 50), outline=INK, width=int(5 * s))
     elif expr in ("angry", "sad"):
         d.arc((cx - 22 * s, my, cx + 22 * s, my + 26 * s), 200, 340, fill=INK, width=int(6 * s))
     elif expr == "worried":
@@ -173,9 +196,34 @@ def item(img, kind, x, y, s=1.0, **kw):
         fl = kw.get("flavor", "vanilla")
         d.ellipse((x - 60 * k, y - 16 * k, x + 60 * k, y + 16 * k), fill=SCOOP[fl], outline=INK, width=int(4 * k))
     if kind == "bag":
-        return bag(img, x, y, k, kw.get("puff", 1.0), kw.get("open", 0), kw.get("rot", 0.0), kw.get("label", "CRUNCHOS"))
+        return bag(img, x, y, k, kw.get("puff", 1.0), kw.get("open", 0), kw.get("rot", 0.0), kw.get("label", "CRUNCHOS"), kw.get("full", 0))
     if kind == "chip":
         return chip(img, x, y, k, kw.get("rot", 0.0))
+    if kind == "bin":    # trash can, (x, y) = bottom centre
+        d.polygon([(x - 90 * k, y - 230 * k), (x + 90 * k, y - 230 * k), (x + 70 * k, y), (x - 70 * k, y)], fill=(120, 130, 145), outline=INK, width=int(5 * k))
+        for i in (-1, 0, 1):
+            d.line((x + i * 40 * k, y - 210 * k, x + i * 32 * k, y - 15 * k), fill=(95, 105, 120), width=int(6 * k))
+        d.ellipse((x - 96 * k, y - 250 * k, x + 96 * k, y - 212 * k), fill=(40, 44, 52), outline=INK, width=int(5 * k))
+        return
+    if kind == "paperball":
+        r = 30 * k; d.ellipse((x - r, y - r, x + r, y + r), fill=(246, 246, 240), outline=INK, width=int(4 * min(k, 1.5)))
+        for i in range(4):
+            a0 = i * 1.7 + kw.get("rot", 0) / 50
+            d.line((x + math.cos(a0) * r * 0.7, y + math.sin(a0) * r * 0.7, x + math.cos(a0 + 2) * r * 0.3, y + math.sin(a0 + 2) * r * 0.3), fill=(170, 170, 165), width=int(3 * k))
+        return
+    if kind == "bill":   # generic cartoon banknote (not a real currency design)
+        w, h = 260 * k, 120 * k
+        d.rounded_rectangle((x - w / 2, y - h / 2, x + w / 2, y + h / 2), int(10 * k), fill=(150, 210, 140), outline=INK, width=int(4 * k))
+        d.rounded_rectangle((x - w / 2 + 12 * k, y - h / 2 + 12 * k, x + w / 2 - 12 * k, y + h / 2 - 12 * k), int(8 * k), outline=(70, 140, 80), width=int(3 * k))
+        d.ellipse((x - 30 * k, y - 34 * k, x + 30 * k, y + 34 * k), fill=(120, 190, 120), outline=(70, 140, 80), width=int(3 * k))
+        f = F(40 * k)
+        for sx_ in (-1, 1):
+            d.text((x + sx_ * 85 * k, y), kw.get("text", "$10"), font=f, fill=(50, 110, 60), anchor="mm")
+        return
+    if kind == "shoe":   # Buddy's leg + shoe stepping down, (x, y) = sole centre
+        box(d, x - 70 * k, y - 600 * k, 120 * k, 560 * k, 24 * k, PANTS, 10)
+        box(d, x - 80 * k, y - 60 * k, 150 * k, 60 * k, 18 * k, SHOE, 12)
+        return
     if kind == "price":  # small tag
         d.rounded_rectangle((x - 70 * k, y - 34 * k, x + 70 * k, y + 34 * k), 12, fill="white", outline=INK, width=4)
         d.text((x, y), kw.get("text", "$1"), font=F(44 * k), fill=INK, anchor="mm")
@@ -194,9 +242,9 @@ def chip(img, x, y, k=1.0, rot=0.0):
     d.arc((x - 18 * k, y - 10 * k, x + 14 * k, y + 14 * k), 200, 320, fill=shade(CHIP, 0.8), width=max(1, int(3 * k)))
 
 
-def bag(img, x, y, k=1.0, puff=1.0, open_=0, rot=0.0, label="CRUNCHOS"):
+def bag(img, x, y, k=1.0, puff=1.0, open_=0, rot=0.0, label="CRUNCHOS", full=0):
     """Our own snack bag, centred on (x, y). puff 1 = fat pillow of air, 0 = flat and wrinkled; open_ tears the top."""
-    w, h = 250 * k * (0.78 + 0.22 * min(puff, 1.3)), 330 * k * (0.88 + 0.12 * min(puff, 1.3)); pad = int(90 * k)
+    w, h = 250 * k * (0.78 + 0.22 * min(puff, 1.3)), 330 * k * (0.88 + 0.12 * min(puff, 1.3)); pad = int(90 * k + (60 * k if full else 0))
     L = Image.new("RGBA", (int(w + 2 * pad), int(h + 2 * pad)), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
     cx, cy = L.width / 2, L.height / 2; bulge = (puff - 0.45) * 60 * k
     side = lambda sx: [(cx + sx * (w / 2 + bulge * math.sin(math.pi * u)) + (0 if puff > 0.5 else sx * 8 * k * math.sin(u * 19)),
@@ -223,6 +271,9 @@ def bag(img, x, y, k=1.0, puff=1.0, open_=0, rot=0.0, label="CRUNCHOS"):
         f = F(f.size - 2)
     d.text((cx, by), label, font=f, fill=(220, 40, 40), anchor="mm", stroke_width=int(3 * k), stroke_fill=INK)
     chip(L, cx - w * 0.1, cy + h * 0.22, 1.2 * k, 10); chip(L, cx + w * 0.16, cy + h * 0.25, 1.0 * k, 70)
+    for i in range(int(full)):   # chips heaped above the open top
+        row = i // 5; col = i % 5
+        chip(L, cx - w * 0.36 + col * w * 0.18 + (row % 2) * w * 0.09, cy - h / 2 + 6 * k - row * 26 * k - (col % 2) * 8 * k, 1.05 * k, i * 47)
     if puff < 0.5:   # wrinkles
         for i in range(5):
             xx = cx - w * 0.35 + i * w * 0.17
@@ -275,6 +326,12 @@ def emote(img, kind, x, y, s=1.0, a=1.0):
             ra = math.radians(i * 47 + 10); rr = (40 + 50 * a) * s
             cx, cy = x + math.cos(ra) * rr, y + math.sin(ra) * rr * 0.7
             d.ellipse((cx - 9 * s, cy - 9 * s, cx + 9 * s, cy + 9 * s), fill=(250, 240, 210) if i % 2 else (250, 160, 180), outline=INK, width=3)
+    elif kind == "notes":   # whistling: two music notes drifting up
+        for i, (dx, dy) in enumerate([(0, 0), (60, -50)]):
+            nx, ny = x + dx * s, y + dy * s - 20 * a * s
+            d.ellipse((nx - 16 * s, ny - 11 * s, nx + 16 * s, ny + 11 * s), fill=INK)
+            d.line((nx + 14 * s, ny, nx + 14 * s, ny - 60 * s), fill=INK, width=int(6 * s))
+            d.line((nx + 14 * s, ny - 60 * s, nx + 36 * s, ny - 44 * s), fill=INK, width=int(6 * s))
     elif kind in ("!", "?", "!?", "..."):
         f = F(110 * s)
         d.text((x, y), kind, font=f, fill=(255, 214, 64), anchor="mm", stroke_width=int(9 * s), stroke_fill=INK)

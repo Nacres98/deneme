@@ -14,6 +14,12 @@
    "status": "made 02-chips-years"
   },
   {
+   "slug": "lucky",
+   "title": "When I'm Lucky",
+   "note": "montage from a panel reference: 4 lucky moments, wide → close-up → smug face; ends with Grump side-eye",
+   "status": "made 03-lucky"
+  },
+  {
    "slug": "pizza-night",
    "title": "Pizza: Expectation vs Reality",
    "note": "expectation: perfect cheese pull; reality: Grump took every slice but the crust"
@@ -52,6 +58,11 @@
    "slug": "cereal-years",
    "title": "Cereal Box: 2000 vs 2026 vs 2050",
    "note": "era ladder variant: box gets taller, bowl gets fewer flakes; 2050 Grump is the toy inside"
+  },
+  {
+   "slug": "unlucky",
+   "title": "When I'm Unlucky",
+   "note": "mirror of 03-lucky: empty bag, scoop falls off, ball misses, Grump finds the note"
   }
  ]
 }

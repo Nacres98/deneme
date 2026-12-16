@@ -130,17 +130,22 @@ def _rattle():  # shaking a bag: a few soft rustles
     return out
 
 
+def _step():    # soft footstep: low muffled tap
+    n = int(audio.SR * 0.12); t = np.arange(n) / audio.SR
+    return (audio.lowpass(_noise(n, 12), 700) * np.exp(-t * 45) * 1.5 + np.sin(2 * np.pi * 90 * t) * np.exp(-t * 50) * 0.5).astype(np.float32)
+
+
 def _norm(f):
     return lambda: (lambda x: (x / (np.abs(x).max() + 1e-9) * 0.9).astype(np.float32))(f())
 
 
-for _f in ("_chomp", "_crunch", "_slurp", "_clank", "_brrr", "_rip", "_hiss", "_rattle"):
+for _f in ("_chomp", "_crunch", "_slurp", "_clank", "_brrr", "_rip", "_hiss", "_rattle", "_step"):
     globals()[_f] = _norm(globals()[_f])
 _munch = _norm(_munch)
 _soft = lambda name: (lambda: _norm(lambda: _band(audio.SFX[name](), 120, 2800))())
 audio.SFX.update({"soft_whoosh": _soft("whoosh"), "soft_swish": _soft("swish")})
 audio.SFX.update({"plop": _plop, "burp": _burp, "ding": _ding, "chomp": _chomp, "crunch": _crunch, "munch": _munch,
-                  "slurp": _slurp, "gulp": _gulp, "rip": _rip, "hiss": _hiss, "rattle": _rattle, "clank": _clank, "brrr": _brrr, "wahwah": _wahwah})
+                  "slurp": _slurp, "gulp": _gulp, "rip": _rip, "hiss": _hiss, "rattle": _rattle, "step": _step, "clank": _clank, "brrr": _brrr, "wahwah": _wahwah})
 
 
 def ease(u):
@@ -254,7 +259,7 @@ def frame(sc, t, cache):
     if sc.get("ticks"):
         draw.caption_ticks(img, sc["ticks"][0], sc["ticks"][1], on_col=sc.get("tick_col", (90, 230, 100)))
     if sc.get("caption"):
-        draw.caption(img, sc["caption"])
+        draw.caption(img, sc["caption"], y=sc.get("caption_y", 380), size=sc.get("caption_size", 78))
     return img
 
 
@@ -263,6 +268,10 @@ def main():
     a = ap.parse_args(); proj = Path(a.project).resolve(); spec = json.loads((proj / "skit.json").read_text())
     (proj / "build").mkdir(exist_ok=True); fps = spec.get("fps", 30); cache = {}
     scenes = spec["scenes"]; total = sum(s["dur"] for s in scenes)
+    for sc in scenes:   # spec-level "caption" (+ caption_y/size) applies to every scene unless the scene sets its own
+        for k_ in ("caption", "caption_y", "caption_size"):
+            if k_ in spec and k_ not in sc:
+                sc[k_] = spec[k_]
     print(f"[skit] {len(scenes)} scenes, {total:.1f}s")
     if a.still:
         sd = proj / "build" / "stills"; sd.mkdir(exist_ok=True)
@@ -273,7 +282,7 @@ def main():
     sfx, t0 = [], 0.0
     for i, sc in enumerate(scenes):
         if i:   # scene transition sounds; skit.json "transition": [[name, gain_db, offset_s], ...]
-            for e in spec.get("transition", [["swish", -14]]):
+            for e in sc.get("tr", spec.get("transition", [["swish", -14]])):   # per-scene "tr": [] = plain hard cut
                 sfx.append((t0 + (e[2] if len(e) > 2 else 0.01), e[0], e[1]))
         sfx += [(t0 + e[0], e[1], e[2] if len(e) > 2 else -8) for e in sc.get("sfx", [])]
         t0 += sc["dur"]
@@ -282,7 +291,13 @@ def main():
     if lines:
         vo = announce(proj, lines, total)
     m = spec.get("music", {})
-    bed = audio.music_bed(total, bpm=m.get("bpm", 120), seed=m.get("seed", 7)) if m.get("on", True) else None
+    if not m.get("on", True):
+        bed = None
+    elif m.get("style"):
+        from tools.skit import music as skit_music
+        bed = skit_music.STYLES[m["style"]](total, bpm=m.get("bpm", 103), seed=m.get("seed", 11))
+    else:
+        bed = audio.music_bed(total, bpm=m.get("bpm", 120), seed=m.get("seed", 7))
     mixed = audio.mix(total, vo, sfx, bed, music_db=m.get("db", -20), sfx_db=-6, duck_db=-8 if lines else 0)
     wav = proj / "build" / "mix.wav"; audio.write_wav(wav, mixed)
     out = proj / "build" / "short.mp4"

@@ -137,6 +137,10 @@ The idea banks are in `channels/<slug>/shorts_ideas.json`. The panel's "Sırada"
 - **Each rung = say → try → goes wrong** (user rule 2026-12-16, ref Steak $1 vs $1M): the announcer says the price, Buddy
   tries to eat/use it, it goes wrong in a funny way (falls, brain freeze, hits gold, Grump steals it), with eating SFX behind
   (slurp, chomp, munch, crunch, gulp, clank, brrr, burp, sad trombone) and a comic SFX word (PLOP, CHOMP, CLANK!).
+- **Montage** (panel reference 2026-12-16 "When I'm Lucky", studied only): one fixed caption on top (spec `caption`),
+  4 moments × 3 hard-cut shots (wide action 1.3 s → close-up of the thing 0.9–1.1 s → face close-up 1.3–1.9 s, slow push-in);
+  no whooshes (scene `tr: []`), diegetic SFX only, the beat carries it (`music.style: "boombap"`, ~103 BPM, original).
+  Faces: `lucky` (half-lidded smirk, one brow up), `whistle` (+ `notes` emote). Last moment = Grump twist. First: `03-lucky`.
 - **Sound = clear but calm** (user rule 2026-12-16, after Chips v1 "crunch was tiring"): SFX are band-limited (`_band`,
   ~150–3000 Hz; <10 % energy above 4 kHz), no piercing crackle or hiss; transitions use `soft_whoosh`/`soft_swish` and stay
   ~12 dB over the bed so they are noticed, not harsh. Check with the >4 kHz share per SFX before sending.

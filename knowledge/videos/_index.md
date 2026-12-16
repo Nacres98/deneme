@@ -3,3 +3,4 @@
 - ref3_graphics_evolution: initial analysis 17 Nov 2026, see reference/analysis/ref3_graphics_evolution/report.md
 - ig_dopamin_reel: Instagram promo reel, 16 Dec 2026: stake → big question → twist → numbered steps, progress bar + meter; see knowledge/videos/ig_dopamin_reel.md
 - panel_c4478ce0 (Oreo 2000 vs 2026 vs 2050, user upload via panel), 16 Dec 2026: era ladder skit, wordless + year labels; adapted as Boxhead Buddy 02-chips-years; see reference/analysis/panel_c4478ce0/report.md
+- panel_7e6f74ba (When I'm Lucky, user upload via panel), 16 Dec 2026: montage skit, 4 moments × wide/close/smug-face, lo-fi beat, hard cuts; adapted as Boxhead Buddy 03-lucky; see reference/analysis/panel_7e6f74ba/report.md
