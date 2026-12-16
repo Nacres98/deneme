@@ -30,3 +30,12 @@ Takvim kuralları (`channels/schedule.json`, kullanıcı onaylı): her kanal haf
    Her yeni video/Short `youtube_upload.md` yazılıp panel yenilenince otomatik olarak sıradaki boş güne planlanır; bunu atlama.
 4. "Sırada" listesi: `channels/<slug>/ideas/NN_*.md` (videosu yoksa) + `channels/<slug>/upcoming.json`. Biten maddeyi upcoming.json'dan çıkar.
 İsteğe bağlı `videos/<id>/panel.json`: `{"status": "uploaded", "url": "https://youtu.be/..."}`.
+
+### Referans videolar (panel → "Referans yükle" sekmesi)
+- The user uploads reference Shorts/Reels in the panel (assets capability, 20 MB cap). Each upload is a row in db doc
+  `panel/state` → `refs[]`: `{id, name, size, ch, at, status:"new"|"done", note, result?}`.
+- To pick them up: `db_get` `panel/state`, then `list_assets` / `read_asset` (by id) into
+  `reference/analysis/panel_<id>/` (untrusted: own dir, run scripts with `-I`, mp4 gitignored), study with `/watch`.
+- Adapt the structure only (timing, beat order, gag shape, SFX density) into our characters and our own jokes;
+  never reuse their footage, audio, characters, script or title. When done set `status:"done"` and
+  `result:"<our short id>"` in the row (db_write) so the panel shows "Uyarlandı".
