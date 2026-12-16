@@ -1,0 +1,12 @@
+{
+ "channel_name": "Boxhead Buddy",
+ "handle": "@BoxheadBuddy",
+ "theme": "blocky",
+ "format": "wordless skit Shorts (no narration, no voice cost)",
+ "renderer": "python3 -m tools.skit.render channels/boxhead-buddy/shorts/<id>",
+ "characters": {
+  "buddy": "Buddy: our own blocky hero, cube head (warm white), orange hoodie, navy pants, big brows. Original design, NOT Roblox's Noob or Minecraft's Steve.",
+  "grump": "Grump: a small blocky green frog with heavy lids; steals food, never smiles."
+ },
+ "replaces": "anchor-logic (user choice 2026-12-16; Anchor Logic files kept as they are, nothing produced)"
+}

@@ -1,8 +1,8 @@
 {
- "_note": "Upload plan shown in the panel (Takvim). Shorts-only since 2026-12-15. Since 2026-12-15 (frequency research): 4 Shorts a week per channel on short_weekdays (Mon, Wed, Fri, Sun) at short_et (US Eastern; the panel shows Turkey time, DST handled). weekday: 0=Mon ... 6=Sun. Raise to 5-7 a week only when the buffer of finished Shorts is at least one week and hooks hold (see shorts_playbook.md §5).",
+ "_note": "Upload plan shown in the panel (Takvim). Shorts-only since 2026-12-15. Since 2026-12-15 (frequency research): 4 Shorts a week per channel on short_weekdays (Mon, Wed, Fri, Sun) at short_et (US Eastern; the panel shows Turkey time, DST handled). weekday: 0=Mon ... 6=Sun. Raise to 5-7 a week only when the buffer of finished Shorts is at least one week and hooks hold (see shorts_playbook.md \u00a75).",
  "start": "2026-12-08",
  "channels": {
-  "anchor-logic": {
+  "boxhead-buddy": {
    "long_weekdays": [],
    "long_et": "15:00",
    "short_et": "12:00",
@@ -39,10 +39,10 @@
   }
  },
  "why": [
-  "2026-12-15 (araştırma sonrası): üç kanal da yalnız Shorts; her kanal haftada 4 Short (Pazartesi, Çarşamba, Cuma, Pazar). YouTube'un Shorts ekibi sayının değil kalitenin önemli olduğunu söylüyor; büyüyen Shorts kanalları ortalama haftada ~5 paylaşıyor. Elde en az 1 haftalık hazır Short birikince ve kancalar tutunca 5'e, sonra her güne çıkılır.",
-  "Saatler ABD öğle arası (Doğu 11:00–13:00): ABD izleyicisi telefonda en aktifken yayına girer, ilk saatlerdeki Shorts akışı testi bu kitleyle yapılır.",
-  "Üç kanal farklı saatlerde yayınlar (Plot Twist You 11:00, Behind The Price 12:00, Runway Logic 13:00 ET), böylece aynı anda çakışmazlar.",
-  "İlk 1–2 saatte 'Görüntülendi / Kaydırıp geçti' oranına bak (YouTube Studio → Shorts). Oran düşükse kanca kötüdür: aynı fikri yeni bir ilk saniyeyle yeniden yap.",
-  "YouTube Studio'da Short'u önceden yükleyip 'Planla' ile bu saate kurabilirsin; Studio saati kendi saat diliminde (TR) gösterir."
+  "2026-12-15 (ara\u015ft\u0131rma sonras\u0131): \u00fc\u00e7 kanal da yaln\u0131z Shorts; her kanal haftada 4 Short (Pazartesi, \u00c7ar\u015famba, Cuma, Pazar). YouTube'un Shorts ekibi say\u0131n\u0131n de\u011fil kalitenin \u00f6nemli oldu\u011funu s\u00f6yl\u00fcyor; b\u00fcy\u00fcyen Shorts kanallar\u0131 ortalama haftada ~5 payla\u015f\u0131yor. Elde en az 1 haftal\u0131k haz\u0131r Short birikince ve kancalar tutunca 5'e, sonra her g\u00fcne \u00e7\u0131k\u0131l\u0131r.",
+  "Saatler ABD \u00f6\u011fle aras\u0131 (Do\u011fu 11:00\u201313:00): ABD izleyicisi telefonda en aktifken yay\u0131na girer, ilk saatlerdeki Shorts ak\u0131\u015f\u0131 testi bu kitleyle yap\u0131l\u0131r.",
+  "\u00dc\u00e7 kanal farkl\u0131 saatlerde yay\u0131nlar (Plot Twist You 11:00, Behind The Price 12:00, Runway Logic 13:00 ET), b\u00f6ylece ayn\u0131 anda \u00e7ak\u0131\u015fmazlar.",
+  "\u0130lk 1\u20132 saatte 'G\u00f6r\u00fcnt\u00fclendi / Kayd\u0131r\u0131p ge\u00e7ti' oran\u0131na bak (YouTube Studio \u2192 Shorts). Oran d\u00fc\u015f\u00fckse kanca k\u00f6t\u00fcd\u00fcr: ayn\u0131 fikri yeni bir ilk saniyeyle yeniden yap.",
+  "YouTube Studio'da Short'u \u00f6nceden y\u00fckleyip 'Planla' ile bu saate kurabilirsin; Studio saati kendi saat diliminde (TR) g\u00f6sterir."
  ]
 }

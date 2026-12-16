@@ -1,0 +1,160 @@
+#!/usr/bin/env python3
+"""Wordless skit Shorts (Boxhead Buddy): skit.json -> build/short.mp4, cover.jpg.
+
+    python3 -m tools.skit.render channels/boxhead-buddy/shorts/<id> [--still]
+
+skit.json: {"title", "music": {"on", "db"}, "scenes": [{"dur": s, "set": "kitchen|room|outside", "table": y|null,
+  "cam": [{"t": 0, "zoom": 1, "x": .5, "y": .5}, {"t": 1.2, "zoom": 1.2, ...}],
+  "ticks": [["$1","$100","$1K","$1M"], 0] | "caption": "text",
+  "actors": [{"kind": "buddy|frog", "x", "base", "s", <param>..., "keys": [{"t": s, "dur": s, <param>: v}]}],
+  "items": [{"kind": "cone|scoop|splat|price", "x", "y", "s", ..., "keys": [...] }],
+  "emotes": [{"kind": "sweat|anger|sparkle|!|?", "x", "y", "t0", "t1"}],
+  "sfx": [[t, "pop|whoosh|impact|coin|chime|plop|burp|ding", gain_db]]}]}
+Numeric params ease between keys; any other value (expr, hold) switches at the key's t. "on": actor attached to item."""
+import argparse, json, math, subprocess, sys
+from pathlib import Path
+import numpy as np
+from PIL import Image
+
+ROOT = Path(__file__).resolve().parents[2]; sys.path.insert(0, str(ROOT))
+from tools.shorts import audio  # noqa: E402
+from tools.explainer import render as _r  # noqa: E402  (registers extra SFX: swish, coin, chime...)
+from tools.explainer import music  # noqa: E402
+from tools.skit import draw  # noqa: E402
+
+W, H = 1080, 1920
+
+
+def _plop():
+    t = np.linspace(0, 0.16, int(audio.SR * 0.16), False)
+    f = 420 * np.exp(-t * 14)
+    return (np.sin(2 * np.pi * np.cumsum(f) / audio.SR) * np.exp(-t * 22)).astype(np.float32) * 0.9
+
+
+def _burp():
+    n = int(audio.SR * 0.45); t = np.arange(n) / audio.SR
+    f = 95 - 30 * t
+    x = np.sin(2 * np.pi * np.cumsum(f) / audio.SR) * (1 + 0.6 * np.sin(2 * np.pi * 23 * t))
+    x = np.tanh(x * 2.5) * np.minimum(1, t * 30) * np.exp(-t * 3)
+    return (x * 0.7).astype(np.float32)
+
+
+def _ding():
+    t = np.linspace(0, 0.8, int(audio.SR * 0.8), False)
+    return ((np.sin(2 * np.pi * 1318 * t) + 0.5 * np.sin(2 * np.pi * 2637 * t)) * np.exp(-t * 5) * 0.5).astype(np.float32)
+
+
+audio.SFX.update({"plop": _plop, "burp": _burp, "ding": _ding})
+
+
+def ease(u):
+    u = min(1, max(0, u)); return u * u * (3 - 2 * u)
+
+
+def state(base, keys, t):
+    """Apply keyframes up to time t: numbers ease over 'dur' from their previous value, others switch."""
+    st = dict(base)
+    for k in sorted(keys or [], key=lambda k: k["t"]):
+        if t < k["t"]:
+            break
+        u = ease((t - k["t"]) / k["dur"]) if k.get("dur") else 1.0
+        for p, v in k.items():
+            if p in ("t", "dur"):
+                continue
+            if isinstance(v, (int, float)) and isinstance(st.get(p), (int, float)) and not isinstance(v, bool):
+                st[p] = st[p] + (v - st[p]) * u
+            elif isinstance(v, list) and isinstance(st.get(p), list) and all(isinstance(a, (int, float)) for a in v + st[p]):
+                st[p] = [a + (b - a) * u for a, b in zip(st[p], v)]
+            else:
+                st[p] = v
+    return st
+
+
+def cam_at(cam, t):
+    if not cam:
+        return 1.0, 0.5, 0.5
+    st = state({"zoom": cam[0].get("zoom", 1), "x": cam[0].get("x", .5), "y": cam[0].get("y", .5)},
+               [dict(k, dur=k.get("dur", 0.4)) for k in cam[1:]], t)
+    return st["zoom"], st["x"], st["y"]
+
+
+def frame(sc, t, cache):
+    key = (id(sc), "bg")
+    if key not in cache:
+        bg = Image.new("RGBA", (W, H)); draw.set_room(bg, sc.get("set", "kitchen")); cache[key] = bg
+    img = cache[key].copy()
+    items = [state(dict(it), it.get("keys"), t) for it in sc.get("items", [])]
+    behind = [it for it in items if it.get("layer") == "back"]
+    for it in behind:
+        if it.get("show", 1):
+            draw.item(img, it["kind"], it["x"], it["y"], it.get("s", 1), **{k: v for k, v in it.items() if k not in ("kind", "x", "y", "s", "keys", "layer", "show")})
+    for a in sc.get("actors", []):
+        st = state(a, a.get("keys"), t)
+        if not st.get("show", 1):
+            continue
+        blink = (t % 2.7) < 0.09 and st.get("expr") not in ("shock",)
+        if st["kind"] == "buddy":
+            hold = st.get("hold")
+            draw.buddy(img, st["x"], st["base"] + 6 * math.sin(t * 3.1) * st.get("idle", 1), st.get("s", 1), st.get("expr", "happy"), st.get("al", 0), st.get("ar", 0),
+                       tuple(st.get("look", (0, 0))), blink, st.get("hop", 0), st.get("legs", True), (hold[0], hold[1]) if hold else None, t)
+        else:
+            draw.frog(img, st["x"], st["base"], st.get("s", 1), st.get("expr", "grump"), tuple(st.get("look", (0, 0))), st.get("hop", 0), st.get("mouth", 0))
+    if sc.get("table") is not None:
+        draw.table(img, sc["table"])
+    for it in items:
+        if it.get("layer") != "back" and it.get("show", 1):
+            draw.item(img, it["kind"], it["x"], it["y"], it.get("s", 1), **{k: v for k, v in it.items() if k not in ("kind", "x", "y", "s", "keys", "layer", "show")})
+    for e in sc.get("emotes", []):
+        if e.get("t0", 0) <= t <= e.get("t1", 99):
+            a = ease((t - e.get("t0", 0)) / 0.15)
+            draw.emote(img, e["kind"], e["x"], e["y"] - 10 * math.sin(t * 6), e.get("s", 1) * (0.6 + 0.4 * a), a)
+    z, cx, cy = cam_at(sc.get("cam"), t)
+    if z != 1.0:
+        w, h = W / z, H / z; x0 = min(max(0, cx * W - w / 2), W - w); y0 = min(max(0, cy * H - h / 2), H - h)
+        img = img.resize((W, H), Image.LANCZOS, box=(x0, y0, x0 + w, y0 + h))
+    if sc.get("ticks"):
+        draw.caption_ticks(img, sc["ticks"][0], sc["ticks"][1])
+    if sc.get("caption"):
+        draw.caption(img, sc["caption"])
+    return img
+
+
+def main():
+    ap = argparse.ArgumentParser(); ap.add_argument("project"); ap.add_argument("--still", action="store_true")
+    a = ap.parse_args(); proj = Path(a.project).resolve(); spec = json.loads((proj / "skit.json").read_text())
+    (proj / "build").mkdir(exist_ok=True); fps = spec.get("fps", 30); cache = {}
+    scenes = spec["scenes"]; total = sum(s["dur"] for s in scenes)
+    print(f"[skit] {len(scenes)} scenes, {total:.1f}s")
+    if a.still:
+        sd = proj / "build" / "stills"; sd.mkdir(exist_ok=True)
+        for i, sc in enumerate(scenes):
+            for j, u in enumerate((0.15, 0.55, 0.95)):
+                frame(sc, sc["dur"] * u, cache).convert("RGB").save(sd / f"s{i + 1:02d}_{j}.jpg", quality=85)
+        print("[still]", sd); return
+    sfx, t0 = [], 0.0
+    for i, sc in enumerate(scenes):
+        if i:
+            sfx.append((t0 + 0.01, "swish", -14))
+        sfx += [(t0 + e[0], e[1], e[2] if len(e) > 2 else -8) for e in sc.get("sfx", [])]
+        t0 += sc["dur"]
+    m = spec.get("music", {})
+    bed = audio.music_bed(total, bpm=m.get("bpm", 120), seed=m.get("seed", 7)) if m.get("on", True) else None
+    mixed = audio.mix(total, np.zeros(int(total * audio.SR), np.float32), sfx, bed, music_db=m.get("db", -20), sfx_db=-6, duck_db=0)
+    wav = proj / "build" / "mix.wav"; audio.write_wav(wav, mixed)
+    out = proj / "build" / "short.mp4"
+    ff = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(fps), "-i", "-",
+                           "-i", str(wav), "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k",
+                           "-shortest", "-movflags", "+faststart", str(out)], stdin=subprocess.PIPE)
+    cover_at = spec.get("cover_at", [len(scenes) - 1, 0.6])
+    for i, sc in enumerate(scenes):
+        for f in range(int(round(sc["dur"] * fps))):
+            img = frame(sc, f / fps, cache)
+            if i == cover_at[0] and f == int(sc["dur"] * cover_at[1] * fps):
+                img.convert("RGB").save(proj / "build" / "cover.jpg", quality=92)
+            ff.stdin.write(img.convert("RGB").tobytes())
+        print(f"[render] scene {i + 1} {sc['dur']:.1f}s", flush=True)
+    ff.stdin.close(); ff.wait(); print("[done]", out)
+
+
+if __name__ == "__main__":
+    main()

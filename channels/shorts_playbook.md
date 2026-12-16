@@ -82,7 +82,8 @@ His own pages could not be opened from this container. These points come from pu
 - **Captions** are big and centred low. On-screen text is at most 6 words at a time.
 - **Series names** make each channel recognisable:
   - Runway Logic: **"Plane Secrets"**
-  - Anchor Logic: **"Sea Secrets"** (Behind The Price archived 2026-12-16)
+  - Boxhead Buddy: **"Buddy vs Grump"** (wordless skits; replaced Anchor Logic 2026-12-16, see §Skits)
+  - Anchor Logic: **"Sea Secrets"** (paused 2026-12-16: files kept, nothing produced; Behind The Price archived)
   - Plot Twist You: **"What If YOU…"**
 - **Titles** are ≤ 60 characters: the question itself, plus one hashtag in the description (`#shorts` is not needed).
 - **Facts (RL and Anchor Logic):** only from the channel's `facts.md` with an official link, labelled confirmed / reported / our math. Every idea marked *(verify)* is sourced before it is scripted.
@@ -125,3 +126,14 @@ The idea banks are in `channels/<slug>/shorts_ideas.json`. The panel's "Sırada"
 - [LADbible on Jack Craig's Shorts channel](https://ladbible.com/entertainment/youtube/jack-craig-youtube-shorts-earnings-409207-20250115)
 - [Review of "I BLEW UP a YouTube Channel in 24 Hours with AI"](https://income-reality-check.pages.dev/a/i-blew-up-a-youtube-channel-in-24-hours-with-ai/)
 - [Modern Creator summary: "I Blew Up a Beginner's YouTube Channel in 7 Days"](https://moderncreator.app/2026-09-04-jack-craig-i-blew-up-a-beginner-s-youtube-channel-in-7-days) (summary text only)
+
+
+## Skits (Boxhead Buddy, user choice 2026-12-16, style reference: @capybluh, studied only)
+- **Wordless** 10–20 s comedy: no narration, the joke is in poses, faces, timing and SFX. Renderer `tools/skit/` (skit.json).
+- **Own characters only:** Buddy (cube head, orange hoodie, navy pants) and Grump (blocky green frog). Never Roblox's Noob,
+  Minecraft's Steve, GTA or any game's characters, logos or names; no "GTA 6" bait titles. Never copy another channel's skit;
+  use common formats ($1 vs $1M, expectation vs reality, kid vs adult, then vs now) with our own jokes.
+- **Shape:** a ladder or contrast the eye reads in 1 s (top caption ticks, the current one big and green) → each beat escalates
+  → the last beat flips it (Grump wins, or the cheap one was better) → hard cut back to beat 1 (loop).
+- **Timing:** 2–3 s per beat, a reaction (face + emote + SFX) in every beat, camera punch-in on the payoff.
+- Upload sheet as usual; no facts needed, but no real brands, no food waste jokes that look like real waste of real products.
