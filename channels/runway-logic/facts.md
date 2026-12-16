@@ -160,3 +160,24 @@ No official Boeing/Airbus page was reachable from here, so every line is *report
 | FAA: PED use (14 CFR 91.21) is restricted so devices don't interfere with the aircraft's communication and navigation equipment | confirmed (DOT testimony) | https://www.transportation.gov/testimony/cell-phones-aircraft-nuisance-or-necessity |
 | Pilots report a buzzing/static sound in their headsets from phones searching for a signal, mostly near the runway | reported (pilot accounts) | https://www.cbsnews.com/minnesota/news/what-happens-dont-put-phone-airplane-mode ; https://www.foxnews.com/travel/pilot-goes-viral-revealing-real-reason-why-you-need-set-your-phone-airplane-mode-before-flying |
 | Experts: one phone will not bring a plane down; no known case of a phone disrupting navigation | reported | https://www.cbsnews.com/minnesota/news/what-happens-dont-put-phone-airplane-mode ; https://www.popsci.com/science/is-airplane-mode-necessary/ |
+
+## Lightning (Short 14, "Can we…?" format)
+| Fact | Label | Source |
+|---|---|---|
+| Commercial passenger planes are struck by lightning about once or twice a year on average | reported (NWS / FAA estimate, read via search) | https://www.weather.gov/safety/lightning-planes ; https://avweb.com/flight-safety/risk-management/dont-fear-the-light-respect-it/ |
+| The strike usually attaches at a tip (nose, wing tip), the current travels along the conductive outer skin and leaves from another tip (tail); the cabin is shielded | reported | https://www.weather.gov/safety/lightning-planes ; https://livescience.com/32638-do-planes-get-struck-by-lightning.html ; https://time.com/4910412/plane-struck-lightning-safety |
+| Airliners are certified to withstand lightning (FAA lightning protection rule, 14 CFR 25.581) | confirmed (federal regulation) | https://www.ecfr.gov/current/title-14/section-25.581 |
+
+## Plane door mid-flight (Short 15)
+| Fact | Label | Source |
+|---|---|---|
+| At cruise the cabin is pressurized to roughly 8 psi above the outside air | reported | https://businessinsider.nl/why-plane-doors-cant-open-mid-flight-2020-2/ ; https://fortune.com/2017/07/25/can-airplane-doors-open-mid-flight/ |
+| Most airliner doors are "plug" doors, bigger than their frame, so cabin pressure pushes them shut; you'd have to pull them inward first | reported | https://www.travelpulse.com/news/airlines-airports/why-an-airplane-door-won-t-open-in-mid-flight ; https://www.livescience.com/59750-can-you-open-plane-door-midflight.html |
+| Force on a ~6 ft × 3 ft door at 8 psi: 72 in × 36 in = 2,592 in² × 8 ≈ 20,700 lb (pilots quote "20,000+ lb") | our math / reported | our math ; https://smartertravel.com/?p=447938 |
+
+## Bird strikes and engines (Short 16)
+| Fact | Label | Source |
+|---|---|---|
+| FAA rule 14 CFR 33.76: to be certified, turbine engines must pass bird ingestion tests at takeoff power (large single bird: no fire, no uncontained failure, safe shutdown allowed; medium flocking birds: must keep producing thrust) | confirmed (federal regulation) | https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-33/subpart-E/section-33.76 |
+| The FAA guidance (AC 33.76-1B) covers how the birds are launched into the running engine; artificial birds may be used | confirmed (FAA advisory circular) | https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_33.76-1B.pdf |
+| 2023 rule added another flocking-bird test at climb conditions | confirmed (Federal Register) | https://public-inspection.federalregister.gov/2023-06413.pdf |

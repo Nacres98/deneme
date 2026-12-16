@@ -1,0 +1,65 @@
+{
+ "id": "bird-engine",
+ "title": "Engineers Shoot Birds Into Jet Engines. On Purpose.",
+ "format": "can-we",
+ "signal": [
+  "https://www.youtube.com/shorts/WsPWYuqGvCM",
+  "https://www.youtube.com/shorts/Ea2F1d3DLUs"
+ ],
+ "hook": "Can a jet engine survive eating a bird?",
+ "beats": [
+  {
+   "text": "Can a jet engine survive eating a bird?",
+   "visual": "engine with a face looks at a bird with a face"
+  },
+  {
+   "text": "Engineers had to find out. So they tried it, on purpose.",
+   "visual": "test rig, chip 'test day'",
+   "fact": 0
+  },
+  {
+   "text": "They fire test birds into a running engine at full power.",
+   "visual": "cannon launches bird into engine",
+   "fact": 1
+  },
+  {
+   "text": "A small flock? The engine must keep pushing.",
+   "visual": "several birds, engine face determined, thrust arrows",
+   "fact": 0
+  },
+  {
+   "text": "One big bird? It may shut down, but no fire, no flying parts.",
+   "visual": "big bird, engine face shock, safe shutdown label",
+   "fact": 0
+  },
+  {
+   "text": "No pass, no plane.",
+   "visual": "stamp 'certified' on the engine",
+   "fact": 0
+  },
+  {
+   "text": "The engine basically said: I'm not hungry anymore.",
+   "visual": "engine face sick, burps a feather; loop to hook"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "14 CFR 33.76 bird ingestion tests at takeoff power",
+   "label": "confirmed",
+   "url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-33/subpart-E/section-33.76"
+  },
+  {
+   "claim": "AC 33.76-1B: how birds are launched; artificial birds allowed",
+   "label": "confirmed",
+   "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_33.76-1B.pdf"
+  }
+ ],
+ "payoff": "engine says 'I'm not hungry anymore'",
+ "loop": "a bird flies by again -> hook",
+ "score": {
+  "curiosity": 5,
+  "visual": 5,
+  "facts": 5,
+  "us": 4
+ }
+}

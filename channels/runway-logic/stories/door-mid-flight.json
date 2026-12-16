@@ -1,0 +1,67 @@
+{
+ "id": "door-mid-flight",
+ "title": "You Can NOT Open a Plane Door Mid-Flight. Here's Why.",
+ "format": "can-we",
+ "signal": [
+  "https://www.youtube.com/shorts/D_8VDnGMj-o"
+ ],
+ "hook": "Can you open a plane door mid-flight?",
+ "beats": [
+  {
+   "text": "Can you open a plane door mid-flight?",
+   "visual": "cabin door close-up with a face, smug"
+  },
+  {
+   "text": "Someone always wants to try.",
+   "visual": "hand reaches for the handle, label 'nope'"
+  },
+  {
+   "text": "But up high, the cabin air pushes on that door, hard.",
+   "visual": "arrows of air pressing the door outward against the frame",
+   "fact": 0
+  },
+  {
+   "text": "The door is bigger than its hole, so the push seals it shut.",
+   "visual": "cutaway: plug door wider than frame, label 'plug door'",
+   "fact": 1
+  },
+  {
+   "text": "To open it, you'd pull about twenty thousand pounds.",
+   "visual": "counter climbs, label '~20,000 lb', elephants stack on a scale",
+   "fact": 2
+  },
+  {
+   "text": "That's like lifting a few elephants.",
+   "visual": "three elephants on a scale, door face smug"
+  },
+  {
+   "text": "The door basically said: nice try.",
+   "visual": "door winks; loops to the hook"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "~8 psi cabin pressure difference at cruise",
+   "label": "reported",
+   "url": "https://businessinsider.nl/why-plane-doors-cant-open-mid-flight-2020-2/"
+  },
+  {
+   "claim": "plug doors are larger than the frame; pressure keeps them shut",
+   "label": "reported",
+   "url": "https://www.travelpulse.com/news/airlines-airports/why-an-airplane-door-won-t-open-in-mid-flight"
+  },
+  {
+   "claim": "72x36 in door at 8 psi ≈ 20,700 lb",
+   "label": "our math",
+   "url": "https://businessinsider.nl/why-plane-doors-cant-open-mid-flight-2020-2/"
+  }
+ ],
+ "payoff": "the door says 'nice try'",
+ "loop": "door winks at the next passenger -> hook",
+ "score": {
+  "curiosity": 5,
+  "visual": 4,
+  "facts": 4,
+  "us": 4
+ }
+}

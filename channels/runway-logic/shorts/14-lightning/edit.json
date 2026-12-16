@@ -1,0 +1,551 @@
+{
+ "theme": "aviation",
+ "brand": "RUNWAY LOGIC",
+ "format": "short",
+ "fps": 30,
+ "voice_draft": {
+  "engine": "kokoro",
+  "voice": "am_michael",
+  "speed": 1.1
+ },
+ "music": {
+  "on": true,
+  "db": -26
+ },
+ "pad": 0.06,
+ "subtitles": true,
+ "ambient": true,
+ "max_still": 2.5,
+ "mascot": {
+  "on": false
+ },
+ "sfx_pack": "aviation",
+ "title": "Lightning Hits Planes Every Year. It's NOT a Disaster.",
+ "series": "Plane Secrets",
+ "length_target": [
+  0.4,
+  0.98
+ ],
+ "headline": [
+  [
+   "LIGHTNING",
+   "y"
+  ],
+  [
+   "HIT?",
+   "w"
+  ]
+ ],
+ "callout_skip": [
+  "lightning",
+  "plane"
+ ],
+ "pad_overrides": {},
+ "callouts_numeric": false,
+ "callouts": false,
+ "brand_mark": false,
+ "voice_final_override": {
+  "tempo": 1.0,
+  "gap": 0.08
+ },
+ "sub_fix": {},
+ "layout": "full",
+ "sub_style": "word",
+ "cover_at": 0.6,
+ "scenes": [
+  {
+   "id": "s01",
+   "text": "Can lightning take down a plane?",
+   "visual": {
+    "type": "illo",
+    "set": "nightsky",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "storm",
+      "x": 0.5,
+      "y": 0.42,
+      "live": true,
+      "s": 2.0,
+      "bolt": 0,
+      "face": "angry",
+      "fdy": 0.156,
+      "fr": 0.011
+     },
+     {
+      "kind": "jet",
+      "x": 0.47,
+      "y": 0.66,
+      "live": true,
+      "s": 1.1,
+      "face": "worried",
+      "fdx": 0.132,
+      "fdy": 0.046200000000000005,
+      "fr": 0.011
+     }
+    ],
+    "people": [],
+    "labels": [],
+    "at": [
+     "lightning"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      {
+       "t0": 0,
+       "dur": 2.0,
+       "zoom": 1.15,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s02",
+   "text": "Nature tries it. Every plane gets hit about once a year.",
+   "visual": {
+    "type": "illo",
+    "set": "nightsky",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "storm",
+      "x": 0.5,
+      "y": 0.42,
+      "live": true,
+      "s": 2.0,
+      "bolt": 0,
+      "face": "smug",
+      "fdy": 0.156,
+      "fr": 0.011
+     },
+     {
+      "kind": "jet",
+      "x": 0.47,
+      "y": 0.66,
+      "live": true,
+      "s": 1.1,
+      "face": "worried",
+      "fdx": 0.132,
+      "fdy": 0.046200000000000005,
+      "fr": 0.011
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "~1x a year",
+      "x": 0.5,
+      "y": 0.5,
+      "style": "item",
+      "size": 56,
+      "at": 1,
+      "rot": -4
+     }
+    ],
+    "at": [
+     "Nature",
+     "Every"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   },
+   "source": "reported: NWS, FAA estimate",
+   "skip": "storm season"
+  },
+  {
+   "id": "s03",
+   "text": "The bolt slams into the nose.",
+   "visual": {
+    "type": "illo",
+    "set": "nightsky",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "storm",
+      "x": 0.5,
+      "y": 0.42,
+      "live": true,
+      "s": 2.0,
+      "bolt": 0,
+      "face": "angry",
+      "fdy": 0.156,
+      "fr": 0.011,
+      "blen": 2.0,
+      "anim": [
+       {
+        "at": 0,
+        "to": {
+         "bolt": 1
+        },
+        "dur": 0.05
+       }
+      ]
+     },
+     {
+      "kind": "jet",
+      "x": 0.4,
+      "y": 0.66,
+      "live": true,
+      "s": 1.1,
+      "face": "shock",
+      "fdx": 0.132,
+      "fdy": 0.046200000000000005,
+      "fr": 0.011,
+      "anim": [
+       {
+        "at": 0,
+        "to": {
+         "zap": 0.06
+        },
+        "dur": 0.1
+       }
+      ]
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "ZAP",
+      "x": 0.6,
+      "y": 0.5,
+      "style": "item",
+      "size": 90,
+      "at": 0,
+      "rot": -8
+     }
+    ],
+    "at": [
+     "slams"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      {
+       "at": 0,
+       "dur": 0.3,
+       "zoom": 1.3,
+       "x": 0.52,
+       "y": 0.55
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s04",
+   "text": "Then it runs along the metal skin, like water on a raincoat.",
+   "visual": {
+    "type": "illo",
+    "set": "nightsky",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "jet",
+      "x": 0.5,
+      "y": 0.6,
+      "live": true,
+      "s": 1.5,
+      "face": "shock",
+      "fdx": 0.18,
+      "fdy": 0.063,
+      "fr": 0.011,
+      "zap": 0.06,
+      "anim": [
+       {
+        "at": 0,
+        "to": {
+         "zap": 0.92
+        },
+        "dur": 2.4
+       }
+      ]
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "metal skin",
+      "x": 0.5,
+      "y": 0.3,
+      "style": "item",
+      "size": 56,
+      "at": 0,
+      "rot": -3
+     }
+    ],
+    "at": [
+     "runs",
+     "raincoat"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   },
+   "source": "reported: NWS, Live Science"
+  },
+  {
+   "id": "s05",
+   "text": "And it jumps off the tail, back into the sky.",
+   "visual": {
+    "type": "illo",
+    "set": "nightsky",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "jet",
+      "x": 0.5,
+      "y": 0.6,
+      "live": true,
+      "s": 1.5,
+      "face": "worried",
+      "fdx": 0.18,
+      "fdy": 0.063,
+      "fr": 0.011,
+      "zap": 0.92,
+      "anim": [
+       {
+        "at": 0,
+        "to": {
+         "zap": 1.0
+        },
+        "dur": 0.2
+       }
+      ]
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "exit",
+      "x": 0.42,
+      "y": 0.32,
+      "style": "item",
+      "size": 56,
+      "at": 0,
+      "rot": 6
+     }
+    ],
+    "at": [
+     "jumps"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      {
+       "at": 0,
+       "dur": 0.8,
+       "zoom": 1.4,
+       "x": 0.42,
+       "y": 0.5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s06",
+   "text": "Inside, you see a flash and hear a bang. That's it.",
+   "visual": {
+    "type": "illo",
+    "set": "cabin",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "phone",
+      "x": 0.5,
+      "y": 0.8,
+      "live": true,
+      "s": 3.0,
+      "face": "happy",
+      "fdy": 0.22,
+      "fr": 0.009
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "flash.",
+      "x": 0.42,
+      "y": 0.18,
+      "style": "item",
+      "size": 56,
+      "at": 0,
+      "rot": -6
+     },
+     {
+      "text": "bang.",
+      "x": 0.6,
+      "y": 0.26,
+      "style": "item",
+      "size": 56,
+      "at": 1,
+      "rot": 6
+     }
+    ],
+    "at": [
+     "flash",
+     "bang"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      {
+       "t0": 0,
+       "dur": 2.6,
+       "zoom": 1.2,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s07",
+   "text": "Planes are built and tested for it.",
+   "visual": {
+    "type": "illo",
+    "set": "nightsky",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "jet",
+      "x": 0.5,
+      "y": 0.6,
+      "live": true,
+      "s": 1.5,
+      "face": "smug",
+      "fdx": 0.18,
+      "fdy": 0.063,
+      "fr": 0.011
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "certified",
+      "x": 0.5,
+      "y": 0.3,
+      "style": "item",
+      "size": 56,
+      "at": 0,
+      "rot": -4
+     }
+    ],
+    "at": [
+     "built"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   },
+   "source": "confirmed: 14 CFR 25.581"
+  },
+  {
+   "id": "s08",
+   "text": "The storm cloud basically said: fine, I'll go hit a tree.",
+   "visual": {
+    "type": "illo",
+    "set": "nightsky",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "storm",
+      "x": 0.5,
+      "y": 0.42,
+      "live": true,
+      "s": 2.0,
+      "bolt": 0,
+      "face": "angry",
+      "fdy": 0.156,
+      "fr": 0.011,
+      "anim": [
+       {
+        "at": 0,
+        "to": {
+         "x": 0.62,
+         "y": 0.3
+        },
+        "dur": 2.0
+       }
+      ]
+     },
+     {
+      "kind": "jet",
+      "x": 0.47,
+      "y": 0.72,
+      "live": true,
+      "s": 0.9,
+      "face": "happy",
+      "fdx": 0.108,
+      "fdy": 0.0378,
+      "fr": 0.011
+     }
+    ],
+    "people": [],
+    "labels": [
+     {
+      "text": "fine.",
+      "x": 0.42,
+      "y": 0.14,
+      "style": "item",
+      "size": 70,
+      "at": 0,
+      "rot": -6
+     }
+    ],
+    "at": [
+     "fine"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   }
+  }
+ ]
+}
