@@ -6,50 +6,47 @@
   "https://www.youtube.com/shorts/m8hyFOnn62g",
   "https://www.youtube.com/shorts/8rGN3byd56k"
  ],
- "hook": "For centuries, sailors told stories of walls of water out of nowhere.",
+ "hook": "In 1995, a North Sea platform met a wave the models said couldn't exist.",
  "beats": [
   {
+   "text": "In 1995, a North Sea platform met a wave the models said couldn't exist.",
+   "visual": "ocean"
+  },
+  {
    "text": "For centuries, sailors told stories of walls of water out of nowhere.",
-   "visual": "ocean: wave, ship(shock), water | out of nowhere"
+   "visual": "ocean"
   },
   {
-   "text": "But the wave models scientists used said waves that big should almost never happen.",
-   "visual": "ocean: wave, ship(worried), clipboard(sleepy) | myth?",
-   "source": "reported: APS News"
+   "text": "But the wave models said waves that big should almost never happen.",
+   "visual": "ocean"
   },
   {
-   "text": "Then, on New Year's Day 1995, a North Sea gas platform was watching.",
-   "visual": "ocean: wave, rig, water | Jan 1, 1995, North Sea",
-   "source": "reported: ECMWF"
+   "text": "So who was right: the sailors, or the math?",
+   "visual": "ocean; ASK WHO WAS RIGHT?"
   },
   {
-   "text": "A laser under its deck measured every wave that passed.",
-   "visual": "ocean: wave, rig, water | laser",
-   "source": "reported: ECMWF"
+   "text": "That's where the platform comes in: a laser under its deck measured every wave.",
+   "visual": "ocean; METER 0 ft"
   },
   {
    "text": "That afternoon, the waves were already around forty feet.",
-   "visual": "ocean: wave, rig, water | ~40 ft",
-   "source": "reported: ECMWF"
+   "visual": "ocean; METER 40 ft"
   },
   {
    "text": "Then one wave hit eighty-four feet. An eight-story building.",
-   "visual": "ocean: wave(angry), building | 84 ft",
-   "source": "reported: ECMWF"
+   "visual": "ocean; METER 84 ft"
   },
   {
    "text": "It slammed the platform, and this time, it was on record.",
-   "visual": "ocean: wave(angry), rig, water | RECORDED",
-   "source": "reported: ECMWF"
+   "visual": "ocean"
   },
   {
-   "text": "That's the first rogue wave ever measured: more than twice the waves around it.",
-   "visual": "ocean: wave, wave | 1x, 2x+",
-   "source": "confirmed: NOAA \u00b7 reported: ECMWF"
+   "text": "So the sailors were right: a rogue wave, more than twice the waves around it.",
+   "visual": "ocean"
   },
   {
-   "text": "So the next time a sailor talks about a wall of water, believe them.",
-   "visual": "ocean: wave, ship(worried), water | believe them"
+   "text": "And the next time a sailor talks about a wall of water, believe them.",
+   "visual": "ocean"
   }
  ],
  "facts": [
@@ -64,13 +61,14 @@
    "url": "https://www.ecmwf.int/sites/default/files/elibrary/2016/18039-what-conditions-led-draupner-freak-wave.pdf"
   }
  ],
- "payoff": "That's the first rogue wave ever measured: more than twice the waves around it.",
- "loop": "So the next time a sailor talks about a wall of water, believe them. -> For centuries, sailors told stories of walls of water out of nowhere.",
+ "payoff": "So the sailors were right: a rogue wave, more than twice the waves around it.",
+ "loop": "And the next time a sailor talks about a wall of water, believe them.",
  "score": {
   "curiosity": 5,
   "visual": 5,
   "facts": 4,
   "us": 4
  },
- "flow_rewrite": "2026-12-16: rewritten for causal flow (but/so/that's why) and a plain answer + loop ending"
+ "flow_rewrite": "2026-12-16: rewritten for causal flow (but/so/that's why) and a plain answer + loop ending",
+ "skeleton": "2026-12-16: stake -> ask card -> twist -> numbered steps -> loop (knowledge/videos/ig_dopamin_reel.md)"
 }

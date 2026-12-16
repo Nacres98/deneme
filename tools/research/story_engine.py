@@ -116,13 +116,17 @@ def check(chan):
             if k not in c:
                 errs.append(f"missing {k}")
         if len(c.get("title", "")) > 60: errs.append("title > 60 chars")
-        if len(c.get("hook", "").split()) > 12: errs.append("hook > 12 words")
-        if not c.get("hook", "").rstrip().endswith("?") and c.get("format") == "can-we": errs.append("can-we hook is not a question")
+        skel = "skeleton" in c   # stake -> ask -> twist -> steps (shorts_playbook.md): a stake hook may be a statement
+        if len(c.get("hook", "").split()) > (14 if skel else 12): errs.append("hook too long")
+        if not skel and not c.get("hook", "").rstrip().endswith("?") and c.get("format") == "can-we": errs.append("can-we hook is not a question")
         nb = len(c.get("beats", []))
-        lo, hi = {"can-we": (5, 9), "setup-fails": (9, 15), "story": (8, 14)}.get(c.get("format"), (5, 15))
+        lo, hi = (7, 11) if skel else {"can-we": (5, 9), "setup-fails": (9, 15), "story": (8, 14)}.get(c.get("format"), (5, 15))
         if not lo <= nb <= hi: errs.append(f"{nb} beats (want {lo}-{hi})")
         words = sum(len(b.get("text", "").split()) for b in c.get("beats", []))
-        if c.get("format") == "can-we" and not 45 <= words <= 85: errs.append(f"{words} words (want 45-85 for 20-30 s)")
+        wlo, whi = (70, 120) if skel else (45, 85)
+        if (skel or c.get("format") == "can-we") and not wlo <= words <= whi: errs.append(f"{words} words (want {wlo}-{whi})")
+        if skel and not any("ASK " in b.get("visual", "") for b in c.get("beats", [])[:4]):
+            errs.append("skeleton: no big-question (ask) scene in the first 4 beats")
         for i, fa in enumerate(c.get("facts", [])):
             if fa.get("label") not in ("confirmed", "reported", "our math", "illustrative"): errs.append(f"fact {i} label")
             if fa.get("label") != "illustrative" and not str(fa.get("url", "")).startswith("http"): errs.append(f"fact {i} has no link")
@@ -131,7 +135,7 @@ def check(chan):
             if not b.get("visual"): errs.append("beat without a visual")
         texts = [b.get("text", "") for b in c.get("beats", [])]
         if texts and re.search(r"basically said|\bsaid:", texts[-1], re.I): errs.append("ending is an object quote (end on the answer + loop)")
-        link = re.compile(r"^(but|so|that's|thats|because|then|and|now|which|this|even|still|plus|it|the trick)\b", re.I)
+        link = re.compile(r"^(but|so|that.s|thats|because|then|and|now|which|this|even|still|plus|it|the trick|one|two|three|first|keep|say|you.d|the problem|that means)\b", re.I)
         loose = [i + 1 for i, t in enumerate(texts[1:], 1) if not link.search(t.strip())]
         if len(loose) > len(texts) // 3: errs.append(f"weak flow: beats {loose} don't follow from the one before (start with but/so/that's why/then)")
         sc = c.get("score", {}); tot = sum(sc.values()) if sc else 0

@@ -6,42 +6,47 @@
   "https://www.youtube.com/shorts/xniW3_afO-0",
   "https://www.youtube.com/shorts/PQBQN1zUm24"
  ],
- "hook": "How does a ship made of steel float?",
+ "hook": "This ship is built from steel, and steel sinks.",
  "beats": [
   {
-   "text": "How does a ship made of steel float?",
-   "visual": "ocean: ship(happy), water | steel?"
+   "text": "This ship is built from steel, and steel sinks.",
+   "visual": "ocean; METER ?"
   },
   {
-   "text": "Drop a steel block in the water, and it sinks.",
-   "visual": "ocean: cube(worried), water | steel"
+   "text": "So when it hits the water, will it float?",
+   "visual": "ocean; ASK WILL IT FLOAT?"
+  },
+  {
+   "text": "You'd think no: drop a steel block in, and it goes straight down.",
+   "visual": "ocean; METER SINKS"
   },
   {
    "text": "Because steel is about eight times heavier than water.",
-   "visual": "ocean: cube(shock), water | 8x heavier",
-   "source": "reported: ACS"
+   "visual": "ocean"
   },
   {
-   "text": "So the trick is the shape: a hollow hull, full of air.",
-   "visual": "ocean: cube(worried), ship(happy), water | air"
+   "text": "But the ship floats, and the trick takes three steps.",
+   "visual": "ocean; METER FLOATS"
   },
   {
-   "text": "It pushes water aside, and that water pushes back up.",
-   "visual": "ocean: ship(worried), water | pushed aside, pushes up",
-   "source": "reported: U. Illinois physics"
+   "text": "One: the hull is hollow, so it's mostly air.",
+   "visual": "ocean; STEP 1 hollow"
   },
   {
-   "text": "So it sinks only until that push equals its weight.",
-   "visual": "ocean: ship(happy), water | push = weight",
-   "source": "reported: U. Illinois physics"
+   "text": "Two: it pushes water aside, and that water pushes back up.",
+   "visual": "ocean; STEP 2 push"
+  },
+  {
+   "text": "Three: it sinks only until that push equals its weight.",
+   "visual": "ocean; STEP 3 balance"
   },
   {
    "text": "That's why cargo just makes it sit lower.",
-   "visual": "ocean: ship(happy), water | lower"
+   "visual": "ocean"
   },
   {
    "text": "But fill the hull with water, and it's a steel block again.",
-   "visual": "ocean: ship(shock), water | no air = sinks"
+   "visual": "ocean; METER SINKS"
   }
  ],
  "facts": [
@@ -57,12 +62,13 @@
   }
  ],
  "payoff": "That's why cargo just makes it sit lower.",
- "loop": "But fill the hull with water, and it's a steel block again. -> How does a ship made of steel float?",
+ "loop": "But fill the hull with water, and it's a steel block again.",
  "score": {
   "curiosity": 5,
   "visual": 5,
   "facts": 4,
   "us": 4
  },
- "flow_rewrite": "2026-12-16: rewritten for causal flow (but/so/that's why) and a plain answer + loop ending"
+ "flow_rewrite": "2026-12-16: rewritten for causal flow (but/so/that's why) and a plain answer + loop ending",
+ "skeleton": "2026-12-16: stake -> ask card -> twist -> numbered steps -> loop (knowledge/videos/ig_dopamin_reel.md)"
 }

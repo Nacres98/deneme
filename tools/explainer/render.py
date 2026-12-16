@@ -1101,6 +1101,13 @@ def make_audio(proj, spec, vdir, tl, total):
         if seg["chapter_new"] and spec.get("mascot", {}).get("on"):
             sfx.append((seg["t0"] + 0.05, "hop", -19))
     sfx += [(seg["t0"] + 0.3, "impact", -11 if avi else -8) for seg in tl if seg["id"] == "h5"]
+    scmap = {s["id"]: s for s in spec.get("scenes", [])}  # Shorts: a hit on every question card / numbered step
+    for seg in tl:
+        s = scmap.get(seg["id"], {})
+        if s.get("ask"):
+            sfx.append((seg["t0"] + 0.03, "impact", -10))
+        elif s.get("step"):
+            sfx.append((seg["t0"] + 0.03, "pop", -11))
     if avi:  # jet flyby under the channel title card, closing chime on the outro
         sfx += [(seg["t0"] + 0.1, "flyby", -9) for seg in tl if seg["id"] == "s02"]
         sfx += [(tl[-1]["t0"] + 0.1, "chime", -10)]

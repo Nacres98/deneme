@@ -1,3 +1,4 @@
 - ref1_graphics_impressive: initial analysis 17 Nov 2026, see reference/analysis/ref1_graphics_impressive/report.md
 - ref2_5_crazy_things: initial analysis 17 Nov 2026, see reference/analysis/ref2_5_crazy_things/report.md
 - ref3_graphics_evolution: initial analysis 17 Nov 2026, see reference/analysis/ref3_graphics_evolution/report.md
+- ig_dopamin_reel: Instagram promo reel, 16 Dec 2026: stake → big question → twist → numbered steps, progress bar + meter; see knowledge/videos/ig_dopamin_reel.md

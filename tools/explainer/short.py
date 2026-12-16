@@ -153,6 +153,58 @@ def rewind_fx(img, t, seed=0):
     return out
 
 
+ORANGE = (255, 150, 40)
+
+
+def progress_bar(img, gt, total, T):
+    """Thin progress bar across the top (the reel's 'how far are we' cue): fills left to right over the whole Short."""
+    d = ImageDraw.Draw(img); x0, x1, y = 58, W - 58, 112
+    d.rounded_rectangle((x0, y - 6, x1, y + 6), 6, fill=(255, 255, 255, 70))
+    xe = x0 + (x1 - x0) * clamp(gt / max(total, 0.1))
+    if xe > x0 + 12:
+        d.rounded_rectangle((x0, y - 6, xe, y + 6), 6, fill=T["g"] + (255,))
+
+
+def meter_chip(img, label, value, prev, t):
+    """Persistent score chip top-right (label + value); pops when the value changes at a scene start."""
+    if not value:
+        return
+    d = ImageDraw.Draw(img)
+    pop = 1 + (0.25 * (1 - clamp(t / 0.35)) if value != prev else 0)
+    fv = F(int(62 * pop), "Black"); fl = F(26, "Black")
+    x = W - 58; y = 190
+    wv = max(fv.getlength(value), fl.getlength(label))
+    d.rounded_rectangle((x - wv - 36, y - 46, x + 4, y + 70 * pop), 20, fill=(8, 14, 30, 190), outline=(255, 255, 255, 90), width=3)
+    d.text((x - 16, y - 24), label, font=fl, fill=(255, 255, 255, 220), anchor="rm")
+    d.text((x - 16, y + 26 * pop), value, font=fv, fill=(255, 214, 64, 255), anchor="rm", stroke_width=4, stroke_fill=(20, 16, 34, 255))
+
+
+def step_chip(img, num, label, t):
+    """Numbered step badge top-left ("1  HOLLOW HULL"): slides in at the scene start."""
+    a = appear(t, 0.0, 0.25)
+    if a <= 0:
+        return
+    d = ImageDraw.Draw(img); x = 58 - 40 * (1 - a); y = 190
+    d.rounded_rectangle((x, y - 44, x + 88, y + 44), 22, fill=(255, 214, 64, int(255 * a)), outline=(20, 16, 34, int(255 * a)), width=4)
+    d.text((x + 44, y + 2), str(num), font=F(64, "Black"), fill=(20, 16, 34, int(255 * a)), anchor="mm")
+    if label:
+        d.text((x + 108, y), label.upper(), font=F(40, "Black"), fill=(255, 255, 255, int(255 * a)), anchor="lm",
+               stroke_width=6, stroke_fill=(20, 16, 34, int(255 * a)))
+
+
+def ask_card(img, text, t):
+    """The big 'WILL IT…?' question (orange, centred in the top third): punches in, then holds for the scene."""
+    a = appear(t, 0.0, 0.2)
+    if a <= 0:
+        return
+    size = 120
+    while size > 60 and F(size, "Black").getlength(text) > W - 140:
+        size -= 4
+    sc = 1 + 0.35 * (1 - a)
+    ImageDraw.Draw(img).text((W / 2, 330), text, font=F(size * sc, "Black"), fill=ORANGE + (int(255 * a),), anchor="mm",
+                             stroke_width=12, stroke_fill=(20, 16, 34, int(255 * a)))
+
+
 def cover_text(img, head, a=1.0):
     """Thumbnail-style words: huge, centred in the top third, yellow + white with a thick outline."""
     if not head or a <= 0:
@@ -200,6 +252,12 @@ def main():
     if total > 59:
         print("[warn] longer than 59 s")
 
+    meters, meters_prev, cur = {}, {}, None   # the meter value carries forward until a scene sets a new one
+    for seg in tl:
+        meters_prev[seg["id"]] = cur
+        cur = scenes[seg["id"]].get("meter", cur)
+        meters[seg["id"]] = cur
+
     def frame_full(seg, t):
         gt = seg["t0"] + t
         sc = scenes[seg["id"]]
@@ -215,13 +273,22 @@ def main():
             cover_text(img, spec.get("headline"), 1.0 if gt < 1.5 else 1 - (gt - 1.5) / 0.4)
         if sc.get("skip"):
             skip_chip(img, sc["skip"], t)
+        if gt >= 1.9:
+            if sc.get("step"):
+                step_chip(img, sc["step"], sc.get("step_label", ""), t)
+            if sc.get("ask"):
+                ask_card(img, sc["ask"], t)
+            if spec.get("meter"):
+                meter_chip(img, spec["meter"], meters[seg["id"]], meters_prev[seg["id"]], t)
+        if spec.get("progress"):
+            progress_bar(img, gt, total, T)
         if spec.get("sub_style", "word") == "word":
             subtitle_word(img, seg.get("words"), gt, spec.get("sub_y", 1600))
         else:
             subtitle(img, T, seg.get("words"), gt)
         src = sc.get("source")
         if src:
-            ImageDraw.Draw(img).text((58, 226), "source: " + src, font=F(24, "SemiBold"), fill=(255, 255, 255, 210),
+            ImageDraw.Draw(img).text((58, 272), "source: " + src, font=F(24, "SemiBold"), fill=(255, 255, 255, 210),
                                      anchor="lm", stroke_width=3, stroke_fill=(20, 16, 34, 200))
         return img
 

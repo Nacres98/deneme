@@ -6,43 +6,47 @@
   "https://www.youtube.com/shorts/qvJ26J0Z0Vg",
   "https://www.youtube.com/shorts/xJysbBZgPGY"
  ],
- "hook": "Can lightning take down a plane?",
+ "hook": "Lightning is about to hit your plane.",
  "beats": [
   {
-   "text": "Can lightning take down a plane?",
-   "visual": "nightsky: storm(angry), jet(worried)"
+   "text": "Lightning is about to hit your plane.",
+   "visual": "nightsky"
+  },
+  {
+   "text": "So can it take the plane down?",
+   "visual": "nightsky; ASK WILL IT GO DOWN?"
   },
   {
    "text": "It happens a lot: about once a year for every airliner.",
-   "visual": "nightsky: storm(angry), jet(worried) | ~1x a year",
-   "source": "reported: NWS, FAA estimate"
+   "visual": "nightsky; METER ~1 / YR"
   },
   {
-   "text": "So where does it hit? Usually a tip, like the nose.",
-   "visual": "nightsky: storm(angry), jet(shock) | nose",
-   "source": "reported: NWS, Live Science"
+   "text": "But the bolt goes right around you, in three steps.",
+   "visual": "nightsky"
   },
   {
-   "text": "Then it runs along the metal skin, like water on a raincoat.",
-   "visual": "nightsky: jet(shock) | metal skin",
-   "source": "reported: NWS, Live Science"
+   "text": "One: it usually hits a tip, like the nose.",
+   "visual": "nightsky; STEP 1 in"
   },
   {
-   "text": "And it leaves from another tip, like the tail.",
-   "visual": "nightsky: jet(worried) | exit"
+   "text": "Two: it runs along the metal skin, like water on a raincoat.",
+   "visual": "nightsky; STEP 2 across"
+  },
+  {
+   "text": "Three: it leaves from another tip, like the tail.",
+   "visual": "nightsky; STEP 3 out"
   },
   {
    "text": "That's why, inside, you only see a flash and hear a bang.",
-   "visual": "cabin: phone(happy) | flash., bang."
+   "visual": "cabin"
   },
   {
    "text": "Because airliners are built and tested to take the hit.",
-   "visual": "nightsky: jet(happy) | certified",
-   "source": "confirmed: 14 CFR 25.581"
+   "visual": "nightsky"
   },
   {
    "text": "So the plane flies on, and the storm is left behind.",
-   "visual": "nightsky: storm(worried), jet(happy)"
+   "visual": "nightsky"
   }
  ],
  "facts": [
@@ -63,12 +67,13 @@
   }
  ],
  "payoff": "Because airliners are built and tested to take the hit.",
- "loop": "So the plane flies on, and the storm is left behind. -> Can lightning take down a plane?",
+ "loop": "So the plane flies on, and the storm is left behind.",
  "score": {
   "curiosity": 5,
   "visual": 5,
   "facts": 4,
   "us": 4
  },
- "flow_rewrite": "2026-12-16: rewritten for causal flow (but/so/that's why) and a plain answer + loop ending"
+ "flow_rewrite": "2026-12-16: rewritten for causal flow (but/so/that's why) and a plain answer + loop ending",
+ "skeleton": "2026-12-16: stake -> ask card -> twist -> numbered steps -> loop (knowledge/videos/ig_dopamin_reel.md)"
 }

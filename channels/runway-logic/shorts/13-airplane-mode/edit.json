@@ -55,7 +55,7 @@
  "scenes": [
   {
    "id": "s01",
-   "text": "What happens if you leave airplane mode off?",
+   "text": "You forgot airplane mode, and the plane is taking off.",
    "visual": {
     "type": "illo",
     "set": "cabin",
@@ -85,7 +85,8 @@
      }
     ],
     "at": [
-     "airplane"
+     "forgot",
+     "taking"
     ],
     "cam": {
      "keys": [
@@ -107,7 +108,51 @@
   },
   {
    "id": "s02",
-   "text": "Your phone keeps searching for a signal from the ground.",
+   "text": "So is your phone a danger to the flight?",
+   "visual": {
+    "type": "illo",
+    "set": "cabin",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "phone",
+      "x": 0.5,
+      "y": 0.8,
+      "live": true,
+      "s": 3.2,
+      "face": "happy",
+      "fdy": 0.24,
+      "fr": 0.009
+     }
+    ],
+    "people": [],
+    "labels": [],
+    "at": [
+     "danger",
+     "flight"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      {
+       "t0": 0,
+       "dur": 2.4,
+       "zoom": 1.25,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   },
+   "ask": "IS IT DANGEROUS?"
+  },
+  {
+   "id": "s03",
+   "text": "First, your phone keeps searching for a signal from the ground.",
    "visual": {
     "type": "illo",
     "set": "cabin",
@@ -178,11 +223,13 @@
      ]
     }
    },
-   "source": "reported: pilots via CBS, Fox"
+   "source": "reported: pilots via CBS, Fox",
+   "step": 1,
+   "step_label": "search"
   },
   {
-   "id": "s03",
-   "text": "And up front, pilots can hear that search in their headsets as a buzz.",
+   "id": "s04",
+   "text": "Then, up front, pilots can hear that search in their headsets as a buzz.",
    "visual": {
     "type": "illo",
     "set": "cockpit",
@@ -240,11 +287,13 @@
      ]
     }
    },
-   "source": "reported: pilots via CBS, Fox"
+   "source": "reported: pilots via CBS, Fox",
+   "step": 2,
+   "step_label": "buzz"
   },
   {
-   "id": "s04",
-   "text": "It won't bring the plane down.",
+   "id": "s05",
+   "text": "But it won't bring the plane down.",
    "visual": {
     "type": "illo",
     "set": "cockpit",
@@ -295,8 +344,8 @@
    "source": "reported: experts via CBS, PopSci"
   },
   {
-   "id": "s05",
-   "text": "But it's noise in the same headsets they use to talk to the tower.",
+   "id": "s06",
+   "text": "The problem is noise in the same headsets they use to talk to the tower.",
    "visual": {
     "type": "illo",
     "set": "cockpit",
@@ -345,10 +394,12 @@
      ]
     }
    },
-   "source": "reported: pilots via CBS, Fox"
+   "source": "reported: pilots via CBS, Fox",
+   "step": 3,
+   "step_label": "noise"
   },
   {
-   "id": "s06",
+   "id": "s07",
    "text": "That's also why US rules ban using cell service in the air.",
    "visual": {
     "type": "illo",
@@ -401,7 +452,7 @@
    "source": "confirmed: 47 CFR 22.925"
   },
   {
-   "id": "s07",
+   "id": "s08",
    "text": "So when the crew asks, flip the switch.",
    "visual": {
     "type": "illo",
@@ -461,5 +512,6 @@
     }
    }
   }
- ]
+ ],
+ "progress": true
 }

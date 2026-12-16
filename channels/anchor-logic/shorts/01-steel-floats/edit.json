@@ -56,7 +56,7 @@
  "scenes": [
   {
    "id": "s01",
-   "text": "How does a ship made of steel float?",
+   "text": "This ship is built from steel, and steel sinks.",
    "visual": {
     "type": "illo",
     "set": "ocean",
@@ -96,7 +96,61 @@
      }
     ],
     "at": [
-     "ship",
+     "steel",
+     "sinks"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.25,
+       "x": 0.5,
+       "y": 0.55
+      },
+      {
+       "t0": 0,
+       "dur": 2.4,
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   },
+   "meter": "?"
+  },
+  {
+   "id": "s02",
+   "text": "So when it hits the water, will it float?",
+   "visual": {
+    "type": "illo",
+    "set": "ocean",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "ship",
+      "x": 0.48,
+      "y": 0.6,
+      "live": true,
+      "s": 0.9,
+      "draft": 0.45,
+      "cargo": 3,
+      "face": "happy",
+      "fdx": 0.0675,
+      "fdy": 0.014400000000000001,
+      "fr": 0.016
+     },
+     {
+      "kind": "water",
+      "x": 0.5,
+      "y": 0.6,
+      "live": true,
+      "w": 1.2
+     }
+    ],
+    "people": [],
+    "labels": [],
+    "at": [
+     "water",
      "float"
     ],
     "cam": {
@@ -115,11 +169,12 @@
       }
      ]
     }
-   }
+   },
+   "ask": "WILL IT FLOAT?"
   },
   {
-   "id": "s02",
-   "text": "Drop a steel block in the water, and it sinks.",
+   "id": "s03",
+   "text": "You'd think no: drop a steel block in, and it goes straight down.",
    "visual": {
     "type": "illo",
     "set": "ocean",
@@ -167,7 +222,7 @@
     ],
     "at": [
      "block",
-     "sinks"
+     "down"
     ],
     "cam": {
      "keys": [
@@ -185,10 +240,11 @@
       }
      ]
     }
-   }
+   },
+   "meter": "SINKS"
   },
   {
-   "id": "s03",
+   "id": "s04",
    "text": "Because steel is about eight times heavier than water.",
    "visual": {
     "type": "illo",
@@ -242,8 +298,72 @@
    "source": "reported: ACS"
   },
   {
-   "id": "s04",
-   "text": "So the trick is the shape: a hollow hull, full of air.",
+   "id": "s05",
+   "text": "But the ship floats, and the trick takes three steps.",
+   "visual": {
+    "type": "illo",
+    "set": "ocean",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "ship",
+      "x": 0.48,
+      "y": 0.6,
+      "live": true,
+      "s": 0.9,
+      "draft": 0.4,
+      "cargo": 0,
+      "face": "happy",
+      "fdx": 0.0675,
+      "fdy": 0.014400000000000001,
+      "fr": 0.016,
+      "anim": [
+       {
+        "at": 0,
+        "dur": 1.4,
+        "to": {
+         "cargo": 5.9,
+         "draft": 0.6
+        }
+       }
+      ]
+     },
+     {
+      "kind": "water",
+      "x": 0.5,
+      "y": 0.6,
+      "live": true,
+      "w": 1.2
+     }
+    ],
+    "people": [],
+    "labels": [],
+    "at": [
+     "floats",
+     "three"
+    ],
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      {
+       "t0": 0,
+       "dur": 2.2,
+       "zoom": 1.15,
+       "x": 0.5,
+       "y": 0.55
+      }
+     ]
+    }
+   },
+   "meter": "FLOATS"
+  },
+  {
+   "id": "s06",
+   "text": "One: the hull is hollow, so it's mostly air.",
    "visual": {
     "type": "illo",
     "set": "ocean",
@@ -322,7 +442,7 @@
      }
     ],
     "at": [
-     "shape",
+     "hollow",
      "air"
     ],
     "cam": {
@@ -341,11 +461,13 @@
       }
      ]
     }
-   }
+   },
+   "step": 1,
+   "step_label": "hollow"
   },
   {
-   "id": "s05",
-   "text": "It pushes water aside, and that water pushes back up.",
+   "id": "s07",
+   "text": "Two: it pushes water aside, and that water pushes back up.",
    "visual": {
     "type": "illo",
     "set": "ocean",
@@ -416,11 +538,13 @@
      ]
     }
    },
-   "source": "reported: U. Illinois physics"
+   "source": "reported: U. Illinois physics",
+   "step": 2,
+   "step_label": "push"
   },
   {
-   "id": "s06",
-   "text": "So it sinks only until that push equals its weight.",
+   "id": "s08",
+   "text": "Three: it sinks only until that push equals its weight.",
    "visual": {
     "type": "illo",
     "set": "ocean",
@@ -480,10 +604,12 @@
      ]
     }
    },
-   "source": "reported: U. Illinois physics"
+   "source": "reported: U. Illinois physics",
+   "step": 3,
+   "step_label": "balance"
   },
   {
-   "id": "s07",
+   "id": "s09",
    "text": "That's why cargo just makes it sit lower.",
    "visual": {
     "type": "illo",
@@ -556,7 +682,7 @@
    }
   },
   {
-   "id": "s08",
+   "id": "s10",
    "text": "But fill the hull with water, and it's a steel block again.",
    "visual": {
     "type": "illo",
@@ -625,7 +751,10 @@
       }
      ]
     }
-   }
+   },
+   "meter": "SINKS"
   }
- ]
+ ],
+ "progress": true,
+ "meter": "VERDICT"
 }

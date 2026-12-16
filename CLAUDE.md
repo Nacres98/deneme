@@ -23,3 +23,8 @@
   `python3 -m tools.explainer.qa <proj>` after every final render and fix every FAIL before sending or publishing.
 - New explainer topics start from proven demand: `python3 -m tools.research.outliers channels/<slug>` and
   `channels/research_workflow.md` (score, gap list, own angle). Never copy another creator's script, title, thumbnail or footage.
+- yt-* skills (2026-12-16, MIT, github.com/pedrambuilds/youtube-agent-skill, reviewed: local scripts only, no network): in
+  `.claude/skills/yt-*`. Their `~/.claude/youtube/` files live in `config/youtube/`; at session start run
+  `ln -sfn "$PWD/config/youtube" ~/.claude/youtube`. Our rules win over theirs (facts.md sources, Shorts skeleton, no copying).
+  Studio skills (yt-retention, yt-stats, yt-reply, yt-plan, Chrome parts of yt-ideas) need the Chrome connector in the Claude
+  desktop app; read-only, and replies post only after the user says yes.

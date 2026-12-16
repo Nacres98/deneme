@@ -67,6 +67,17 @@ His own pages could not be opened from this container. These points come from pu
   - Visual continuity: stay in one world and move the camera (pan, zoom, dive) instead of jumping between unrelated
     sets; at most one set change per 3 scenes, and the last scene matches the first scene's picture so the loop is seamless.
   - `story_engine check` flags lines without connectors and object-quote endings.
+- **Stake → question → twist → steps (user rule 2026-12-16, ref `knowledge/videos/ig_dopamin_reel.md`):** every Short uses
+  this skeleton on top of the Flow rule.
+  1. **Stake** in the first 3 s: a thing, a risk, now ("Lightning is about to hit your plane.").
+  2. **Big question** right after: a scene with `"ask": "WILL IT …?"` (orange card, impact SFX). Keep it to 3–4 words.
+  3. **Expectation A, then twist B**: say what you'd think, then what really happens ("You'd think no… But the ship floats").
+  4. **Three numbered steps** for the mechanism: lines start "One: / Two: / Three:" (or First / Then / The problem),
+     scenes carry `"step": 1, "step_label": "hollow"` (yellow chip top-left, pop SFX). Story topics may skip steps.
+  5. **Re-hook** every ~8–10 s: a "but / here's the catch" line that opens the next small question.
+  6. **Persistent element**: `"progress": true` (top bar) and a `"meter": "WAVE HEIGHT"` chip; scenes set `"meter": "40 ft"`
+     when the story moves (the value carries forward and pops on change). Values must come from facts.md.
+  7. **Loop ending** as in Flow. No CTA begging.
 - **No outro**, no "subscribe" at the end; subscribing goes in the pinned comment. The last frame cuts straight into the first.
 - **Captions** are big and centred low. On-screen text is at most 6 words at a time.
 - **Series names** make each channel recognisable:

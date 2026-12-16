@@ -54,6 +54,64 @@
  "scenes": [
   {
    "id": "s01",
+   "text": "In 1995, a North Sea platform met a wave the models said couldn't exist.",
+   "visual": {
+    "type": "illo",
+    "set": "ocean",
+    "zoom": 1.0,
+    "props": [
+     {
+      "kind": "wave",
+      "x": 0.5,
+      "y": 0.6,
+      "live": true,
+      "h": 0.05,
+      "w": 0.9
+     },
+     {
+      "kind": "rig",
+      "x": 0.5,
+      "y": 0.5,
+      "live": true,
+      "s": 0.9,
+      "legs": 0.2
+     },
+     {
+      "kind": "water",
+      "x": 0.5,
+      "y": 0.6,
+      "live": true,
+      "w": 1.2,
+      "alpha": 90
+     }
+    ],
+    "people": [],
+    "labels": [],
+    "at": [
+     "platform",
+     "exist"
+    ],
+    "tint": null,
+    "cam": {
+     "keys": [
+      {
+       "zoom": 1.3,
+       "x": 0.5,
+       "y": 0.45
+      },
+      {
+       "t0": 0,
+       "dur": 2.5,
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s02",
    "text": "For centuries, sailors told stories of walls of water out of nowhere.",
    "visual": {
     "type": "illo",
@@ -136,8 +194,8 @@
    "skip": "rewind: sailors' stories"
   },
   {
-   "id": "s02",
-   "text": "But the wave models scientists used said waves that big should almost never happen.",
+   "id": "s03",
+   "text": "But the wave models said waves that big should almost never happen.",
    "visual": {
     "type": "illo",
     "set": "ocean",
@@ -212,8 +270,8 @@
    "source": "reported: APS News"
   },
   {
-   "id": "s03",
-   "text": "Then, on New Year's Day 1995, a North Sea gas platform was watching.",
+   "id": "s04",
+   "text": "So who was right: the sailors, or the math?",
    "visual": {
     "type": "illo",
     "set": "ocean",
@@ -224,62 +282,50 @@
       "x": 0.5,
       "y": 0.6,
       "live": true,
-      "h": 0.05,
-      "w": 0.9
+      "h": 0.08,
+      "w": 0.6
      },
      {
-      "kind": "rig",
-      "x": 0.5,
-      "y": 0.5,
-      "live": true,
-      "s": 0.9,
-      "legs": 0.2
-     },
-     {
-      "kind": "water",
-      "x": 0.5,
+      "kind": "ship",
+      "x": 0.47,
       "y": 0.6,
       "live": true,
-      "w": 1.2,
-      "alpha": 90
+      "s": 0.5,
+      "draft": 0.45,
+      "cargo": 3,
+      "face": "worried",
+      "fdx": 0.0375,
+      "fdy": 0.008,
+      "fr": 0.012
+     },
+     {
+      "kind": "clipboard",
+      "x": 0.5,
+      "y": 0.4,
+      "live": true,
+      "s": 1.4,
+      "face": "sleepy",
+      "fdy": 0.1,
+      "fr": 0.011
      }
     ],
     "people": [],
-    "labels": [
-     {
-      "text": "Jan 1, 1995",
-      "x": 0.5,
-      "y": 0.18,
-      "style": "item",
-      "size": 56,
-      "at": 0,
-      "rot": -4
-     },
-     {
-      "text": "North Sea",
-      "x": 0.5,
-      "y": 0.8,
-      "style": "item",
-      "size": 48,
-      "at": 1,
-      "rot": 0
-     }
-    ],
+    "labels": [],
     "at": [
-     "1995",
-     "platform"
+     "sailors",
+     "math"
     ],
-    "tint": null,
+    "tint": "sepia",
     "cam": {
      "keys": [
       {
-       "zoom": 1.3,
+       "zoom": 1.15,
        "x": 0.5,
-       "y": 0.45
+       "y": 0.5
       },
       {
        "t0": 0,
-       "dur": 2.5,
+       "dur": 2.4,
        "zoom": 1.0,
        "x": 0.5,
        "y": 0.5
@@ -287,11 +333,11 @@
      ]
     }
    },
-   "source": "reported: ECMWF"
+   "ask": "WHO WAS RIGHT?"
   },
   {
-   "id": "s04",
-   "text": "A laser under its deck measured every wave that passed.",
+   "id": "s05",
+   "text": "That's where the platform comes in: a laser under its deck measured every wave.",
    "visual": {
     "type": "illo",
     "set": "ocean",
@@ -366,10 +412,11 @@
      ]
     }
    },
-   "source": "reported: ECMWF"
+   "source": "reported: ECMWF",
+   "meter": "0 ft"
   },
   {
-   "id": "s05",
+   "id": "s06",
    "text": "That afternoon, the waves were already around forty feet.",
    "visual": {
     "type": "illo",
@@ -445,10 +492,11 @@
      ]
     }
    },
-   "source": "reported: ECMWF"
+   "source": "reported: ECMWF",
+   "meter": "40 ft"
   },
   {
-   "id": "s06",
+   "id": "s07",
    "text": "Then one wave hit eighty-four feet. An eight-story building.",
    "visual": {
     "type": "illo",
@@ -522,10 +570,11 @@
      ]
     }
    },
-   "source": "reported: ECMWF"
+   "source": "reported: ECMWF",
+   "meter": "84 ft"
   },
   {
-   "id": "s07",
+   "id": "s08",
    "text": "It slammed the platform, and this time, it was on record.",
    "visual": {
     "type": "illo",
@@ -608,8 +657,8 @@
    "source": "reported: ECMWF"
   },
   {
-   "id": "s08",
-   "text": "That's the first rogue wave ever measured: more than twice the waves around it.",
+   "id": "s09",
+   "text": "So the sailors were right: a rogue wave, more than twice the waves around it.",
    "visual": {
     "type": "illo",
     "set": "ocean",
@@ -680,8 +729,8 @@
    "source": "confirmed: NOAA \u00b7 reported: ECMWF"
   },
   {
-   "id": "s09",
-   "text": "So the next time a sailor talks about a wall of water, believe them.",
+   "id": "s10",
+   "text": "And the next time a sailor talks about a wall of water, believe them.",
    "visual": {
     "type": "illo",
     "set": "ocean",
@@ -761,5 +810,7 @@
     }
    }
   }
- ]
+ ],
+ "progress": true,
+ "meter": "WAVE HEIGHT"
 }

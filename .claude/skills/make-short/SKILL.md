@@ -14,6 +14,9 @@ Always read first: `CLAUDE.md`, `channels/shorts_playbook.md`, `channels/retenti
   the ending answers the hook plainly and leads back to the first line. No "the X basically said…" jokes, objects
   never talk. Stay in one world and move the camera; at most one set change per 3 scenes; last picture matches the first.
   `python3 -m tools.research.story_engine check channels/<slug>` must pass before rendering.
+- **Skeleton (user rule 2026-12-16):** stake (0–3 s) → `ask` card "WILL IT …?" → expectation A → twist B → "One / Two /
+  Three" `step` scenes → re-hook every ~8–10 s → loop ending. Set `"progress": true` and a sourced `meter`
+  (see shorts_playbook.md "Stake → question → twist → steps").
 - Every factual scene gets `"source": "<label>: <who>"`; labels exactly as in facts.md.
 - Never put number words in `at` anchors; anchor on the first strong word so things appear early.
 

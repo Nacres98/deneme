@@ -9,39 +9,39 @@
  "beats": [
   {
    "text": "Could everyone on Earth drain the ocean with buckets?",
-   "visual": "beach: bucket(happy), bucket(happy), bucket(happy), bucket(happy), bucket(happy) | drain it?"
+   "visual": "beach"
   },
   {
    "text": "Say all 8.2 billion of us scoop one bucket a second, nonstop.",
-   "visual": "beach: bucket(happy), bucket(happy), bucket(happy), bucket(happy), bucket(happy) | 8.2 billion, 1 per second",
-   "source": "confirmed: US Census Bureau"
+   "visual": "beach; METER 0"
   },
   {
    "text": "But the ocean holds over three hundred twenty million cubic miles of water.",
-   "visual": "beach: bucket(worried), bucket(worried), bucket(worried), bucket(worried), bucket(worried) | 321 million, cubic miles",
-   "source": "confirmed: NOAA"
+   "visual": "beach"
   },
   {
-   "text": "So it would take around five hundred years.",
-   "visual": "beach: bucket(sleepy), bucket(sleepy), bucket(sleepy), bucket(sleepy), bucket(sleepy) | ~500 years",
-   "source": "our math: NOAA + Census"
+   "text": "So will we ever see the sea floor?",
+   "visual": "beach; ASK WILL IT EMPTY?"
   },
   {
-   "text": "And the last drops would sit in trenches almost seven miles deep.",
-   "visual": "sky: seabed, water | ~7 miles",
-   "source": "confirmed: NASA (NOAA data)"
+   "text": "Keep scooping, and it takes around five hundred years.",
+   "visual": "beach; METER ~500"
   },
   {
-   "text": "And every bucket gets dumped on land.",
-   "visual": "beach: bucket(worried) | on land"
+   "text": "And the last drops sit in trenches almost seven miles deep.",
+   "visual": "sky"
   },
   {
-   "text": "Then it all runs downhill, back to the sea.",
-   "visual": "beach: bucket(shock), water | downhill"
+   "text": "But here's the catch: every bucket gets dumped on land.",
+   "visual": "beach"
   },
   {
-   "text": "So after five hundred years, the ocean is right where it started.",
-   "visual": "beach: bucket(sleepy), bucket(sleepy), bucket(sleepy), bucket(sleepy), bucket(sleepy) | still full"
+   "text": "So it all runs downhill, back to the sea.",
+   "visual": "beach"
+  },
+  {
+   "text": "That means after five hundred years, the ocean is right where it started.",
+   "visual": "beach"
   }
  ],
  "facts": [
@@ -66,13 +66,14 @@
    "url": "https://svs.gsfc.nasa.gov/4823"
   }
  ],
- "payoff": "Then it all runs downhill, back to the sea.",
- "loop": "So after five hundred years, the ocean is right where it started. -> Could everyone on Earth drain the ocean with buckets?",
+ "payoff": "So it all runs downhill, back to the sea.",
+ "loop": "That means after five hundred years, the ocean is right where it started.",
  "score": {
   "curiosity": 5,
   "visual": 4,
   "facts": 4,
   "us": 4
  },
- "flow_rewrite": "2026-12-16: rewritten for causal flow (but/so/that's why) and a plain answer + loop ending"
+ "flow_rewrite": "2026-12-16: rewritten for causal flow (but/so/that's why) and a plain answer + loop ending",
+ "skeleton": "2026-12-16: stake -> ask card -> twist -> numbered steps -> loop (knowledge/videos/ig_dopamin_reel.md)"
 }
