@@ -51,7 +51,8 @@
  "sub_fix": {
   "fillip": "fill-up",
   "intents": "in tenths",
-  "noticed": "notice"
+  "noticed": "notice",
+  "adjust": "add just"
  },
  "layout": "full",
  "sub_style": "word",

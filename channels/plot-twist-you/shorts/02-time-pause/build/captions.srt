@@ -1,59 +1,63 @@
 1
-00:00:00,100 --> 00:00:02,240
+00:00:00,100 --> 00:00:02,320
 You snap your fingers and the whole school
 
 2
-00:00:02,240 --> 00:00:02,600
+00:00:02,320 --> 00:00:02,660
 freezes.
 
 3
-00:00:03,379 --> 00:00:05,139
+00:00:03,480 --> 00:00:05,320
 Your teacher stops mid -sentence.
 
 4
-00:00:05,519 --> 00:00:06,120
+00:00:05,720 --> 00:00:06,339
 Nobody blinks.
 
 5
-00:00:06,710 --> 00:00:08,789
-Plan one, the last slice of pizza.
+00:00:06,960 --> 00:00:09,080
+Plan one the last slice of pizza
 
 6
-00:00:09,439 --> 00:00:10,980
-Free Nobody Saw a Thing
+00:00:09,814 --> 00:00:10,375
+Free.
 
 7
-00:00:11,595 --> 00:00:12,735
-Problem footsteps.
+00:00:10,654 --> 00:00:11,375
+Nobody saw a thing.
 
 8
-00:00:13,214 --> 00:00:13,894
-Someone else is moving.
+00:00:12,070 --> 00:00:13,290
+Problem footsteps.
 
 9
-00:00:14,625 --> 00:00:16,804
-It's the new kid Zara, and she's smiling.
+00:00:13,810 --> 00:00:14,570
+Someone else is moving.
 
 10
-00:00:17,504 --> 00:00:18,924
-Took you long enough, she says.
+00:00:15,324 --> 00:00:17,684
+It's the new kid, Zara, and she's smiling.
 
 11
-00:00:19,559 --> 00:00:21,079
-I've been snapping since Monday.
+00:00:18,454 --> 00:00:19,994
+Took you long enough, she says.
 
 12
-00:00:21,815 --> 00:00:23,915
-Fix, you snap to unfreeze everyone.
+00:00:20,635 --> 00:00:22,215
+I've been snapping since Monday.
 
 13
-00:00:24,570 --> 00:00:25,609
-Nothing happens.
+00:00:22,964 --> 00:00:25,125
+Fix you snap to unfreeze everyone
 
 14
-00:00:26,375 --> 00:00:28,315
-She snaps, the noise comes back.
+00:00:25,820 --> 00:00:26,940
+Nothing happens.
 
 15
-00:00:28,905 --> 00:00:31,185
+00:00:27,725 --> 00:00:29,725
+She snaps, the noise comes back.
+
+16
+00:00:30,355 --> 00:00:32,655
 And tomorrow morning, she snaps first.

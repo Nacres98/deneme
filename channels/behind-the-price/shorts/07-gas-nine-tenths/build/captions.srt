@@ -1,83 +1,87 @@
 1
-00:00:00,100 --> 00:00:02,459
+00:00:00,100 --> 00:00:02,120
 Every gas price in America ends in a
 
 2
-00:00:02,459 --> 00:00:04,239
+00:00:02,120 --> 00:00:04,259
 tiny nine, and it's not a typo.
 
 3
-00:00:05,009 --> 00:00:07,730
-It's the 1930s, you run a gas station
+00:00:04,522 --> 00:00:05,742
+It's the 1930s.
 
 4
-00:00:07,730 --> 00:00:09,289
-and gas costs just pennies.
+00:00:05,982 --> 00:00:08,201
+You run a gas station and gas costs
 
 5
-00:00:09,919 --> 00:00:12,140
-Then the government adds a gas tax worth
+00:00:08,201 --> 00:00:08,942
+just pennies.
 
 6
-00:00:12,140 --> 00:00:13,179
-a fraction of a cent.
+00:00:09,182 --> 00:00:11,083
+Then the government adds a gas tax, worth
 
 7
-00:00:13,830 --> 00:00:15,830
-Round up a whole cent on cheap gas
+00:00:11,083 --> 00:00:11,942
+a fraction of a cent.
 
 8
-00:00:15,830 --> 00:00:16,690
-that's a big jump.
+00:00:12,138 --> 00:00:14,099
+Round up a whole cent, on cheap gas,
 
 9
-00:00:17,265 --> 00:00:19,225
-So you price in tenths and add just the
+00:00:14,439 --> 00:00:15,018
+that's a big jump.
 
 10
-00:00:19,225 --> 00:00:19,505
-tax.
+00:00:15,192 --> 00:00:17,393
+So you price in tenths and add just the
 
 11
-00:00:20,175 --> 00:00:22,935
-Fast forward, gas gets expensive, and that old
+00:00:17,393 --> 00:00:17,652
+tax.
 
 12
-00:00:22,935 --> 00:00:23,755
-reason is gone.
+00:00:18,019 --> 00:00:20,539
+Fast forward, gas gets expensive, and that old
 
 13
-00:00:24,460 --> 00:00:25,580
-But you notice something.
+00:00:20,539 --> 00:00:21,219
+reason is gone.
 
 14
-00:00:26,269 --> 00:00:28,589
-Three forty -nine and nine -tenths just feels
+00:00:21,495 --> 00:00:22,295
+But you notice something.
 
 15
-00:00:28,589 --> 00:00:29,769
-cheaper than three fifty.
+00:00:22,567 --> 00:00:25,167
+349 and 9 tenths just feels cheaper than
 
 16
-00:00:30,530 --> 00:00:32,390
-So you keep it, and so does every
+00:00:25,167 --> 00:00:25,446
+350.
 
 17
-00:00:32,390 --> 00:00:33,429
-station in the country.
+00:00:25,917 --> 00:00:27,477
+So you keep it, and so does every
 
 18
-00:00:34,090 --> 00:00:36,230
-On a 15 -gallon fill -up, that tiny
+00:00:27,477 --> 00:00:28,297
+station in the country.
 
 19
-00:00:36,230 --> 00:00:38,150
-nine costs you about 13 cents.
+00:00:28,518 --> 00:00:30,638
+On a 15 gallon fill up that tiny
 
 20
-00:00:38,825 --> 00:00:40,505
-Next time you fill up, look for the
+00:00:30,638 --> 00:00:32,498
+9 costs you about 13 cents.
 
 21
-00:00:40,505 --> 00:00:41,025
+00:00:32,850 --> 00:00:34,450
+Next time you fill up, look for the
+
+22
+00:00:34,450 --> 00:00:35,030
 tiny nine.
