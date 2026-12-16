@@ -172,9 +172,64 @@ def item(img, kind, x, y, s=1.0, **kw):
     if kind == "splat":
         fl = kw.get("flavor", "vanilla")
         d.ellipse((x - 60 * k, y - 16 * k, x + 60 * k, y + 16 * k), fill=SCOOP[fl], outline=INK, width=int(4 * k))
+    if kind == "bag":
+        return bag(img, x, y, k, kw.get("puff", 1.0), kw.get("open", 0), kw.get("rot", 0.0), kw.get("label", "CRUNCHOS"))
+    if kind == "chip":
+        return chip(img, x, y, k, kw.get("rot", 0.0))
     if kind == "price":  # small tag
         d.rounded_rectangle((x - 70 * k, y - 34 * k, x + 70 * k, y + 34 * k), 12, fill="white", outline=INK, width=4)
         d.text((x, y), kw.get("text", "$1"), font=F(44 * k), fill=INK, anchor="mm")
+
+
+BAG = (40, 120, 220); BAG_BAND = (255, 214, 64); CHIP = (246, 196, 72)
+
+
+def chip(img, x, y, k=1.0, rot=0.0):
+    """One wavy potato chip (original prop)."""
+    d = ImageDraw.Draw(img); pts = []
+    for i in range(12):
+        a = math.radians(i * 30 + rot); r = 34 * k * (1 + 0.12 * math.sin(i * 2.3))
+        pts.append((x + math.cos(a) * r, y + math.sin(a) * r * 0.78))
+    d.polygon(pts, fill=CHIP, outline=INK, width=max(2, int(4 * min(1, k))))
+    d.arc((x - 18 * k, y - 10 * k, x + 14 * k, y + 14 * k), 200, 320, fill=shade(CHIP, 0.8), width=max(1, int(3 * k)))
+
+
+def bag(img, x, y, k=1.0, puff=1.0, open_=0, rot=0.0, label="CRUNCHOS"):
+    """Our own snack bag, centred on (x, y). puff 1 = fat pillow of air, 0 = flat and wrinkled; open_ tears the top."""
+    w, h = 250 * k * (0.78 + 0.22 * min(puff, 1.3)), 330 * k * (0.88 + 0.12 * min(puff, 1.3)); pad = int(90 * k)
+    L = Image.new("RGBA", (int(w + 2 * pad), int(h + 2 * pad)), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
+    cx, cy = L.width / 2, L.height / 2; bulge = (puff - 0.45) * 60 * k
+    side = lambda sx: [(cx + sx * (w / 2 + bulge * math.sin(math.pi * u)) + (0 if puff > 0.5 else sx * 8 * k * math.sin(u * 19)),
+                        cy - h / 2 + u * h) for u in [i / 16 for i in range(17)]]
+    pts = side(1) + side(-1)[::-1]
+    d.polygon(pts, fill=BAG, outline=INK, width=int(5 * k) or 2)
+    d.polygon([(cx + w * 0.12, cy - h * 0.42), (cx + w * 0.3, cy - h * 0.4), (cx + w * 0.22, cy + h * 0.3), (cx + w * 0.06, cy + h * 0.25)],
+              fill=shade(BAG, 1.25))   # shine
+    for yy, torn in ((cy - h / 2, open_), (cy + h / 2, 0)):   # crimped seals (top one torn when open)
+        n = 12
+        if torn:
+            zz = [(cx - w / 2 + i * w / n, yy + (14 * k if i % 2 else -4 * k)) for i in range(n + 1)]
+            d.polygon(zz + [(cx + w / 2 - 20 * k, yy + 30 * k), (cx - w / 2 + 20 * k, yy + 30 * k)], fill=(20, 20, 30))
+            d.line(zz, fill=INK, width=int(4 * k) or 2)
+        else:
+            d.rectangle((cx - w / 2 - 4 * k, yy - 16 * k, cx + w / 2 + 4 * k, yy + 16 * k), fill=shade(BAG, 0.8), outline=INK, width=int(4 * k) or 2)
+            for i in range(n + 1):
+                xx = cx - w / 2 + i * w / n
+                d.line((xx, yy - 16 * k, xx, yy + 16 * k), fill=INK, width=max(1, int(2 * k)))
+    by = cy - h * 0.12
+    d.rounded_rectangle((cx - w * 0.46, by - 46 * k, cx + w * 0.46, by + 46 * k), int(16 * k), fill=BAG_BAND, outline=INK, width=int(4 * k) or 2)
+    f = F(44 * k)
+    while f.getlength(label) > w * 0.86 and f.size > 8:
+        f = F(f.size - 2)
+    d.text((cx, by), label, font=f, fill=(220, 40, 40), anchor="mm", stroke_width=int(3 * k), stroke_fill=INK)
+    chip(L, cx - w * 0.1, cy + h * 0.22, 1.2 * k, 10); chip(L, cx + w * 0.16, cy + h * 0.25, 1.0 * k, 70)
+    if puff < 0.5:   # wrinkles
+        for i in range(5):
+            xx = cx - w * 0.35 + i * w * 0.17
+            d.line((xx, cy - h * 0.38, xx + 12 * k, cy - h * 0.2, xx - 8 * k, cy - h * 0.05), fill=shade(BAG, 0.6), width=int(4 * k) or 2)
+    if rot:
+        L = L.rotate(rot, expand=True, resample=Image.BICUBIC)
+    img.alpha_composite(L, (int(x - L.width / 2), int(y - L.height / 2)))
 
 
 def sfx_word(img, text, x, y, s=1.0, a=1.0, rot=-8, col=(255, 214, 64)):
@@ -258,14 +313,14 @@ def table(img, top, h=None):
         d.arc((-200 + i * 90, y - 20, 700 + i * 90, y + 30), 190, 350, fill=(130, 86, 52), width=4)
 
 
-def caption_ticks(img, ticks, on, y=290):
+def caption_ticks(img, ticks, on, y=290, on_col=(90, 230, 100)):
     """Capybluh-style price ladder on top: all labels white, the current one green and bigger."""
     d = ImageDraw.Draw(img); W = img.size[0]
     fs = [F(86 if i == on else 60) for i in range(len(ticks))]
     total = sum(f.getlength(t) for f, t in zip(fs, ticks)) + 40 * (len(ticks) - 1)
     x = W / 2 - total / 2
     for i, (t, f) in enumerate(zip(ticks, fs)):
-        col = (90, 230, 100) if i == on else ((255, 255, 255) if i < on else (255, 255, 255, 120))
+        col = tuple(on_col) if i == on else ((255, 255, 255) if i < on else (255, 255, 255, 120))
         d.text((x, y), t, font=f, fill=col, anchor="lm", stroke_width=8, stroke_fill=INK)
         x += f.getlength(t) + 40
 

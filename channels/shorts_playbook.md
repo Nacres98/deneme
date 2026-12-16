@@ -140,4 +140,8 @@ The idea banks are in `channels/<slug>/shorts_ideas.json`. The panel's "Sırada"
 - **Shape:** a ladder or contrast the eye reads in 1 s (top caption ticks, the current one big and green) → each beat escalates
   → the last beat flips it (Grump wins, or the cheap one was better) → hard cut back to beat 1 (loop).
 - **Timing:** 2–3 s per beat, a reaction (face + emote + SFX) in every beat, camera punch-in on the payoff.
+- **Era ladder** (panel reference 2026-12-16, Oreo 2000/2026/2050, studied only): ticks are years (2000 green → 2026 yellow →
+  2050 red), the announcer says each year, Buddy opens the SAME snack each time and gets less (2000 overflows, 2026 mostly air,
+  2050 one crumb, Grump steals it). Invented brands only (CRUNCHOS). Props: `bag` (puff, open, rot), `chip`; items can
+  `attach` to a hand. First: `boxhead-buddy/shorts/02-chips-years`.
 - Upload sheet as usual; no facts needed, but no real brands, no food waste jokes that look like real waste of real products.

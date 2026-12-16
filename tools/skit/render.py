@@ -7,7 +7,7 @@ skit.json: {"title", "music": {"on", "db"}, "scenes": [{"dur": s, "set": "kitche
   "cam": [{"t": 0, "zoom": 1, "x": .5, "y": .5}, {"t": 1.2, "zoom": 1.2, ...}],
   "ticks": [["$1","$100","$1K","$1M"], 0] | "caption": "text",
   "actors": [{"kind": "buddy|frog", "x", "base", "s", <param>..., "keys": [{"t": s, "dur": s, <param>: v}]}],
-  "items": [{"kind": "cone|scoop|splat|price", "x", "y", "s", ..., "keys": [...] }],
+  "items": [{"kind": "cone|scoop|splat|price|bag|chip", "x", "y", "s", ..., "attach": [actor_i, "hand_r"], "keys": [...] }],
   "emotes": [{"kind": "sweat|anger|sparkle|!|?", "x", "y", "t0", "t1"}],
   "sfx": [[t, "pop|whoosh|impact|coin|chime|plop|burp|ding", gain_db]],
   "say": [[t, "One dollar."]]}]}   announcer lines (channel.json "voice", ElevenLabs; cached per text in audio/say/)
@@ -101,15 +101,35 @@ def _wahwah():  # sad trombone: four falling notes
     return (audio.lowpass(np.concatenate(out).astype(np.float32), 2200) * 0.45).astype(np.float32)
 
 
+def _rip():     # bag tearing: crackly noise burst
+    n = int(audio.SR * 0.35); t = np.arange(n) / audio.SR
+    g = np.clip(np.convolve((np.random.default_rng(8).random(n) > 0.96).astype(np.float32), np.ones(60), "same"), 0, 1)
+    return (audio.highpass(_noise(n, 9), 1500) * (0.3 + g) * np.minimum(1, t * 80) * np.exp(-t * 5)).astype(np.float32)
+
+
+def _hiss():    # air escaping a bag
+    n = int(audio.SR * 1.1); t = np.arange(n) / audio.SR
+    x = audio.highpass(_noise(n, 10), 2500) * np.minimum(1, t * 30) * np.exp(-t * 2.2)
+    return (x * (1 + 0.3 * np.sin(2 * np.pi * 9 * t))).astype(np.float32)
+
+
+def _rattle():  # shaking a bag: a few soft rustles
+    out = np.zeros(int(audio.SR * 0.8), np.float32); c = audio.highpass(_noise(int(audio.SR * 0.07), 11), 1200)
+    c = c * np.exp(-np.arange(len(c)) / audio.SR * 40)
+    for i in range(5):
+        j = int(i * audio.SR * 0.15); out[j:j + len(c)] += c * (1 - i * 0.12)
+    return out
+
+
 def _norm(f):
     return lambda: (lambda x: (x / (np.abs(x).max() + 1e-9) * 0.9).astype(np.float32))(f())
 
 
-for _f in ("_chomp", "_crunch", "_slurp", "_clank", "_brrr"):
+for _f in ("_chomp", "_crunch", "_slurp", "_clank", "_brrr", "_rip", "_hiss", "_rattle"):
     globals()[_f] = _norm(globals()[_f])
 _munch = _norm(_munch)
 audio.SFX.update({"plop": _plop, "burp": _burp, "ding": _ding, "chomp": _chomp, "crunch": _crunch, "munch": _munch,
-                  "slurp": _slurp, "gulp": _gulp, "clank": _clank, "brrr": _brrr, "wahwah": _wahwah})
+                  "slurp": _slurp, "gulp": _gulp, "rip": _rip, "hiss": _hiss, "rattle": _rattle, "clank": _clank, "brrr": _brrr, "wahwah": _wahwah})
 
 
 def ease(u):
@@ -175,10 +195,21 @@ def frame(sc, t, cache):
     img = cache[key].copy()
     items = [state(dict(it), it.get("keys"), t) for it in sc.get("items", [])]
     behind = [it for it in items if it.get("layer") == "back"]
+    pts = {}
+    skip = ("kind", "x", "y", "s", "keys", "layer", "show", "attach")
+
+    def put(it):   # "attach": [actor_index, "hand_r"|"hand_l"|"head"] makes x, y offsets from that point
+        x, y = it["x"], it["y"]
+        if it.get("attach"):
+            p = pts.get(it["attach"][0], {}).get(it["attach"][1])
+            if p is None:
+                return
+            x, y = p[0] + x, p[1] + y
+        draw.item(img, it["kind"], x, y, it.get("s", 1), **{k: v for k, v in it.items() if k not in skip})
     for it in behind:
         if it.get("show", 1):
-            draw.item(img, it["kind"], it["x"], it["y"], it.get("s", 1), **{k: v for k, v in it.items() if k not in ("kind", "x", "y", "s", "keys", "layer", "show")})
-    for a in sc.get("actors", []):
+            put(it)
+    for ai, a in enumerate(sc.get("actors", [])):
         st = state(a, a.get("keys"), t)
         if not st.get("show", 1):
             continue
@@ -186,7 +217,7 @@ def frame(sc, t, cache):
         if st["kind"] == "buddy":
             hold = st.get("hold")
             jx = st.get("jitter", 0) * math.sin(t * 70)
-            draw.buddy(img, st["x"] + jx, st["base"] + 6 * math.sin(t * 3.1) * st.get("idle", 1), st.get("s", 1), st.get("expr", "happy"), st.get("al", 0), st.get("ar", 0),
+            pts[ai] = draw.buddy(img, st["x"] + jx, st["base"] + 6 * math.sin(t * 3.1) * st.get("idle", 1), st.get("s", 1), st.get("expr", "happy"), st.get("al", 0), st.get("ar", 0),
                        tuple(st.get("look", (0, 0))), blink, st.get("hop", 0), st.get("legs", True), (hold[0], hold[1]) if hold else None, t,
                        st.get("hdx", 0), st.get("hdy", 0), tuple(int(v) for v in st["tint"]) if st.get("tint") else None, st.get("hold_back", False),
                        st.get("bl", 0), st.get("br", 0))
@@ -196,7 +227,7 @@ def frame(sc, t, cache):
         draw.table(img, sc["table"])
     for it in items:
         if it.get("layer") != "back" and it.get("show", 1):
-            draw.item(img, it["kind"], it["x"], it["y"], it.get("s", 1), **{k: v for k, v in it.items() if k not in ("kind", "x", "y", "s", "keys", "layer", "show")})
+            put(it)
     for e in sc.get("emotes", []):
         if e.get("t0", 0) <= t <= e.get("t1", 99):
             a = ease((t - e.get("t0", 0)) / 0.15)
@@ -210,7 +241,7 @@ def frame(sc, t, cache):
         w, h = W / z, H / z; x0 = min(max(0, cx * W - w / 2), W - w); y0 = min(max(0, cy * H - h / 2), H - h)
         img = img.resize((W, H), Image.LANCZOS, box=(x0, y0, x0 + w, y0 + h))
     if sc.get("ticks"):
-        draw.caption_ticks(img, sc["ticks"][0], sc["ticks"][1])
+        draw.caption_ticks(img, sc["ticks"][0], sc["ticks"][1], on_col=sc.get("tick_col", (90, 230, 100)))
     if sc.get("caption"):
         draw.caption(img, sc["caption"])
     return img
@@ -230,8 +261,9 @@ def main():
         print("[still]", sd); return
     sfx, t0 = [], 0.0
     for i, sc in enumerate(scenes):
-        if i:
-            sfx.append((t0 + 0.01, "swish", -14))
+        if i:   # scene transition sounds; skit.json "transition": [[name, gain_db, offset_s], ...]
+            for e in spec.get("transition", [["swish", -14]]):
+                sfx.append((t0 + (e[2] if len(e) > 2 else 0.01), e[0], e[1]))
         sfx += [(t0 + e[0], e[1], e[2] if len(e) > 2 else -8) for e in sc.get("sfx", [])]
         t0 += sc["dur"]
     vo = np.zeros(int(total * audio.SR), np.float32)

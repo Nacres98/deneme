@@ -2,13 +2,56 @@
  "series": "Buddy vs Grump",
  "format": "wordless skit, 10-20 s, 3-5 beats, top caption ladder or label, ends on Grump winning (or a twist) + hard cut loop",
  "ideas": [
-  {"slug": "ice-cream", "title": "Ice Cream: $1 vs $1M", "note": "price ladder; $1M = giant cone, Grump already on top eating it"},
-  {"slug": "pizza-night", "title": "Pizza: Expectation vs Reality", "note": "expectation: perfect cheese pull; reality: Grump took every slice but the crust"},
-  {"slug": "alarm", "title": "Monday Alarm vs Saturday Alarm", "note": "Mon: 5 snoozes, falls out of bed; Sat: wide awake at 6 am for no reason"},
-  {"slug": "gift-box", "title": "Gift Box: $1 vs $1M", "note": "each box bigger; $1M box opens and it's Grump, grumpy"},
-  {"slug": "last-cookie", "title": "Don't Touch My Cookie", "note": "Buddy hides the cookie in 3 places; Grump is inside each hiding spot"},
-  {"slug": "diet", "title": "Diet: Day 1 vs Day 3", "note": "Day 1 salad and smile; Day 3 hugging the fridge at night, Grump guarding it"},
-  {"slug": "sandwich", "title": "Sandwich: Kid vs Adult", "note": "kid: crust cut off, shapes; adult: one bread, one cheese, done"},
-  {"slug": "birthday-cake", "title": "Birthday Cake: 1 Candle vs 100 Candles", "note": "ladder of candles; 100 = smoke alarm + Grump with an extinguisher"}
+  {
+   "slug": "ice-cream",
+   "title": "Ice Cream: $1 vs $1M",
+   "note": "price ladder; $1M = giant cone, Grump already on top eating it"
+  },
+  {
+   "slug": "chips-years",
+   "title": "Chips: 2000 vs 2026 vs 2050",
+   "note": "era ladder from a panel reference; same bag gets bigger, less inside; 2050 = one crumb, Grump eats it",
+   "status": "made 02-chips-years"
+  },
+  {
+   "slug": "pizza-night",
+   "title": "Pizza: Expectation vs Reality",
+   "note": "expectation: perfect cheese pull; reality: Grump took every slice but the crust"
+  },
+  {
+   "slug": "alarm",
+   "title": "Monday Alarm vs Saturday Alarm",
+   "note": "Mon: 5 snoozes, falls out of bed; Sat: wide awake at 6 am for no reason"
+  },
+  {
+   "slug": "gift-box",
+   "title": "Gift Box: $1 vs $1M",
+   "note": "each box bigger; $1M box opens and it's Grump, grumpy"
+  },
+  {
+   "slug": "last-cookie",
+   "title": "Don't Touch My Cookie",
+   "note": "Buddy hides the cookie in 3 places; Grump is inside each hiding spot"
+  },
+  {
+   "slug": "diet",
+   "title": "Diet: Day 1 vs Day 3",
+   "note": "Day 1 salad and smile; Day 3 hugging the fridge at night, Grump guarding it"
+  },
+  {
+   "slug": "sandwich",
+   "title": "Sandwich: Kid vs Adult",
+   "note": "kid: crust cut off, shapes; adult: one bread, one cheese, done"
+  },
+  {
+   "slug": "birthday-cake",
+   "title": "Birthday Cake: 1 Candle vs 100 Candles",
+   "note": "ladder of candles; 100 = smoke alarm + Grump with an extinguisher"
+  },
+  {
+   "slug": "cereal-years",
+   "title": "Cereal Box: 2000 vs 2026 vs 2050",
+   "note": "era ladder variant: box gets taller, bowl gets fewer flakes; 2050 Grump is the toy inside"
+  }
  ]
 }
