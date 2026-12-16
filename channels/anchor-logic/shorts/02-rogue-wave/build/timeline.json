@@ -1,5 +1,5 @@
 {
- "total": 31.94,
+ "total": 32.415,
  "scenes": [
   {
    "id": "s01",
@@ -648,10 +648,10 @@
   {
    "id": "s08",
    "t0": 24.995,
-   "dur": 4.385,
+   "dur": 4.86,
    "voice_at": 25.095,
    "callouts": [],
-   "voice_dur": 4.325,
+   "voice_dur": 4.8,
    "chapter": null,
    "chapter_new": false,
    "cut": false,
@@ -725,19 +725,19 @@
        ]
       },
       "_t": [
-       1.2400000000000002,
-       2.5
+       1.56,
+       2.9
       ]
      },
-     "end": 4.385
+     "end": 4.859999999999999
     }
    ]
   },
   {
    "id": "s09",
-   "t0": 29.38,
+   "t0": 29.855,
    "dur": 2.56,
-   "voice_at": 29.48,
+   "voice_at": 29.955,
    "callouts": [],
    "voice_dur": 2.5,
    "chapter": null,
