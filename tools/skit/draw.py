@@ -23,24 +23,37 @@ def box(d, x, y, w, h, dep, c, r=10, ow=4):
     d.rounded_rectangle((x, y, x + w, y + h), r, fill=c, outline=INK, width=ow)
 
 
-def limb(d, sx, sy, ang, L, wd, c, hand=None, ow=4):
-    """Arm from shoulder (sx, sy); ang 0 = hanging down, 90 = straight out to the side it is on (sign of wd), 180 = up."""
-    a = math.radians(ang); side = 1 if wd > 0 else -1; wd = abs(wd)
-    ux, uy = side * math.sin(a), math.cos(a)          # along the arm
-    px, py = -uy, ux                                    # across
-    def quad(t0, t1, col):
-        pts = [(sx + ux * t0 * L + px * s * wd / 2, sy + uy * t0 * L + py * s * wd / 2) for s in (-1, 1)]
-        pts += [(sx + ux * t1 * L + px * s * wd / 2, sy + uy * t1 * L + py * s * wd / 2) for s in (1, -1)]
-        d.polygon(pts, fill=col, outline=INK, width=ow)
-    quad(0, 0.74, c)
-    quad(0.74, 1.0, hand or SKIN)
-    return sx + ux * L * 0.92, sy + uy * L * 0.92      # hand point
+def limb(d, sx, sy, ang, L, wd, c, hand=None, ow=4, bend=0.0):
+    """Arm from shoulder (sx, sy); ang 0 = hanging down, 90 = straight out to the side it is on (sign of wd), 180 = up.
+    bend folds the forearm (degrees, same sense as ang) so a hand can reach the mouth."""
+    side = 1 if wd > 0 else -1; wd = abs(wd)
+    def seg(x0, y0, a_deg, ln, cols):
+        a = math.radians(a_deg); ux, uy = side * math.sin(a), math.cos(a); px, py = -uy, ux
+        t = 0.0
+        for frac, col in cols:
+            t1 = t + frac
+            pts = [(x0 + ux * t * ln + px * s_ * wd / 2, y0 + uy * t * ln + py * s_ * wd / 2) for s_ in (-1, 1)]
+            pts += [(x0 + ux * t1 * ln + px * s_ * wd / 2, y0 + uy * t1 * ln + py * s_ * wd / 2) for s_ in (1, -1)]
+            d.polygon(pts, fill=col, outline=INK, width=ow)
+            t = t1
+        return x0 + ux * ln, y0 + uy * ln, ux, uy
+    if abs(bend) < 1:
+        ex, ey, ux, uy = seg(sx, sy, ang, L, [(0.74, c), (0.26, hand or SKIN)])
+        return ex - ux * L * 0.08, ey - uy * L * 0.08
+    ex, ey, _, _ = seg(sx, sy, ang, L * 0.5, [(1.0, c)])
+    d.ellipse((ex - wd / 2, ey - wd / 2, ex + wd / 2, ey + wd / 2), fill=c, outline=INK, width=ow)
+    hx, hy, ux, uy = seg(ex, ey, ang + bend, L * 0.5, [(0.55, c), (0.45, hand or SKIN)])
+    return hx - ux * L * 0.08, hy - uy * L * 0.08
 
 
 def face(d, cx, cy, s, expr, look=(0, 0), blink=False):
     ex = 34 * s; ey = cy - 6 * s; er = 17 * s; lx, ly = look[0] * 6 * s, look[1] * 5 * s
     for sx in (-1, 1):
         x = cx + sx * ex
+        if expr in ("pain", "freeze"):  # squeezed shut: > <
+            o = -sx   # left eye points right (>), right eye points left (<)
+            d.line([(x - o * er, ey - er * 0.7), (x + o * er * 0.6, ey), (x - o * er, ey + er * 0.7)], fill=INK, width=int(6 * s), joint="curve")
+            continue
         if expr in ("sleepy", "content") or blink:
             if expr == "content":
                 d.arc((x - er, ey - er * 0.6, x + er, ey + er), 200, 340, fill=INK, width=int(6 * s))
@@ -65,13 +78,25 @@ def face(d, cx, cy, s, expr, look=(0, 0), blink=False):
         d.arc((cx - 22 * s, my, cx + 22 * s, my + 26 * s), 200, 340, fill=INK, width=int(6 * s))
     elif expr == "worried":
         d.line((cx - 18 * s, my + 6 * s, cx + 18 * s, my), fill=INK, width=int(6 * s))
+    elif expr == "chomp":  # wide open, top teeth
+        d.chord((cx - 40 * s, my - 30 * s, cx + 40 * s, my + 46 * s), 0, 360, fill=(120, 40, 50), outline=INK, width=int(5 * s))
+        d.rectangle((cx - 26 * s, my - 26 * s, cx + 26 * s, my - 14 * s), fill="white", outline=INK, width=int(3 * s))
+        d.ellipse((cx - 18 * s, my + 18 * s, cx + 18 * s, my + 38 * s), fill=(230, 110, 120))
+    elif expr == "pain":
+        pts = [(cx - 30 * s + i * 10 * s, my + (6 if i % 2 else -6) * s) for i in range(7)]
+        d.line(pts, fill=INK, width=int(6 * s))
+    elif expr == "freeze":
+        d.rectangle((cx - 28 * s, my - 10 * s, cx + 28 * s, my + 14 * s), fill="white", outline=INK, width=int(4 * s))
+        for i in range(1, 4):
+            d.line((cx - 28 * s + i * 14 * s, my - 10 * s, cx - 28 * s + i * 14 * s, my + 14 * s), fill=INK, width=int(3 * s))
     elif expr == "eat":
         d.ellipse((cx - 18 * s, my - 12 * s, cx + 18 * s, my + 16 * s), fill=(120, 40, 50), outline=INK, width=int(4 * s))
     else:
         d.line((cx - 14 * s, my + 4 * s, cx + 14 * s, my + 4 * s), fill=INK, width=int(6 * s))
 
 
-def buddy(img, x, base, s=1.0, expr="happy", al=0, ar=0, look=(0, 0), blink=False, hop=0, legs=True, hold=None, t=0.0):
+def buddy(img, x, base, s=1.0, expr="happy", al=0, ar=0, look=(0, 0), blink=False, hop=0, legs=True, hold=None, t=0.0,
+          hdx=0.0, hdy=0.0, face_tint=None, hold_back=False, bl=0.0, br=0.0):
     """Boxhead Buddy standing on `base` (pixels). Returns the right hand point (for held items)."""
     d = ImageDraw.Draw(img); dep = 26 * s; base -= hop
     if legs:
@@ -84,14 +109,16 @@ def buddy(img, x, base, s=1.0, expr="happy", al=0, ar=0, look=(0, 0), blink=Fals
     d.rounded_rectangle((x - 48 * s, base - 225 * s, x + 48 * s, base - 175 * s), 10, outline=INK, width=int(4 * s), fill=shade(HOOD, 0.9))
     for sx in (-1, 1):
         d.line((x + sx * 22 * s, ty + 4, x + sx * 26 * s, ty + 60 * s), fill=SHOE, width=int(6 * s))
-    hl = limb(d, x - 86 * s, ty + 26 * s, al, 190 * s, -56 * s, HOOD)
-    hr = limb(d, x + 86 * s, ty + 26 * s, ar, 190 * s, 56 * s, HOOD)
+    hl = limb(d, x - 86 * s, ty + 26 * s, al, 190 * s, -56 * s, HOOD, bend=bl)
+    hr = limb(d, x + 86 * s, ty + 26 * s, ar, 190 * s, 56 * s, HOOD, bend=br)
     hx, hy = x - 92 * s, base - 520 * s
     d.rounded_rectangle((hx - 14 * s, hy + 18 * s, hx + 198 * s, hy + 200 * s), 30, fill=shade(HOOD, 0.85), outline=INK, width=int(4 * s))
-    box(d, hx, hy, 184 * s, 184 * s, dep * 1.1, SKIN, 26)
+    box(d, hx, hy, 184 * s, 184 * s, dep * 1.1, face_tint or SKIN, 26)
+    if hold and hold_back:   # item between head and face? no: drawn under the face so the mouth bites over it
+        item(img, hold[0], hr[0] + hdx * s, hr[1] + hdy * s, s, **hold[1])
     face(d, x, hy + 92 * s, s, expr, look, blink)
-    if hold:
-        item(img, hold[0], hr[0], hr[1], s, **hold[1])
+    if hold and not hold_back:
+        item(img, hold[0], hr[0] + hdx * s, hr[1] + hdy * s, s, **hold[1])
     return {"hand_r": hr, "hand_l": hl, "head": (x, hy + 92 * s), "top": hy}
 
 
@@ -125,9 +152,12 @@ def item(img, kind, x, y, s=1.0, **kw):
         for i in range(-2, 3):
             d.line((x + i * 14 * k - 14 * k, y - 50 * k, x + i * 7 * k, y + 20 * k), fill=shade(cc, 0.8), width=int(3 * k))
         sy = y - 50 * k
-        for j, fl in enumerate(kw.get("scoops", ["vanilla"])):
-            r = 40 * k * kw.get("scoop_k", 1.0)
-            d.ellipse((x - r, sy - r * 1.6, x + r, sy + r * 0.3), fill=SCOOP[fl], outline=INK, width=int(4 * k))
+        sc_ = kw.get("scoops", ["vanilla"]); bite = kw.get("bite", 0)
+        for j, fl in enumerate(sc_):
+            r = 40 * k * kw.get("scoop_k", 1.0); bb = (sy - r * 1.6, sy + r * 0.3)
+            if j >= len(sc_) - int(round(bite)):   # bite = number of top scoops already eaten
+                continue
+            d.ellipse((x - r, bb[0], x + r, bb[1]), fill=SCOOP[fl], outline=INK, width=int(4 * k))
             sy -= r * 1.3
         if kw.get("cherry"):
             d.ellipse((x - 12 * k, sy - 22 * k, x + 12 * k, sy + 2 * k), fill=(220, 30, 50), outline=INK, width=3)
@@ -147,6 +177,18 @@ def item(img, kind, x, y, s=1.0, **kw):
         d.text((x, y), kw.get("text", "$1"), font=F(44 * k), fill=INK, anchor="mm")
 
 
+def sfx_word(img, text, x, y, s=1.0, a=1.0, rot=-8, col=(255, 214, 64)):
+    """Comic SFX word ("CLANK!", "BRRR", "CHOMP") that punches in."""
+    if a <= 0:
+        return
+    f = F(int(110 * s * (1 + 0.4 * (1 - a))))
+    tw = int(f.getlength(text) + 80); th = int(f.size * 1.6)
+    lay = Image.new("RGBA", (tw, th), (0, 0, 0, 0))
+    ImageDraw.Draw(lay).text((tw / 2, th / 2), text, font=f, fill=col, anchor="mm", stroke_width=int(10 * s), stroke_fill=INK)
+    lay = lay.rotate(rot, expand=True, resample=Image.BICUBIC)
+    img.alpha_composite(lay, (int(x - lay.width / 2), int(y - lay.height / 2)))
+
+
 def emote(img, kind, x, y, s=1.0, a=1.0):
     if a <= 0:
         return
@@ -163,6 +205,21 @@ def emote(img, kind, x, y, s=1.0, a=1.0):
             cx, cy = x + dx * s, y + dy * s; rr = r * s * (0.7 + 0.3 * a)
             d.polygon([(cx, cy - rr), (cx + rr * 0.3, cy - rr * 0.3), (cx + rr, cy), (cx + rr * 0.3, cy + rr * 0.3),
                        (cx, cy + rr), (cx - rr * 0.3, cy + rr * 0.3), (cx - rr, cy), (cx - rr * 0.3, cy - rr * 0.3)], fill=(255, 230, 80), outline=INK)
+    elif kind == "frost":
+        for i, (dx, dy) in enumerate([(0, 0), (-120, 60), (110, 40), (-60, -70), (70, -60)]):
+            cx, cy, r = x + dx * s, y + dy * s, 18 * s
+            for ang in (0, 60, 120):
+                ra = math.radians(ang + 20 * a)
+                d.line((cx - math.cos(ra) * r, cy - math.sin(ra) * r, cx + math.cos(ra) * r, cy + math.sin(ra) * r), fill=(150, 210, 255), width=int(6 * s))
+    elif kind == "clank":
+        for i in range(10):
+            ra = math.radians(i * 36)
+            d.line((x + math.cos(ra) * 30 * s, y + math.sin(ra) * 30 * s, x + math.cos(ra) * 80 * s * (0.7 + 0.3 * a), y + math.sin(ra) * 80 * s * (0.7 + 0.3 * a)), fill=(255, 220, 60), width=int(8 * s))
+    elif kind == "crumbs":
+        for i in range(8):
+            ra = math.radians(i * 47 + 10); rr = (40 + 50 * a) * s
+            cx, cy = x + math.cos(ra) * rr, y + math.sin(ra) * rr * 0.7
+            d.ellipse((cx - 9 * s, cy - 9 * s, cx + 9 * s, cy + 9 * s), fill=(250, 240, 210) if i % 2 else (250, 160, 180), outline=INK, width=3)
     elif kind in ("!", "?", "!?", "..."):
         f = F(110 * s)
         d.text((x, y), kind, font=f, fill=(255, 214, 64), anchor="mm", stroke_width=int(9 * s), stroke_fill=INK)

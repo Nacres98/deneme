@@ -45,7 +45,71 @@ def _ding():
     return ((np.sin(2 * np.pi * 1318 * t) + 0.5 * np.sin(2 * np.pi * 2637 * t)) * np.exp(-t * 5) * 0.5).astype(np.float32)
 
 
-audio.SFX.update({"plop": _plop, "burp": _burp, "ding": _ding})
+def _noise(n, seed=1):
+    return np.random.default_rng(seed).standard_normal(n).astype(np.float32)
+
+
+def _chomp():   # bite: click + short low noise thump
+    n = int(audio.SR * 0.16); t = np.arange(n) / audio.SR
+    x = audio.lowpass(_noise(n, 2), 1800) * np.exp(-t * 30) * 2.2 + np.sin(2 * np.pi * 140 * t) * np.exp(-t * 40)
+    return (x * 0.8).astype(np.float32)
+
+
+def _crunch():  # crackly bite
+    n = int(audio.SR * 0.3); t = np.arange(n) / audio.SR; x = _noise(n, 3)
+    gate = (np.random.default_rng(4).random(n) > 0.985).astype(np.float32)
+    gate = np.convolve(gate, np.ones(int(audio.SR * 0.004)), "same")
+    return (audio.highpass(x, 900) * np.clip(gate, 0, 1) * np.exp(-t * 6) * 1.4).astype(np.float32)
+
+
+def _munch():   # three quick chews
+    c = _chomp(); g = np.zeros(int(audio.SR * 0.2), np.float32)
+    return np.concatenate([c, g[:len(g) // 2], c * 0.8, g[:len(g) // 2], c * 0.7])
+
+
+def _slurp():
+    n = int(audio.SR * 0.5); t = np.arange(n) / audio.SR
+    x = audio.lowpass(_noise(n, 5), 2500) * (np.sin(2 * np.pi * (300 + 900 * t) * t) * 0.5 + 0.5)
+    return (x * np.sin(np.pi * t / t[-1]) * 1.2).astype(np.float32)
+
+
+def _gulp():
+    n = int(audio.SR * 0.25); t = np.arange(n) / audio.SR; f = 260 - 600 * t
+    return (np.sin(2 * np.pi * np.cumsum(f) / audio.SR) * np.exp(-t * 10) * 0.9).astype(np.float32)
+
+
+def _clank():   # metal: inharmonic partials
+    n = int(audio.SR * 0.9); t = np.arange(n) / audio.SR
+    x = sum(np.sin(2 * np.pi * f * t) * np.exp(-t * d) for f, d in [(523, 4), (1187, 6), (1931, 8), (2873, 11), (4101, 14)])
+    return (x * 0.3 + _noise(n, 6) * np.exp(-t * 60) * 0.5).astype(np.float32)
+
+
+def _brrr():    # teeth chatter / shiver
+    n = int(audio.SR * 0.9); t = np.arange(n) / audio.SR
+    x = audio.lowpass(_noise(n, 7), 1200) * (0.5 + 0.5 * np.sign(np.sin(2 * np.pi * 24 * t))) * np.sin(np.pi * t / t[-1])
+    return (x * 1.3).astype(np.float32)
+
+
+def _wahwah():  # sad trombone: four falling notes
+    out = []
+    for f, d in [(392, 0.32), (370, 0.32), (349, 0.32), (330, 0.9)]:
+        n = int(audio.SR * d); t = np.arange(n) / audio.SR
+        vib = 1 + (0.02 * np.sin(2 * np.pi * 6 * t) if d > 0.5 else 0)
+        ph = 2 * np.pi * np.cumsum(f * vib) / audio.SR
+        x = (np.sin(ph) + 0.5 * np.sin(2 * ph) + 0.3 * np.sin(3 * ph)) * np.minimum(1, t * 40) * np.minimum(1, (t[-1] - t) * 15 + 0.01)
+        out.append(x)
+    return (audio.lowpass(np.concatenate(out).astype(np.float32), 2200) * 0.45).astype(np.float32)
+
+
+def _norm(f):
+    return lambda: (lambda x: (x / (np.abs(x).max() + 1e-9) * 0.9).astype(np.float32))(f())
+
+
+for _f in ("_chomp", "_crunch", "_slurp", "_clank", "_brrr"):
+    globals()[_f] = _norm(globals()[_f])
+_munch = _norm(_munch)
+audio.SFX.update({"plop": _plop, "burp": _burp, "ding": _ding, "chomp": _chomp, "crunch": _crunch, "munch": _munch,
+                  "slurp": _slurp, "gulp": _gulp, "clank": _clank, "brrr": _brrr, "wahwah": _wahwah})
 
 
 def ease(u):
@@ -121,8 +185,11 @@ def frame(sc, t, cache):
         blink = (t % 2.7) < 0.09 and st.get("expr") not in ("shock",)
         if st["kind"] == "buddy":
             hold = st.get("hold")
-            draw.buddy(img, st["x"], st["base"] + 6 * math.sin(t * 3.1) * st.get("idle", 1), st.get("s", 1), st.get("expr", "happy"), st.get("al", 0), st.get("ar", 0),
-                       tuple(st.get("look", (0, 0))), blink, st.get("hop", 0), st.get("legs", True), (hold[0], hold[1]) if hold else None, t)
+            jx = st.get("jitter", 0) * math.sin(t * 70)
+            draw.buddy(img, st["x"] + jx, st["base"] + 6 * math.sin(t * 3.1) * st.get("idle", 1), st.get("s", 1), st.get("expr", "happy"), st.get("al", 0), st.get("ar", 0),
+                       tuple(st.get("look", (0, 0))), blink, st.get("hop", 0), st.get("legs", True), (hold[0], hold[1]) if hold else None, t,
+                       st.get("hdx", 0), st.get("hdy", 0), tuple(int(v) for v in st["tint"]) if st.get("tint") else None, st.get("hold_back", False),
+                       st.get("bl", 0), st.get("br", 0))
         else:
             draw.frog(img, st["x"], st["base"], st.get("s", 1), st.get("expr", "grump"), tuple(st.get("look", (0, 0))), st.get("hop", 0), st.get("mouth", 0))
     if sc.get("table") is not None:
@@ -134,6 +201,10 @@ def frame(sc, t, cache):
         if e.get("t0", 0) <= t <= e.get("t1", 99):
             a = ease((t - e.get("t0", 0)) / 0.15)
             draw.emote(img, e["kind"], e["x"], e["y"] - 10 * math.sin(t * 6), e.get("s", 1) * (0.6 + 0.4 * a), a)
+    for w in sc.get("words", []):
+        if w.get("t0", 0) <= t <= w.get("t1", 99):
+            draw.sfx_word(img, w["text"], w["x"], w["y"], w.get("s", 1), ease((t - w.get("t0", 0)) / 0.12), w.get("rot", -8),
+                          tuple(w.get("col", (255, 214, 64))))
     z, cx, cy = cam_at(sc.get("cam"), t)
     if z != 1.0:
         w, h = W / z, H / z; x0 = min(max(0, cx * W - w / 2), W - w); y0 = min(max(0, cy * H - h / 2), H - h)

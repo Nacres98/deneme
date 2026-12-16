@@ -134,6 +134,9 @@ The idea banks are in `channels/<slug>/shorts_ideas.json`. The panel's "Sırada"
 - **Own characters only:** Buddy (cube head, orange hoodie, navy pants) and Grump (blocky green frog). Never Roblox's Noob,
   Minecraft's Steve, GTA or any game's characters, logos or names; no "GTA 6" bait titles. Never copy another channel's skit;
   use common formats ($1 vs $1M, expectation vs reality, kid vs adult, then vs now) with our own jokes.
+- **Each rung = say → try → goes wrong** (user rule 2026-12-16, ref Steak $1 vs $1M): the announcer says the price, Buddy
+  tries to eat/use it, it goes wrong in a funny way (falls, brain freeze, hits gold, Grump steals it), with eating SFX behind
+  (slurp, chomp, munch, crunch, gulp, clank, brrr, burp, sad trombone) and a comic SFX word (PLOP, CHOMP, CLANK!).
 - **Shape:** a ladder or contrast the eye reads in 1 s (top caption ticks, the current one big and green) → each beat escalates
   → the last beat flips it (Grump wins, or the cheap one was better) → hard cut back to beat 1 (loop).
 - **Timing:** 2–3 s per beat, a reaction (face + emote + SFX) in every beat, camera punch-in on the payoff.
