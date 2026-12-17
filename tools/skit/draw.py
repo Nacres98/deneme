@@ -124,7 +124,10 @@ def buddy(img, x, base, s=1.0, expr="happy", al=0, ar=0, look=(0, 0), blink=Fals
     hood / pants recolour the outfit, hair="bun" gives the cube head a hair cap + bun (Mom), step -1..1 lifts one leg (running)."""
     d = ImageDraw.Draw(img); dep = 26 * s; base -= hop
     HD = tuple(hood) if hood else HOOD; PT = tuple(pants) if pants else PANTS
-    if legs:
+    if legs == "kneel":   # kneeling: short thighs to the knees on the ground (ground = base - 80 s), shoes tucked behind
+        for lx in (x - 62 * s, x + 4 * s):
+            box(d, lx, base - 150 * s, 58 * s, 70 * s, dep, PT, 8)
+    elif legs:
         for i, lx in enumerate((x - 62 * s, x + 4 * s)):
             lift = max(0.0, step if i == 0 else -step) * 55 * s
             box(d, lx, base - 150 * s, 58 * s, 150 * s - lift, dep, PT, 8)

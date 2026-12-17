@@ -53,7 +53,8 @@ def set_playground(img):
     for _ in range(140):
         x, y = rnd.uniform(40, 1040), rnd.uniform(1200, 1870)
         d.ellipse((x - 3, y - 2, x + 3, y + 2), fill=(215, 188, 135))
-    d.ellipse((260, 1470, 600, 1600), fill=(212, 182, 128), outline=(190, 160, 110), width=4)   # the hole Buddy digs
+    d.ellipse((380, 1560, 700, 1665), fill=(206, 176, 122), outline=(180, 150, 100), width=5)   # the hole Buddy digs
+    d.ellipse((420, 1580, 660, 1650), fill=(186, 154, 104))
 
 
 def set_digsite(img):
@@ -218,13 +219,30 @@ SETS = {"playground": set_playground, "digsite": set_digsite, "sidewalk": set_si
 
 
 # ---------------------------------------------------------------- props
-def shovel(img, x, y, k=1.0, rot=0.0, **_):
-    """Toy shovel; (x, y) = the grip; blade hangs below."""
+def shovel(img, x, y, k=1.0, rot=0.0, full=0, **_):
+    """Toy shovel; (x, y) = the grip (top of the handle); blade at the far end. rot 0 = blade straight down,
+    positive turns it counter-clockwise (90 = blade pointing right). full=1 shows a scoop of sand on the blade."""
     def fn(d, cx, cy):
-        d.rounded_rectangle((cx - 9 * k, cy - 70 * k, cx + 9 * k, cy + 70 * k), int(6 * k), fill=(255, 205, 50), outline=INK, width=max(2, int(4 * k)))
-        d.polygon([(cx - 38 * k, cy + 66 * k), (cx + 38 * k, cy + 66 * k), (cx + 30 * k, cy + 140 * k), (cx, cy + 160 * k), (cx - 30 * k, cy + 140 * k)],
+        d.rounded_rectangle((cx - 9 * k, cy - 10 * k, cx + 9 * k, cy + 100 * k), int(6 * k), fill=(255, 205, 50), outline=INK, width=max(2, int(4 * k)))
+        d.polygon([(cx - 36 * k, cy + 96 * k), (cx + 36 * k, cy + 96 * k), (cx + 30 * k, cy + 160 * k), (cx, cy + 176 * k), (cx - 30 * k, cy + 160 * k)],
                   fill=(230, 60, 60), outline=INK, width=max(2, int(4 * k)))
-    _rot(img, fn, x, y, 360 * k, rot)
+        if full:
+            d.ellipse((cx - 40 * k, cy + 104 * k, cx + 40 * k, cy + 162 * k), fill=(226, 196, 138), outline=INK, width=max(2, int(3 * k)))
+    _rot(img, fn, x, y, 400 * k, rot)
+
+
+def sandclump(img, x, y, k=1.0, **_):
+    d = ImageDraw.Draw(img)
+    for dx, dy, r in ((0, 0, 22), (-18, 8, 14), (16, 10, 12), (6, -14, 10)):
+        d.ellipse((x + (dx - r) * k, y + (dy - r) * k, x + (dx + r) * k, y + (dy + r) * k), fill=(226, 196, 138), outline=INK, width=max(1, int(3 * k)))
+
+
+def sandpile(img, x, y, k=1.0, size=0.0, **_):
+    """Pile of dug-out sand beside the hole; grows with `size` (0..1)."""
+    if size <= 0.02:
+        return
+    d = ImageDraw.Draw(img); w, h = (60 + 90 * size) * k, (14 + 50 * size) * k
+    d.chord((x - w, y - h * 2, x + w, y + h * 0.4), 180, 360, fill=(222, 192, 134), outline=INK, width=max(2, int(4 * k)))
 
 
 def sandpuff(img, x, y, k=1.0, a=1.0, col=(226, 198, 140), **_):
@@ -407,5 +425,5 @@ def shark(img, x, y, k=1.0, rot=0.0, mouth=1.0, **_):
     _rot(img, fn, x, y, 1000 * k, rot)
 
 
-ITEMS = {"shark": shark, "shovel": shovel, "sandpuff": sandpuff, "splash": splash, "rock": rock, "water": water, "whale": whale, "toycar": toycar,
+ITEMS = {"shark": shark, "sandclump": sandclump, "sandpile": sandpile, "shovel": shovel, "sandpuff": sandpuff, "splash": splash, "rock": rock, "water": water, "whale": whale, "toycar": toycar,
          "sportscar": sportscar, "police": police, "trex": trex, "toydino": toydino}

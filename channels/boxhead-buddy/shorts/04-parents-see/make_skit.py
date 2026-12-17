@@ -28,18 +28,41 @@ def push(dur, z0=1.0, z1=1.08, x=0.5, y=0.5):
 
 sc = []
 # ---------------- 1) sandbox -> dig site
-dig = alt(0.1, 2.0, 0.32, ar=(85, 30), look=([0, 1], [0.4, 1]))
+# Digging that reads: Buddy kneels at the hole, stabs the shovel in, lifts it full of sand, tosses the sand onto a pile beside him.
+# The sand clump flies on a real arc (g scaled to Buddy's size) and the pile grows on every landing.
+def dig(bx, base, s, cycles, pile, puff_g=3900):
+    sh = (bx + 86 * s, base - 304 * s); L = 0.92 * 190 * s
+    hand = lambda ar: (sh[0] + L * math.sin(math.radians(ar)), sh[1] + L * math.cos(math.radians(ar)))
+    ak, sk, items, sfx = [], [], [], []
+    for n, c in enumerate(cycles):
+        ak += [{"t": c, "dur": 0.18, "ar": 12, "hop": -12 * s, "look": [0.2, 1]},          # stab into the sand
+               {"t": c + 0.22, "dur": 0.16, "ar": 55, "hop": 0},                              # lift it, full
+               {"t": c + 0.40, "dur": 0.10, "ar": 95, "look": [1, 0.4]},                     # toss to the side
+               {"t": c + 0.52, "dur": 0.12, "ar": 30, "look": [0, 1]}]
+        sk += [{"t": c, "dur": 0.18, "rot": -12, "full": 0}, {"t": c + 0.22, "full": 1}, {"t": c + 0.22, "dur": 0.16, "rot": 60},
+               {"t": c + 0.40, "dur": 0.10, "rot": 135}, {"t": c + 0.47, "full": 0}, {"t": c + 0.52, "dur": 0.12, "rot": 20}]
+        hx, hy = hand(95); r = math.radians(135); x0, y0 = hx + 120 * s * math.sin(r), hy + 120 * s * math.cos(r)
+        T = 0.45; g = puff_g * s / 0.85; vx = (pile[0] - x0) / T; vy = (pile[1] - 10 * s - y0 - 0.5 * g * T * T) / T
+        t0 = c + 0.47
+        items.append(dict(kind="sandclump", x=x0, y=y0, s=1, k=s / 0.85, show=0, keys=[{"t": t0, "show": 1}, {"t": t0 + T, "show": 0}],
+                          traj=dict(t0=t0, t1=t0 + T, x0=x0, y0=y0, vx=vx, vy=vy, g=g)))
+        sfx += [[c + 0.06, "dig", -10], [t0 + T, "step", -18]]
+    pk = [{"t": c + 0.92, "dur": 0.1, "size": (n + 1) / len(cycles)} for n, c in enumerate(cycles)]
+    items.insert(0, dict(kind="sandpile", x=pile[0], y=pile[1], s=1, k=s / 0.85, size=0.15, keys=pk))
+    return ak, sk, items, sfx
+
+
+ak, sk, its, fx = dig(420, 1625, 0.85, (0.05, 0.65, 1.25), (850, 1625))
 sc.append(dict(dur=2.0, set="playground", caption=P, tr=TO_P,
-  actors=[dict(MOM, x=780, base=1250, s=1.2, expr="happy", look=[-1, 0.6], al=12, ar=12, keys=[{"t": 1.0, "expr": "content"}]),
-          dict(kind="buddy", x=420, base=1560, s=0.85, expr="happy", look=[0, 1], al=25, ar=85, keys=dig)],
-  items=[dict(kind="shovel", x=0, y=10, s=1, k=0.85, rot=-30, attach=[1, "hand_r"], keys=alt(0.1, 2.0, 0.32, rot=(-30, 25)))] +
-        [dict(kind="sandpuff", x=470, y=1530, s=1, k=0.9, a=0, keys=[{"t": t, "a": 0.01}, {"t": t + 0.01, "dur": 0.3, "a": 0.99, "lin": 1}])
-         for t in (0.42, 1.06, 1.7)],
-  cam=push(2.0, 1.0, 1.05, 0.5, 0.55), sfx=[[t, "dig", -10] for t in (0.42, 1.06, 1.7)]))
+  actors=[dict(MOM, x=760, base=1250, s=1.2, expr="happy", look=[-1, 0.6], al=12, ar=12, keys=[{"t": 1.0, "expr": "content"}]),
+          dict(kind="buddy", x=420, base=1625, s=0.85, legs="kneel", expr="happy", look=[0, 1], al=20, ar=30, idle=0, keys=ak)],
+  items=its + [dict(kind="shovel", x=0, y=0, s=1, k=0.85, rot=20, attach=[1, "hand_r"], keys=sk)],
+  cam=push(2.0, 1.0, 1.05, 0.5, 0.58), sfx=fx))
+ak, sk, its, fx = dig(800, 1374, 0.3, (0.05, 0.65, 1.25), (900, 1352))
 sc.append(dict(dur=2.0, set="digsite", caption=I, tr=TO_I,
-  actors=[dict(kind="buddy", x=820, base=1340, s=0.3, expr="happy", look=[-1, 0.5], al=25, ar=85, keys=alt(0.1, 2.0, 0.32, ar=(85, 30)))],
-  items=[dict(kind="shovel", x=0, y=4, s=1, k=0.3, rot=-30, attach=[0, "hand_r"], keys=alt(0.1, 2.0, 0.32, rot=(-30, 25)))],
-  cam=push(2.0, 1.0, 1.12, 0.5, 0.52), sfx=[[0.0, "impact", -18]] + [[t, "dig", -14] for t in (0.42, 1.06, 1.7)]))
+  actors=[dict(kind="buddy", x=800, base=1374, s=0.3, legs="kneel", expr="happy", look=[0, 1], al=20, ar=30, idle=0, keys=ak)],
+  items=its + [dict(kind="shovel", x=0, y=0, s=1, k=0.3, rot=20, attach=[0, "hand_r"], keys=sk)],
+  cam=push(2.0, 1.0, 1.12, 0.5, 0.52), sfx=[[0.0, "impact", -18]] + [[t, n, g - 4] for t, n, g in fx]))
 
 # ---------------- 2) leap over a puddle -> leap over a shark
 # Puddle: Buddy (s=0.85, ~442 px ~ 1.1 m, so ~400 px/m, g ~ 3900 px/s^2) runs in and long-jumps it: 0.6 s flight, 480 px, apex 176 px.
