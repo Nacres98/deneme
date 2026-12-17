@@ -224,9 +224,84 @@ def item(img, kind, x, y, s=1.0, **kw):
         box(d, x - 70 * k, y - 600 * k, 120 * k, 560 * k, 24 * k, PANTS, 10)
         box(d, x - 80 * k, y - 60 * k, 150 * k, 60 * k, 18 * k, SHOE, 12)
         return
+    if kind == "vending":   # our own snack machine, (x, y) = bottom centre; taken = cans already dropped from slot B2
+        w, h = 420 * k, 1000 * k; x0, y0 = x - w / 2, y - h
+        gx0, gy0, gx1, gy1 = x0 + 30 * k, y0 + 60 * k, x0 + w - 120 * k, y0 + 640 * k
+        if kw.get("front"):   # only the panel between the glass and the tray: drawn over falling cans so they drop INSIDE
+            d.rectangle((x0 + 3 * k, gy1 + 3 * k, x0 + w - 3 * k, y - 233 * k), fill=(200, 40, 50))
+            d.line((gx0, gy1, gx1, gy1), fill=INK, width=int(5 * k) or 2)
+            d.line((x0 + 40 * k, y - 230 * k, x0 + w - 140 * k, y - 230 * k), fill=INK, width=int(5 * k) or 2)
+            d.text((x0 + (w - 100 * k) / 2, y - 260 * k), "PUSH", font=F(26 * k), fill=(250, 230, 230), anchor="mm")
+            return
+        box(d, x0, y0, w, h, 30 * k, (200, 40, 50), int(18 * k), int(5 * k) or 2)
+        d.rectangle((gx0, gy0, gx1, gy1), fill=(40, 52, 70), outline=INK, width=int(5 * k) or 2)
+        cols = [(230, 60, 60), (60, 130, 230), (90, 190, 90), (250, 160, 40)]
+        cw = (gx1 - gx0) / 4; rh = (gy1 - gy0) / 4
+        for r_ in range(4):
+            for c_ in range(4):
+                if r_ == 3 and c_ == 1 and kw.get("taken", 0) >= 1:
+                    continue
+                cx_, cy_ = gx0 + cw * (c_ + 0.5), gy0 + rh * (r_ + 0.55)
+                can(img, cx_, cy_, 0.55 * k, cols[(r_ + c_) % 4], label=False)
+            d.line((gx0, gy0 + rh * (r_ + 1) - 4 * k, gx1, gy0 + rh * (r_ + 1) - 4 * k), fill=(150, 160, 175), width=int(6 * k) or 2)
+        d.rectangle((gx0 + 6 * k, gy0 + 6 * k, gx0 + 40 * k, gy1 - 6 * k), fill=(90, 110, 140))   # glass shine
+        px0 = x0 + w - 105 * k
+        d.rounded_rectangle((px0, y0 + 80 * k, px0 + 80 * k, y0 + 150 * k), int(8 * k), fill=(30, 200, 120), outline=INK, width=int(3 * k) or 1)
+        for i in range(9):
+            bx_, by_ = px0 + 8 * k + (i % 3) * 24 * k, y0 + 180 * k + (i // 3) * 30 * k
+            d.rounded_rectangle((bx_, by_, bx_ + 18 * k, by_ + 22 * k), int(4 * k), fill=(230, 230, 235), outline=INK, width=max(1, int(2 * k)))
+        d.rectangle((px0 + 20 * k, y0 + 300 * k, px0 + 60 * k, y0 + 380 * k), fill=(20, 20, 26), outline=INK, width=int(3 * k) or 1)
+        d.rectangle((x0 + 40 * k, y - 230 * k, x0 + w - 140 * k, y - 110 * k), fill=(18, 18, 24), outline=INK, width=int(5 * k) or 2)  # tray
+        d.text((x0 + (w - 100 * k) / 2, y - 260 * k), "PUSH", font=F(26 * k), fill=(250, 230, 230), anchor="mm")
+        return
+    if kind == "can":
+        return can(img, x, y, k, tuple(kw.get("col", (230, 60, 60))), rot=kw.get("rot", 0))
+    if kind == "bottle":
+        return bottle(img, x, y, k, kw.get("rot", 0))
+    if kind == "crate":     # cardboard box, (x, y) = bottom centre
+        w, h = 260 * k, 230 * k
+        box(d, x - w / 2, y - h, w, h, 40 * k, (205, 160, 100), int(6 * k), int(5 * k) or 2)
+        d.rectangle((x - 18 * k, y - h, x + 18 * k, y - h * 0.45), fill=(225, 200, 150))
+        d.line((x - w * 0.3, y - h * 0.3, x - w * 0.1, y - h * 0.3), fill=(150, 110, 60), width=int(4 * k) or 1)
+        return
+    if kind == "reach":     # Buddy's arm reaching down from the top of the frame, (x, y) = hand centre
+        box(d, x - 60 * k, y - 900 * k, 120 * k, 820 * k, 22 * k, HOOD, int(10 * k))
+        box(d, x - 55 * k, y - 85 * k, 110 * k, 100 * k, 18 * k, SKIN, int(12 * k))
+        return
     if kind == "price":  # small tag
         d.rounded_rectangle((x - 70 * k, y - 34 * k, x + 70 * k, y + 34 * k), 12, fill="white", outline=INK, width=4)
         d.text((x, y), kw.get("text", "$1"), font=F(44 * k), fill=INK, anchor="mm")
+
+
+def can(img, x, y, k=1.0, col=(230, 60, 60), label=True, rot=0):
+    """Soda can of our own made-up brand FIZZ."""
+    w, h = 70 * k, 120 * k; pad = int(20 * k + 4)
+    L = Image.new("RGBA", (int(w + 2 * pad), int(h + 2 * pad)), (0, 0, 0, 0)); d = ImageDraw.Draw(L); cx, cy = L.width / 2, L.height / 2
+    ow = max(2, int(4 * k))
+    d.rounded_rectangle((cx - w / 2, cy - h / 2, cx + w / 2, cy + h / 2), int(12 * k), fill=col, outline=INK, width=ow)
+    d.ellipse((cx - w / 2 + 3 * k, cy - h / 2 - 6 * k, cx + w / 2 - 3 * k, cy - h / 2 + 10 * k), fill=(200, 205, 215), outline=INK, width=max(1, ow - 1))
+    d.rectangle((cx - w / 2 + 10 * k, cy - h / 2 + 18 * k, cx - w / 2 + 20 * k, cy + h / 2 - 18 * k), fill=shade(col, 1.3))
+    if label and k > 0.6:
+        d.text((cx + 4 * k, cy), "FIZZ", font=F(22 * k), fill="white", anchor="mm", stroke_width=max(1, int(2 * k)), stroke_fill=INK)
+    if rot:
+        L = L.rotate(rot, expand=True, resample=Image.BICUBIC)
+    img.alpha_composite(L, (int(x - L.width / 2), int(y - L.height / 2)))
+
+
+def bottle(img, x, y, k=1.0, rot=0.0):
+    """Plastic water bottle (centre at x, y; rot in degrees, counter-clockwise)."""
+    w, h = 80 * k, 230 * k; pad = int(40 * k + 4)
+    L = Image.new("RGBA", (int(w + 2 * pad), int(h + 2 * pad)), (0, 0, 0, 0)); d = ImageDraw.Draw(L); cx, cy = L.width / 2, L.height / 2
+    ow = max(2, int(4 * k)); top = cy - h / 2
+    d.rounded_rectangle((cx - w / 2, top + 50 * k, cx + w / 2, cy + h / 2), int(16 * k), fill=(200, 230, 250), outline=INK, width=ow)
+    d.polygon([(cx - w / 2 + 2 * k, top + 62 * k), (cx - 16 * k, top + 22 * k), (cx + 16 * k, top + 22 * k), (cx + w / 2 - 2 * k, top + 62 * k)], fill=(200, 230, 250), outline=INK)
+    d.rounded_rectangle((cx - 18 * k, top, cx + 18 * k, top + 24 * k), int(5 * k), fill=(40, 110, 220), outline=INK, width=ow)
+    d.rectangle((cx - w / 2 + 2 * k, cy + h / 2 - 90 * k, cx + w / 2 - 2 * k, cy + h / 2 - 2 * k), fill=(120, 180, 240))   # water
+    d.rectangle((cx - w / 2 + 2 * k, top + 90 * k, cx + w / 2 - 2 * k, top + 130 * k), fill="white", outline=INK, width=max(1, ow - 1))
+    d.text((cx, top + 110 * k), "WATER", font=F(16 * k), fill=(40, 110, 220), anchor="mm")
+    if rot:
+        L = L.rotate(rot, expand=True, resample=Image.BICUBIC)
+    img.alpha_composite(L, (int(x - L.width / 2), int(y - L.height / 2)))
 
 
 BAG = (40, 120, 220); BAG_BAND = (255, 214, 64); CHIP = (246, 196, 72)

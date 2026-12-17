@@ -135,17 +135,23 @@ def _step():    # soft footstep: low muffled tap
     return (audio.lowpass(_noise(n, 12), 700) * np.exp(-t * 45) * 1.5 + np.sin(2 * np.pi * 90 * t) * np.exp(-t * 50) * 0.5).astype(np.float32)
 
 
+def _clunk():   # can landing in the machine tray: soft low metallic thud
+    n = int(audio.SR * 0.3); t = np.arange(n) / audio.SR
+    x = np.sin(2 * np.pi * 150 * t) * np.exp(-t * 25) + 0.5 * np.sin(2 * np.pi * 410 * t) * np.exp(-t * 30)
+    return (x + _band(_noise(n, 13), 200, 1500) * np.exp(-t * 40) * 0.8).astype(np.float32)
+
+
 def _norm(f):
     return lambda: (lambda x: (x / (np.abs(x).max() + 1e-9) * 0.9).astype(np.float32))(f())
 
 
-for _f in ("_chomp", "_crunch", "_slurp", "_clank", "_brrr", "_rip", "_hiss", "_rattle", "_step"):
+for _f in ("_chomp", "_crunch", "_slurp", "_clank", "_brrr", "_rip", "_hiss", "_rattle", "_step", "_clunk"):
     globals()[_f] = _norm(globals()[_f])
 _munch = _norm(_munch)
 _soft = lambda name: (lambda: _norm(lambda: _band(audio.SFX[name](), 120, 2800))())
 audio.SFX.update({"soft_whoosh": _soft("whoosh"), "soft_swish": _soft("swish")})
 audio.SFX.update({"plop": _plop, "burp": _burp, "ding": _ding, "chomp": _chomp, "crunch": _crunch, "munch": _munch,
-                  "slurp": _slurp, "gulp": _gulp, "rip": _rip, "hiss": _hiss, "rattle": _rattle, "step": _step, "clank": _clank, "brrr": _brrr, "wahwah": _wahwah})
+                  "slurp": _slurp, "gulp": _gulp, "rip": _rip, "hiss": _hiss, "rattle": _rattle, "step": _step, "clunk": _clunk, "clank": _clank, "brrr": _brrr, "wahwah": _wahwah})
 
 
 def ease(u):
@@ -216,12 +222,21 @@ def frame(sc, t, cache):
 
     def put(it):   # "attach": [actor_index, "hand_r"|"hand_l"|"head"] makes x, y offsets from that point
         x, y = it["x"], it["y"]
+        tr = it.get("traj")   # ballistic flight: {"t0","t1","x0","y0","vx","vy","g","r0","w"} (px, px/s, px/s^2, deg, deg/s)
+        if tr and t >= tr["t0"]:
+            u = min(t, tr.get("t1", 99)) - tr["t0"]
+            x, y = tr["x0"] + tr["vx"] * u, tr["y0"] + tr["vy"] * u + 0.5 * tr["g"] * u * u
+            kw = {k: v for k, v in it.items() if k not in skip + ("traj",)}
+            if "w" in tr:
+                kw["rot"] = tr.get("r0", 0) + tr["w"] * u + (it.get("rot", 0) if t > tr.get("t1", 99) else 0)
+            draw.item(img, it["kind"], x, y, it.get("s", 1), **kw)
+            return
         if it.get("attach"):
             p = pts.get(it["attach"][0], {}).get(it["attach"][1])
             if p is None:
                 return
             x, y = p[0] + x, p[1] + y
-        draw.item(img, it["kind"], x, y, it.get("s", 1), **{k: v for k, v in it.items() if k not in skip})
+        draw.item(img, it["kind"], x, y, it.get("s", 1), **{k: v for k, v in it.items() if k not in skip + ("traj",)})
     for it in behind:
         if it.get("show", 1):
             put(it)
