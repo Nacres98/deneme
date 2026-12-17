@@ -1,7 +1,7 @@
 """Generator for skit.json (Boxhead Buddy #04, How parents see it vs how I see it).
 Adapted from a panel reference (structure, shot rhythm, transitions, animation beats only); our own characters (Buddy + Mom),
 our own art and sounds, no music. Four pairs, each a hard cut from the ordinary view to Buddy's imagination:
-  1) digging in the sandbox -> a dinosaur dig site        2) jumping in a puddle -> a rock in a stormy sea, a whale breaches
+  1) digging in the sandbox -> a dinosaur dig site        2) leaping over a puddle -> leaping over a breaching shark in a stormy sea
   3) a ride-on toy car -> a sports car with police behind (quick punch-in cuts)   4) a toy dinosaur -> running from a T-rex
 Run: python3 make_skit.py"""
 import json, math
@@ -41,27 +41,47 @@ sc.append(dict(dur=2.0, set="digsite", caption=I, tr=TO_I,
   items=[dict(kind="shovel", x=0, y=4, s=1, k=0.3, rot=-30, attach=[0, "hand_r"], keys=alt(0.1, 2.0, 0.32, rot=(-30, 25)))],
   cam=push(2.0, 1.0, 1.12, 0.5, 0.52), sfx=[[0.0, "impact", -18]] + [[t, "dig", -14] for t in (0.42, 1.06, 1.7)]))
 
-# ---------------- 2) puddle -> stormy sea with a whale
+# ---------------- 2) leap over a puddle -> leap over a shark
+# Puddle: Buddy (s=0.85, ~442 px ~ 1.1 m, so ~400 px/m, g ~ 3900 px/s^2) runs in and long-jumps it: 0.6 s flight, 480 px, apex 176 px.
+def leap(t0, T, x0, x1, g, base, step=1 / 30):
+    """Lin keys for an actor's ballistic leap: x moves evenly, height follows the parabola for gravity g."""
+    vy = g * T / 2; out = []
+    n = int(T / step)
+    for i in range(1, n + 1):
+        u = i * step if i < n else T
+        out.append({"t": round(t0 + u - step, 4), "dur": step, "lin": 1, "x": x0 + (x1 - x0) * u / T, "base": base - (vy * u - 0.5 * g * u * u)})
+    return out
+
+
+GP = 3900; TP = 0.6
+run_in = [{"t": 0.0, "dur": 0.5, "x": 300, "lin": 1}]
+jump = [{"t": 0.5, "run": 0, "step": 0.5, "al": 150, "ar": 150, "expr": "happy"}] + leap(0.5, TP, 300, 780, GP, 1600)
+after = [{"t": 1.1, "run": 3, "step": 0, "al": 30, "ar": 30}, {"t": 1.1, "dur": 0.45, "x": 820, "lin": 1}, {"t": 1.55, "run": 0, "al": 140, "ar": 140, "dur": 0.15, "expr": "content"}]
 sc.append(dict(dur=2.0, set="sidewalk", caption=P, tr=TO_P,
-  actors=[dict(MOM, x=800, base=1420, s=1.2, expr="happy", look=[-1, 0.4], al=10, ar=10,
-               keys=[{"t": 0.75, "expr": "shock"}, {"t": 1.15, "expr": "angry", "al": 105, "dur": 0.2}]),
-          dict(kind="buddy", x=420, base=1530, s=0.85, expr="happy", look=[0, 0.6], al=20, ar=20,
-               keys=[{"t": 0.2, "dur": 0.18, "al": 150, "ar": 150}, {"t": 0.25, "dur": 0.25, "hop": 170},
-                     {"t": 0.5, "dur": 0.2, "hop": 0}, {"t": 0.72, "dur": 0.2, "al": 40, "ar": 40}, {"t": 1.2, "look": [1, -0.2]}])],
-  items=[dict(kind="splash", x=420, y=1530, s=1, k=0.9, a=0, keys=[{"t": 0.7, "a": 0.01}, {"t": 0.71, "dur": 0.55, "a": 0.99, "lin": 1}])],
-  cam=push(2.0, 1.0, 1.05, 0.5, 0.58), sfx=[[0.7, "splash", -6], [1.15, "pop", -18]]))
-# whale breach: real projectile (g ~ 2600 px/s^2 at this scale), leaves the water at t=0.30, re-enters at t=1.80
-WG, WVY, WVX, WT0 = 2600, -2337, -180, 0.15
-wexit = WT0 + 0.149; wback = WT0 + 1.648; wx_back = 900 + WVX * 1.648
+  actors=[dict(MOM, x=975, base=1320, s=1.08, expr="happy", look=[-1, 0.4], al=10, ar=10,
+               keys=[{"t": 0.45, "expr": "worried", "look": [-1, 0.6]}, {"t": 0.75, "expr": "shock", "look": [-0.4, 0.4]}, {"t": 1.25, "expr": "content", "look": [0, 0.6]}]),
+          dict(kind="buddy", x=110, base=1600, s=0.85, expr="happy", look=[1, 0], al=30, ar=30, run=3, idle=0, keys=run_in + jump + after)],
+  cam=push(2.0, 1.0, 1.04, 0.5, 0.6), sfx=[[0.05 + i * 0.167, "step", -14] for i in range(3)] + [[0.5, "soft_swish", -16], [1.1, "step", -8],
+                                                                                              [1.27, "step", -14], [1.43, "step", -14], [1.55, "pop", -18]]))
+# Sea: Buddy (s=0.42, ~218 px ~ 1.1 m, ~200 px/m, g ~ 1960 px/s^2) leaps from rock to rock (1.2 s, apex 353 px);
+# a shark breaches under him with the SAME gravity (apex 600 px over its start), jaws snapping just below his feet at t=0.95.
+GS = 1960
+SH_T0, SH_X0, SH_Y0, SH_VX, SH_VY = 0.17, 860, 1600, -410, -1529
+sh_exit = SH_T0 + 0.160; sh_back = SH_T0 + 1.40; sh_xback = SH_X0 + SH_VX * 1.40
 sc.append(dict(dur=2.1, set="ocean", caption=I, tr=TO_I,
-  actors=[dict(kind="buddy", x=330, base=1185, s=0.42, expr="angry", look=[1, 0], al=70, ar=70,
-               keys=[{"t": 0.45, "expr": "shock", "dur": 0.15, "al": 150, "ar": 150, "look": [1, -1]}, {"t": 1.3, "look": [1, 0.3]}])],
-  items=[dict(kind="whale", x=900, y=1700, s=1, k=0.8, layer="back", traj=dict(t0=WT0, t1=wback + 0.4, x0=900, y0=1700, vx=WVX, vy=WVY, g=WG, r0=-50, w=55)),
+  actors=[dict(kind="buddy", x=230, base=1250, s=0.42, expr="angry", look=[1, 0], al=60, ar=60, idle=0,
+               keys=[{"t": 0.3, "dur": 0.1, "al": 150, "ar": 150, "step": 0.5}, {"t": 0.6, "expr": "shock", "look": [0, 1]}] + leap(0.35, 1.2, 230, 850, GS, 1250) +
+                    [{"t": 1.55, "step": 0, "al": 40, "ar": 40, "dur": 0.15, "expr": "lucky", "look": [-1, 0.3]}])],
+  items=[dict(kind="shark", x=SH_X0, y=SH_Y0, s=1, k=0.6, layer="back", mouth=0.3, keys=[{"t": 0.75, "dur": 0.15, "mouth": 1.0}, {"t": 1.0, "dur": 0.1, "mouth": 0.1}],
+              traj=dict(t0=SH_T0, t1=sh_back + 0.4, x0=SH_X0, y0=SH_Y0, vx=SH_VX, vy=SH_VY, g=GS, r0=-40, w=55)),
          dict(kind="water", x=0, y=1380, s=1, layer="back"),
-         dict(kind="rock", x=330, y=1180, s=1, k=0.9, layer="back"),
-         dict(kind="splash", x=900, y=1390, s=1, k=1.0, a=0, keys=[{"t": wexit, "a": 0.01}, {"t": wexit + 0.01, "dur": 0.6, "a": 0.99, "lin": 1}]),
-         dict(kind="splash", x=wx_back, y=1390, s=1, k=1.5, a=0, keys=[{"t": wback, "a": 0.01}, {"t": wback + 0.01, "dur": 0.5, "a": 0.99, "lin": 1}])],
-  cam=push(2.1, 1.0, 1.06, 0.5, 0.5), sfx=[[0.0, "waves", -12], [wexit, "splash", -8], [wback, "splash", -3], [wback, "thud", -10]]))
+         dict(kind="rock", x=230, y=1245, s=1, k=0.75, layer="back"),
+         dict(kind="rock", x=850, y=1245, s=1, k=0.75, layer="back"),
+         dict(kind="splash", x=SH_X0 + SH_VX * 0.16, y=1390, s=1, k=1.0, a=0, keys=[{"t": sh_exit, "a": 0.01}, {"t": sh_exit + 0.01, "dur": 0.6, "a": 0.99, "lin": 1}]),
+         dict(kind="splash", x=sh_xback, y=1390, s=1, k=1.2, a=0, keys=[{"t": sh_back, "a": 0.01}, {"t": sh_back + 0.01, "dur": 0.5, "a": 0.99, "lin": 1}])],
+  words=[dict(text="CHOMP!", x=540, y=860, s=0.7, t0=0.95, t1=1.4, rot=-6)],
+  cam=push(2.1, 1.0, 1.06, 0.5, 0.5), sfx=[[0.0, "waves", -12], [0.35, "soft_swish", -12], [sh_exit, "splash", -6], [0.95, "chomp", -8],
+                                           [sh_back, "splash", -4], [1.55, "step", -8]]))
 
 # ---------------- 3) toy car -> sports car with police behind (quick punch-in cuts)
 sc.append(dict(dur=1.9, set="living", caption=P, tr=TO_P,

@@ -2,7 +2,8 @@
 Series: **Buddy's imagination** · format: "How parents see it / How I see it" (4 pairs, hard cut from reality to imagination)
 Adapted from a reference the user uploaded to the panel (pair structure, ~2 s per shot, caption swap on every cut, slow push-ins,
 quick punch-in cuts in the car chase, the run-at-camera ending). Our own characters (Buddy + Mom), our own art and sounds, no music.
-Moments: sandbox → dinosaur dig site; puddle → a rock in a stormy sea with a whale breaching (real projectile arc);
+Moments: sandbox → dinosaur dig site; running long-jump over a puddle → leaping rock to rock in a stormy sea
+over a breaching shark (both on real projectile arcs, same gravity for Buddy and the shark);
 ride-on toy car → sports car with a police car behind; toy dinosaur → running from a T-rex.
 
 ## Title (≤ 60 chars)
@@ -24,7 +25,7 @@ Original animation and characters. All brands are made up.
 
 ## Pinned comment
 ```
-What did YOUR toys turn into in your head? 🚗🦖🐋
+What did YOUR toys turn into in your head? 🚗🦖🦈
 ```
 
 ## Tags

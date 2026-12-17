@@ -117,10 +117,10 @@ def set_sidewalk(img):
     d.rectangle((0, H * 0.48, W, H), fill=(118, 122, 132))
     for i in range(1, 6):
         y = H * 0.48 + i * 190; d.line((0, y, W, y), fill=(104, 108, 118), width=4)
-    d.ellipse((60, 1290, 1020, 1700), fill=(96, 120, 150), outline=(80, 96, 120), width=6)   # puddle
-    d.ellipse((140, 1330, 940, 1640), fill=(110, 138, 170))
-    for i in range(5):
-        d.line((260 + i * 120, 1420 + (i % 2) * 40, 340 + i * 120, 1420 + (i % 2) * 40), fill=(170, 195, 220), width=6)
+    d.ellipse((320, 1500, 760, 1690), fill=(96, 120, 150), outline=(80, 96, 120), width=6)   # puddle (a kid can leap it)
+    d.ellipse((350, 1515, 730, 1672), fill=(110, 138, 170))
+    for i in range(3):
+        d.line((400 + i * 110, 1570 + (i % 2) * 40, 460 + i * 110, 1570 + (i % 2) * 40), fill=(170, 195, 220), width=6)
 
 
 def set_ocean(img):
@@ -385,5 +385,27 @@ def toydino(img, x, y, k=1.0, rot=0.0, **_):
     _rot(img, fn, x, y, 320 * k, rot)
 
 
-ITEMS = {"shovel": shovel, "sandpuff": sandpuff, "splash": splash, "rock": rock, "water": water, "whale": whale, "toycar": toycar,
+def shark(img, x, y, k=1.0, rot=0.0, mouth=1.0, **_):
+    """Our cartoon shark, side view facing left, jaws open by `mouth`; (x, y) = body centre."""
+    def fn(d, cx, cy):
+        C, Cd = (112, 128, 146), (90, 104, 122)
+        d.polygon([(cx + 300 * k, cy - 10 * k), (cx + 430 * k, cy - 150 * k), (cx + 400 * k, cy - 10 * k), (cx + 440 * k, cy + 100 * k)], fill=Cd, outline=INK, width=int(6 * k))
+        d.polygon([(cx - 20 * k, cy - 80 * k), (cx + 60 * k, cy - 220 * k), (cx + 110 * k, cy - 80 * k)], fill=Cd, outline=INK, width=int(6 * k))
+        body = [(cx - 300 * k, cy - 20 * k), (cx - 200 * k, cy - 90 * k), (cx + 100 * k, cy - 100 * k), (cx + 320 * k, cy - 20 * k),
+                (cx + 320 * k, cy + 10 * k), (cx + 100 * k, cy + 80 * k), (cx - 200 * k, cy + 70 * k)]
+        d.polygon(body, fill=C, outline=INK, width=int(6 * k))
+        d.polygon([(cx - 240 * k, cy + 30 * k), (cx + 100 * k, cy + 70 * k), (cx + 250 * k, cy + 15 * k), (cx - 100 * k, cy + 20 * k)], fill=(232, 236, 240))
+        jaw = 20 * k + 90 * k * mouth   # open mouth at the front
+        d.polygon([(cx - 310 * k, cy - 22 * k), (cx - 170 * k, cy + 10 * k), (cx - 310 * k, cy - 22 * k + jaw)], fill=(150, 40, 50), outline=INK, width=int(5 * k))
+        for i in range(4):
+            tx = cx - 300 * k + i * 32 * k
+            d.polygon([(tx, cy - 18 * k + i * 7 * k), (tx + 20 * k, cy - 14 * k + i * 7 * k), (tx + 10 * k, cy + 4 * k + i * 7 * k)], fill="white", outline=INK)
+        for j in range(3):
+            d.line((cx - 120 * k + j * 22 * k, cy - 30 * k, cx - 130 * k + j * 22 * k, cy + 10 * k), fill=INK, width=int(4 * k))
+        d.ellipse((cx - 230 * k, cy - 60 * k, cx - 200 * k, cy - 30 * k), fill=INK)
+        d.polygon([(cx - 20 * k, cy + 40 * k), (cx + 60 * k, cy + 150 * k), (cx + 90 * k, cy + 50 * k)], fill=Cd, outline=INK, width=int(5 * k))
+    _rot(img, fn, x, y, 1000 * k, rot)
+
+
+ITEMS = {"shark": shark, "shovel": shovel, "sandpuff": sandpuff, "splash": splash, "rock": rock, "water": water, "whale": whale, "toycar": toycar,
          "sportscar": sportscar, "police": police, "trex": trex, "toydino": toydino}
