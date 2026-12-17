@@ -139,11 +139,14 @@ The idea banks are in `channels/<slug>/shorts_ideas.json`. The panel's "Sırada"
   (slurp, chomp, munch, crunch, gulp, clank, brrr, burp, sad trombone) and a comic SFX word (PLOP, CHOMP, CLANK!).
 - **Montage** (panel reference 2026-12-16 "When I'm Lucky", studied only): one fixed caption on top (spec `caption`),
   4 moments × 3 hard-cut shots (wide action 1.3 s → close-up of the thing 0.9–1.1 s → face close-up 1.3–1.9 s, slow push-in);
-  no whooshes (scene `tr: []`), diegetic SFX only, the beat carries it (`music.style: "boombap"`, ~103 BPM, original).
-  Faces: `lucky` (half-lidded smirk, one brow up), `whistle` (+ `notes` emote). Last moment = Grump twist. First: `03-lucky`.
+  light `soft_swish` on cuts inside a moment, `soft_whoosh`+`soft_swish` into each new moment, diegetic SFX.
+  Faces: `lucky` (half-lidded smirk, one brow up), `whistle` (+ `notes` emote). First: `03-lucky` (v2 follows the reference
+  moments: vending double drop, upright bottle flip, bin basket, found bill; throws use real ballistic `traj` arcs).
+- **No background music in skits** (user rule 2026-12-17: "o hep kalan müzik kulak yoruyor"): `music.on: false`;
+  SFX + transition sounds only. Applies to Boxhead Buddy skits unless the user asks again.
 - **Sound = clear but calm** (user rule 2026-12-16, after Chips v1 "crunch was tiring"): SFX are band-limited (`_band`,
-  ~150–3000 Hz; <10 % energy above 4 kHz), no piercing crackle or hiss; transitions use `soft_whoosh`/`soft_swish` and stay
-  ~12 dB over the bed so they are noticed, not harsh. Check with the >4 kHz share per SFX before sending.
+  ~150–3000 Hz; <10 % energy above 4 kHz), no piercing crackle or hiss; transitions use `soft_whoosh`/`soft_swish` and are
+  clearly audible (no bed now) so they are noticed, not harsh. Check with the >4 kHz share per SFX before sending.
 - **Shape:** a ladder or contrast the eye reads in 1 s (top caption ticks, the current one big and green) → each beat escalates
   → the last beat flips it (Grump wins, or the cheap one was better) → hard cut back to beat 1 (loop).
 - **Timing:** 2–3 s per beat, a reaction (face + emote + SFX) in every beat, camera punch-in on the payoff.

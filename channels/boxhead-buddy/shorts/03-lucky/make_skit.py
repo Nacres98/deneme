@@ -15,7 +15,8 @@ CAP = "When I'm Lucky"
 S, BASE = 1.7, 1760
 G = 9.8 * 520 * S                   # px/s^2 in the wide shots
 FS = 4.2; FX, FBASE = 520, 560 + 520 * FS
-HC = []                             # hard cuts, the beat carries the edit (as in the reference)
+HC = [["soft_swish", -8, 0.0]]       # cut inside a moment: light swish (no music bed, the cuts carry the sound)
+NEW = [["soft_whoosh", -4, -0.12], ["soft_swish", -7, 0.0]]   # cut into a new lucky moment
 
 
 def hand(x, **pose):
@@ -84,7 +85,7 @@ land = (BOXX, box_top - 115 * BK)
 T = 0.72; t_rel = 0.85
 vx, vy = shot(0, rel, land, T)
 W_ = -360 / T                                  # one full forward flip, upright on landing
-sc.append(dict(dur=t_rel + 0.42, set="room", tr=HC,
+sc.append(dict(dur=t_rel + 0.42, set="room", tr=NEW,
   actors=[dict(kind="buddy", x=BX2, base=BASE, s=S, expr="content", look=[1, -0.3], al=10, ar=40, br=60,
                keys=[{"t": t_rel - 0.25, "dur": 0.25, **pose}, {"t": t_rel + 0.15, "expr": "worried", "look": [1, -1]}])],
   items=[dict(kind="crate", x=BOXX, y=BASE, s=1, k=1.0),
@@ -111,7 +112,7 @@ h3 = hand(BX3, **pose3); rel3 = (h3[0], h3[1] - 30)
 rim = (BINX, BASE - 231)                       # centre of the bin mouth (k=1)
 T3 = 0.78; t3 = 0.7
 vx3, vy3 = shot(0, rel3, rim, T3)
-sc.append(dict(dur=t3 + 0.6, set="room", tr=HC,
+sc.append(dict(dur=t3 + 0.6, set="room", tr=NEW,
   actors=[dict(kind="buddy", x=BX3, base=BASE, s=S, expr="content", look=[1, 0], al=10, ar=40, br=70,
                keys=[{"t": t3 - 0.22, "dur": 0.22, **pose3}, {"t": t3 + 0.3, "expr": "neutral", "look": [1, 0.3]}])],
   items=[dict(kind="paperball", attach=[0, "hand_r"], x=0, y=-30, s=1, k=1.0, rot=0,
@@ -130,7 +131,7 @@ sc.append(dict(dur=1.3, set="room", tr=HC, actors=[face("lucky", (-1, 0))], cam=
 
 # ---------------- 4) a note on the street: pick it up
 walk = [{"t": 0.0, "dur": 1.0, "x": 520}] + [{"t": 0.13 * i, "dur": 0.065, "hop": 12 if i % 2 else 0} for i in range(8)]
-sc.append(dict(dur=1.4, set="outside", tr=HC,
+sc.append(dict(dur=1.4, set="outside", tr=NEW,
   actors=[dict(kind="buddy", x=200, base=BASE, s=S, expr="happy", look=[1, 0.3], al=20, ar=20, keys=walk + [{"t": 1.05, "look": [1, 1], "expr": "shock"}])],
   items=[dict(kind="bill", x=790, y=BASE - 12, s=1, k=0.55)],
   emotes=[dict(kind="!", x=620, y=720, t0=1.05)],
@@ -146,6 +147,6 @@ sc.append(dict(dur=1.7, set="outside", tr=HC, actors=[face("lucky", (1, 0))],
   cam=push(1.7)))
 
 spec = dict(title="When I'm Lucky", series="Buddy vs Grump", fps=30, caption=CAP, caption_y=270, caption_size=74,
-            music={"on": True, "style": "boombap", "bpm": 103, "seed": 11, "db": -12}, cover_at=[2, 0.6], scenes=sc)
+            music={"style": "boombap", "bpm": 103, "seed": 11, "db": -12, "on": False}, cover_at=[2, 0.6], scenes=sc)
 Path(__file__).with_name("skit.json").write_text(json.dumps(spec, indent=1))
 print(round(sum(s["dur"] for s in sc), 1), "s", "bottle v", round(vx), round(vy), "apex y", round(rel[1] - vy * vy / (2 * G)))

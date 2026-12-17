@@ -3,7 +3,7 @@
  "series": "Buddy vs Grump",
  "fps": 30,
  "music": {
-  "on": true,
+  "on": false,
   "db": -22,
   "bpm": 116,
   "seed": 9

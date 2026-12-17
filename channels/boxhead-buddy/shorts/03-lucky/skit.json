@@ -6,11 +6,11 @@
  "caption_y": 270,
  "caption_size": 74,
  "music": {
-  "on": true,
   "style": "boombap",
   "bpm": 103,
   "seed": 11,
-  "db": -12
+  "db": -12,
+  "on": false
  },
  "cover_at": [
   2,
@@ -20,7 +20,13 @@
   {
    "dur": 1.4,
    "set": "room",
-   "tr": [],
+   "tr": [
+    [
+     "soft_swish",
+     -8,
+     0.0
+    ]
+   ],
    "actors": [
     {
      "kind": "buddy",
@@ -97,7 +103,13 @@
   {
    "dur": 1.1,
    "set": "room",
-   "tr": [],
+   "tr": [
+    [
+     "soft_swish",
+     -8,
+     0.0
+    ]
+   ],
    "items": [
     {
      "kind": "vending",
@@ -225,7 +237,13 @@
   {
    "dur": 1.3,
    "set": "room",
-   "tr": [],
+   "tr": [
+    [
+     "soft_swish",
+     -8,
+     0.0
+    ]
+   ],
    "actors": [
     {
      "kind": "buddy",
@@ -290,7 +308,18 @@
   {
    "dur": 1.27,
    "set": "room",
-   "tr": [],
+   "tr": [
+    [
+     "soft_whoosh",
+     -4,
+     -0.12
+    ],
+    [
+     "soft_swish",
+     -7,
+     0.0
+    ]
+   ],
    "actors": [
     {
      "kind": "buddy",
@@ -382,7 +411,13 @@
   {
    "dur": 1.15,
    "set": "room",
-   "tr": [],
+   "tr": [
+    [
+     "soft_swish",
+     -8,
+     0.0
+    ]
+   ],
    "items": [
     {
      "kind": "crate",
@@ -472,7 +507,13 @@
   {
    "dur": 1.3,
    "set": "room",
-   "tr": [],
+   "tr": [
+    [
+     "soft_swish",
+     -8,
+     0.0
+    ]
+   ],
    "actors": [
     {
      "kind": "buddy",
@@ -520,7 +561,18 @@
   {
    "dur": 1.2999999999999998,
    "set": "room",
-   "tr": [],
+   "tr": [
+    [
+     "soft_whoosh",
+     -4,
+     -0.12
+    ],
+    [
+     "soft_swish",
+     -7,
+     0.0
+    ]
+   ],
    "actors": [
     {
      "kind": "buddy",
@@ -612,7 +664,13 @@
   {
    "dur": 1.0,
    "set": "room",
-   "tr": [],
+   "tr": [
+    [
+     "soft_swish",
+     -8,
+     0.0
+    ]
+   ],
    "items": [
     {
      "kind": "paperball",
@@ -681,7 +739,13 @@
   {
    "dur": 1.3,
    "set": "room",
-   "tr": [],
+   "tr": [
+    [
+     "soft_swish",
+     -8,
+     0.0
+    ]
+   ],
    "actors": [
     {
      "kind": "buddy",
@@ -718,7 +782,18 @@
   {
    "dur": 1.4,
    "set": "outside",
-   "tr": [],
+   "tr": [
+    [
+     "soft_whoosh",
+     -4,
+     -0.12
+    ],
+    [
+     "soft_swish",
+     -7,
+     0.0
+    ]
+   ],
    "actors": [
     {
      "kind": "buddy",
@@ -847,7 +922,13 @@
   {
    "dur": 1.2,
    "set": "outside",
-   "tr": [],
+   "tr": [
+    [
+     "soft_swish",
+     -8,
+     0.0
+    ]
+   ],
    "items": [
     {
      "kind": "bill",
@@ -909,7 +990,13 @@
   {
    "dur": 1.7,
    "set": "outside",
-   "tr": [],
+   "tr": [
+    [
+     "soft_swish",
+     -8,
+     0.0
+    ]
+   ],
    "actors": [
     {
      "kind": "buddy",

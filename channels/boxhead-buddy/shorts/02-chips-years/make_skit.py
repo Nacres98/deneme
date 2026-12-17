@@ -127,7 +127,7 @@ sc.append(dict(dur=6.0, set="kitchen", table=TABLE, ticks=[Y, 2], tick_col=[240,
   sfx=[[0.05, "pop", -8], [1.0, "rip", -2], [1.2, "hiss", -5], [1.75, "hiss", -8], [2.6, "rattle", -2],
        [3.35, "soft_whoosh", -6], [3.58, "chomp", -2], [4.0, "munch", -4], [4.35, "gulp", -2], [4.3, "impact", -12], [4.7, "wahwah", -4]]))
 
-spec = dict(title="Chips: 2000 vs 2026 vs 2050", series="Buddy vs Grump", fps=30, music={"on": True, "db": -22, "bpm": 116, "seed": 9},
+spec = dict(title="Chips: 2000 vs 2026 vs 2050", series="Buddy vs Grump", fps=30, music={"on": False, "db": -22, "bpm": 116, "seed": 9},
             cover_at=[2, 0.3], transition=[["soft_whoosh", -3, -0.12], ["soft_swish", -6, 0.0], ["impact", -16, 0.02]], scenes=sc)
 for s_ in sc:
     for it in s_["items"]:
