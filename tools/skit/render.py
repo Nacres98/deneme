@@ -3,7 +3,7 @@
 
     python3 -m tools.skit.render channels/boxhead-buddy/shorts/<id> [--still]
 
-skit.json: {"title", "music": {"on", "db"}, "scenes": [{"dur": s, "set": "kitchen|room|outside", "table": y|null,
+skit.json: {"title", "music": {"on" (default false), "db"}, "scenes": [{"dur": s, "set": "kitchen|room|outside", "table": y|null,
   "cam": [{"t": 0, "zoom": 1, "x": .5, "y": .5}, {"t": 1.2, "zoom": 1.2, ...}],
   "ticks": [["$1","$100","$1K","$1M"], 0] | "caption": "text",
   "actors": [{"kind": "buddy|frog", "x", "base", "s", <param>..., "keys": [{"t": s, "dur": s, <param>: v}]}],
@@ -306,7 +306,7 @@ def main():
     if lines:
         vo = announce(proj, lines, total)
     m = spec.get("music", {})
-    if not m.get("on", True):
+    if not m.get("on", False):   # skits: no background music by default (user rule 2026-12-17)
         bed = None
     elif m.get("style"):
         from tools.skit import music as skit_music
