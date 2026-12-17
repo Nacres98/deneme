@@ -141,17 +141,67 @@ def _clunk():   # can landing in the machine tray: soft low metallic thud
     return (x + _band(_noise(n, 13), 200, 1500) * np.exp(-t * 40) * 0.8).astype(np.float32)
 
 
+def _dig():     # toy shovel into sand: soft gritty scrape
+    n = int(audio.SR * 0.3); t = np.arange(n) / audio.SR
+    g = np.clip(np.convolve((np.random.default_rng(14).random(n) > 0.97).astype(np.float32), np.ones(40), "same"), 0, 1)
+    return (_band(_noise(n, 15), 250, 2200) * (0.4 + g) * np.minimum(1, t * 40) * np.exp(-t * 9)).astype(np.float32)
+
+
+def _splash():  # water splash: band noise burst + low plop
+    n = int(audio.SR * 0.7); t = np.arange(n) / audio.SR
+    x = _band(_noise(n, 16), 200, 2600) * np.minimum(1, t * 80) * np.exp(-t * 6)
+    return (x + np.sin(2 * np.pi * np.cumsum(180 * np.exp(-t * 6)) / audio.SR) * np.exp(-t * 14) * 0.7).astype(np.float32)
+
+
+def _waves():   # sea swell bed
+    n = int(audio.SR * 2.2); t = np.arange(n) / audio.SR
+    return (_band(_noise(n, 17), 80, 900) * (0.5 + 0.5 * np.sin(np.pi * t / t[-1])) * (0.7 + 0.3 * np.sin(2 * np.pi * 0.9 * t))).astype(np.float32)
+
+
+def _engine():  # sports car pulling up: rising low saw, band-limited
+    n = int(audio.SR * 2.0); t = np.arange(n) / audio.SR; f = 70 + 60 * t / t[-1] + 6 * np.sin(2 * np.pi * 7 * t)
+    ph = np.cumsum(f) / audio.SR; x = 2 * (ph % 1) - 1
+    return (_band(x + 0.3 * _noise(n, 18), 50, 1400) * np.minimum(1, t * 6) * np.minimum(1, (t[-1] - t) * 8 + 0.05)).astype(np.float32)
+
+
+def _toyvroom():  # kid's mouth "vroom" on a toy car: soft wobbling hum
+    n = int(audio.SR * 1.2); t = np.arange(n) / audio.SR; f = 150 + 40 * np.sin(2 * np.pi * 1.2 * t)
+    ph = 2 * np.pi * np.cumsum(f) / audio.SR
+    x = (np.sin(ph) + 0.4 * np.sin(2 * ph)) * (0.7 + 0.3 * np.sign(np.sin(2 * np.pi * 18 * t))) * np.sin(np.pi * t / t[-1])
+    return audio.lowpass(x.astype(np.float32), 1500)
+
+
+def _siren():   # distant two-tone siren, soft
+    n = int(audio.SR * 2.0); t = np.arange(n) / audio.SR; f = np.where((t % 0.5) < 0.25, 640, 820)
+    x = np.sin(2 * np.pi * np.cumsum(f) / audio.SR) * np.minimum(1, t * 4)
+    return _band(x.astype(np.float32), 300, 1800)
+
+
+def _roar():    # T-rex roar: low growl, no harsh top
+    n = int(audio.SR * 1.4); t = np.arange(n) / audio.SR
+    f = 75 + 25 * np.sin(np.pi * t / t[-1]); ph = np.cumsum(f) / audio.SR; saw = 2 * (ph % 1) - 1
+    x = (saw * 0.8 + _band(_noise(n, 19), 120, 1200) * 1.4) * (1 + 0.5 * np.sin(2 * np.pi * 28 * t))
+    return (_band(x, 40, 1600) * np.minimum(1, t * 10) * np.exp(-t * 1.2)).astype(np.float32)
+
+
+def _thud():    # giant footstep
+    n = int(audio.SR * 0.5); t = np.arange(n) / audio.SR
+    return (np.sin(2 * np.pi * 48 * t) * np.exp(-t * 9) + audio.lowpass(_noise(n, 20), 300) * np.exp(-t * 20) * 0.8).astype(np.float32)
+
+
 def _norm(f):
     return lambda: (lambda x: (x / (np.abs(x).max() + 1e-9) * 0.9).astype(np.float32))(f())
 
 
-for _f in ("_chomp", "_crunch", "_slurp", "_clank", "_brrr", "_rip", "_hiss", "_rattle", "_step", "_clunk"):
+for _f in ("_chomp", "_crunch", "_slurp", "_clank", "_brrr", "_rip", "_hiss", "_rattle", "_step", "_clunk",
+           "_dig", "_splash", "_waves", "_engine", "_toyvroom", "_siren", "_roar", "_thud"):
     globals()[_f] = _norm(globals()[_f])
 _munch = _norm(_munch)
 _soft = lambda name: (lambda: _norm(lambda: _band(audio.SFX[name](), 120, 2800))())
 audio.SFX.update({"soft_whoosh": _soft("whoosh"), "soft_swish": _soft("swish")})
 audio.SFX.update({"plop": _plop, "burp": _burp, "ding": _ding, "chomp": _chomp, "crunch": _crunch, "munch": _munch,
-                  "slurp": _slurp, "gulp": _gulp, "rip": _rip, "hiss": _hiss, "rattle": _rattle, "step": _step, "clunk": _clunk, "clank": _clank, "brrr": _brrr, "wahwah": _wahwah})
+                  "slurp": _slurp, "gulp": _gulp, "rip": _rip, "hiss": _hiss, "rattle": _rattle, "step": _step, "clunk": _clunk, "clank": _clank, "brrr": _brrr, "wahwah": _wahwah,
+                  "dig": _dig, "splash": _splash, "waves": _waves, "engine": _engine, "toyvroom": _toyvroom, "siren": _siren, "roar": _roar, "thud": _thud})
 
 
 def ease(u):
@@ -164,9 +214,9 @@ def state(base, keys, t):
     for k in sorted(keys or [], key=lambda k: k["t"]):
         if t < k["t"]:
             break
-        u = ease((t - k["t"]) / k["dur"]) if k.get("dur") else 1.0
+        u = ((min(1, max(0, (t - k["t"]) / k["dur"])) if k.get("lin") else ease((t - k["t"]) / k["dur"])) if k.get("dur") else 1.0)
         for p, v in k.items():
-            if p in ("t", "dur"):
+            if p in ("t", "dur", "lin"):
                 continue
             if isinstance(v, (int, float)) and isinstance(st.get(p), (int, float)) and not isinstance(v, bool):
                 st[p] = st[p] + (v - st[p]) * u
@@ -248,10 +298,13 @@ def frame(sc, t, cache):
         if st["kind"] == "buddy":
             hold = st.get("hold")
             jx = st.get("jitter", 0) * math.sin(t * 70)
+            if st.get("run"):   # running: bounce on every step
+                st["hop"] = st.get("hop", 0) + abs(math.sin(2 * math.pi * st["run"] * t)) * 26 * st.get("s", 1)
             pts[ai] = draw.buddy(img, st["x"] + jx, st["base"] + 6 * math.sin(t * 3.1) * st.get("idle", 1), st.get("s", 1), st.get("expr", "happy"), st.get("al", 0), st.get("ar", 0),
                        tuple(st.get("look", (0, 0))), blink, st.get("hop", 0), st.get("legs", True), (hold[0], hold[1]) if hold else None, t,
                        st.get("hdx", 0), st.get("hdy", 0), tuple(int(v) for v in st["tint"]) if st.get("tint") else None, st.get("hold_back", False),
-                       st.get("bl", 0), st.get("br", 0))
+                       st.get("bl", 0), st.get("br", 0), st.get("hood"), st.get("pants"), st.get("hair"),
+                       math.sin(2 * math.pi * st["run"] * t) if st.get("run") else st.get("step", 0))
         else:
             draw.frog(img, st["x"], st["base"], st.get("s", 1), st.get("expr", "grump"), tuple(st.get("look", (0, 0))), st.get("hop", 0), st.get("mouth", 0))
     if sc.get("table") is not None:

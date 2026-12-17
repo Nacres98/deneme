@@ -119,24 +119,34 @@ def face(d, cx, cy, s, expr, look=(0, 0), blink=False):
 
 
 def buddy(img, x, base, s=1.0, expr="happy", al=0, ar=0, look=(0, 0), blink=False, hop=0, legs=True, hold=None, t=0.0,
-          hdx=0.0, hdy=0.0, face_tint=None, hold_back=False, bl=0.0, br=0.0):
-    """Boxhead Buddy standing on `base` (pixels). Returns the right hand point (for held items)."""
+          hdx=0.0, hdy=0.0, face_tint=None, hold_back=False, bl=0.0, br=0.0, hood=None, pants=None, hair=None, step=0.0):
+    """Boxhead Buddy standing on `base` (pixels). Returns the right hand point (for held items).
+    hood / pants recolour the outfit, hair="bun" gives the cube head a hair cap + bun (Mom), step -1..1 lifts one leg (running)."""
     d = ImageDraw.Draw(img); dep = 26 * s; base -= hop
+    HD = tuple(hood) if hood else HOOD; PT = tuple(pants) if pants else PANTS
     if legs:
-        box(d, x - 62 * s, base - 150 * s, 58 * s, 150 * s, dep, PANTS, 8)
-        box(d, x + 4 * s, base - 150 * s, 58 * s, 150 * s, dep, PANTS, 8)
-        box(d, x - 66 * s, base - 30 * s, 64 * s, 30 * s, dep * 0.6, SHOE, 8)
-        box(d, x + 2 * s, base - 30 * s, 64 * s, 30 * s, dep * 0.6, SHOE, 8)
+        for i, lx in enumerate((x - 62 * s, x + 4 * s)):
+            lift = max(0.0, step if i == 0 else -step) * 55 * s
+            box(d, lx, base - 150 * s, 58 * s, 150 * s - lift, dep, PT, 8)
+            box(d, lx - 4 * s, base - 30 * s - lift, 64 * s, 30 * s, dep * 0.6, SHOE, 8)
     ty = base - 330 * s
-    box(d, x - 80 * s, ty, 160 * s, 185 * s, dep, HOOD, 14)
-    d.rounded_rectangle((x - 48 * s, base - 225 * s, x + 48 * s, base - 175 * s), 10, outline=INK, width=int(4 * s), fill=shade(HOOD, 0.9))
+    box(d, x - 80 * s, ty, 160 * s, 185 * s, dep, HD, 14)
+    d.rounded_rectangle((x - 48 * s, base - 225 * s, x + 48 * s, base - 175 * s), 10, outline=INK, width=int(4 * s), fill=shade(HD, 0.9))
     for sx in (-1, 1):
         d.line((x + sx * 22 * s, ty + 4, x + sx * 26 * s, ty + 60 * s), fill=SHOE, width=int(6 * s))
-    hl = limb(d, x - 86 * s, ty + 26 * s, al, 190 * s, -56 * s, HOOD, bend=bl)
-    hr = limb(d, x + 86 * s, ty + 26 * s, ar, 190 * s, 56 * s, HOOD, bend=br)
+    hl = limb(d, x - 86 * s, ty + 26 * s, al, 190 * s, -56 * s, HD, bend=bl)
+    hr = limb(d, x + 86 * s, ty + 26 * s, ar, 190 * s, 56 * s, HD, bend=br)
     hx, hy = x - 92 * s, base - 520 * s
-    d.rounded_rectangle((hx - 14 * s, hy + 18 * s, hx + 198 * s, hy + 200 * s), 30, fill=shade(HOOD, 0.85), outline=INK, width=int(4 * s))
+    if hair != "bun":
+        d.rounded_rectangle((hx - 14 * s, hy + 18 * s, hx + 198 * s, hy + 200 * s), 30, fill=shade(HD, 0.85), outline=INK, width=int(4 * s))
     box(d, hx, hy, 184 * s, 184 * s, dep * 1.1, face_tint or SKIN, 26)
+    if hair == "bun":   # Mom: brown hair cap with a side part and a bun on top
+        HR = (120, 70, 40)
+        d.ellipse((hx + 50 * s, hy - 110 * s, hx + 150 * s, hy - 10 * s), fill=HR, outline=INK, width=int(4 * s))
+        box(d, hx - 6 * s, hy - 14 * s, 196 * s, 58 * s, dep * 1.1, HR, 18)
+        d.rectangle((hx - 6 * s, hy + 30 * s, hx + 22 * s, hy + 150 * s), fill=HR, outline=INK, width=int(4 * s))
+        d.rectangle((hx + 162 * s, hy + 30 * s, hx + 190 * s, hy + 150 * s), fill=HR, outline=INK, width=int(4 * s))
+        d.line((hx + 120 * s, hy - 10 * s, hx + 90 * s, hy + 40 * s), fill=shade(HR, 0.7), width=int(5 * s))
     if hold and hold_back:   # item between head and face? no: drawn under the face so the mouth bites over it
         item(img, hold[0], hr[0] + hdx * s, hr[1] + hdy * s, s, **hold[1])
     face(d, x, hy + 92 * s, s, expr, look, blink)
@@ -168,6 +178,9 @@ SCOOP = {"vanilla": (250, 240, 210), "straw": (250, 160, 180), "choc": (120, 70,
 
 
 def item(img, kind, x, y, s=1.0, **kw):
+    from tools.skit import world
+    if kind in world.ITEMS:
+        return world.ITEMS[kind](img, x, y, s * kw.pop("k", 1.0), **kw)
     d = ImageDraw.Draw(img); k = s * kw.get("k", 1.0)
     if kind == "cone":   # (x, y) = the grip point; cone points down
         gold = kw.get("gold", False); cc = (240, 190, 70) if gold else (220, 160, 90)
@@ -413,6 +426,9 @@ def emote(img, kind, x, y, s=1.0, a=1.0):
 
 
 def set_room(img, kind="kitchen"):
+    from tools.skit import world
+    if kind in world.SETS:
+        return world.SETS[kind](img)
     W, H = img.size; d = ImageDraw.Draw(img)
     if kind == "outside":
         for y in range(0, int(H * 0.62)):

@@ -1,0 +1,39 @@
+# Short 04-parents-see: upload sheet (YouTube Studio / mobile app)
+Series: **Buddy's imagination** · format: "How parents see it / How I see it" (4 pairs, hard cut from reality to imagination)
+Adapted from a reference the user uploaded to the panel (pair structure, ~2 s per shot, caption swap on every cut, slow push-ins,
+quick punch-in cuts in the car chase, the run-at-camera ending). Our own characters (Buddy + Mom), our own art and sounds, no music.
+Moments: sandbox → dinosaur dig site; puddle → a rock in a stormy sea with a whale breaching (real projectile arc);
+ride-on toy car → sports car with a police car behind; toy dinosaur → running from a T-rex.
+
+## Title (≤ 60 chars)
+- A: How Parents See It vs How I See It
+- B: What Mom Sees vs What I See
+- C: Every Kid's Imagination Be Like 🦖
+
+## Thumbnail
+Cover frame: `build/cover.jpg` (pick it in the YouTube app when uploading).
+
+## Description
+```
+Mom sees a sandbox. I see a dinosaur dig site. 🦖 Which one was YOUR childhood?
+Boxhead Buddy: funny animated Shorts, new ones every day.
+Original animation and characters. All brands are made up.
+
+#shorts #animation #relatable
+```
+
+## Pinned comment
+```
+What did YOUR toys turn into in your head? 🚗🦖🐋
+```
+
+## Tags
+how parents see it vs how i see it, kid imagination, childhood memories, relatable shorts, funny animation, cartoon shorts, t rex, boxhead buddy
+
+## Settings
+- Format: Short (vertical 1080x1920, under 60 s) · Category: Comedy · Language: English (US)
+- Captions: none needed (only the on-screen captions, no speech)
+- Altered or synthetic content: No (drawn cartoon animation; no realistic people or events)
+- Audience: not made for kids · Comments: on
+- Schedule: see the panel "Yükleme takvimi"
+- 1–2 h after upload: check "viewed vs swiped away" in Studio; note it at 48 h in analytics/scoreboard.csv

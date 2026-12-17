@@ -63,6 +63,17 @@
    "slug": "unlucky",
    "title": "When I'm Unlucky",
    "note": "mirror of 03-lucky: empty bag, scoop falls off, ball misses, Grump finds the note"
+  },
+  {
+   "slug": "parents-see",
+   "title": "How Parents See It vs How I See It",
+   "status": "made 04-parents-see",
+   "note": "panel ref 2026-12-17: 4 pairs, ordinary view -> Buddy's imagination (sandbox/dig site, puddle/whale, toy car/sports car + police, toy dino/T-rex)"
+  },
+  {
+   "slug": "teachers-see",
+   "title": "How Teachers See It vs How I See It",
+   "note": "same format: homework/space mission, recess/arena, lunch/feast"
   }
  ]
 }
