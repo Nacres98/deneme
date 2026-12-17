@@ -64,7 +64,7 @@ def _band(x, lo, hi, order=3):
 
 def _crunch():  # soft crisp bite: warm band-limited crackle + low thump (no harsh highs)
     n = int(audio.SR * 0.28); t = np.arange(n) / audio.SR
-    x = _band(_noise(n, 3), 300, 2400)
+    x = _band(_noise(n, 3), 250, 1600)
     gate = (np.random.default_rng(4).random(n) > 0.993).astype(np.float32)
     gate = np.clip(np.convolve(gate, np.hanning(int(audio.SR * 0.012)), "same"), 0, 1)
     thump = np.sin(2 * np.pi * 120 * t) * np.exp(-t * 35)
@@ -113,17 +113,18 @@ def _wahwah():  # sad trombone: four falling notes
 def _rip():     # bag tearing: crackly noise burst
     n = int(audio.SR * 0.35); t = np.arange(n) / audio.SR
     g = np.clip(np.convolve((np.random.default_rng(8).random(n) > 0.96).astype(np.float32), np.ones(60), "same"), 0, 1)
-    return (_band(_noise(n, 9), 500, 3000) * (0.3 + g) * np.minimum(1, t * 60) * np.exp(-t * 6)).astype(np.float32)
+    g = np.convolve(g, np.hanning(400) / 200, "same")   # rounded grains: no clicks
+    return (_band(_noise(n, 9), 400, 1800) * (0.3 + g) * np.minimum(1, t * 60) * np.exp(-t * 6)).astype(np.float32)
 
 
 def _hiss():    # air escaping a bag
     n = int(audio.SR * 1.1); t = np.arange(n) / audio.SR
-    x = _band(_noise(n, 10), 700, 3200) * np.minimum(1, t * 20) * np.exp(-t * 2.2)
+    x = _band(_noise(n, 10), 300, 1500) * np.minimum(1, t * 20) * np.exp(-t * 2.2)
     return (x * (1 + 0.3 * np.sin(2 * np.pi * 9 * t))).astype(np.float32)
 
 
 def _rattle():  # shaking a bag: a few soft rustles
-    out = np.zeros(int(audio.SR * 0.8), np.float32); c = _band(_noise(int(audio.SR * 0.07), 11), 400, 2600)
+    out = np.zeros(int(audio.SR * 0.8), np.float32); c = _band(_noise(int(audio.SR * 0.07), 11), 300, 1500)
     c = c * np.exp(-np.arange(len(c)) / audio.SR * 40)
     for i in range(5):
         j = int(i * audio.SR * 0.15); out[j:j + len(c)] += c * (1 - i * 0.12)
@@ -132,7 +133,7 @@ def _rattle():  # shaking a bag: a few soft rustles
 
 def _step():    # soft footstep: low muffled tap
     n = int(audio.SR * 0.12); t = np.arange(n) / audio.SR
-    return (audio.lowpass(_noise(n, 12), 700) * np.exp(-t * 45) * 1.5 + np.sin(2 * np.pi * 90 * t) * np.exp(-t * 50) * 0.5).astype(np.float32)
+    return (_band(_noise(n, 12), 60, 700) * np.exp(-t * 45) * 1.5 + np.sin(2 * np.pi * 90 * t) * np.exp(-t * 50) * 0.5).astype(np.float32)
 
 
 def _clunk():   # can landing in the machine tray: soft low metallic thud
@@ -144,12 +145,13 @@ def _clunk():   # can landing in the machine tray: soft low metallic thud
 def _dig():     # toy shovel into sand: soft gritty scrape
     n = int(audio.SR * 0.3); t = np.arange(n) / audio.SR
     g = np.clip(np.convolve((np.random.default_rng(14).random(n) > 0.97).astype(np.float32), np.ones(40), "same"), 0, 1)
-    return (_band(_noise(n, 15), 250, 2200) * (0.4 + g) * np.minimum(1, t * 40) * np.exp(-t * 9)).astype(np.float32)
+    g = np.convolve(g, np.hanning(400) / 200, "same")
+    return (_band(_noise(n, 15), 200, 1300) * (0.4 + g) * np.minimum(1, t * 40) * np.exp(-t * 9)).astype(np.float32)
 
 
 def _splash():  # water splash: band noise burst + low plop
     n = int(audio.SR * 0.7); t = np.arange(n) / audio.SR
-    x = _band(_noise(n, 16), 200, 2600) * np.minimum(1, t * 80) * np.exp(-t * 6)
+    x = _band(_noise(n, 16), 150, 1600) * np.minimum(1, t * 40) * np.exp(-t * 6)
     return (x + np.sin(2 * np.pi * np.cumsum(180 * np.exp(-t * 6)) / audio.SR) * np.exp(-t * 14) * 0.7).astype(np.float32)
 
 
@@ -189,19 +191,29 @@ def _thud():    # giant footstep
     return (np.sin(2 * np.pi * 48 * t) * np.exp(-t * 9) + audio.lowpass(_noise(n, 20), 300) * np.exp(-t * 20) * 0.8).astype(np.float32)
 
 
+def _fade(x, a=0.004, b=0.03):
+    """Short fade-in / fade-out on every SFX so no sound starts or stops with a click."""
+    x = np.array(x, np.float32); na, nb = min(len(x) // 4, int(a * audio.SR)), min(len(x) // 3, int(b * audio.SR))
+    if na: x[:na] *= np.linspace(0, 1, na)
+    if nb: x[-nb:] *= np.linspace(1, 0, nb)
+    return x
+
+
 def _norm(f):
-    return lambda: (lambda x: (x / (np.abs(x).max() + 1e-9) * 0.9).astype(np.float32))(f())
+    return lambda: (lambda x: _fade(x / (np.abs(x).max() + 1e-9) * 0.9))(f())
 
 
 for _f in ("_chomp", "_crunch", "_slurp", "_clank", "_brrr", "_rip", "_hiss", "_rattle", "_step", "_clunk",
            "_dig", "_splash", "_waves", "_engine", "_toyvroom", "_siren", "_roar", "_thud"):
     globals()[_f] = _norm(globals()[_f])
 _munch = _norm(_munch)
-_soft = lambda name: (lambda: _norm(lambda: _band(audio.SFX[name](), 120, 2800))())
+_soft = lambda name: (lambda: _norm(lambda: _band(audio.SFX[name](), 100, 1700))())
 audio.SFX.update({"soft_whoosh": _soft("whoosh"), "soft_swish": _soft("swish")})
 audio.SFX.update({"plop": _plop, "burp": _burp, "ding": _ding, "chomp": _chomp, "crunch": _crunch, "munch": _munch,
                   "slurp": _slurp, "gulp": _gulp, "rip": _rip, "hiss": _hiss, "rattle": _rattle, "step": _step, "clunk": _clunk, "clank": _clank, "brrr": _brrr, "wahwah": _wahwah,
                   "dig": _dig, "splash": _splash, "waves": _waves, "engine": _engine, "toyvroom": _toyvroom, "siren": _siren, "roar": _roar, "thud": _thud})
+for _k in ("pop", "impact", "plop", "burp", "ding", "gulp", "wahwah"):   # same click-free edges for the rest
+    audio.SFX[_k] = (lambda f: (lambda: _fade(f())))(audio.SFX[_k])
 
 
 def ease(u):
@@ -358,6 +370,8 @@ def main():
     lines = [(t_, txt) for t_, txt in says(scenes)]
     if lines:
         vo = announce(proj, lines, total)
+        lo = audio.lowpass(audio.lowpass(vo, 4500), 4500)   # de-ess: voice above ~4.5 kHz down ~9 dB (no sizzly "s")
+        vo = (lo + 0.35 * (vo - lo)).astype(np.float32)
     m = spec.get("music", {})
     if not m.get("on", False):   # skits: no background music by default (user rule 2026-12-17)
         bed = None
@@ -367,7 +381,7 @@ def main():
     else:
         bed = audio.music_bed(total, bpm=m.get("bpm", 120), seed=m.get("seed", 7))
     mixed = audio.mix(total, vo, sfx, bed, music_db=m.get("db", -20), sfx_db=-6, duck_db=-8 if lines else 0)
-    wav = proj / "build" / "mix.wav"; audio.write_wav(wav, mixed)
+    wav = proj / "build" / "mix.wav"; print(f"[audio] fixed gain {audio.write_wav_linear(wav, mixed):+.1f} dB")
     out = proj / "build" / "short.mp4"
     ff = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(fps), "-i", "-",
                            "-i", str(wav), "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k",

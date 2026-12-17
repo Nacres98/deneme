@@ -191,6 +191,29 @@ def mix(duration, voice, sfx_events, music=None, music_db=-21, sfx_db=-9, duck_d
     return out
 
 
+def loudness(x):
+    """Integrated loudness (LUFS) via ffmpeg ebur128."""
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-af", "ebur128", "-f", "null", "-"],
+                       input=x.astype(np.float32).tobytes(), capture_output=True)
+    lines = [l for l in r.stderr.decode().splitlines() if l.strip().startswith("I:")]
+    return float(lines[-1].split()[1]) if lines else -70.0
+
+
+def write_wav_linear(path, x, target=-16.0, peak_db=-1.0, comp=True):
+    """One fixed gain for the whole mix (no dynamic loudnorm, no limiter): reach `target` LUFS unless that would push the
+    peak over `peak_db`. Used for wordless skits, where dynamic normalisation pumped up the tails of noisy SFX (heard as hiss)."""
+    if comp:   # gentle, clean compression (slow-ish attack, soft knee) so a few loud hits don't keep the whole mix quiet
+        r = subprocess.run(["ffmpeg", "-loglevel", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-",
+                            "-af", "acompressor=threshold=-26dB:ratio=3:attack=2:release=150:knee=8", "-f", "f32le", "-"],
+                           input=x.astype(np.float32).tobytes(), capture_output=True, check=True)
+        x = np.frombuffer(r.stdout, np.float32).copy()
+    g = 10 ** ((target - loudness(x)) / 20)
+    g = min(g, 10 ** (peak_db / 20) / (np.abs(x).max() + 1e-9))
+    y = np.clip(x * g, -1, 1).astype(np.float32)
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", str(path)], input=y.tobytes(), check=True)
+    return 20 * np.log10(g)
+
+
 def write_wav(path, x):
     x = np.clip(x, -1, 1)
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-",

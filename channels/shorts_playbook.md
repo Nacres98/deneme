@@ -145,6 +145,10 @@ The idea banks are in `channels/<slug>/shorts_ideas.json`. The panel's "Sırada"
 - **Reality vs imagination** (panel reference 2026-12-17): caption swaps on every cut ("How parents see it" / "How I see it"),
   ~2 s per shot; reality = eye level with Mom reacting, imagination = epic wide shot with Buddy small, slow push-in; a chase gets
   4–5 punch-in cuts of 0.2–0.4 s (`tr: []`, motion continuous across them); end on the biggest one (run at the camera). First: `04-parents-see`.
+- **Clean SFX, no sizzle** (user rule 2026-12-17, "kulak yorucu cızırdama olmasın"): the skit mix is written with ONE fixed gain
+  (`audio.write_wav_linear`: gentle compressor, target -16 LUFS, peak -1 dB) instead of dynamic loudnorm, which pumped up noisy SFX
+  tails. Noise SFX are band-limited to ~1.3–1.8 kHz with rounded grains, every SFX has a click-free fade in/out, the announcer is
+  de-essed (above 4.5 kHz -9 dB). Check after every render: >4 kHz share under 2 %, 2–4 kHz under 6 %, no clipping.
 - **No background music in skits** (user rule 2026-12-17: "o hep kalan müzik kulak yoruyor"): `music.on: false`;
   SFX + transition sounds only. Applies to Boxhead Buddy skits unless the user asks again.
 - **Sound = clear but calm** (user rule 2026-12-16, after Chips v1 "crunch was tiring"): SFX are band-limited (`_band`,
