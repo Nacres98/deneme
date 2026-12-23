@@ -39,3 +39,4 @@ channels/_archive/*/shorts/*/audio/*/_kokoro.py
 channels/_archive/*/shorts/*/audio/*/job.json
 channels/_archive/*/voice_previews/*.mp3
 channels/_archive/*/*/*/audio/*/cb_job.json
+channels/*/shorts/*/build/frames/

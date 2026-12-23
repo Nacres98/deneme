@@ -1,11 +1,14 @@
 # Short 05-christmas-fun: upload sheet (YouTube Studio / mobile app)
-Format: "How do you have fun on Christmas?" (title stays on top, the activity name appears under it on every cut)
-Adapted from a reference the user uploaded to the panel (structure and shot rhythm only: tree intro → snowball fight → sledding →
-snowman → everyone on their phones). Our own characters (Buddy + his friend Pip), our own art and sounds, no music.
-New: Buddy and Pip cheer in their OWN synthesized voices ("yay!", "woo-hoo!", "wheee!", "yippee!", "hehe") with lip sync:
-the mouth opens with the loudness and takes each vowel's shape. Extra shot not in the reference: opening presents (toy robot).
-Physics: the snowballs fly on real arcs (gravity scaled to Buddy's size), Buddy's jump to put the hat on the snowman is a parabola,
-the gift lid flies off on an arc over Pip's head.
+Format: "How do you have fun on Christmas?" (title on top, the activity name under it on every new activity)
+v2 (2026-12-23, after user feedback "3D render look, realistic moves, characters bigger, better voices"): rendered in 3D
+(Blender/Cycles, our own models built in code: `tools/skit3d/`), camera at the characters' eye level, characters fill half the frame.
+Adapted from a reference the user uploaded to the panel (structure and shot rhythm only: tree intro, snowball fight, sledding,
+snowman, everyone on their phones). Our own characters (Buddy + Grump, the channel's own frog sidekick, in 3D), our own art, no music.
+Voices and SFX: generated for this video with the ElevenLabs sound-effects model from our own text prompts
+(`audio/prompts.json`); the mouths are lip-synced from the voice clips (open = loudness, width = brightness).
+Extra shot not in the reference: opening presents (toy robot). Physics: real gravity (characters ~1.3 m): snowballs, the hat
+tossed onto the snowman, the gift lid, Grump's frog hop and the jumps fly on ballistic arcs.
+Pipeline: `render_all.sh` (frames) -> `python3 compose.py` (captions + mix -> build/short.mp4). v1 (flat 2D) kept in `v1_2d/`.
 
 ## Title (≤ 60 chars)
 - A: How Do You Have Fun on Christmas? 🎄

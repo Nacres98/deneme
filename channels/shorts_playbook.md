@@ -157,6 +157,17 @@ The idea banks are in `channels/<slug>/shorts_ideas.json`. The panel's "Sırada"
   from `tools/skit/cheer.py` (additive formant synth, harmonics below 3.6 kHz); the mouth is lip-synced from the same track
   (opens with loudness, "ee" wide with teeth, "oo" small and round, "ah" tall with tongue). Buddy 340 Hz / 1.12, Pip 262 Hz / 1.03.
   Pair a cheer with `cheer_up()` (arms up + hop) and the `joy` face (^^ eyes). First: `05-christmas-fun`.
+- **3D look** (user rule 2026-12-23, after #05 v1: "referans videoda modelden çıktı alınmış efekti var… karakterler küçük… saçmalama"):
+  Boxhead Buddy skits that follow a 3D reference are rendered in 3D: `tools/skit3d/` (Blender `bpy` in `/root/.venvs/bpy`, Cycles CPU,
+  50 % res + denoise, upscaled to 1080x1920; ~10 s a frame). Characters are jointed block rigs (`kit.Char`: arms with elbows, legs
+  with knees, spine lean/twist, painted face texture with lip sync), sets with soft sun shadows, lumpy-leaf trees, lattice fence,
+  snow-on-grass ground. Camera at the characters' eye level, characters fill about half the frame height. Motion: anticipation
+  before every action (crouch before a jump, wind-up before a throw), follow-through after, real gravity for everything that flies.
+  Workflow: `scene3d.py <shot> --still t1,t2 --pct 30 --samples 8` previews -> `render_all.sh` -> `compose.py` (captions + mix).
+- **Character voices and SFX = ElevenLabs sound-effects model** (user rule 2026-12-23: the synth voice/SFX "berbat"): our own
+  prompts per clip in `audio/prompts.json`, `tools/skit3d/sfxgen.py` caches them; every clip is band-tamed (bright clips -> 4.5 kHz
+  shelf), click-free fades, fixed-gain mix at -16 LUFS. Lip sync from the clip (`tools/skit3d/lipsync.py`). Keep Buddy's voice prompt
+  ("cute cartoon kid character…") and Grump's ("goofy cartoon character with a slightly deeper friendly voice…"; Grump = `kit.Frog`, the 3D sidekick like the reference's animal mascot) the same in every Short.
 - **No background music in skits** (user rule 2026-12-17: "o hep kalan müzik kulak yoruyor"): `music.on: false`;
   SFX + transition sounds only. Applies to Boxhead Buddy skits unless the user asks again.
 - **Sound = clear but calm** (user rule 2026-12-16, after Chips v1 "crunch was tiring"): SFX are band-limited (`_band`,

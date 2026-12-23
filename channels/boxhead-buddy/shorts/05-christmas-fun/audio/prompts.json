@@ -1,0 +1,110 @@
+{
+ "b_yay": {
+  "text": "Single cute cartoon kid character voice, a short bright excited shout 'Yaaay!', playful animated movie character, dry studio recording, no music, no background noise",
+  "dur": 1.0
+ },
+ "b_hehe": {
+  "text": "Cute cartoon kid character giggling mischievously 'hehehe', short playful animated character laugh, dry studio recording, no music, no background",
+  "dur": 1.0
+ },
+ "b_oof": {
+  "text": "Cute cartoon kid character short surprised grunt 'oof!' when hit by a snowball, animated character voice, dry studio, no music",
+  "dur": 0.6
+ },
+ "b_laugh": {
+  "text": "Cute cartoon kid character laughing happily 'ha ha ha!', short joyful animated character laugh, dry studio recording, no music, no background",
+  "dur": 1.2
+ },
+ "b_wheee": {
+  "text": "Cute cartoon kid character shouting 'Wheeeee!' with joy while sliding down a hill, rising pitch, animated character voice, dry studio, no music",
+  "dur": 1.3
+ },
+ "b_wow": {
+  "text": "Cute cartoon kid character amazed short 'Wooow!' opening a present, animated character voice, dry studio recording, no music",
+  "dur": 0.9
+ },
+ "b_yippee": {
+  "text": "Cute cartoon kid character cheering 'Yippee!' jumping with joy, animated character voice, dry studio recording, no music, no background",
+  "dur": 1.0
+ },
+ "b_hmm": {
+  "text": "Cartoon kid character bored quiet sigh 'hmm', looking at a phone, very soft, dry studio, no music",
+  "dur": 0.8
+ },
+ "p_yeah": {
+  "text": "Goofy cartoon character with a slightly deeper friendly voice cheering 'Yeah!', animated character, dry studio recording, no music",
+  "dur": 0.8
+ },
+ "p_oof": {
+  "text": "Goofy cartoon character with a slightly deeper voice, surprised 'Whoa!' when hit by a snowball in the face, animated character, dry studio, no music",
+  "dur": 0.7
+ },
+ "p_woohoo": {
+  "text": "Goofy cartoon character with a slightly deeper voice shouting 'Woo-hoo!' sledding downhill, animated character voice, dry studio, no music",
+  "dur": 1.1
+ },
+ "p_yay": {
+  "text": "Goofy cartoon character with a slightly deeper friendly voice cheering 'Yaaay!', animated character, dry studio recording, no music",
+  "dur": 0.9
+ },
+ "p_laugh": {
+  "text": "Goofy cartoon character with a slightly deeper voice laughing 'hah hah!', short, animated character, dry studio, no music",
+  "dur": 0.9
+ },
+ "s_pack": {
+  "text": "Gloved hands squeezing and packing fresh snow into a snowball, two soft crunchy squeezes, close up, no music",
+  "dur": 0.8
+ },
+ "s_throw": {
+  "text": "Short soft whoosh of a small snowball thrown through the air, no music",
+  "dur": 0.5
+ },
+ "s_hit": {
+  "text": "Snowball hitting a person, soft powdery snow splat impact, no music",
+  "dur": 0.6
+ },
+ "s_fall": {
+  "text": "Child falling backwards into a soft pile of deep snow, muffled crunchy thump, no music",
+  "dur": 0.8
+ },
+ "s_sled": {
+  "text": "Plastic sled sliding fast down a snowy hill, smooth continuous snow swoosh and soft crunch, no music, no voices",
+  "dur": 3.5
+ },
+ "s_land": {
+  "text": "Small feet landing on snow after a jump, soft crunch, no music",
+  "dur": 0.5
+ },
+ "s_carrot": {
+  "text": "Carrot pushed into a snowman's snowy head, short soft squeaky crunch, no music",
+  "dur": 0.5
+ },
+ "s_hat": {
+  "text": "Soft felt top hat placed down onto a snowman, gentle soft thud, no music",
+  "dur": 0.5
+ },
+ "s_lid": {
+  "text": "Cardboard gift box lid popped off quickly, light pop with paper rustle, no music",
+  "dur": 0.7
+ },
+ "s_robot": {
+  "text": "Small toy robot pops up on a spring with a soft boing and two gentle low warm electronic boops, soft and pleasant, no harsh beeps, no music",
+  "dur": 1.0
+ },
+ "s_tap": {
+  "text": "Single soft finger tap on a smartphone touch screen, very short, no music",
+  "dur": 0.5
+ },
+ "s_whoosh": {
+  "text": "Soft gentle transition whoosh, airy and smooth, short, no music",
+  "dur": 0.6
+ },
+ "s_room": {
+  "text": "Quiet cozy living room ambience on a winter night, very soft, no music, no voices",
+  "dur": 3.0
+ },
+ "s_wind": {
+  "text": "Very soft calm winter outdoor ambience with a light breeze, quiet, no music, no voices",
+  "dur": 4.0
+ }
+}

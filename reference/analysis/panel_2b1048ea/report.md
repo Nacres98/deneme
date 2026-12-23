@@ -16,3 +16,5 @@ Our version (channels/boxhead-buddy/shorts/05-christmas-fun): title "How do you 
 line in channel green; Buddy + Pip with their own synth cheer voices and lip sync; extra shot "Opening presents:"; ending
 "Scrolling on our phones:" with blue phone glow on the faces, only taps and a bored hum.
 Contact sheets: contact_01.jpg, contact_02.jpg.
+v2 (same day, user feedback): remade in 3D (Blender) with ElevenLabs-generated voices/SFX, and the human friend Pip replaced by Grump the frog (our own animal sidekick, like the reference pairs a blocky kid with a cute animal); the reference look is a 3D render with
+soft sun shadows, realistic trees and a lattice fence, snow in patches on grass, characters large in frame at eye level.
