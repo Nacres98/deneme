@@ -46,7 +46,8 @@ def limb(d, sx, sy, ang, L, wd, c, hand=None, ow=4, bend=0.0):
     return hx - ux * L * 0.08, hy - uy * L * 0.08
 
 
-def face(d, cx, cy, s, expr, look=(0, 0), blink=False):
+def face(d, cx, cy, s, expr, look=(0, 0), blink=False, mouth=None):
+    """mouth=(open 0..1, width) overrides the expression's mouth (cheer voice lip sync, see cheer.py)."""
     ex = 34 * s; ey = cy - 6 * s; er = 17 * s; lx, ly = look[0] * 6 * s, look[1] * 5 * s
     for sx in (-1, 1):
         x = cx + sx * ex
@@ -65,8 +66,8 @@ def face(d, cx, cy, s, expr, look=(0, 0), blink=False):
             else:        # low brow slanting to the centre
                 d.line((x - er, ey - er * 1.0, x + er, ey - er * 1.6), fill=INK, width=int(7 * s))
             continue
-        if expr in ("sleepy", "content") or blink:
-            if expr == "content":
+        if expr in ("sleepy", "content", "joy") or blink:
+            if expr in ("content", "joy"):
                 d.arc((x - er, ey - er * 0.6, x + er, ey + er), 200, 340, fill=INK, width=int(6 * s))
             else:
                 d.line((x - er, ey, x + er, ey), fill=INK, width=int(6 * s))
@@ -83,7 +84,18 @@ def face(d, cx, cy, s, expr, look=(0, 0), blink=False):
         by = ey - er * (1.9 if expr == "shock" else 1.6)
         d.line((x - er, by - tilt * 8 * s, x + er, by + tilt * 8 * s), fill=INK, width=int(7 * s))
     my = cy + 40 * s
-    if expr in ("happy", "content"):
+    if mouth is not None:
+        op, wd = mouth
+        if op < 0.06:   # between sounds: closed, smiling
+            d.arc((cx - 24 * s, my - 14 * s, cx + 24 * s, my + 18 * s), 20, 160, fill=INK, width=int(6 * s))
+        else:
+            hw = 27 * s * wd * (0.75 + 0.35 * op); top = my - 6 * s - 10 * s * op; bot = my + 4 * s + 40 * s * op
+            d.ellipse((cx - hw, top, cx + hw, bot), fill=(120, 40, 50), outline=INK, width=int(5 * s))
+            if op > 0.4:   # tongue shows when the mouth is wide open
+                tw = hw * 0.6; d.chord((cx - tw, bot - (bot - top) * 0.42, cx + tw, bot + (bot - top) * 0.1), 180, 360, fill=(230, 110, 120))
+            if wd > 0.95 and op > 0.25:   # wide "ee": top teeth
+                d.chord((cx - hw * 0.8, top + 2 * s, cx + hw * 0.8, top + (bot - top) * 0.5), 180, 360, fill="white")
+    elif expr in ("happy", "content", "joy"):
         d.chord((cx - 26 * s, my - 26 * s, cx + 26 * s, my + 16 * s), 0, 180, fill=(120, 40, 50), outline=INK, width=int(5 * s))
     elif expr == "shock":
         d.ellipse((cx - 14 * s, my - 12 * s, cx + 14 * s, my + 22 * s), fill=(120, 40, 50), outline=INK, width=int(4 * s))
@@ -119,7 +131,7 @@ def face(d, cx, cy, s, expr, look=(0, 0), blink=False):
 
 
 def buddy(img, x, base, s=1.0, expr="happy", al=0, ar=0, look=(0, 0), blink=False, hop=0, legs=True, hold=None, t=0.0,
-          hdx=0.0, hdy=0.0, face_tint=None, hold_back=False, bl=0.0, br=0.0, hood=None, pants=None, hair=None, step=0.0):
+          hdx=0.0, hdy=0.0, face_tint=None, hold_back=False, bl=0.0, br=0.0, hood=None, pants=None, hair=None, step=0.0, mouth=None):
     """Boxhead Buddy standing on `base` (pixels). Returns the right hand point (for held items).
     hood / pants recolour the outfit, hair="bun" gives the cube head a hair cap + bun (Mom), step -1..1 lifts one leg (running)."""
     d = ImageDraw.Draw(img); dep = 26 * s; base -= hop
@@ -152,7 +164,7 @@ def buddy(img, x, base, s=1.0, expr="happy", al=0, ar=0, look=(0, 0), blink=Fals
         d.line((hx + 120 * s, hy - 10 * s, hx + 90 * s, hy + 40 * s), fill=shade(HR, 0.7), width=int(5 * s))
     if hold and hold_back:   # item between head and face? no: drawn under the face so the mouth bites over it
         item(img, hold[0], hr[0] + hdx * s, hr[1] + hdy * s, s, **hold[1])
-    face(d, x, hy + 92 * s, s, expr, look, blink)
+    face(d, x, hy + 92 * s, s, expr, look, blink, mouth)
     if hold and not hold_back:
         item(img, hold[0], hr[0] + hdx * s, hr[1] + hdy * s, s, **hold[1])
     return {"hand_r": hr, "hand_l": hl, "head": (x, hy + 92 * s), "top": hy}
@@ -474,6 +486,11 @@ def caption_ticks(img, ticks, on, y=290, on_col=(90, 230, 100)):
         col = tuple(on_col) if i == on else ((255, 255, 255) if i < on else (255, 255, 255, 120))
         d.text((x, y), t, font=f, fill=col, anchor="lm", stroke_width=8, stroke_fill=INK)
         x += f.getlength(t) + 40
+
+
+def subcap(img, text, y, size=64, col=(140, 235, 120)):
+    """Second caption line (the activity under the title), channel green."""
+    caption(img, text, y=y, size=size, col=col)
 
 
 def caption(img, text, y=380, size=78, col=(255, 255, 255)):

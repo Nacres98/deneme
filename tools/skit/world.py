@@ -427,3 +427,7 @@ def shark(img, x, y, k=1.0, rot=0.0, mouth=1.0, **_):
 
 ITEMS = {"shark": shark, "sandclump": sandclump, "sandpile": sandpile, "shovel": shovel, "sandpuff": sandpuff, "splash": splash, "rock": rock, "water": water, "whale": whale, "toycar": toycar,
          "sportscar": sportscar, "police": police, "trex": trex, "toydino": toydino}
+
+
+from tools.skit import world_xmas as _xmas  # noqa: E402  (Christmas sets/props, #05)
+SETS.update(_xmas.SETS); ITEMS.update(_xmas.ITEMS)

@@ -149,6 +149,14 @@ The idea banks are in `channels/<slug>/shorts_ideas.json`. The panel's "Sırada"
   (`audio.write_wav_linear`: gentle compressor, target -16 LUFS, peak -1 dB) instead of dynamic loudnorm, which pumped up noisy SFX
   tails. Noise SFX are band-limited to ~1.3–1.8 kHz with rounded grains, every SFX has a click-free fade in/out, the announcer is
   de-essed (above 4.5 kHz -9 dB). Check after every render: >4 kHz share under 2 %, 2–4 kHz under 6 %, no clipping.
+- **Activity list + cheer voices** (panel reference 2026-12-23 "What do you do for fun on Christmas?"): one title on top
+  (spec `caption`) and the activity under it in channel green (scene `sub`, pops in on the cut); 2–3.5 s per activity with a
+  second angle (`tr` light swish) inside the longer ones; end on a still, quiet contrast (phones). Characters cheer in their
+  OWN voices (user rule: "karakterin kendine özgün sevinme sesleri … ağız yapısı ile orantılı"): scene `cheer`:
+  `[t, word, actor, gain_db, pitch, formant_shift]` with words yay / woohoo / wheee / yippee / hehe / ooh / wow / yeah / oof / hmm
+  from `tools/skit/cheer.py` (additive formant synth, harmonics below 3.6 kHz); the mouth is lip-synced from the same track
+  (opens with loudness, "ee" wide with teeth, "oo" small and round, "ah" tall with tongue). Buddy 340 Hz / 1.12, Pip 262 Hz / 1.03.
+  Pair a cheer with `cheer_up()` (arms up + hop) and the `joy` face (^^ eyes). First: `05-christmas-fun`.
 - **No background music in skits** (user rule 2026-12-17: "o hep kalan müzik kulak yoruyor"): `music.on: false`;
   SFX + transition sounds only. Applies to Boxhead Buddy skits unless the user asks again.
 - **Sound = clear but calm** (user rule 2026-12-16, after Chips v1 "crunch was tiring"): SFX are band-limited (`_band`,

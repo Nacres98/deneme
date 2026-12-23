@@ -22,6 +22,7 @@ from tools.shorts import audio  # noqa: E402
 from tools.explainer import render as _r  # noqa: E402  (registers extra SFX: swish, coin, chime...)
 from tools.explainer import music  # noqa: E402
 from tools.skit import draw  # noqa: E402
+from tools.skit import cheer  # noqa: E402
 
 W, H = 1080, 1920
 
@@ -191,6 +192,27 @@ def _thud():    # giant footstep
     return (np.sin(2 * np.pi * 48 * t) * np.exp(-t * 9) + audio.lowpass(_noise(n, 20), 300) * np.exp(-t * 20) * 0.8).astype(np.float32)
 
 
+def _poof():    # snowball hit: soft low "pff" of packed snow
+    n = int(audio.SR * 0.35); t = np.arange(n) / audio.SR
+    return (_band(_noise(n, 21), 150, 1100) * np.minimum(1, t * 120) * np.exp(-t * 16) + np.sin(2 * np.pi * 110 * t) * np.exp(-t * 30) * 0.5).astype(np.float32)
+
+
+def _slide():   # sled runners on snow: soft low hiss that swells and fades
+    n = int(audio.SR * 1.6); t = np.arange(n) / audio.SR
+    return (_band(_noise(n, 22), 120, 900) * np.clip(np.sin(np.pi * t / t[-1]), 0, 1) ** 0.6 * (0.8 + 0.2 * np.sin(2 * np.pi * 3 * t))).astype(np.float32)
+
+
+def _pack():    # hands packing snow: two muffled squeezes
+    n = int(audio.SR * 0.4); t = np.arange(n) / audio.SR
+    e = np.exp(-((t - 0.06) / 0.035) ** 2) + np.exp(-((t - 0.24) / 0.035) ** 2)
+    return (_band(_noise(n, 23), 200, 1000) * e).astype(np.float32)
+
+
+def _tap():     # finger tap on a phone screen
+    n = int(audio.SR * 0.06); t = np.arange(n) / audio.SR
+    return (np.sin(2 * np.pi * 900 * t) * np.exp(-t * 120) + _band(_noise(n, 24), 400, 1500) * np.exp(-t * 150) * 0.4).astype(np.float32)
+
+
 def _fade(x, a=0.004, b=0.03):
     """Short fade-in / fade-out on every SFX so no sound starts or stops with a click."""
     x = np.array(x, np.float32); na, nb = min(len(x) // 4, int(a * audio.SR)), min(len(x) // 3, int(b * audio.SR))
@@ -204,14 +226,15 @@ def _norm(f):
 
 
 for _f in ("_chomp", "_crunch", "_slurp", "_clank", "_brrr", "_rip", "_hiss", "_rattle", "_step", "_clunk",
-           "_dig", "_splash", "_waves", "_engine", "_toyvroom", "_siren", "_roar", "_thud"):
+           "_dig", "_splash", "_waves", "_engine", "_toyvroom", "_siren", "_roar", "_thud", "_poof", "_slide", "_pack", "_tap"):
     globals()[_f] = _norm(globals()[_f])
 _munch = _norm(_munch)
 _soft = lambda name: (lambda: _norm(lambda: _band(audio.SFX[name](), 100, 1700))())
 audio.SFX.update({"soft_whoosh": _soft("whoosh"), "soft_swish": _soft("swish")})
 audio.SFX.update({"plop": _plop, "burp": _burp, "ding": _ding, "chomp": _chomp, "crunch": _crunch, "munch": _munch,
                   "slurp": _slurp, "gulp": _gulp, "rip": _rip, "hiss": _hiss, "rattle": _rattle, "step": _step, "clunk": _clunk, "clank": _clank, "brrr": _brrr, "wahwah": _wahwah,
-                  "dig": _dig, "splash": _splash, "waves": _waves, "engine": _engine, "toyvroom": _toyvroom, "siren": _siren, "roar": _roar, "thud": _thud})
+                  "dig": _dig, "splash": _splash, "waves": _waves, "engine": _engine, "toyvroom": _toyvroom, "siren": _siren, "roar": _roar, "thud": _thud,
+                  "poof": _poof, "slide": _slide, "pack": _pack, "tap": _tap})
 for _k in ("pop", "impact", "plop", "burp", "ding", "gulp", "wahwah"):   # same click-free edges for the rest
     audio.SFX[_k] = (lambda f: (lambda: _fade(f())))(audio.SFX[_k])
 
@@ -316,7 +339,8 @@ def frame(sc, t, cache):
                        tuple(st.get("look", (0, 0))), blink, st.get("hop", 0), st.get("legs", True), (hold[0], hold[1]) if hold else None, t,
                        st.get("hdx", 0), st.get("hdy", 0), tuple(int(v) for v in st["tint"]) if st.get("tint") else None, st.get("hold_back", False),
                        st.get("bl", 0), st.get("br", 0), st.get("hood"), st.get("pants"), st.get("hair"),
-                       math.sin(2 * math.pi * st["run"] * t) if st.get("run") else st.get("step", 0))
+                       math.sin(2 * math.pi * st["run"] * t) if st.get("run") else st.get("step", 0),
+                       cheer.mouth_at(sc.get("cheer", []), ai, t) or (tuple(st["mouth"]) if st.get("mouth") else None))
         else:
             draw.frog(img, st["x"], st["base"], st.get("s", 1), st.get("expr", "grump"), tuple(st.get("look", (0, 0))), st.get("hop", 0), st.get("mouth", 0))
     if sc.get("table") is not None:
@@ -340,6 +364,8 @@ def frame(sc, t, cache):
         draw.caption_ticks(img, sc["ticks"][0], sc["ticks"][1], on_col=sc.get("tick_col", (90, 230, 100)))
     if sc.get("caption"):
         draw.caption(img, sc["caption"], y=sc.get("caption_y", 380), size=sc.get("caption_size", 78))
+    if sc.get("sub"):   # activity line under the title, pops in
+        draw.subcap(img, sc["sub"], y=sc.get("caption_y", 380) + sc.get("caption_size", 78) * 1.05, size=sc.get("sub_size", 64) * (0.85 + 0.15 * ease(t / 0.12)))
     return img
 
 
@@ -349,7 +375,7 @@ def main():
     (proj / "build").mkdir(exist_ok=True); fps = spec.get("fps", 30); cache = {}
     scenes = spec["scenes"]; total = sum(s["dur"] for s in scenes)
     for sc in scenes:   # spec-level "caption" (+ caption_y/size) applies to every scene unless the scene sets its own
-        for k_ in ("caption", "caption_y", "caption_size"):
+        for k_ in ("caption", "caption_y", "caption_size", "sub_size"):
             if k_ in spec and k_ not in sc:
                 sc[k_] = spec[k_]
     print(f"[skit] {len(scenes)} scenes, {total:.1f}s")
@@ -365,6 +391,10 @@ def main():
             for e in sc.get("tr", spec.get("transition", [["swish", -14]])):   # per-scene "tr": [] = plain hard cut
                 sfx.append((t0 + (e[2] if len(e) > 2 else 0.01), e[0], e[1]))
         sfx += [(t0 + e[0], e[1], e[2] if len(e) > 2 else -8) for e in sc.get("sfx", [])]
+        for c in sc.get("cheer", []):   # [t, word, actor, gain_db, pitch, fshift]: Buddy's own voice + lip sync
+            nm = f"cheer:{c[1]}:{c[4:6]}"
+            audio.SFX[nm] = (lambda c_: (lambda: cheer.cheer(c_[1], *c_[4:6])[0]))(c)
+            sfx.append((t0 + c[0], nm, c[3] if len(c) > 3 else -4))
         t0 += sc["dur"]
     vo = np.zeros(int(total * audio.SR), np.float32)
     lines = [(t_, txt) for t_, txt in says(scenes)]
