@@ -14,6 +14,7 @@ from tools.skit3d.kit import rad, track  # noqa: E402
 import timeline as TL  # noqa: E402
 
 T = TL.T; AUD = str(HERE / "audio" / "gen"); SHOT = {s["id"]: s for s in TL.SHOTS}
+G = 9.81
 TH = 0.62                      # table top (kid-height table, more of Buddy shows, like the reference)
 BPOS = (0.0, 0.42)             # Buddy behind the table
 
@@ -69,7 +70,8 @@ def rip_strip(bag, hand_pos, t, t_rip, land_x=0.55):
     if t < t_rip:
         return
     p0 = hand_pos; v = Vector((0.9, -0.15, 0.9)); u = t - t_rip
-    p = H.ballistic(p0, v, u, floor=TH + 0.012)
+    dz = p0.z - (TH + 0.012); ul = (v.z + math.sqrt(v.z * v.z + 2 * G * dz)) / G   # lands here, then friction holds it
+    p = H.ballistic(p0, v, min(u, ul), floor=TH + 0.012)
     p.x = min(p.x, land_x)
     top.parent = None; top.location = p; top.rotation_euler = (rad(90), 0, rad(25)) if p.z <= TH + 0.013 else (rad(20 + 300 * u), rad(30), 0)
 
