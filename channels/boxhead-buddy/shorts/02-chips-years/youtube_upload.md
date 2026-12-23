@@ -2,6 +2,12 @@
 Series: **Buddy vs Grump** · format: era ladder skit (2000 → 2026 → 2050), announcer says each year
 Adapted from a reference the user uploaded to the panel (structure only: year label, open the same snack, less inside
 every era). Our characters, our invented brand CRUNCHOS, our gags (air hiss, Grump steals the last crumb).
+v2 (2026-12-23, user: "remake all Boxhead Buddy Shorts like the 3D Christmas one, check the references for the right proportions"):
+rendered in 3D (Blender/Cycles, `tools/skit3d`), framed like the panel reference: one static camera at table height, Buddy big behind a
+wooden table, grey wall, blinds, couch. Single big year label on top (2050 in red). Hands placed with IK on the bag and chips; chips and
+the last crumb fall under real gravity. New ending: Grump peeks over the table and steals the crumb with his tongue. Voices/SFX:
+ElevenLabs sound-effects generations from our prompts (`audio/prompts.json`), the announcer lines are the channel voice. v1 in `v1_2d/`.
+Pipeline: `render_all.sh` -> `python3 -m tools.skit3d.compose channels/boxhead-buddy/shorts/02-chips-years`.
 
 ## Title (≤ 60 chars)
 - A: Chips: 2000 vs 2026 vs 2050

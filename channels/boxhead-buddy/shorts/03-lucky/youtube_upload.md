@@ -4,6 +4,11 @@ Adapted from a reference the user uploaded to the panel (same moment types, shot
 character and art, our own music. v2 moments: vending machine drops 2 FIZZ cans, bottle flip lands upright on a box,
 paper ball straight into the bin, a $10 bill found and picked up. Throws use real parabolic arcs (g ≈ 9.8 m/s² at
 Buddy's scale), the bottle makes exactly one flip and lands upright with a small wobble.
+v2 (2026-12-23, user request: all Boxhead Buddy Shorts in 3D like #05, proportions checked against the panel reference):
+rendered in 3D (`tools/skit3d`). Same rhythm as the reference: each lucky moment = wide shot -> close-up of the object -> smug face
+close-up with shallow depth of field. Moments: vending machine drops two FIZZ cans, bottle flip lands upright (one full turn, real
+gravity, damped wobble), paper ball into the bin, a made-up 10 note on the sidewalk. Voices/SFX: ElevenLabs sound-effects generations
+from our prompts. v1 in `v1_2d/`. Pipeline: `render_all.sh` -> `python3 -m tools.skit3d.compose channels/boxhead-buddy/shorts/03-lucky`.
 
 ## Title (≤ 60 chars)
 - A: When I'm Lucky

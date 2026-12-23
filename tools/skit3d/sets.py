@@ -313,3 +313,257 @@ def snowfall(n=140, box=((-3, 3), (-3.5, 2), (0, 3.2)), seed=2):
             h = box[2][1] - box[2][0]
             o.location = (x + 0.08 * math.sin(t * 1.3 + ph), y, z0 + box[2][0] + (z - box[2][0] - v * t) % h)
     return update
+
+
+# ---------------------------------------------------------------- indoor sets (no snow)
+def mat_concrete(name="concrete", col=(150, 150, 152)):
+    m = bpy.data.materials.get(name)
+    if m:
+        return m
+    m = mat(name, col, 0.85); nt = m.node_tree; b = nt.nodes["Principled BSDF"]
+    n = nt.nodes.new("ShaderNodeTexNoise"); n.inputs["Scale"].default_value = 6; n.inputs["Detail"].default_value = 8
+    r = nt.nodes.new("ShaderNodeValToRGB"); c = tuple((v / 255) ** 2.2 for v in col)
+    r.color_ramp.elements[0].color = (*(v * 0.8 for v in c), 1); r.color_ramp.elements[1].color = (*(min(1, v * 1.15) for v in c), 1)
+    nt.links.new(n.outputs["Fac"], r.inputs["Fac"]); nt.links.new(r.outputs["Color"], b.inputs["Base Color"])
+    return m
+
+
+def blinds(x, y, z, w, h, col=(50, 90, 150), name="blinds"):
+    S = mat(name, col, 0.5); Fr = mat("winframe", (60, 60, 66), 0.5)
+    block(f"{name}_glass", (w, 0.02, h), mat("winlight", (220, 235, 255), 0.5, emit=1.5), loc=(x, y + 0.04, z), bevel=0)
+    for i in range(int(h / 0.045)):
+        block(f"{name}_sl{i}", (w, 0.03, 0.03), S, loc=(x, y, z - h / 2 + 0.022 + i * 0.045), rot=(rad(25), 0, 0), bevel=0.004, seg=1)
+    for sx in (-1, 1):
+        block(f"{name}_fr{sx}", (0.06, 0.08, h + 0.08), Fr, loc=(x + sx * (w / 2 + 0.03), y, z), bevel=0.01, seg=1)
+    block(f"{name}_frt", (w + 0.12, 0.08, 0.06), Fr, loc=(x, y, z + h / 2 + 0.03), bevel=0.01, seg=1)
+
+
+def couch(x, y, w=2.4, col=(150, 150, 140), pillow=(90, 150, 60), name="couch", rz=0):
+    root = empty(name, None, (x, y, 0)); root.rotation_euler = (0, 0, rad(rz))
+    C = mat(f"{name}_m", col, 0.95); Cd = mat(f"{name}_d", tuple(int(v * 0.85) for v in col), 0.95)
+    block(f"{name}_base", (w, 0.9, 0.42), Cd, root, (0, 0, 0.21), bevel=0.06)
+    for i in range(2):
+        block(f"{name}_seat{i}", (w / 2 - 0.04, 0.78, 0.16), C, root, ((i - 0.5) * w / 2, -0.04, 0.5), bevel=0.06)
+    block(f"{name}_back", (w, 0.24, 0.62), C, root, (0, 0.34, 0.72), bevel=0.08)
+    for sx in (-1, 1):
+        block(f"{name}_arm{sx}", (0.22, 0.9, 0.62), C, root, (sx * (w / 2 + 0.06), 0, 0.42), bevel=0.08)
+    P = K.mat_leaf(f"{name}_pil", pillow, tuple(min(255, v + 60) for v in pillow), 18)
+    block(f"{name}_pillow", (0.42, 0.14, 0.38), P, root, (-w / 2 + 0.38, 0.18, 0.75), rot=(rad(-12), 0, rad(8)), bevel=0.07)
+    return root
+
+
+def table_room(table_h=0.72, table=True):
+    """Grey concrete wall, window with blinds, couch behind, a big wooden table in the foreground (like a family room)."""
+    K.world_flat((200, 205, 215), 0.6)
+    block("floor", (14, 14, 0.1), K.mat_wood("floorw", (150, 110, 80), 6, (1, 10, 1)), loc=(0, 3, -0.05), bevel=0)
+    block("wall", (14, 0.2, 5), mat_concrete(), loc=(0, 2.6, 2.5), bevel=0)
+    blinds(1.25, 2.48, 1.55, 1.1, 1.5)
+    couch(-0.35, 1.9, 2.6)
+    if not table:
+        K.area((-1.5, -2.0, 2.6), (0, 0.3, 0.9), 260, 2.5, (255, 244, 230)); K.area((2.0, -0.5, 2.2), (0, 0.3, 1.0), 90, 2.0, (220, 230, 255))
+        return table_h
+    block("table", (2.4, 1.0, 0.07), K.mat_wood("tablew", (176, 112, 60), 5, (1, 14, 1)), loc=(0, -0.05, table_h - 0.035), bevel=0.012, seg=2)
+    block("tableedge", (2.4, 0.06, table_h - 0.02), K.mat_wood("tablew2", (150, 92, 48), 5, (14, 1, 1)), loc=(0, -0.53, (table_h - 0.02) / 2), bevel=0.01, seg=1)
+    block("tablelip", (2.42, 0.08, 0.05), K.mat_wood("tablew3", (130, 78, 40), 5, (14, 1, 1)), loc=(0, -0.54, table_h - 0.09), bevel=0.01, seg=1)
+    K.area((-1.5, -2.0, 2.6), (0, 0.3, 0.9), 260, 2.5, (255, 244, 230))
+    K.area((2.0, -0.5, 2.2), (0, 0.3, 1.0), 90, 2.0, (220, 230, 255))
+    K.area((0, 1.5, 2.4), (0, 0.4, 1.0), 60, 1.5, (255, 240, 220))
+    return table_h
+
+
+def _label_img(name, text="CRUNCHOS"):
+    from PIL import Image, ImageDraw
+    import numpy as np
+    from tools.skit import draw as d2
+    im = Image.new("RGBA", (512, 704), (36, 86, 200, 255)); dd = ImageDraw.Draw(im)
+    for i in range(0, 704, 8):   # soft vertical gradient + shine
+        dd.line((0, i, 512, i), fill=(36 + i // 30, 86 + i // 24, 200 + min(40, i // 18), 255))
+    dd.rectangle((0, 150, 512, 330), fill=(250, 200, 40, 255))
+    dd.rectangle((0, 150, 512, 160), fill=(210, 40, 40, 255)); dd.rectangle((0, 320, 512, 330), fill=(210, 40, 40, 255))
+    f = d2.F(96); dd.text((256, 240), text, font=f, fill=(220, 40, 40, 255), anchor="mm", stroke_width=8, stroke_fill=(255, 255, 255, 255))
+    for cx, cy, r in ((170, 470, 70), (300, 500, 80), (240, 580, 66), (360, 600, 60)):
+        dd.ellipse((cx - r, cy - r * 0.7, cx + r, cy + r * 0.7), fill=(245, 190, 70, 255), outline=(200, 140, 40, 255), width=6)
+    dd.text((256, 670), "ORIGINAL", font=d2.F(40), fill=(255, 255, 255, 255), anchor="mm")
+    img = bpy.data.images.new(name, 512, 704, alpha=True)
+    a = np.asarray(im.transpose(Image.FLIP_TOP_BOTTOM), dtype=np.float32) / 255.0
+    img.pixels.foreach_set(a.ravel()); img.update(); return img
+
+
+def chip_bag(name, w=0.26, d=0.10, h=0.36):
+    """Made-up CRUNCHOS bag: puffy body, printed front, crimped top strip that tears off. Origin at the centre.
+    Returns dict(root, body, top, mouth) ; deflate with bag['root'].scale = (sx, sy, sz)."""
+    root = empty(name)
+    B = mat("bagblue", (36, 86, 200), 0.35, spec=0.8); Cr = mat("bagcrimp", (30, 70, 170), 0.4, spec=0.8)
+    body = block(f"{name}_body", (w, d, h), B, root, (0, 0, 0), bevel=min(w, d) * 0.45, seg=4)
+    img = _label_img(f"{name}_label"); L = K.mat_image(f"{name}_labm", img, 0.35)
+    me = bpy.data.meshes.new(f"{name}_lab"); hw, hh = w * 0.42, h * 0.40
+    me.from_pydata([(-hw, 0, -hh), (hw, 0, -hh), (hw, 0, hh), (-hw, 0, hh)], [], [(0, 1, 2, 3)])
+    me.uv_layers.new(); uv = me.uv_layers[0].data
+    for i, c in enumerate([(0, 0), (1, 0), (1, 1), (0, 1)]):
+        uv[i].uv = c
+    K._obj(f"{name}_lab", me, root, (0, -d / 2 - 0.004, -h * 0.02), (0, 0, 0), L)
+    top = block(f"{name}_top", (w * 0.98, d * 0.22, h * 0.11), Cr, root, (0, 0, h / 2 + h * 0.03), bevel=0.004, seg=1)
+    block(f"{name}_bot", (w * 0.98, d * 0.22, h * 0.08), Cr, root, (0, 0, -h / 2 - h * 0.02), bevel=0.004, seg=1)
+    mouth = block(f"{name}_mouth", (w * 0.8, d * 0.5, 0.01), mat("baginside", (20, 20, 26), 0.6), root, (0, 0, h / 2 - 0.004), bevel=0.002, seg=1)
+    mouth.hide_render = True
+    return dict(root=root, body=body, top=top, mouth=mouth, h=h)
+
+
+def chip(name, r=0.032, seed=0):
+    m = mat("chipm", (236, 180, 70), 0.55)
+    o = blob(name, r, m, None, (0, 0, 0), (1, 0.85, 0.22), noise=0.35, seed=seed, sub=2)
+    return o
+
+
+# ---------------------------------------------------------------- street / alley (no snow)
+def mat_brick(name="brick", col=(150, 70, 50), mortar=(190, 185, 175), scale=6.0):
+    m = bpy.data.materials.get(name)
+    if m:
+        return m
+    m = mat(name, col, 0.85); nt = m.node_tree; b = nt.nodes["Principled BSDF"]
+    br = nt.nodes.new("ShaderNodeTexBrick"); br.inputs["Scale"].default_value = scale
+    br.inputs["Mortar Size"].default_value = 0.018
+    lin = lambda c: (*((v / 255) ** 2.2 for v in c), 1)
+    br.inputs["Color1"].default_value = lin(col); br.inputs["Color2"].default_value = lin(tuple(int(v * 0.8) for v in col))
+    br.inputs["Mortar"].default_value = lin(mortar)
+    tc = nt.nodes.new("ShaderNodeTexCoord"); mp = nt.nodes.new("ShaderNodeMapping")
+    nt.links.new(tc.outputs["Object"], mp.inputs["Vector"]); mp.inputs["Rotation"].default_value = (rad(90), 0, 0)
+    nt.links.new(mp.outputs["Vector"], br.inputs["Vector"]); nt.links.new(br.outputs["Color"], b.inputs["Base Color"])
+    return m
+
+
+def street(wall_y=1.6, sun_rot=(55, 0, 35)):
+    """Sidewalk along a brick wall, a curb and a bit of road; soft daylight."""
+    K.world_sky((90, 150, 230), (200, 220, 240), 0.9)
+    K.sun(sun_rot, 3.2, 3)
+    block("road", (40, 30, 0.1), mat("asphalt", (60, 62, 66), 0.9), loc=(0, -15.6, -0.13), bevel=0)
+    block("walk", (40, 2.6, 0.12), mat_concrete("sidewalk", (175, 172, 165)), loc=(0, wall_y - 1.3, -0.06), bevel=0.01, seg=1)
+    for i in range(-20, 21):   # pavement joints
+        block(f"joint{i}", (0.02, 2.6, 0.005), mat("jointm", (120, 120, 118), 0.9), loc=(i * 1.0, wall_y - 1.3, 0.0), bevel=0, seg=1)
+    block("curb", (40, 0.2, 0.18), mat_concrete("curbm", (195, 192, 186)), loc=(0, wall_y - 2.65, -0.06), bevel=0.02, seg=2)
+    block("wall", (40, 0.3, 5), mat_brick(), loc=(0, wall_y + 0.15, 2.5), bevel=0)
+    block("wallbase", (40, 0.34, 0.25), mat_concrete("wallb", (120, 118, 115)), loc=(0, wall_y + 0.12, 0.12), bevel=0.01, seg=1)
+    for x in (-3.2, 3.4):   # dark doorways / windows in the wall
+        block(f"door{x}", (1.0, 0.05, 2.0), mat("doorm", (60, 50, 45), 0.6), loc=(x, wall_y - 0.01, 1.0), bevel=0.01, seg=1)
+        block(f"win{x}", (1.0, 0.05, 0.8), mat("winm2", (40, 60, 80), 0.2), loc=(x + 1.7, wall_y - 0.01, 2.2), bevel=0.01, seg=1)
+    # lamp post and a hydrant-like bollard (generic)
+    P = mat("post", (50, 55, 60), 0.4, metal=0.6)
+    cyl("lamp", 0.05, 0.04, 3.2, P, None, (-1.6, wall_y - 2.3, 0), seg=12)
+    sphere("lampb", 0.12, mat("lampg", (255, 240, 200), 0.3, emit=2), None, (-1.6, wall_y - 2.3, 3.25), sub=2)
+    cyl("bollard", 0.09, 0.09, 0.55, mat("bollm", (40, 110, 60), 0.4), None, (1.9, wall_y - 2.3, 0), seg=16)
+    sphere("bolltop", 0.095, bpy.data.materials["bollm"], None, (1.9, wall_y - 2.3, 0.55), sub=2)
+
+
+def _tex_plane(name, img, w, h, parent, loc, rot=(0, 0, 0), rough=0.5):
+    me = bpy.data.meshes.new(name)
+    me.from_pydata([(-w / 2, 0, -h / 2), (w / 2, 0, -h / 2), (w / 2, 0, h / 2), (-w / 2, 0, h / 2)], [], [(0, 1, 2, 3)])
+    me.uv_layers.new(); uv = me.uv_layers[0].data
+    for i, c in enumerate([(0, 0), (1, 0), (1, 1), (0, 1)]):
+        uv[i].uv = c
+    return K._obj(name, me, parent, loc, rot, K.mat_image(name + "_m", img, rough))
+
+
+def _img(name, w, h, paint):
+    from PIL import Image, ImageDraw
+    import numpy as np
+    im = Image.new("RGBA", (w, h), (0, 0, 0, 0)); paint(ImageDraw.Draw(im), im)
+    img = bpy.data.images.new(name, w, h, alpha=True)
+    img.pixels.foreach_set((np.asarray(im.transpose(Image.FLIP_TOP_BOTTOM), dtype=np.float32) / 255.0).ravel()); img.update(); return img
+
+
+def can(name, col=(40, 110, 220), parent=None, loc=(0, 0, 0)):
+    """Made-up FIZZ soda can (12 oz proportions: 6.6 cm wide, 12.2 cm tall). Origin at the bottom centre."""
+    from tools.skit import draw as d2
+    root = empty(name, parent, loc)
+    Al = mat("alu", (210, 212, 218), 0.25, metal=0.9)
+    body = cyl(f"{name}_b", 0.033, 0.033, 0.105, mat(f"canc{col}", col, 0.3, metal=0.3), root, (0, 0, 0.008), seg=24)
+    cyl(f"{name}_t", 0.029, 0.026, 0.012, Al, root, (0, 0, 0.113), seg=24); cyl(f"{name}_bt", 0.026, 0.033, 0.008, Al, root, (0, 0, 0), seg=24)
+    def paint(dd, im):
+        dd.rectangle((0, 0, 256, 128), fill=(*col, 255))
+        dd.text((128, 64), "FIZZ", font=d2.F(58), fill=(255, 255, 255, 255), anchor="mm", stroke_width=4, stroke_fill=(20, 30, 60, 255))
+    _tex_plane(f"{name}_lab", _img(f"{name}_li", 256, 128, paint), 0.05, 0.026, root, (0, -0.0335, 0.062), rough=0.3)
+    return root
+
+
+def vending(name="vend", x=0.0, y=0.0, rz=0.0):
+    """Generic red drinks machine: glass front with rows of cans, keypad, PUSH flap. Origin at the floor, front faces -Y."""
+    from tools.skit import draw as d2
+    root = empty(name, None, (x, y, 0)); root.rotation_euler = (0, 0, rad(rz))
+    R = mat("vendred", (200, 30, 36), 0.35); Dk = mat("venddark", (25, 25, 30), 0.4)
+    block(f"{name}_body", (0.95, 0.8, 1.40), R, root, (0, 0, 1.15), bevel=0.03)          # upper body (glass + keypad)
+    block(f"{name}_base", (0.95, 0.8, 0.22), R, root, (0, 0, 0.11), bevel=0.02)           # under the opening
+    block(f"{name}_sideL", (0.065, 0.8, 0.26), R, root, (-0.4425, 0, 0.33), bevel=0.01, seg=1)
+    block(f"{name}_sideR", (0.265, 0.8, 0.26), R, root, (0.3425, 0, 0.33), bevel=0.01, seg=1)
+    block(f"{name}_inner", (0.62, 0.6, 0.26), Dk, root, (-0.1, 0.1, 0.33), bevel=0, seg=1)
+    block(f"{name}_glassbk", (0.62, 0.02, 1.15), mat("vendin", (230, 235, 240), 0.5, emit=0.6), root, (-0.1, 0.05, 1.18), bevel=0)
+    rnd = random.Random(2); cols = [(40, 110, 220), (230, 60, 40), (60, 170, 80), (240, 180, 40)]
+    for r in range(5):
+        block(f"{name}_shelf{r}", (0.62, 0.3, 0.012), mat("shelfm", (120, 120, 125), 0.4, metal=0.5), root, (-0.1, -0.12, 0.66 + r * 0.23), bevel=0, seg=1)
+        for c in range(5):
+            can(f"{name}_c{r}{c}", cols[(r + c) % 4], root, (-0.36 + c * 0.13, -0.12, 0.67 + r * 0.23))
+    glass = block(f"{name}_glass", (0.64, 0.012, 1.18), mat("vglass", (230, 240, 250), 0.05, spec=0.6), root, (-0.1, -0.33, 1.18), bevel=0, seg=1)
+    gm = glass.data.materials[0].node_tree.nodes["Principled BSDF"]; gm.inputs["Transmission Weight"].default_value = 1.0; gm.inputs["Alpha"].default_value = 0.25
+    block(f"{name}_panel", (0.2, 0.02, 0.5), Dk, root, (0.35, -0.405, 1.3), bevel=0.01)
+    for i in range(9):
+        block(f"{name}_key{i}", (0.04, 0.012, 0.03), mat("keym", (230, 230, 235), 0.3), root, (0.3 + (i % 3) * 0.05, -0.418, 1.4 - (i // 3) * 0.05), bevel=0.004, seg=1)
+    block(f"{name}_coin", (0.08, 0.012, 0.04), mat("coinm", (200, 180, 60), 0.3, metal=0.8), root, (0.35, -0.418, 1.17), bevel=0.004, seg=1)
+    block(f"{name}_tray", (0.62, 0.2, 0.02), mat("traym", (60, 60, 66), 0.4), root, (-0.1, -0.30, 0.215), bevel=0.004, seg=1)
+    flap = block(f"{name}_flap", (0.58, 0.015, 0.17), mat("flapm", (40, 40, 46), 0.3), root, (-0.1, -0.42, 0.34), bevel=0.005, seg=1)
+    def paint(dd, im):
+        dd.rectangle((0, 0, 256, 64), fill=(40, 40, 46, 255)); dd.text((128, 32), "PUSH", font=d2.F(40), fill=(255, 255, 255, 255), anchor="mm")
+    _tex_plane(f"{name}_push", _img(f"{name}_pi", 256, 64, paint), 0.2, 0.05, root, (-0.1, -0.429, 0.35))
+    def paint2(dd, im):
+        dd.rectangle((0, 0, 512, 96), fill=(200, 30, 36, 255)); dd.text((256, 48), "FIZZ", font=d2.F(80), fill=(255, 255, 255, 255), anchor="mm", stroke_width=5, stroke_fill=(120, 10, 20, 255))
+    _tex_plane(f"{name}_logo", _img(f"{name}_lo", 512, 96, paint2), 0.7, 0.13, root, (0, -0.405, 1.92 - 0.12))
+    return root
+
+
+def bottle(name, parent=None, loc=(0, 0, 0)):
+    """Clear plastic water bottle (0.5 l: 6.5 cm wide, 21 cm tall), blue cap and label. Origin at the bottom centre."""
+    from tools.skit import draw as d2
+    root = empty(name, parent, loc)
+    Pl = mat("plastic", (235, 245, 255), 0.12, spec=0.6)
+    b = Pl.node_tree.nodes["Principled BSDF"]; b.inputs["Transmission Weight"].default_value = 0.8; b.inputs["IOR"].default_value = 1.05
+    W = mat("water", (200, 225, 255), 0.02); bw = W.node_tree.nodes["Principled BSDF"]; bw.inputs["Transmission Weight"].default_value = 0.85; bw.inputs["IOR"].default_value = 1.1
+    cyl(f"{name}_b", 0.0325, 0.0325, 0.15, Pl, root, (0, 0, 0.0), seg=24)
+    cyl(f"{name}_w", 0.030, 0.030, 0.06, W, root, (0, 0, 0.003), seg=20)   # a little water left in it (why the flip works)
+    cyl(f"{name}_sh", 0.0325, 0.013, 0.045, Pl, root, (0, 0, 0.15), seg=24)
+    cyl(f"{name}_cap", 0.015, 0.015, 0.02, mat("capm", (40, 80, 200), 0.3), root, (0, 0, 0.192), seg=16)
+    def paint(dd, im):
+        dd.rectangle((0, 0, 256, 96), fill=(60, 130, 220, 255)); dd.text((128, 48), "WATER", font=d2.F(46), fill=(255, 255, 255, 255), anchor="mm")
+    _tex_plane(f"{name}_lab", _img(f"{name}_li", 256, 96, paint), 0.05, 0.032, root, (0, -0.0335, 0.09), rough=0.4)
+    return root
+
+
+def paperball(name, r=0.035):
+    return blob(name, r, mat("paper", (240, 238, 230), 0.8), None, (0, 0, 0), (1, 1, 1), noise=0.45, seed=3, sub=2)
+
+
+def trash_bin(name, x, y, r=0.17, h=0.42):
+    """Open grey metal bin (empty inside, so a ball can drop in)."""
+    root = empty(name, None, (x, y, 0)); M = mat("binm", (130, 135, 140), 0.35, metal=0.7)
+    o = cyl(f"{name}_out", r * 0.85, r, h, M, root, (0, 0, 0), seg=32)
+    mod = o.modifiers.new("sol", "SOLIDIFY"); mod.thickness = 0.008
+    me = o.data
+    import bmesh
+    bm = bmesh.new(); bm.from_mesh(me)
+    top = [f for f in bm.faces if f.calc_center_median().z > h - 1e-3]
+    bmesh.ops.delete(bm, geom=top, context="FACES"); bm.to_mesh(me); bm.free()
+    torus(f"{name}_rim", r, 0.01, M, root, (0, 0, h), seg=40, rseg=8)
+    cyl(f"{name}_in", r * 0.83, r * 0.83, 0.01, mat("bindark", (30, 30, 34), 0.8), root, (0, 0, 0.02), seg=24)
+    return root
+
+
+def bill(name):
+    """A made-up green 10 note (not a real currency design): 15.6 x 6.6 cm."""
+    from tools.skit import draw as d2
+    root = empty(name)
+    def paint(dd, im):
+        dd.rectangle((0, 0, 512, 216), fill=(150, 200, 140, 255)); dd.rectangle((8, 8, 504, 208), outline=(60, 110, 60, 255), width=8)
+        dd.ellipse((196, 48, 316, 168), fill=(120, 175, 115, 255), outline=(60, 110, 60, 255), width=6)
+        for x, y in ((60, 50), (452, 166)):
+            dd.text((x, y), "10", font=d2.F(56), fill=(40, 90, 40, 255), anchor="mm")
+        dd.text((256, 108), "10", font=d2.F(70), fill=(40, 90, 40, 255), anchor="mm")
+    img = _img(f"{name}_i", 512, 216, paint)
+    _tex_plane(f"{name}_p", img, 0.156, 0.066, root, (0, 0, 0.001), (rad(-90), 0, 0), rough=0.7)
+    return root

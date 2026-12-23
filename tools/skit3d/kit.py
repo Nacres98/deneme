@@ -263,6 +263,20 @@ def mat_leaf(name, c0, c1, scale=55):
 SKIN = (250, 226, 196)
 
 
+def push_image(img):
+    """Make Cycles re-read an image whose pixels changed. With persistent data on, img.update() alone is NOT picked up
+    (the first frame's face would stay frozen): tag the image and re-assign it in every material that uses it."""
+    img.update(); img.update_tag()
+    for m in bpy.data.materials:
+        if m.use_nodes:
+            hit = False
+            for n in m.node_tree.nodes:
+                if n.type == "TEX_IMAGE" and n.image == img:
+                    n.image = img; hit = True
+            if hit:
+                m.node_tree.update_tag()
+
+
 def _face_img(name):
     return bpy.data.images.new(name, 512, 512, alpha=True)
 
@@ -279,7 +293,7 @@ def paint_face(img, expr="happy", look=(0, 0), blink=False, mouth=None, cache={}
             dd.ellipse((256 + sx * 172 - 36, 300 - 20, 256 + sx * 172 + 36, 300 + 20), fill=(255, 140, 140, 130))
     a = np.asarray(im.transpose(Image.FLIP_TOP_BOTTOM), dtype=np.float32) / 255.0
     img.pixels.foreach_set(a.ravel())
-    img.update()
+    push_image(img)
 
 
 def paint_frog_mouth(img, expr="happy", mouth=None, cache={}):
@@ -309,7 +323,7 @@ def paint_frog_mouth(img, expr="happy", mouth=None, cache={}):
     else:
         dd.line((cx - 120, cy + 10, cx + 120, cy + 10), fill=INK, width=18)
     a = np.asarray(im.transpose(Image.FLIP_TOP_BOTTOM), dtype=np.float32) / 255.0
-    img.pixels.foreach_set(a.ravel()); img.update()
+    img.pixels.foreach_set(a.ravel()); push_image(img)
 
 
 class Char:
@@ -317,8 +331,8 @@ class Char:
     THIGH, SHIN, FOOT = 0.22, 0.20, 0.08
     HIP, SEAT = 0.50, 0.105   # hip height above the root; half thigh thickness (for sitting on a surface)
 
-    def __init__(self, name, hood=(255, 128, 40), pants=(44, 60, 118), hat="santa"):
-        self.name = name
+    def __init__(self, name, hood=(255, 128, 40), pants=(44, 60, 118), hat=None, scale=1.0):
+        self.name = name; self.S = scale
         H = mat(f"{name}_hood", hood, 0.75); Hd = mat(f"{name}_hood_d", tuple(int(v * 0.8) for v in hood), 0.8)
         P = mat(f"{name}_pants", pants, 0.8); S = mat("skin", SKIN, 0.45, sss=0.05); W = mat("shoe", (238, 238, 244), 0.5)
         Sol = mat("sole", (90, 90, 100), 0.6); STR = mat("string", (245, 245, 245), 0.6)
@@ -349,6 +363,15 @@ class Char:
             torus(f"{name}_trim", 0.215, 0.05, Wf, self.hat, (0, 0, 0), (0, 0, 0))
             c = cyl(f"{name}_cone", 0.22, 0.03, 0.34, R, self.hat, (0, 0, 0.0), (rad(-8), rad(26), 0))
             sphere(f"{name}_pom", 0.065, Wf, self.hat, (0.17, 0.02, 0.27))
+        elif hat == "bun":   # Mom: brown hair cap, side locks and a bun on top
+            Hr = mat(f"{name}_hair", (120, 64, 34), 0.7)
+            self.hat = empty(f"{name}_hat", self.neck, (0, 0, 0.44))
+            block(f"{name}_haircap", (0.45, 0.45, 0.09), Hr, self.hat, (0, 0.0, -0.005), bevel=0.04)
+            block(f"{name}_hairback", (0.45, 0.06, 0.34), Hr, self.hat, (0, 0.205, -0.17), bevel=0.03)
+            for sx in (-1, 1):
+                block(f"{name}_lock{sx}", (0.05, 0.38, 0.26), Hr, self.hat, (sx * 0.215, 0.02, -0.12), bevel=0.02)
+            block(f"{name}_fringe", (0.45, 0.05, 0.07), Hr, self.hat, (0, -0.205, -0.045), bevel=0.02)
+            sphere(f"{name}_bun", 0.105, Hr, self.hat, (0, 0.04, 0.13), sub=3)
         elif hat == "beanie":
             B = mat(f"{name}_beanie", (240, 200, 60), 0.9)
             self.hat = empty(f"{name}_hat", self.neck, (0, 0, 0.42))
@@ -384,6 +407,7 @@ class Char:
             ext = lambda l: self.THIGH * math.cos(rad(l[0])) + self.SHIN * math.cos(rad(l[0] - l[1]))
             drop = (self.THIGH + self.SHIN) - max(ext(lL), ext(lR))
         self.hips.location = (0, 0, self.HIP)
+        drop *= getattr(self, "S", 1.0); self.root.scale = (getattr(self, "S", 1.0),) * 3
         breathe = 0.006 * math.sin(t * 2.6) * g("idle", 1)
         self.root.location = (g("x", 0), g("y", 0), g("z", 0) - drop)
         self.root.rotation_euler = (0, 0, rad(g("rz", 0)))
@@ -443,8 +467,8 @@ class Frog(Char):
     THIGH, SHIN, FOOT = 0.12, 0.10, 0.05
     HIP, SEAT = 0.27, 0.07
 
-    def __init__(self, name="grump"):
-        self.name = name
+    def __init__(self, name="grump", scarf=True):
+        self.name = name; self.S = 1.0
         Gm = mat("frog", (110, 190, 80), 0.45, sss=0.05); Gl = mat("frog_l", (150, 214, 110), 0.5); Cr = mat("frog_belly", (246, 238, 196), 0.55)
         Wh = mat("eye_white", (250, 250, 250), 0.25); Bk = mat("pupil", (25, 25, 30), 0.15); R = mat("scarf", (200, 30, 40), 0.9)
         Rw = mat("scarf_w", (245, 245, 245), 0.9)
@@ -455,9 +479,10 @@ class Frog(Char):
         block(f"{name}_belly", (0.40, 0.05, 0.30), Cr, self.spine, (0, -0.215, 0.15), bevel=0.02, seg=3)
         self.neck = empty(f"{name}_neck", self.spine, (0, 0, 0.38))
         self.head = block(f"{name}_head", (0.62, 0.48, 0.30), Gm, self.neck, (0, 0, 0.12), bevel=0.13, seg=5)
-        torus(f"{name}_scarf", 0.27, 0.055, R, self.spine, (0, 0, 0.37), (0, 0, 0), seg=32, rseg=10)
-        torus(f"{name}_scarf2", 0.275, 0.02, Rw, self.spine, (0, 0, 0.37), (0, 0, 0), seg=32, rseg=6)
-        block(f"{name}_scarft", (0.1, 0.04, 0.22), R, self.spine, (0.14, -0.25, 0.26), rot=(rad(6), 0, rad(-10)), bevel=0.03)
+        if scarf:
+            torus(f"{name}_scarf", 0.27, 0.055, R, self.spine, (0, 0, 0.37), (0, 0, 0), seg=32, rseg=10)
+            torus(f"{name}_scarf2", 0.275, 0.02, Rw, self.spine, (0, 0, 0.37), (0, 0, 0), seg=32, rseg=6)
+            block(f"{name}_scarft", (0.1, 0.04, 0.22), R, self.spine, (0.14, -0.25, 0.26), rot=(rad(6), 0, rad(-10)), bevel=0.03)
         self.eyes = []
         for sx in (-1, 1):
             dome = sphere(f"{name}_dome{sx}", 0.11, Gm, self.neck, (sx * 0.17, -0.04, 0.29), sub=3)

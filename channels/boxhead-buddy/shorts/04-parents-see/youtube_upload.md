@@ -5,6 +5,12 @@ quick punch-in cuts in the car chase, the run-at-camera ending). Our own charact
 Moments: sandbox → dinosaur dig site; running long-jump over a puddle → leaping rock to rock in a stormy sea
 over a breaching shark (both on real projectile arcs, same gravity for Buddy and the shark);
 ride-on toy car → sports car with a police car behind; toy dinosaur → running from a T-rex.
+v2 (2026-12-23, user request: all Boxhead Buddy Shorts in 3D like #05, proportions checked against the panel reference):
+rendered in 3D (`tools/skit3d`, sets in `tools/skit3d/sets2.py`). Mom is taller (1.3x) and stands behind Buddy in the parents' shots;
+the imagination shots go wide: top-down night dig site with a dinosaur skeleton, stormy sea with a shark breach (real gravity for the
+hops and the shark), a supercar chase with 5 punch-in cuts, a T-rex chasing Buddy at the camera. Generic made-up cars, no brands.
+Voices (Buddy, Mom) and SFX: ElevenLabs sound-effects generations from our prompts. v1 in `v1_2d/`.
+Pipeline: `render_all.sh` -> `python3 -m tools.skit3d.compose channels/boxhead-buddy/shorts/04-parents-see`.
 
 ## Title (≤ 60 chars)
 - A: How Parents See It vs How I See It

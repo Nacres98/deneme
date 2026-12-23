@@ -1,0 +1,22 @@
+{
+ "b_ooh": {"text": "Cute cartoon kid character excited short 'Ooooh!' looking at a snack, animated movie character voice, dry studio recording, no music, no background", "dur": 0.8},
+ "b_mmm": {"text": "Cute cartoon kid character happily munching and humming 'mmm!' with delight, animated character voice, dry studio, no music", "dur": 1.0},
+ "b_yum": {"text": "Cute cartoon kid character happy satisfied 'Yummy!' after a bite, animated character voice, dry studio recording, no music", "dur": 0.8},
+ "b_huh": {"text": "Cute cartoon kid character confused short 'Huh?' animated character voice, dry studio recording, no music, no background", "dur": 0.6},
+ "b_meh": {"text": "Cute cartoon kid character disappointed unimpressed sigh 'mehhh', animated character voice, dry studio, no music", "dur": 0.9},
+ "b_gasp": {"text": "Cute cartoon kid character shocked gasp 'Whoa!' animated character voice, dry studio recording, no music", "dur": 0.7},
+ "b_hey": {"text": "Cute cartoon kid character angry short shout 'Hey!!' animated character voice, dry studio recording, no music, no background", "dur": 0.6},
+ "p_hmph": {"text": "Goofy cartoon frog character with a slightly deeper voice, short smug satisfied 'hmph', animated character, dry studio, no music", "dur": 0.6},
+ "s_rip": {"text": "Opening a plastic snack bag, a short crisp tear of foil packaging, close up, clean studio foley, no music", "dur": 0.6},
+ "s_pour": {"text": "Potato chips pouring out of a bag onto a wooden table, light crispy rattle, close up foley, clean, no music", "dur": 1.0},
+ "s_crunch": {"text": "One single bite of a crispy potato chip, a short crunch, close up mouth foley, clean studio, no music", "dur": 0.5},
+ "s_munch": {"text": "Soft chewing of a crispy snack, short munch munch, mouth foley, clean studio, no music", "dur": 0.8},
+ "s_hiss": {"text": "Air escaping from a snack bag, a short soft hiss of air deflating, clean foley, no music", "dur": 0.9},
+ "s_hiss_long": {"text": "Long air hiss deflating a big puffy plastic bag, comical long pfffff sound, clean foley, no music", "dur": 1.6},
+ "s_rattle": {"text": "Shaking an almost empty plastic snack bag, a few crumbs rattling, short foley, clean, no music", "dur": 0.8},
+ "s_tink": {"text": "One small potato chip dropping onto a wooden table, tiny light tap, clean foley, no music", "dur": 0.5},
+ "s_tongue": {"text": "Cartoon frog tongue shooting out fast and snapping back, a quick wet thwip, clean cartoon sound effect, no music", "dur": 0.5},
+ "s_gulp": {"text": "Cartoon character single loud gulp swallowing, clean sound effect, no music", "dur": 0.5},
+ "s_pop": {"text": "Cartoon character popping up quickly from behind a table, soft playful boing pop, clean sound effect, no music", "dur": 0.5},
+ "s_room": {"text": "Quiet indoor living room room tone, very soft, no voices, no music", "dur": 6.0}
+}

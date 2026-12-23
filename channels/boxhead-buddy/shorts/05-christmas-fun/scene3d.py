@@ -32,7 +32,7 @@ def wpos(o):
 
 
 def chars():
-    b = K.Char("buddy"); p = K.Frog("grump")   # Buddy + Grump the frog (our own sidekick)
+    b = K.Char("buddy", hat="santa"); p = K.Frog("grump")   # Buddy + Grump the frog (our own sidekick)
     return b, p
 
 

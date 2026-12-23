@@ -1,0 +1,20 @@
+{
+ "b_hmm": {"text": "Cute cartoon kid character short curious 'hmm?' animated character voice, dry studio recording, no music, no background", "dur": 0.6},
+ "b_hehe": {"text": "Cute cartoon kid character smug sly little chuckle 'heh heh', feeling lucky, animated character voice, dry studio, no music", "dur": 0.9},
+ "b_heh": {"text": "Cute cartoon kid character smug satisfied short 'heh!', animated character voice, dry studio recording, no music", "dur": 0.6},
+ "b_ooh": {"text": "Cute cartoon kid character surprised delighted 'Ooh!' spotting something, animated character voice, dry studio, no music", "dur": 0.6},
+ "b_hmhm": {"text": "Cute cartoon kid character smug closed mouth 'mm-hm' with a sly grin, animated character voice, dry studio, no music", "dur": 0.8},
+ "s_beep": {"text": "Pressing a button on a vending machine, one short soft electronic beep, clean, no music", "dur": 0.5},
+ "s_whirr": {"text": "Vending machine motor whirring briefly as it dispenses, short mechanical whirr, clean, no music", "dur": 0.8},
+ "s_clunk": {"text": "A soda can dropping into a vending machine tray, one heavy metallic clunk, clean foley, no music", "dur": 0.5},
+ "s_toss": {"text": "Quick flick whoosh of a plastic water bottle being tossed in the air, soft, clean foley, no music", "dur": 0.5},
+ "s_land": {"text": "Plastic water bottle landing upright on a wooden table, one solid soft thud with a little water slosh, clean foley, no music", "dur": 0.6},
+ "s_crumple": {"text": "Crumpling a sheet of paper into a ball in the hands, short, clean foley, no music", "dur": 0.7},
+ "s_throw": {"text": "Light soft whoosh of a small paper ball thrown across a room, clean foley, no music", "dur": 0.5},
+ "s_swish": {"text": "Paper ball dropping into an empty metal trash bin, soft thunk on the bottom, clean foley, no music", "dur": 0.5},
+ "s_steps": {"text": "Footsteps of a kid in sneakers walking on a city sidewalk, four light steps, clean, no music", "dur": 1.4},
+ "s_paper": {"text": "Picking up a paper banknote from the ground, light paper rustle, close up, clean foley, no music", "dur": 0.6},
+ "s_sparkle": {"text": "Soft magical twinkle chime, short and gentle, cartoon lucky moment, clean, no music beat", "dur": 0.7},
+ "s_room": {"text": "Quiet indoor room tone, very soft, no voices, no music", "dur": 6.0},
+ "s_street": {"text": "Calm city street ambience, distant traffic, a few birds, soft, no voices, no music", "dur": 6.0}
+}
