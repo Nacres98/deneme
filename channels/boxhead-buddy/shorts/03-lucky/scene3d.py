@@ -134,14 +134,14 @@ def shot_b1():
 
 def shot_b2():
     b = room(); e = ev("b2"); bt = Z.bottle("bottle")
-    cam = K.camera((0.24, -0.62, 0.74), (0.1, -0.05, 0.72), 34); H.dof(cam, LAND + Vector((0, 0, 0.1)), 2.8)
+    cam = K.camera((0.24, -0.62, 0.69), (0.1, -0.05, 0.665), 46); H.dof(cam, LAND + Vector((0, 0, 0.1)), 2.8)
     p_rel = Vector((0.22, -0.13, 0.88)); off = T["flight"] - T["land2"]
     bk = [(0, dict(x=0, y=0.42, expr="shock", look=(0.2, 0.9), nod=14, lean=-4))]
     def upd(t):
         H.apply(b, bk, t, "b", e, AUD)
         H.reach(b, "R", Vector((0.34, 0.02, 0.8)), roll=-15); H.reach(b, "L", Vector((-0.34, 0.05, TH + 0.06)), roll=10)
         place_bottle(bt, *flip_state(t + off, p_rel))
-        cam.location = Vector((0.24, -0.62, 0.74)).lerp(Vector((0.22, -0.55, 0.735)), t / 1.15)
+        cam.location = Vector((0.24, -0.62, 0.69)).lerp(Vector((0.22, -0.55, 0.685)), t / 1.15); K.look_at(cam, (0.1, -0.05, 0.665))
     return upd
 
 
