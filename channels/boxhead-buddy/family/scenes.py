@@ -485,7 +485,7 @@ def goal_d():
     pk = [(0, dict(x=0, y=0, rz=0, expr="angry", lR=(-45, 45), lean=8)), (.28, dict(lR=(-55, 60))), (.42, dict(lR=(95, 0), lean=-10, _e="in")), (.7, dict(lL=(85, 5), lR=(95, 5), aL=(150, 40, 10), aR=(150, 40, 10), expr="shock", ground=False)), (.42, dict(ground=False)), (1.1, dict(expr="pain")), (1.3, dict(lL=(30, 40), lR=(50, 60)))]
     P1 = V((.25, 1.2, .95))
     def upd(t):
-        act(b, bk, t); u = seg(t, .4, .72); act(p, pk, t); e.rotation_euler = (rad(-88 * u * u), 0, rad(168)); e.location = V((-.42, .12 - .1, .55 * sin(math.pi * u) + .2 * u)); C(t, .03 * math.exp(-7 * (t - .72)) if t > .72 else 0)
+        act(b, bk, t); u = seg(t, .4, .72); act(p, pk, t); e.rotation_euler = (rad(-88 * u * u), 0, rad(168)); e.location = V((-.42, .12 - .1, .24 * sin(math.pi * u) + .2 * u)); C(t, .03 * math.exp(-7 * (t - .72)) if t > .72 else 0)
         for n in ("dad_shoeR", "dad_soleR"): bpy.data.objects[n].hide_render = t > .43
         show(sh, t > .43); sh.location = arc((-.3, .5, .9), P1, t, .43, .72); k = seg(t, .43, 1.15); sh.rotation_euler = (12.6 * k, 0, 0)
         if t > 1.0: both(b, P1, .15)
