@@ -155,7 +155,7 @@ def shot_i2():
     sp2 = H.Debris("sp2", bpy.data.materials["foam"], 24, 8, 0.05, 1.6, (1.5, 3.5), 0.9)
     cam = K.camera((0.2, -3.3, 1.5), (0.7, 1.0, 0.6), 28)
     tb = T["breach"]; vzs = 6.2; tair = 2 * vzs / G
-    s0 = Vector((0.15, 1.05, -0.6))
+    s0 = Vector((-0.4, 2.1, -0.6))   # behind the rocks: it snaps just behind Buddy, never through him
     def upd(t):
         sea.update(t, cam)
         h1, h2, tf = T["hop1"], T["hop2"], T["jump_air"]
@@ -172,12 +172,12 @@ def shot_i2():
         st.update(x=p.x, y=p.y, z=p.z, rz=90); pose(b, st, t, e, "b")
         u = t - tb
         if 0 <= u <= tair:   # breach: ballistic arc between the rocks, nose up then over, jaws snap under Buddy
-            loc = s0 + Vector((0.5 * u, 0, vzs * u - 0.5 * G * u * u)); pitch = 70 - 140 * (u / tair)
+            loc = s0 + Vector((1.3 * u, 0, vzs * u - 0.5 * G * u * u)); pitch = 70 - 140 * (u / tair)
             jaw = 25 * (1 - K._ease((u - 0.3) / 0.15)) if u < 0.45 else 0
             sh.pose(loc, pitch, -10, jaw); H.hide(sh.root, False)
         else:
             H.hide(sh.root, True)
-        sp1.update(t, tb, s0 + Vector((0, 0, 0.3))); sp2.update(t, tb + tair - 0.05, s0 + Vector((0.5 * tair, 0, 0.3)))
+        sp1.update(t, tb, s0 + Vector((0, 0, 0.3))); sp2.update(t, tb + tair - 0.05, s0 + Vector((1.3 * tair, 0, 0.3)))
         cam.location = Vector((0.2, -3.3, 1.5)).lerp(Vector((0.5, -3.0, 1.45)), t / 2.1); K.look_at(cam, (0.8, 1.0, 0.7))
     return upd
 
