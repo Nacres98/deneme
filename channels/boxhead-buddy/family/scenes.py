@@ -208,7 +208,7 @@ def swing_d():
 @scene([(0.15, "b_hehe2", "b", -4), (1.0, "m_wee", "m", -5)], [(0.85, "s_creak", -14)])
 def see_m():
     outdoor("park"); pv = seesaw(0, .7); b, p = buddy(), mom(); C = cam((0, -4.2, 1.2), (0, .7, 1.0), 30); b.root.parent = pv; p.root.parent = pv
-    S = dict(lL=(75, 60), lR=(75, 60), ground=False); bk = [(0, dict(x=-1.22, y=0, z=seat(.035), rz=78, expr="happy", **S)), (.4, dict(expr="joy"))]; pk = [(0, dict(x=1.2, y=0, z=seat(.035, p.S), rz=-78, expr="happy", **S)), (.9, dict(expr="joy"))]
+    S = dict(lL=(75, 60), lR=(75, 60), ground=False); bk = [(0, dict(x=-1.22, y=0, z=seat(.035), rz=70, turn=-38, expr="happy", **S)), (.4, dict(expr="joy"))]; pk = [(0, dict(x=1.2, y=0, z=seat(.035, p.S), rz=-70, turn=38, expr="happy", **S)), (.9, dict(expr="joy"))]
     def upd(t):
         pv.rotation_euler = (0, rad(9 * math.cos(2 * math.pi * t / 1.8)), 0); act(b, bk, t); act(p, pk, t); C(t); bpy.context.view_layer.update()
         for c, s in ((b, -1), (p, 1)):
@@ -219,7 +219,7 @@ def see_m():
 @scene([(0.0, "d_ahh", "d", -5), (0.42, "b_yelp", "b", -4), (1.2, "d_munch", "d", -7)], [(0.36, "s_thump", -4)])
 def see_d():
     outdoor("park"); pv = seesaw(0, .7); b, p = buddy(), dad(); C = cam((0, -4.2, 1.4), (0, .7, 1.2), 30); b.root.parent = pv; sw, _ = S3.layer("sand", "bread"); sw.scale = (1, 1, 2)
-    S = dict(lL=(75, 60), lR=(75, 60), ground=False); bk = [(0, dict(x=-1.22, y=0, z=seat(.035), rz=78, expr="happy", **S)), (.38, dict(expr="shock")), (1.0, dict(expr="worried", look=(.3, -.8), nod=16))]
+    S = dict(lL=(75, 60), lR=(75, 60), ground=False); bk = [(0, dict(x=-1.22, y=0, z=seat(.035), rz=70, turn=-38, expr="happy", **S)), (.38, dict(expr="shock")), (1.0, dict(expr="worried", look=(.3, -.6), nod=8))]
     pk = [(0, dict(x=1.22, y=.7, rz=-60, expr="happy", ground=False, lL=(0, 0), lR=(0, 0))), (.34, dict(rz=-35, lL=(80, 40), lR=(80, 40), _e="in")), (.75, dict(expr="content")), (1.15, dict(aR=(95, -25, 95)))]
     def upd(t):
         a = -14 + 0 * t if t < .22 else -14 + 32 * seg(t, .22, .36) ** 2; a += (3 * math.exp(-5 * (t - .36)) * sin(22 * (t - .36)) if t > .36 else 0); pv.rotation_euler = (0, rad(a), 0)
