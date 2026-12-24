@@ -86,3 +86,10 @@ Original animation and characters. All brands are made up.
 ## Notlar
 - Yalnız kendi karakterlerimiz: Roblox'un Noob'u, Minecraft'ın Steve'i, GTA ya da başka oyunların karakter/logoları yok.
 - Referans videolar panelden gelir; yalnız yapı alınır, görüntü/ses/metin/başlık kopyalanmaz.
+
+## TikTok (2026-12-24)
+- Profile photo: `branding/avatar3d_1080.jpg` (3D Buddy + Grump, rendered with `branding/render_avatar3d.py`; TikTok shows it as a
+  circle, preview `branding/avatar3d_preview_200.png`). TikTok has no profile banner.
+- Name: Boxhead Buddy · Username: @boxheadbuddy
+- Bio (≤ 80 chars): `Buddy + Grump the frog 🐸 Funny 3D skits you'll relate to. New ones often!`
+- Link in bio (needs 1,000 followers): the YouTube channel @BoxheadBuddy
