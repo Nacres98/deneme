@@ -185,7 +185,7 @@ def shot_i2():
 # ---------------------------------------------------------------- 3) ride-on toy car  ->  sports car chase
 def shot_p3():
     Z2.home_room(); b = K.Char("buddy"); m = mom(); e = ev("p3"); car = Z2.toy_car()
-    cam = K.camera((0.3, -2.6, 1.25), (0.3, 0.9, 0.7), 30)
+    cam = K.camera((-0.05, -2.75, 1.3), (-0.1, 0.9, 0.72), 30)
     def upd(t):
         x = 1.2 - 0.85 * t
         car.location = (x, 0.35, 0); car.rotation_euler = (0, 0, rad(4 * math.sin(t * 6)))
@@ -194,7 +194,7 @@ def shot_p3():
         pose(b, st, t, e, "b")
         wheel = car.matrix_world @ Vector((-0.24, 0, 0.42))
         H.reach(b, "L", wheel + Vector((0, 0.1, 0)), roll=10, guess=(60, 5, 40)); H.reach(b, "R", wheel + Vector((0, -0.1, 0)), roll=-10, guess=(60, 5, 40))
-        ms = dict(x=-0.9, y=1.2, rz=20, expr="happy" if t < 0.8 else "angry", look=(0.7, 0.5), nod=10, aL=(20, 30, 110, -60), aR=(20, 30, 110, -60))
+        ms = dict(x=-0.62, y=1.25, rz=25, expr="happy" if t < 0.8 else "angry", look=(0.7, 0.5), nod=10, aL=(20, 30, 110, -60), aR=(20, 30, 110, -60))
         if t > 0.8:
             ms.update(lean=6, aR=(60, 10, 30, 0))
         pose(m, ms, t, e, "m")
