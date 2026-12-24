@@ -308,7 +308,7 @@ def castle_m():
 
 @scene([(0.1, "d_proud", "d", -4), (0.8, "b_king", "b", -3)], [(0.0, "s_reveal", -10)])
 def castle_d():
-    outdoor("beach"); top = pillar_castle(-.1, .9, True); b, p = buddy(), dad(); C = cam((.1, -1.6, .8), (-.1, .8, .5), 28, (.14, -3.7, 1.7), (.1, .8, 1.25), .95); crown(b.neck); bk = [(0, dict(x=top.x, y=top.y, z=top.z, rz=0, expr="smug", **HIPS)), (.75, dict(expr="joy", aR=(165, 18, 10))), (1.2, dict(aR=(165, 40, 10))), (1.6, dict(aR=(165, 5, 10)))]; pk = [(0, dict(x=1.28, y=.4, rz=-18, expr="joy", aL=(60, 75, 5), aR=(-25, 45, 95)))]
+    outdoor("beach"); top = pillar_castle(-.1, .9, True); b, p = buddy(), dad(); C = cam((-.1, -.95, .5), (-.1, .8, .02), 28, (.14, -3.7, 1.7), (.1, .8, 1.25), .6); crown(b.neck); bk = [(0, dict(x=top.x, y=top.y, z=top.z, rz=0, expr="smug", **HIPS)), (.75, dict(expr="joy", aR=(165, 18, 10))), (1.2, dict(aR=(165, 40, 10))), (1.6, dict(aR=(165, 5, 10)))]; pk = [(0, dict(x=1.28, y=.4, rz=-18, expr="joy", aL=(60, 75, 5), aR=(-25, 45, 95)))]
     def upd(t): act(b, bk, t); act(p, pk, t); C(t)
     return upd
 
