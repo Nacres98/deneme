@@ -23,7 +23,7 @@ def load_tl(proj):
 
 
 def find(proj, key):
-    for d in ("audio/gen", "audio/say"):
+    for d in ("audio/gen", "audio/say", "../../family/audio/gen"):   # last one: voices shared by the day stories
         p = proj / d / f"{key}.wav"
         if p.exists():
             return p
@@ -61,7 +61,10 @@ def mix(proj, TL):
                 x = x[:int((s["dur"] - t) * SR)].copy(); f = min(len(x) // 3, int(0.08 * SR)); x[:f] *= np.linspace(0, 1, f); x[-f:] *= np.linspace(1, 0, f)
             put(t0 + t, x, g)
         for t, key, who, g in s["ev"]:
-            put(t0 + t, clip(proj, key, lps.get(key)), g)
+            x = clip(proj, key, lps.get(key))
+            if getattr(TL, "CUT_VOICES", False):   # a reaction never runs into the next scene
+                x = x[:max(1, int((s["dur"] - t + 0.06) * SR))].copy(); f = min(len(x) // 3, int(0.07 * SR)); x[-f:] *= np.linspace(1, 0, f)
+            put(t0 + t, x, g)
         t0 += s["dur"]
     return limit(out[:int(total * SR)], getattr(TL, "CREST", 13.0))
 

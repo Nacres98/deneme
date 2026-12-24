@@ -1,0 +1,546 @@
+{
+ "b_ooh": {
+  "text": "Cute cartoon little boy character, excited 'Ooh!', playful animated voice, close dry studio recording, no music, no background",
+  "dur": 0.6
+ },
+ "b_yay2": {
+  "text": "Cute cartoon little boy character, cheering 'Yaaay!', playful animated voice, close dry studio recording, no music, no background",
+  "dur": 0.9
+ },
+ "b_yay3": {
+  "text": "Cute cartoon little boy character, happy surprised 'Yay!', playful animated voice, close dry studio recording, no music, no background",
+  "dur": 0.7
+ },
+ "b_yay4": {
+  "text": "Cute cartoon little boy character, delighted 'Yay! We did it!', playful animated voice, close dry studio recording, no music, no background",
+  "dur": 0.9
+ },
+ "b_sigh": {
+  "text": "Cute cartoon little boy character, bored disappointed sigh 'Haaah', playful animated voice, close dry studio recording, no music, no background",
+  "dur": 0.8
+ },
+ "b_wheee2": {
+  "text": "Cute cartoon little boy character, thrilled long 'Wheeeee!', playful animated voice, close dry studio recording, no music, no background",
+  "dur": 1.3
+ },
+ "b_hup2": {
+  "text": "Cute cartoon little boy character, small effort 'Hup!', playful animated voice, close dry studio recording, no music, no background",
+  "dur": 0.5
+ },
+ "b_whoa2": {
+  "text": "Cute cartoon little boy character, amazed 'Whoaaa!', playful animated voice, close dry studio recording, no music, no background",
+  "dur": 0.9
+ },
+ "b_eww": {
+  "text": "Cute cartoon little boy character, disgusted 'Eww!', playful animated voice, close dry studio recording, no music, no background",
+  "dur": 0.7
+ },
+ "b_mmph": {
+  "text": "Cute cartoon little boy character, muffled surprised 'Mmmph!' with something on his face, playful animated voice, close dry studio recording, no music, no background",
+  "dur": 0.6
+ },
+ "b_yawn": {
+  "text": "Cute cartoon little boy character, tired yawn, playful animated voice, close dry studio recording, no music, no background",
+  "dur": 0.85
+ },
+ "b_scream2": {
+  "text": "Cute cartoon little boy character, scared but fun scream 'Aaaaah!', playful animated voice, close dry studio recording, no music, no background",
+  "dur": 1.2
+ },
+ "b_scream3": {
+  "text": "Cute cartoon little boy character, shocked scream 'Waaaah!', playful animated voice, close dry studio recording, no music, no background",
+  "dur": 1.1
+ },
+ "b_scream4": {
+  "text": "Cute cartoon little boy character, flying through the air scream 'Woooah!', playful animated voice, close dry studio recording, no music, no background",
+  "dur": 1.0
+ },
+ "b_spinscream": {
+  "text": "Cute cartoon little boy character, dizzy wobbling scream 'Waa-aa-aa-aah!' going round and round, playful animated voice, close dry studio recording, no music, no background",
+  "dur": 1.3
+ },
+ "b_giggle2": {
+  "text": "Cute cartoon little boy character, happy little giggle, playful animated voice, close dry studio recording, no music, no background",
+  "dur": 0.8
+ },
+ "b_giggle3": {
+  "text": "Cute cartoon little boy character, joyful ticklish laughing, playful animated voice, close dry studio recording, no music, no background",
+  "dur": 1.1
+ },
+ "b_hehe2": {
+  "text": "Cute cartoon little boy character, cheeky 'hehehe', playful animated voice, close dry studio recording, no music, no background",
+  "dur": 0.7
+ },
+ "b_yelp": {
+  "text": "Cute cartoon little boy character, short startled yelp 'Ah!', playful animated voice, close dry studio recording, no music, no background",
+  "dur": 0.5
+ },
+ "b_king": {
+  "text": "Cute cartoon little boy character, triumphant proud 'I am the king!', playful animated voice, close dry studio recording, no music, no background",
+  "dur": 1.0
+ },
+ "b_tickle": {
+  "text": "Cute cartoon little boy character, laughing because it tickles 'hahaha, that tickles!', playful animated voice, close dry studio recording, no music, no background",
+  "dur": 1.0
+ },
+ "b_grr": {
+  "text": "Cute cartoon little boy character, pretending to be super strong, cute roar 'Grrraaah!', playful animated voice, close dry studio recording, no music, no background",
+  "dur": 0.9
+ },
+ "b_aww2": {
+  "text": "Cute cartoon little boy character, disappointed 'Aww...', playful animated voice, close dry studio recording, no music, no background",
+  "dur": 0.8
+ },
+ "b_wow2": {
+  "text": "Cute cartoon little boy character, very impressed 'Wooow!', playful animated voice, close dry studio recording, no music, no background",
+  "dur": 1.0
+ },
+ "b_rawr2": {
+  "text": "Cute cartoon little boy character, victorious slam dunk shout 'Yaaah!', playful animated voice, close dry studio recording, no music, no background",
+  "dur": 0.9
+ },
+ "b_uhoh2": {
+  "text": "Cute cartoon little boy character, worried 'Uh-oh...', playful animated voice, close dry studio recording, no music, no background",
+  "dur": 0.6
+ },
+ "b_gotit": {
+  "text": "Cute cartoon little boy character, proud 'Got it!', playful animated voice, close dry studio recording, no music, no background",
+  "dur": 0.6
+ },
+ "b_huh2": {
+  "text": "Cute cartoon little boy character, confused 'Huh?', playful animated voice, close dry studio recording, no music, no background",
+  "dur": 0.5
+ },
+ "b_gulp2": {
+  "text": "Cute cartoon little boy character, nervous gulp, playful animated voice, close dry studio recording, no music, no background",
+  "dur": 0.5
+ },
+ "b_itsok": {
+  "text": "Cute cartoon little boy character, caring soft 'It's okay, Mommy', playful animated voice, close dry studio recording, no music, no background",
+  "dur": 1.0
+ },
+ "b_mmm2": {
+  "text": "Cute cartoon little boy character, cozy sleepy 'Mmm', playful animated voice, close dry studio recording, no music, no background",
+  "dur": 0.7
+ },
+ "b_brokeaww": {
+  "text": "Cute cartoon little boy character, sad 'Oh no... my robot', playful animated voice, close dry studio recording, no music, no background",
+  "dur": 0.9
+ },
+ "b_dad": {
+  "text": "Cute cartoon little boy character, calling 'Daaad? Where are you?', playful animated voice, close dry studio recording, no music, no background",
+  "dur": 1.2
+ },
+ "b_munch": {
+  "text": "Cute cartoon little boy character, crunching popcorn calmly, playful animated voice, close dry studio recording, no music, no background",
+  "dur": 0.6
+ },
+ "b_oof2": {
+  "text": "Cute cartoon little boy character, soft surprised 'Oof!', playful animated voice, close dry studio recording, no music, no background",
+  "dur": 0.5
+ },
+ "b_brr": {
+  "text": "Cute cartoon little boy character, shivering cold 'Brrrrr!', playful animated voice, close dry studio recording, no music, no background",
+  "dur": 0.6
+ },
+ "b_oops": {
+  "text": "Cute cartoon little boy character, guilty tiny 'Oops!', playful animated voice, close dry studio recording, no music, no background",
+  "dur": 0.5
+ },
+ "b_sleepy": {
+  "text": "Cute cartoon little boy character, sleepy cozy sigh falling asleep, playful animated voice, close dry studio recording, no music, no background",
+  "dur": 0.8
+ },
+ "m_uhuh": {
+  "text": "Warm gentle cartoon mom character, friendly 'Uh-uh! Veggies!', animated adult woman voice, close dry studio recording, no music, no background",
+  "dur": 0.9
+ },
+ "m_hum": {
+  "text": "Warm gentle cartoon mom character, calmly humming a little, animated adult woman voice, close dry studio recording, no music, no background",
+  "dur": 0.9
+ },
+ "m_good": {
+  "text": "Warm gentle cartoon mom character, sweetly 'Good job, honey!', animated adult woman voice, close dry studio recording, no music, no background",
+  "dur": 0.9
+ },
+ "m_eat2": {
+  "text": "Warm gentle cartoon mom character, sweetly 'Eat your greens!', animated adult woman voice, close dry studio recording, no music, no background",
+  "dur": 0.9
+ },
+ "m_wee": {
+  "text": "Warm gentle cartoon mom character, softly 'Wheee!', animated adult woman voice, close dry studio recording, no music, no background",
+  "dur": 0.7
+ },
+ "m_wee2": {
+  "text": "Warm gentle cartoon mom character, gently laughing, animated adult woman voice, close dry studio recording, no music, no background",
+  "dur": 0.8
+ },
+ "m_gotit": {
+  "text": "Warm gentle cartoon mom character, happy 'We got one!', animated adult woman voice, close dry studio recording, no music, no background",
+  "dur": 0.8
+ },
+ "m_tada": {
+  "text": "Warm gentle cartoon mom character, proud 'Ta-daa!', animated adult woman voice, close dry studio recording, no music, no background",
+  "dur": 0.8
+ },
+ "m_allset": {
+  "text": "Warm gentle cartoon mom character, 'All cozy!', animated adult woman voice, close dry studio recording, no music, no background",
+  "dur": 0.7
+ },
+ "m_one": {
+  "text": "Warm gentle cartoon mom character, 'Just one scoop!', animated adult woman voice, close dry studio recording, no music, no background",
+  "dur": 0.9
+ },
+ "m_slow": {
+  "text": "Warm gentle cartoon mom character, 'Nice and slow...', animated adult woman voice, close dry studio recording, no music, no background",
+  "dur": 1.0
+ },
+ "m_yay": {
+  "text": "Warm gentle cartoon mom character, cheering 'Yay!' with small claps, animated adult woman voice, close dry studio recording, no music, no background",
+  "dur": 0.7
+ },
+ "m_ready": {
+  "text": "Warm gentle cartoon mom character, 'Ready, sweetie?', animated adult woman voice, close dry studio recording, no music, no background",
+  "dur": 0.8
+ },
+ "m_kick": {
+  "text": "Warm gentle cartoon mom character, 'Here it comes!', animated adult woman voice, close dry studio recording, no music, no background",
+  "dur": 0.8
+ },
+ "m_whatis": {
+  "text": "Warm gentle cartoon mom character, strict annoyed 'What is this?', animated adult woman voice, close dry studio recording, no music, no background",
+  "dur": 0.9
+ },
+ "m_sob": {
+  "text": "Warm gentle cartoon mom character, crying softly, sniffling, animated adult woman voice, close dry studio recording, no music, no background",
+  "dur": 1.1
+ },
+ "m_sob2": {
+  "text": "Warm gentle cartoon mom character, sobbing at a sad movie, sniffle, animated adult woman voice, close dry studio recording, no music, no background",
+  "dur": 1.2
+ },
+ "m_which": {
+  "text": "Warm gentle cartoon mom character, confused 'Which button is it?', animated adult woman voice, close dry studio recording, no music, no background",
+  "dur": 1.1
+ },
+ "m_night": {
+  "text": "Warm gentle cartoon mom character, whispering 'Good night, sweetie', animated adult woman voice, close dry studio recording, no music, no background",
+  "dur": 1.1
+ },
+ "m_allbetter": {
+  "text": "Warm gentle cartoon mom character, 'All better!', animated adult woman voice, close dry studio recording, no music, no background",
+  "dur": 0.7
+ },
+ "m_whereis": {
+  "text": "Warm gentle cartoon mom character, playful 'Hmm, where is Buddy?', animated adult woman voice, close dry studio recording, no music, no background",
+  "dur": 1.2
+ },
+ "m_laugh2": {
+  "text": "Warm gentle cartoon mom character, light friendly laugh, animated adult woman voice, close dry studio recording, no music, no background",
+  "dur": 0.8
+ },
+ "m_careful": {
+  "text": "Warm gentle cartoon mom character, soft concentrating 'Careful...', animated adult woman voice, close dry studio recording, no music, no background",
+  "dur": 0.8
+ },
+ "m_lala": {
+  "text": "Warm gentle cartoon mom character, singing softly 'La la la', animated adult woman voice, close dry studio recording, no music, no background",
+  "dur": 1.0
+ },
+ "m_read": {
+  "text": "Warm gentle cartoon mom character, very soft sleepy 'Shhh...', animated adult woman voice, close dry studio recording, no music, no background",
+  "dur": 0.9
+ },
+ "d_haha": {
+  "text": "Goofy cheerful cartoon dad character with a deep voice, hearty laugh 'Ha ha ha!', animated adult man voice, close dry studio recording, no music, no background",
+  "dur": 1.0
+ },
+ "d_woohoo": {
+  "text": "Goofy cheerful cartoon dad character with a deep voice, yelling 'Woohooo!', animated adult man voice, close dry studio recording, no music, no background",
+  "dur": 1.2
+ },
+ "d_strong": {
+  "text": "Goofy cheerful cartoon dad character with a deep voice, straining proudly 'I got this!', animated adult man voice, close dry studio recording, no music, no background",
+  "dur": 1.0
+ },
+ "d_hup": {
+  "text": "Goofy cheerful cartoon dad character with a deep voice, effort 'Hup!', animated adult man voice, close dry studio recording, no music, no background",
+  "dur": 0.5
+ },
+ "d_laugh2": {
+  "text": "Goofy cheerful cartoon dad character with a deep voice, short snorting laugh, animated adult man voice, close dry studio recording, no music, no background",
+  "dur": 0.7
+ },
+ "d_yeehaw": {
+  "text": "Goofy cheerful cartoon dad character with a deep voice, wild 'Yeeehaaaw!', animated adult man voice, close dry studio recording, no music, no background",
+  "dur": 1.2
+ },
+ "d_push": {
+  "text": "Goofy cheerful cartoon dad character with a deep voice, effort 'Here... we gooo!', animated adult man voice, close dry studio recording, no music, no background",
+  "dur": 1.0
+ },
+ "d_ahh": {
+  "text": "Goofy cheerful cartoon dad character with a deep voice, sitting down relieved 'Ahhh', animated adult man voice, close dry studio recording, no music, no background",
+  "dur": 0.7
+ },
+ "d_munch": {
+  "text": "Goofy cheerful cartoon dad character with a deep voice, munching a sandwich, mmm, animated adult man voice, close dry studio recording, no music, no background",
+  "dur": 0.6
+ },
+ "d_grr": {
+  "text": "Goofy cheerful cartoon dad character with a deep voice, straining hard 'Grrrr! It's big!', animated adult man voice, close dry studio recording, no music, no background",
+  "dur": 1.0
+ },
+ "d_whoa": {
+  "text": "Goofy cheerful cartoon dad character with a deep voice, alarmed 'Whoa whoa whoa!', animated adult man voice, close dry studio recording, no music, no background",
+  "dur": 0.9
+ },
+ "d_cannon": {
+  "text": "Goofy cheerful cartoon dad character with a deep voice, shouting 'Cannonbaaall!', animated adult man voice, close dry studio recording, no music, no background",
+  "dur": 1.0
+ },
+ "d_proud": {
+  "text": "Goofy cheerful cartoon dad character with a deep voice, proud 'Now THAT is a castle!', animated adult man voice, close dry studio recording, no music, no background",
+  "dur": 1.2
+ },
+ "d_flex": {
+  "text": "Goofy cheerful cartoon dad character with a deep voice, flexing his muscles 'Yeah! Strong!', animated adult man voice, close dry studio recording, no music, no background",
+  "dur": 0.9
+ },
+ "d_more": {
+  "text": "Goofy cheerful cartoon dad character with a deep voice, excited 'More! More! More!', animated adult man voice, close dry studio recording, no music, no background",
+  "dur": 1.2
+ },
+ "d_go": {
+  "text": "Goofy cheerful cartoon dad character with a deep voice, shouting 'Go go go!', animated adult man voice, close dry studio recording, no music, no background",
+  "dur": 0.8
+ },
+ "d_ready": {
+  "text": "Goofy cheerful cartoon dad character with a deep voice, confident 'Watch this!', animated adult man voice, close dry studio recording, no music, no background",
+  "dur": 0.8
+ },
+ "d_whistle": {
+  "text": "Goofy cheerful cartoon dad character with a deep voice, innocent casual whistling, animated adult man voice, close dry studio recording, no music, no background",
+  "dur": 0.8
+ },
+ "d_oof": {
+  "text": "Goofy cheerful cartoon dad character with a deep voice, falling flat 'Whoa... OOF!', animated adult man voice, close dry studio recording, no music, no background",
+  "dur": 0.8
+ },
+ "d_hmm2": {
+  "text": "Goofy cheerful cartoon dad character with a deep voice, thinking 'Hmm... a C?', animated adult man voice, close dry studio recording, no music, no background",
+  "dur": 1.0
+ },
+ "d_sob": {
+  "text": "Goofy cheerful cartoon dad character with a deep voice, crying dramatically loud 'Waaah', animated adult man voice, close dry studio recording, no music, no background",
+  "dur": 0.9
+ },
+ "d_aww": {
+  "text": "Goofy cheerful cartoon dad character with a deep voice, touched 'Awww!', animated adult man voice, close dry studio recording, no music, no background",
+  "dur": 0.7
+ },
+ "d_mash": {
+  "text": "Goofy cheerful cartoon dad character with a deep voice, grunting while playing a video game intensely, animated adult man voice, close dry studio recording, no music, no background",
+  "dur": 1.0
+ },
+ "d_win": {
+  "text": "Goofy cheerful cartoon dad character with a deep voice, celebrating 'Yes! I win!', animated adult man voice, close dry studio recording, no music, no background",
+  "dur": 1.0
+ },
+ "d_roll": {
+  "text": "Goofy cheerful cartoon dad character with a deep voice, playful 'Roll, roll, roll!', animated adult man voice, close dry studio recording, no music, no background",
+  "dur": 1.1
+ },
+ "d_fixit": {
+  "text": "Goofy cheerful cartoon dad character with a deep voice, confident 'I can fix it!', animated adult man voice, close dry studio recording, no music, no background",
+  "dur": 0.9
+ },
+ "d_snicker": {
+  "text": "Goofy cheerful cartoon dad character with a deep voice, trying not to laugh, muffled snicker, animated adult man voice, close dry studio recording, no music, no background",
+  "dur": 0.8
+ },
+ "d_easy": {
+  "text": "Goofy cheerful cartoon dad character with a deep voice, satisfied 'Easy peasy!', animated adult man voice, close dry studio recording, no music, no background",
+  "dur": 0.9
+ },
+ "d_scared": {
+  "text": "Goofy cheerful cartoon dad character with a deep voice, terrified high scream 'Aaaah!', animated adult man voice, close dry studio recording, no music, no background",
+  "dur": 1.2
+ },
+ "d_attack": {
+  "text": "Goofy cheerful cartoon dad character with a deep voice, battle cry 'Snowball attaaack!', animated adult man voice, close dry studio recording, no music, no background",
+  "dur": 1.2
+ },
+ "d_lala": {
+  "text": "Goofy cheerful cartoon dad character with a deep voice, carefree humming while walking, animated adult man voice, close dry studio recording, no music, no background",
+  "dur": 0.6
+ },
+ "d_ouch": {
+  "text": "Goofy cheerful cartoon dad character with a deep voice, huge painful yell 'OUCH! Ow ow ow!', animated adult man voice, close dry studio recording, no music, no background",
+  "dur": 1.2
+ },
+ "d_spin": {
+  "text": "Goofy cheerful cartoon dad character with a deep voice, playful 'Airplaaane!', animated adult man voice, close dry studio recording, no music, no background",
+  "dur": 1.2
+ },
+ "d_snore": {
+  "text": "Goofy cheerful cartoon dad character with a deep voice, one very loud comedic snore, animated adult man voice, close dry studio recording, no music, no background",
+  "dur": 1.4
+ },
+ "p_ribbit2": {
+  "text": "Cute small cartoon frog, one short happy ribbit croak, close dry recording, no music",
+  "dur": 0.5
+ },
+ "s_box": {
+  "text": "Small cardboard box dropped into a container, light thud, one clean cartoon foley sound, close, no hiss, no voices, no music",
+  "dur": 0.5
+ },
+ "s_sweep": {
+  "text": "Many small packages tumbling off a shelf into a metal shopping cart, one clean cartoon foley sound, close, no hiss, no voices, no music",
+  "dur": 1.4
+ },
+ "s_cart": {
+  "text": "Shopping cart wheels rolling slowly on a smooth floor, one clean cartoon foley sound, close, no hiss, no voices, no music",
+  "dur": 1.8
+ },
+ "s_rolls": {
+  "text": "Pile of soft paper rolls knocked over and tumbling, one clean cartoon foley sound, close, no hiss, no voices, no music",
+  "dur": 0.8
+ },
+ "s_steps2": {
+  "text": "Two people walking softly on a path, footsteps, one clean cartoon foley sound, close, no hiss, no voices, no music",
+  "dur": 1.6
+ },
+ "s_heavy": {
+  "text": "Slow heavy footsteps with a creaking stack of cardboard boxes, one clean cartoon foley sound, close, no hiss, no voices, no music",
+  "dur": 1.6
+ },
+ "s_plate": {
+  "text": "Plate set gently on a wooden table, one clean cartoon foley sound, close, no hiss, no voices, no music",
+  "dur": 0.5
+ },
+ "s_flip": {
+  "text": "Quick whip of a frying pan tossing a pancake, one clean cartoon foley sound, close, no hiss, no voices, no music",
+  "dur": 0.5
+ },
+ "s_splat": {
+  "text": "Soft wet pancake splat on a face, one clean cartoon foley sound, close, no hiss, no voices, no music",
+  "dur": 0.5
+ },
+ "s_carslow": {
+  "text": "Small car driving slowly, quiet engine purr, one clean cartoon foley sound, close, no hiss, no voices, no music",
+  "dur": 1.8
+ },
+ "s_carfast": {
+  "text": "Sports car driving very fast, engine roar with wind, one clean cartoon foley sound, close, no hiss, no voices, no music",
+  "dur": 1.8
+ },
+ "s_spinwhoosh": {
+  "text": "Fast repeated airy swooshes going round and round, one clean cartoon foley sound, close, no hiss, no voices, no music",
+  "dur": 1.4
+ },
+ "s_creak": {
+  "text": "Short soft playground seesaw creak, one clean cartoon foley sound, close, no hiss, no voices, no music",
+  "dur": 0.6
+ },
+ "s_thump": {
+  "text": "Heavy body thump on the ground, one clean cartoon foley sound, close, no hiss, no voices, no music",
+  "dur": 0.5
+ },
+ "s_plip": {
+  "text": "Small fish popping out of water, light splash, one clean cartoon foley sound, close, no hiss, no voices, no music",
+  "dur": 0.5
+ },
+ "s_boatzoom": {
+  "text": "Small boat suddenly speeding away across water with spray, one clean cartoon foley sound, close, no hiss, no voices, no music",
+  "dur": 1.2
+ },
+ "s_lap": {
+  "text": "Gentle pool water lapping, one clean cartoon foley sound, close, no hiss, no voices, no music",
+  "dur": 1.8
+ },
+ "s_bigsplash": {
+  "text": "Huge cannonball splash into a pool, one clean cartoon foley sound, close, no hiss, no voices, no music",
+  "dur": 1.1
+ },
+ "s_sandpat": {
+  "text": "Hand patting wet sand twice, one clean cartoon foley sound, close, no hiss, no voices, no music",
+  "dur": 0.5
+ },
+ "s_reveal": {
+  "text": "Short soft rising swoosh, one clean cartoon foley sound, close, no hiss, no voices, no music",
+  "dur": 0.8
+ },
+ "s_plopsmall": {
+  "text": "Tiny soft plop, one clean cartoon foley sound, close, no hiss, no voices, no music",
+  "dur": 0.5
+ },
+ "s_zoom": {
+  "text": "Bicycle zooming away fast, wheels whirring, one clean cartoon foley sound, close, no hiss, no voices, no music",
+  "dur": 1.2
+ },
+ "s_swish2": {
+  "text": "Basketball swishing through a net, one clean cartoon foley sound, close, no hiss, no voices, no music",
+  "dur": 0.5
+ },
+ "s_dunk": {
+  "text": "Basketball slam dunk, rim rattling, one clean cartoon foley sound, close, no hiss, no voices, no music",
+  "dur": 0.7
+ },
+ "s_batsoft": {
+  "text": "Baseball bat lightly hitting a ball, one clean cartoon foley sound, close, no hiss, no voices, no music",
+  "dur": 0.5
+ },
+ "s_bathard": {
+  "text": "Baseball bat cracking a home run, one clean cartoon foley sound, close, no hiss, no voices, no music",
+  "dur": 0.5
+ },
+ "s_glass": {
+  "text": "House window glass breaking, one clean cartoon foley sound, close, no hiss, no voices, no music",
+  "dur": 0.9
+ },
+ "s_kicksoft": {
+  "text": "Soft kick of a soccer ball, one clean cartoon foley sound, close, no hiss, no voices, no music",
+  "dur": 0.5
+ },
+ "s_swingair": {
+  "text": "Leg kick missing, fast air whoosh, one clean cartoon foley sound, close, no hiss, no voices, no music",
+  "dur": 0.5
+ },
+ "s_highfive": {
+  "text": "One crisp loud high five clap, one clean cartoon foley sound, close, no hiss, no voices, no music",
+  "dur": 0.5
+ },
+ "s_pads": {
+  "text": "Video game controller buttons being mashed, one clean cartoon foley sound, close, no hiss, no voices, no music",
+  "dur": 1.0
+ },
+ "s_wingame": {
+  "text": "Short cheerful retro video game win jingle blip, one clean cartoon foley sound, close, no hiss, no voices, no music",
+  "dur": 0.7
+ },
+ "s_blanket": {
+  "text": "Blanket rustling while being rolled up, one clean cartoon foley sound, close, no hiss, no voices, no music",
+  "dur": 1.0
+ },
+ "s_hammer": {
+  "text": "Hammer hitting metal toy, one clank, one clean cartoon foley sound, close, no hiss, no voices, no music",
+  "dur": 0.5
+ },
+ "s_rocket": {
+  "text": "Small toy rocket launching whoosh, one clean cartoon foley sound, close, no hiss, no voices, no music",
+  "dur": 0.9
+ },
+ "s_broom": {
+  "text": "Broom sweeping toy blocks across a floor, one clean cartoon foley sound, close, no hiss, no voices, no music",
+  "dur": 0.9
+ },
+ "s_snowpuff": {
+  "text": "Snowball hitting a jacket, soft puff, one clean cartoon foley sound, close, no hiss, no voices, no music",
+  "dur": 0.5
+ },
+ "s_click": {
+  "text": "Plastic toy brick clicking into place, one clean cartoon foley sound, close, no hiss, no voices, no music",
+  "dur": 0.5
+ }
+}
