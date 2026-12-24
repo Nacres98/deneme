@@ -281,7 +281,7 @@ def _face_img(name):
     return bpy.data.images.new(name, 512, 512, alpha=True)
 
 
-def paint_face(img, expr="happy", look=(0, 0), blink=False, mouth=None, cache={}):
+def paint_face(img, expr="happy", look=(0, 0), blink=False, mouth=None, cache={}, stache=None):
     key = (img.name, expr, tuple(round(v, 2) for v in look), blink, None if mouth is None else (round(mouth[0], 2), round(mouth[1], 2)))
     if cache.get(img.name) == key:
         return
@@ -291,6 +291,9 @@ def paint_face(img, expr="happy", look=(0, 0), blink=False, mouth=None, cache={}
     if expr in ("happy", "joy", "content", "lucky", "smug"):   # rosy cheeks
         for sx in (-1, 1):
             dd.ellipse((256 + sx * 172 - 36, 300 - 20, 256 + sx * 172 + 36, 300 + 20), fill=(255, 140, 140, 130))
+    if stache:   # Dad / Grandpa: a bushy moustache over the top of the mouth (painted, moves with nothing)
+        for sx in (-1, 1):
+            dd.ellipse((256 + sx * 44 - 52, 286 - 24, 256 + sx * 44 + 52, 286 + 26), fill=stache + (255,))
     a = np.asarray(im.transpose(Image.FLIP_TOP_BOTTOM), dtype=np.float32) / 255.0
     img.pixels.foreach_set(a.ravel())
     push_image(img)
@@ -331,8 +334,8 @@ class Char:
     THIGH, SHIN, FOOT = 0.22, 0.20, 0.08
     HIP, SEAT = 0.50, 0.105   # hip height above the root; half thigh thickness (for sitting on a surface)
 
-    def __init__(self, name, hood=(255, 128, 40), pants=(44, 60, 118), hat=None, scale=1.0):
-        self.name = name; self.S = scale
+    def __init__(self, name, hood=(255, 128, 40), pants=(44, 60, 118), hat=None, scale=1.0, stache=None, glasses=None):
+        self.name = name; self.S = scale; self.stache = stache
         H = mat(f"{name}_hood", hood, 0.75); Hd = mat(f"{name}_hood_d", tuple(int(v * 0.8) for v in hood), 0.8)
         P = mat(f"{name}_pants", pants, 0.8); S = mat("skin", SKIN, 0.45, sss=0.05); W = mat("shoe", (238, 238, 244), 0.5)
         Sol = mat("sole", (90, 90, 100), 0.6); STR = mat("string", (245, 245, 245), 0.6)
@@ -363,8 +366,8 @@ class Char:
             torus(f"{name}_trim", 0.215, 0.05, Wf, self.hat, (0, 0, 0), (0, 0, 0))
             c = cyl(f"{name}_cone", 0.22, 0.03, 0.34, R, self.hat, (0, 0, 0.0), (rad(-8), rad(26), 0))
             sphere(f"{name}_pom", 0.065, Wf, self.hat, (0.17, 0.02, 0.27))
-        elif hat == "bun":   # Mom: brown hair cap, side locks and a bun on top
-            Hr = mat(f"{name}_hair", (120, 64, 34), 0.7)
+        elif hat in ("bun", "granny"):   # Mom: brown hair cap, side locks and a bun on top (Grandma: the same in grey)
+            Hr = mat(f"{name}_hair", (120, 64, 34) if hat == "bun" else (205, 205, 212), 0.7)
             self.hat = empty(f"{name}_hat", self.neck, (0, 0, 0.44))
             block(f"{name}_haircap", (0.45, 0.45, 0.09), Hr, self.hat, (0, 0.0, -0.005), bevel=0.04)
             block(f"{name}_hairback", (0.45, 0.06, 0.34), Hr, self.hat, (0, 0.205, -0.17), bevel=0.03)
@@ -372,12 +375,26 @@ class Char:
                 block(f"{name}_lock{sx}", (0.05, 0.38, 0.26), Hr, self.hat, (sx * 0.215, 0.02, -0.12), bevel=0.02)
             block(f"{name}_fringe", (0.45, 0.05, 0.07), Hr, self.hat, (0, -0.205, -0.045), bevel=0.02)
             sphere(f"{name}_bun", 0.105, Hr, self.hat, (0, 0.04, 0.13), sub=3)
+        elif hat == "dad":   # Dad: short dark hair, a little quiff at the front, short sideburns
+            Hr = mat(f"{name}_hair", (58, 40, 30), 0.75)
+            self.hat = empty(f"{name}_hat", self.neck, (0, 0, 0.44))
+            block(f"{name}_haircap", (0.445, 0.445, 0.08), Hr, self.hat, (0, 0.0, -0.015), bevel=0.035)
+            block(f"{name}_quiff", (0.22, 0.1, 0.04), Hr, self.hat, (0.05, -0.13, 0.03), rot=(rad(-6), 0, rad(4)), bevel=0.02)
+            block(f"{name}_hairback", (0.45, 0.05, 0.14), Hr, self.hat, (0, 0.205, -0.08), bevel=0.02)
+            for sx in (-1, 1):
+                block(f"{name}_burn{sx}", (0.04, 0.16, 0.12), Hr, self.hat, (sx * 0.212, 0.04, -0.08), bevel=0.015)
         elif hat == "beanie":
             B = mat(f"{name}_beanie", (240, 200, 60), 0.9)
             self.hat = empty(f"{name}_hat", self.neck, (0, 0, 0.42))
             block(f"{name}_bean", (0.45, 0.45, 0.14), B, self.hat, (0, 0, 0.06), bevel=0.06)
             block(f"{name}_beanfold", (0.47, 0.47, 0.06), mat(f"{name}_beanie2", (220, 170, 40), 0.9), self.hat, (0, 0, 0.0), bevel=0.03)
             sphere(f"{name}_bpom", 0.07, B, self.hat, (0, 0, 0.17))
+        if glasses:   # round frames in front of the painted eyes (eyes at x +-0.075, z 0.279 on the neck)
+            Gf = mat(f"{name}_frames", glasses, 0.3, metal=0.4)
+            for sx in (-1, 1):
+                torus(f"{name}_lens{sx}", 0.056, 0.009, Gf, self.neck, (sx * 0.078, -0.224, 0.279), (rad(90), 0, 0), seg=28, rseg=6)
+                block(f"{name}_temple{sx}", (0.012, 0.2, 0.012), Gf, self.neck, (sx * 0.207, -0.12, 0.29), bevel=0.004, seg=1)
+            block(f"{name}_bridge", (0.05, 0.012, 0.012), Gf, self.neck, (0, -0.224, 0.29), bevel=0.004, seg=1)
         self.arm, self.elbow, self.hand, self.leg, self.knee = {}, {}, {}, {}, {}
         for side, sx in (("L", -1), ("R", 1)):
             sh = empty(f"{name}_sh{side}", self.spine, (sx * 0.30, 0, 0.36)); self.arm[side] = sh
@@ -395,7 +412,7 @@ class Char:
             block(f"{name}_sole{side}", (0.205, 0.285, 0.025), Sol, kn, (0, -0.035, -0.255), bevel=0.01)
 
     def _face(self, expr, look, blink, mouth):
-        paint_face(self.face_img, expr, look, blink, mouth)
+        paint_face(self.face_img, expr, look, blink, mouth, stache=getattr(self, "stache", None))
 
     def pose(self, p, t=0.0):
         """p: dict with x, y, z, rz (deg), lean, twist, side, nod, turn, tilt, aL/aR = (fwd, out, elbow, roll),
