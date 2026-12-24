@@ -86,6 +86,48 @@
    "title": "When I'm Hungry: Mom vs Dad vs Grandma",
    "made": "06-hungry (deleted at the user's request, 2026-12-24)",
    "note": "own idea from the proven family-comparison demand on a big kids' 3D Shorts channel (8 'With mom vs With dad' Shorts at 5-72 M views, 2026-12-24); our angle: three answers that escalate (carrot slice / sandwich tower / endless table), Grump gets the food every time, stomach-growl loop"
+  },
+  {
+   "slug": "shopping-day",
+   "title": "Mom vs Dad at the Store 🛒",
+   "note": "mom vs dad day story: groceries → cart ride → carrying the boxes home → food",
+   "status": "made 06-shopping-day"
+  },
+  {
+   "slug": "park-day",
+   "title": "Mom vs Dad at the Park 🌳",
+   "note": "mom vs dad day story: the drive → swing → seesaw → fishing",
+   "status": "made 07-park-day"
+  },
+  {
+   "slug": "beach-day",
+   "title": "Mom vs Dad at the Beach 🏖️",
+   "note": "mom vs dad day story: swimming → sandcastle → buried in sand → ice cream",
+   "status": "made 08-beach-day"
+  },
+  {
+   "slug": "sports-day",
+   "title": "Mom vs Dad: Sports Edition 🏀",
+   "note": "mom vs dad day story: bike → basketball → baseball → soccer",
+   "status": "made 09-sports-day"
+  },
+  {
+   "slug": "after-school",
+   "title": "Showing My Grades to Mom vs Dad 📄",
+   "note": "mom vs dad day story: report card → cheering up a sad parent → video games → bedtime",
+   "status": "made 10-after-school"
+  },
+  {
+   "slug": "day-at-home",
+   "title": "Mom vs Dad at Home 🏠",
+   "note": "mom vs dad day story: fixing a toy → hide and seek → cleaning up → movie night",
+   "status": "made 11-day-at-home"
+  },
+  {
+   "slug": "snow-day",
+   "title": "Mom vs Dad on a Snow Day ❄️",
+   "note": "mom vs dad day story: snowball fight → toy bricks → dancing → sleep",
+   "status": "made 12-snow-day"
   }
  ]
 }

@@ -152,20 +152,20 @@
   "dur": 0.8
  },
  "m_uhuh": {
-  "text": "Warm gentle cartoon mom character, friendly 'Uh-uh! Veggies!', animated adult woman voice, close dry studio recording, no music, no background",
-  "dur": 0.9
+  "text": "Warm gentle cartoon mom character friendly \"No no, veggies!\", animated adult woman voice, clear speech, close dry studio recording, no music, no background",
+  "dur": 1.5
  },
  "m_hum": {
   "text": "Warm gentle cartoon mom character, calmly humming a little, animated adult woman voice, close dry studio recording, no music, no background",
   "dur": 0.9
  },
  "m_good": {
-  "text": "Warm gentle cartoon mom character, sweetly 'Good job, honey!', animated adult woman voice, close dry studio recording, no music, no background",
-  "dur": 0.9
+  "text": "Warm gentle cartoon mom character sweetly saying \"Good job!\", animated adult woman voice, clear speech, close dry studio recording, no music, no background",
+  "dur": 1.5
  },
  "m_eat2": {
-  "text": "Warm gentle cartoon mom character, sweetly 'Eat your greens!', animated adult woman voice, close dry studio recording, no music, no background",
-  "dur": 0.9
+  "text": "Warm gentle cartoon mom character sweetly saying \"Eat your greens!\", animated adult woman voice, clear speech, close dry studio recording, no music, no background",
+  "dur": 1.5
  },
  "m_wee": {
   "text": "Warm gentle cartoon mom character, softly 'Wheee!', animated adult woman voice, close dry studio recording, no music, no background",
@@ -176,8 +176,8 @@
   "dur": 0.8
  },
  "m_gotit": {
-  "text": "Warm gentle cartoon mom character, happy 'We got one!', animated adult woman voice, close dry studio recording, no music, no background",
-  "dur": 0.8
+  "text": "Warm gentle cartoon mom character happily saying \"We got one!\", animated adult woman voice, clear speech, close dry studio recording, no music, no background",
+  "dur": 1.5
  },
  "m_tada": {
   "text": "Warm gentle cartoon mom character, proud 'Ta-daa!', animated adult woman voice, close dry studio recording, no music, no background",
@@ -188,20 +188,20 @@
   "dur": 0.7
  },
  "m_one": {
-  "text": "Warm gentle cartoon mom character, 'Just one scoop!', animated adult woman voice, close dry studio recording, no music, no background",
-  "dur": 0.9
+  "text": "Warm gentle cartoon mom character saying \"Just one scoop!\", animated adult woman voice, clear speech, close dry studio recording, no music, no background",
+  "dur": 1.5
  },
  "m_slow": {
-  "text": "Warm gentle cartoon mom character, 'Nice and slow...', animated adult woman voice, close dry studio recording, no music, no background",
-  "dur": 1.0
+  "text": "Warm gentle cartoon mom character gently saying \"Nice and slow\", animated adult woman voice, clear speech, close dry studio recording, no music, no background",
+  "dur": 1.5
  },
  "m_yay": {
   "text": "Warm gentle cartoon mom character, cheering 'Yay!' with small claps, animated adult woman voice, close dry studio recording, no music, no background",
   "dur": 0.7
  },
  "m_ready": {
-  "text": "Warm gentle cartoon mom character, 'Ready, sweetie?', animated adult woman voice, close dry studio recording, no music, no background",
-  "dur": 0.8
+  "text": "Warm gentle cartoon mom character sweetly asking \"Ready?\", animated adult woman voice, clear speech, close dry studio recording, no music, no background",
+  "dur": 1.5
  },
  "m_kick": {
   "text": "Warm gentle cartoon mom character, 'Here it comes!', animated adult woman voice, close dry studio recording, no music, no background",
@@ -224,8 +224,8 @@
   "dur": 1.1
  },
  "m_night": {
-  "text": "Warm gentle cartoon mom character, whispering 'Good night, sweetie', animated adult woman voice, close dry studio recording, no music, no background",
-  "dur": 1.1
+  "text": "Warm gentle cartoon mom character softly saying \"Good night!\", animated adult woman voice, clear speech, close dry studio recording, no music, no background",
+  "dur": 1.5
  },
  "m_allbetter": {
   "text": "Warm gentle cartoon mom character, 'All better!', animated adult woman voice, close dry studio recording, no music, no background",
@@ -256,12 +256,12 @@
   "dur": 1.0
  },
  "d_woohoo": {
-  "text": "Goofy cheerful cartoon dad character with a deep voice, yelling 'Woohooo!', animated adult man voice, close dry studio recording, no music, no background",
-  "dur": 1.2
+  "text": "Goofy cheerful cartoon dad character with a deep voice yelling \"Woohoo!\" excitedly, animated adult man voice, clear speech, close dry studio recording, no music, no background",
+  "dur": 1.5
  },
  "d_strong": {
-  "text": "Goofy cheerful cartoon dad character with a deep voice, straining proudly 'I got this!', animated adult man voice, close dry studio recording, no music, no background",
-  "dur": 1.0
+  "text": "Goofy cheerful cartoon dad character with a deep voice proudly saying \"I got this!\", animated adult man voice, clear speech, close dry studio recording, no music, no background",
+  "dur": 1.5
  },
  "d_hup": {
   "text": "Goofy cheerful cartoon dad character with a deep voice, effort 'Hup!', animated adult man voice, close dry studio recording, no music, no background",
@@ -272,12 +272,12 @@
   "dur": 0.7
  },
  "d_yeehaw": {
-  "text": "Goofy cheerful cartoon dad character with a deep voice, wild 'Yeeehaaaw!', animated adult man voice, close dry studio recording, no music, no background",
-  "dur": 1.2
+  "text": "Goofy cheerful cartoon dad character with a deep voice wildly yelling \"Yeehaw!\", animated adult man voice, clear speech, close dry studio recording, no music, no background",
+  "dur": 1.5
  },
  "d_push": {
-  "text": "Goofy cheerful cartoon dad character with a deep voice, effort 'Here... we gooo!', animated adult man voice, close dry studio recording, no music, no background",
-  "dur": 1.0
+  "text": "Goofy cheerful cartoon dad character with a deep voice shouting \"Here we go!\", animated adult man voice, clear speech, close dry studio recording, no music, no background",
+  "dur": 1.5
  },
  "d_ahh": {
   "text": "Goofy cheerful cartoon dad character with a deep voice, sitting down relieved 'Ahhh', animated adult man voice, close dry studio recording, no music, no background",
@@ -296,20 +296,20 @@
   "dur": 0.9
  },
  "d_cannon": {
-  "text": "Goofy cheerful cartoon dad character with a deep voice, shouting 'Cannonbaaall!', animated adult man voice, close dry studio recording, no music, no background",
-  "dur": 1.0
+  "text": "Goofy cheerful cartoon dad character with a deep voice shouting \"Cannonball!\", animated adult man voice, clear speech, close dry studio recording, no music, no background",
+  "dur": 1.5
  },
  "d_proud": {
   "text": "Goofy cheerful cartoon dad character with a deep voice, proud 'Now THAT is a castle!', animated adult man voice, close dry studio recording, no music, no background",
   "dur": 1.2
  },
  "d_flex": {
-  "text": "Goofy cheerful cartoon dad character with a deep voice, flexing his muscles 'Yeah! Strong!', animated adult man voice, close dry studio recording, no music, no background",
-  "dur": 0.9
+  "text": "Goofy cheerful cartoon dad character with a deep voice proudly saying \"So strong!\", animated adult man voice, clear speech, close dry studio recording, no music, no background",
+  "dur": 1.5
  },
  "d_more": {
-  "text": "Goofy cheerful cartoon dad character with a deep voice, excited 'More! More! More!', animated adult man voice, close dry studio recording, no music, no background",
-  "dur": 1.2
+  "text": "Goofy cheerful cartoon dad character with a deep voice excitedly shouting \"More! More!\", animated adult man voice, clear speech, close dry studio recording, no music, no background",
+  "dur": 1.5
  },
  "d_go": {
   "text": "Goofy cheerful cartoon dad character with a deep voice, shouting 'Go go go!', animated adult man voice, close dry studio recording, no music, no background",
@@ -352,8 +352,8 @@
   "dur": 1.1
  },
  "d_fixit": {
-  "text": "Goofy cheerful cartoon dad character with a deep voice, confident 'I can fix it!', animated adult man voice, close dry studio recording, no music, no background",
-  "dur": 0.9
+  "text": "Goofy cheerful cartoon dad character with a deep voice confidently saying \"I can fix it!\", animated adult man voice, clear speech, close dry studio recording, no music, no background",
+  "dur": 1.5
  },
  "d_snicker": {
   "text": "Goofy cheerful cartoon dad character with a deep voice, trying not to laugh, muffled snicker, animated adult man voice, close dry studio recording, no music, no background",
@@ -368,8 +368,8 @@
   "dur": 1.2
  },
  "d_attack": {
-  "text": "Goofy cheerful cartoon dad character with a deep voice, battle cry 'Snowball attaaack!', animated adult man voice, close dry studio recording, no music, no background",
-  "dur": 1.2
+  "text": "Goofy cheerful cartoon dad character with a deep voice shouting the battle cry \"Snowball attack!\", animated adult man voice, clear speech, close dry studio recording, no music, no background",
+  "dur": 1.5
  },
  "d_lala": {
   "text": "Goofy cheerful cartoon dad character with a deep voice, carefree humming while walking, animated adult man voice, close dry studio recording, no music, no background",

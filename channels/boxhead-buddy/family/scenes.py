@@ -29,7 +29,7 @@ def _aisle(buddy_in=False):
     store(); c = cart(); return c
 
 
-@scene([(0.1, "b_ooh", "b", -5), (1.1, "m_uhuh", "m", -5)], [(0.62, "s_box", -10), (1.42, "s_box", -13)])
+@scene([(0.1, "b_ooh", "b", -5), (0.52, "m_uhuh", "m", -5)], [(0.62, "s_box", -10), (1.42, "s_box", -13)])
 def shop_m():
     _aisle(); b, p = buddy(), mom(); C = cam((0, -2.0, 1.25), (0, 0.8, 0.95), 28)
     c = bpy.data.objects["cart"]; c.location = (0.0, 0.62, 0)
@@ -101,7 +101,7 @@ def _porch():
     outdoor("park", trees=False); house(0, 3.6); block("path", (12, 1.5, .02), mat("pathm", (226, 206, 170), .9), loc=(0, .6, .01), bevel=0)
 
 
-@scene([(0.1, "b_hup2", "b", -5), (0.9, "m_good", "m", -5)], [(0.0, "s_steps2", -12)])
+@scene([(0.1, "b_hup2", "b", -5), (0.62, "m_good", "m", -5)], [(0.0, "s_steps2", -12)])
 def carry_m():
     _porch(); b, p = buddy(), mom(); C = cam((0, -2.7, 1.2), (0, .6, .95), 29); bx = box("bx"); bg = box("bg", (.24, .2, .2))
     bk = [(0, dict(rz=48, expr="happy")), (.9, dict(expr="joy"))]; pk = [(0, dict(rz=48, expr="happy")), (.8, dict(turn=-25, look=(-.5, -.5)))]
@@ -112,7 +112,7 @@ def carry_m():
     return upd
 
 
-@scene([(0.05, "d_strong", "d", -4), (0.7, "b_whoa2", "b", -4)], [(0.0, "s_heavy", -8)])
+@scene([(0.05, "d_strong", "d", -4), (0.95, "b_whoa2", "b", -4)], [(0.0, "s_heavy", -8)])
 def carry_d():
     _porch(); b, p = buddy(), dad(); C = cam((0.05, -4.1, 1.8), (0.1, .6, 1.82), 29); st = empty("stk"); z = 0
     for i, s in enumerate(((.56, .46, .34), (.5, .42, .32), (.5, .4, .3), (.42, .36, .28))):
@@ -125,7 +125,7 @@ def carry_d():
     return upd
 
 
-@scene([(0.15, "m_eat2", "m", -5), (1.0, "b_eww", "b", -4)], [(0.55, "s_plate", -10)])
+@scene([(0.15, "m_eat2", "m", -5), (1.2, "b_eww", "b", -4)], [(0.55, "s_plate", -10)])
 def meal_m():
     S3.kitchen(fridge=False, table_h=.62); b, p = buddy(), mom(); C = cam((0, -1.95, 1.3), (0.02, .5, 1.0), 28); pl = S3.plate("pl", .17); pl.scale = (1.3,) * 3
     for i in range(6): o = broccoli(f"bc{i}", pl); o.location = (.07 * math.cos(i * 1.05), .07 * sin(i * 1.05), .03)
@@ -178,7 +178,7 @@ def car_m():
     return _car(mom(), 1.6, [(0, dict(expr="neutral")), (.7, dict(expr="sleepy", tilt=10)), (1.0, dict(nod=14))], [(0, dict(expr="content"))], 0)
 
 
-@scene([(0.0, "d_yeehaw", "d", -4), (0.35, "b_scream2", "b", -5)], [(0.0, "s_carfast", -9)])
+@scene([(0.0, "d_yeehaw", "d", -4), (0.55, "b_scream2", "b", -5)], [(0.0, "s_carfast", -9)])
 def car_d():
     return _car(dad(), 13, [(0, dict(expr="shock", **UP)), (.9, dict(expr="joy"))], [(0, dict(expr="joy", nod=-6)), (.9, dict(nod=8)), (1.4, dict(nod=-6))], .035)
 
@@ -239,7 +239,7 @@ def _boatpose(b, p):
     T = dict(lL=(88, 115), lR=(88, 115), ground=False); return dict(x=-.6, y=.06, z=seat(.33), rz=48, **T), dict(x=.42, y=.1, z=seat(.33, p.S), rz=48, **T)
 
 
-@scene([(0.6, "m_gotit", "m", -5), (0.95, "b_yay3", "b", -4)], [(0.5, "s_plip", -8)])
+@scene([(0.6, "m_gotit", "m", -5), (1.15, "b_yay3", "b", -4)], [(0.5, "s_plip", -8)])
 def fish_m():
     w, bo = _lake(); b, p = buddy(), mom(); C = cam((.4, -3.5, 1.35), (.36, .7, 1.05), 29); b.root.parent = bo; p.root.parent = bo; B, P = _boatpose(b, p); r = rod(); ln = line("ln"); f = fish("fi", 1.15)
     bk = [(0, dict(B, expr="happy", look=(.8, 0))), (.7, dict(expr="joy")), (.9, dict(**CHEER))]; pk = [(0, dict(P, expr="happy", look=(.5, -.4))), (.6, dict(expr="joy"))]
@@ -345,7 +345,7 @@ def _stand():
     outdoor("beach")
 
 
-@scene([(0.2, "m_one", "m", -5), (0.95, "b_aww2", "b", -5)], [(0.62, "s_plopsmall", -9)])
+@scene([(0.2, "m_one", "m", -5), (1.05, "b_aww2", "b", -5)], [(0.62, "s_plopsmall", -9)])
 def ice_m():
     _stand(); b, p = buddy(), mom(); C = cam((0, -2.1, 1.2), (0, .5, .95), 29); co = cone("co"); co.scale = (1.35,) * 3; sc = scoop("sc", 0, .05); bk = [(0, dict(x=-.42, y=.45, rz=28, expr="joy", look=(.5, 0))), (.6, dict(look=(.2, -.5), expr="happy")), (.95, dict(expr="sad", nod=8))]; pk = [(0, dict(x=.44, y=.6, rz=-28, expr="happy", look=(-.5, -.3)))]; T = V((-.12, .12, .84))
     def upd(t):
@@ -559,7 +559,7 @@ def game_d():
 BC = ((0, -1.75, 2.35), (0, .75, .55), 28)   # camera over the foot of the bed
 
 
-@scene([(0.15, "m_night", "m", -5), (1.0, "b_mmm2", "b", -6)])
+@scene([(0.15, "m_night", "m", -5), (1.2, "b_mmm2", "b", -6)])
 def tuck_m():
     bedroom(); b, p = buddy(), mom(); C = cam(*BC); L = lie(b, -.3, .95, BED); bl = blanket("bk", 1.1, 1.5, .26); bk = [(0, dict(L, expr="happy", look=(.5, .2), nod=20)), (.9, dict(expr="content"))]; pk = [(0, dict(x=.72, y=1.15, rz=-42, expr="happy", lean=8, look=(-.6, -.6), nod=10)), (.9, dict(expr="content", lean=16))]
     def upd(t): act(b, bk, t); act(p, pk, t); C(t); y = -.35 + .55 * ez(t, .1, .7); bl.location = (-.3, y, BED + .22); H.reach(p, "L", (.12, y + .66, BED + .38)); H.reach(p, "R", (.3, y + .5, BED + .34))
