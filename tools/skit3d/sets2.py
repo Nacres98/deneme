@@ -53,7 +53,7 @@ def playground():
     W = K.mat_wood("boxwood", (170, 120, 70), 6, (14, 1, 1))
     for sx, sy, w, d in ((0, -1.0, 3.2, 0.16), (0, 1.6, 3.2, 0.16), (-1.6, 0.3, 0.16, 2.76), (1.6, 0.3, 0.16, 2.76)):
         block(f"sbx{sx}{sy}", (w, d, 0.22), W, loc=(sx, sy, 0.11), bevel=0.02, seg=2)
-    S = mat_noise("sand", (220, 196, 150), (240, 220, 180), 40, 0.95, 0.5)
+    S = mat_noise("sand", (206, 168, 108), (228, 196, 140), 40, 0.95, 0.5)
     grid("sand", 3.1, 2.6, 40, 34, lambda x, y: SAND_Z + 0.015 * math.sin(3 * x) * math.sin(2.3 * y) + 0.01 * math.sin(7 * x + y), S, (0, 0.3, 0))
     # climbing frame + slide (made-up playground)
     R = mat("pgred", (200, 40, 40), 0.4); Yl = mat("pgyel", (240, 190, 40), 0.3); Bl = mat("pgblue", (40, 110, 200), 0.4)
@@ -83,10 +83,17 @@ def playground():
     block("pfr", (17, 0.06, 0.08), K.mat_wood("pfw2", (210, 210, 210), 6), loc=(0, 6.98, 0.7), bevel=0.01, seg=1)
 
 
+SHOVEL_S = 1.35
+SHOVEL_L = 0.34 * SHOVEL_S   # grip (origin) to the blade tip, along -Z
+
+
 def shovel(name, col=(220, 40, 40)):
+    """Kid's spade: origin at the grip, handle along -Z, scooped blade at the end (tip at z = -SHOVEL_L)."""
     root = empty(name); C = mat(f"{name}_c", col, 0.4)
-    cyl(f"{name}_h", 0.012, 0.012, 0.32, mat("shh", (240, 200, 50), 0.5), root, (0, 0, -0.06), seg=8)
-    block(f"{name}_b", (0.09, 0.02, 0.11), C, root, (0, 0, -0.12), bevel=0.01)
+    cyl(f"{name}_g", 0.022, 0.022, 0.07, C, root, (0, 0, 0.0), seg=10)
+    cyl(f"{name}_h", 0.013, 0.013, 0.22, mat("shh", (240, 200, 50), 0.5), root, (0, 0, -0.12), seg=8)
+    bl = block(f"{name}_b", (0.11, 0.025, 0.12), C, root, (0, 0.012, -0.28), bevel=0.012); bl.rotation_euler = (rad(-12), 0, 0)
+    root.scale = (SHOVEL_S,) * 3
     return root
 
 

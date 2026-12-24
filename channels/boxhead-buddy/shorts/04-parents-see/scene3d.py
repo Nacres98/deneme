@@ -33,34 +33,62 @@ def pose(c, st, t, e, who):
     c.pose(st, t); return st
 
 
-def dig_arm(t, base, toward):
-    """Scoop: shovel hand dips into the ground in front, then flicks the sand to the side. Returns (hand target, flick time or None)."""
-    for td in T["dig"]:
+def dig_blade(t, hole, pile, depth):
+    """Where the shovel tip is: rests above the hole, stabs down into the sand (0.3 s), lifts and swings to the pile (0.25 s),
+    tips the sand off there. Returns (tip position, index of the dig being dumped right now or None, digging now?)."""
+    rest = hole + Vector((0, -0.05, 0.14)); low = hole + Vector((0, 0, -depth))
+    for k, td in enumerate(T["dig"]):
         u = t - (td - 0.3)
-        if 0 <= u < 0.55:
-            if u < 0.3:
-                return base.lerp(toward, K._ease(u / 0.3)), None
-            return toward.lerp(base + Vector((0.2, 0, 0.2)), K._ease((u - 0.3) / 0.25)), td
-    return base, None
+        if 0 <= u < 0.3:
+            return rest.lerp(low, K._ease(u / 0.3)), None, True
+        if 0.3 <= u < 0.55:
+            up = low.lerp(pile + Vector((0, 0, 0.12)), K._ease((u - 0.3) / 0.25)); up.z += 0.12 * math.sin(math.pi * (u - 0.3) / 0.25)
+            return up, k, False
+        if 0.55 <= u < 0.75:
+            return (pile + Vector((0, 0, 0.12))).lerp(rest, K._ease((u - 0.55) / 0.2)), None, False
+    return rest, None, False
+
+
+def hold_shovel(b, sh, tip, chest, two_hands=True):
+    """Shovel line from the tip back towards the chest; right hand on the grip, left hand lower on the handle (IK)."""
+    a = (chest - tip).normalized(); grip = tip + a * Z2.SHOVEL_L
+    sh.location = grip; sh.rotation_euler = (-a).to_track_quat("-Z", "Y").to_euler()
+    H.reach(b, "R", grip, roll=-20, guess=(70, 10, 40))
+    if two_hands:
+        H.reach(b, "L", tip + a * (Z2.SHOVEL_L * 0.55), roll=10, guess=(70, 10, 40))
+
+
+def dig_dirt(name, mat, t, tip, hole, pile, dumps, sprays):
+    """Sand comes off the blade at the pile (falls on it) and a little sprays up when the blade stabs in."""
+    for k, td in enumerate(T["dig"]):
+        dumps[k].update(t, td + 0.2, pile + Vector((0, 0, 0.12)))
+        sprays[k].update(t, td - 0.08, hole + Vector((0, 0, 0.02)))
+
+
+def mk_dirt(name, mat, size, scale=1.0):
+    dumps = [H.Debris(f"{name}d{k}", mat, 14, 10 + k, size, 0.25 * scale, (0.0, 0.5), 0.32) for k in range(3)]
+    sprays = [H.Debris(f"{name}s{k}", mat, 8, 20 + k, size * 0.7, 0.5 * scale, (0.6, 1.2), 0.35) for k in range(3)]
+    return dumps, sprays
 
 
 # ---------------------------------------------------------------- 1) sandbox  ->  dinosaur dig site
 def shot_p1():
     Z2.playground(); b = K.Char("buddy"); m = mom(); e = ev("p1")
-    sh = Z2.shovel("shovel"); sand = H.Debris("sd", bpy.data.materials["sand"], 12, 2, 0.02, 0.5, (0.8, 1.5), 0.5)
-    pile = K.blob("pile", 0.18, bpy.data.materials["sand"], loc=(0.6, 0.35, Z2.SAND_Z - 0.06), scale=(1.3, 1, 0.5), noise=0.3, seed=4)
-    hole = K.cyl("hole", 0.18, 0.18, 0.005, K.mat("holem", (170, 140, 100), 0.95), None, (0.2, 0.0, Z2.SAND_Z + 0.004), seg=24)
+    S = bpy.data.materials["sand"]; WET = K.mat("wetsand", (160, 124, 78), 0.95)
+    sh = Z2.shovel("shovel"); dumps, sprays = mk_dirt("sd", WET, 0.032)
+    HOLE = Vector((0.2, 0.02, Z2.SAND_Z)); PILE = Vector((0.62, 0.12, Z2.SAND_Z))
+    pile = K.blob("pile", 0.16, WET, loc=PILE + Vector((0, 0, -0.03)), scale=(1.3, 1, 0.5), noise=0.3, seed=4)
+    hole = K.cyl("hole", 0.17, 0.17, 0.006, WET, None, HOLE + Vector((0, 0, 0.004)), seg=24)
     cam = K.camera((0.3, -2.2, 1.4), (0.22, 0.75, 0.62), 30)
     def upd(t):
-        st = dict(x=0.0, y=0.3, z=Z2.SAND_Z, rz=-20, expr="happy", look=(0.3, 0.9), nod=22, lean=18, lL=(0, 90), lR=(0, 90), ground=True)
+        st = dict(x=-0.05, y=0.36, z=Z2.SAND_Z, rz=-15, expr="happy", look=(0.3, 0.9), nod=24, lean=20, lL=(0, 90), lR=(0, 90), ground=True)
         pose(b, st, t, e, "b")
-        base = b.root.matrix_world @ Vector((0.22, -0.32, 0.55)); toward = Vector((0.2, 0.0, Z2.SAND_Z + 0.08))
-        hr, flick = dig_arm(t, base, toward)
-        H.reach(b, "R", hr, roll=-20, guess=(70, 10, 40)); H.reach(b, "L", b.root.matrix_world @ Vector((-0.3, -0.2, 0.42)), roll=10)
-        sh.location = H.wpos(b.hand["R"]); sh.rotation_euler = (rad(-40), 0, rad(-20))
-        for td in T["dig"]:
-            sand.update(t, td + 0.02, Vector((0.25, 0.2, Z2.SAND_Z + 0.2)))
-        k = 1 + 0.25 * sum(1 for td in T["dig"] if t > td + 0.3); pile.scale = (1.3 * k, 1.0 * k, 0.5 * k)
+        n = sum(1 for td in T["dig"] if t > td + 0.2)
+        tip, _, _ = dig_blade(t, HOLE, PILE, 0.05 + 0.02 * n)
+        bpy.context.view_layer.update(); chest = b.root.matrix_world @ Vector((0.05, -0.1, 0.62))
+        hold_shovel(b, sh, tip, chest)
+        dig_dirt("sd", S, t, tip, HOLE, PILE, dumps, sprays)
+        k = 0.7 + 0.3 * n; pile.scale = (1.3 * k, 1.0 * k, 0.85 * k); hole.scale = (1 + 0.15 * n, 1 + 0.15 * n, 1)
         ms = dict(x=0.85, y=1.95, rz=-15, expr="happy" if t < 1.0 else "content", look=(-0.6, 0.6), nod=12, aL=(15, 10, 70, -40), aR=(15, 10, 70, -40), tilt=4 * math.sin(t * 2))
         pose(m, ms, t, e, "m")
         cam.location = Vector((0.3, -2.2, 1.4)).lerp(Vector((0.28, -1.95, 1.34)), t / 2.0); K.look_at(cam, (0.22, 0.75, 0.62))
@@ -69,18 +97,17 @@ def shot_p1():
 
 def shot_i1():
     Z2.digsite(); b = K.Char("buddy"); e = ev("i1"); bpy.data.objects["skel"].scale = (1.25, 1.25, 1.25)
-    sh = Z2.shovel("shovel", (160, 160, 170)); dirt = H.Debris("dt", bpy.data.materials["pitdirt"], 10, 3, 0.03, 0.6, (0.8, 1.4), 0.5)
+    D = bpy.data.materials["pitdirt"]; sh = Z2.shovel("shovel", (160, 160, 170)); dumps, sprays = mk_dirt("dt", D, 0.035, 1.5)
     cam = K.camera((0.35, -1.1, 7.6), (0.2, 0.25, 0), 30)
-    bp = (-1.25, -0.95)
+    bp = (-0.85, -0.9)
     def upd(t):
         st = dict(x=bp[0], y=bp[1], z=-0.11, rz=-70, expr="happy" if t < 0.85 else "shock", look=(0.3, 0.9), nod=18, lean=25, lL=(30, 50), lR=(10, 30))
         pose(b, st, t, e, "b")
-        base = b.root.matrix_world @ Vector((0.22, -0.32, 0.65)); toward = b.root.matrix_world @ Vector((0.15, -0.45, 0.05))
-        hr, _ = dig_arm(t, base, toward)
-        H.reach(b, "R", hr, roll=-20, guess=(70, 10, 40)); H.reach(b, "L", hr + Vector((-0.08, 0.05, 0.12)), roll=10, guess=(70, 10, 40))
-        sh.location = H.wpos(b.hand["R"]); sh.rotation_euler = (rad(-30), 0, rad(-70))
-        for td in T["dig"]:
-            dirt.update(t, td + 0.02, toward + Vector((0, 0, 0.1)))
+        bpy.context.view_layer.update()
+        HOLE = b.root.matrix_world @ Vector((0.0, -0.5, 0.11)); PILE = b.root.matrix_world @ Vector((0.45, -0.25, 0.11))
+        tip, _, _ = dig_blade(t, HOLE, PILE, 0.06)
+        hold_shovel(b, sh, tip, b.root.matrix_world @ Vector((0.05, -0.1, 0.72)))
+        dig_dirt("dt", D, t, tip, HOLE, PILE, dumps, sprays)
         cam.location = Vector((0.35, -1.1, 7.6)).lerp(Vector((0.3, -0.9, 6.9)), K._ease(t / 2.0)); K.look_at(cam, (0.2, 0.25, 0))
     return upd
 
