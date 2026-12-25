@@ -44,3 +44,7 @@ how parents see it vs how i see it, kid imagination, childhood memories, relatab
 - Audience: not made for kids · Comments: on
 - Schedule: see the panel "Yükleme takvimi"
 - 1–2 h after upload: check "viewed vs swiped away" in Studio; note it at 48 h in analytics/scoreboard.csv
+
+## Referans videolar
+Panele yüklediğin referans (aynı adlı birçok video var; önizleme karelerine göre bu).
+- [What parents see vs what i see](https://www.youtube.com/shorts/QMLJ1dSafsE) · 266 Mn izlenme · gerçek / hayal geçişleri

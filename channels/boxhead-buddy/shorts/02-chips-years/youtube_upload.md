@@ -41,3 +41,7 @@ Be honest: how many chips were in YOUR last bag? 💨
 - Audience: not made for kids · Comments: on
 - Schedule: see the panel "Yükleme takvimi" (4 Shorts a week: Mon, Wed, Fri, Sun; US Eastern 12:00)
 - 1–2 h after upload: check "viewed vs swiped away" in Studio; note it at 48 h in analytics/scoreboard.csv
+
+## Referans videolar
+Panele yüklediğin referans.
+- [Oreo 2000 vs 2026 vs 2050](https://www.youtube.com/shorts/NL4Hrvis-_8) · 285 Mn izlenme · yıl merdiveni, aynı paketi açma

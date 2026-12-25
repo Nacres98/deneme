@@ -32,6 +32,9 @@ Takvim kuralları (`channels/schedule.json`, kullanıcı onaylı): her kanal haf
 İsteğe bağlı `videos/<id>/panel.json`: `{"status": "uploaded", "url": "https://youtu.be/..."}`.
 
 ### Referans videolar (panel → "Referans yükle" sekmesi)
+- User rule (2026-12-25): every video's `youtube_upload.md` ends with `## Referans videolar` (one Turkish note line, then
+  `- [title](https://www.youtube.com/shorts/<id>) · views · what we took`); the panel shows the links under the video so the user can compare.
+  If a video is our own idea, say so and link only the closest format; never claim a video was watched when it was not.
 - The user uploads reference Shorts/Reels in the panel (assets capability, 20 MB cap). Each upload is a row in db doc
   `panel/state` → `refs[]`: `{id, name, size, ch, at, status:"new"|"done", note, result?}`.
 - To pick them up: `db_get` `panel/state`, then `list_assets` / `read_asset` (by id) into

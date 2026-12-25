@@ -42,3 +42,7 @@ christmas, christmas shorts, how do you spend christmas, snowball fight, sleddin
 - Audience: not made for kids · Comments: on
 - Schedule: see the panel "Yükleme takvimi" (seasonal: best before 25 Dec)
 - 1–2 h after upload: check "viewed vs swiped away" in Studio; note it at 48 h in analytics/scoreboard.csv
+
+## Referans videolar
+Panele yüklediğin referans.
+- [What do you do for fun on Christmas?](https://www.youtube.com/shorts/6m7qa67U5fI) · 246 B izlenme · aktivite sırası ve çekim ritmi

@@ -42,3 +42,7 @@ when i'm lucky, lucky moments, relatable shorts, funny animation, cartoon shorts
 - Audience: not made for kids · Comments: on
 - Schedule: see the panel "Yükleme takvimi"
 - 1–2 h after upload: check "viewed vs swiped away" in Studio; note it at 48 h in analytics/scoreboard.csv
+
+## Referans videolar
+Panele yüklediğin referans (kanalda aynı adlı iki video var; önizleme karelerine göre bu).
+- [When were you the luckiest?](https://www.youtube.com/shorts/uKVTIVCdkws) · 274 Mn izlenme · şans anları ve yüz ifadesi ritmi

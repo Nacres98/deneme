@@ -39,3 +39,13 @@ Add sound → pick a light, playful trending instrumental from the YouTube libra
 - Audience: same setting as the other Boxhead Buddy Shorts (not made for kids)
 - Schedule: see the panel "Yükleme takvimi"
 - 1-2 h after upload: check "viewed vs swiped away" in Studio; note it at 48 h in analytics/scoreboard.csv
+
+## Referans videolar
+Panele yüklediğin 7 "With mom vs With dad" videosunun biçimi; aktiviteler karışık seçildi, tek bir videoya bağlı değil.
+- [With mom vs With dad](https://www.youtube.com/shorts/B5m6OKFtq5s) · 71 Mn izlenme
+- [With mom vs With dad](https://www.youtube.com/shorts/9o5m_Dm339w) · 44 Mn izlenme
+- [With mom vs With dad](https://www.youtube.com/shorts/47-NEOM9q4Q) · 41 Mn izlenme
+- [With mom vs With dad](https://www.youtube.com/shorts/VnpQy36lPxs) · 38 Mn izlenme
+- [With mom vs With dad](https://www.youtube.com/shorts/vXk_BaO1e-Y) · 31 Mn izlenme
+- [With mom vs With dad](https://www.youtube.com/shorts/vGnq70AhE6A) · 25 Mn izlenme
+- [With mom vs With dad](https://www.youtube.com/shorts/cL4j-NUvvGM) · 5,2 Mn izlenme

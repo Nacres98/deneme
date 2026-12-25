@@ -103,6 +103,9 @@ def video_entry(vdir, V, kind="long", uid=""):
     tags = find(secs, "Tags").strip()
     settings = [re.sub(r"^\s*-\s*", "", l) for l in find(secs, "Settings").splitlines() if l.strip().startswith("-")]
     settings = [re.sub(r"[*`]", "", s) for s in settings]
+    ref_sec = find(secs, "Referans videolar")   # links the user opens to compare our result with the reference
+    refs = [{"t": m.group(1), "url": m.group(2), "note": m.group(3).strip(" ·")} for m in re.finditer(r"^- \[(.+?)\]\((https://[^)\s]+)\)(.*)$", ref_sec, re.M)]
+    ref_note = " ".join(l for l in ref_sec.splitlines() if l.strip() and not l.startswith("- "))
     thumb_sec = find(secs, "Thumbnail")
     mm = re.search(r"thumbnail_([A-Z])\.jpg", thumb_sec)
     main_t = mm.group(1) if mm else ("A" if kind == "long" else "kapak")
@@ -140,7 +143,7 @@ def video_entry(vdir, V, kind="long", uid=""):
     ej = json.loads((vdir / "edit.json").read_text()) if (vdir / "edit.json").exists() else {}
     status = meta.get("status") or ("ready" if vid.exists() else "in_progress")
     return {"id": vdir.name, "uid": uid, "kind": kind, "titles": titles, "description": desc, "chapters": chapters, "tags": tags,
-            "settings": settings, "thumbs": thumbs, "files": files, "srt": srt, "duration": dur,
+            "settings": settings, "refs": refs, "ref_note": ref_note, "thumbs": thumbs, "files": files, "srt": srt, "duration": dur,
             "status": status, "uploaded_url": meta.get("url", ""), "parent": ej.get("parent", ""),
             "built": datetime.fromtimestamp(vid.stat().st_mtime).strftime("%Y-%m-%d %H:%M") if vid.exists() else ""}
 

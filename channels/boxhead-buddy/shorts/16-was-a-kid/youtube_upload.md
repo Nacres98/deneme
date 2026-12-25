@@ -38,3 +38,12 @@ Add sound → pick a light, playful trending instrumental from the YouTube libra
 - Audience: same setting as the other Boxhead Buddy Shorts (not made for kids)
 - Schedule: see the panel "Yükleme takvimi"
 - 1-2 h after upload: check "viewed vs swiped away" in Studio; note it at 48 h in analytics/scoreboard.csv
+
+## Referans videolar
+Yalnızca konu alındı; beş anı ve şakalar bizim. Videoları izlemedim, konuyu başlık, izlenme ve önizleme karelerinden seçtim.
+- [When i was a kid](https://www.youtube.com/shorts/0VVoKNBdLFg) · 119 Mn izlenme
+- [When i was kid](https://www.youtube.com/shorts/SgTGjlShE1o) · 96 Mn izlenme
+- [When i was a kid](https://www.youtube.com/shorts/VO3ZAf2JrFQ) · 79 Mn izlenme
+- [When i was a kid](https://www.youtube.com/shorts/y0qSDkuCfpM) · 50 Mn izlenme
+- [When i was a kid](https://www.youtube.com/shorts/AMRaB8Q0Xyc) · 30 Mn izlenme
+- [When i was a kid](https://www.youtube.com/shorts/CQ3VaGEx_yA) · 17 Mn izlenme

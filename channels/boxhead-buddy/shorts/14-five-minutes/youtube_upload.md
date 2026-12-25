@@ -38,3 +38,7 @@ Add sound → pick a light, playful trending instrumental from the YouTube libra
 - Audience: same setting as the other Boxhead Buddy Shorts (not made for kids)
 - Schedule: see the panel "Yükleme takvimi"
 - 1-2 h after upload: check "viewed vs swiped away" in Studio; note it at 48 h in analytics/scoreboard.csv
+
+## Referans videolar
+Yalnızca konu alındı; sahneler, geri sayım ve dolap şakası bizim. Videoyu izlemedim, konuyu başlık ve izlenmesinden seçtim.
+- [Mom will be home in 10 minutes](https://www.youtube.com/shorts/NqGwqc6mBkA) · 68 Mn izlenme · konu: anne gelmeden önce toparlanma

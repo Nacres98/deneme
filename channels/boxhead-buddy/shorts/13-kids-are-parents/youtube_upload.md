@@ -38,3 +38,7 @@ Add sound → pick a light, playful trending instrumental from the YouTube libra
 - Audience: same setting as the other Boxhead Buddy Shorts (not made for kids)
 - Schedule: see the panel "Yükleme takvimi"
 - 1-2 h after upload: check "viewed vs swiped away" in Studio; note it at 48 h in analytics/scoreboard.csv
+
+## Referans videolar
+Birebir referansı yok: konu ve şakalar bizim fikrimiz. Karşılaştırma için en yakın biçim:
+- [With mom vs With dad](https://www.youtube.com/shorts/B5m6OKFtq5s) · 71 Mn izlenme · aile skeci, tek satır başlık, hızlı kesmeler
