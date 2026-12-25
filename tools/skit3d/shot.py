@@ -122,6 +122,11 @@ def reach(c, side, target, roll=0.0, guess=(40, 10, 40), prefer_out=0.0):
     def cost(p):
         return (fk(p) - tg).length_squared * 100 + 1e-5 * ((p[1] - prefer_out) ** 2 + 0.3 * p[2] ** 2)
     r = minimize(cost, list(guess), method="L-BFGS-B", bounds=[(-70, 185), (-35, 150), (0, 150)], options=dict(eps=0.05))   # FK is float32
+    if r.fun > .1:   # stuck in a local minimum (>3 cm off): try other starting poses, keep the best
+        for g in ((90, 0, 60), (60, -20, 90), (20, 30, 30), (120, 10, 40)):
+            q = minimize(cost, list(g), method="L-BFGS-B", bounds=[(-70, 185), (-35, 150), (0, 150)], options=dict(eps=0.05))
+            if q.fun < r.fun: r = q
+            if r.fun < .1: break
     f, o, e = r.x
     sh.rotation_euler = Euler((math.radians(-f), math.radians(-sx * o), math.radians(sx * roll)), "XYZ")
     el.rotation_euler = (math.radians(-e), 0, 0)

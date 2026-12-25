@@ -5,7 +5,7 @@ import random
 
 from mathutils import Vector
 
-from tools.skit3d import family as F, kit as K, sets as Z, sets2 as S2, sets3 as S3, shot as H
+from tools.skit3d import props_car as PC, props_ice as PI, family as F, kit as K, sets as Z, sets2 as S2, sets3 as S3, shot as H
 from tools.skit3d.family import *  # noqa: F401,F403
 from tools.skit3d.family import _trees
 
@@ -153,34 +153,36 @@ def meal_d():
 
 
 # ================================================================ 2. PARK DAY
-def _road():
-    outdoor("street", trees=False); block("gl", (12, 60, .06), S2.mat_grass(), loc=(-8.4, 10, .02), bevel=0); block("gr", (12, 60, .06), bpy.data.materials["grass"], loc=(8.4, 10, .02), bevel=0)
-    mv = empty("mv")
-    for i in range(14): block(f"ln{i}", (.14, 1.1, .01), mat("white", (248, 248, 246), .5), mv, (0, -6 + i * 2.6, .01), bevel=0, seg=1)
-    for i in range(10):
-        for s in (-1, 1): Z.leafy(s * (3.1 + .5 * (i % 2)), -4 + i * 2.6, 0, 3.6 + .4 * (i % 3), seed=80 + i % 3, parent=mv)
-    car, wh = S2.sports_car("car", (250, 190, 60)); car.rotation_euler = (0, 0, rad(180)); car.scale = (.82,) * 3; bpy.data.objects["car_wind"].scale = (1, 1, .55); return mv, car
+_G = {}
+def grab(c, side, p, t, out=0.0):
+    """reach() that starts from the previous frame's arm pose, so elbows never jump between solutions."""
+    k = c.root.name + side; g = _G.get(k) if t > 0 else None; r = H.reach(c, side, p, prefer_out=g[1] if g and out is None else (out or 0), **(dict(guess=g[:3]) if g else {})); _G[k] = r
 
 
-def _car(p, speed, bk, pk, shake):
-    mv, car = _road(); b = buddy(); C = cam((0, -2.75, 2.05), (0, .35, 1.28), 29)
-    b.root.parent = car; p.root.parent = car
-    B0 = dict(x=.36, y=-.45, z=seat(.72), rz=180, **SIT); P0 = dict(x=-.4, y=-.5, z=seat(.62, p.S), rz=180, **SIT)
+def _drive(p, speed, bk, pk, hump_t=None, steer=lambda t: 0.0, C=None):
+    """Both sit inside a closed family car (belts on). The body rides on its springs; the hump lifts the front axle first, then the rear."""
+    HY = PC.AX_F - speed * hump_t if hump_t else None; mv = PC.road(hump_at=HY); car = PC.Car(); z = PC.hump(HY) if hump_t else lambda y: 0.0
+    R = PC.ride(speed, lambda d, y: z(y - d), steer, rough=.004 if speed < 8 else .010); b = buddy(); C = C or cam((-.45, -6.0, 1.75), (.02, .1, 1.38), 42)
+    b.root.parent = car.body; p.root.parent = car.body; PC.belt(b, -1); PC.belt(p, 1); S = dict(lL=(84, 62), lR=(84, 62), ground=False)
+    B0 = dict(x=-.42, y=PC.SEAT_Y + .06, z=seat(PC.SEAT_Z + .07), rz=0, **S); P0 = dict(x=.42, y=PC.SEAT_Y + .06, z=seat(PC.SEAT_Z - .06, p.S), rz=0, **S)
+    block("boost", (.5, .46, .08), mat("boostm", (80, 140, 210), .8), car.body, (-.42, PC.SEAT_Y, PC.SEAT_Z + .035), bevel=.03)
     bk = [(0, dict(B0, **bk[0][1]))] + bk[1:]; pk = [(0, dict(P0, **pk[0][1]))] + pk[1:]
     def upd(t):
-        mv.location = (0, (speed * t) % 5.2, 0); car.location = (0, 0, shake * abs(sin(14 * t))); act(b, bk, t); act(p, pk, t); C(t, shake * .3); w = car.matrix_world; bpy.context.view_layer.update(); s = .06 * sin(6 * t) if shake else .01 * sin(3 * t)
-        H.reach(p, "L", w @ V((-.25, .22, .98 + s))); H.reach(p, "R", w @ V((-.56, .22, .98 - s)))
+        r = R(t); st = steer(t); mv.location = (0, r["dist"], 0); car.set(r["dist"], r["heave"], r["pitch"], r["roll"], st, r["zf"], r["zr"], r["swing"]); q = r["seat"]; n = -r["pitch"] * 160
+        act(b, bk, t, lambda t, s: dict(z=B0["z"] + max(q, -.03) * 1.25, nod=s.get("nod", 0) + n * 1.2, side=-r["roll"] * 90)); act(p, pk, t, lambda t, s: dict(z=P0["z"] + max(q, -.03), nod=s.get("nod", 0) + n, side=-r["roll"] * 90)); C(t); bpy.context.view_layer.update()
+        for h, a in (("L", 200), ("R", -20)): grab(p, h, car.wheel.matrix_world @ V((.185 * math.cos(rad(a)), .185 * math.sin(rad(a)), .03)), t)
     return upd
 
 
 @scene([(0.2, "m_hum", "m", -6), (0.95, "b_yawn", "b", -5)], [(0.0, "s_carslow", -14)])
 def car_m():
-    return _car(mom(), 1.6, [(0, dict(expr="neutral")), (.7, dict(expr="sleepy", tilt=10)), (1.0, dict(nod=14))], [(0, dict(expr="content"))], 0)
+    return _drive(mom(), 4.5, [(0, dict(expr="neutral", look=(-.5, 0))), (.7, dict(expr="sleepy", tilt=9)), (1.0, dict(nod=10))], [(0, dict(expr="content")), (.9, dict(expr="happy", look=(-.3, 0)))], steer=lambda t: .06 * sin(2.2 * t))
 
 
-@scene([(0.0, "d_yeehaw", "d", -4), (0.55, "b_scream2", "b", -5)], [(0.0, "s_carfast", -9)])
+@scene([(0.0, "d_yeehaw", "d", -4), (0.72, "b_scream2", "b", -5)], [(0.0, "s_carfast", -9), (0.62, "s_thump", -9)])
 def car_d():
-    return _car(dad(), 13, [(0, dict(expr="shock", **UP)), (.9, dict(expr="joy"))], [(0, dict(expr="joy", nod=-6)), (.9, dict(nod=8)), (1.4, dict(nod=-6))], .035)
+    """Dad takes the speed hump far too fast: nose up, everyone floats against the belts, then the springs settle."""
+    return _drive(dad(), 15.0, [(0, dict(expr="worried", look=(.2, 0), aL=(48, 14, 60), aR=(48, 14, 60))), (.6, dict(expr="shock")), (.66, dict()), (.86, dict(aL=(150, 14, 25), aR=(150, 14, 25), _e="out")), (1.3, dict(aL=(120, 16, 50), aR=(120, 16, 50))), (1.35, dict(expr="joy"))], [(0, dict(expr="joy")), (.62, dict(expr="shock")), (1.0, dict(expr="joy"))], hump_t=.6, steer=lambda t: .16 * sin(4.2 * t))
 
 
 def _swing(d, C, t2=None):
@@ -347,21 +349,29 @@ def _stand():
 
 @scene([(0.2, "m_one", "m", -5), (1.05, "b_aww2", "b", -5)], [(0.62, "s_plopsmall", -9)])
 def ice_m():
-    _stand(); b, p = buddy(), mom(); C = cam((0, -2.1, 1.2), (0, .5, .95), 29); co = cone("co"); co.scale = (1.35,) * 3; sc = scoop("sc", 0, .05); bk = [(0, dict(x=-.42, y=.45, rz=28, expr="joy", look=(.5, 0))), (.6, dict(look=(.2, -.5), expr="happy")), (.95, dict(expr="sad", nod=8))]; pk = [(0, dict(x=.44, y=.6, rz=-28, expr="happy", look=(-.5, -.3)))]; T = V((-.12, .12, .84))
+    _stand(); b, p = buddy(), mom(); C = cam((0, -2.0, 1.2), (.04, .5, 1.0), 31); co = PI.cone("co"); co.scale = (1.7,) * 3; sc = PI.scoop("sc", 1, .066); tl = PI.scooper("tl", .078)
+    bk = [(0, dict(x=-.44, y=.42, rz=8, expr="joy", look=(.5, 0))), (.6, dict(look=(.5, -.5), expr="happy")), (1.05, dict(expr="sad", nod=8, look=(.5, -.6)))]; pk = [(0, dict(x=.47, y=.63, rz=-25, expr="happy", look=(-.5, -.3)))]; T = V((-.12, .19, .86)); TOP = T + V((0, 0, .047))
     def upd(t):
-        act(b, bk, t); act(p, pk, t); C(t); co.location = T; H.reach(b, "R", T + V((0, .02, -.1))); H.reach(b, "L", T + V((-.05, .03, -.16)))
-        s0 = lerp((.28, .15, 1.2), T + V((.0, 0, .2)), ez(t, .05, .5)); sc.location = s0 if t < .55 else V((T.x, T.y, max(T.z + .035, s0.z - 4.9 * (t - .55) ** 2)))
-        if t < .95: H.reach(p, "L", s0 + V((.08, .03, .05)))
+        act(b, bk, t); act(p, pk, t); C(t); co.location = T; H.reach(b, "R", T + V((.02, -.085, -.12))); a = ez(t, .05, .5); up = ez(t, .72, 1.05)
+        s0 = lerp((.16, .12, 1.18), TOP + V((0, 0, .085)), a); q = s0 + V((.10, 0, -.02)) * up; tl.location = q + V((0, 0, .012)); tl.rotation_euler = (0, rad(-12 - 22 * up), rad(62)); bpy.context.view_layer.update(); grab(p, "L", tl.matrix_world @ V((.2, 0, .02)), t, None)
+        dz = 4.9 * max(0, t - .55) ** 2; z = max(TOP.z, s0.z - dz); ld = .55 + math.sqrt(.085 / 4.9); k = .10 * math.exp(-9 * (t - ld)) * math.cos(24 * (t - ld)) if t > ld else 0; sc.location = (s0.x, s0.y, z - .066 * k * .6); sc.scale = (1 + .6 * k, 1 + .6 * k, 1 - k); sc.rotation_euler = (0, 0, .6)
     return upd
 
 
-@scene([(0.0, "d_more", "d", -4), (0.65, "b_wow2", "b", -4)], [(0.32 + .11 * i, "s_plopsmall", -11) for i in range(0, 11, 2)])
+@scene([(0.0, "d_more", "d", -4), (0.65, "b_wow2", "b", -4)], [(0.32 + .13 * i, "s_plopsmall", -11) for i in range(0, 11, 2)])
 def ice_d():
-    _stand(); b, p = buddy(), dad(); C = cam((0, -2.2, 1.3), (0, .5, 1.05), 28, (0, -2.7, 1.6), (0, .5, 1.45), 1.7); co = cone("co"); co.scale = (1.5,) * 3; N = 12; S = [scoop(f"s{i}", i, .1) for i in range(N)]; bk = [(0, dict(x=-.44, y=.45, rz=26, expr="joy", look=(.5, 0))), (.6, dict(expr="shock", look=(.4, 1), nod=-8)), (1.4, dict(nod=-18))]; T = V((-.08, .08, .84)); pk = [(0, dict(x=.5, y=.62, rz=-28, expr="joy")), (1.3, dict(nod=-10))]
+    _stand(); b, p = buddy(), dad(); C = cam((0, -2.05, 1.3), (0, .5, 1.07), 29, (0, -2.7, 1.6), (0, .5, 1.46), 1.7); co = PI.cone("co"); co.scale = (1.8,) * 3; N, R = 11, .088; STEP = .118; S = [PI.scoop(f"s{i}", i, R * (1 - .012 * i), first=i == 0) for i in range(N)]; top = PI.topping("top", R * .88); tl = PI.scooper("tl", .096); tb = PI.tub("tb"); tb.scale = (1.25,) * 3
+    bk = [(0, dict(x=-.46, y=.42, rz=8, expr="joy", look=(.5, 0))), (.6, dict(expr="shock", look=(.4, 1), nod=-8)), (1.4, dict(nod=-16))]; T = V((-.13, .19, .84)); Z0 = T.z + .055; pk = [(0, dict(x=.52, y=.5, rz=-10, expr="joy", look=(-.4, -.3))), (1.3, dict(nod=-10, look=(-.5, .8)))]; PR, TF = .13, .22; TB = V((.60, .06, .86)); LAST = .1 + (N - 1) * PR
     def upd(t):
-        act(b, bk, t); act(p, pk, t); C(t); co.location = T; H.reach(b, "R", T + V((0, .02, -.12))); H.reach(b, "L", T + V((-.05, .03, -.18))); u = .5 + .5 * sin(2 * math.pi * t / .11 * .5); hd = V((.32, .15, 1.15 + .12 * u)); H.reach(p, "L", hd)
+        act(b, bk, t); act(p, pk, t); C(t); lean = lambda i: .0011 * i * i * sin(5.2 * t) * seg(t, .5, 1.3); co.location = T; H.reach(b, "R", T + V((.02, -.09, -.13))); tb.location = TB; H.reach(p, "R", TB + V((.2, .05, .1)))
+        c = ((t - .1) / PR) % 1 if t < LAST + .02 else 0; dip = .5 - .5 * math.cos(2 * math.pi * c); hd = lerp((.26, .10, 1.24), (.43, .06, 1.17), dip); hd = lerp(hd, (.30, .06, 1.12), ez(t, LAST + .06, LAST + .3)); tl.location = hd; tl.rotation_euler = (0, rad(-25 + 45 * dip), rad(62)); bpy.context.view_layer.update(); grab(p, "L", tl.matrix_world @ V((.22, 0, .02)), t)
         for i, o in enumerate(S):
-            t0 = .1 + i * .11; show(o, t >= t0); tz = T.z + .06 + i * .12; sw = .012 * i * sin(6 * t) * seg(t, .5, 1.2); o.location = arc(hd if t < t0 else (.32, .15, 1.25), (T.x + sw, T.y, tz), t, t0, .24)
+            t0 = .1 + i * PR; show(o, t >= t0 - .03); E = V((T.x + lean(i), T.y, Z0 + i * STEP * (1 - .006 * i))); o.location = hd + V((0, 0, -.02)) if t < t0 else arc((.26, .10, 1.24), E, t, t0, TF); u = t - t0 - TF; k = .16 * math.exp(-10 * u) * math.cos(26 * u) if u > 0 else 0
+            if u > 0: o.location = E - V((0, 0, .5 * k * R))
+            o.scale = (1 + .5 * k, 1 + .5 * k, 1 - k); o.rotation_euler = (0, 3.2 * max(0, 1 - seg(t, t0, t0 + TF)) if t >= t0 else 0, i * 1.9)
+        for q in range(5):   # the melt only starts running once the first scoop sits on the cone
+            for h in range(7): bpy.data.objects[f"s0d{q}{h}"].scale = (max(.001, ez(t, .38 + .13 * h, .52 + .13 * h)),) * 3
+        L = S[-1]; top.location = L.location; top.rotation_euler = L.rotation_euler; top.scale = L.scale; show(top, t >= LAST - .03)
     return upd
 
 
