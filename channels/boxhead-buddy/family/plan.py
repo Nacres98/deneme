@@ -22,7 +22,7 @@ KP, FM, WK = "If kids were the parents", "Before mom gets home", "When I was a k
 IN, OUT = "When mom is home", "When mom leaves"
 STORIES = {
     "13-kids-are-parents": [("kp_store", 2.6, KP), ("kp_broc", 2.5, KP), ("kp_work", 2.5, KP), ("kp_bed", 2.0, KP), ("kp_game", 2.2, KP), ("kp_end", 2.8, KP)],
-    "14-five-minutes": [("fm_call", 2.0, FM, 300, 299), ("fm_run", 1.6, FM, 252, 236), ("fm_throw", 2.1, FM, 171, 118), ("fm_push", 1.9, FM, 34, 7), ("fm_pose", 2.7, FM, 2, 0), ("fm_burst", 3.2, FM, 0, 0)],
+    "14-five-minutes": [("fm_call", 2.0, FM, 300.9, 298), ("fm_run", 1.6, FM, 252, 236), ("fm_throw", 2.1, FM, 171, 118), ("fm_push", 1.9, FM, 34, 7), ("fm_pose", 2.7, FM, 2, 0), ("fm_burst", 3.2, FM, 0, 0)],
     "15-mom-leaves": [("ml_dinner_m", 1.6, IN), ("ml_dinner_d", 2.1, OUT), ("ml_book_m", 1.8, IN), ("ml_slide_d", 1.9, OUT), ("ml_night_m", 1.6, IN), ("ml_jump_d", 1.9, OUT), ("ml_end", 3.2, OUT)],
     "16-was-a-kid": [("wk_fridge", 2.7, WK), ("wk_rain", 2.5, WK), ("wk_tiles", 2.6, WK), ("wk_fort", 2.2, WK), ("wk_car", 2.3, WK), ("wk_carry", 2.6, WK)],
 }
