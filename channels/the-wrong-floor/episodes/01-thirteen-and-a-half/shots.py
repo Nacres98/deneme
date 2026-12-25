@@ -132,7 +132,7 @@ class Film:
     RED = dict(top=1.6, key=2.4, fill=3.2, rim=3, red=10, red2=3.0, lamp=.15, panel=.5)
 
     def s09(s, t):
-        s.lift.wallset(("front", "panel", "right")); s.lift.lights(**{**s.RED, "fill": 11, "key": 6, "top": 3}); m = t * 7.4; hit = abs(math.sin(m)); tg = V3(.80, -.965, 1.32 - .355 - .1 + .0) + V3(.05 * math.sin(m * .5), 0, .06 + .05 * math.sin(m * .33)); s.lift.press("L", hit > .6, 1.5 * (hit < .5))
+        s.lift.wallset(("front", "panel", "right")); s.lift.lights(**{**s.RED, "fill": 26, "key": 8, "top": 4, "pt": 5}); m = t * 7.4; hit = abs(math.sin(m)); tg = V3(.80, -.965, 1.32 - .355 - .1 + .0) + V3(.05 * math.sin(m * .5), 0, .06 + .05 * math.sin(m * .33)); s.lift.press("L", hit > .6, 1.5 * (hit < .5))
         s.act("zoe", (.44, -.36, 0), 30, look=mix((.8, -1.0, 1.05), (.1, .0, 1.5), S(t, 1.05, 1.25) - S(t, 1.75, 1.95)), face=dict(brow=(.35, .55), lid=(8, -4), say=1.25), lean=-13, crouch=.03, hands={"R": (tg + V3(-.03, .155 + .07 * hit, .02), (.05, -1, -.12), (0, .1, -1), "point", (-.6, .4, -1)), "L": ((.96, -.62, 1.42), (.2, -.5, 1), (1, -.2, 0), "splay", (.4, .6, -1))}, tremble=.5, roll=2 * math.sin(m))
         s.act("max", (-.22, .12, 0), 25, look=(.45, -.6, 1.5), face=dict(brow=(.9, -.8), lid=(6, -4), open=.08), tremble=.5); s.pick((.20, .74, 0), 0, look=(.5, -.8, 1.4), face=dict(brow=(.8, -.8), lid=(6, 0)), dz=.04)
         s.camera(mix((.74, -1.72, 1.34), (.70, -1.60, 1.35), S(t, 0, 2.6)), (.27, -.25, 1.40), 36, focus=(.46, -.55, 1.5), f=2.8, shake=.012, t=t)
@@ -155,7 +155,7 @@ class Film:
         s.pick((0, .66, 0), 0, look=mix(up, (0, -1.9, 1.35), S(t, 3.55, 3.8)), face={**F, "brow": (1, -1), "open": .10 * S(t, 3.6, 3.9)}, dz=.06, tremble=.9, shrug=.8); s.camera(mix((0, -1.85, .66), (0, -1.62, .72), S(t, 0, 4.4)), (0, .5, 1.36), 33, focus=(0, .3, 1.5), f=3.5, shake=.004, t=t)
 
     def s14(s, t):   # sudden stop, silence, ding; a line of light climbs the faces
-        j = math.exp(-t * 4.5) * (t > .05); k = S(t, .9, 2.0); L = S(t, 3.0, 4.6); s.lift.wallset(("front",)); s.lift.lights(top=1.4 + 3.5 * k, key=2 + 2 * k, fill=3, red=9 * (1 - k), red2=2 * (1 - k), lamp=.15 + .5 * k, rim=3, slit=30 * L); s.lift.show("13½"); d = (0, -1.2, 1.35)
+        j = math.exp(-t * 4.5) * (t > .05); k = S(t, .9, 2.0); L = S(t, 3.0, 4.6); s.lift.wallset(("front",)); s.lift.lights(top=1.4 + 3.5 * k, key=2 + 2 * k, fill=3, red=9 * (1 - k), red2=2 * (1 - k), lamp=.15 + .5 * k, rim=3, slit=6 * L); s.lift.show("13½"); d = (0, -1.2, 1.35)
         F = dict(brow=(.75, -.6), lid=(6, -4)); s.act("max", (-.40, .22, 0), 8, look=mix((-.1, -1, 1.9), d, S(t, 1.2, 1.5)), face={**F, "open": .10 * L}, crouch=.05 * j, lean=-7 * j); s.act("zoe", (.38, .20, 0), -8, look=mix((.1, -1, 1.9), d, S(t, 1.3, 1.6)), face={**F, "brow": (.4, .1), "squint": .4 * L}, crouch=.06 * j, lean=-6 * j)
         s.pick((0, .62, 0), 0, look=mix((0, -1, 2.0), d, S(t, 1.45, 1.8)), face={**F, "brow": (.9, -.9)}, crouch=.05 * j, lean=-5 * j, dz=.04); s.camera(mix((0, -2.05, 1.42), (0, -1.78, 1.46), S(t, .6, 5.0)), (0, .3, 1.42), 44, focus=(0, .1, 1.5), f=3.2, shake=.05 * j, t=t)
 
