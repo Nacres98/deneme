@@ -21,7 +21,6 @@ OUT = set("carry car swing see fish pool castle bury ice bike hoop bat goal snow
 
 
 def overlay(im, s, i, n, draw):
-    if s["id"][:-2] in OUT:   # sunny grade for the outdoor beats
-        k = 1.06 if s["id"].startswith("snow") else 1.17
-        im.paste(ImageEnhance.Color(ImageEnhance.Brightness(im.convert("RGB")).enhance(k)).enhance(1.14))
+    k = 1.05 if s["id"].startswith("snow") or s["id"][:-2] not in OUT else 1.17   # sunny grade outdoors, a light one indoors
+    im.paste(ImageEnhance.Color(ImageEnhance.Brightness(im.convert("RGB")).enhance(k)).enhance(1.14))
     draw.caption(im, "When I'm with mom" if s["id"].endswith("_m") else "When I'm with dad", y=250, size=92)
