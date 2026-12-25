@@ -13,6 +13,7 @@ for a in A:
     if a.startswith("--"): break
     names.append(a)
 still = opt("--still", None); pct = int(opt("--pct", 50)); smp = int(opt("--samples", 6)); F.AUD = str(HERE / "audio" / "gen")
+PK, PN = map(int, opt('--part', '0/1').split('/'))   # --part k/n: every n-th frame, for several workers on one beat
 dur = {i: d for s in [*plan.VIDEOS, *plan.STORIES] for i, d in plan.shots(s)}
 for n in names:
     try:
@@ -21,7 +22,7 @@ for n in names:
         ts = [float(x) for x in still.split(",")] if still else [i / 30 for i in range(round(dur[n] * 30))]
         for i, t in enumerate(ts):
             f = out / (f"t{t:.2f}.png" if still else f"f{i:04d}.png")
-            if not still and f.exists(): continue
+            if not still and (f.exists() or i % PN != PK): continue
             t0 = time.time(); upd(t); u = time.time() - t0; sc.render.filepath = str(f); bpy.ops.render.render(write_still=True); print(f"[{n}] {i + 1}/{len(ts)} upd {u:.1f}s total {time.time() - t0:.1f}s", flush=True)
     except Exception:
         traceback.print_exc(); print("FAILED", n, flush=True)

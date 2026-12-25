@@ -444,7 +444,7 @@ def wk_car():
 @scene([(0.0, "b_snorefake", "b", -6), (1.32, "b_hehe2", "b", -2)], [(0.0, "s_steps2", -16)])
 def wk_carry():
     """...so Dad carries you in. (Dad knows.)"""
-    outdoor("park", trees=False); w = house(.0, 3.6); PH.nightify(.15, .20); w.data.materials.clear(); w.data.materials.append(mat("warmw", (255, 214, 130), .5, emit=2.2)); b, p = buddy(), dad(); C = cam((0, -2.35, 1.5), (0, .5, 1.22), 28, (0, -1.95, 1.5), (0, .35, 1.3), 2.4); K.area((-1.2, -2.0, 2.6), (0, .4, 1.2), 95, 1.4, (255, 224, 180)); K.area((1.5, 2.6, 2.4), (0, .6, 1.4), 60, 1.0, (255, 196, 120)); rnd = random.Random(8)
+    outdoor("park", trees=False); w = house(.0, 3.6); PH.nightify(.15, .20); w.data.materials.clear(); w.data.materials.append(mat("warmw", (255, 214, 130), .5, emit=2.2)); b, p = buddy(), dad(); C = cam((-.05, -2.45, 1.5), (-.05, .5, 1.22), 28, (-.06, -2.85, 1.5), (-.06, .2, 1.2), 2.6); K.area((-1.2, -2.0, 2.6), (0, .4, 1.2), 95, 1.4, (255, 224, 180)); K.area((1.5, 2.6, 2.4), (0, .6, 1.4), 60, 1.0, (255, 196, 120)); rnd = random.Random(8)
     for i in range(26): sphere(f"star{i}", .09, mat("starm", (255, 250, 225), .5, emit=3), None, (rnd.uniform(-14, 14), 40, rnd.uniform(12, 30)), sub=1)
     cyl("pathw", 1.1, 1.1, .02, mat("pathm", (226, 206, 170), .9), None, (0, .6, 0), seg=40); e = lie(b, 0, 0, 0, 90); mv = b.lie; bk = [(0, dict(e, expr="sleepy", turn=-58, nod=10, aL=(6, 0, 0), aR=(50, -10, 60), lL=(52, 62), lR=(46, 58))), (1.25, dict(expr="smug", look=(.3, 0))), (1.32, dict(expr="joy")), (2.1, dict(expr="content"))]; pk = [(0, dict(x=.06, rz=0, expr="content", nod=8)), (1.7, dict(expr="lucky", look=(-.3, -.3), nod=4, tilt=-5))]
     def upd(t):
