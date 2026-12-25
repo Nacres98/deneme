@@ -143,11 +143,11 @@ class Head:
         for _ in range(12): p = d * t[..., None]; f = (np.abs(p[..., 0] / (s.a * s.width(p[..., 2]))) ** s.N + np.abs(p[..., 1] / s.b) ** s.N + np.abs(p[..., 2] / s.c) ** s.N) ** (1 / s.N); t = t / f
         p = d * (t + off)[..., None]; k = sm(-d[..., 1], .1, .5); p[..., 1] -= k * s.bumps(p[..., 0], p[..., 2]); return p
 
-    def set(s, open=0.0, wide=1.0, smile=0.0, round=0.0, skew=0.0, press=0.0, blink=0.0, lid=(0, 0), look=(0, 0), brow=(0, 0), browl=0.0, squint=0.0, puff=0.0):
+    def set(s, open=0.0, wide=1.0, smile=0.0, round=0.0, skew=0.0, press=0.0, blink=0.0, lid=(0, 0), look=(0, 0), brow=(0, 0), browl=0.0, squint=0.0, puff=0.0, blank=0.0):
         """open 0..1, wide .6..1.3, smile -1..1, round 0..1; brow=(raise -1..1, anger -1 sad..1 angry), browl = extra raise of the left brow."""
-        W = .031 * wide * (1 - .42 * round) * s.a / .105; O = .036 * open; A = np.linspace(0, 2 * np.pi, s.NA, endpoint=False); c, n = np.cos(A), np.sin(A)
+        W = .031 * wide * (1 - .42 * round) * s.a / .105 * max(.02, 1 - blank); O = .036 * open * (1 - blank); LC = s.lipc * (1 - blank) + s.skin * blank; A = np.linspace(0, 2 * np.pi, s.NA, endpoint=False); c, n = np.cos(A), np.sin(A)
         cs = np.abs(c) ** (1.0 if open > .1 else 1.0) * np.sign(c); arch = np.abs(n) ** .85
-        zc = smile * .013 * (np.abs(cs) ** 2 - .25) + skew * .006 * cs
+        smile, skew = smile * (1 - blank), skew * (1 - blank); zc = smile * .013 * (np.abs(cs) ** 2 - .25) + skew * .006 * cs
         up = np.where(n > 0, arch * (O * .32 + .0008), -arch * (O * .85 + .0008)); lx, lz = W * cs, up + zc
         R0 = float(-s.front(0, s.zm)); R0 = math.hypot(R0, s.zm); m = unit(V(0, s.front(0, s.zm), s.zm)); ex = V(1, 0, 0); ez = np.cross(ex, m) * -1; ez = ez if ez[2] > 0 else -ez
         lip = np.stack([lx, lz], -1) / R0; TH = 1.15; circ = np.stack([np.cos(A), np.sin(A)], -1); rows, cols = [], []; K1 = 30
@@ -158,10 +158,10 @@ class Head:
             elif i < K1: u = (i / (K1 - 1)) ** 1.7; T = lip * (1 - u) + circ * TH * u; dep = 0
             else: u = (i - K1 + 1) / (s.NR - K1); T = circ * (TH + (np.pi - .004 - TH) * u); dep = 0
             th = np.linalg.norm(T, axis=-1); e = T / (th[:, None] + 1e-9); d = np.cos(th)[:, None] * m + np.sin(th)[:, None] * (e[:, :1] * ex + e[:, 1:] * ez); p = s.shell(d)
-            if i < 0: p[:, 1] += dep; col = np.where(np.array([dep > .008])[..., None], V(.05, .008, .008), s.lipc * .75) * np.ones((s.NA, 3))
+            if i < 0: p[:, 1] += dep; col = np.where(np.array([dep > .008])[..., None], V(.05, .008, .008), LC * .75) * np.ones((s.NA, 3))
             else:
-                dist = np.linalg.norm((T - lip) * R0, axis=-1); lb = np.exp(-(dist / .0058) ** 2) * (dist > 0 if i else 1); p[:, 1] -= .0034 * np.sin(np.pi * np.clip(dist / .011, 0, 1)) + round * .008 * np.exp(-(dist / .014) ** 2)
-                f = np.exp(-(dist / .006) ** 2)[:, None] * (.55 + .45 * (n[:, None] < 0)); col = s.skin * (1 - f) + s.lipc * f
+                dist = np.linalg.norm((T - lip) * R0, axis=-1); lb = np.exp(-(dist / .0058) ** 2) * (dist > 0 if i else 1); p[:, 1] -= .0034 * (1 - blank) * np.sin(np.pi * np.clip(dist / .011, 0, 1)) + round * .008 * np.exp(-(dist / .014) ** 2)
+                f = np.exp(-(dist / .006) ** 2)[:, None] * (.55 + .45 * (n[:, None] < 0)); col = s.skin * (1 - f) + LC * f
                 ck = s.blush * sum(np.exp(-((p[:, 0] - sd * s.ex * 1.3) / .024) ** 2 - ((p[:, 2] + .028) / .02) ** 2) for sd in (-1, 1)) * (p[:, 1] < 0); col = col * (1 - ck[:, None] * V(.03, .32, .28))
                 p[:, 1] -= (smile > 0) * smile * .004 * sum(np.exp(-((p[:, 0] - sd * .05) / .016) ** 2 - ((p[:, 2] + .035) / .018) ** 2) for sd in (-1, 1)) * (p[:, 1] < 0)
             low = sm(-(p[:, 2] - s.zm - zc * 0), -.004, .02) * sm(-p[:, 1], -.02, .05); p[:, 2] -= jaw * low * (0 if i < 0 else 1) * sm(np.linalg.norm(T, axis=-1), .1, .55) if i >= 0 else 0

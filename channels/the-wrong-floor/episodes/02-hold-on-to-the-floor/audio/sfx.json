@@ -1,0 +1,62 @@
+{
+ "fallwind": {
+  "text": "wind rushing past while falling fast inside a huge hall, building intensity",
+  "dur": 4,
+  "infl": 0.6
+ },
+ "freeze": {
+  "text": "sudden magical stop, reversed whoosh cutting to total silence with a soft glassy shimmer",
+  "dur": 2,
+  "infl": 0.6
+ },
+ "thud": {
+  "text": "three people dropping a short distance onto a thick carpet, soft heavy thuds",
+  "dur": 1.5,
+  "infl": 0.7
+ },
+ "boxland": {
+  "text": "cardboard pizza box landing flat in hands, light clap",
+  "dur": 0.8,
+  "infl": 0.7
+ },
+ "steps": {
+  "text": "a large group of people in dress shoes stepping in unison then stopping at once, marble hall, echo",
+  "dur": 2.5,
+  "infl": 0.7
+ },
+ "shuffle": {
+  "text": "crowd in dress shoes slowly stepping aside on a marble floor, soft fabric, echoing hall",
+  "dur": 3,
+  "infl": 0.6
+ },
+ "bell": {
+  "text": "antique hotel reception desk bell, one clear ding, big hall reverb",
+  "dur": 2.5,
+  "infl": 0.7
+ },
+ "book": {
+  "text": "large old leather book opening by itself, heavy pages turning, dust",
+  "dur": 2,
+  "infl": 0.7
+ },
+ "pen": {
+  "text": "fountain pen nib scratching quickly on thick paper, close up, writing a signature",
+  "dur": 3,
+  "infl": 0.75
+ },
+ "lampon": {
+  "text": "old picture light switching on with a click and low electric hum",
+  "dur": 1.5,
+  "infl": 0.7
+ },
+ "bow": {
+  "text": "crowd of people bowing together, heavy fabric rustle, one deep breath",
+  "dur": 2,
+  "infl": 0.6
+ },
+ "dread": {
+  "text": "dark orchestral reveal hit, low brass and choir, chilling, long tail",
+  "dur": 4,
+  "infl": 0.6
+ }
+}
