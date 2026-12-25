@@ -27,7 +27,7 @@ SHOTS = [(a, q(b), c, d) for a, b, c, d in [
     ("19", 2.2, [(.75, "e5", 1)], [(.35, "boom", -5), (0, "ball", -26)]),
     ("20", 1.2, [], [(.1, "riser", -9), (.25, "float", -10), (.3, "creak", -12)]),
     ("21", 1.5, [(.0, "a2", -3), (.10, "a3", -5), (.05, "a4", -1)], [(.1, "whoosh", -6)]),
-    ("end", 1.6, [], [(0, "boom", -2)]),
+    ("end", 1.6, [], [(0, "boom", -6)]),
 ]]
 START, _t = {}, 0.0
 for _x in SHOTS: START[_x[0]] = _t; _t += _x[1]
@@ -47,4 +47,4 @@ COVER = ("19", 40)
 def titles(im, sid, t, text):
     if sid == "end":
         a = min(1, max(0, (t - .12) / .15)); text(im, "THE WRONG FLOOR", 900, 128, (255, 196, 96), a, 6, glow=True); b = min(1, max(0, (t - .5) / .2)); text(im, "EPISODE 2: HOLD ON TO THE FLOOR", 1010, 58, (240, 236, 228), b, 4)
-    if sid == "01" and t < 2.6: a = min(1, max(0, (2.6 - t) / .3)); text(im, "THE WRONG FLOOR", 300, 62, (255, 224, 170), a * .95, 8, glow=True); text(im, "EPISODE 1", 360, 40, (255, 255, 255), a * .85, 8)
+    if sid == "01" and t < 2.6: a = min(1, max(0, (2.6 - t) / .3)); text(im, "THE WRONG FLOOR", 640, 84, (255, 224, 170), a * .95, 8, glow=True); text(im, "EPISODE 1", 704, 48, (255, 255, 255), a * .85, 8)
