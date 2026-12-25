@@ -542,5 +542,157 @@
  "s_click": {
   "text": "Plastic toy brick clicking into place, one clean cartoon foley sound, close, no hiss, no voices, no music",
   "dur": 0.5
+ },
+ "d_candy": {
+  "text": "Goofy cheerful cartoon dad character with a deep voice whining and crying like a toddler \"I want candy!\", animated adult man voice, clear speech, close dry studio recording, no music, no background",
+  "dur": 1.6
+ },
+ "b_nono": {
+  "text": "Cute cartoon little boy character, bossy and strict like a parent \"No means no!\", playful animated voice, close dry studio recording, no music, no background",
+  "dur": 1.4
+ },
+ "b_airplane": {
+  "text": "Cute cartoon little boy character, playing airplane \"Vroom! Open up!\", playful animated voice, close dry studio recording, no music, no background",
+  "dur": 1.7
+ },
+ "m_yucky": {
+  "text": "Warm gentle cartoon mom character pouting like a toddler \"No! Yucky!\", animated adult woman voice, clear speech, close dry studio recording, no music, no background",
+  "dur": 1.4
+ },
+ "b_disap": {
+  "text": "Cute cartoon little boy character, strict and serious like a parent \"Very disappointed!\", playful animated voice, close dry studio recording, no music, no background",
+  "dur": 1.5
+ },
+ "d_sorry": {
+  "text": "Goofy cheerful cartoon dad character with a deep voice sheepishly mumbling \"Sorry...\", animated adult man voice, clear speech, close dry studio recording, no music, no background",
+  "dur": 1.1
+ },
+ "b_bedtime": {
+  "text": "Cute cartoon little boy character, strict like a parent \"Hey! Go to bed!\", playful animated voice, close dry studio recording, no music, no background",
+  "dur": 1.5
+ },
+ "m_aww": {
+  "text": "Warm gentle cartoon mom character melting with love \"Aww...\", animated adult woman voice, clear speech, close dry studio recording, no music, no background",
+  "dur": 1.0
+ },
+ "d_momcoming": {
+  "text": "Goofy cheerful cartoon dad character with a deep voice panicking \"Mom's coming!\", animated adult man voice, clear speech, close dry studio recording, no music, no background",
+  "dur": 1.3
+ },
+ "d_hurry": {
+  "text": "Goofy cheerful cartoon dad character with a deep voice panicking \"Hurry! Hurry!\", animated adult man voice, clear speech, close dry studio recording, no music, no background",
+  "dur": 1.3
+ },
+ "m_clean": {
+  "text": "Warm gentle cartoon mom character delighted and impressed \"Wow! So clean!\", animated adult woman voice, clear speech, close dry studio recording, no music, no background",
+  "dur": 1.7
+ },
+ "d_veggies": {
+  "text": "Goofy cheerful cartoon dad character with a deep voice politely saying \"Veggies first!\", animated adult man voice, clear speech, close dry studio recording, no music, no background",
+  "dur": 1.4
+ },
+ "d_dinner": {
+  "text": "Goofy cheerful cartoon dad character with a deep voice mischievously shouting \"Dinner time!\", animated adult man voice, clear speech, close dry studio recording, no music, no background",
+  "dur": 1.3
+ },
+ "d_once": {
+  "text": "Goofy cheerful cartoon dad character with a deep voice softly reading a book \"Once upon a time...\", animated adult man voice, clear speech, close dry studio recording, no music, no background",
+  "dur": 1.7
+ },
+ "d_night": {
+  "text": "Goofy cheerful cartoon dad character with a deep voice softly saying \"Good night!\", animated adult man voice, clear speech, close dry studio recording, no music, no background",
+  "dur": 1.2
+ },
+ "m_keys": {
+  "text": "Warm gentle cartoon mom character cheerfully saying \"I forgot my keys!\", animated adult woman voice, clear speech, close dry studio recording, no music, no background",
+  "dur": 1.6
+ },
+ "b_gotcha": {
+  "text": "Cute cartoon little boy character, triumphant \"Gotcha!\", playful animated voice, close dry studio recording, no music, no background",
+  "dur": 1.0
+ },
+ "b_gogo": {
+  "text": "Cute cartoon little boy character, cheering on a race \"Go! Go! Go!\", playful animated voice, close dry studio recording, no music, no background",
+  "dur": 1.4
+ },
+ "b_iwon": {
+  "text": "Cute cartoon little boy character, overjoyed \"Yes! I won!\", playful animated voice, close dry studio recording, no music, no background",
+  "dur": 1.4
+ },
+ "d_home": {
+  "text": "Goofy cheerful cartoon dad character with a deep voice softly saying \"We're home!\", animated adult man voice, clear speech, close dry studio recording, no music, no background",
+  "dur": 1.2
+ },
+ "b_snorefake": {
+  "text": "Cute cartoon little boy character, pretending to sleep, small fake cute snore \"honk shoo\", playful animated voice, close dry studio recording, no music, no background",
+  "dur": 1.3
+ },
+ "d_panic": {
+  "text": "Goofy cheerful cartoon dad character with a deep voice screaming in panic \"Aaaah!\", animated adult man voice, clear speech, close dry studio recording, no music, no background",
+  "dur": 1.3
+ },
+ "d_strain": {
+  "text": "Goofy cheerful cartoon dad character with a deep voice straining very hard to push a heavy door, \"Nnnngh!\", animated adult man voice, clear speech, close dry studio recording, no music, no background",
+  "dur": 1.4
+ },
+ "m_gasp": {
+  "text": "Warm gentle cartoon mom character one shocked gasp, animated adult woman voice, clear speech, close dry studio recording, no music, no background",
+  "dur": 0.7
+ },
+ "d_gulp": {
+  "text": "Goofy cheerful cartoon dad character with a deep voice one nervous loud gulp, animated adult man voice, clear speech, close dry studio recording, no music, no background",
+  "dur": 0.6
+ },
+ "m_giggle": {
+  "text": "Warm gentle cartoon mom character quietly giggling, trying to stay silent, animated adult woman voice, clear speech, close dry studio recording, no music, no background",
+  "dur": 1.1
+ },
+ "s_buzz": {
+  "text": "Phone vibrating on a wooden table, two short buzzes, single clean sound effect, close recording, no music, no voices",
+  "dur": 1.0
+ },
+ "s_burst": {
+  "text": "Wooden closet doors bursting open with a big wooden bang, single clean sound effect, close recording, no music, no voices",
+  "dur": 0.9
+ },
+ "s_tumble": {
+  "text": "Many soft toys, wooden blocks and balls tumbling out onto a wooden floor, tapering off, single clean sound effect, close recording, no music, no voices",
+  "dur": 2.0
+ },
+ "s_dooropen": {
+  "text": "House front door opening with a soft handle click, single clean sound effect, close recording, no music, no voices",
+  "dur": 0.8
+ },
+ "s_fridge": {
+  "text": "Refrigerator door opening with a soft rubber seal pop, single clean sound effect, close recording, no music, no voices",
+  "dur": 0.7
+ },
+ "s_fridgeshut": {
+  "text": "Refrigerator door gently closing, soft thud, single clean sound effect, close recording, no music, no voices",
+  "dur": 0.6
+ },
+ "s_rainwin": {
+  "text": "Soft light rain pattering on a car window, gentle, single clean sound effect, close recording, no music, no voices",
+  "dur": 2.4
+ },
+ "s_stairs": {
+  "text": "A cushion sliding fast down carpeted stairs, quick soft bumps, single clean sound effect, close recording, no music, no voices",
+  "dur": 1.8
+ },
+ "s_spring": {
+  "text": "Bouncy bed mattress springs, two bounces, single clean sound effect, close recording, no music, no voices",
+  "dur": 1.4
+ },
+ "s_kick": {
+  "text": "Sneakers kicking a floor quickly in a tantrum, soft thuds, single clean sound effect, close recording, no music, no voices",
+  "dur": 1.2
+ },
+ "s_toss": {
+  "text": "Toys being thrown into a wooden closet, quick clatter, single clean sound effect, close recording, no music, no voices",
+  "dur": 1.4
+ },
+ "s_pat": {
+  "text": "One soft sneaker hop landing on a stone tile, single clean sound effect, close recording, no music, no voices",
+  "dur": 0.5
  }
 }

@@ -7,14 +7,16 @@ from PIL import ImageEnhance
 import plan
 
 EV = {}
-for n in ast.parse(Path(__file__).with_name("scenes.py").read_text()).body:
+for n in [x for f in ("scenes.py", "scenes2.py") for x in ast.parse(Path(__file__).with_name(f).read_text()).body]:
     if isinstance(n, ast.FunctionDef) and n.decorator_list and getattr(n.decorator_list[0], "func", None) is not None:
         a = [eval(compile(ast.Expression(x), "scenes", "eval")) for x in n.decorator_list[0].args]   # our own literals
         EV[n.name] = (a[0], a[1] if len(a) > 1 else [])
 
 
 def shots(slug):
-    return [dict(id=i, dur=d, sub=None, ev=EV[i][0], sfx=EV[i][1]) for i, d in plan.shots(slug)]
+    r = [dict(id=i, dur=d, sub=None, ev=EV[i][0], sfx=EV[i][1]) for i, d in plan.shots(slug)]
+    for q, b in zip(r, plan.STORIES.get(slug, [])): q["cap"] = b[2]; q["clock"] = b[3:]
+    return r
 
 
 OUT = set("carry car swing see fish pool castle bury ice bike hoop bat goal snow".split())
@@ -24,3 +26,18 @@ def overlay(im, s, i, n, draw):
     k = 1.05 if s["id"].startswith("snow") or s["id"][:-2] not in OUT else 1.17   # sunny grade outdoors, a light one indoors
     im.paste(ImageEnhance.Color(ImageEnhance.Brightness(im.convert("RGB")).enhance(k)).enhance(1.14))
     draw.caption(im, "When I'm with mom" if s["id"].endswith("_m") else "When I'm with dad", y=250, size=92)
+
+
+def clock(im, sec, draw, zero):
+    """Countdown under the caption: white, red in the last minute, green at 00:00."""
+    from PIL import ImageDraw
+    col = (120, 235, 120) if zero else ((255, 90, 80) if sec < 60 else (255, 255, 255)); d = ImageDraw.Draw(im); f = draw.F(118); t = f"{int(sec) // 60:02d}:{int(sec) % 60:02d}"; w = f.getlength("00:00") / 2 + 44
+    d.rounded_rectangle((540 - w, 318, 540 + w, 468), 40, fill=(28, 30, 38), outline=(255, 255, 255), width=7); d.text((540, 394), t, font=f, fill=col, anchor="mm")
+
+
+def story(im, s, i, n, draw):
+    """Overlay for the stories: grade, caption line, optional countdown."""
+    k = 1.12 if s["id"] in ("wk_tiles", "wk_carry", "wk_car", "kp_game") else 1.05
+    im.paste(ImageEnhance.Color(ImageEnhance.Brightness(im.convert("RGB")).enhance(k)).enhance(1.14)); draw.caption(im, s["cap"], y=250, size=88)
+    if s["clock"]:
+        a, b = s["clock"]; v = a + (b - a) * min(1, i / (n - 1)) if s["id"] != "fm_pose" else max(0, a - i / 10); clock(im, v + (.999 if v > 0 and s["id"] == "fm_pose" else 0), draw, v <= 0)
