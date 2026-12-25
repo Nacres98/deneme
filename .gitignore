@@ -41,3 +41,7 @@ channels/_archive/*/voice_previews/*.mp3
 channels/_archive/*/*/*/audio/*/cb_job.json
 channels/*/shorts/*/build/frames/
 channels/boxhead-buddy/family/build/
+channels/the-wrong-floor/tests/
+channels/the-wrong-floor/episodes/*/build/
+channels/the-wrong-floor/episodes/*/audio/**/*.wav
+channels/the-wrong-floor/episodes/*/audio/vo/*.mp3
