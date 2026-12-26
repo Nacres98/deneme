@@ -65,7 +65,7 @@ def tiles(m, c, w=.2, h=.1, grout=(150, 146, 140), rough=.18):
     t = T(m); br = t.n("TexBrick", offset=.5); x = br.inputs; x["Scale"].default_value = 1; x["Brick Width"].default_value = w; x["Row Height"].default_value = h; x["Mortar Size"].default_value = .003; x["Color1"].default_value = lin(c); x["Color2"].default_value = lin(tuple(int(v * .93) for v in c)); x["Mortar"].default_value = lin(grout); t.l(t.map(rot=(1.5708, 0, 0)), x["Vector"]); t.out(br.outputs[0], rough); inv = t.n("Invert"); t.l(br.outputs["Fac"], inv.inputs[1]); t.bump(inv.outputs[0], .5, .004)
 
 
-TEX = HERE / "build" / "tex"   # CC0 downloads from polyhaven.com (see build/tex/get.py)
+TEX = HERE / "build" / "tex"   # CC0 downloads from polyhaven.com (get_assets.py)
 
 
 def photo(m, name, size=1.0, tint=None, rot=(0, 0, 0), nk=.8, rk=1.0, keep=.0):
@@ -93,15 +93,16 @@ def model(name, loc, scale=1.0, rz=0.0, only=None):
 
 RULES = {"flw": lambda m: photo(m, "laminate_floor_02", 2.0, rk=.8), "wlm": lambda m: photo(m, "white_plaster_02", 2.2, (206, 190, 164), nk=.5), "rugb": lambda m: photo(m, "wool_boucle", .5, (90, 110, 140)), "rugc": lambda m: photo(m, "wool_boucle", .5, (250, 240, 222)),
          "couch_m": lambda m: photo(m, "rough_linen", .28, (104, 122, 132), nk=1.6), "couch_d": lambda m: photo(m, "rough_linen", .28, (88, 106, 116), nk=1.6), "couch_pil": lambda m: photo(m, "rough_linen", .4, (232, 170, 60)), "curt": lambda m: photo(m, "rough_linen", .6, (238, 226, 204)),
-         "picf": lambda m: photo(m, "walnut_veneer_02", .8), "lk_wood": lambda m: photo(m, "walnut_veneer_02", 1.0), "card": lambda m: wood(m, (168, 124, 80), (190, 146, 98), (3, 3, 30), .9), "teddy": lambda m: carpet(m, (176, 112, 62)),
+         "picf": lambda m: photo(m, "walnut_veneer_02", .8), "lk_wood": lambda m: photo(m, "walnut_veneer_02", 1.0), "card": lambda m: wood(m, (168, 124, 80), (190, 146, 98), (3, 3, 30), .9), "teddy": lambda m: carpet(m, (216, 156, 100)),
+         "wrd": lambda m: photo(m, "oak_veneer_01", 1.1), "wrd2": lambda m: photo(m, "oak_veneer_01", .9), "wrdin": lambda m: photo(m, "walnut_veneer_02", 1.0),
          "kfloort": lambda m: photo(m, "laminate_floor_02", 2.0), "kwall": lambda m: photo(m, "white_plaster_02", 2.2, (214, 196, 164), nk=.5), "ksplash": lambda m: tiles(m, (236, 234, 228)), "kcab": lambda m: photo(m, "oak_veneer_01", 1.1), "kcab2": lambda m: photo(m, "oak_veneer_01", 1.1), "ktop": lambda m: photo(m, "marble_01", 1.2),
          "dtable": lambda m: photo(m, "oak_veneer_01", 1.6, (190, 128, 78), rot=(0, 1.5708, 0), keep=.6), "dtable2": lambda m: photo(m, "oak_veneer_01", 1.6, (190, 128, 78), rot=(0, 1.5708, 0), keep=.6), "dclothm": lambda m: photo(m, "rough_linen", .5, (250, 246, 236)), "dclothr": lambda m: photo(m, "rough_linen", .5, (190, 60, 50))}
 
 
-def dress():
+def dress(X=-.62):
     """Everyday things on the back wall of the living room: a full bookshelf behind the couch."""
     import random
-    R = random.Random(4); W = K.mat("lk_wood", (120, 80, 50)); X = -.62
+    R = random.Random(4); W = K.mat("lk_wood", (120, 80, 50))
     for z in (0.02, .5, .96, 1.42, 1.88): K.block(f"lk_s{z}", (.95, .3, .035), W, loc=(X, 2.2, z), bevel=.004, seg=1)
     for sx in (-1, 1): K.block(f"lk_u{sx}", (.035, .3, 1.9), W, loc=(X + sx * .475, 2.2, .95), bevel=.004, seg=1)
     K.block("lk_b", (.95, .02, 1.9), W, loc=(X, 2.34, .95), bevel=0)
@@ -115,7 +116,7 @@ def dress():
 
 def realize(extra={}):
     if bpy.data.objects.get("rug"):
-        dress(); model("potted_plant_02", (1.12, 2.02, .1), 1.75, 40); model("wicker_basket_01", (-1.75, 1.35, 0), 1.7, 15)
+        far = bpy.data.objects.get("wrb"); dress(-1.42 if far else -.62); model("potted_plant_02", (1.22, 2.02, .1), 1.75, 40); model("wicker_basket_01", (-1.75, 1.35, 0), 1.7, 15)
         for o in list(bpy.data.objects):
             if o.name.startswith(("pp-1.75", "pl-1.75", "pf", "pi-", "ps-")): o.hide_render = True
     if bpy.data.objects.get("ktop"):
@@ -132,6 +133,15 @@ def realize(extra={}):
     A = [o for o in bpy.data.objects if o.type == "LIGHT" and o.data.type == "AREA" and o.data.energy > 65]
     for i, o in enumerate(sorted(A, key=lambda o: -o.data.energy)): o.data.energy *= (1.0, .22, .5)[min(i, 2)]; o.data.size *= (.28, 1, 1)[min(i, 2)]
     bpy.context.scene.view_settings.look = "AgX - Medium High Contrast"
+
+
+ZOOM = dict(fm_call=1.12, fm_run=1.0, fm_throw=1.06, fm_push=1.08, fm_pose=1.03, fm_burst=1.03)
+FOC = dict(fm_call=(0, .85, 1.1), fm_run=(0, .5, 1.0), fm_throw=(0, .5, 1.0), fm_push=(0, .9, 1.0), fm_pose=(0, .4, 1.0), fm_burst=(0, .4, 1.0))
+
+
+def apply(n):
+    """Realistic house for a beat (used by render.py --look); call after the builder, before the first upd."""
+    realize(); sc = bpy.context.scene; sc.view_settings.exposure = .12; sc.camera.data.lens *= ZOOM.get(n, 1.05); bpy.context.view_layer.update(); H.dof(sc.camera, Vector(FOC.get(n, (0, .6, 1.0))), 3.6)
 
 
 if __name__ == "__main__":

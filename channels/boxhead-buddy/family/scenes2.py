@@ -144,17 +144,21 @@ def mom_phone(name="ph"):
     t = Z._tex_plane(name + "s", Z._img(name + "i", 300, 600, paint), .18, .36, o, (0, -.0115, 0)); m = t.data.materials[0].node_tree; P = m.nodes["Principled BSDF"]; tx = [n for n in m.nodes if n.type == "TEX_IMAGE"][0]; m.links.new(tx.outputs["Color"], P.inputs["Emission Color"]); P.inputs["Emission Strength"].default_value = .7; return o
 
 
-@scene([(0.0, "b_giggle2", "b", -7), (0.72, "d_momcoming", "d", -1)], [(0.12, "s_buzz", -5)])
+@scene([(0.0, "d_momcoming2", "d", 0), (0.55, "b_scream3", "b", -8)], [(0.0, "s_buzz", -9), (0.3, "s_popburst", -5)])
 def fm_call():
-    """Couch, snacks, chaos everywhere. Then the phone."""
-    b, p = buddy(), dad(); B, P = _couch(p); _mess(3, 24, (-1.35, 1.35), (-.75, .62), ((0, .75, .3),)); C = cam((0, -2.0, 1.55), (0, .95, 1.0), 28, (0, -1.7, 1.5), (0, .95, 1.06), .9); ph = mom_phone(); ph.scale = (1.45,) * 3; pc = popcorn()
-    bk = [(0, dict(B, expr="joy")), (.42, dict(turn=26, look=(.7, .1), expr="happy")), (.72, dict(expr="shock", look=(.7, .2)))]; pk = [(0, dict(P, expr="joy")), (.4, dict(expr="happy", look=(-.5, -.3), nod=6)), (.7, dict(expr="shock", nod=0))]
+    """Frame 1 is already the problem: the phone says MOM, both are in shock, the popcorn flies."""
+    b, p = buddy(), dad(); B, P = _couch(p); _mess(3, 24, (-1.35, 1.35), (-.75, .62), ((0, .75, .3),)); C = cam((0, -1.86, 1.5), (0, .95, 1.04), 28, (0, -1.6, 1.47), (0, .95, 1.1), 1.0); ph = mom_phone(); ph.scale = (1.5,) * 3; pc = popcorn(); T0 = .3; rnd = random.Random(6)
+    bk = [(0, dict(B, turn=20, look=(.7, .2), expr="shock")), (.62, dict(turn=0, look=(0, .3))), (1.1, dict(expr="freeze"))]; pk = [(0, dict(P, expr="shock", look=(-.3, -.1))), (.6, dict(turn=-16, look=(-.7, -.2))), (1.0, dict(expr="shock"))]
+    M = mat("popy", (255, 240, 190), .8); F0 = [(blob(f"fly{i}", .036, M, noise=.4, seed=i, sub=2), V((-.42 + rnd.uniform(-.07, .07), .78 + rnd.uniform(-.06, .06), 1.0)), V((rnd.uniform(-.85, .75), rnd.uniform(-1.0, -.1), rnd.uniform(1.8, 3.5))), rnd.uniform(0, .08)) for i in range(34)]
     def upd(t):
-        act(b, bk, t, lambda t, s: dict(side=5 * sin(9 * t) if t < .4 else 0)); act(p, pk, t, lambda t, s: dict(side=-4 * sin(9 * t) if t < .4 else 0)); q = V((-.42, .8, .8)); pc.location = q; both(b, q + V((0, 0, .08)), .12); u = ez(t, .22, .55); j = .008 * sin(90 * t) if .12 < t < .75 else 0; ph.location = lerp((.40, .84, .95), (.06, .84, 1.12), u) + V((j, 0, 0)); ph.rotation_euler = (rad(-4), 0, rad(6)); hold(p, "L", ph, (.10, .04, -.12)); C(t, .02 * math.exp(-8 * (t - .74)) if t > .74 else 0)
+        up = ez(t, T0 - .08, T0 + .12); sh = 3 * sin(38 * t); act(b, bk, t, lambda t, s: dict(side=sh * .5)); act(p, pk, t, lambda t, s: dict(side=-sh * .5)); q = V((-.42, .8, .8 + .2 * up - .08 * ez(t, T0 + .12, T0 + .4))); pc.location = q; pc.rotation_euler = (rad(-16 * up), 0, 0); both(b, q + V((0, 0, .08)), .12)
+        for o, p0, v, d in F0:
+            u = t - T0 - d; show(o, u > 0); x = p0 + v * max(0, u) + V((0, 0, -4.9 * max(0, u) ** 2)); x.z = max(x.z, .05); o.location = x; o.rotation_euler = (7 * u, 5 * u, 3 * u)
+        ph.location = V((.06 + .008 * sin(90 * t) * (t < .5), .84, 1.13)); ph.rotation_euler = (rad(-4), 0, rad(6)); hold(p, "L", ph, (.10, .04, -.12)); C(t, .018 * math.exp(-5 * t))
     return upd
 
 
-@scene([(0.0, "d_panic", "d", -3), (0.12, "b_scream3", "b", -4)], [(0.0, "s_steps2", -12)])
+@scene([(0.0, "d_hide2", "d", 0), (0.5, "b_scream2", "b", -9)], [(0.0, "s_steps2", -13)])
 def fm_run():
     """Pure panic: both run in circles."""
     living(cy=1.75); b, p = buddy(), dad(); _mess(5, 22, (-1.5, 1.5), (-.85, -.05)); C = cam((0, -2.55, 1.4), (0, .5, .98), 28)
@@ -162,7 +166,7 @@ def fm_run():
         a = w * t + ph; return rx * cos(a), .72 + ry * sin(a), math.degrees(math.atan2(ry * cos(a) * w, -rx * sin(a) * w)) + 90
     def upd(t):
         for c, ph, w, e, f in ((p, .3, 3.9, "shock", 1.6), (b, .3 + math.pi, 3.9, "shock", 2.0)):
-            x, y, a = loop(t, ph, w, .8, .42); wk = H.walk(t, f, 42, .06); act(c, [(0, dict(expr=e))], t, lambda t, s: dict(wk, x=x, y=y, rz=a, turn=max(-62, min(62, -((a + 180) % 360 - 180))), aL=(150 + 20 * sin(23 * t), 24, 20), aR=(150 - 20 * sin(23 * t), 24, 20), lean=8))
+            x, y, a = loop(t, ph, w, .8, .42); wk = H.walk(t, f, 42, .06); act(c, [(0, dict(expr=e))], t, lambda t, s: dict(wk, x=x, y=y, rz=a, turn=max(-62, min(62, -((a + 180) % 360 - 180))), aL=(16 * sin(23 * t), 138, 22), aR=(-16 * sin(23 * t), 138, 22), lean=8))
         C(t, .008)
     return upd
 
@@ -193,7 +197,7 @@ def fm_throw():
     return upd
 
 
-@scene([(0.0, "d_strain", "d", -2), (0.3, "b_grr", "b", -6)], [(1.42, "s_box", -4)])
+@scene([(0.0, "d_push", "d", -1), (0.3, "b_grr", "b", -8)], [(1.42, "s_box", -4)])
 def fm_push():
     """The doors do not want to close."""
     D = _closet(0, 0); b, p = buddy(), dad(); C = cam((0, -2.3, 1.4), (0, .85, 1.02), 28); J = PH.junk(18, 9); rnd = random.Random(7)
@@ -230,7 +234,7 @@ def fm_pose():
     return upd
 
 
-@scene([(0.02, "d_panic", "d", -5), (0.32, "m_gasp", "m", -2), (1.85, "b_oops", "b", -1)], [(0.0, "s_burst", -1), (0.1, "s_tumble", -3), (2.42, "s_plopsmall", -7)])
+@scene([(0.02, "d_panic", "d", -5), (0.32, "m_gasp", "m", -3), (1.45, "m_boys", "m", 0), (2.3, "b_oops", "b", -2)], [(0.0, "s_burst", -1), (0.1, "s_tumble", -3), (2.42, "s_plopsmall", -7)])
 def fm_burst():
     """Boom."""
     D, b, p, m = _final(); C = cam((.05, -2.95, 1.5), (.06, .4, 1.04), 28, (.05, -2.8, 1.5), (.06, .4, .98), 2.8); J = PH.junk(92, 12); rnd = random.Random(5); W = (CX - .70, CX + .70, 1.50, 2.06)

@@ -41,3 +41,16 @@ def story(im, s, i, n, draw):
     im.paste(ImageEnhance.Color(ImageEnhance.Brightness(im.convert("RGB")).enhance(k)).enhance(1.14)); draw.caption(im, s["cap"], y=250, size=88)
     if s["clock"]:
         a, b = s["clock"]; v = a + (b - a) * min(1, i / (n - 1)) if s["id"] != "fm_pose" else max(0, a - i / 10); clock(im, v + (.999 if v > 0 and s["id"] == "fm_pose" else 0), draw, v <= 0)
+
+
+SAY = {   # spoken line shown as a subtitle: (start, end, text)
+    "fm_call": [(0, 1.45, "MOM'S COMING!")], "fm_run": [(0, 1.35, "HIDE IT ALL!")], "fm_throw": [(0, 1.3, "HURRY! HURRY!")], "fm_push": [(0, 1.42, "PUSH!")],
+    "fm_pose": [(.72, 2.45, "Wow! So clean!")], "fm_burst": [(1.45, 2.25, "BOYS!!"), (2.3, 3.2, "Oops...")]}
+
+
+def story_look(im, s, i, n, draw):
+    """story() for the realistic look: lighter grade, plus the spoken line as a subtitle (many people watch muted)."""
+    im.paste(ImageEnhance.Color(ImageEnhance.Brightness(im.convert("RGB")).enhance(1.03)).enhance(1.1)); draw.caption(im, "Mom is home!" if s["id"] in ("fm_pose", "fm_burst") else "Mom is home in 5 min!", y=250, size=88)
+    a, b = s["clock"]; f = s["id"] == "fm_pose"; v = max(0, a - i / 10) if f else a + (b - a) * min(1, i / (n - 1)); clock(im, v + (.999 if v > 0 and f else 0), draw, v <= 0)
+    for t0, t1, x in SAY.get(s["id"], []):
+        if t0 <= i / 30 < t1: draw.caption(im, x, y=1400, size=int(104 * (.86 + .14 * min(1, (i / 30 - t0) * 30 / 4))), col=(255, 222, 70))

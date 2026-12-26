@@ -248,9 +248,11 @@ def schedule(chans):
                 s_["plan"] = at(free_day(d + timedelta(days=1)), r["short_et"])
                 events.append({"ch": c["slug"], "name": c["name"], "uid": s_["uid"], "kind": "short", "title": s_["titles"][0] if s_["titles"] else s_["id"], **s_["plan"]})
         # Shorts whose long video is already uploaded: next short slots from the start date
+        pin = r.get("pin", {})  # {"<short id>": "YYYY-MM-DD"}: fixed US date, whatever its place in the queue
+        used.update(date.fromisoformat(x) for x in pin.values())
         orphan = [s_ for s_ in c["videos"] if s_["kind"] == "short" and pend(s_) and s_.get("parent") not in placed]
         for j, s_ in enumerate(orphan):
-            s_["plan"] = at(free_day(cstart), r["short_et"])
+            s_["plan"] = at(date.fromisoformat(pin[s_["id"]]) if s_["id"] in pin else free_day(cstart), r["short_et"])
             events.append({"ch": c["slug"], "name": c["name"], "uid": s_["uid"], "kind": "short", "title": s_["titles"][0] if s_["titles"] else s_["id"], **s_["plan"]})
         days = ["Pazartesi", "Salı", "Çarşamba", "Perşembe", "Cuma", "Cumartesi", "Pazar"]
         rules.append({"name": c["name"], "long_day": " ve ".join(days[w] for w in wds) or ("yok (yalnız Shorts, haftada %d Short: %s)" % (len(swd), ", ".join(days[w] for w in swd)) if len(swd) < 7 else "yok (yalnız Shorts, her gün 1 Short)"), "long_et": r["long_et"], "short_et": r["short_et"],
