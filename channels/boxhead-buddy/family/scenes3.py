@@ -174,7 +174,7 @@ def focus(n, p, z=1.0): FOC[n] = p; ZOOM[n] = z; LOOK.FOC[n] = p; LOOK.ZOOM[n] =
 
 # ---------------------------------------------------------------- the shots
 focus("mh_bored", (-.8, 1.5, 1.0))
-@scene([(0.12, "b_sigh", "b", -5), (1.62, "b_yelp", "b", -3)], [(0.5, "s_buzz", -9)])
+@scene([(0.12, "b_sigh", "b", -10), (1.62, "b_yelp", "b", -4)], [(0.5, "s_buzz", -14), (0.8, "s_grab", -16)])
 def mh_bored():
     """From above: bored on the couch. The phone buzzes, one look, and the face falls apart."""
     home(); b = buddy(); L = lie(b, -.36, 1.5, COUCH + .02, 90); ph = phone(); pc = popcorn(); lie_flat(pc, -.52, .98, .02); c = K.camera((-.7, 1.5, 2.1), (-.7, 1.5, 0), 30)
@@ -187,7 +187,7 @@ def mh_bored():
 
 
 focus("mh_msg", (0, 0, 1.2))
-@scene([], [(0.0, "s_pop", -8)])
+@scene([], [(0.0, "s_pop", -4)])
 def mh_msg():
     """The message, big."""
     home(); b = buddy(); ph = phone(); ph.location = (-.5, .6, 1.2); C = fcam(lambda t: (-.5 + .01 * t, .09 - .03 * ez(t, 0, .9), 1.2), (-.5, .6, 1.2), 30); h = block("thumb", (.075, .06, .16), mat("skin", K.SKIN, .45), None, (-.385, .575, 1.08), rot=(0, rad(-24), 0), bevel=.03, seg=5)
@@ -197,7 +197,7 @@ def mh_msg():
 
 
 focus("mh_up", (-.5, 1.4, 1.1))
-@scene([(0.62, "b_uhoh2", "b", -3)], [(0.0, "s_spring", -12)])
+@scene([(0.62, "b_uhoh2", "b", -6)], [(0.0, "s_spring", -9), (0.3, "s_swish2", -15)])
 def mh_up():
     """Bolt upright. Look left, look right: the mess."""
     home(); b = buddy(); T = things(); scatter(T, [(-1.0, .2, 20), (.86, .25, 0), (-.95, .72, 200), (.95, .75, 70), (-.72, -.12, 30), (.78, -.1, 200), (1.15, -.15, 12), (-1.2, -.25, 0), (-.25, -.12, 100)]); table_mess(); pc = popcorn(); lie_flat(pc, .1, 1.45, COUCH + .02); C = fcam(lambda t: (-.05 - .1 * ez(t, .3, 1.2), -1.15, 1.02), (-.30, 1.2, .86), 26)
@@ -208,7 +208,7 @@ def mh_up():
 
 
 focus("mh_table", (0, .5, .8))
-@scene([(0.72, "b_hup2", "b", -6)], [(0.0, "s_steps2", -13), (0.55, "s_canfall", -5), (1.42, "s_bag", -6)])
+@scene([(0.72, "b_hup2", "b", -11)], [(0.0, "s_steps2", -10), (0.60, "s_canfall", 1), (1.2, "s_bag", 0)])
 def mh_table():
     """Empty frame; he runs in with a bin bag and sweeps the table with one arm."""
     home(); b = buddy(); I = table_mess(); g, gb = bag(); C = fcam((-.06, -1.34, 1.0), lambda t: (-.06 - .16 * ez(t, .5, 1.2), .5, .66), 27); st = [(o, r, V(o.location), {}) for o, r in I]; Y = .86
@@ -242,7 +242,7 @@ SLOT = [(-.12, -.27, .06), (.13, -.28, .07), (0, -.33, .20), (-.16, -.28, .27), 
 
 
 focus("mh_floor", (.8, .0, .7))
-@scene([(1.12, "b_mmph", "b", -6)], [(0.05, "s_steps2", -12), (0.2, "s_grab", -7), (0.75, "s_grab", -7)])
+@scene([(1.12, "b_mmph", "b", -11)], [(0.05, "s_steps2", -11), (0.12, "s_grab", -5), (0.7, "s_grab", -5)])
 def mh_floor():
     """Floor level: he comes at the camera picking everything up, until the pile has no face."""
     home(); b = buddy(); T = things(); scatter(T, SPOTS); C = fcam(lambda t: (.72, -2.1, .42), lambda t: (.78, .3, .66 + .06 * ez(t, .5, 1.2)), 24); at = [.12 + .125 * i for i in range(9)]
@@ -254,7 +254,7 @@ def mh_floor():
 
 
 focus("mh_stuff", (-.55, 1.2, .8))
-@scene([(0.62, "b_grr", "b", -8), (1.12, "b_hup2", "b", -5)], [(0.12, "s_swish2", -14), (0.32, "s_toss", -8), (0.86, "s_thump", -9), (1.24, "s_spring", -5)])
+@scene([(0.62, "b_grr", "b", -12), (1.12, "b_hup2", "b", -8)], [(0.0, "s_steps2", -13), (0.12, "s_swish2", -12), (0.32, "s_toss", -8), (0.86, "s_thump", -7), (1.24, "s_spring", -3)])
 def mh_stuff():
     """Everything under the couch cushion. It does not want to lie flat, so he lands on it."""
     home(); b = buddy(); T = things(); C = fcam((.62, .02, 1.62), lambda t: (-.58, 1.36, .70 + .14 * ez(t, 1.0, 1.25)), 26); X = -.58; rnd = random.Random(4); tg = [V((X + rnd.uniform(-.38, .38), 1.55 + rnd.uniform(-.12, .2), .5)) for _ in T]; rel = {}
@@ -278,7 +278,7 @@ def mh_stuff():
 
 
 focus("mh_gulp", (.5, .3, 1.2))
-@scene([], [(0.05, "s_swish2", -16), (0.42, "s_popfall", -5), (0.95, "s_gulp", -4), (1.25, "s_chewfull", -5)])
+@scene([], [(0.05, "s_swish2", -14), (0.34, "s_popfall", 0), (0.78, "s_gulp", -4), (1.15, "s_chewfull", -5)])
 def mh_gulp():
     """Last of the popcorn: the whole bucket at once."""
     home(); b = buddy(); ck = cheeks(b); pc = popcorn(); pc.scale = (1.25,) * 3; C = fcam((.52, -1.02, 1.2), lambda t: (.52, .5, 1.12 - .03 * ez(t, .9, 1.2)), 30); X, Y = .5, .62; M = mat("popy", (255, 240, 190), .8); rnd = random.Random(2); FP = [(blob(f"fly{i}", .03, M, noise=.4, seed=i, sub=2), rnd.uniform(.5, .95), V((rnd.uniform(-.7, .7), rnd.uniform(-.8, -.2), rnd.uniform(.2, 1.1)))) for i in range(20)]
@@ -295,7 +295,7 @@ def mh_gulp():
 
 
 focus("mh_wall", (-1.8, 2.1, 1.1))
-@scene([], [(0.40, "b_mmph", -4), (0.66, "s_swish2", -14), (0.80, "s_hang", -4), (1.12, "s_creaksoft", -9)])
+@scene([], [(0.18, "s_steps2", -11), (0.42, "b_mmph", -10), (0.68, "s_swish2", -14), (0.80, "s_hang", 0), (1.10, "s_creaksoft", -3)])
 def mh_wall():
     """BUDDY WAS HERE, in crayon. Not any more."""
     home(); b = buddy(); ck = cheeks(b); f = pic_frame(); C = fcam(lambda t: (-1.86, .42 + .10 * ez(t, 0, .4) - .26 * ez(t, .9, 1.3), 1.10), (-1.80, 2.4, 1.06), 27)
@@ -309,7 +309,7 @@ def mh_wall():
 
 
 focus("mh_window", (0, .7, 1.2))
-@scene([], [(0.0, "s_carin", -10), (0.55, "s_honk", -9), (0.72, "b_mmph", -3)])
+@scene([], [(0.0, "s_carin", -10), (0.45, "s_honk", -6), (0.76, "b_mmph", -8)])
 def mh_window():
     """Over his shoulder: Mom's car rolls into the driveway. He turns around."""
     K.world_sky((70, 140, 230), (200, 225, 245), 1.1); K.sun((50, 0, -30), 3.6, 3); K.area((-1.2, -1.7, 2.6), (0, .6, 1.1), 130, 1.4, (255, 240, 220)); W = mat("wlwin", (92, 138, 158), .95); Wh = mat("white", (248, 248, 246), .5); block("wfl", (6, 5, .1), mat("flw", (200, 160, 110), .5), loc=(0, -1.4, -.05), bevel=0); block("wsk", (5, .05, .14), Wh, loc=(0, 1.085, .07), bevel=.01, seg=1); w, z0, z1 = .78, .82, 2.05
@@ -330,7 +330,7 @@ def mh_window():
 
 
 focus("mh_leg", (-.5, 1.25, .6))
-@scene([], [(0.0, "s_stretch", -9), (0.98, "s_plopsmall", -5), (1.22, "s_plopsmall", -3), (1.30, "b_mmph", -4), (1.72, "s_spring", -9)])
+@scene([], [(0.0, "s_stretch", -9), (0.34, "s_steps2", -12), (0.64, "s_stretch", -8), (0.96, "s_plopsmall", -4), (1.20, "s_plopsmall", -1), (1.32, "b_mmph", -11), (1.72, "s_spring", -8)])
 def mh_leg():
     """The teddy still sticks out. Push it in here, and a sock comes out there."""
     home(frame=True); b = buddy(); ck = cheeks(b); td = teddy("tdx"); td.scale = (1.45,) * 3; td.rotation_mode = "ZYX"; sk = sock("skx"); sk.scale = (1.5,) * 3
@@ -355,7 +355,7 @@ def mh_door():
 
 
 focus("mh_pan", (-.5, 1.4, 1.0))
-@scene([], [(0.35, "s_whistle", -10), (1.62, "s_plip", -12)])
+@scene([], [(0.25, "s_whistle", -10)])
 def mh_pan():
     """What Mom sees: one slow pan over a spotless room, ending on an angel."""
     home(frame=True); b = buddy(); ck = cheeks(b); C = fcam((-2.25, -.62, 1.42), lambda t: (lambda a: (-2.25 + 3 * cos(rad(a)), -.62 + 3 * math.sin(rad(a)), 1.42 - .52 * 1))(12 + 39 * ez(t, .12, 1.4)), 25)
@@ -365,7 +365,7 @@ def mh_pan():
 
 
 focus("mh_clean", (-2.0, .4, 1.6))
-@scene([(0.18, "m_clean", "m", 0)], [])
+@scene([(0.05, "m_clean", "m", 0)], [])
 def mh_clean():
     """Wow. So clean."""
     home(frame=True); m = mom(); C = fcam(lambda t: (-.42 - .14 * ez(t, 0, 1.6), .16, 1.44), (-1.9, .40, 1.34), 29)
@@ -375,7 +375,7 @@ def mh_clean():
 
 
 focus("mh_nono", (-.5, 1.35, 1.15))
-@scene([], [(0.18, "b_sigh", -4), (0.72, "s_heels", -9), (1.18, "b_mmph", -2)])
+@scene([], [(0.16, "b_sigh", -10), (0.62, "s_heels", -4), (1.18, "b_mmph", -7)])
 def mh_nono():
     """Phew. Then Mom walks past, towards the couch."""
     home(frame=True); b = buddy(); m = mom(); ck = cheeks(b); C = fcam(lambda t: (-.42, -.12 + .12 * ez(t, 1.1, 1.4), 1.18), (-.46, 1.5, 1.06), 28)
@@ -386,7 +386,7 @@ def mh_nono():
 
 
 focus("mh_sit", (0, 1.3, 1.0))
-@scene([(1.12, "m_gasp", "m", -4)], [(0.32, "s_creaksoft", -6), (0.58, "s_rumble", -4), (0.98, "s_couchboom", 0), (1.1, "s_tumble", -5), (2.12, "s_popspit", -5)])
+@scene([(1.16, "m_gasp", "m", -5)], [(0.0, "s_heels", -8), (0.30, "s_creaksoft", -3), (0.46, "s_rumble", -7), (0.98, "s_couchboom", 6), (1.02, "s_burst", -4), (1.25, "s_tumble", -3), (1.62, "s_plopsmall", -5), (2.05, "s_creaksoft", -6)])
 def mh_sit():
     """Mom sits down. The couch gives everything back."""
     home(frame=True); b, m = buddy(), mom(); ck = cheeks(b); C = fcam(lambda t: (.02, -1.98, 1.32), lambda t: (.0, 1.25, .92 + .08 * ez(t, .95, 1.2)), 27); T0 = .98; T = things() + PH.junk(26, 21); rnd = random.Random(11); P = []

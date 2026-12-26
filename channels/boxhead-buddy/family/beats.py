@@ -15,7 +15,7 @@ for n in [x for f in ("scenes.py", "scenes2.py", "scenes3.py") for x in ast.pars
 
 def shots(slug):
     r = [dict(id=i, dur=d, sub=None, ev=EV[i][0], sfx=EV[i][1]) for i, d in plan.shots(slug)]
-    for q, b in zip(r, plan.STORIES.get(slug, [])): q["cap"] = b[2]; q["clock"] = b[3:]
+    for q, b in zip(r, plan.STORIES.get(slug, [])): q["cap"] = (*b, None)[2]; q["clock"] = b[3:]
     return r
 
 
@@ -67,3 +67,4 @@ def story_v3(im, s, i, n, draw):
     """#14 v3: one two-line caption all through, the channel name faint at the bottom, no clock."""
     k = ImageEnhance.Color(ImageEnhance.Contrast(ImageEnhance.Brightness(im.convert("RGB")).enhance(.98)).enhance(1.14)).enhance(1.14); im.paste(k)
     draw.caption(im, "5 minutes before", y=236, size=84); draw.caption(im, "mom gets home", y=330, size=84); watermark(im)
+    if s["id"] == "mh_clean" and .05 <= i / 30 < 1.68: draw.caption(im, "Wow! So clean!", y=1290, size=100, col=(255, 222, 70))
