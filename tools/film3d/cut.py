@@ -64,7 +64,7 @@ def grade():
 def main():
     P = Path(sys.argv[1]).resolve(); A = sys.argv; opt = lambda n, d: A[A.index(n) + 1] if n in A else d; sys.path.insert(0, str(P)); E = load(P, "edit"); B = P / "build"; fr = opt("--frames", "frames"); st = int(opt("--step", 1)); x, vo = mix(P, E); x = limit(x, 11.0); np.save(B / "vo.npy", vo[::48])
     audio.write_wav_linear(B / "pre.wav", x, target=-18.0, peak_db=-1.0); y = wav(B / "pre.wav"); g = 10 ** ((-14.2 - audio.loudness(y)) / 20)
-    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(B / "pre.wav"), "-af", f"volume={g:.4f},alimiter=limit=0.84:attack=4:release=120:level=false", "-ar", "48000", str(B / "mix.wav")], check=True)
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(B / "pre.wav"), "-af", f"volume={g:.4f},alimiter=limit=0.80:attack=4:release=120:level=false", "-ar", "48000", str(B / "mix.wav")], check=True)
     if "--audio" in A: return
     out = B / ("animatic.mp4" if st > 1 else "short.mp4"); ff = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", str(B / "mix.wav"), "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "224k", "-shortest", "-movflags", "+faststart", str(out)], stdin=subprocess.PIPE)
     V = grade(); rn = np.random.RandomState(1); G = [rn.normal(0, 1, (H // 2, W // 2)).astype(np.float32).repeat(2, 0).repeat(2, 1)[..., None] for _ in range(8)]; k = 0

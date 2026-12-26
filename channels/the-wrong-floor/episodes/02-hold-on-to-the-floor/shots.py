@@ -87,7 +87,8 @@ class Ep(film.Film):
         s.camera(mix((.02, DESK - 1.0, 1.50), (.05, DESK - .84, 1.50), S(t, 0, 2.8)), (-.02, DESK + .9, 1.46), 37, focus=(.18, DESK + .70, 1.5), f=2.0, t=t)
 
     def s14(s, t):   # the oldest line in the book
-        s.only(); [setattr(p, "hide_render", i != 15) for i, p in enumerate(s.pg)]; u = S(t, 0, 1.6); s.light(key=((.5, DESK + .4, TOP + 1.0), s.BK, 7, (255, 210, 150)), rim=((-.8, DESK - .3, TOP + .8), s.BK, 5, (170, 200, 235))); s.chand(.4, .4, .4, .4)
+        s.only(); [setattr(p, "hide_render", i != 15) for i, p in enumerate(s.pg)]; u = .72 * S(t, 0, 1.6);   # further in cuts the name off
+        s.light(key=((.5, DESK + .4, TOP + 1.0), s.BK, 7, (255, 210, 150)), rim=((-.8, DESK - .3, TOP + .8), s.BK, 5, (170, 200, 235))); s.chand(.4, .4, .4, .4)
         s.camera(mix((-.12, DESK + .40, TOP + .44), (-.13, DESK + .22, TOP + .33), u), mix((-.12, DESK + .14, TOP + .04), (-.13, DESK + .045, TOP + .04), u), 41, focus=(-.155, DESK + .03, TOP + .04), f=5.6, t=t)
 
     def s15(s, t):   # all eyes on Pickett
