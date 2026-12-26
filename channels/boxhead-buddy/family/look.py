@@ -94,7 +94,7 @@ def model(name, loc, scale=1.0, rz=0.0, only=None):
 RULES = {"flw": lambda m: photo(m, "laminate_floor_02", 2.0, rk=.8), "wlm": lambda m: photo(m, "white_plaster_02", 2.2, (206, 190, 164), nk=.5), "rugb": lambda m: photo(m, "wool_boucle", .5, (90, 110, 140)), "rugc": lambda m: photo(m, "wool_boucle", .5, (250, 240, 222)),
          "couch_m": lambda m: photo(m, "rough_linen", .28, (104, 122, 132), nk=1.6), "couch_d": lambda m: photo(m, "rough_linen", .28, (88, 106, 116), nk=1.6), "couch_pil": lambda m: photo(m, "rough_linen", .4, (232, 170, 60)), "curt": lambda m: photo(m, "rough_linen", .6, (238, 226, 204)),
          "picf": lambda m: photo(m, "walnut_veneer_02", .8), "lk_wood": lambda m: photo(m, "walnut_veneer_02", 1.0), "card": lambda m: wood(m, (168, 124, 80), (190, 146, 98), (3, 3, 30), .9), "teddy": lambda m: carpet(m, (216, 156, 100)),
-         "wrd": lambda m: photo(m, "oak_veneer_01", 1.1), "wrd2": lambda m: photo(m, "oak_veneer_01", .9), "wrdin": lambda m: photo(m, "walnut_veneer_02", 1.0),
+         "mhshirt": lambda m: photo(m, "rough_linen", .3, (70, 120, 160)), "mhshirt2": lambda m: photo(m, "rough_linen", .3, (200, 80, 70)), "mhdoor": lambda m: photo(m, "walnut_veneer_02", 1.0, rot=(0, 1.5708, 0)), "wrd": lambda m: photo(m, "oak_veneer_01", 1.1), "wrd2": lambda m: photo(m, "oak_veneer_01", .9), "wrdin": lambda m: photo(m, "walnut_veneer_02", 1.0),
          "kfloort": lambda m: photo(m, "laminate_floor_02", 2.0), "kwall": lambda m: photo(m, "white_plaster_02", 2.2, (214, 196, 164), nk=.5), "ksplash": lambda m: tiles(m, (236, 234, 228)), "kcab": lambda m: photo(m, "oak_veneer_01", 1.1), "kcab2": lambda m: photo(m, "oak_veneer_01", 1.1), "ktop": lambda m: photo(m, "marble_01", 1.2),
          "dtable": lambda m: photo(m, "oak_veneer_01", 1.6, (190, 128, 78), rot=(0, 1.5708, 0), keep=.6), "dtable2": lambda m: photo(m, "oak_veneer_01", 1.6, (190, 128, 78), rot=(0, 1.5708, 0), keep=.6), "dclothm": lambda m: photo(m, "rough_linen", .5, (250, 246, 236)), "dclothr": lambda m: photo(m, "rough_linen", .5, (190, 60, 50))}
 
@@ -116,7 +116,7 @@ def dress(X=-.62):
 
 def realize(extra={}):
     if bpy.data.objects.get("rug"):
-        far = bpy.data.objects.get("wrb"); dress(-1.42 if far else -.62); model("potted_plant_02", (1.22, 2.02, .1), 1.75, 40); model("wicker_basket_01", (-1.75, 1.35, 0), 1.7, 15)
+        far = bpy.data.objects.get("wrb"); dress(-1.42 if far else -.62); model("potted_plant_02", (1.22, 2.02, .1), 1.75, 40); bpy.data.objects.get("mhome") or model("wicker_basket_01", (-1.75, 1.35, 0), 1.7, 15)
         for o in list(bpy.data.objects):
             if o.name.startswith(("pp-1.75", "pl-1.75", "pf", "pi-", "ps-")): o.hide_render = True
     if bpy.data.objects.get("ktop"):
@@ -126,6 +126,7 @@ def realize(extra={}):
     for k, f in {**RULES, **extra}.items():
         m = bpy.data.materials.get(k)
         if m: f(m)
+    if bpy.data.objects.get("mhome"): photo(bpy.data.materials["wlm"], "white_plaster_02", 2.2, (132, 178, 200), nk=.5)
     w = bpy.context.scene.world.node_tree
     for n in w.nodes:
         if n.type == "BACKGROUND": n.inputs["Strength"].default_value *= .5

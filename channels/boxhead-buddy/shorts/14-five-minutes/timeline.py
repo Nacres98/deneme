@@ -6,5 +6,5 @@ FAM = Path(__file__).resolve().parents[2] / "family"; sys.path.insert(0, str(FAM
 import beats  # noqa: E402
 
 TITLE, SHOTS = "Before mom gets home", beats.shots("14-five-minutes")
-COVER, CREST, CUT_VOICES = (0, 0.45), 10, True
-overlay = beats.story_look
+COVER, CREST, CUT_VOICES = (0, 0.8), 10, False
+overlay = beats.story_v3

@@ -7,7 +7,7 @@ from PIL import ImageEnhance
 import plan
 
 EV = {}
-for n in [x for f in ("scenes.py", "scenes2.py") for x in ast.parse(Path(__file__).with_name(f).read_text()).body]:
+for n in [x for f in ("scenes.py", "scenes2.py", "scenes3.py") for x in ast.parse(Path(__file__).with_name(f).read_text()).body]:
     if isinstance(n, ast.FunctionDef) and n.decorator_list and getattr(n.decorator_list[0], "func", None) is not None:
         a = [eval(compile(ast.Expression(x), "scenes", "eval")) for x in n.decorator_list[0].args]   # our own literals
         EV[n.name] = (a[0], a[1] if len(a) > 1 else [])
@@ -54,3 +54,16 @@ def story_look(im, s, i, n, draw):
     a, b = s["clock"]; f = s["id"] == "fm_pose"; v = max(0, a - i / 10) if f else a + (b - a) * min(1, i / (n - 1)); clock(im, v + (.999 if v > 0 and f else 0), draw, v <= 0)
     for t0, t1, x in SAY.get(s["id"], []):
         if t0 <= i / 30 < t1: draw.caption(im, x, y=1400, size=int(104 * (.86 + .14 * min(1, (i / 30 - t0) * 30 / 4))), col=(255, 222, 70))
+
+
+def watermark(im, y=1430, size=46, a=.30):
+    """Channel name, bottom centre, on every frame: faint, but readable when you look for it (above YouTube's own text)."""
+    from PIL import Image, ImageDraw
+    from tools.skit.draw import F
+    L = Image.new("RGBA", im.size, (0, 0, 0, 0)); ImageDraw.Draw(L).text((540, y), "Boxhead Buddy", font=F(size), fill=(255, 255, 255, int(255 * a)), anchor="mm", stroke_width=2, stroke_fill=(0, 0, 0, int(255 * a * .45))); im.alpha_composite(L)
+
+
+def story_v3(im, s, i, n, draw):
+    """#14 v3: one two-line caption all through, the channel name faint at the bottom, no clock."""
+    k = ImageEnhance.Color(ImageEnhance.Contrast(ImageEnhance.Brightness(im.convert("RGB")).enhance(.98)).enhance(1.14)).enhance(1.14); im.paste(k)
+    draw.caption(im, "5 minutes before", y=236, size=84); draw.caption(im, "mom gets home", y=330, size=84); watermark(im)

@@ -1,20 +1,20 @@
 # Short 14-five-minutes: upload sheet (YouTube Studio / mobile app)
-v2 (2026-12-27): realistic house, starts on the problem, English lines. Frame 1: the phone says MOM, Dad shouts "Mom's coming!", the popcorn flies → "Hide it all!" → everything into one closet → "Push! Push!" → Mom: "Wow! So clean!" → the closet bursts: "Boys!!". 13.2 s, 3D (Blender).
-Study notes: The topic (cleaning before mom gets home) is common on YouTube; our own beats: Dad panics as much as Buddy, the running clock, one closet, the ball landing on Dad. See `../../research/reference_formats_2026-12-25.md`. Our own characters, sets, camera and jokes; no footage, art, music or audio from other channels.
-Beats: `../../family/scenes2.py` (plan: `../../family/plan.py`, STORIES). Voices/SFX: ElevenLabs sound effects from our own prompts, no music in the file. House textures and plant: CC0, polyhaven.com.
+v3 (2026-12-27): Buddy alone, 15 fast shots, one job per shot. Bored on the couch → Mom's message → face drops → sweeps the table into a bin bag → picks up the floor → everything under the couch cushion → the whole popcorn bucket in one go → a picture over the crayon drawing → Mom's car → the teddy that will not stay in → "Wow! So clean!" → Mom sits down → the couch explodes. 25.7 s, 3D (Blender).
+Study notes: `../../research/ref_mom_10_minutes.md` (the user's reference, watched frame by frame). Learned: tempo, leaving one frame and entering the next, small visible jobs, face changes. Ours: characters, room, couch cushion, crayon drawing and picture, teddy, ending. No footage, art, music or audio from other channels.
+Beats: `../../family/scenes3.py` (plan: `../../family/plan.py`, STORIES). Voices/SFX: ElevenLabs sound effects from our own prompts, no music in the file. House textures and furniture: CC0, polyhaven.com.
 
 ## Title (≤ 60 chars)
 - A: 5 Minutes Before Mom Gets Home 😱
-- B: Do NOT Open the Closet 😳
-- C: Mom's Coming! Hide It All!
+- B: Mom, Please Don't Sit Down 😳
+- C: POV: Mom Will Be Home in 5 Minutes
 
 ## Thumbnail
 Cover frame: `build/cover.jpg` (pick it in the YouTube app when uploading).
 
 ## Description
 ```
-Mom gets home in 5 minutes and the living room is a disaster. Dad's plan: hide it all in the closet. 😅
-What could go wrong?
+Mom gets home in 5 minutes and the living room is a disaster. Buddy cleans everything... sort of. 😅
+Just don't sit on the couch, Mom.
 
 Boxhead Buddy: funny family animation. New Shorts every week.
 
@@ -23,23 +23,23 @@ Boxhead Buddy: funny family animation. New Shorts every week.
 
 ## Pinned comment
 ```
-Where do you hide the mess: closet or under the bed? 👀
+Where do you hide the mess: under the couch or under the bed? 👀
 ```
 
 ## Tags
-before mom gets home, mom is coming home, cleaning before mom gets home, messy living room, funny dad, family comedy, relatable, funny animation, 3d animation, boxhead buddy
+5 minutes before mom gets home, before mom gets home, mom is coming home, cleaning before mom gets home, messy room, funny mom, family comedy, relatable, funny animation, 3d animation, boxhead buddy
 
 ## Music (add it in the YouTube app)
-Add sound → pick a light, playful trending instrumental from the YouTube library → music volume 20-30 %, original sound 100 %.
+Add sound → pick a fast, playful trending instrumental from the YouTube library → music volume 20-30 %, original sound 100 %.
 
 ## Settings
-- Format: Short (vertical 1080x1920, 13.2 s) · Category: Comedy · Video language: English (United States) · Title and description language: English (United States)
-- Captions: spoken lines are already on screen · Comments: on
+- Format: Short (vertical 1080x1920, 25.7 s) · Category: Comedy · Video language: English (United States) · Title and description language: English (United States)
+- Captions: the one spoken line is already on screen · Comments: on
 - Altered or synthetic content: No (cartoon animation; no realistic people or events)
 - Audience: same setting as the other Boxhead Buddy Shorts (not made for kids)
-- Schedule: Monday 28 December 2026, 03:00 Turkey time (= Sunday 27 December, 7:00 PM US Eastern)
+- Schedule: upload as soon as it is ready on Sunday 27 December 2026 (Turkey time). The old v2 file must not go out.
 - 1-2 h after upload: check "viewed vs swiped away" in Studio; note it at 48 h in analytics/scoreboard.csv
 
 ## Referans videolar
-Yalnızca konu alındı; sahneler, geri sayım ve dolap şakası bizim. Videoyu izlemedim, konuyu başlık ve izlenmesinden seçtim.
-- [Mom will be home in 10 minutes](https://www.youtube.com/shorts/NqGwqc6mBkA) · 68 Mn izlenme · konu: anne gelmeden önce toparlanma
+Kare kare izledim (yüklediğin dosya). Alınanlar: tempo, geçiş mantığı, ayrıntı düzeyi, yüz değişimleri. Koltuk minderi, duvar resmi, ayıcık ve son bizim.
+- [Mom will be home in 10 minutes](https://www.youtube.com/shorts/NqGwqc6mBkA) · 68 Mn izlenme

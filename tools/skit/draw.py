@@ -66,24 +66,30 @@ def face(d, cx, cy, s, expr, look=(0, 0), blink=False, mouth=None):
             else:        # low brow slanting to the centre
                 d.line((x - er, ey - er * 1.0, x + er, ey - er * 1.6), fill=INK, width=int(7 * s))
             continue
+        if expr == "bored":   # half-closed lids, flat brow
+            d.chord((x - er, ey - er, x + er, ey + er), 0, 180, fill="white", outline=INK, width=int(4 * s)); p = 7 * s; d.ellipse((x - p + lx, ey + 1 * s, x + p + lx, ey + 14 * s), fill=INK)
+            d.line((x - er * 1.15, ey, x + er * 1.15, ey), fill=INK, width=int(7 * s)); d.line((x - er, ey - er * 1.25, x + er, ey - er * 1.25), fill=INK, width=int(6 * s)); continue
+        if expr == "relief":   # eyes closed, brows up: "phew"
+            d.arc((x - er, ey - er, x + er, ey + er * .7), 20, 160, fill=INK, width=int(6 * s)); d.line((x - er, ey - er * (1.5 if sx < 0 else 1.9), x + er, ey - er * (1.9 if sx < 0 else 1.5)), fill=INK, width=int(6 * s)); continue
         if expr in ("sleepy", "content", "joy") or blink:
             if expr in ("content", "joy"):
                 d.arc((x - er, ey - er * 0.6, x + er, ey + er), 200, 340, fill=INK, width=int(6 * s))
             else:
                 d.line((x - er, ey, x + er, ey), fill=INK, width=int(6 * s))
         else:
-            rr = er * (1.4 if expr == "shock" else 1)
+            rr = er * (1.4 if expr in ("shock", "fullshock") else 1)
             d.ellipse((x - rr, ey - rr * 1.15, x + rr, ey + rr * 1.15), fill="white", outline=INK, width=int(4 * s))
-            p = (6 if expr == "shock" else 8) * s
+            p = (6 if expr in ("shock", "fullshock") else 8) * s
             d.ellipse((x - p + lx, ey - p + 3 * s + ly, x + p + lx, ey + p + 3 * s + ly), fill=INK)
         if expr == "whistle":
             by = ey - er * 2.0
             d.line((x - er, by, x + er, by - 2 * s), fill=INK, width=int(7 * s))
             continue
-        tilt = {"angry": -1, "smug": 0.4, "worried": 1, "sad": 1}.get(expr, 0) * sx
-        by = ey - er * (1.9 if expr == "shock" else 1.6)
+        tilt = {"angry": -1, "smug": 0.4, "worried": 1, "sad": 1, "full": .5}.get(expr, 0) * sx
+        by = ey - er * (1.9 if expr in ("shock", "fullshock", "grin") else 1.6)
         d.line((x - er, by - tilt * 8 * s, x + er, by + tilt * 8 * s), fill=INK, width=int(7 * s))
     my = cy + 40 * s
+    if mouth is not None and mouth[0] < .06 and expr in ("shock", "bored", "worried", "angry", "grin", "full", "fullshock", "relief", "chomp", "freeze"): mouth = None   # keep the feeling between sounds
     if mouth is not None:
         op, wd = mouth
         if op < 0.06:   # between sounds: closed, smiling
@@ -107,6 +113,15 @@ def face(d, cx, cy, s, expr, look=(0, 0), blink=False, mouth=None):
         d.line(pts, fill=INK, width=int(7 * s), joint="curve")
         ex_, ey_ = pts[-1]
         d.line((ex_ - 2 * s, ey_ + 8 * s, ex_ + 8 * s, ey_ - 6 * s), fill=INK, width=int(6 * s))
+    elif expr == "bored":
+        d.line((cx - 20 * s, my + 10 * s, cx + 14 * s, my + 5 * s), fill=INK, width=int(6 * s))
+    elif expr == "relief":   # blowing the air out
+        d.ellipse((cx - 11 * s, my - 6 * s, cx + 11 * s, my + 14 * s), fill=(120, 40, 50), outline=INK, width=int(5 * s))
+    elif expr in ("full", "fullshock"):   # pressed shut over a stuffed mouth
+        d.line([(cx + i * 7 * s, my + 2 * s + (4 if i % 2 else -4) * s) for i in range(-2, 3)], fill=INK, width=int(6 * s), joint="curve")
+    elif expr == "grin":   # stiff fake smile
+        d.chord((cx - 32 * s, my - 30 * s, cx + 32 * s, my + 18 * s), 0, 180, fill="white", outline=INK, width=int(5 * s)); d.line((cx - 26 * s, my + 5 * s, cx + 26 * s, my + 5 * s), fill=INK, width=int(3 * s))
+        for i in (-1, 0, 1): d.line((cx + i * 13 * s, my - 5 * s, cx + i * 13 * s, my + 15 * s), fill=INK, width=int(3 * s))
     elif expr == "whistle":  # small puckered "o", off to one side
         d.ellipse((cx + 4 * s, my - 6 * s, cx + 24 * s, my + 14 * s), fill=(120, 40, 50), outline=INK, width=int(5 * s))
     elif expr in ("angry", "sad"):

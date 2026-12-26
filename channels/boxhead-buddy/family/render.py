@@ -5,7 +5,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent; sys.path[:0] = [str(HERE.parents[2]), str(HERE)]
 import bpy  # noqa: E402
 from tools.skit3d import family as F, kit as K  # noqa: E402
-import look as LOOK, plan, scenes, scenes2  # noqa: E402,F401
+import look as LOOK, plan, scenes, scenes2, scenes3  # noqa: E402,F401
 
 A = sys.argv[1:]; opt = lambda n, d: A[A.index(n) + 1] if n in A else d
 names = []

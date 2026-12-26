@@ -710,5 +710,73 @@
  "d_hide2": {
   "text": "Goofy cheerful cartoon dad character with a deep voice shouting an order in panic: \"Quick! Hide it all!\", animated adult man voice, very clear speech, close dry studio recording, no music, no background",
   "dur": 1.5
+ },
+ "s_bag": {
+  "text": "Crumpling and shaking a full plastic trash bag, loud and clear, close dry recording, clean, no music",
+  "dur": 1.0
+ },
+ "s_canfall": {
+  "text": "Sweeping empty plastic cups, soda cans and a cardboard box off a table, continuous light clatter tumbling into a plastic bag, loud and clear, close dry recording, clean, no music",
+  "dur": 1.3
+ },
+ "s_chewfull": {
+  "text": "Cartoon crunchy popcorn chewing with a very full mouth, three quick munches, soft, clean, close dry recording, no harsh highs, no music",
+  "dur": 0.7
+ },
+ "s_couchboom": {
+  "text": "Cartoon couch bursting open, deep soft boing of many springs with a big whoomp and toys flying out, soft, clean, close dry recording, no harsh highs, no music",
+  "dur": 1.4
+ },
+ "s_creaksoft": {
+  "text": "Small wooden creak, short and gentle, soft, clean, close dry recording, no harsh highs, no music",
+  "dur": 0.5
+ },
+ "s_grab": {
+  "text": "Fast cloth rustle, grabbing clothes, three quick grabs, loud and clear, close dry recording, clean, no music",
+  "dur": 1.0
+ },
+ "s_gulp": {
+  "text": "One big cartoon gulp, stuffing the mouth, soft, clean, close dry recording, no harsh highs, no music",
+  "dur": 0.5
+ },
+ "s_hang": {
+  "text": "Wooden picture frame knocked flat against a wall, one soft thud with a small rattle, soft, clean, close dry recording, no harsh highs, no music",
+  "dur": 0.5
+ },
+ "s_heels": {
+  "text": "Adult footsteps walking on a wooden floor, four calm steps, soft, clean, close dry recording, no harsh highs, no music",
+  "dur": 0.9
+ },
+ "s_honk": {
+  "text": "Small car short friendly double beep heard from indoors through a window, soft, soft, clean, close dry recording, no harsh highs, no music",
+  "dur": 0.6
+ },
+ "s_pop": {
+  "text": "Single soft phone notification bubble pop, soft, clean, close dry recording, no harsh highs, no music",
+  "dur": 0.5
+ },
+ "s_popfall": {
+  "text": "Popcorn pouring out of a paper bucket all at once, light rustle, soft, clean, close dry recording, no harsh highs, no music",
+  "dur": 0.6
+ },
+ "s_popspit": {
+  "text": "Cartoon spit take blowing popcorn out of the mouth, light puff and scatter, soft, clean, close dry recording, no harsh highs, no music",
+  "dur": 0.7
+ },
+ "s_rumble": {
+  "text": "Cartoon couch springs creaking and trembling, low rumble rising in tension, loud and clear, close dry recording, clean, no music",
+  "dur": 1.0
+ },
+ "s_stretch": {
+  "text": "Soft plush toy and fabric stretching slowly, small squeak, soft, clean, close dry recording, no harsh highs, no music",
+  "dur": 0.6
+ },
+ "s_whistle": {
+  "text": "Cartoon innocent whistling, short simple tune, soft, soft, clean, close dry recording, no harsh highs, no music",
+  "dur": 1.2
+ },
+ "s_carin": {
+  "text": "Small car driving in on gravel and stopping, loud and clear, close dry recording, clean, no music",
+  "dur": 1.0
  }
 }
