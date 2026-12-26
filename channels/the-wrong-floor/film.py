@@ -135,15 +135,16 @@ class Film:
     def attach(s, o, hand, loc, rot=(0, 0, 0)):
         from mathutils import Matrix, Euler; o.matrix_basis = hand.o.matrix_basis @ Matrix.Translation(loc) @ Euler([math.radians(q) for q in rot]).to_matrix().to_4x4()
 
-    def carry(s, a, dz=0.0, tilt=0.0):
-        """Both hands under the pizza box, held against the belly."""
+    def carry(s, a, dz=0.0, tilt=0.0, flat=False):
+        """Both hands under the pizza box, held against the belly. flat: open palms carry it from below, so no fingertip comes through the lid (use it from ep. 3 on)."""
         def h(q):
             w, d = q.w, q.d; c = w((0, -.435, .115 + dz)); s.box.location = tuple(c); s.box.rotation_euler = (math.radians(tilt), 0, math.radians(s.pyaw)); hh = {}
             for sd, k in ((-1, "R"), (1, "L")): hh[k] = (w((sd * .252, -.405, .098 + dz)), d((-sd, -.30, -.10)), d((-sd * .55, -.1, 1)), (.30, .30, .32, .36, .75), d((sd * .9, .35, -1)))   # hands hold the box by its sides, thumbs on top
+            if flat: hh = {k: (w((sd * .278, -.42, .025 + dz)), d((-sd, -.25, 0)), d((0, 0, 1)), (.12, .10, .10, .12, .10), d((sd * .9, .35, -1))) for sd, k in ((-1, "R"), (1, "L"))}
             return hh
         return h
 
-    def pick(s, loc, yaw=0, **k): s.pyaw = yaw; return s.act("pic", loc, yaw, hands=s.carry(None, k.pop("dz", 0), k.pop("btilt", 0)), **k)
+    def pick(s, loc, yaw=0, **k): s.pyaw = yaw; return s.act("pic", loc, yaw, hands=s.carry(None, k.pop("dz", 0), k.pop("btilt", 0), k.pop("flat", False)), **k)
 
 
     def tree(s, o, on):

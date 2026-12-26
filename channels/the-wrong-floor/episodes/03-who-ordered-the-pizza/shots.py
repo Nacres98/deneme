@@ -17,19 +17,19 @@ class Ep(film.Film):
         s.camera(mix((-.05, Y - 1.75, 1.47), (-.05, Y - 1.58, 1.47), S(t, 0, 1.8)), (-.06, Y, 1.42), 42, focus=(-.1, Y - .15, 1.45), f=2.0, t=t)
 
     def s02(s, t):
-        k = S(t, 1.0, 1.25); s.pick((0, Y + .1, 0), 0, look=mix((-.6, Y - .5, 1.5), (.6, Y - .5, 1.55), k), face=dict(brow=(.95, -.9), lid=(9, -6), smile=-.2), dz=.05 + .06 * bump(t, 1.55, .25), shrug=1.0 * S(t, .1, .3), tremble=.7, tilt=4 * math.sin(t * 5)); s.act("max", (-.66, Y + .15, 0), 30, look=(0, Y, 1.7), face=UP); s.act("zoe", (.68, Y + .2, 0), -30, look=(0, Y, 1.7), face=dict(brow=(.1, .5), squint=.4)); s.back(4); s.desk_light(0, 1, 1.6)
+        k = S(t, 1.0, 1.25); s.pick((0, Y + .1, 0), 0, look=mix((-.6, Y - .5, 1.5), (.6, Y - .5, 1.55), k), face=dict(brow=(.95, -.9), lid=(9, -6), smile=-.2), flat=True, dz=.05 + .06 * bump(t, 1.55, .25), shrug=1.0 * S(t, .1, .3), tremble=.7, tilt=4 * math.sin(t * 5)); s.act("max", (-.66, Y + .15, 0), 30, look=(0, Y, 1.7), face=UP); s.act("zoe", (.68, Y + .2, 0), -30, look=(0, Y, 1.7), face=dict(brow=(.1, .5), squint=.4)); s.back(4); s.desk_light(0, 1, 1.6)
         s.camera(mix((0, Y - 1.9, 1.52), (0, Y - 1.75, 1.54), S(t, 0, 2.5)), (0, Y, 1.52), 38, focus=(0, Y - .05, 1.64), f=2.4, t=t)
 
     def s03(s, t):   # Zoe looks from him down to the box
-        k = S(t, 1.15, 1.4); s.pick((-.52, Y + .22, 0), 22, look=mix((.3, Y, 1.55), (-.45, Y - .2, 1.0), S(t, 1.6, 1.9)), face=UP, dz=.05); s.act("max", (.66, Y + .62, 0), -10, look=(0, Y, 1.4), face=UP); s.act("zoe", (.16, Y, 0), -24, look=mix((-.5, Y + .15, 1.72), (-.42, Y - .22, 1.05), k), face=dict(brow=(-.1, .65), browl=.9 * S(t, .5, .8), squint=.5, smile=-.2), blink=(1.2,), hands=lambda a: {"R": (mix((.10, Y - .30, .98), (-.10, Y - .33, 1.14), S(t, 1.0, 1.3)), a.d((-.55, -.9, .10)), a.d((-.1, 0, -1)), "point")}); s.back(4); s.desk_light(.05)
+        k = S(t, 1.15, 1.4); s.pick((-.52, Y + .22, 0), 22, look=mix((.3, Y, 1.55), (-.45, Y - .2, 1.0), S(t, 1.6, 1.9)), face=UP, dz=.05, flat=True); s.act("max", (.66, Y + .62, 0), -10, look=(0, Y, 1.4), face=UP); s.act("zoe", (.16, Y, 0), -24, look=mix((-.5, Y + .15, 1.72), (-.42, Y - .22, 1.05), k), face=dict(brow=(-.1, .65), browl=.9 * S(t, .5, .8), squint=.5, smile=-.2), blink=(1.2,), hands=lambda a: {"R": (mix((.10, Y - .30, .98), (-.10, Y - .33, 1.14), S(t, 1.0, 1.3)), a.d((-.55, -.9, .10)), a.d((-.1, 0, -1)), "point")}); s.back(4); s.desk_light(.05)
         s.camera(mix((.02, Y - 1.65, 1.50), (.0, Y - 1.5, 1.49), S(t, 0, 2.4)), (.03, Y, 1.42), 38, focus=(.14, Y - .15, 1.5), f=2.2, t=t)
 
     def s04(s, t):   # the receipt
-        s.rec.hide_render = False; s.pick((0, Y + .1, 0), 0, look=(0, Y - .3, 1.0), dz=.05); s.act("max", (-1.2, Y + .5, 0), 0); s.act("zoe", (1.2, Y + .5, 0), 0); s.light(key=((-.5, Y - .9, 2.0), (0, Y - .33, 1.08), 11, WARM), fill=((.7, Y - .9, 1.7), (0, Y - .33, 1.08), 4, COOL)); s.unseen(s.screen); s.unseen(s.desk); u = S(t, 0, 2.7); c = (0, Y - .355, 1.07)
-        s.camera(mix((0, Y - .86, 1.62), (0, Y - .72, 1.52), u), mix((0, Y - .33, 1.07), (0, Y - .375, 1.07), u), 42, focus=c, f=5.0, t=t)
+        s.rec.hide_render = False; s.pick((0, Y + .1, 0), 0, look=(0, Y - .3, 1.0), dz=.05, flat=True); s.act("max", (-1.2, Y + .5, 0), 0); s.act("zoe", (1.2, Y + .5, 0), 0); s.light(key=((-.5, Y - .9, 2.0), (0, Y - .33, 1.08), 11, WARM), fill=((.7, Y - .9, 1.7), (0, Y - .33, 1.08), 4, COOL)); s.unseen(s.screen); s.unseen(s.desk); u = S(t, 0, 2.7); c = (0, Y - .355, 1.07)
+        s.camera(mix((0, Y - .86, 1.62), (0, Y - .72, 1.52), u), mix((0, Y - .33, 1.07), (0, Y - .375, 1.07), u), 37, focus=c, f=5.0, t=t)
 
     def s05(s, t):   # his face while he reads the year
-        k = S(t, 1.45, 1.75); s.pick((0, Y + .1, 0), 0, look=mix((0, Y - .3, 1.0), (.2, Y - 2, 1.65), k), face=dict(brow=(.6 + .4 * k, -.7), lid=(3 + 7 * k, -4)), dz=.05, tremble=.4 + .5 * k); s.act("max", (-.50, Y + .20, 0), 24, look=mix((0, Y - .3, 1.0), (0, Y, 1.75), k), face=UP); s.act("zoe", (.52, Y + .26, 0), -24, look=mix((0, Y - .3, 1.0), (0, Y, 1.75), k), face=dict(brow=(.6, .1))); s.back(4); s.desk_light(0, 1, 1.6); s.rec.hide_render = False
+        k = S(t, 1.45, 1.75); s.pick((0, Y + .1, 0), 0, look=mix((0, Y - .3, 1.0), (.2, Y - 2, 1.65), k), face=dict(brow=(.6 + .4 * k, -.7), lid=(3 + 7 * k, -4)), dz=.05, flat=True, tremble=.4 + .5 * k); s.act("max", (-.50, Y + .20, 0), 24, look=mix((0, Y - .3, 1.0), (0, Y, 1.75), k), face=UP); s.act("zoe", (.52, Y + .26, 0), -24, look=mix((0, Y - .3, 1.0), (0, Y, 1.75), k), face=dict(brow=(.6, .1))); s.back(4); s.desk_light(0, 1, 1.6); s.rec.hide_render = False
         s.camera(mix((0, Y - 1.75, 1.52), (0, Y - 1.5, 1.56), S(t, 0, 2.6)), (0, Y, 1.55), 38, focus=(0, Y - .05, 1.64), f=2.2, t=t)
 
     def ondesk(s, op=0.0):
