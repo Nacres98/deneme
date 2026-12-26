@@ -45,3 +45,4 @@ channels/the-wrong-floor/tests/
 channels/the-wrong-floor/episodes/*/build/
 channels/the-wrong-floor/episodes/*/audio/**/*.wav
 channels/the-wrong-floor/episodes/*/audio/vo/*.mp3
+reference/analysis/*/s*.jpg
