@@ -6,3 +6,4 @@
 - panel_7e6f74ba (When I'm Lucky, user upload via panel), 16 Dec 2026: montage skit, 4 moments × wide/close/smug-face, lo-fi beat, hard cuts; adapted as Boxhead Buddy 03-lucky; see reference/analysis/panel_7e6f74ba/report.md
 - panel_e4b64bca (What parents see vs what I see, user upload via panel), 17 Dec 2026: 4 pairs reality → imagination, caption swaps per cut, punch-in cuts in the chase, run-at-camera ending; adapted as Boxhead Buddy 04-parents-see; see reference/analysis/panel_e4b64bca/report.md
 - panel_2b1048ea (What do you do for fun on Christmas?, user upload via panel), 23 Dec 2026: title + activity line per cut (snowball fight, sledding, snowman), phone punchline; adapted as Boxhead Buddy 05-christmas-fun (own cheer voices with lip sync, extra presents shot); see reference/analysis/panel_2b1048ea/report.md
+- [testedforcreators_1k_views](testedforcreators_1k_views.md): why Shorts stop at 1K views (PARTIAL, not watched; needs transcript)
