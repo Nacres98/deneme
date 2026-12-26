@@ -49,8 +49,8 @@ SAY = {   # spoken line shown as a subtitle: (start, end, text)
 
 
 def story_look(im, s, i, n, draw):
-    """story() for the realistic look: lighter grade, plus the spoken line as a subtitle (many people watch muted)."""
-    im.paste(ImageEnhance.Color(ImageEnhance.Brightness(im.convert("RGB")).enhance(1.03)).enhance(1.1)); draw.caption(im, "Mom is home!" if s["id"] in ("fm_pose", "fm_burst") else "Mom is home in 5 min!", y=250, size=88)
+    """story() for the realistic look: deeper contrast, plus the spoken line as a subtitle (many people watch muted)."""
+    im.paste(ImageEnhance.Color(ImageEnhance.Contrast(ImageEnhance.Brightness(im.convert("RGB")).enhance(.95)).enhance(1.2)).enhance(1.16)); draw.caption(im, "Mom is home!" if s["id"] in ("fm_pose", "fm_burst") else "Mom is home in 5 min!", y=250, size=88)
     a, b = s["clock"]; f = s["id"] == "fm_pose"; v = max(0, a - i / 10) if f else a + (b - a) * min(1, i / (n - 1)); clock(im, v + (.999 if v > 0 and f else 0), draw, v <= 0)
     for t0, t1, x in SAY.get(s["id"], []):
         if t0 <= i / 30 < t1: draw.caption(im, x, y=1400, size=int(104 * (.86 + .14 * min(1, (i / 30 - t0) * 30 / 4))), col=(255, 222, 70))

@@ -144,7 +144,7 @@ def mom_phone(name="ph"):
     t = Z._tex_plane(name + "s", Z._img(name + "i", 300, 600, paint), .18, .36, o, (0, -.0115, 0)); m = t.data.materials[0].node_tree; P = m.nodes["Principled BSDF"]; tx = [n for n in m.nodes if n.type == "TEX_IMAGE"][0]; m.links.new(tx.outputs["Color"], P.inputs["Emission Color"]); P.inputs["Emission Strength"].default_value = .7; return o
 
 
-@scene([(0.0, "d_momcoming2", "d", 0), (0.55, "b_scream3", "b", -8)], [(0.0, "s_buzz", -9), (0.3, "s_popburst", -5)])
+@scene([(0.0, "d_momcoming2", "d", 0), (0.55, "b_scream3", "b", -8)], [(0.0, "s_buzz", -20), (0.3, "s_popburst", -9)])
 def fm_call():
     """Frame 1 is already the problem: the phone says MOM, both are in shock, the popcorn flies."""
     b, p = buddy(), dad(); B, P = _couch(p); _mess(3, 24, (-1.35, 1.35), (-.75, .62), ((0, .75, .3),)); C = cam((0, -1.86, 1.5), (0, .95, 1.04), 28, (0, -1.6, 1.47), (0, .95, 1.1), 1.0); ph = mom_phone(); ph.scale = (1.5,) * 3; pc = popcorn(); T0 = .3; rnd = random.Random(6)
