@@ -157,13 +157,44 @@ def openbag():
 
 
 # ---------------------------------------------------------------- the shots
+def iphone(name="ip"):
+    """A modern smartphone like everyone's (no logo): titanium frame, black bezel, pill camera, lock screen with Mom's text. Faces -Y."""
+    import numpy as np
+    from PIL import Image, ImageDraw, ImageFilter, ImageFont
+    o = empty(name); W, H_ = .206, .4315; ti = mat("ipti", (150, 146, 140), .28, metal=1.0); gl = mat("ipgl", (4, 4, 6), .08, spec=.8)
+    block(name + "b", (W, .022, H_), ti, o, bevel=.0108, seg=6); D = bpy.data.objects[name + "b"].data
+    def rr(n, w, h, r, d, M, y):
+        import bmesh
+        P = [(sx * (w / 2 - r) + r * cos(rad(a)), sz * (h / 2 - r) + r * sin(rad(a))) for sx, sz, a0 in ((1, 1, 0), (-1, 1, 90), (-1, -1, 180), (1, -1, 270)) for a in range(a0, a0 + 91, 6)]; k = len(P); me = bpy.data.meshes.new(n); me.from_pydata([(x, y, z) for x, z in P] + [(x, y + d, z) for x, z in P], [], [tuple(range(k)), tuple(range(2 * k - 1, k - 1, -1))] + [(i, i + k, (i + 1) % k + k, (i + 1) % k) for i in range(k)]); bm = bmesh.new(); bm.from_mesh(me); bmesh.ops.recalc_face_normals(bm, faces=bm.faces); bm.to_mesh(me); bm.free(); return K._obj(n, me, o, material=M)
+    bpy.data.objects.remove(bpy.data.objects[name + "b"]); f = rr(name + "f", W, H_, .034, .022, ti, -.011); m = f.modifiers.new("b", "BEVEL"); m.width = .004; m.segments = 4; m.limit_method = "ANGLE"; bpy.ops.object.select_all(action="DESELECT"); rr(name + "g", W - .007, H_ - .007, .031, .004, gl, -.0122)
+    for z, h in ((.115, .030), (.072, .030), (.155, .016)): block(f"{name}k{z}", (.004, .008, h), ti, o, (-W / 2 - .001, 0, z), bevel=.0015, seg=2)
+    block(name + "kr", (.004, .008, .05), ti, o, (W / 2 + .001, 0, .085), bevel=.0015, seg=2); w, h = 1200, 2602
+    def paint(_, im):
+        I = lambda n, z: ImageFont.truetype(f"/usr/share/fonts/opentype/inter/{n}.otf", z); x, y = np.meshgrid(np.linspace(0, 1, w), np.linspace(0, 1, h))   # our own flowing wallpaper
+        A = np.zeros((h, w, 3)); A[:] = (34, 20, 92); lay = [(.30, .10, 1.6, .4, (70, 40, 190), (120, 60, 230)), (.46, .09, 1.3, 2.2, (236, 62, 140), (255, 98, 96)), (.62, .08, 1.7, 4.0, (255, 120, 60), (255, 190, 80)), (.80, .07, 1.2, 1.2, (40, 170, 235), (90, 90, 245))]
+        for c, a, fr, ph, c1, c2 in lay:
+            e = c + a * np.sin(x * math.pi * fr + ph) + .05 * np.sin(x * 9 * fr / 2 + ph * 2) * .4; k = 1 / (1 + np.exp(-(y - e) * 260)); g = np.clip((y - e) / .22, 0, 1)[..., None]; col = np.array(c1) * (1 - g) + np.array(c2) * g; sh = np.exp(-np.clip(e - y, 0, 1) / .018) * (y < e) * .35; A = A * (1 - sh[..., None]); A = A * (1 - k[..., None]) + col * k[..., None]
+        B = Image.fromarray(A.clip(0, 255).astype("uint8")).convert("RGBA"); wh = (255, 255, 255, 255); d = ImageDraw.Draw(B)
+        d.text((600, 700), "Friday, June 5", font=I("InterDisplay-SemiBold", 74), fill=wh, anchor="mm"); d.text((600, 890), "4:55", font=I("InterDisplay-SemiBold", 300), fill=wh, anchor="mm")
+        bx = (44, 1170, 1156, 1480); m = Image.new("L", (w, h), 0); ImageDraw.Draw(m).rounded_rectangle(bx, 78, fill=255); fr = Image.blend(B.filter(ImageFilter.GaussianBlur(46)), Image.new("RGBA", (w, h), (250, 246, 250, 255)), .74); so = m.filter(ImageFilter.GaussianBlur(26)).point(lambda v: v * 60 // 255); B.paste((0, 0, 0, 255), (0, 10), so); B.paste(fr, (0, 0), m); d = ImageDraw.Draw(B)
+        ic = Image.new("RGBA", (170, 170)); q = ImageDraw.Draw(ic); [q.line((0, r, 170, r), fill=(int(98 - 60 * r / 170), int(236 - 34 * r / 170), int(110 - 50 * r / 170), 255)) for r in range(170)]; q.ellipse((28, 34, 142, 126), fill=wh); q.polygon([(48, 108), (40, 140), (82, 120)], fill=wh); im_ = Image.new("L", (170, 170), 0); ImageDraw.Draw(im_).rounded_rectangle((0, 0, 169, 169), 40, fill=255); B.paste(ic, (84, 1240), im_)
+        d.text((292, 1276), "MOM", font=I("Inter-Bold", 76), fill=(12, 12, 16, 255), anchor="lm"); d.text((1108, 1276), "now", font=I("Inter-Regular", 54), fill=(110, 106, 116, 255), anchor="rm"); d.text((292, 1376), "I'll be home in 5 min", font=I("Inter-SemiBold", 76), fill=(18, 18, 24, 255), anchor="lm")
+        for cx in (190, 1010): d.ellipse((cx - 75, 2300, cx + 75, 2450), fill=(24, 20, 44, 255))
+        d.rounded_rectangle((176, 2340, 204, 2412), 8, fill=wh); d.polygon([(166, 2336), (214, 2336), (204, 2362), (176, 2362)], fill=wh); d.rounded_rectangle((968, 2350, 1052, 2408), 12, fill=wh); d.rectangle((994, 2338, 1026, 2352), fill=wh); d.ellipse((990, 2358, 1030, 2398), fill=(24, 20, 44, 255)); d.rounded_rectangle((400, 2550, 800, 2564), 7, fill=wh)
+        d.text((92, 100), "", font=I("Inter-Bold", 50), fill=wh); d.rounded_rectangle((420, 46, 780, 150), 52, fill=(0, 0, 0, 255)); d.ellipse((700, 72, 752, 124), fill=(16, 18, 34, 255)); d.text((210, 98), "4:55", font=I("Inter-Bold", 54), fill=wh, anchor="mm")
+        for i in range(4): d.rounded_rectangle((892 + 22 * i, 116 - 13 * (i + 1), 908 + 22 * i, 118), 4, fill=wh)
+        d.rounded_rectangle((1010, 74, 1090, 118), 12, outline=wh, width=5); d.rounded_rectangle((1019, 83, 1068, 109), 5, fill=wh); d.rounded_rectangle((1094, 88, 1101, 104), 3, fill=wh)
+        c = Image.new("L", (w, h), 0); ImageDraw.Draw(c).rounded_rectangle((0, 0, w - 1, h - 1), 164, fill=255); K_ = Image.new("RGBA", (w, h), (4, 4, 6, 0)); K_.paste(B, (0, 0), c); im.paste(K_)
+    t = Z._tex_plane(name + "s", Z._img(name + "i", w, h, paint), W - .013, (W - .013) * h / w, o, (0, -.01245, 0)); m = t.data.materials[0].node_tree; P = m.nodes["Principled BSDF"]; tx = [n for n in m.nodes if n.type == "TEX_IMAGE"][0]; m.links.new(tx.outputs["Color"], P.inputs["Emission Color"]); m.links.new(tx.outputs["Alpha"], P.inputs["Alpha"]); [m.links.remove(l) for l in list(P.inputs["Base Color"].links)]; P.inputs["Base Color"].default_value = (.004, .004, .006, 1); P.inputs["Emission Strength"].default_value = 1.3; P.inputs["Roughness"].default_value = .12; P.inputs["Specular IOR Level"].default_value = .015; return o
+
+
 focus("m4_msg", (-.5, .6, 1.2))
 @scene([], [(0.0, "s_ding", -3), (0.12, "s_buzz", -20)])
 def m4_msg():
     """Frame one is the message."""
-    home4(); b = buddy(); ph = phone(); C = fcam(lambda t: (-.5, .13 - .05 * ez(t, 0, .7), 1.2), (-.5, .6, 1.2), 30); block("thumb", (.075, .06, .16), mat("skin", K.SKIN, .45), None, (-.385, .575, 1.06), rot=(0, rad(-24), 0), bevel=.03, seg=6)
+    home4(); b = buddy(); ph = iphone(); C = fcam(lambda t: (-.5, .235 + .03 * ez(t, 0, .7), 1.2), (-.5, .6, 1.2), 30); block("thumb", (.075, .06, .16), mat("skin", K.SKIN, .45), None, (-.415, .574, 1.045), rot=(0, rad(-24), 0), bevel=.03, seg=6)
     def upd(t):
-        act(b, [(0, dict(x=-.5, y=3.5))], t); s = .004 * sin(75 * t) * (t < .5); ph.location = (-.5 + s, .6, 1.2); ph.rotation_euler = (rad(4), rad(4), rad(-3)); C(t)
+        act(b, [(0, dict(x=-.5, y=3.5))], t); s = .004 * sin(75 * t) * (t < .5); ph.location = (-.508 + s, .6, 1.182); ph.rotation_euler = (rad(3), rad(3.5), rad(-5)); C(t)
     return upd
 
 
