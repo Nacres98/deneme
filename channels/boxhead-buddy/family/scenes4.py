@@ -120,7 +120,7 @@ PX = -.60
 
 def hands_y(t):
     """Front of his hands while he bulldozes the mess to the couch (both shots use the same run)."""
-    return -1.62 + 3.0 * math.sin(math.pi / 2 * seg(t, -.10, 2.55)) ** 1.25 - .42 * ez(t, 2.72, 3.05)
+    return -1.62 + 3.0 * math.sin(math.pi / 2 * seg(t, -.10, 2.55)) ** 1.25 - .24 * math.sin(math.pi * seg(t, 1.98, 2.36)) ** 2 - .42 * ez(t, 2.60, 2.85)
 
 
 def push():
@@ -224,13 +224,15 @@ def m4_push():
 
 OFF = 1.5
 focus("m4_under", (-.6, 1.1, .3))
-@scene([(0.55, "b_hup2", "b", -9), (1.50, "b_sigh", "b", -10)], [(0.0, "s_stuffin", -1), (0.88, "s_thump", -7), (1.28, "s_flap", -2)])
+@scene([(0.55, "b_hup2", "b", -9), (1.26, "b_sigh", "b", -10)], [(0.0, "s_stuffin", -1), (0.86, "s_thump", -7), (1.10, "s_flap", -2)])
 def m4_under():
     """In it all goes, under the couch, by hand. The skirt falls shut."""
-    home4(); b = buddy(); play = push(); K.area((-2.3, .1, 2.2), (-.6, .9, .4), 60, 1.2, (255, 240, 222)); C = fcam(lambda t: (-2.42, .52 + .10 * ez(t, 0, 1), .40 + .20 * ez(t, 1.26, 1.6)), lambda t: (-.62, .92 - .44 * ez(t, 1.26, 1.6), .46 + .16 * ez(t, 1.26, 1.6)), 29)
+    home4(); b = buddy(); play = push(); K.area((-2.3, .1, 2.2), (-.6, .9, .4), 60, 1.2, (255, 240, 222)); C = fcam(lambda t: (-2.36, .98 - .40 * ez(t, 1.06, 1.38), .30 + .30 * ez(t, 1.06, 1.38)), lambda t: (-.62, 1.02 - .54 * ez(t, 1.06, 1.38), .44 + .18 * ez(t, 1.06, 1.38)), 27)
     def upd(t):
-        T = t + OFF; play(T); y = hands_y(T); k = ez(t, 1.28, 1.58); crawl(b, T, dict(lean=60 - 48 * k, nod=-34 + 34 * k, rz=180 + 95 * k, turn=32 * (1 - k), z=-.17, look=(0, 0)), "angry" if t < 1.0 else ("worried" if t < 1.52 else "relief"))
-        if k > .02: act(b, [(0, dict(x=PX, y=y - .50, z=-.17, rz=180 + 95 * k, ground=False, lean=60 - 48 * k, nod=-34 + 40 * k, lL=(0, 88), lR=(0, 88), aL=(62 - 40 * k, 6, 10 + 30 * k), aR=(62 - 40 * k, 6, 10 + 30 * k), expr="worried" if t < 1.52 else "relief"))], t)
+        T = t + OFF; play(T); y = hands_y(T)
+        for e in play.E: e.location.y += ez(t, .45, 1.0) * max(0, 1.56 - e.location.y)
+        k = ez(t, 1.08, 1.36); crawl(b, T, dict(lean=60 - 48 * k, nod=-34 + 34 * k, rz=180 + 95 * k, turn=58 * (1 - k), z=-.17, look=(0, 0)), "angry" if t < .9 else ("worried" if t < 1.30 else "relief"))
+        if k > .02: act(b, [(0, dict(x=PX, y=y - .50, z=-.17, rz=180 + 95 * k, ground=False, lean=60 - 48 * k, nod=-34 + 40 * k, lL=(0, 88), lR=(0, 88), aL=(62 - 40 * k, 6, 10 + 30 * k), aR=(62 - 40 * k, 6, 10 + 30 * k), expr="worried" if t < 1.30 else "relief"))], t)
         skirt(under(play, [(PX - .23, y - .02, .13, .08), (PX + .23, y - .02, .13, .08)] if k < .3 else ())); C(t, .006 * (t < 1.0))
     return upd
 
