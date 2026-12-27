@@ -5,7 +5,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent; sys.path[:0] = [str(HERE.parents[2]), str(HERE)]
 import bpy  # noqa: E402
 from tools.skit3d import family as F, kit as K  # noqa: E402
-import look as LOOK, plan, scenes, scenes2, scenes3  # noqa: E402,F401
+import look as LOOK, plan, scenes, scenes2, scenes3, scenes4  # noqa: E402,F401
 
 A = sys.argv[1:]; opt = lambda n, d: A[A.index(n) + 1] if n in A else d
 names = []
@@ -18,7 +18,7 @@ dur = {i: d for s in [*plan.VIDEOS, *plan.STORIES] for i, d in plan.shots(s)}
 for n in names:
     try:
         sc = K.reset(pct, smp); sc.cycles.adaptive_threshold = 0.05; sc.cycles.max_bounces = 4; sc.cycles.diffuse_bounces = 3; sc.cycles.denoising_prefilter = "FAST"; sc.cycles.denoising_quality = "BALANCED"; sc.render.threads_mode = 'FIXED'; sc.render.threads = int(opt('--threads', 1)); sc.view_settings.exposure = 0.3; K.paint_face.__defaults__[4].clear(); K.paint_frog_mouth.__defaults__[2].clear()
-        fn, ev, _ = scenes.SC[n]; F.EV[:] = ev; upd = fn(); LK = '--look' in A; LK and LOOK.apply(n); out = HERE / "build" / ("stills" if still else "frames2" if "--look" in A else "frames") / n; out.mkdir(parents=True, exist_ok=True)
+        fn, ev, _ = scenes.SC[n]; F.EV[:] = ev; upd = fn(); LK = '--look' in A; LK and (LOOK.apply(n), 'mh4' in bpy.data.objects and scenes4.finish(n)); out = HERE / "build" / ("stills" if still else "frames2" if "--look" in A else "frames") / n; out.mkdir(parents=True, exist_ok=True)
         ts = [float(x) for x in still.split(",")] if still else [i / 30 for i in range(round(dur[n] * 30))]
         for i, t in enumerate(ts):
             f = out / (f"t{t:.2f}.png" if still else f"f{i:04d}.png")

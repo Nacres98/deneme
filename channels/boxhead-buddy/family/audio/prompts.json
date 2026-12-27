@@ -778,5 +778,25 @@
  "s_carin": {
   "text": "Small car driving in on gravel and stopping, loud and clear, close dry recording, clean, no music",
   "dur": 1.0
+ },
+ "s_ding": {
+  "text": "Phone message notification, two warm bright chime notes, loud and clear, close dry recording, clean, no music",
+  "dur": 0.7
+ },
+ "s_slide": {
+  "text": "Pile of clothes, a plastic bag and toys pushed along a wooden floor, dragging swoosh, loud and clear, close dry recording, clean, no music",
+  "dur": 1.3
+ },
+ "s_flap": {
+  "text": "Heavy fabric flap falling shut, one short soft whump, loud and clear, close dry recording, clean, no music",
+  "dur": 0.5
+ },
+ "s_tabsweep": {
+  "text": "Arm sweeping soda cans and a cardboard pizza box off a wooden table into a plastic garbage bag, cans clinking and rustling, loud and clear, close dry recording, clean, no music",
+  "dur": 1.4
+ },
+ "s_stuffin": {
+  "text": "Clothes and plush toys being stuffed under a couch, fabric rustle and soft thuds, loud and clear, close dry recording, clean, no music",
+  "dur": 1.1
  }
 }
