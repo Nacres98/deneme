@@ -105,7 +105,7 @@ def finish(n):
 # ---------------------------------------------------------------- things
 def table_things():
     """Real things on the coffee table: (empty, location, euler, mass, friction, bounce)."""
-    z = TH + .003; return [(real("pizza", "o_pizza", .92), (TX + .02, TY + .02, z), (0, 0, 0), .35, .4, .05), (real("cola", "o_cola"), (TX + .33, TY - .08, z), (0, 0, 10), .06, .35, .2), (real("orange", "o_orange"), (TX + .41, TY + .09, z), (0, 0, -20), .06, .35, .2), (real("lemon", "o_lemon"), (TX - .27, TY - .10, z + .045), (90, 0, 62), .05, .3, .2), (real("chips", "o_chips", .92), (TX - .40, TY + .02, z + .08), (-84, 0, 16), .05, .4, .05), (real("cup", "o_cup", .85), (TX + .27, TY + .13, z), (0, 0, 30), .10, .4, .1)]
+    z = TH + .003; return [(real("pizza", "o_pizza", .92), (TX + .02, TY + .02, z), (0, 0, 0), .35, .4, .05), (real("cola", "o_cola"), (TX + .33, TY - .08, z), (0, 0, 10), .06, .35, .2), (real("orange", "o_orange"), (TX + .41, TY + .09, z), (0, 0, -20), .06, .35, .2), (real("lemon", "o_lemon"), (TX - .215, TY - .12, z), (0, 0, 40), .05, .3, .2), (real("chips", "o_chips", .92), (TX - .40, TY - .12, z + .085), (-88, 0, 8), .05, .4, .05), (real("cup", "o_cup", .85), (TX + .30, TY + .05, z), (0, 0, 30), .10, .4, .1)]
 
 
 FLOOR = [("laundry", .64, (-.62, -.95, 0), (0, 0, 30), .5), ("folded", .82, (-.36, -.30, 0), (0, 0, 20), .4), ("clothes", .62, (-.80, -.42, 0), (0, 0, 70), .3), ("soccer", .92, (-.88, -.05, 0), (0, 20, 0), .25), ("teddy", .80, (-.50, .22, .10), (-90, 0, 24), .25), ("bagfull", .56, (-.26, -.72, 0), (0, 0, -20), .4), ("socko", .85, (-.42, .64, .05), (90, 0, 40), .05), ("chips", .85, (-.95, .38, .075), (-86, 0, -24), .06)]
@@ -197,16 +197,17 @@ def m4_table():
     """He runs in with a bin bag and clears the table with one arm; everything falls in by its own weight."""
     home4(); b = buddy(); bg = openbag(); I = table_things(); BX, BY = TX - .575 - .275, TY + .02; LFT = 1.62; Y = .88
     hx = lambda t: TX + .62 - 1.24 * (.7 * seg(t, .42, 1.46) + .3 * ez(t, .42, 1.46)); ring = [((.16, .012, .44), (BX + .245 * cos(a), BY + .225 * sin(a), .22), (0, 0, math.degrees(a) + 90)) for a in [k * math.pi / 6 for k in range(12)] if cos(a) < .75]
-    play = sim("table", I, [((.10, .46, .20), lambda t: ((hx(t), TY + .02, TH + .105 + (.5 if t < .36 else 0)), (0, 0, 0)))], [((1.15, .5, .05), (TX, TY, TH - .026), (0, 0, 0)), ((.03, .5, .40), (TX - .56, TY, .21), (0, 0, 0)), ((1.8, .01, .16), (TX - .30, TY - .215, TH + .05), (0, 0, 0)), ((1.8, .01, .16), (TX - .30, TY + .265, TH + .05), (0, 0, 0)), ((.012, .56, .40), (BX - .285, BY, .62), (0, 0, 0)), *ring], dur=2.2, pre=8)
+    play = sim("table", I, [((.10, .46, .20), lambda t: ((hx(t), TY + .02, TH + .105 + (.5 if t < .36 else 0)), (0, 0, 0)))], [((1.15, .5, .05), (TX, TY, TH - .026), (0, 0, 0)), ((.03, .5, .40), (TX - .56, TY, .21), (0, 0, 0)), ((1.2, .01, .16), (TX, TY - .215, TH + .05), (0, 0, 0)), ((1.2, .01, .16), (TX, TY + .265, TH + .05), (0, 0, 0)), ((.012, .56, .80), (BX - .27, BY, .82), (0, 0, 0)), *ring], dur=2.2, pre=8)
     C = fcam(lambda t: (.30 - .20 * ez(t, .8, 1.5), -1.36, 1.06), lambda t: (.46 - .40 * ez(t, .62, 1.4), .45, .60), 26); x = lambda t: TX + 1.02 - .67 * ez(t, -.12, .36) - .98 * (.6 * seg(t, .46, 1.42) + .4 * ez(t, .46, 1.42)) - 1.9 * seg(t, 1.74, 2.1) ** 1.5
     bk = [(0, dict(y=Y, rz=-52, expr="worried", lean=12, look=(-.6, -.5))), (.34, dict(rz=0, lean=32, turn=-18)), (.42, dict(expr="angry", lean=36)), (1.42, dict(lean=38, expr="angry", look=(-.7, -.7))), (1.62, dict(lean=14, expr="worried", rz=-30, look=(-.8, -.5))), (1.78, dict(rz=-80, lean=16))]
     def upd(t):
         X = x(t); run = t < .34 or t > 1.72; w = H.walk(t, 2.6, 40, .05) if run else H.walk(t, 1.5, 14, 0); act(b, bk, t, lambda t, s: dict({k: v for k, v in w.items() if k[0] == "l" or k == "z"}, x=X)); play(t)
         lift = V((X - x(1.72), .22 * ez(t, 1.62, 1.8), .16 * ez(t, 1.60, 1.76))) if t > 1.6 else V((0, 0, 0)); lift.x = min(0, lift.x); k0 = 1 - ez(t, -.05, .30); inn = V((k0 * 1.45, .50 * (1 - ez(t, .12, .34)), .10 * k0)); bg.location = V((BX, BY, .002)) + lift + inn; s = 1 + .012 * sin(28 * t) * (1.0 < t < 1.6); bg.scale = (s, s, 1 - .04 * ez(t, 1.6, 1.75))
-        if t > 1.55:
+        if t > 1.52:
             for e, (q, _) in zip(play.E, play.R[46]):
-                if math.hypot(q[0] - BX, q[1] - BY) < .27: e.location += lift
-        t > 1.55 and (H.reach(b, "R", bg.location + V((-.02, .27, .42))), H.reach(b, "L", bg.location + V((.27, .06, .42))))
+                if math.hypot(q[0] - BX, q[1] - BY) < .27:
+                    k = ez(t, 1.52, 1.70); d = V((e.location.x - BX, e.location.y - BY, 0)); e.location.z -= k * max(0, e.location.z - .33); e.location -= d * (k * max(0, 1 - .15 / max(d.length, .01))); e.location += lift
+        t > 1.55 and (H.reach(b, "L", bg.location + V((.02, .27, .42))), H.reach(b, "R", bg.location + V((.26, .10, .42))))
         if .34 < t < 1.55: H.reach(b, "R", (hx(t) + .03, TY + .12, TH + .13), guess=(60, -10, 20)); H.reach(b, "L", (hx(t) + .16, TY + .16, TH + .12), guess=(60, -10, 20))
         C(t)
     return upd
