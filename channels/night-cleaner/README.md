@@ -41,3 +41,4 @@ Cast: Mia Torres (24, night cleaner), Victor Vale (45, son, acting CEO), Celeste
 Works as a 5-episode version: 1, 2, 4, 8+9 merged, 10.
 
 Evidence (search results 2026-12-28; pages themselves not opened, videos not watched): long rich/poor dramas reach millions (qVXG1XlPYcw 19.9 M, uxXNdXg-dKI 4.4 M), but those are long videos with actors, not animated Shorts. Digital i H1 2026 via search: romance 10.3 M streams, betrayal 8.4 M, revenge 7.2 M, billionaire 7th (5 M). Complaint no. 1 of viewers: plot logic (Animatic Media, small Reddit sample). YouTube "Shorts series" (seasons, episodes, "watch series" button): announced September 2026, eligibility unknown.
+- Panel copies of episodes: re-encode with `-preset slow -crf 23 -maxrate 6500k` (about 20 MB, SSIM 0.985 against the master) so every channel fits the 245 MB panel budget; full masters stay in `episodes/<id>/out/`.
