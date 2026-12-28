@@ -1,4 +1,4 @@
-# Episode 4: Fired (about 45 s) - scene plan, waiting for the user's OK (2026-12-28)
+# Episode 4: Fired (about 45 s) - scene plan approved 2026-12-28; key frames in `frames/`, waiting for the user's OK
 Labels: DAY 3 OF 10 (boardroom to street), DAY 4 OF 10 (from the elevator). Same look, voices, logo and edit code as episode 3.
 Job of the episode: pay off "why does Victor know her name" halfway (he knew her mother), use the irony of the series at full strength (he throws the owner out of her own building), make Celeste look like the rescuer, open the door to Room 40.
 
