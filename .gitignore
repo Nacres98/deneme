@@ -47,3 +47,4 @@ channels/the-wrong-floor/episodes/*/audio/**/*.wav
 channels/the-wrong-floor/episodes/*/audio/vo/*.mp3
 reference/analysis/*/s*.jpg
 reference/analysis/ig_*/
+channels/night-cleaner/build/
