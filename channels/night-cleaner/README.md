@@ -32,7 +32,7 @@ Cast: Mia Torres (24, night cleaner), Victor Vale (45, son, acting CEO), Celeste
 2. The Cup: she washed the cup that night. The proof is gone, or is it. Someone has searched her locker.
 3. Fifty-One Percent: the cup is stolen in the dark. Victor hunts the 51 % owner and sells in one week (day 10). Buyer: ROOM 40 (Arthur himself, a trap). Victor knows the name Torres. (done 2026-12-28, 38 s)
 4. Fired: Victor cuts her badge and throws her out ("just like your mother"). Celeste gives her the job back ("I want you close"). The elevator takes her to floor 40 of a 39-floor building. (done 2026-12-28, 38 s)
-5. Room 40: a hidden room on floor 40, two warm coffees, a wall of screens showing Mia. The uncut tape: a gloved hand poisons the cup, so it was not her fault. Boots come and go; under the empty cup a photo of her mother with Arthur. (plan 2026-12-28)
+5. Room 40: a hidden room on floor 40, two warm coffees, a wall of screens showing Mia. The uncut tape: a gloved hand poisons the cup, so it was not her fault. Boots come and go; under the empty cup a photo of her mother with Arthur. (DONE 2026-12-28, 52.8 s; upload sheet `shorts/05-room-40/`)
 6. My Mother's Name: a 1998 photo: Arthur, and Mia's mother. The signature is forged.
 7. The Wrong Suspect: Victor is caught with the poison bottle. He cries. He did not do it.
 8. Dead Man: Artie sits in Room 40. "Took you long enough."

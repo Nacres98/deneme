@@ -1,4 +1,4 @@
-# Episode 5: Room 40 (50-55 s) - scene plan 2026-12-28, approved; key frames in `frames/`, waiting for the user's OK
+# Episode 5: Room 40 (50-55 s) - scene plan 2026-12-28, approved and produced (52.8 s, 66 credits for clips)
 Label: DAY 4 OF 10. Same look, voices, logo and edit code as episode 4. Length rule (user, 2026-12-28): 50-55 s.
 Job of the episode: answer "who is on the 40th floor" with a bigger mystery, free Mia from her guilt of episode 2 (she did not poison him), end on her mother.
 
@@ -24,3 +24,6 @@ Logic check: Hale's tape in episode 2 showed only Mia, because the killer cut it
 Pinned question: Whose boots were those?
 
 Cost estimate: 13 key frames 19.5 + fixes up to 4.5 = at most 24; clips about 60 + retakes up to 10 = at most 70; balance about 676.5 -> about 582.
+
+Production notes: `python3 picture.py shots <names>`, then `final`; `python3 sound.py 3.5`. `repair.py` (run inside `build/hf5`) removes a strange figure from the doorway in shot 10 and keeps the photo in shot 14 a still print, both without credits.
+Shot 3 trap: when the legs come into the picture, name the full clothes (long teal trousers, flat white sneakers), otherwise the model draws a skirt and heels. Shot 6 is cut before her legs show for the same reason.
