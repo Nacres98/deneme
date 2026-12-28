@@ -1,4 +1,4 @@
-# 16 Buddy Tests It: How Many Balloons to Fly? (plan, waiting for approval, 2026-12-28)
+# 17 Buddy Tests It: How Many Balloons to Fly? (plan, waiting for approval, 2026-12-28)
 14 s, 9:16. One place (backyard, house behind). Buddy = lab goggles + white coat over the orange hoodie. Helper = Pip, small yellow chick with tiny goggles (own design).
 Rules: character about 1/3 of frame height, experiment always visible; one small caption line at a time; no hiss, no music; watermark as usual.
 
