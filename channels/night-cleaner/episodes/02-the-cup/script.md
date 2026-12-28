@@ -1,4 +1,4 @@
-# Episode 2: The Cup (about 52 s) - scene plan, waiting for the user's OK
+# Episode 2: The Cup (about 52 s) - scene plan approved 2026-12-28; key frames in `frames/`, waiting for the user's OK
 Label: DAY 1 OF 10 (night), then DAY 2 OF 10. Same look, voices, logo intro and edit code as episode 1.
 Job of the episode: pay off "who is at the door", make Celeste likeable, turn the clue into Mia's own guilt, end on a new threat.
 
