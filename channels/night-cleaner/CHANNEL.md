@@ -27,5 +27,6 @@ Plan per episode: about 12 key frames (18) + about 55 s of video on the 5-credit
 | 2026-12-28 | Episode 1 second cut: 2 key frames 3, logo intro 4 (reused in every episode), hook clip 8, close-up clip 5 | 20 | 886 |
 | 2026-12-28 | Episode 2: 11 key frames, 2 door fixes | 19.5 | 866.5 |
 | 2026-12-28 | Episode 2: 11 clips, no retakes | 49 | 817.5 |
+| 2026-12-28 | Episode 3: 11 key frames, no retakes | 16.5 | 801 |
 
 User approved the name Odd Door Studios and the five characters on 2026-12-28. Ready files: `branding/avatar_800.jpg`, `branding/banner_2560x1440.jpg`.
