@@ -14,6 +14,11 @@ Originals 1536x2720 on Higgsfield; pass the job id as `image_references` / start
 | 9 | 6b19bac1-8bcf-42a7-b728-70127809615b | stairwell |
 | 10 | 99cf6ea2-85f9-41ad-8edb-a3b01121b235 | envelope |
 | 11 | 1d26a957-944c-4985-8a89-8513b8160a9d | letter POV (first take 852c8c1a had four hands) |
-| 12 | d2164070-defb-4466-8702-3e52236a7a27 | one door (first take 00270c96 had two); Mia's bun is hard to see, fix if the user wants |
+| 12 | ebafd1ac-e453-4cca-ad71-3178236e5ce3 | one door, bun fixed (earlier takes 00270c96, d2164070) |
 
 Logo 1d6d71cb-1411-4010-ae59-1a96a03aeb5f, banner 91f56908-770e-437d-b294-bc416c01344e → `branding/make.py`.
+
+## Clip tests, shot 1 (5 s, 720p, 24 fps, 5 credits each, start_image = shot 1)
+- A `clips/01_a.mp4`: grok_video_v15_lite, job cf0ad1b5-eadc-4daf-a916-691133d16fed. Sharp, natural pour, real push-in; crops Victor's arm at the end. About 1 minute.
+- B `clips/01_b.mp4`: cinematic_studio_video_v2 std silent, job 88a2e1b6-f636-4cd6-9c09-b0474bb96273. Framing stays, softer face. About 2.5 minutes.
+Recommended: A. Waiting for the user's choice.
