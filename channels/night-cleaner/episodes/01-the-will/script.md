@@ -32,3 +32,11 @@ Time labels are now: TWO NIGHTS EARLIER (3-4), THE NEXT NIGHT (5), THE NEXT MORN
 Method that worked: Grok 1.5 Lite, start_image = key frame, the spoken line written in the prompt; its own speech is turned into our voice with ElevenLabs speech-to-speech, so the lips stay in sync.
 Voices: Mia = Jessica, Hale = Bill, Victor = Adam, news = Matilda. Keep them for the whole series. `clips/`, `audio/` and `edit.py` (reads the copies in build/hf; names in `clips/` differ: 01_a = v_grok, 05 = v05f, 06 = v06b) rebuild it.
 Clip jobs: 2 76a2b6c1, 3 b3bd8e1e, 4 1da44172, 5 46cdd49c (breath cloud removed locally), 6 38a40939 (first take 84cad1ad: cloth opened), 7 3be4cb4e, 8 fa5c77a4, 9 97859db0, 10 588ff908, 11 84ba8d34, 12 713b4b67.
+
+## Second cut (2026-12-28, 57 s, current version)
+User notes on the first cut: open on "He left you 51 %", then the channel logo and a transition, then the episode from zero; transitions, emotion and sound were too weak.
+Order: hook in the stairwell (new clip) -> logo door, through the light -> tower -> desk -> empty chair -> hall -> portrait -> Mia close-up (new clip) -> coffee pour -> whisper -> "You missed a spot" -> stairwell -> envelope -> letter -> door -> black, "EPISODE 2 IS NEXT". The 51 % line is not repeated later; shot 9 starts at "Two rules".
+Transitions: light, push into the lit window, Artie fades from his chair, push into the black cloth, vertical whip on the coffee, dips to black, push into the envelope.
+Voices: ElevenLabs eleven_v3 with emotion tags (same voices); the picture is retimed phrase by phrase to follow the voice (`cut.py`, `picture.py`). Sound: `sound.py`, stereo, one room reverb per place, ambience, foley, score cues ducked under speech; it also writes a mix without music.
+Rebuild: `python3 picture.py shots`, `python3 picture.py final`, `python3 sound.py 3.4`, then mux. The scripts read build/hf (copies are in clips/, audio/v2/ and branding/logo_intro.*).
+Jobs: hook frame a71c113b, clip c7ef1e3d; close-up frame 635bcd5f, clip 90a3ba5a; logo d1adc05c. `edit.py` is the first cut.

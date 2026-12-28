@@ -1,6 +1,6 @@
 # "Nobody Looks at the Cleaner": rich/poor mystery mini series (series 1 to make; user approved 2026-12-28)
 Umbrella cinema channel (see ../../the-wrong-floor/README.md). 10 episodes, 50-60 s, 3D cinema animation (tools/film3d), English.
-Every episode: 0-3 s the critical moment of THIS episode (cold open) -> back to the start of the day -> told in order up to and past that moment -> new question. Corner label "DAY n OF 10".
+Every episode: 0-7 s the strongest moment of THIS episode (cold open) -> channel logo door 2.5 s (`branding/logo_intro.mp4` + `.mp3`) -> told in order from the start -> new question -> "EPISODE N IS NEXT". Corner label "DAY n OF 10". Emotional voices, linked transitions, room sound and a quiet score (user, 2026-12-28).
 
 ## User decisions (2026-12-28, keep)
 - Start with this series, one pilot first; if it works, continue episode by episode, then more series on the same channel (The Fake Poor Family, Table 9; The Wrong Floor has 3 finished episodes in reserve).
