@@ -31,7 +31,7 @@ def snap(x,p,w=.05):   # move a cut to the quietest point near it
 # --- dialogue
 for s in S:
     for (o,f,a0,a1,sp) in s['V']:
-        if f=='l05_2': sp=1.0   # a name: keep it clear, 0.1 s longer than the lips
+        if f=='l05_2': f,a0,a1,sp='l05_1',1.09,1.60,1.0   # clearest take of the name, same slot
         full=load(B/f'v3/{f}.mp3',True); lvl=rms(full); x=full[max(0,int((a0-.02)*SR)):int((a1+.03)*SR)]
         if abs(sp-1)>.01:
             p=subprocess.run(['ffmpeg','-v','error','-f','f64le','-ar',str(SR),'-ac','2','-i','-','-af',f'rubberband=tempo={sp}:formant=preserved:pitchq=quality:transients=smooth','-f','f64le','-'],input=x.tobytes(),capture_output=True,check=True).stdout; x=np.frombuffer(p,np.float64).reshape(-1,2)

@@ -42,5 +42,5 @@ Rebuild: `python3 picture.py shots`, `python3 picture.py final`, `python3 sound.
 Jobs: hook frame a71c113b, clip c7ef1e3d; close-up frame 635bcd5f, clip 90a3ba5a; logo d1adc05c. `edit.py` is the first cut.
 
 ## Third cut (2026-12-28, 52.5 s, current version)
-User: the look, transitions and sounds are great, the talking was a little slow. Phrases are now up to 22 % faster (`UP`, `CAP`, `GAP` at the top of the timing code in `cut.py`), pauses inside a dialogue 20 % shorter, lips follow. "Artie?" stays at its own speed so the name is clear. No credits spent.
+User: the look, transitions and sounds are great, the talking was a little slow. Phrases are now up to 22 % faster (`UP`, `CAP`, `GAP` at the top of the timing code in `cut.py`), pauses inside a dialogue 20 % shorter, lips follow. "Artie?" uses take l05_1 at its own speed (clearest name). No credits spent.
 For the next episodes: ask for a brisk delivery in the voice takes, and keep the acting pauses short.
