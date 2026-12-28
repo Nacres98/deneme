@@ -1,4 +1,4 @@
-# Episode 2: The Cup (about 52 s) - scene plan approved 2026-12-28; key frames in `frames/`, waiting for the user's OK
+# Episode 2: The Cup (41 s) - finished 2026-12-28; key frames in `frames/`
 Label: DAY 1 OF 10 (night), then DAY 2 OF 10. Same look, voices, logo intro and edit code as episode 1.
 Job of the episode: pay off "who is at the door", make Celeste likeable, turn the clue into Mia's own guilt, end on a new threat.
 
@@ -22,3 +22,9 @@ Logic check: Mia does not tell Celeste anything (rule 1). Hale trusts Mia becaus
 Pinned question: Who left the cup: Victor or Celeste?
 
 Cost estimate: 11 key frames 16.5 + 11 clips about 50 + 3-4 retakes about 12 = about 80 credits (balance 886 -> about 806). Logo intro is reused.
+
+## As made (2026-12-28)
+- Clips: `build/hf2/v01…v12.mp4` (grok_video_v15_lite, 720p), 49 s = 49 credits, no retakes. Shot 10: the mother in the photo talked along, so the photo was frozen locally (`build/hf2/freeze.py` -> v10f.mp4).
+- Celeste's voice: ElevenLabs Bella (hpp4J3VqNfWAUOO0d1Us). Use the same voice in every episode.
+- Added two short whispers without lips: "Trust no one." (shot 5) and Victor's "You missed a spot." from episode 1 as an echo over the note (shot 11).
+- Edit: `cut.py`, `picture.py shots|final`, `sound.py 3.5`; output `build/ep02/`.
