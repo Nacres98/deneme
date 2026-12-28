@@ -49,11 +49,16 @@
     0,
     3
    ],
-   "start": "2027-01-04"
+   "start": "2027-01-07",
+   "pin": {
+    "01-the-will": "2026-12-28",
+    "02-the-cup": "2027-01-01",
+    "03-fifty-one-percent": "2027-01-04"
+   }
   }
  },
  "why": [
-  "2026-12-28: Odd Door Studios (Nobody Looks at the Cleaner) haftada 2 bölüm, Pazartesi ve Perşembe, ABD Doğu 19:00 (TR 03:00). İlk bölüm 2. ve 3. bölüm hazır olunca yüklenir; hazır değilse tarih kayar.",
+  "2026-12-28: Odd Door Studios (Nobody Looks at the Cleaner) haftada 2 bölüm, Pazartesi ve Perşembe, ABD Doğu 19:00 (TR 03:00). İlk üç bölüm hazır olduğu için yayın öne alındı: 1. bölüm 29 Aralık, 2. bölüm 2 Ocak (ABD yılbaşı akşamına gelmesin diye Cuma), 3. bölüm 5 Ocak, hepsi TR 03:00. 4. bölümden itibaren normal günler.",
   "2026-12-27: Boxhead Buddy saati ABD akşamına alındı (Doğu 19:00 = TR 03:00). İlk iki video TR akşamında yayınlandı ve izlenmenin %46'sı Türkiye'den geldi; bu bir deneme, YouTube yayın saatinin uzun vadeli etkisinin bilinmediğini söylüyor. Önce 14 numara (yeni görünüm) yüklenir, sonucu görmeden diğerleri yüklenmez.",
   "2026-12-15 (araştırma sonrası): üç kanal da yalnız Shorts; her kanal haftada 4 Short (Pazartesi, Çarşamba, Cuma, Pazar). YouTube'un Shorts ekibi sayının değil kalitenin önemli olduğunu söylüyor; büyüyen Shorts kanalları ortalama haftada ~5 paylaşıyor. Elde en az 1 haftalık hazır Short birikince ve kancalar tutunca 5'e, sonra her güne çıkılır.",
   "Saatler ABD öğle arası (Doğu 11:00–13:00): ABD izleyicisi telefonda en aktifken yayına girer, ilk saatlerdeki Shorts akışı testi bu kitleyle yapılır.",
