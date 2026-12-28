@@ -1,4 +1,4 @@
-# Episode 3: Fifty-One Percent (about 48 s) - scene plan approved 2026-12-28; key frames in `frames/`, waiting for the user's OK
+# Episode 3: Fifty-One Percent (about 48 s) - finished 2026-12-28 (38 s, 52 credits for the clips)
 Labels: DAY 2 OF 10 (locker), DAY 3 OF 10 (from the stairwell). Same look, voices, logo and edit code as episode 2.
 Job of the episode: answer "who turned off the lights" with a new loss (the cup is gone), make the 51 % dangerous, use the series idea at full strength (they hunt her while she cleans their table), end on her name.
 

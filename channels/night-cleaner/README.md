@@ -30,7 +30,7 @@ Cast: Mia Torres (24, night cleaner), Victor Vale (45, son, acting CEO), Celeste
 
 1. The Will: the will names "the woman who cleans my office". Artie's face is on the founder's portrait. In the envelope: "I was poisoned. Trust no one."
 2. The Cup: she washed the cup that night. The proof is gone, or is it. Someone has searched her locker.
-3. Fifty-One Percent: the cup is stolen in the dark. Victor hunts the 51 % owner and sells in one week (day 10). Buyer: ROOM 40 (Arthur himself, a trap). Victor knows the name Torres. (plan 2026-12-28)
+3. Fifty-One Percent: the cup is stolen in the dark. Victor hunts the 51 % owner and sells in one week (day 10). Buyer: ROOM 40 (Arthur himself, a trap). Victor knows the name Torres. (done 2026-12-28, 38 s)
 4. Fired: Victor fires her; without the badge she cannot finish. Celeste gives her the job back.
 5. Room 40: a light under the door of a floor that is not on the plans. Two warm coffee cups.
 6. My Mother's Name: a 1998 photo: Arthur, and Mia's mother. The signature is forged.
