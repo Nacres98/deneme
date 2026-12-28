@@ -30,5 +30,6 @@ Plan per episode: about 12 key frames (18) + about 55 s of video on the 5-credit
 | 2026-12-28 | Episode 3: 11 key frames, no retakes | 16.5 | 801 |
 | 2026-12-28 | Episode 3: 11 clips 48, one retake 4 (shot 3: Mia looked at the stolen cup) | 52 | 749 |
 | 2026-12-28 | Episode 4: 11 key frames, 2 fixes (shots 1 and 12) | 19.5 | 729.5 |
+| 2026-12-28 | Episode 4: 10 clips 45, shot 12 again 4 (the wall behind Mia opened), extra close-up of Mia 4 | 53 | 676.5 |
 
 User approved the name Odd Door Studios and the five characters on 2026-12-28. Ready files: `branding/avatar_800.jpg`, `branding/banner_2560x1440.jpg`.

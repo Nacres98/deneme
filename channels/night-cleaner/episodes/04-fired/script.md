@@ -1,4 +1,4 @@
-# Episode 4: Fired (about 45 s) - scene plan approved 2026-12-28; key frames in `frames/`, waiting for the user's OK
+# Episode 4: Fired (about 45 s) - done 2026-12-28, final 38 s
 Labels: DAY 3 OF 10 (boardroom to street), DAY 4 OF 10 (from the elevator). Same look, voices, logo and edit code as episode 3.
 Job of the episode: pay off "why does Victor know her name" halfway (he knew her mother), use the irony of the series at full strength (he throws the owner out of her own building), make Celeste look like the rescuer, open the door to Room 40.
 
@@ -22,3 +22,5 @@ Logic check: Victor does not know that she is the 51 % owner, he only fears the 
 Pinned question: Who is on the 40th floor?
 
 Cost estimate: 11 key frames 16.5 + fixes up to 4.5 = at most 21; clips about 45 + retakes up to 9 = at most 54; balance 749 -> about 675.
+
+As made: Mia's question got its own close-up; the display counts 38, 39, 40 (painted on the still by a local script, no credits). Edit: `cut.py`, `picture.py`, `sound.py`.
