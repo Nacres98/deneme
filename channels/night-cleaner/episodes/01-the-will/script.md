@@ -26,3 +26,9 @@ Stylised cinematic 3D animated film, adult proportions, real skin, hair and clot
 - **Victor Vale**, 45: slicked dark hair with grey temples, sharp jaw, charcoal three-piece suit, gold watch.
 - **Mr. Hale**, 60: thin, bald on top, grey side hair, long dark coat, brown leather folder.
 - **Celeste Vale**, 40 (seen once in shot 6, comforting Mia): chestnut bob, cream coat, soft smile.
+
+## As made (2026-12-28, 50 s)
+Time labels are now: TWO NIGHTS EARLIER (3-4), THE NEXT NIGHT (5), THE NEXT MORNING (6-7), then DAY 1 OF 10. Shot 3 plays reversed (windows go dark until one floor glows). Shot 7: no falling cup. Ends on TO BE CONTINUED.
+Method that worked: Grok 1.5 Lite, start_image = key frame, the spoken line written in the prompt; its own speech is turned into our voice with ElevenLabs speech-to-speech, so the lips stay in sync.
+Voices: Mia = Jessica, Hale = Bill, Victor = Adam, news = Matilda. Keep them for the whole series. `clips/`, `audio/` and `edit.py` (reads the copies in build/hf; names in `clips/` differ: 01_a = v_grok, 05 = v05f, 06 = v06b) rebuild it.
+Clip jobs: 2 76a2b6c1, 3 b3bd8e1e, 4 1da44172, 5 46cdd49c (breath cloud removed locally), 6 38a40939 (first take 84cad1ad: cloth opened), 7 3be4cb4e, 8 fa5c77a4, 9 97859db0, 10 588ff908, 11 84ba8d34, 12 713b4b67.
