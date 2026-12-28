@@ -1,5 +1,5 @@
 # "Nobody Looks at the Cleaner": rich/poor mystery mini series (series 1 to make; user approved 2026-12-28)
-Umbrella cinema channel (see ../../the-wrong-floor/README.md). 10 episodes, 50-60 s, 3D cinema animation (tools/film3d), English.
+Umbrella cinema channel (see ../../the-wrong-floor/README.md). 10 episodes, 50-55 s (user 2026-12-28: 35-40 s is too short; reach it with more story shots, never with slower talking), 3D cinema animation (tools/film3d), English.
 Every episode: 0-7 s the strongest moment of THIS episode (cold open) -> channel logo door 2.5 s (`branding/logo_intro.mp4` + `.mp3`) -> told in order from the start -> new question -> "EPISODE N IS NEXT". Corner label "DAY n OF 10". Emotional voices, linked transitions, room sound and a quiet score (user, 2026-12-28).
 
 ## User decisions (2026-12-28, keep)
@@ -32,7 +32,7 @@ Cast: Mia Torres (24, night cleaner), Victor Vale (45, son, acting CEO), Celeste
 2. The Cup: she washed the cup that night. The proof is gone, or is it. Someone has searched her locker.
 3. Fifty-One Percent: the cup is stolen in the dark. Victor hunts the 51 % owner and sells in one week (day 10). Buyer: ROOM 40 (Arthur himself, a trap). Victor knows the name Torres. (done 2026-12-28, 38 s)
 4. Fired: Victor cuts her badge and throws her out ("just like your mother"). Celeste gives her the job back ("I want you close"). The elevator takes her to floor 40 of a 39-floor building. (done 2026-12-28, 38 s)
-5. Room 40: a light under the door of a floor that is not on the plans. Two warm coffee cups.
+5. Room 40: a hidden room on floor 40, two warm coffees, a wall of screens showing Mia. The uncut tape: a gloved hand poisons the cup, so it was not her fault. Boots come and go; under the empty cup a photo of her mother with Arthur. (plan 2026-12-28)
 6. My Mother's Name: a 1998 photo: Arthur, and Mia's mother. The signature is forged.
 7. The Wrong Suspect: Victor is caught with the poison bottle. He cries. He did not do it.
 8. Dead Man: Artie sits in Room 40. "Took you long enough."
