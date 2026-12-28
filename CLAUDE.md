@@ -28,3 +28,4 @@
   `ln -sfn "$PWD/config/youtube" ~/.claude/youtube`. Our rules win over theirs (facts.md sources, Shorts skeleton, no copying).
   Studio skills (yt-retention, yt-stats, yt-reply, yt-plan, Chrome parts of yt-ideas) need the Chrome connector in the Claude
   desktop app; read-only, and replies post only after the user says yes.
+- Mini series channel (2026-12-28, user decision): series 1 is "Nobody Looks at the Cleaner", see `channels/night-cleaner/README.md` (story bible, episode plan, look rules).

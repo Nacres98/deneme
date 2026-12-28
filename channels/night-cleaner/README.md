@@ -1,7 +1,27 @@
-# "Nobody Looks at the Cleaner": rich/poor mystery mini series (proposal 2026-12-28, waiting for the user's OK)
+# "Nobody Looks at the Cleaner": rich/poor mystery mini series (series 1 to make; user approved 2026-12-28)
 Umbrella cinema channel (see ../../the-wrong-floor/README.md). 10 episodes, 50-60 s, 3D cinema animation (tools/film3d), English.
 Every episode: 0-3 s the critical moment of THIS episode (cold open) -> back to the start of the day -> told in order up to and past that moment -> new question. Corner label "DAY n OF 10".
 
+## User decisions (2026-12-28, keep)
+- Start with this series, one pilot first; if it works, continue episode by episode, then more series on the same channel (The Fake Poor Family, Table 9; The Wrong Floor has 3 finished episodes in reserve).
+- 3D cinema animation, picture quality as high as possible, easy to watch and to understand.
+- Every episode opens with its own critical event as the hook, then tells the whole episode from the start; episodes connect; scenes raise questions.
+- Characters more adult and realistic than in The Wrong Floor.
+
+## Episode 1 (about 55 s)
+1. 0-5 hook: Victor pours coffee on the floor: "Clean it." Hale kneels beside Mia and whispers: "Don't react. You own this building." (whispered, because nobody may know: fixes the plot hole of saying it to Victor)
+2. 3-20 "12 hours earlier": Mia's nightly coffee with old Artie, who she thinks is the night guard. Tonight he is not there.
+3. 20-35 morning: the founder is dead. The portrait on the wall is Artie.
+4. 35-48 back to the coffee scene; Hale takes Mia aside, tells her the rule. Victor never hears it.
+5. 48-55 the envelope: "I was poisoned. Trust no one." Behind her the door handle turns.
+
+## Pictures: Higgsfield (user suggestion 2026-12-28)
+- Use the user's Higgsfield connector (https://mcp.higgsfield.ai/mcp) for characters and shots; NEVER go over the plan's credits: read the balance first, state the cost of a step before spending, stop at the limit the user gives.
+- Order: 1) one reference sheet per character, 2) key frames as stills with those references, 3) animate only the shots that need it; slow camera moves on stills are done here for free.
+- Third-party price seen in search (unverified): about 35 credits for a 5 s 720p clip on one model. Check real costs in the connector.
+- Until it is connected nothing is generated; fallback is our own Blender engine.
+
+## Story
 Truth: Arthur Vale is alive. He staged his death after someone poisoned his tea. The culprit is not Victor (cruel, but innocent) but Celeste, the only one who is kind to Mia.
 Second truth: Mia's late mother founded the company with Arthur and was pushed out by a forged signature. The 51 % is not a gift, it is owed.
 Rule: she must find who did it within 10 days and tell nobody she is the heir, or the shares go to the family. She stays a cleaner because nobody looks at the cleaner.
