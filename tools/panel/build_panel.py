@@ -26,12 +26,13 @@ SALTFILE = Path(__file__).parent / "salt.txt"
 ITER = 600_000
 CHUNK = 20 * 1024 * 1024
 DELETED = Path(__file__).parent / "deleted.json"  # videos removed from the panel; never re-added
-CHANNEL_ORDER = ["boxhead-buddy", "runway-logic", "plot-twist-you"]
+CHANNEL_ORDER = ["boxhead-buddy", "night-cleaner", "plot-twist-you"]  # 2026-12-28 user: Odd Door Studios takes the place of runway-logic (files kept in the repo)
 COLORS = {"economy": {"bg": "#0b1a2e", "accent": "#ffd400", "support": "#2ecc71"},
           "aviation": {"bg": "#181d24", "accent": "#ff8a3d", "support": "#4fc3f7"},
           "story": {"bg": "#1c1630", "accent": "#ffd640", "support": "#ff5470"},
           "ocean": {"bg": "#06162a", "accent": "#ffc400", "support": "#5adce6"},
-          "blocky": {"bg": "#1d1a2b", "accent": "#ff8028", "support": "#78c45a"}}
+          "blocky": {"bg": "#1d1a2b", "accent": "#ff8028", "support": "#78c45a"},
+          "cinema": {"bg": "#0c1f26", "accent": "#f0c878", "support": "#4fb3a5"}}
 
 
 class Vault:
