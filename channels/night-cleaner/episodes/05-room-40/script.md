@@ -1,4 +1,4 @@
-# Episode 5: Room 40 (50-55 s) - scene plan 2026-12-28, waiting for the user's OK
+# Episode 5: Room 40 (50-55 s) - scene plan 2026-12-28, approved; key frames in `frames/`, waiting for the user's OK
 Label: DAY 4 OF 10. Same look, voices, logo and edit code as episode 4. Length rule (user, 2026-12-28): 50-55 s.
 Job of the episode: answer "who is on the 40th floor" with a bigger mystery, free Mia from her guilt of episode 2 (she did not poison him), end on her mother.
 
