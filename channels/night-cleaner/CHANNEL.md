@@ -8,7 +8,7 @@ A film-studio style channel; every mini series is a "door". Home of: Nobody Look
   Odd Door Studios makes animated mini series: secrets, lies, money and people who are not who they say they are. One minute per episode. One question you can't let go of.
   Now showing: Nobody Looks at the Cleaner. A billionaire is dead. The night cleaner has 10 days to find out who did it.
   New episodes every week. Start with Episode 1.
-- Keywords: mini series, animated series, animated drama, mystery series, short drama, rich vs poor, billionaire story, secret heir, 3d animation, story shorts, episode 1, plot twist, whodunit, animated short film
+- Keywords (371 characters, limit 500): odd door studios, nobody looks at the cleaner, animated series, animated mini series, mini series, 3d animation, animated short film, animated drama, short drama, mystery series, murder mystery, whodunit, thriller animation, story animation, animated stories, plot twist, secret heir, hidden identity, rich vs poor, billionaire story, cinematic animation, episodic shorts
 - Settings: country = where the user really lives (Türkiye), language English (United States), category Film & Animation, not made for kids (adult themes), handle as above.
 - Logo: a slightly open door, warm light through the gap, dark teal wall, brass handle; readable at 48 px. Banner: a dark corridor of doors, each lit door = one series.
 - Playlists: one per series, named "<Series> | Full Series"; use Shorts series/season feature if the channel has it.
