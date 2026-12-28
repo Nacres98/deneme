@@ -798,5 +798,58 @@
  "s_stuffin": {
   "text": "Clothes and plush toys being stuffed under a couch, fabric rustle and soft thuds, loud and clear, close dry recording, clean, no music",
   "dur": 1.1
+ },
+ "s_balrub": {
+  "text": "Two rubber balloons rubbing gently together, one short low squeak, clean, close, soft and round, muffled top end, no hiss, no noise, no music, no voices",
+  "dur": 0.8
+ },
+ "s_chick": {
+  "text": "Cute baby chick, two short happy chirps, clean, close, soft and round, muffled top end, no hiss, no noise, no music, no voices",
+  "dur": 0.6
+ },
+ "s_chick2": {
+  "text": "Cute baby chick, one tiny surprised peep, clean, close, soft and round, muffled top end, no hiss, no noise, no music, no voices",
+  "dur": 0.5
+ },
+ "s_liftup": {
+  "text": "Cartoon slide whistle going up, gentle and mellow, wooden flute tone, clean, close, soft and round, muffled top end, no hiss, no noise, no music, no voices",
+  "dur": 1.0
+ },
+ "s_falldown": {
+  "text": "Cartoon slide whistle going down, gentle and mellow, wooden flute tone, clean, close, soft and round, muffled top end, no hiss, no noise, no music, no voices",
+  "dur": 1.1
+ },
+ "s_ropecreak": {
+  "text": "Thick rope pulled tight, one short low creak, clean, close, soft and round, muffled top end, no hiss, no noise, no music, no voices",
+  "dur": 0.7
+ },
+ "s_airwhoom": {
+  "text": "Deep cinematic whoosh rising, loud, smooth, low",
+  "dur": 1.0,
+  "infl": 0.7
+ },
+ "s_roofcreak": {
+  "text": "Old wooden ship creaking under strain, loud low creak, close, dry",
+  "dur": 0.9,
+  "infl": 0.7
+ },
+ "s_roofpop": {
+  "text": "Heavy wooden crate lid breaking open, one loud deep wood crack thunk, close, dry",
+  "dur": 0.8,
+  "infl": 0.7
+ },
+ "s_roofland": {
+  "text": "Large wooden roof landing back on a house, one deep soft wooden thud with small rattle, clean, close, soft and round, muffled top end, no hiss, no noise, no music, no voices",
+  "dur": 1.0
+ },
+ "s_cupclink": {
+  "text": "Ceramic mug set down on wood, one clear knock, close, dry",
+  "dur": 0.5,
+  "infl": 0.7
+ },
+ "s_poppack": {
+  "text": "Many balloons popping rapidly one after another, loud clear pops, close, dry",
+  "dur": 1.2,
+  "infl": 0.7
  }
 }

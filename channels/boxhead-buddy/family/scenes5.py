@@ -207,50 +207,136 @@ def finish(n):
 
 
 # ---------------------------------------------------------------- the shots
+def bob(t, a=.03, f=.55, ph=0.0): return a * sin(2 * math.pi * f * t + ph)
+
+
+def kick(t, a=26, f=2.6, ph=0.0):
+    """Legs running in the air."""
+    s, c = sin(2 * math.pi * f * t + ph), cos(2 * math.pi * f * t + ph); return dict(lL=(12 + a * s, 34 + 26 * c), lR=(12 - a * s, 34 - 26 * c))
+
+
+def spring(t, t0, up=.8, over=.10):
+    """0 -> 1 with a little overshoot, like something light pulled up."""
+    u = t - t0
+    return 0.0 if u <= 0 else 1 - math.exp(-3.4 * u / up) * (cos(3.6 * u / up) + .5 * sin(3.6 * u / up))
+
+
 FLY = dict(ground=False, lL=(28, 40), lR=(-6, 30))
 
 
-@scene([], [])
-def bl_look():
-    """Character sheet: Buddy and Pip."""
-    yard(); b = lab(buddy()); p = Pip(1.15); fcam((.10, -2.2, 1.05), (.10, 1.6, .72), 47)
-    def upd(t): act(b, [(0, dict(x=-.10, y=1.6, expr="happy", aL=(-25, 45, 95), aR=(10, 70, 100), turn=6, lR=(0, 0), lL=(0, 0)))], t + .5); p.pose((.60, 1.35, .02), rz=-14, flap=24, tilt=-3, turn=-8)
+def hook_set(n=250):
+    yard(); b, u, hang = rig(n); p = Pip(1.15); C = fcam(lambda t: (.0, -5.3, 1.35), (0, 1.6, 1.80), 40); return b, u, hang, p, C
+
+
+def on_shoe(b, p, t, sw):
+    """Pip hangs from Buddy's right shoe by the wings."""
+    s = H.wpos(bpy.data.objects["buddy_shoeR"]); p.pose((s.x + .02 + .05 * sin(sw), s.y - .04, s.z - .47), rz=6 * sin(sw * 1.3), flap=158, tilt=10 * sin(sw), nod=-14, legs=(24 * sin(11 * t), -24 * sin(11 * t)), turn=10 * sin(sw))
+
+
+@scene([(.10, "b_scream4", "b", -5)], [(0.0, "s_balrub", -13), (.55, "s_chick2", -13)])
+def bl_hook():
+    """Frame one: already off the ground, Pip hanging from the shoe."""
+    b, u, hang, p, C = hook_set()
+    def upd(t):
+        k = .62 + .42 * ez(t, -.4, 1.3); act(b, [(0, dict(FLY, y=1.6, expr="shock", aL=(30, 100, 20), aR=(30, 100, 20), nod=10, look=(0, -.6))), (.55, dict(expr="joy", look=(0, 0), nod=0))], t + .12, lambda _, s: dict(z=k + bob(t, .03, 1.1), side=5 * sin(5 * t), aL=(30, 100 + 22 * sin(17 * t), 20), aR=(30, 100 - 22 * sin(17 * t), 20), x=.05 * sin(2.4 * t), **kick(t, 28, 3)))
+        hang((3 * sin(3 * t), 5 * sin(2.4 * t + .8))); on_shoe(b, p, t, 6 * t); C(t)
     return upd
 
 
-@scene([], [])
+@scene([(.62, "b_ooh", "b", -7), (1.72, "b_huh2", "b", -9)], [(.42, "s_ropecreak", -13), (1.42, "s_chick", -11)])
 def bl_50():
-    yard(); b, u, hang = rig(50); p = Pip(1.15); fcam((.0, -5.2, 1.35), (0, 1.6, 1.62), 45); q = Bunch(1, gap=.32, seed=4, name="b1")
+    """Heels, tiptoes, a hand's height... and down again. Pip with one balloon floats past."""
+    yard(); b, u, hang = rig(50); p = Pip(1.15); C = fcam((.0, -5.2, 1.35), (0, 1.6, 1.62), 45); q = Bunch(1, gap=.32, seed=4, name="b1")
+    bk = [(0, dict(x=-.16, y=1.6, expr="happy", nod=-12, look=(0, .6), aL=(8, 24, 20), aR=(8, 24, 20), ground=False)), (.35, dict(nod=0, look=(0, 0))), (.6, dict(expr="joy", aL=(20, 75, 25), aR=(20, 80, 25))), (1.3, dict(aL=(20, 80, 25), aR=(20, 75, 25))), (1.42, dict(expr="shock", nod=14, look=(0, -.7))), (1.62, dict(aL=(4, 16, 15), aR=(4, 16, 15), nod=6)), (1.72, dict(turn=0)), (1.92, dict(turn=34, look=(.8, .2), nod=-8, expr="shock"))]
     def upd(t):
-        act(b, [(0, dict(FLY, x=-.12, y=1.6, z=.16, expr="joy", lL=(8, 26), lR=(-4, 34), aL=(20, 70, 25), aR=(20, 80, 25)))], t + .5); hang((0, 4)); p.pose((.66, 1.3, 1.12), rz=-18, flap=60, legs=(30, -10), turn=20); q.e.location = (.66, 1.3, 1.50)
+        z = .20 * ez(t, .38, .85) * (1 - ez(t, 1.18, 1.62)) + bob(t, .008, 2) * (.6 < t < 1.2); k = seg(z, 0, .08)
+        act(b, bk, t + .12, lambda _, s: dict(z=z, side=3 * sin(6 * t) * k, lL=(10 * k + 8 * k * sin(9 * t), 24 * k), lR=(4 * k - 8 * k * sin(9 * t), 30 * k))); hang((2 * sin(4 * t), 3 + 3 * sin(3 * t)))
+        v = ez(t, .7, 2.6); P = V((1.05 - .52 * v, 1.25, .15 + 1.75 * v + bob(t, .02, 1.4))); p.pose(P, rz=-10, flap=58 + 30 * sin(26 * t), legs=(26 * sin(8 * t), -26 * sin(8 * t)), turn=14, tilt=5 * sin(4 * t)); q.e.location = P + V((0, 0, .40)); C(t)
     return upd
 
 
-@scene([], [])
+@scene([(.55, "b_giggle3", "b", -7)], [(.05, "s_liftup", -13), (1.75, "s_chick", -14)])
 def bl_250():
-    yard(); b, u, hang = rig(250); p = Pip(1.15); fcam((.2, -5.6, 1.6), (.1, 1.6, 2.30), 41)
+    """Off the grass for real: fence height and on, running in the air."""
+    yard(); b, u, hang = rig(250); p = Pip(1.15); C = fcam(lambda t: (.2, -5.6, 1.35 + .30 * ez(t, .1, 1.6)), lambda t: (.1, 1.6, 2.02 + .32 * ez(t, .1, 1.6)), 40)
+    bk = [(0, dict(FLY, y=1.6, expr="shock", nod=12, look=(0, -.7), aL=(20, 60, 20), aR=(20, 60, 20))), (.45, dict(expr="joy", nod=0, look=(0, 0)))]
     def upd(t):
-        act(b, [(0, dict(FLY, x=0, y=1.6, z=1.15, expr="joy", lL=(48, 62), lR=(-20, 48), aL=(30, 95, 25), aR=(50, 80, 35), side=-5, nod=8, look=(0, .3)))], t + .5); hang((0, -5)); p.pose((.52, 1.2, .02), rz=30, flap=70, nod=-28, lean=-10)
+        z = .16 + 1.04 * min(1.08, spring(t, .02, 1.25)) + bob(t, .03, .9); act(b, bk, t + .12, lambda _, s: dict(z=z, x=.10 * sin(2.2 * t), side=6 * sin(3.1 * t), aL=(30, 95 + 30 * sin(12 * t), 25), aR=(30, 95 + 30 * sin(12 * t + 2.4), 25), **kick(t, 40, 2.4)))
+        hang((3 * sin(2.6 * t), -6 * sin(2.2 * t + .6))); j = abs(sin(7.5 * t)) * .10 * (t > .5); p.pose((.62, 1.15, .02 + j), rz=24, flap=30 + 60 * abs(sin(15 * t)), nod=-20 - 12 * ez(t, 0, 1), lean=-8); C(t)
     return upd
 
 
-@scene([], [])
+@scene([(1.12, "m_gasp", "m", -6), (1.50, "b_hehe2", "b", -8)], [(.0, "s_liftup", -17), (1.34, "s_cupclink", -11)])
 def bl_500():
-    yard(); b, u, hang = rig(500); m, g = mom_window(); fcam((.2, -4.7, 3.2), (-.12, 2.4, 3.95), 32)
+    """Past the upper window. Mom looks up from her tea."""
+    yard(); b, u, hang = rig(500); m, g = mom_window(); C = fcam((.2, -4.7, 3.2), lambda t: (-.12, 2.4, 3.60 + .35 * ez(t, 0, 1.3)), 32)
+    bk = [(0, dict(FLY, expr="joy", nod=-4)), (.95, dict(turn=0, look=(0, 0))), (1.22, dict(turn=-32, look=(-.8, .1), expr="shock")), (1.55, dict(expr="joy")), (1.62, dict(turn=-26)), (2.1, dict(turn=-14))]
+    mk = [(0, dict(x=WIN[0], y=HY + .62, z=2.40, rz=6, expr="content", ground=False, nod=8, lean=0)), (.80, dict(expr="happy", look=(.6, 0), nod=4, turn=0)), (1.02, dict(turn=16, look=(.9, .1), nod=0, rz=14)), (1.06, dict(expr="fullshock")), (1.2, dict(lean=4)), (2.3, dict(turn=20, lean=5))]
     def upd(t):
-        act(b, [(0, dict(FLY, x=.30, y=2.35, z=2.72, expr="shock", lL=(40, 70), lR=(-10, 30), aL=(20, 100, 20), aR=(10, 60, 40), turn=-28, look=(-.8, .1), side=6)), ], t + .5); hang((0, 6))
-        act(m, [(0, dict(x=WIN[0], y=HY + .62, z=2.40, rz=26, expr="shock", look=(.8, .1), ground=False))], t + .5); g.location = (WIN[0] + .10, HY + .20, 3.02); H.reach(m, "R", V(g.location) + V((.0, .08, .05)))
+        e = ez(t, -.2, 1.35); z = 1.35 + 1.40 * e + bob(t, .035, .8); act(b, bk, t + .12, lambda _, s: dict(z=z, x=.32 + .06 * sin(2 * t), y=2.0 + .3 * e, side=6 * sin(2.6 * t), aL=(20, 98 + 24 * sin(9 * t) * (t < 1.45) + (55 + 22 * sin(20 * t)) * ez(t, 1.45, 1.65), 20), aR=(12, 70 + 18 * sin(8 * t), 35), **kick(t, 28, 1.9)))
+        hang((2 * sin(2 * t), 5 + 4 * sin(2 * t + .7))); act(m, mk, t + .12); k = 1 - ez(t, .62, .86); f = ez(t, 1.24, 1.36)
+        g.location = V((WIN[0] + .10, HY + .20, 3.05 - .06 * f)).lerp(V((WIN[0] + .03, HY + .26, 3.36)), k); g.rotation_euler = (rad(26 * k), rad(4 * sin(30 * t) * (1.36 < t < 1.6)), 0); H.reach(m, "R", V(g.location) + V((.03, .08, .05))); C(t)
     return upd
 
 
-@scene([], [])
+@scene([(.05, "b_scream4", "b", -4), (1.30, "b_grr", "b", -7), (2.12, "b_scream3", "b", -5)], [(.0, "s_airwhoom", -8), (1.12, "s_flap", -9), (1.32, "s_roofcreak", -6), (1.98, "s_roofpop", -3), (2.05, "s_airwhoom", -9)])
 def bl_1000():
-    yard(); b, u, hang = rig(1000, gap=.5); r = bpy.data.objects["roof"]; fcam((.7, -6.6, 4.4), (.12, 4.4, 7.35), 47)
+    """Shoots past the roof, grabs the chimney with both hands... and the whole roof comes along."""
+    yard(); b, u, hang = rig(1000, gap=.5); r = bpy.data.objects["roof"]; R0_ = V((0, HY - .38, EAVE)); ch = V((.25, 1.15, 2.05)); T0 = R0_ + ch
+    def rise(t): return 0 if t < 1.98 else .85 * spring(t, 1.98, .55) + .55 * max(0, t - 2.2) ** 1.4
+    C = fcam(lambda t: (.7, -6.6, 3.4 + 1.0 * ez(t, .1, 1.0)), lambda t: (.12, 3.0 + 1.4 * ez(t, .2, 1.1), 4.9 + 2.35 * ez(t, .05, 1.05) + .55 * ez(t, 2.1, 3.3)), 46)
     def upd(t):
-        r.location = (0, HY - .38, EAVE + .75); r.rotation_euler = (rad(3), rad(5), 0); bpy.context.view_layer.update(); T = r.matrix_world @ V((.25, 1.15, 2.05))
-        act(b, [(0, dict(FLY, x=T.x, y=T.y + .02, z=T.z - .27, lean=14, nod=-4, turn=8, look=(0, -.2), expr="fullshock", lL=(-30, 50, 48), lR=(-10, 66, 62)))], t + .5); q = .25
-        H.reach(b, "L", T + V((-q, -.06, -.02)), guess=(20, 5, 20)); H.reach(b, "R", T + V((q, -.06, -.02)), guess=(20, 5, 20)); hang((-6, 3))
+        s = .012 * (seg(t, 1.25, 1.95) ** 2) * (t < 1.98); z = rise(t); r.location = R0_ + V((s * sin(80 * t), 0, abs(s * sin(67 * t)) + z)); a = min(1, z); r.rotation_euler = (rad(2.5 * a + 1.0 * a * sin(3 * t)), rad(5 * a + 2 * a * sin(4.2 * (t - 2))), 0); bpy.context.view_layer.update(); T = r.matrix_world @ ch
+        e = ez(t, 0, 1.02); q = ez(t, .45, 1.10); tug = .05 * abs(sin(11 * t)) * (1.25 < t < 1.98) + .06 * ez(t, 1.2, 1.35); P0 = V((.30, 1.6, 2.5)); P = V((P0.x + (T.x - P0.x) * q, P0.y + (T.y + .02 - P0.y) * q, P0.z + (T.z - .27 - P0.z) * e + .55 * sin(math.pi * e) * (e < 1))); P.z += tug
+        k = ez(t, .85, 1.12); W = 7 if t > 1.2 else 4; fl = dict(lL=(-20 + 26 * sin(W * t * 1.4), 52, 48 * k), lR=(-14 - 26 * sin(W * t * 1.4), 60, 58 * k)); ex = "shock" if t < 1.2 else "pain" if t < 1.98 else "fullshock"
+        act(b, [(0, dict(FLY, expr="shock"))], t + .12, lambda _, st: dict(x=P.x, y=P.y, z=P.z, lean=14 * k, nod=(-4 if t > 1.98 else 10) * k, expr=ex, look=(0, -.6 if 2.15 < t < 2.9 else 0), turn=8 * sin(18 * t) * (1.3 < t < 1.98), aL=(30, 120 + 20 * sin(20 * t), 20), aR=(30, 120 - 20 * sin(20 * t), 20), **fl))
+        if k > .02:
+            for sd, sx in (("L", -1), ("R", 1)):
+                A = (b.arm[sd].rotation_euler.to_quaternion(), b.elbow[sd].rotation_euler.to_quaternion()); H.reach(b, sd, T + V((sx * .25, -.06, -.02)), guess=(20, 5, 20))
+                if k < 1: b.arm[sd].rotation_euler = A[0].slerp(b.arm[sd].rotation_euler.to_quaternion(), k).to_euler(); b.elbow[sd].rotation_euler = A[1].slerp(b.elbow[sd].rotation_euler.to_quaternion(), k).to_euler()
+        hang((-5 * (1 - q) - 3 + 2 * sin(3 * t), 3 + 3 * sin(2.4 * t))); C(t, .012 * math.exp(-7 * (t - 1.98)) * (t > 1.98))
     return upd
 
 
-focus("bl_look", (0, 1.4, .9)); focus("bl_50", (0, 1.5, 1)); focus("bl_250", (0, 1.5, 2)); focus("bl_500", (.3, 2.3, 3.4)); focus("bl_1000", (0, 3.6, 6))
+SKY = 38.0
+
+
+@scene([(.05, "b_king", "b", -4), (1.42, "b_uhoh2", "b", -5)], [(.78, "s_chick", -11), (1.18, "s_balpop", -2), (1.78, "s_balchain", -3), (2.42, "s_chick2", -11)])
+def bl_sky():
+    """High in the sky, proud. Pip's beak meets one balloon."""
+    yard(); b, u, hang = rig(1000, gap=.5); r = bpy.data.objects["roof"]; p = Pip(1.15); q1 = Bunch(1, gap=.32, seed=4, name="b1"); r.location = (0, HY - .38, SKY); r.rotation_euler = (rad(3), rad(5), 0); ch = V((.25, 1.15, 2.05))
+    for o in list(bpy.data.objects):
+        if o.name.startswith(("ground", "gr", "fc", "fr", "w0", "w1", "w2", "w3", "wc", "ws", "wb", "wf", "wt", "dr", "dp", "dt", "dk", "st", "lg", "lt", "bu")) and not o.name.startswith(("bunch", "buddy")) and o.parent is not r: o.hide_render = True
+    C = fcam((1.1, -4.2, SKY + 1.75), (.62, 4.4, SKY + 3.85), 43); bpy.context.view_layer.update(); T0 = r.matrix_world @ ch
+    # the balloon Pip touches: the lowest right one near the front
+    c0 = max(range(len(u.p)), key=lambda i: u.p[i][0] * 1.0 - u.p[i][1] * .55 - u.p[i][2] * 1.05); H0 = [V(o.location) for o in u.o]; S0 = [o.scale.x for o in u.o]; Q0 = [o.rotation_euler.copy() for o in u.o]; R = random.Random(9); D = [(u.o[c0].location - o.location).length for o in u.o]; mx = max(D); TP = [1.18 if i == c0 else 1.78 + .72 * (d / mx) ** .8 + R.uniform(-.03, .03) for i, d in enumerate(D)]; vel = [V((R.gauss(0, .9), R.gauss(0, .9), R.uniform(-.3, 1.6))) for _ in D]; G_ = V((0, 0, -9.8)); st = bpy.data.objects["bnstr"]
+    def upd(t):
+        fall = max(0, t - 2.52); dz = -4.9 * fall ** 2 * 1.25; r.location = (0, HY - .38, SKY + bob(t, .05, .6) + dz); r.rotation_euler = (rad(3 + sin(2 * t)), rad(5 + 2 * sin(1.7 * t)), 0); bpy.context.view_layer.update(); T = r.matrix_world @ ch
+        look = (0, 0) if t < .75 else (.8, .3) if t < 1.55 else (0, .9) if t < 2.2 else (0, 0); ex = "joy" if t < .9 else "happy" if t < 1.18 else "shock" if t < 1.75 else "fullshock"; tn = 30 * ez(t, .70, .95) * (1 - ez(t, 1.6, 1.8)); nd = -22 * ez(t, 1.62, 1.85) * (1 - ez(t, 2.2, 2.35)); w = ez(t, .1, .3) * (1 - ez(t, 1.2, 1.35))
+        act(b, [(0, dict(FLY))], t + .12, lambda _, s: dict(x=T.x, y=T.y + .02, z=T.z - .27, lean=8, expr=ex, look=look, turn=tn, nod=nd, lL=(-20 + 10 * sin(5 * t), 52, 48), lR=(-14 - 10 * sin(5 * t), 60, 58), aR=(-25, 45, 95), aL=(-25, 45, 95)))
+        for sd, sx in (("L", -1), ("R", 1)):
+            A = (b.arm[sd].rotation_euler.to_quaternion(), b.elbow[sd].rotation_euler.to_quaternion()); H.reach(b, sd, T + V((sx * .25, -.06, -.02)), guess=(20, 5, 20))
+            if w > 0: b.arm[sd].rotation_euler = b.arm[sd].rotation_euler.to_quaternion().slerp(A[0], w).to_euler(); b.elbow[sd].rotation_euler = b.elbow[sd].rotation_euler.to_quaternion().slerp(A[1], w).to_euler()
+        hang((-3, 3 + 1.5 * sin(1.7 * t))); bpy.context.view_layer.update(); M = u.in_.matrix_world; B0 = M @ H0[c0]
+        for i, o in enumerate(u.o):
+            a = t - TP[i]
+            if a < 0: o.location = H0[i]; o.scale = (S0[i],) * 3; o.rotation_euler = Q0[i]
+            else:   # a torn scrap of rubber flies off and falls
+                f = min(1, a / .05); o.location = H0[i] + vel[i] * min(a, .22) * 1.3 + G_ * .5 * a * a * .55; o.scale = (S0[i] * .22, S0[i] * .03, S0[i] * .34); o.rotation_euler = (9 * a + i, 7 * a + 2 * i, 5 * a)
+        sk = ez(t, 1.95, 2.5); st.scale = (1 - .93 * sk, 1 - .93 * sk, max(.02, 1 - .8 * sk))
+        v = ez(t, .15, 1.16); own = 2.44; E = B0 + V((.02, -R0 * .55, -R0 * 1.15)); S1 = E + V((1.5, -.3, -.9)); Pp = S1.lerp(E, v) + V((0, 0, bob(t, .03, 1.3) * (1 - v))); hd = V((0, 0, .15 + .10 + .065)) * 1.15; Lp = Pp - hd + V((.13, 0, 0)); fz = max(0, t - own); Lp.z += dz * 0 - 4.9 * 1.25 * fz ** 2
+        p.pose(Lp, rz=-62 * (1 - ez(t, 1.22, 1.38)), flap=(60 + 34 * sin(24 * t)) if t < 1.18 or t > own else 12, nod=-6, legs=(20 * sin(8 * t), -20 * sin(8 * t)) if t < 1.18 or t > own else (0, 0)); q1.e.location = Lp + V((0, .02, .42)); o1 = q1.o[0]; a = t - own; o1.scale = (R0,) * 3 if a < 0 else (R0 * .2, R0 * .03, R0 * .3); bpy.data.objects["b1str"].scale = (1, 1, 1 if a < 0 else .05); C(t)
+    return upd
+
+
+@scene([(.42, "b_wheee2", "b", -5)], [(.0, "s_falldown", -11), (.34, "s_roofland", -2)])
+def bl_drop():
+    """The roof lands back on the house, then Buddy drops in: the last frame meets the first one."""
+    b, u, hang, p, C = hook_set(3); r = bpy.data.objects["roof"]; R0_ = V((0, HY - .38, EAVE)); L = V((0, 0, 0))
+    def upd(t):
+        a = max(0, .36 - t); s = max(0, t - .36); r.location = R0_ + V((0, 0, 10 * a + 4.9 * a * a + .07 * abs(sin(17 * s)) * math.exp(-9 * s) * (s > 0))); r.rotation_euler = (rad(8 * a), rad(10 * a), 0); d = max(0, 1.12 - t); z = .58 + 5.2 * d + 3.0 * d * d
+        act(b, [(0, dict(FLY, y=1.6, expr="fullshock"))], t + .12, lambda _, st: dict(z=z, side=6 * sin(6 * t), aL=(30, 135 + 20 * sin(19 * t), 15), aR=(30, 135 - 20 * sin(19 * t), 15), x=.04 * sin(5 * t), **kick(t + 1.9, 30, 3))); hang((6 * sin(8 * t), 8 * sin(7 * t))); on_shoe(b, p, t, 7 * t + 1); C(t, .03 * math.exp(-8 * s) * (s > 0))
+    return upd
+
+
+focus("bl_hook", (0, 1.5, 1.6)); focus("bl_drop", (0, 1.5, 1.6)); focus("bl_50", (0, 1.5, 1)); focus("bl_250", (0, 1.5, 2)); focus("bl_500", (.3, 2.3, 3.4)); focus("bl_1000", (0, 3.6, 6)); focus("bl_sky", (.25, 4.6, SKY + 3))
