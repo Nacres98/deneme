@@ -101,6 +101,7 @@ def final():
             fl=1-.32*(int(u*24) in ((14,15,18) if s['k']=='letter' else (30,31,34))); f=(f*fl).astype(np.uint8)
         # impact shake on the hits
         for tag,at in(('cloth',.05),('whisper',2.85),('door',1.05)):
+            at=cut.warp(tag,at)
             if s['k']==tag and 0<=u-at<.35: am=9*np.exp(-(u-at)*9); f=zoom(f,1.02); f=np.roll(f,(int(am*np.sin(u*95)),int(am*np.cos(u*80))),(0,1))
         f=np.clip(f*vig+(G[n%6] if s['k']!='logo' else G[n%6]*.6),0,255).astype(np.uint8)
         if s['k']=='tower': put(f,big,ease((u-.45)/.25)*ease((2.2-u)/.2))

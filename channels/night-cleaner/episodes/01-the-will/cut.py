@@ -26,10 +26,28 @@ SHOTS=[
 # transition INTO a shot: name, seconds of overlap
 TR=dict(logo=('dip',.24),tower=('light',.5),desk=('zoom',.36),empty=('dissolve',.95),hall=('black',.4),cloth=('into',.34),pour=('whip',.26),rules=('black',.3),letter=('zoom2',.32))
 FPS=24; TAIL=1.35
+# user 2026-12-28: talk a little faster. Phrases move toward the clip's own lip speed, pauses between phrases shrink.
+UP=1.22; CAP=1.5; GAP=.8
+def quick(prog):
+    ps=[i for i,s in enumerate(prog) if s[0]=='p']; out=[]; W=[(0,0)]; a=b=0.0
+    for i,s in enumerate(prog):
+        if s[0]=='p':
+            _,f,a0,a1,c0,c1,sp,cap=s; d=(a1-a0)/sp; n=max(min(c1-c0,d/1.1),d/UP,(a1-a0)/CAP); a+=d; b+=n; s=('p',f,a0,a1,c0,c1,(a1-a0)/n,cap); W.append((a,b))
+        elif s[0]=='g':
+            g=s[1]*(GAP if ps and ps[0]<i<ps[-1] else 1); a+=s[1]; b+=g; s=('g',g,s[2]); W.append((a,b))
+        out.append(s)
+    return out,W
+WARP={}
+def warp(k,t):   # time in the first timing -> time in the quick one (for effects placed by hand)
+    W=WARP[k]
+    if t<=0: return t
+    for (a,b),(c,d) in zip(W,W[1:]):
+        if t<=c: return b+(d-b)*(t-a)/max(c-a,1e-6)
+    return W[-1][1]+t-W[-1][0]
 def build():
     out=[]; t=0.0
     for n,(k,clip,bus,lab,prog) in enumerate(SHOTS):
-        A=[]; Z=[]; V=[]; C=[]; o=0.0; c=0.0
+        prog,WARP[k]=quick(prog); A=[]; Z=[]; V=[]; C=[]; o=0.0; c=0.0
         for s in prog:
             if s[0]=='j': c=s[1]; A.append((o,c,'j'))
             elif s[0]=='z': Z.append((o,)+s[1:])

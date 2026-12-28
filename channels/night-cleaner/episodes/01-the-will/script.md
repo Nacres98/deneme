@@ -40,3 +40,7 @@ Transitions: light, push into the lit window, Artie fades from his chair, push i
 Voices: ElevenLabs eleven_v3 with emotion tags (same voices); the picture is retimed phrase by phrase to follow the voice (`cut.py`, `picture.py`). Sound: `sound.py`, stereo, one room reverb per place, ambience, foley, score cues ducked under speech; it also writes a mix without music.
 Rebuild: `python3 picture.py shots`, `python3 picture.py final`, `python3 sound.py 3.4`, then mux. The scripts read build/hf (copies are in clips/, audio/v2/ and branding/logo_intro.*).
 Jobs: hook frame a71c113b, clip c7ef1e3d; close-up frame 635bcd5f, clip 90a3ba5a; logo d1adc05c. `edit.py` is the first cut.
+
+## Third cut (2026-12-28, 52.5 s, current version)
+User: the look, transitions and sounds are great, the talking was a little slow. Phrases are now up to 22 % faster (`UP`, `CAP`, `GAP` at the top of the timing code in `cut.py`), pauses inside a dialogue 20 % shorter, lips follow. "Artie?" stays at its own speed so the name is clear. No credits spent.
+For the next episodes: ask for a brisk delivery in the voice takes, and keep the acting pauses short.

@@ -31,9 +31,10 @@ def snap(x,p,w=.05):   # move a cut to the quietest point near it
 # --- dialogue
 for s in S:
     for (o,f,a0,a1,sp) in s['V']:
+        if f=='l05_2': sp=1.0   # a name: keep it clear, 0.1 s longer than the lips
         full=load(B/f'v3/{f}.mp3',True); lvl=rms(full); x=full[max(0,int((a0-.02)*SR)):int((a1+.03)*SR)]
         if abs(sp-1)>.01:
-            p=subprocess.run(['ffmpeg','-v','error','-f','f64le','-ar',str(SR),'-ac','2','-i','-','-af',f'atempo={sp}','-f','f64le','-'],input=x.tobytes(),capture_output=True,check=True).stdout; x=np.frombuffer(p,np.float64).reshape(-1,2)
+            p=subprocess.run(['ffmpeg','-v','error','-f','f64le','-ar',str(SR),'-ac','2','-i','-','-af',f'rubberband=tempo={sp}:formant=preserved:pitchq=quality:transients=smooth','-f','f64le','-'],input=x.tobytes(),capture_output=True,check=True).stdout; x=np.frombuffer(p,np.float64).reshape(-1,2)
         x=fade(x,.012,.035)*10**(LV.get(f,-19)/20)/lvl
         x=filt(x,85); pres=filt(x,2500,6500); x=x+.22*pres
         if s['bus']=='tv': x=np.tanh(filt(x,380,3600)*3)/2.4*1.15
@@ -48,13 +49,18 @@ def bed(f,k0,k1,db,lo=60,hi=6000,ex=.35):
 bed('amb_stair','hook','hook',-44); bed('amb_city','tower','tower',-36,hi=2500); bed('amb_lobby','desk','empty',-40); bed('amb_hall','hall','cry',-41,hi=3500)
 bed('amb_office','pour','spot',-45); bed('amb_stair','rules','envelope',-44); bed('amb_closet','letter','door',-45,hi=3500)
 # --- foley and hits
-def fx(f,k,at,db,lo=40,hi=9000,a=0,b=None,room=None,o=.08,pan=0):
+OLD={}
+for q in cut.SHOTS:
+    c={}
+    for v in q[4]:
+        if v[0] in 'pv': i=c.get(v[1],0); OLD[v[1],i]=v[6] if v[0]=='p' else v[5]; c[v[1]]=i+1
+def fx(f,k,at,db,lo=40,hi=9000,a=0,b=None,room=None,o=.08,pan=0,raw=False):
     x=filt(load(B/(f'fx/{f}_0.mp3' if not f.startswith('fx_') else f'au/{f}.mp3')),lo,hi); x=x[int(a*SR):None if b is None else int(b*SR)]; x=fade(x*10**(db/20)/rms(x),.006,o)
     if room: w,g=ROOM[room]; wet=fftconvolve(x,w,axes=0)*g; x=np.vstack([x,np.zeros((len(wet)-len(x),2))])+wet
-    add('fx',x,X[k]['t0']+at,0,pan)
-H=X['hook']; P=lambda k,f,i=0: [v[0] for v in X[k]['V'] if v[1]==f][i]
-fx('boom2','hook',P('hook','h9a_0',1)+.95,-20); fx('boom2','hook',P('hook','h9a_0',2)+.75,-18); fx('gasp','hook',P('hook','h9b_0')-.42,-31,o=.1)
-fx('riser','hook',H['n']/24-2.05,-24,a=1.1); fx('logo','logo',-.05,-17,o=.6)
+    add('fx',x,X[k]['t0']+(at if raw else cut.warp(k,at)),0,pan)
+H=X['hook']; Q=lambda k,f,i,d: (lambda v: v[0]+(d if d<0 else min(d*OLD[f,i]/v[4],(v[3]-v[2])/v[4])))([v for v in X[k]['V'] if v[1]==f][i]); P=lambda k,f,i=0: [v[0] for v in X[k]['V'] if v[1]==f][i]
+fx('boom2','hook',Q('hook','h9a_0',1,.95),-20,raw=True); fx('boom2','hook',Q('hook','h9a_0',2,.75),-18,raw=True); fx('gasp','hook',Q('hook','h9b_0',0,-.42),-31,raw=True,o=.1)
+fx('riser','hook',H['n']/24-2.05,-24,raw=True,a=1.1); fx('logo','logo',-.05,-17,o=.6)
 fx('whoosh','logo',1.75,-22,hi=5000); fx('whoosh','desk',-.1,-20,hi=5000)
 fx('fx_cup','desk',.1,-27,room='lobby'); fx('cupdown','desk',2.75,-27,room='lobby'); 
 fx('boom2','hall',-.25,-24); fx('sniff','hall',2.35,-34,hi=6000,room='hall')
@@ -63,7 +69,7 @@ fx('sniff','cry',1.95,-30,hi=6500,b=1.0,room='hall'); fx('breath','cry',3.3,-31,
 fx('whoosh','pour',-.12,-21,hi=5000); fx('fx_pour','pour',.02,-22,b=2.8,room='board')
 fx('kneel','whisper',0,-31,hi=6000); fx('gasp','whisper',3.05,-29); fx('boom2','whisper',2.86,-16)
 fx('fx_steps','spot',1.55,-24,room='board',pan=.4); fx('wring','spot',.3,-32,hi=6000)
-fx('boom2','rules',P('rules','l9d_1',1)+.62,-18); fx('boom2','rules',P('rules','l9f_2')+1.3,-19)
+fx('boom2','rules',Q('rules','l9d_1',1,.62),-18,raw=True); fx('boom2','rules',Q('rules','l9f_2',0,1.3),-19,raw=True)
 fx('tear','letter',-.5,-23,hi=8000); fx('fx_paper','letter',.35,-28); fx('boom2','letter',.4,-17); fx('breath','letter',1.0,-28,hi=6500)
 fx('heart','letter',.9,-20,b=5.2); fx('lever','door',.55,-20,b=1.25); fx('lever','door',1.0,-15,a=1.05); fx('gasp','door',1.32,-21); fx('riser','door',3.08-3.0,-23); fx('boom','door',3.08,-15,lo=35,o=.8); fx('boom2','door',3.08,-15,o=.8)
 # --- score cues
