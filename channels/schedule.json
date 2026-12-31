@@ -15,7 +15,7 @@
    "start": "2026-12-30",
    "pin": {
     "14-five-minutes": "2026-12-27",
-    "17-balloons": "2026-12-28"
+    "17-balloons": "2026-12-28", "18-office-thermostat": "2027-01-01"
    }
   },
   "runway-logic": {

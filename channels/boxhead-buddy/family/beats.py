@@ -7,7 +7,7 @@ from PIL import ImageEnhance
 import plan
 
 EV = {}
-for n in [x for f in ("scenes.py", "scenes2.py", "scenes3.py", "scenes4.py", "scenes5.py") for x in ast.parse(Path(__file__).with_name(f).read_text()).body]:
+for n in [x for f in ("scenes.py", "scenes2.py", "scenes3.py", "scenes4.py", "scenes5.py", "scenes6.py") for x in ast.parse(Path(__file__).with_name(f).read_text()).body]:
     if isinstance(n, ast.FunctionDef) and n.decorator_list and getattr(n.decorator_list[0], "func", None) is not None:
         a = [eval(compile(ast.Expression(x), "scenes", "eval")) for x in n.decorator_list[0].args]   # our own literals
         EV[n.name] = (a[0], a[1] if len(a) > 1 else [])
@@ -74,4 +74,19 @@ def balloons(im, s, i, n, draw):
     """#17: one small caption line, the faint channel name, light grade."""
     im.paste(ImageEnhance.Color(ImageEnhance.Contrast(im.convert("RGB")).enhance(1.05)).enhance(1.10))
     if s.get("cap"): draw.caption(im, s["cap"], y=250, size=68)
+    watermark(im)
+
+
+OFFICE = {   # #18: spoken lines as small subtitles: (start, end, who, text)
+    "of_fight": [(.12, 1.15, "l", "It's freezing!"), (1.18, 1.95, "g", "It's boiling!"), (1.98, 2.5, "l", "Freezing!"), (2.52, 3.3, "g", "Boiling!")], "of_shout": [(.02, 1.3, "", "MAINTENANCE!")],
+    "of_linda": [(1.45, 2.65, "l", "So much better."), (2.72, 4.45, "l", "Is it hot in here?")], "of_greg": [(.7, 2.1, "g", "Finally!"), (3.3, 3.9, "g", "Love it.")],
+    "of_boss": [(.4, 1.95, "r", "Zero complaints."), (1.98, 3.0, "r", "How did you do it?"), (3.65, 5.45, "r", "Can I... have one?")], "of_set": [(1.2, 2.15, "r", "Perfect.")], "of_still": [(2.65, 3.75, "r", "Still better.")]}
+OCOL = dict(l=(255, 206, 110), g=(150, 214, 255), r=(255, 255, 255))
+
+
+def office(im, s, i, n, draw):
+    """#18: light grade, each speaker's line in their own shirt colour low in the picture, faint channel name."""
+    im.paste(ImageEnhance.Color(ImageEnhance.Contrast(ImageEnhance.Brightness(im.convert("RGB")).enhance(1.05)).enhance(1.06)).enhance(1.12))
+    for t0, t1, w, x in OFFICE.get(s["id"], []):
+        if t0 <= i / 30 < t1: draw.caption(im, x, y=1320, size=66 if w else 84, col=OCOL.get(w, (255, 255, 255)))
     watermark(im)

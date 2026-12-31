@@ -14,7 +14,7 @@ from tools.skit import draw
 from tools.skit3d import lipsync
 
 SR = audio.SR
-BEDS = ("s_wind", "s_room", "s_sled", "s_street", "s_park", "s_sea", "s_city", "s_forest", "s_rain", "s_storm", "s_night", "s_toycar")
+BEDS = ("s_wind", "s_room", "s_sled", "s_street", "s_park", "s_sea", "s_city", "s_forest", "s_rain", "s_storm", "s_night", "s_toycar", "s_ofc", "s_fan")
 
 
 def load_tl(proj):

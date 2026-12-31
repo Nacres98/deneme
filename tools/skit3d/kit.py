@@ -437,7 +437,7 @@ class Char:
             l = (lL, lR)[side == "R"]
             self.leg[side].rotation_euler = (rad(-l[0]), rad(-sx * (l[2] if len(l) > 2 else 0)), 0)
             self.knee[side].rotation_euler = (rad(l[1]), 0, 0)
-        blink = (t % 2.9) < 0.1 and g("expr", "happy") not in ("shock", "joy", "content", "pain", "bored", "relief", "fullshock")
+        blink = ((t + getattr(self, "bo", 0)) % 2.9) < 0.1 and g("expr", "happy") not in ("shock", "joy", "content", "pain", "bored", "relief", "fullshock")
         self._face(g("expr", "happy"), tuple(g("look", (0, 0))), blink, p.get("mouth"))
         if self.hat is not None:
             self.hat.hide_render = not g("hat", True)
