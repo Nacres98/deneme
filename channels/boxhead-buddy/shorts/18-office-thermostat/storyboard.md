@@ -15,3 +15,9 @@ User (2026-12-31): one trial video on the topic most likely to catch on, origina
 | 10 | 1.7 | floor: back side, two strips of tape, NO WIRES NEEDED | |
 | 11 | 3.8 | silence, Buddy presses it back, look, look | Still better. |
 | 12 | 2.6 | board: 0. Real one still 70. Pip has his own: 99 | |
+
+## Decisions (user agreed, 2026-12-31)
+- Upload: scheduled for Saturday 2 January 2027, 03:00 Turkey time. The user will ask about it around 1-2 January.
+- After 12-13 h: read views and "stayed to watch" together. Above 41.5 % (#03) → office series.
+- Buddy's voice: in this video he stays silent (small sounds only). Proposed for episode 2, not decided: one dry adult line at the very end ("How did you do it?" / "Tape.").
+- #17 balloons (1 view): still waiting for the Studio visibility / restrictions screenshots.
