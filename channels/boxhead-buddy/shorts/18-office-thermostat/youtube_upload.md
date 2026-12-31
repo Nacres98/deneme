@@ -8,7 +8,7 @@ Beats: `../../family/scenes6.py`, plan: `../../family/plan.py`, sounds and voice
 - C: The Office Thermostat War Is Over 🌡️
 
 ## Thumbnail
-Cover frame: `build/cover.jpg` (two people fighting over one thermostat; pick the same moment, about second 2, in the YouTube app).
+Cover frame: `build/cover.jpg` (two people fighting over one thermostat; pick the same moment, about second 3, in the YouTube app).
 
 ## Description
 ```
