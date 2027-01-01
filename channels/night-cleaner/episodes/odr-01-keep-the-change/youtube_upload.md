@@ -1,5 +1,5 @@
-# One Dollar Rich, Episode 1: Keep the Change (2:21, 1080x1920)
-File: `out/one_dollar_rich_ep1_v2.mp4` (not in git). Cover frame: 0:01 (`cover.jpg`).
+# One Dollar Rich, Episode 1: Keep the Change (2:16, 1080x1920)
+File: `out/one_dollar_rich_ep1_v3.mp4` (not in git). Cover frame: 0:01 (`cover.jpg`).
 
 **Title:** This Car Is $30 And He Can't Afford It? | One Dollar Rich Ep. 1
 

@@ -1,10 +1,11 @@
 """One Dollar Rich, episode 1 "Keep the Change". Single source for voices, subtitles and timing.
 Line: (key, who, delivery + text, smallest pause before it, needed by the action; 0 = the actors' own rhythm). Scene: (name, lead-in, lines, tail)."""
-V = dict(eli="TX3LPaxmHKxFdv7VOQHJ", dev="bIHbv24MWmeRgasZH58o", ruth="hpp4J3VqNfWAUOO0d1Us", grant="TxWZERZ5Hc6h9dGxVmXa", chase="zYcjlYFOd3taleS0gkk3",
+V = dict(eli="TX3LPaxmHKxFdv7VOQHJ", dev="bIHbv24MWmeRgasZH58o", ruth="hpp4J3VqNfWAUOO0d1Us", grant="TxWZERZ5Hc6h9dGxVmXa", chase="UXrpoYalpW5MpGiFHq3z",
          vera="esy0r39YPLQjOczyOib8", boss="qA5SHJ9UjGlW2QwXWR7w", tess="cgSgspJ2msm6clMCkdW9")
 SCENES = [
- ("hook", 0.1, [("h1", "chase", "[shouting, mocking] This car is THIRTY dollars! You can't afford that!", 0),
-                ("h2", "eli", "[calm, a little smile] Here's forty. [amused] Keep the change.", 0)], 1.0),
+ # the hook reuses h1 and h2 of the "deal" scene, where they are acted in context
+ ("hook", 0.1, [("h1", "chase", "", 0),
+                ("h2", "eli", "", 0)], 1.0),
  ("title", 2.3, [], 0),
  ("store", 1.1, [("s1", "eli", "[tired, friendly] How much is the sandwich, man?", 0), ("s2", "dev", "[bored] Six bucks.", 0),
                  ("s3", "eli", "[disappointed] Just the water, then. Rent's due tomorrow.", 0),
@@ -23,10 +24,10 @@ SCENES = [
  ("mom", .9, [("m1", "eli", "[softly] Mom, why'd you cross out the meat?", 0), ("m2", "ruth", "[too cheerful, covering] I don't need it, honey.", 0),
               ("m3", "eli", "[quiet, hurt] You walked home again. Mom, it's pouring out there.", 0), ("m4", "ruth", "[gentle, smiling] Walking's good for me.", 0),
               ("m5", "eli", "[emotional, determined] Not anymore. I'm buying you a car.", 0), ("m6", "ruth", "[laughing warmly] With what money, sweetheart?", 0)], .8),
- ("deal", .7, [("c1", "chase", "[dismissive, bored] Deliveries go around back.", 0), ("c2", "eli", "[calm] I'm here for the red one.", 0),
-               ("h1", "chase", "", .2), ("h2", "eli", "", .1), ("c3", "chase", "[scoffing] Those are FAKE!", .4),
-               ("c4", "chase", "[tiny, stunned voice] They're real.", 1.9), ("c5", "chase", "[panicking, suddenly sweet, talking fast] Coffee, sir? Tea? My chair?", .5),
-               ("c6", "eli", "[chuckles] Just the keys.", 0)], .9),
+ ("deal", .7, [("c1", "chase", "[looking down on him, smug] Deliveries go around back.", 0), ("c2", "eli", "[calm] I'm here for the red one.", 0),
+               ("h1", "chase", "[mocking, loud] This car is THIRTY dollars! You can't afford that!", 0), ("h2", "eli", "[calm, a little smile] Here's forty. [amused] Keep the change.", 0), ("c3", "chase", "[sneering] Those are FAKE!", .4),
+               ("c4", "chase", "[stunned, quiet] They're real.", 1.9), ("c5", "chase", "[panicking, suddenly sweet, fast] Coffee, sir? Tea? My chair?", .5),
+               ("c6", "eli", "[amused] Just the keys.", 0)], .9),
  ("vera", 1.2, [("v1", "vera", "[cool, amused] Nice car. [quietly] It used to cost thirty THOUSAND.", 0), ("v2", "eli", "[shocked, whispering] You remember the old prices?", .3),
                 ("v3", "vera", "[low, serious] I remember what happens when the prices go BACK.", .2), ("v4", "eli", "[nervous, whispering] When?", 0),
                 ("v5", "vera", "[whispering, cold] Thirty days. And then you owe the REAL price. For everything.", .2)], 2.4),

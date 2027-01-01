@@ -22,13 +22,13 @@ Someone else remembers. The prices change back on day 30, and then every debt co
 
 ## Episode 1 "Keep the Change" (about 2:40)
 Hook at the dealership -> title -> store at night -> midnight, water for $1 -> landlord, a year of rent -> breakfast for the whole diner -> boss ("three dollars a month"), he quits -> mother crosses meat off her list -> dealership in full -> woman in the red coat.
-DONE 2027-01-01, 2:21 (second version, new voices): `episodes/odr-01-keep-the-change/` (script.py, voice.py, timeline.py, ep.js, render.js, sound.py, youtube_upload.md). Everyone else's pay and savings shrank with the prices; only Eli's and Vera's did not.
+DONE 2027-01-01, 2:16 (third version, new voices): `episodes/odr-01-keep-the-change/` (script.py, voice.py, timeline.py, ep.js, render.js, sound.py, youtube_upload.md). Everyone else's pay and savings shrank with the prices; only Eli's and Vera's did not.
 Ledger: 2,140.00 - 1.00 - 25.20 - 0.31 - 40.00 = 2,073.49. Day 1 ends with "29 days left".
 Open for episode 2+: he told the boss he will be back to buy the company; his mother gets the car; Vera: everything bought is owed at the real price on day 30.
 
 ## Voices and sound (user 2027-01-01)
 - First version REJECTED: "like talking into a microphone, no warmth, no emotion, flat reading, not fluent". Cause: one isolated request per line plus heavy processing. Never again.
-- Chosen: cast A. Every SCENE is one ElevenLabs dialogue request (`voice.py`, `/v1/text-to-dialogue/with-timestamps`, eleven_v3, stability 0) and is split into lines afterwards. Voices from the shared library work by id without using a slot (all 10 are full). Cast in `script.py`.
+- Chosen: cast A; car salesman Chase = "Brock" (UXrpoYalpW5MpGiFHq3z, user picked sample 3), the other voices approved. Every SCENE is one ElevenLabs dialogue request (`voice.py`, `/v1/text-to-dialogue/with-timestamps`, eleven_v3, stability 0) and is split into lines afterwards. Voices from the shared library work by id without using a slot (all 10 are full). Cast in `script.py`.
 - No filler sounds (uh, um, oh, long sighs): the user finds them boring. Emotion comes from the delivery tag, the sentence is said straight. Pauses inside a line are cut to 0.17 s (0.26 s in slow scenes).
 - Keep effects between the lines: steps, doors, money, crowd, room sound per place. No hiss: low-pass every raised effect.
 - Mix: fixed gain and a gentle compressor only; whispers stay softer and shouts louder.
