@@ -10,9 +10,9 @@ Handle: `@OddDoorStudios`
 ```
 Every door hides a story.
 
-Odd Door Studios makes animated mini series: secrets, lies, money and people who are not who they say they are. One minute per episode. One question you can't let go of.
+Odd Door Studios makes animated series about money, secrets and people who get a second chance. Every episode ends with a question you can't let go of.
 
-Now showing: Nobody Looks at the Cleaner. A billionaire is dead. The night cleaner has 10 days to find out who did it.
+Now showing: One Dollar Rich. Overnight, everything got a thousand times cheaper. Everything except Eli's money. He has 30 days before the prices come back.
 
 New episodes every week. Start with Episode 1.
 ```
