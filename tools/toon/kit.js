@@ -25,7 +25,7 @@ function face(c){
   for(const k of[-1,1]){const x=k*ex;
     f+=E(x,ey,19*big,21*big,'#fffaf0');
     f+=E(x+lx*8,ey+ly*8+1,(e=='shock'?6.5:10),(e=='shock'?7:11.5),ink)+E(x+lx*8+3.5,ey+ly*8-3,3,3.4,'#fff');
-    const lid={calm:.34,smirk:.5,shout:.28,worry:.18,shock:0,smile:.3,cold:.56}[e]??.3;
+    const lid=c.blink?.97:{calm:.34,smirk:.5,shout:.28,worry:.18,shock:0,smile:.3,cold:.56}[e]??.3;
     if(lid){const h=42*big*lid, top=ey-21*big; const d=`M${x-23*big},${top-4} h${46*big} v${h} q${-23*big},${e=='smile'?-9:5} ${-46*big},0 Z`; f+=P(d,c.skinS||dk(c.skin,.1)); f+=S(`M${x-20*big},${top-4+h} q${20*big},${e=='smile'?-9:5} ${40*big},0`,ink,5)}
     else f+=S(`M${x-24},${ey-16} q24,-22 48,0`,ink,4.5);
     if(c.lash)f+=S(`M${x+k*20},${ey-10} l${k*9},-7`,ink,5);
@@ -35,6 +35,9 @@ function face(c){
   }
   f+=S(`M4,-2 q${c.nose||14},24 2,30 q-10,5 -16,-1`,dk(c.skin,.34),5.5);
   const tooth='#fff7ea', mo='#6b1f35';
+  if(c.talk>.05){const w={shout:38,smile:31,shock:19}[e]||24,h=9+c.talk*({shout:58,smile:36,shock:46}[e]||34),y=e=='shout'?46:52,u=e=='worry'||e=='shout'?-7:5;
+    const d=`M${-w},${y} q${w},${u} ${2*w},0 q${w*.1},${h} ${-w},${h} q${-w*1.1},0 ${-w},${-h}Z`;f+=P(d,mo)+clip(d,R(-w-4,y-12,2*w+8,10+Math.min(12,h*.35),tooth)+E(0,y+h+4,w*.6,h*.3,'#e2647a'))}
+  else{
   if(e=='calm')f+=S('M-20,58 q20,7 40,-2',ink,5.5);
   if(e=='cold')f+=S('M-20,60 q20,-3 42,-6',ink,5.5);
   if(e=='smirk')f+=S('M-22,58 q24,13 46,-10',ink,6)+S('M22,42 q8,5 7,13',dk(c.skin,.3),4);
@@ -42,6 +45,8 @@ function face(c){
   if(e=='smile'){const d='M-32,46 q32,10 64,0 q-4,36 -32,36 q-28,0 -32,-36Z';f+=P(d,mo)+clip(d,R(-40,40,80,18,tooth)+E(0,86,20,12,'#e2647a'))}
   if(e=='shock'){const d='M-15,58 q15,-16 30,0 q7,38 -15,38 q-22,0 -15,-38Z';f+=P(d,mo)+clip(d,E(0,96,16,13,'#e2647a'))}
   if(e=='shout'){const d='M-40,46 q40,-16 80,0 q4,46 -40,48 q-44,-2 -40,-48Z';f+=P(d,mo)+clip(d,R(-44,34,88,20,tooth)+E(0,98,28,16,'#e2647a'))}
+  }
+  if(c.tears)for(const k of[-1,1])f+=P(`M${k*ex+k*8},${ey+18+c.tears*46} q-9,15 0,18 q9,-3 0,-18Z`,'#8fd8ff');
   if(c.tache)f+=P('M0,34 c-14,-12 -44,-4 -48,14 c16,6 36,4 48,-4 c12,8 32,10 48,4 c-4,-18 -34,-26 -48,-14Z',c.tache);
   if(c.age)f+=S('M-44,28 q-9,16 -3,30',dk(c.skin,.26),4,'opacity=".75"')+S('M44,28 q9,16 3,30',dk(c.skin,.26),4,'opacity=".75"');
   if(c.glasses){for(const k of[-1,1])f+=`<circle cx="${k*ex}" cy="${ey+2}" r="29" fill="#fff" fill-opacity=".12" stroke="${c.glasses}" stroke-width="5.5"/>`;f+=S(`M-6,${ey} q6,-6 12,0`,c.glasses,5)}
@@ -78,7 +83,7 @@ function person(c){
   const W=c.sh||92,bl=c.belly||0; let s='';
   const [hb,hf]=HAIR[c.hs](c.hair,c);
   // legs
-  const leg=(k)=>{const d=`M${k<0?-62:-4},-372 H${k<0?4:62} L${k*44+28},-30 H${k*44-28}Z`;return P(d,k<0?dk(c.pants,.2):c.pants)+P(`M${k*44-34},0 C${k*44-38},-40 ${k*44+30},-44 ${k*44+34},-22 C${k*44+56+(k<0?-10:0)},-18 ${k*44+52},0 ${k*44+48},0Z`,c.shoe)};
+  const leg=(k)=>{const d=`M${k<0?-62:-4},-372 H${k<0?4:62} L${k*44+28},-30 H${k*44-28}Z`;return `<g transform="rotate(${(c.walk?Math.sin(c.walk)*k*17:0).toFixed(2)},${k*30},-372)">`+P(d,k<0?dk(c.pants,.2):c.pants)+P(`M${k*44-34},0 C${k*44-38},-40 ${k*44+30},-44 ${k*44+34},-22 C${k*44+56+(k<0?-10:0)},-18 ${k*44+52},0 ${k*44+48},0Z`,c.shoe)+'</g>'};
   s+=E(0,0,150,20,'#0c0a24','opacity=".35"');
   if(!c.coat)s+=leg(-1)+leg(1);
   else s+=[-1,1].map(k=>R(k*34-17,-190,34,170,c.pants)+P(`M${k*36-26},0 C${k*36-26},-34 ${k*36+20},-36 ${k*36+28},-18 L${k*40+36},0Z`,c.shoe)).join('');
@@ -111,6 +116,8 @@ const CAST={
    chest:c=>S('M0,-650 V-340',dk(c.top,.3),4)+[-590,-520,-450,-385].map(y=>`<circle cx="0" cy="${y}" r="7" fill="${lt(c.top,.6)}"/>`).join('')+[-50,50].map(x=>S(`M${x*1.05},-668 L${x*1.2},-340`,'#c8553d',15)).join(''),collar:c=>P('M-42,-676 L0,-630 L-44,-606Z',lt(c.top,.3))+P('M42,-676 L0,-630 L44,-606Z',lt(c.top,.35))},
  chase:{skin:'#e6b08a',hair:'#2b2230',hs:'slick',head:'long',top:'#6b4fc9',pants:'#43328a',shoe:'#3a2030',cuff:'#fbf3e6',collar:suit('#ffc14d'),expr:'smirk',nose:18,chest:c=>P('M52,-566 l34,-4 l-2,16 l-32,4Z','#8df0b0')},
  dev:{skin:'#8f5a3c',hair:'#241a26',hs:'cap',capC:'#2aa198',top:'#2aa198',sleeve:'#f3ead9',pants:'#3b3b5c',shoe:'#efe6d8',expr:'calm',nose:16,chest:c=>P('M-60,-668 L60,-668 L74,-340 L-74,-340Z',c.top)+R(28,-580,52,26,'#fff7ea',4)+S('M34,-567 h38',dk(c.top,.3),5),collar:c=>S('M-36,-668 Q0,-628 36,-668','#f3ead9',14)},
+ boss:{skin:'#c9876a',hair:'#4a3a34',hs:'curls',head:'wide',top:'#d9dde6',sleeve:'#5b6a8c',pants:'#39415e',shoe:'#3b2a26',belly:34,sh:106,expr:'shout',nose:20,browW:12,chest:c=>P('M-130,-668 L-34,-668 L-14,-340 L-160,-340Z','#ffb02e')+P('M130,-668 L34,-668 L14,-340 L160,-340Z','#ffb02e')+R(-170,-500,340,24,'#fff6c8'),collar:c=>P('M-40,-676 L0,-632 L-42,-608Z','#fff')+P('M40,-676 L0,-632 L42,-608Z','#fff')},
+ tess:{skin:'#f0c09c',hair:'#b5452f',hs:'bob',top:'#ffd166',pants:'#8a3b52',shoe:'#fff3e0',sh:82,lash:1,ear:'#8df0b0',expr:'smile',nose:12,chest:c=>P('M-46,-590 L46,-590 L74,-340 L-74,-340Z','#fff7ea')+R(24,-570,44,22,'#c2263b',4),collar:c=>P('M-40,-672 L0,-628 L-50,-604Z','#fff7ea')+P('M40,-672 L0,-628 L50,-604Z','#fff7ea')},
  vera:{skin:'#c98f6b',hair:'#1f1830',hs:'bob',top:'#c2263b',coat:1,pants:'#2a2036',shoe:'#1c1528',sh:84,lash:1,ear:'#ffd166',expr:'cold',nose:13,
    chest:c=>S('M6,-600 L2,-160',dk(c.top,.35),5)+[-560,-500,-380,-310].map(y=>`<circle cx="26" cy="${y}" r="8" fill="#ffd166"/>`).join('')+P('M-160,-458 h320 v34 h-320Z',dk(c.top,.35))+R(-22,-464,44,46,'none',6,'stroke="#ffd166" stroke-width="7"'),
    collar:c=>P('M-34,-690 L-84,-650 L-46,-566 L0,-610Z',lt(c.top,.1))+P('M34,-690 L84,-650 L46,-566 L0,-610Z',lt(c.top,.18))},

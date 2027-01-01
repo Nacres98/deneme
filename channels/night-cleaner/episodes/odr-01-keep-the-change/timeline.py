@@ -1,0 +1,29 @@
+"""script.py + audio -> tl.js / tl.json: scene and line times, mouth envelope (30 fps), subtitle chunks, story events."""
+import json, re, wave, numpy as np
+from script import SCENES
+SUB = {x[0]: re.sub(r"\[.*?\]\s*", "", x[2]) for _, _, ls, _ in SCENES for x in ls if x[2]}
+t = 0.0; sc = []; lines = []
+for name, lead, ls, tail in SCENES:
+    s0 = t; t += lead
+    for k, w, _, gap in ls:
+        t += gap; f = wave.open(f"audio/{k}.wav"); a = np.frombuffer(f.readframes(f.getnframes()), np.int16) / 32768; d = len(a) / 48000
+        n = int(d * 30) + 1; e = np.array([np.sqrt((a[i * 1600:(i + 1) * 1600] ** 2).mean() + 1e-12) if len(a[i * 1600:(i + 1) * 1600]) else 0 for i in range(n)])
+        v = e > max(.012, e.max() * .07); cum = np.cumsum(v) / max(1, v.sum()); o = np.clip((e / np.percentile(e[v], 88)) ** .8, 0, 1) * v
+        txt = SUB[k]; ph = [p.strip() for p in re.split(r"(?<=[.!?:])\s+", txt)]; ch = []
+        for p in ph:
+            if ch and len(ch[-1]) + len(p) < 24: ch[-1] += " " + p; continue
+            ws = p.split(); cur = ""; cap = max(20, len(p) / max(1, round(len(p) / 34)) + 4)
+            for x in ws:
+                if cur and len(cur) + len(x) > cap: ch.append(cur); cur = x
+                else: cur = (cur + " " + x).strip()
+            ch.append(cur)
+        N = sum(map(len, ch)); q = 0; subs = []
+        for c in ch: subs.append([round(t + int(np.searchsorted(cum, q / N)) / 30 - .03, 3), c]); q += len(c)
+        subs[0][0] = round(t, 3); lines.append(dict(k=k, w=w, sc=name, a=round(t, 3), b=round(t + d, 3), e=[round(float(x), 2) for x in o], subs=subs)); t += d
+    t += tail; sc.append(dict(n=name, a=round(s0, 3), b=round(t, 3)))
+def at(s, k, e="a"): return next(l[e] for l in lines if l["sc"] == s and l["k"] == k)
+S = {s["n"]: s for s in sc}
+ev = dict(flip=at("store", "s3", "b") + .55, pay1=at("store", "s7", "b") - .2, pay2=at("hall", "g6", "b") + .35, pay3=at("diner", "d3", "b") + .55, pay4=at("deal", "c4", "a") - .55, door=at("hall", "g1", "b"), fake=at("deal", "c3", "b") + .1, card=S["vera"]["b"] - 2.3)
+T = dict(dur=round(t, 3), scenes=sc, lines=lines, ev={k: round(v, 3) for k, v in ev.items()})
+open("tl.json", "w").write(json.dumps(T)); open("tl.js", "w").write("const TL=" + json.dumps(T, ensure_ascii=False))
+print("total", T["dur"]); [print(s["n"], s["a"], round(s["b"] - s["a"], 1)) for s in sc]

@@ -1,0 +1,33 @@
+"""One Dollar Rich, episode 1 "Keep the Change". Single source for voices, subtitles and timing.
+Line: (key, who, delivery + text, pause before it in seconds). Scene: (name, lead-in, lines, tail)."""
+V = dict(eli="bIHbv24MWmeRgasZH58o", dev="TX3LPaxmHKxFdv7VOQHJ", grant="pNInz6obpgDQGcFmaJgB", chase="N2lVS1w4EtoT3dr4eOWO", ruth="XrExE9yKIg1WjnnlVkGX",
+         vera="EXAVITQu4vr4xnSDxMaL", boss="nPczCjzI2devNBz1zQrb", tess="cgSgspJ2msm6clMCkdW9")
+SCENES = [
+ ("hook", 0.15, [("h1", "chase", "[shouting, mocking] This car is THIRTY dollars! You can't afford that!", 0),
+                 ("h2", "eli", "[calm, confident] Here's forty. Keep the change.", .25)], 1.0),
+ ("title", 2.3, [], 0),
+ ("store", 1.2, [("s1", "eli", "[tired] How much is the sandwich?", 0), ("s2", "dev", "[bored] Six bucks.", .15),
+                 ("s3", "eli", "[sighs] Just the water, then. Rent's due tomorrow.", .25),
+                 ("s4", "dev", "[matter of fact] Water's five for a penny.", 2.3), ("s5", "eli", "[confused] A penny? All I have is a dollar.", .2),
+                 ("s6", "dev", "[gasps, shouting in disbelief] A DOLLAR?! I can't break a dollar! I make THREE dollars a month!", .35),
+                 ("s7", "eli", "[awkward, unsure] Uh... keep the change?", .35), ("s8", "dev", "[voice breaking, tearful with joy] You're an angel.", .3)], .7),
+ ("hall", 1.3, [("g1", "grant", "[shouting angrily] Brooks! Rent! Two dollars and ten cents!", 0), ("g2", "eli", "[stunned] Two... dollars?", .25),
+                ("g3", "grant", "[sneering] Don't act shocked. You never held that kind of money in your life!", .2),
+                ("g4", "eli", "[curious] How much for a whole year?", .3), ("g5", "grant", "[laughing hard] A YEAR? Twenty-five twenty! Who carries that?", .2),
+                ("g6", "eli", "[calm] Me.", .5), ("g7", "grant", "[quiet, shocked, humble] ...Sir.", 1.1)], .9),
+ ("street", 1.0, [("t1", "eli", "[amazed] Four hundred dollars... for a HOUSE?", 0), ("t2", "eli", "[whispering, realizing, excited] Everything got a thousand times cheaper. Except my money!", .7)], .7),
+ ("diner", .5, [("d1", "eli", "[cheerful, loud] Breakfast for everybody! On me!", 0), ("d2", "tess", "[shocked] Everybody? Hon, that's thirty-one CENTS!", .3),
+                ("d3", "eli", "[casual] Got it in coins.", .4)], 1.7),
+ ("work", .5, [("w1", "boss", "[yelling] You're late, Brooks! You're lucky I pay you FOUR dollars a month!", 0), ("w2", "eli", "[calm, curious] What does this whole company cost?", .3),
+               ("w3", "boss", "[laughing, mocking] More than you'll ever see!", .25), ("w4", "eli", "[confident] Good. Then I quit. And I'll be back.", .35)], .8),
+ ("mom", .9, [("m1", "eli", "[gentle, concerned] Mom? Why'd you cross out the meat?", 0), ("m2", "ruth", "[warm, hiding sadness] Oh, I don't need it, sweetheart.", .3),
+              ("m3", "eli", "[soft] And you walked home again? In this rain?", .35), ("m4", "ruth", "[gentle] Walking's good for me.", .25),
+              ("m5", "eli", "[determined, tender] Not anymore. I'm buying you a car.", .5), ("m6", "ruth", "[chuckles softly] With what money?", .3)], .9),
+ ("deal", .7, [("c1", "chase", "[dismissive] Deliveries go around back.", 0), ("c2", "eli", "[calm] I'm here for the red one.", .25),
+               ("h1", "chase", "", .3), ("h2", "eli", "", .25), ("c3", "chase", "[scoffs loudly] Ha! Those are FAKE!", .5),
+               ("c4", "chase", "[tiny stunned voice] ...They're real.", 1.9), ("c5", "chase", "[panicked, over-polite, fast] Coffee, sir? Tea? My chair?", .8),
+               ("c6", "eli", "[amused] Just the keys.", .25)], .9),
+ ("vera", 1.2, [("v1", "vera", "[cool, quiet] Nice car. It used to cost thirty THOUSAND.", 0), ("v2", "eli", "[sharp gasp, whispering] You remember the old prices?", .5),
+                ("v3", "vera", "[low, ominous] I remember what happens when they change BACK.", .5), ("v4", "eli", "[nervous] When?", .5),
+                ("v5", "vera", "[cold, slow] Thirty days. And then... you owe the REAL price. For everything.", .45)], 2.6),
+]

@@ -1,4 +1,4 @@
-# "One Dollar Rich" (working title): serial cartoon, format agreed 2027-01-01; drawings waiting for the user's approval
+# "One Dollar Rich" (working title): serial cartoon, format agreed 2027-01-01; drawings approved; episode 1 made, waiting for the user to watch it
 User 2027-01-01: wants the premise that already works (prices change overnight, he is suddenly rich) because it is easy to continue. English, flat 2D cartoon drawn by our own code (no Higgsfield credits).
 The broad premise is shared: @sinematikstudios (research note) and an iQiyi drama, "Everything Is Cheap, Except My Money" (https://www.iqiyi.com/a_ebkyrl7bh1.html, listing read through search only). Therefore own rule, cast, cause, mystery, scenes, lines and look. Never theirs (accident, bank withdrawal, 1,000 TL, mansion, watch shop scenes in their form).
 
@@ -22,5 +22,6 @@ Someone else remembers. The prices change back on day 30, and then every debt co
 
 ## Episode 1 "Keep the Change" (about 2:40)
 Hook at the dealership -> title -> store at night -> midnight, water for $1 -> landlord, a year of rent -> breakfast for the whole diner -> boss ("three dollars a month"), he quits -> mother crosses meat off her list -> dealership in full -> woman in the red coat.
-The ledger must be redone with the breakfast before the script is final.
-Ledger: 2,140.00 - 1.00 (water, no change) - 25.20 (a year of rent) - 40.00 (car 30 + tip 10) = 2,073.80
+DONE 2027-01-01, 2:25: `episodes/odr-01-keep-the-change/` (script.py, voice.py, timeline.py, ep.js, render.js, sound.py, youtube_upload.md). Everyone else's pay and savings shrank with the prices; only Eli's and Vera's did not.
+Ledger: 2,140.00 - 1.00 - 25.20 - 0.31 - 40.00 = 2,073.49. Day 1 ends with "29 days left".
+Open for episode 2+: he told the boss he will be back to buy the company; his mother gets the car; Vera: everything bought is owed at the real price on day 30.
