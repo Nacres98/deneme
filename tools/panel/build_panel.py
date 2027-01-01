@@ -224,7 +224,8 @@ def schedule(chans):
         r = cfg["channels"].get(c["slug"])
         if not r:
             continue
-        pend = lambda v: v["status"] != "uploaded"
+        hold = set(r.get("hold", []))  # ids of paused Shorts: they stay in the panel but get no calendar slot
+        pend = lambda v: v["status"] != "uploaded" and v["id"] not in hold
         longs = [v for v in c["videos"] if v["kind"] == "long" and pend(v)]
         wds = r["long_weekdays"] if "long_weekdays" in r else [r["long_weekday"]]  # [] = Shorts-only channel
         cstart = max(start, date.fromisoformat(r["start"])) if r.get("start") else start  # a channel can launch later

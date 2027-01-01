@@ -2,6 +2,9 @@
 Umbrella cinema channel (see ../../the-wrong-floor/README.md). 10 episodes, 50-55 s (user 2026-12-28: 35-40 s is too short; reach it with more story shots, never with slower talking), 3D cinema animation (tools/film3d), English.
 Every episode: 0-7 s the strongest moment of THIS episode (cold open) -> channel logo door 2.5 s (`branding/logo_intro.mp4` + `.mp3`) -> told in order from the start -> new question -> "EPISODE N IS NEXT". Corner label "DAY n OF 10". Emotional voices, linked transitions, room sound and a quiet score (user, 2026-12-28).
 
+## PAUSED (user 2027-01-02)
+This series is on hold after episode 1: episodes 2-5 are finished but off the calendar (`hold` in `../schedule.json`), do not plan or make new ones until the user says so. The channel now runs only `series-one-dollar-rich/`.
+
 ## User decisions (2026-12-28, keep)
 - Start with this series, one pilot first; if it works, continue episode by episode, then more series on the same channel (The Fake Poor Family, Table 9; The Wrong Floor has 3 finished episodes in reserve).
 - 3D cinema animation, picture quality as high as possible, easy to watch and to understand.
