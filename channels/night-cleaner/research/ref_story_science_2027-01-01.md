@@ -25,3 +25,5 @@ Source: report made in the user's Chrome on 2027-01-01 and pasted by the user (f
 
 Ours: take the engine (one simple impossible rule, humiliation, a number on screen, cliffhanger), never their premise, names, scenes or look.
 Proposed premises (own ideas, similar works not searched yet): "Price Tag" (he sees over every head the sum for which that person would betray him; Mom: NOT FOR SALE; best friend: $40), "Payday Flip" (every Monday the salary list turns upside down, the janitor is CEO for a week), "Gone by Midnight" (new money every morning, what he buys for himself vanishes, gifts stay).
+
+YouTube (titles and numbers read 2027-01-01, videos not opened: bot check): channel https://www.youtube.com/channel/UCBAW_lKmE4_wiU8OOupwE7w joins 2-5 episodes into 8-16 minute videos; the 15 newest have 23 K to 126 K views, the first one (episodes 1-4) 214 K. Opening rule from the Chrome report: the top 5 all start with the insult or the absurd number; one jumps back with "1 hour earlier". Whether they show a logo or title after the hook is unknown.
