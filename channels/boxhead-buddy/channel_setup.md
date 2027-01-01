@@ -29,7 +29,7 @@ Boxhead Buddy and his family turn everyday life into funny 3D cartoons. 📦
 👨‍👩‍👦 How parents see it vs how kids see it
 🏢 Office and school moments you know too well
 
-New Shorts every week. Which one is you?
+New Shorts every day. Which one is you?
 
 Original characters and animation.
 ```
@@ -82,6 +82,7 @@ Original animation and characters. All brands are made up.
 **Sabit yorum:** izleyiciye seçim sorusu ("Which one would YOU pick?"). Yorum sayısı Shorts akışında güçlü bir sinyal.
 
 ## Notlar
+- 2027-01-02 (kullanıcı): düzen kurulunca her gün yüklenecek, banner'daki "NEW SHORTS DAILY" kalıyor. Takvim (`schedule.json`) hazır video birikince güne çekilecek.
 - Yalnız kendi karakterlerimiz: Roblox'un Noob'u, Minecraft'ın Steve'i, GTA ya da başka oyunların karakter/logoları yok.
 - Referans videolar panelden gelir; yalnız yapı alınır, görüntü/ses/metin/başlık kopyalanmaz.
 
