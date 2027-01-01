@@ -23,17 +23,15 @@ sağda çaldığı cipsle Grump. Tüm çizimler bizim (Roblox/Minecraft karakter
 
 ## Açıklama
 ```
-Boxhead Buddy just wants a snack. Grump the frog has other plans. 🐸
-Funny animated Shorts: $1 vs $1M, 2000 vs 2026 vs 2050, expectation vs reality and everyday snack fails, starring a blocky cartoon guy and his grumpy frog.
+Boxhead Buddy and his family turn everyday life into funny 3D cartoons. 📦
 
-🍦 $1 vs $1,000,000 food challenges
-⏳ Then vs now: 2000 vs 2026 vs 2050
-😅 Expectation vs reality, kid vs adult, Monday vs Saturday
+😱 5 minutes before Mom gets home
+👨‍👩‍👦 How parents see it vs how kids see it
+🏢 Office and school moments you know too well
 
-New Shorts every Monday, Wednesday, Friday and Sunday.
-Original characters and animation. All brands in the videos are made up.
+New Shorts every week. Which one is you?
 
-Business inquiries: [kanal iş e-postası]
+Original characters and animation.
 ```
 
 ## 3. Ayarlar
@@ -52,9 +50,9 @@ Kaynak: kanalın formatları (fiyat merdiveni, dönem merdiveni, beklenti/gerçe
 arama ifadeleri. Kanal anahtar kelimeleri küçük bir sinyal; asıl etki başlık, açıklamanın ilk satırı, kapak karesi ve
 izlenme oranından gelir.
 
-**Kanal anahtar kelimeleri** (Studio → Ayarlar → Kanal → Temel bilgiler → Anahtar kelimeler; 456/500 karakter):
+**Kanal anahtar kelimeleri** (Studio → Ayarlar → Kanal → Temel bilgiler → Anahtar kelimeler; 369/500 karakter):
 ```
-boxhead buddy, funny animation, funny shorts, cartoon shorts, animated comedy, $1 vs $1000000, $1 vs $1M, cheap vs expensive, 2000 vs 2026 vs 2050, then vs now, expectation vs reality, shrinkflation, snack fails, food shorts, funny frog, blocky animation, 3d cartoon, animation meme, relatable shorts, comedy skit, cartoon animation, funny animated shorts, 1 dollar vs 1 million dollar, cheap vs expensive food, poor vs rich, food comparison, funny cartoon
+boxhead buddy, funny animation, funny shorts, 3d animation, 3d cartoon, funny 3d animation, cartoon shorts, animated comedy, comedy skit, family comedy, relatable shorts, mom and kid, mom vs dad, parents vs kids, kids vs parents, before mom gets home, office humor, workplace comedy, school humor, expectation vs reality, blocky animation, funny cartoon, animated skits
 ```
 
 **Ana kelime grupları:** her Short'un başlığı bunlardan birini taşır, açıklamanın ilk satırı aynı ifadeyi tekrarlar.
