@@ -2,11 +2,11 @@
 import json, re, wave, numpy as np
 from script import SCENES
 SUB = {x[0]: re.sub(r"\[.*?\]\s*", "", x[2]) for _, _, ls, _ in SCENES for x in ls if x[2]}
-t = 0.0; sc = []; lines = []
+GAPS = json.load(open("audio/gaps.json")); t = 0.0; sc = []; lines = []
 for name, lead, ls, tail in SCENES:
     s0 = t; t += lead
     for k, w, _, gap in ls:
-        t += gap; f = wave.open(f"audio/{k}.wav"); a = np.frombuffer(f.readframes(f.getnframes()), np.int16) / 32768; d = len(a) / 48000
+        t += max(gap, min(.4, GAPS.get(k, 0))); f = wave.open(f"audio/{k}.wav"); a = np.frombuffer(f.readframes(f.getnframes()), np.int16) / 32768; d = len(a) / 48000
         n = int(d * 30) + 1; e = np.array([np.sqrt((a[i * 1600:(i + 1) * 1600] ** 2).mean() + 1e-12) if len(a[i * 1600:(i + 1) * 1600]) else 0 for i in range(n)])
         v = e > max(.012, e.max() * .07); cum = np.cumsum(v) / max(1, v.sum()); o = np.clip((e / np.percentile(e[v], 88)) ** .8, 0, 1) * v
         txt = SUB[k]; ph = [p.strip() for p in re.split(r"(?<=[.!?:])\s+", txt)]; ch = []
