@@ -7,7 +7,7 @@ from PIL import ImageEnhance
 import plan
 
 EV = {}
-for n in [x for f in ("scenes.py", "scenes2.py", "scenes3.py", "scenes4.py", "scenes5.py", "scenes6.py") for x in ast.parse(Path(__file__).with_name(f).read_text()).body]:
+for n in [x for f in ("scenes.py", "scenes2.py", "scenes3.py", "scenes4.py", "scenes5.py", "scenes6.py", "scenes7.py") for x in ast.parse(Path(__file__).with_name(f).read_text()).body]:
     if isinstance(n, ast.FunctionDef) and n.decorator_list and getattr(n.decorator_list[0], "func", None) is not None:
         a = [eval(compile(ast.Expression(x), "scenes", "eval")) for x in n.decorator_list[0].args]   # our own literals
         EV[n.name] = (a[0], a[1] if len(a) > 1 else [])
