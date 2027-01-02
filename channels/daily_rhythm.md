@@ -13,7 +13,11 @@ and they fit our first data (episode 1 got four pushes of about 300 views in its
 ## What to read
 1. `python3 -m tools.analytics.pulse`: views and likes of every video, views at the same age (6/12/18/24/48/72 h), speed, RISING / slowing / STOPPED.
 2. Compare the newest video with at least the 3 before it on the same channel, always at the same age. One video is noise; a direction needs 3.
-3. "Chose to watch" %, average watched %, retention and countries are only in Studio: use the newest Chrome report from the user (analytics/scoreboard.csv). Ask for one at most once a day (15:07), only when a video is 12 h or 48 h old.
+3. **Studio data is the heart of the report** (user 2027-01-02): chose to watch %, retention curve, where viewers leave or rewatch, who they are (new / returning, age, countries). Claude Desktop on the user's
+   computer reads it at 14:30 and 20:30 and leaves a Gmail draft `STUDIO RAPORU ...` (setup and prompt: `channels/studio_report_prompt.md`). Read the newest draft first; public numbers only fill gaps.
+4. Map every drop and every flat or rising part of the retention curve to the scene and line on screen at that second (episode `tl.json`, Boxhead `family/plan.py`). Save the numbers in analytics/scoreboard.csv and the lesson in
+   `analytics/lessons.md` (date, video, second, what was on screen, what we change). A lesson seen in 2 or more videos becomes a rule in the playbook.
+5. No draft: say that the Studio data is missing and why it matters, give the public numbers, and offer the Chrome text. Do not guess the curve.
 
 ## Rules
 - Lessons: at most 2 changes per new video, written down in the channel's README or playbook together with the number that caused them, so we can see what worked.
