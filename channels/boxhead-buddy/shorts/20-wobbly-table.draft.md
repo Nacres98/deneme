@@ -7,3 +7,5 @@ About 33 s, same office and cast as #18/#19, Buddy silent, no music.
 5. BOSS: Ninety pages. Two years of my life. / GREG: We're... using it. / BOSS: Really? (17-22 s)
 6. He sees it and pulls it out. The table tips, all the coffee lands on him. Silence. Buddy slides the plan back. (22-27 s)
 7. Every table in the office now stands on a copy. BOSS (proud): Finally. Everyone's using it. Last look: Buddy's own stool stands on one too. (27-33 s)
+
+Report note 2027-01-02 (#18 curve): the boss must act while he talks (12-22 s), e.g. he already leans on the table and looks under it. Recheck with #19.

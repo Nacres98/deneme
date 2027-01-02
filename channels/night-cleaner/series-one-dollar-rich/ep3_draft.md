@@ -9,3 +9,5 @@ About 1:30. Straight line, money on the table in frame one, something new every 
 7. Night, Vera and an old photo (72-90 s). ELI: How do you know him so well? / VERA: Last time, I signed. / ELI: This photo is from 1987. He looks exactly the same. / VERA: Look who's next to him. / ELI: That's... YOU. Card: $2,003.49, 27 days left.
 Ledger: 2,023.49 - 20.00 = 2,003.49. Debt unchanged, $55,520. Checks: Ruth earns $48 a year, so $1,000 is about 20 years; a house is $400; after day 30, $400 is only $400.
 New: Hale owns the bank (answers ep. 2). Open: why he needs the last house; why Hale and Vera do not age. New voice: Nina.
+
+Report note 2027-01-02 (ep. 1 curve): title as small text over the running kitchen scene, no separate card. Recheck with the ep. 2 curve.
