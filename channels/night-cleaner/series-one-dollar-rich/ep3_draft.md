@@ -1,4 +1,4 @@
-# One Dollar Rich ep. 3 "Not for Sale": DRAFT 2027-01-02, waiting for the user's yes (nothing voiced or drawn)
+# One Dollar Rich ep. 3 "Not for Sale": DRAFT 2027-01-02, first draft; rewrite with the Studio report of ep. 2 (live 3 Jan 03:00), then ask for the final yes (nothing voiced or drawn)
 About 1:30. Straight line, money on the table in frame one, something new every 10-12 s.
 1. Ruth's kitchen (0-9 s). Hale lays cash on the table. HALE: One thousand dollars for your house. Today. / RUTH: That's twenty years of my pay! / ELI: Mom, DON'T touch it!
 2. Title, 1.3 s: Ep. 3, Not for Sale

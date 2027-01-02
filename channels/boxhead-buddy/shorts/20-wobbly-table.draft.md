@@ -1,4 +1,4 @@
-# Boxhead #20 "One Wobbly Table": DRAFT 2027-01-02, waiting for the user's yes (nothing voiced or drawn)
+# Boxhead #20 "One Wobbly Table": DRAFT 2027-01-02, first draft; rewrite with the Studio report of #18 and, once live, #19, then ask for the final yes (nothing voiced or drawn)
 About 33 s, same office and cast as #18/#19, Buddy silent, no music.
 1. The table tips, Greg's coffee slides into Linda's papers. LINDA: Stop leaning! / GREG: I'm NOT leaning! / LINDA: It's moving! (0-4 s)
 2. BOTH: MAINTENANCE! (4-5 s)

@@ -27,5 +27,7 @@ and they fit our first data (episode 1 got four pushes of about 300 views in its
 - Boxhead: the next office video goes out when the last one says STOPPED, or slows clearly (user 2027-01-02).
 - Odd Door: One Dollar Rich continues; episodes about 1:30. "The Cleaner" stays paused.
 - **Nothing is voiced or drawn before the user has approved the dialogue** (user 2027-01-02), on both channels. Dialogue drafts are English with the Turkish meaning next to it.
+- **Scripts are written early, decided late** (user 2027-01-02). Drafts may wait in the repo. Before production, rewrite the draft with the Studio report of the previous video on the same channel (where viewers left or stayed, how many chose to watch); judging the report is Claude's job, the user is not asked to interpret it. Then show the final script once, "this is how I bring it, do you approve?", with one line per change: what the report said, what changed. Only after that yes: voices and drawing.
+- No report of the previous video yet: the draft stays a draft, do not ask for approval.
 - Never without the user's yes: uploading, publishing, replying to comments, changing a live video, Higgsfield credits.
 - ElevenLabs: 10,330 characters left on 2027-01-02, resets 13 January; an episode uses about 1,300-2,000. Say so early if it will not last.
