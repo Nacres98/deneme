@@ -48,3 +48,6 @@ channels/the-wrong-floor/episodes/*/audio/vo/*.mp3
 reference/analysis/*/s*.jpg
 reference/analysis/ig_*/
 channels/night-cleaner/build/
+
+# render logs change while a render runs
+channels/night-cleaner/episodes/*/build/
