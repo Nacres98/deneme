@@ -3,7 +3,7 @@ User 2027-01-01: wants the premise that already works (prices change overnight, 
 The broad premise is shared: @sinematikstudios (research note) and an iQiyi drama, "Everything Is Cheap, Except My Money" (https://www.iqiyi.com/a_ebkyrl7bh1.html, listing read through search only). Therefore own rule, cast, cause, mystery, scenes, lines and look. Never theirs (accident, bank withdrawal, 1,000 TL, mansion, watch shop scenes in their form).
 
 ## Format (user agreed 2027-01-01)
-- Length 2:30-2:45, always under 3:00: YouTube counts vertical videos up to 3 minutes as Shorts (https://support.google.com/youtube/answer/15424877). Over 1 minute, any active copyright claim blocks the Short worldwide: no catalogue songs, only Audio Library music if any.
+- Length about 1:30 (user 2027-01-02; episode 1 was 2:16), always under 3:00: YouTube counts vertical videos up to 3 minutes as Shorts (https://support.google.com/youtube/answer/15424877). Over 1 minute, any active copyright claim blocks the Short worldwide: no catalogue songs, only Audio Library music if any.
 - Every 5 episodes also become one 12-14 minute long video: keep scenes usable for wide framing.
 - Opening: 0-5 s the strongest moment of the episode, cut at its peak -> about 2 s logo door with series name, episode number and title (voice or sound keeps running) -> "12 hours earlier" and the episode from the start.
 - A new number or a new shock every 20-25 s. If most viewers leave in the first minute of episode 1, episode 2 becomes 75-90 s.
@@ -25,6 +25,14 @@ Hook at the dealership -> title -> store at night -> midnight, water for $1 -> l
 DONE 2027-01-01, 2:16 (third version, new voices): `episodes/odr-01-keep-the-change/` (script.py, voice.py, timeline.py, ep.js, render.js, sound.py, youtube_upload.md). Everyone else's pay and savings shrank with the prices; only Eli's and Vera's did not.
 Ledger: 2,140.00 - 1.00 - 25.20 - 0.31 - 40.00 = 2,073.49. Day 1 ends with "29 days left".
 Open for episode 2+: he told the boss he will be back to buy the company; his mother gets the car; Vera: everything bought is owed at the real price on day 30.
+
+## Episode 2 "Don't Sign" (1:26, made 2027-01-02): `episodes/odr-02-dont-sign/`
+User 2027-01-02: episodes are about 1:30 from now on (episode 1 was watched 1:09 of 2:16 = 51 %); percentage watched comes first.
+Lessons applied: no flash-forward, one straight line from the first frame; title card 1.3 s; new picture or fact every 10-12 s; the premise said in one sentence for new viewers.
+Yacht for $900 -> Vera stops his pen -> the bill of day 1 ($55,520) -> rule: what you BUY you owe, what you GIVE is free -> mother's loan, a gift of $50 -> everybody at the door -> Mr. Hale has bought the whole street except her house: "On day thirty, everyone owes ME."
+Ledger: 2,073.49 - 50.00 = 2,023.49. Debt on day 30: $55,520. Ends with "28 days left".
+New cast: Gail (yacht seller), Mr. Hale (remembers the old prices, buys everything).
+Open for episode 3+: why everyone will owe Hale; he wants the one house he could not buy; Vera has not said what happened "last time".
 
 ## Voices and sound (user 2027-01-01)
 - First version REJECTED: "like talking into a microphone, no warmth, no emotion, flat reading, not fluent". Cause: one isolated request per line plus heavy processing. Never again.

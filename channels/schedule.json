@@ -16,9 +16,11 @@
       "pin": {
         "14-five-minutes": "2026-12-27",
         "17-balloons": "2026-12-28",
-        "18-office-thermostat": "2027-01-01",
-        "19-office-printer": "2027-01-03"
-      }
+        "18-office-thermostat": "2027-01-01"
+      },
+      "hold": [
+        "19-office-printer"
+      ]
     },
     "runway-logic": {
       "long_weekdays": [],
@@ -54,7 +56,8 @@
       "start": "2027-01-07",
       "pin": {
         "01-the-will": "2026-12-28",
-        "odr-01-keep-the-change": "2027-01-01"
+        "odr-01-keep-the-change": "2027-01-01",
+        "odr-02-dont-sign": "2027-01-02"
       },
       "hold": [
         "02-the-cup",

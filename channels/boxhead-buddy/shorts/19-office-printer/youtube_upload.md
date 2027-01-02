@@ -38,7 +38,7 @@ None: the pauses are the joke.
 - Visibility: Schedule · Comments: on
 - Altered or synthetic content: No (cartoon animation; no realistic people or events)
 - Audience: No, it's not made for kids · Age restriction: none
-- Schedule: Monday 4 January 2027, 03:00 Turkey time (= Sunday 7 PM New York)
+- Schedule: on hold (user 2027-01-02): upload when the views of #18 slow down or stop
 - 12-13 h after upload: note "viewed vs swiped away" in analytics/scoreboard.csv and compare with #18 (68.2 %)
 
 ## Referans videolar
