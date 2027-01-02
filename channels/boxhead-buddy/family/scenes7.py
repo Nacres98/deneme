@@ -140,7 +140,7 @@ def pj_stand():
 
 focus("pj_step", (-.2, 1.7, 1.1))
 ST = [(0, "ok"), (.78, "jam"), (1.72, "ok"), (2.60, "jam"), (3.42, "ok")]
-@scene([(1.05, "b_huh2", "b", -11)], [(0, "s_ofc", -34), (.45, "s_step2", -17), (.78, "s_error", -15), (.86, "s_spit", -12), (1.40, "s_step2", -17), (1.72, "s_ready", -14), (2.25, "s_step2", -17), (2.60, "s_error", -15), (2.68, "s_spit", -12), (3.42, "s_ready", -14), (3.5, "s_print", -18)])
+@scene([(1.05, "b_huh2", "b", -15)], [(0, "s_ofc", -34), (.45, "s_step2", -17), (.78, "s_error", -15), (.86, "s_spit", -12), (1.40, "s_step2", -17), (1.72, "s_ready", -14), (2.25, "s_step2", -17), (2.60, "s_error", -15), (2.68, "s_spit", -12), (3.42, "s_ready", -14), (3.5, "s_print", -18)])
 def pj_step():
     """One step away: jam. One step back: fine. Then only his head comes back."""
     office(False); P = Printer(.50); b = fixer(); W = Wads(P, [(.86, (-.60, .85, .05), .5), (2.68, (.62, .75, .05), .5)], LY[1:3]); C = fcam((-.10, -1.35, 1.42), (-.08, 1.9, 1.00), 31); M = [(.45, .85, -.18, -.62), (1.40, 1.78, -.62, -.18), (2.25, 2.65, -.18, -.66)]
@@ -150,7 +150,7 @@ def pj_step():
 
 
 focus("pj_shop", (0, 1.3, 1.1))
-@scene([(2.25, "b_mmm2", "b", -12)], [(.05, "s_tick", -12), (.55, "s_sipc", -14)])
+@scene([(2.25, "b_mmm2", "b", -18)], [(.05, "s_tick", -12), (.55, "s_sipc", -14)])
 def pj_shop():
     """A big flat box, a pen and an idea."""
     br, r = shop(31, title="PRINTER"); b = fixer(); m = mug("mg", (250, 250, 246)); chair("st", 0, 1.38, .5); C = fcam(lambda t: (0, -2.35 + .10 * t, 1.62), (0, 1.5, 1.36), 31); K_ = mat("card", (196, 146, 92), .9); o = empty("big", None, (.66, .98, .74)); o.rotation_euler = (rad(-9), 0, rad(-8))
@@ -209,7 +209,7 @@ def pj_award():
 
 focus("pj_fall", (0, 1.55, 1.1))
 FL = [(0, "ok"), (.78, "jam"), (1.95, "jam"), (4.02, "ok")]
-@scene([(1.62, "b_huh2", "b", -11)], [(0, "s_ofc", -34), (.02, "s_print", -20), (.72, "s_cardfall", -9), (.85, "s_error", -14), (1.18, "s_spit", -11), (2.05, "s_error", -15), (2.12, "s_spit", -12), (3.70, "s_cardput", -11), (4.02, "s_ready", -13), (4.2, "s_print", -15)])
+@scene([(1.62, "b_huh2", "b", -15)], [(0, "s_ofc", -34), (.02, "s_print", -20), (.72, "s_cardfall", -9), (.85, "s_error", -14), (1.18, "s_spit", -11), (2.05, "s_error", -15), (2.12, "s_spit", -12), (3.70, "s_cardput", -11), (4.02, "s_ready", -13), (4.2, "s_print", -15)])
 def pj_fall():
     """The cardboard falls, and the real one is no good any more."""
     office(False); P = Printer(.10); K0 = Card(-.66, 1.62, 6, True); b = fixer(); W = Wads(P, [(1.18, (.52, 1.02, 1.28), .32), (2.12, (.50, 1.02, 1.20), .30)]); C = fcam(lambda t: (0, -1.85 + .14 * ez(t, 4.3, 5.4), 1.48), (0, 1.8, 1.00), 29)

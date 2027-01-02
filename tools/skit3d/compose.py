@@ -1,5 +1,5 @@
 """Compose a 3D skit project: upscale the frames to 1080x1920, draw the captions (timeline.overlay or TITLE + sub),
-mix voices / SFX (no music, tamed top end, -16 LUFS) and encode build/short.mp4.
+mix voices / SFX (no music, tamed top end, -16 LUFS or timeline.LUFS) and encode build/short.mp4.
 Run with system python3:  python3 -m tools.skit3d.compose channels/<slug>/shorts/<id>"""
 import importlib.util
 import subprocess
@@ -87,7 +87,7 @@ def limit(x, crest_db=13.0):
 def main(proj):
     proj = Path(proj).resolve(); TL = load_tl(proj); B = proj / "build"
     total = sum(s["dur"] for s in TL.SHOTS)
-    wav = B / "mix3d.wav"; print(f"[audio] gain {audio.write_wav_linear(wav, mix(proj, TL)):+.1f} dB")
+    wav = B / "mix3d.wav"; print(f"[audio] gain {audio.write_wav_linear(wav, mix(proj, TL), target=getattr(TL, 'LUFS', -16.0)):+.1f} dB")
     out = B / "short.mp4"
     ff = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", "1080x1920", "-r", "30", "-i", "-",
                            "-i", str(wav), "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k",
