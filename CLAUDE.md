@@ -31,3 +31,4 @@
 - Mini series channel (2026-12-28, user decision): series 1 is "Nobody Looks at the Cleaner", see `channels/night-cleaner/README.md` (story bible, episode plan, look rules).
 - PAUSED (2027-01-02, user): "Nobody Looks at the Cleaner" is on hold after ep. 1; Odd Door runs only "One Dollar Rich" (`channels/night-cleaner/series-one-dollar-rich/README.md`).
 - Panel (2026-12-28, user): Odd Door Studios (`channels/night-cleaner`) takes the place of Runway Logic in the panel and calendar; Runway files stay in the repo, make nothing new for it. Episode upload sheets live in `channels/night-cleaner/shorts/<id>/`.
+- Daily rhythm (2027-01-02, user): scheduled check-ins at 09:07, 15:07, 21:07 and 22:53 Turkey time follow `channels/daily_rhythm.md`; numbers come from `python3 -m tools.analytics.pulse` (commit `analytics/snapshots.csv` after each run).
