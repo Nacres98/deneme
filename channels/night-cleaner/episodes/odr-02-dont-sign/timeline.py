@@ -2,6 +2,7 @@
 import json, re, wave, numpy as np
 from script import SCENES
 SUB = {x[0]: re.sub(r"\[.*?\]\s*", "", x[2]) for _, _, ls, _ in SCENES for x in ls if x[2]}
+CH = dict(a3=["Sign that,", "and you're nine hundred THOUSAND in debt."], b2=["Because in twenty-nine days,", "the old prices come back.", "And so does every bill."], b3=["One day in,", "and you already owe fifty-five thousand."])   # numbers are never split
 GAPS = json.load(open("audio/gaps.json")); t = 0.0; sc = []; lines = []
 for name, lead, ls, tail in SCENES:
     s0 = t; t += lead
@@ -17,7 +18,7 @@ for name, lead, ls, tail in SCENES:
                 if cur and len(cur) + len(x) > cap: ch.append(cur); cur = x
                 else: cur = (cur + " " + x).strip()
             ch.append(cur)
-        N = sum(map(len, ch)); q = 0; subs = []
+        ch = CH.get(k, ch); N = sum(map(len, ch)); q = 0; subs = []
         for c in ch: subs.append([round(t + int(np.searchsorted(cum, q / N)) / 30 - .03, 3), c]); q += len(c)
         subs[0][0] = round(t, 3); lines.append(dict(k=k, w=w, sc=name, a=round(t, 3), b=round(t + d, 3), e=[round(float(x), 2) for x in o], subs=subs)); t += d
     t += tail; sc.append(dict(n=name, a=round(s0, 3), b=round(t, 3)))
