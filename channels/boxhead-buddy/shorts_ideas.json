@@ -1,1 +1,217 @@
-{"series": "Buddy vs Grump", "format": "wordless skit, 10-20 s, 3-5 beats, top caption ladder or label, ends on Grump winning (or a twist) + hard cut loop", "ideas": [{"slug": "ice-cream", "title": "Ice Cream: $1 vs $1M", "note": "price ladder; $1M = giant cone, Grump already on top eating it"}, {"slug": "chips-years", "title": "Chips: 2000 vs 2026 vs 2050", "note": "era ladder from a panel reference; same bag gets bigger, less inside; 2050 = one crumb, Grump eats it", "status": "made 02-chips-years"}, {"slug": "lucky", "title": "When I'm Lucky", "note": "montage from a panel reference: 4 lucky moments, wide → close-up → smug face; ends with Grump side-eye", "status": "made 03-lucky"}, {"slug": "pizza-night", "title": "Pizza: Expectation vs Reality", "note": "expectation: perfect cheese pull; reality: Grump took every slice but the crust"}, {"slug": "alarm", "title": "Monday Alarm vs Saturday Alarm", "note": "Mon: 5 snoozes, falls out of bed; Sat: wide awake at 6 am for no reason"}, {"slug": "gift-box", "title": "Gift Box: $1 vs $1M", "note": "each box bigger; $1M box opens and it's Grump, grumpy"}, {"slug": "last-cookie", "title": "Don't Touch My Cookie", "note": "Buddy hides the cookie in 3 places; Grump is inside each hiding spot"}, {"slug": "diet", "title": "Diet: Day 1 vs Day 3", "note": "Day 1 salad and smile; Day 3 hugging the fridge at night, Grump guarding it"}, {"slug": "sandwich", "title": "Sandwich: Kid vs Adult", "note": "kid: crust cut off, shapes; adult: one bread, one cheese, done"}, {"slug": "birthday-cake", "title": "Birthday Cake: 1 Candle vs 100 Candles", "note": "ladder of candles; 100 = smoke alarm + Grump with an extinguisher"}, {"slug": "cereal-years", "title": "Cereal Box: 2000 vs 2026 vs 2050", "note": "era ladder variant: box gets taller, bowl gets fewer flakes; 2050 Grump is the toy inside"}, {"slug": "unlucky", "title": "When I'm Unlucky", "note": "mirror of 03-lucky: empty bag, scoop falls off, ball misses, Grump finds the note"}, {"slug": "parents-see", "title": "How Parents See It vs How I See It", "status": "made 04-parents-see", "note": "panel ref 2026-12-17: 4 pairs, ordinary view -> Buddy's imagination (sandbox/dig site, puddle leap/shark leap, toy car/sports car + police, toy dino/T-rex)"}, {"slug": "teachers-see", "title": "How Teachers See It vs How I See It", "note": "same format: homework/space mission, recess/arena, lunch/feast"}, {"slug": "christmas-fun", "title": "How Do You Have Fun on Christmas?", "made": "05-christmas-fun", "note": "panel ref 2b1048ea; activity list with title + green activity line, phone punchline; cheer voices with lip sync"}, {"slug": "hungry", "title": "When I'm Hungry: Mom vs Dad vs Grandma", "made": "06-hungry (deleted at the user's request, 2026-12-24)", "note": "own idea from the proven family-comparison demand on a big kids' 3D Shorts channel (8 'With mom vs With dad' Shorts at 5-72 M views, 2026-12-24); our angle: three answers that escalate (carrot slice / sandwich tower / endless table), Grump gets the food every time, stomach-growl loop"}, {"slug": "shopping-day", "title": "Mom vs Dad at the Store 🛒", "note": "mom vs dad day story: groceries → cart ride → carrying the boxes home → food", "status": "made 06-shopping-day"}, {"slug": "park-day", "title": "Mom vs Dad at the Park 🌳", "note": "mom vs dad day story: the drive → swing → seesaw → fishing", "status": "made 07-park-day"}, {"slug": "beach-day", "title": "Mom vs Dad at the Beach 🏖️", "note": "mom vs dad day story: swimming → sandcastle → buried in sand → ice cream", "status": "made 08-beach-day"}, {"slug": "sports-day", "title": "Mom vs Dad: Sports Edition 🏀", "note": "mom vs dad day story: bike → basketball → baseball → soccer", "status": "made 09-sports-day"}, {"slug": "after-school", "title": "Showing My Grades to Mom vs Dad 📄", "note": "mom vs dad day story: report card → cheering up a sad parent → video games → bedtime", "status": "made 10-after-school"}, {"slug": "day-at-home", "title": "Mom vs Dad at Home 🏠", "note": "mom vs dad day story: fixing a toy → hide and seek → cleaning up → movie night", "status": "made 11-day-at-home"}, {"slug": "snow-day", "title": "Mom vs Dad on a Snow Day ❄️", "note": "mom vs dad day story: snowball fight → toy bricks → dancing → sleep", "status": "made 12-snow-day"}, {"slug": "kids-are-parents", "title": "If Kids Were the Parents", "note": "approved 2026-12-25; see research/reference_formats_2026-12-25.md", "status": "made 13-kids-are-parents"}, {"slug": "mom-leaves", "title": "When Mom Leaves the House", "note": "approved 2026-12-25; see research/reference_formats_2026-12-25.md", "status": "made 15-mom-leaves"}, {"slug": "five-minutes", "title": "5 Minutes Before Mom Gets Home", "note": "approved 2026-12-25; see research/reference_formats_2026-12-25.md", "status": "made 14-five-minutes"}, {"slug": "was-a-kid", "title": "When I Was a Kid", "note": "approved 2026-12-25; see research/reference_formats_2026-12-25.md", "status": "made 16-was-a-kid"}, {"slug": "fake-thermostat", "title": "Who Touched the Thermostat?", "status": "used 2026-12-31 in an office version: shorts/18-office-thermostat", "note": "format from research/ref_buggyfeatures_2026-12-31.md; own story; Dad guards 68 degrees, locks it in a box; Mom opens a kitchen cupboard: the real one is there, 74. Dad's has been fake since the wedding"}, {"slug": "dollar-a-dish", "title": "$1 for Every Dish You Wash", "status": "idea, waiting for the user's choice", "note": "format from research/ref_buggyfeatures_2026-12-31.md; own story; Dad pays per washed dish; the bill is 214 dollars; they own 12 dishes: Buddy washed one plate again and again"}, {"slug": "no-instructions", "title": "Dad Doesn't Need Instructions", "status": "idea, waiting for the user's choice", "note": "format from research/ref_buggyfeatures_2026-12-31.md; own story; Dad builds a flat-pack bed, 9 screws left are 'extra'; Pip turns the manual round: it was a bookshelf"}]}
+{
+ "series": "Buddy vs Grump",
+ "format": "wordless skit, 10-20 s, 3-5 beats, top caption ladder or label, ends on Grump winning (or a twist) + hard cut loop",
+ "ideas": [
+  {
+   "slug": "ice-cream",
+   "title": "Ice Cream: $1 vs $1M",
+   "note": "price ladder; $1M = giant cone, Grump already on top eating it"
+  },
+  {
+   "slug": "chips-years",
+   "title": "Chips: 2000 vs 2026 vs 2050",
+   "note": "era ladder from a panel reference; same bag gets bigger, less inside; 2050 = one crumb, Grump eats it",
+   "status": "made 02-chips-years"
+  },
+  {
+   "slug": "lucky",
+   "title": "When I'm Lucky",
+   "note": "montage from a panel reference: 4 lucky moments, wide → close-up → smug face; ends with Grump side-eye",
+   "status": "made 03-lucky"
+  },
+  {
+   "slug": "pizza-night",
+   "title": "Pizza: Expectation vs Reality",
+   "note": "expectation: perfect cheese pull; reality: Grump took every slice but the crust"
+  },
+  {
+   "slug": "alarm",
+   "title": "Monday Alarm vs Saturday Alarm",
+   "note": "Mon: 5 snoozes, falls out of bed; Sat: wide awake at 6 am for no reason"
+  },
+  {
+   "slug": "gift-box",
+   "title": "Gift Box: $1 vs $1M",
+   "note": "each box bigger; $1M box opens and it's Grump, grumpy"
+  },
+  {
+   "slug": "last-cookie",
+   "title": "Don't Touch My Cookie",
+   "note": "Buddy hides the cookie in 3 places; Grump is inside each hiding spot"
+  },
+  {
+   "slug": "diet",
+   "title": "Diet: Day 1 vs Day 3",
+   "note": "Day 1 salad and smile; Day 3 hugging the fridge at night, Grump guarding it"
+  },
+  {
+   "slug": "sandwich",
+   "title": "Sandwich: Kid vs Adult",
+   "note": "kid: crust cut off, shapes; adult: one bread, one cheese, done"
+  },
+  {
+   "slug": "birthday-cake",
+   "title": "Birthday Cake: 1 Candle vs 100 Candles",
+   "note": "ladder of candles; 100 = smoke alarm + Grump with an extinguisher"
+  },
+  {
+   "slug": "cereal-years",
+   "title": "Cereal Box: 2000 vs 2026 vs 2050",
+   "note": "era ladder variant: box gets taller, bowl gets fewer flakes; 2050 Grump is the toy inside"
+  },
+  {
+   "slug": "unlucky",
+   "title": "When I'm Unlucky",
+   "note": "mirror of 03-lucky: empty bag, scoop falls off, ball misses, Grump finds the note"
+  },
+  {
+   "slug": "parents-see",
+   "title": "How Parents See It vs How I See It",
+   "status": "made 04-parents-see",
+   "note": "panel ref 2026-12-17: 4 pairs, ordinary view -> Buddy's imagination (sandbox/dig site, puddle leap/shark leap, toy car/sports car + police, toy dino/T-rex)"
+  },
+  {
+   "slug": "teachers-see",
+   "title": "How Teachers See It vs How I See It",
+   "note": "same format: homework/space mission, recess/arena, lunch/feast"
+  },
+  {
+   "slug": "christmas-fun",
+   "title": "How Do You Have Fun on Christmas?",
+   "made": "05-christmas-fun",
+   "note": "panel ref 2b1048ea; activity list with title + green activity line, phone punchline; cheer voices with lip sync"
+  },
+  {
+   "slug": "hungry",
+   "title": "When I'm Hungry: Mom vs Dad vs Grandma",
+   "made": "06-hungry (deleted at the user's request, 2026-12-24)",
+   "note": "own idea from the proven family-comparison demand on a big kids' 3D Shorts channel (8 'With mom vs With dad' Shorts at 5-72 M views, 2026-12-24); our angle: three answers that escalate (carrot slice / sandwich tower / endless table), Grump gets the food every time, stomach-growl loop"
+  },
+  {
+   "slug": "shopping-day",
+   "title": "Mom vs Dad at the Store 🛒",
+   "note": "mom vs dad day story: groceries → cart ride → carrying the boxes home → food",
+   "status": "made 06-shopping-day"
+  },
+  {
+   "slug": "park-day",
+   "title": "Mom vs Dad at the Park 🌳",
+   "note": "mom vs dad day story: the drive → swing → seesaw → fishing",
+   "status": "made 07-park-day"
+  },
+  {
+   "slug": "beach-day",
+   "title": "Mom vs Dad at the Beach 🏖️",
+   "note": "mom vs dad day story: swimming → sandcastle → buried in sand → ice cream",
+   "status": "made 08-beach-day"
+  },
+  {
+   "slug": "sports-day",
+   "title": "Mom vs Dad: Sports Edition 🏀",
+   "note": "mom vs dad day story: bike → basketball → baseball → soccer",
+   "status": "made 09-sports-day"
+  },
+  {
+   "slug": "after-school",
+   "title": "Showing My Grades to Mom vs Dad 📄",
+   "note": "mom vs dad day story: report card → cheering up a sad parent → video games → bedtime",
+   "status": "made 10-after-school"
+  },
+  {
+   "slug": "day-at-home",
+   "title": "Mom vs Dad at Home 🏠",
+   "note": "mom vs dad day story: fixing a toy → hide and seek → cleaning up → movie night",
+   "status": "made 11-day-at-home"
+  },
+  {
+   "slug": "snow-day",
+   "title": "Mom vs Dad on a Snow Day ❄️",
+   "note": "mom vs dad day story: snowball fight → toy bricks → dancing → sleep",
+   "status": "made 12-snow-day"
+  },
+  {
+   "slug": "kids-are-parents",
+   "title": "If Kids Were the Parents",
+   "note": "approved 2026-12-25; see research/reference_formats_2026-12-25.md",
+   "status": "made 13-kids-are-parents"
+  },
+  {
+   "slug": "mom-leaves",
+   "title": "When Mom Leaves the House",
+   "note": "approved 2026-12-25; see research/reference_formats_2026-12-25.md",
+   "status": "made 15-mom-leaves"
+  },
+  {
+   "slug": "five-minutes",
+   "title": "5 Minutes Before Mom Gets Home",
+   "note": "approved 2026-12-25; see research/reference_formats_2026-12-25.md",
+   "status": "made 14-five-minutes"
+  },
+  {
+   "slug": "was-a-kid",
+   "title": "When I Was a Kid",
+   "note": "approved 2026-12-25; see research/reference_formats_2026-12-25.md",
+   "status": "made 16-was-a-kid"
+  },
+  {
+   "slug": "fake-thermostat",
+   "title": "Who Touched the Thermostat?",
+   "status": "used 2026-12-31 in an office version: shorts/18-office-thermostat",
+   "note": "format from research/ref_buggyfeatures_2026-12-31.md; own story; Dad guards 68 degrees, locks it in a box; Mom opens a kitchen cupboard: the real one is there, 74. Dad's has been fake since the wedding"
+  },
+  {
+   "slug": "dollar-a-dish",
+   "title": "$1 for Every Dish You Wash",
+   "status": "idea, waiting for the user's choice",
+   "note": "format from research/ref_buggyfeatures_2026-12-31.md; own story; Dad pays per washed dish; the bill is 214 dollars; they own 12 dishes: Buddy washed one plate again and again"
+  },
+  {
+   "slug": "no-instructions",
+   "title": "Dad Doesn't Need Instructions",
+   "status": "idea, waiting for the user's choice",
+   "note": "format from research/ref_buggyfeatures_2026-12-31.md; own story; Dad builds a flat-pack bed, 9 screws left are 'extra'; Pip turns the manual round: it was a bookshelf"
+  },
+  {
+   "slug": "office-printer",
+   "title": "The Printer Only Works When He's Here",
+   "status": "proposed 2027-01-02, waiting for the user's choice",
+   "note": "office series after #18 (68.2% chose to watch); own plot; printer jams for everyone, works the moment Buddy stands there; he leaves a cardboard Buddy beside it; printer obeys; cutout becomes Employee of the Month"
+  },
+  {
+   "slug": "office-lunch",
+   "title": "Who Keeps Stealing My Lunch?",
+   "status": "proposed 2027-01-02, waiting for the user's choice",
+   "note": "office series after #18 (68.2% chose to watch); own plot; empty lunch box; Buddy labels hers LAB SAMPLE and it is safe; everybody copies, whole fridge is LAB SAMPLE, nobody dares to eat; boss caught with a blue tongue"
+  },
+  {
+   "slug": "office-door",
+   "title": "Everyone Pushes the PULL Door",
+   "status": "proposed 2027-01-02, waiting for the user's choice",
+   "note": "office series after #18 (68.2% chose to watch); own plot; people bump into a PULL door; Buddy swaps the sign to PUSH, now they pull; he takes the door away; next person pushes the air"
+  },
+  {
+   "slug": "office-meeting",
+   "title": "This Meeting Costs $4,000",
+   "status": "proposed 2027-01-02, waiting for the user's choice",
+   "note": "office series after #18 (68.2% chose to watch); own plot; Buddy hangs a running dollar counter in the meeting room; meetings shrink to 4 seconds; boss calls a long meeting about the counter"
+  },
+  {
+   "slug": "office-wet-floor",
+   "title": "The Floor Has Been Wet for 3 Years",
+   "status": "proposed 2027-01-02, waiting for the user's choice",
+   "note": "office series after #18 (68.2% chose to watch); own plot; one WET FLOOR sign nobody questions; behind it Buddy's secret break room; workers put the sign at their own desks for peace"
+  },
+  {
+   "slug": "office-elevator",
+   "title": "He Made the Elevator Faster",
+   "status": "proposed 2027-01-02, waiting for the user's choice",
+   "note": "office series after #18 (68.2% chose to watch); own plot; slow elevator complaints; Buddy only hangs a mirror; everyone says it is faster; it is switched off and nobody noticed"
+  },
+  {
+   "slug": "office-table",
+   "title": "One Wobbly Table vs the Whole Office",
+   "status": "proposed 2027-01-02, waiting for the user's choice",
+   "note": "office series after #18 (68.2% chose to watch); own plot; a wobbly table; the boss's 90-page Efficiency Plan under the leg is the perfect fix; boss needs the plan back"
+  }
+ ]
+}
