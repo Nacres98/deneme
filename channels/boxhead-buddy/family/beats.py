@@ -80,7 +80,9 @@ def balloons(im, s, i, n, draw):
 OFFICE = {   # #18: spoken lines as small subtitles: (start, end, who, text)
     "of_fight": [(.12, 1.15, "l", "It's freezing!"), (1.18, 1.95, "g", "It's boiling!"), (1.98, 2.5, "l", "Freezing!"), (2.52, 3.3, "g", "Boiling!")], "of_shout": [(.02, 1.3, "", "MAINTENANCE!")],
     "of_linda": [(1.45, 2.65, "l", "So much better."), (2.72, 4.45, "l", "Is it hot in here?")], "of_greg": [(.7, 2.1, "g", "Finally!"), (3.3, 3.9, "g", "Love it.")],
-    "of_boss": [(.4, 1.95, "r", "Zero complaints."), (1.98, 3.0, "r", "How did you do it?"), (3.65, 5.45, "r", "Can I... have one?")], "of_set": [(1.2, 2.15, "r", "Perfect.")], "of_still": [(2.65, 3.75, "r", "Still better.")]}
+    "of_boss": [(.4, 1.95, "r", "Zero complaints."), (1.98, 3.0, "r", "How did you do it?"), (3.65, 5.45, "r", "Can I... have one?")], "of_set": [(1.2, 2.15, "r", "Perfect.")], "of_still": [(2.65, 3.75, "r", "Still better.")],
+    "pj_jam": [(1.04, 2.75, "l", "It hates me!")], "pj_shout": [(.02, 1.2, "", "MAINTENANCE!")], "pj_stand": [(2.74, 3.85, "l", "Seriously?")], "pj_cut": [(1.5, 2.65, "l", "It works!")], "pj_coffee": [(1.15, 2.1, "g", "Thanks, man.")],
+    "pj_award": [(.97, 2.6, "r", "Employee of the month!"), (3.57, 4.95, "r", "Great listener.")]}
 OCOL = dict(l=(255, 206, 110), g=(150, 214, 255), r=(255, 255, 255))
 
 

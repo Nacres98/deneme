@@ -17,7 +17,7 @@ rad = math.radians
 
 # ---------------------------------------------------------------- scene / render
 def reset(res_pct=50, samples=16):
-    bpy.ops.wm.read_factory_settings(use_empty=True)
+    bpy.ops.wm.read_factory_settings(use_empty=True); _PUSHED.clear(); _RETIRED.clear()
     sc = bpy.context.scene
     sc.render.engine = "CYCLES"; sc.cycles.device = "CPU"
     sc.cycles.samples = samples; sc.cycles.use_denoising = True
@@ -263,18 +263,22 @@ def mat_leaf(name, c0, c1, scale=55):
 SKIN = (250, 226, 196)
 
 
+_PUSHED = {}; _RETIRED = []   # old copies stay a while: Cycles knows pictures by address, and a freed address can come back as another picture
+
+
 def push_image(img):
-    """Make Cycles re-read an image whose pixels changed. With persistent data on, img.update() alone is NOT picked up
-    (the first frame's face would stay frozen): tag the image and re-assign it in every material that uses it."""
-    img.update(); img.update_tag()
+    """Make Cycles re-read an image whose pixels changed. With persistent data on, neither img.update() nor tagging is picked up by
+    every Blender version (4.5.18 kept the first face frozen), so the materials get a fresh copy of the picture each time."""
+    import numpy as np
+    img.update(); old = _PUSHED.get(img.name); old = old and bpy.data.images.get(old); w, h = img.size; a = np.empty(w * h * 4, np.float32); img.pixels.foreach_get(a)
+    new = bpy.data.images.new(img.name + "_now", w, h, alpha=True); new.colorspace_settings.name = img.colorspace_settings.name; new.pixels.foreach_set(a); new.update()
     for m in bpy.data.materials:
         if m.use_nodes:
-            hit = False
             for n in m.node_tree.nodes:
-                if n.type == "TEX_IMAGE" and n.image == img:
-                    n.image = img; hit = True
-            if hit:
-                m.node_tree.update_tag()
+                if n.type == "TEX_IMAGE" and n.image and n.image in (img, old): n.image = new
+    _PUSHED[img.name] = new.name
+    if old: _RETIRED.append(old.name)
+    while len(_RETIRED) > 40: q = bpy.data.images.get(_RETIRED.pop(0)); q and bpy.data.images.remove(q)
 
 
 def _face_img(name):

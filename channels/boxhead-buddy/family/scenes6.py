@@ -13,7 +13,7 @@ from scenes5 import Pip
 from tools.skit3d import kit as K, sets as Z, shot as H
 from tools.skit3d.family import *  # noqa: F401,F403
 
-cos = math.cos; WY = 2.4                      # front of the back wall
+HERE_TEX = LOOK.TEX.parent; cos = math.cos; WY = 2.4                      # front of the back wall
 HOLD = dict(aL=(35, 5, 75), aR=(35, 5, 75))
 
 
@@ -171,15 +171,15 @@ def carton(n, loc, rz=0):
     o = empty(n, None, loc); o.rotation_euler.z = rad(rz); block(n + "b", (.5, .3, .3), mat("card", (196, 146, 92), .85), o, (0, 0, .15), bevel=.01, seg=2); sign(n + "l", [("THERMOSTATS", .55), ("no wires needed", .3)], .42, .17, o, (0, -.154, .16), (252, 250, 240)); return o
 
 
-def board(v, loc):
+def board(v, loc, title="TEMPERATURE"):
     def paint(d, q):
-        d.rounded_rectangle((0, 0, 900, 620), 30, fill=(250, 250, 246, 255)); d.rectangle((0, 0, 900, 200), fill=(210, 48, 44, 255)); d.text((450, 66), "TEMPERATURE", font=font(88), fill=(255, 255, 255, 255), anchor="mm"); d.text((450, 148), "COMPLAINTS TODAY", font=font(66), fill=(255, 255, 255, 255), anchor="mm"); d.text((450, 410), str(q), font=font(330), fill=(34, 38, 50, 255), anchor="mm")
+        d.rounded_rectangle((0, 0, 900, 620), 30, fill=(250, 250, 246, 255)); d.rectangle((0, 0, 900, 200), fill=(210, 48, 44, 255)); d.text((450, 66), title, font=font(88), fill=(255, 255, 255, 255), anchor="mm"); d.text((450, 148), "COMPLAINTS TODAY", font=font(66), fill=(255, 255, 255, 255), anchor="mm"); d.text((450, 410), str(q), font=font(330), fill=(34, 38, 50, 255), anchor="mm")
     block("brd", (.98, .03, .70), mat("brdf", (120, 126, 136), .4), loc=(loc[0], loc[1] + .02, loc[2]), bevel=.012); return Pic("brdi", (900, 620), (.92, .634), paint, None, loc, 0, v)
 
 
-def shop(n_, bz=.74):
+def shop(n_, bz=.74, title="TEMPERATURE"):
     """Buddy's little workshop: bench in front, tool wall, complaints board, the one real thermostat behind bars."""
-    room((190, 212, 186), "wood", False); br = board(n_, (-.66, WY - .05, 2.08)); T = K.mat_wood("benchw", (176, 122, 74), 5); block("bnt", (2.6, .7, .07), T, loc=(0, .75, bz - .035), bevel=.012); LOOK.photo(T, "oak_veneer_01", 1.3, (176, 122, 74), rot=(0, 1.5708, 0), keep=.6)
+    room((190, 212, 186), "wood", False); br = board(n_, (-.66, WY - .05, 2.08), title); T = K.mat_wood("benchw", (176, 122, 74), 5); block("bnt", (2.6, .7, .07), T, loc=(0, .75, bz - .035), bevel=.012); LOOK.photo(T, "oak_veneer_01", 1.3, (176, 122, 74), rot=(0, 1.5708, 0), keep=.6)
     block("bnf", (2.5, .04, .62), mat("bnfm", (70, 96, 118), .5), loc=(0, .50, .36), bevel=.01)
     for i in range(3): block(f"bnd{i}", (.72, .02, .24), mat("bndm", (84, 114, 138), .45), loc=(-.8 + .8 * i, .475, .5), bevel=.012); block(f"bnh{i}", (.2, .03, .025), mat("cartm", (190, 196, 204), .25, metal=.8), loc=(-.8 + .8 * i, .455, .55), bevel=.008)
     r = Thermo("real", 70, 1.0, None, (.62, WY, 1.80)); r.set(70); B = mat("bars", (70, 76, 86), .35, metal=.7)
